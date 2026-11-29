@@ -24,6 +24,8 @@ Then ask whose life is backing the advice. Picture a man who finally tells a cou
 
 Experts are people. They live in the same world and hear the same pitch. A white coat doesn't keep the Little Monster out. In a 1977 national survey of American psychologists, about twelve in a hundred of the men admitted sexual contact with their own patients, something their own profession forbids. And a verdict on what's right and wrong is an opinion, even when a doctor gives it. It isn't a lab result.
 
+![](images/illustrations/doctor-experts-have-monsters-too.png){.illustration width=80%}
+
 At least Dr. Scratchmore's name gives him away. Plenty of counselors help men get free, and if you need one, go find one. Just pick one whose life matches the advice.
 
 ## Not holier than thou {-}

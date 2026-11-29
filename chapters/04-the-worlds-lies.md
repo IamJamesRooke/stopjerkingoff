@@ -68,9 +68,15 @@ First, the Bible never mentions masturbation by name. If you were hoping for a v
 
 Don't take that on faith. Check what's playing while you do it. Almost always, it's a woman. That's a film, and you're the one directing it. Porn is the same film, shot by somebody else and turned up brighter. One plays on a screen, the other plays behind your eyes. The hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself.
 
+![](images/illustrations/worlds-lies-one-film-two-screens.png){.illustration width=80%}
+
 Now ask who's in it. Not your wife, or she wouldn't need to be imagined. If you have a woman, somebody else is standing in her place. Tell her the truth one night: tonight it starred her best friend. She'd call that cheating, and you'd have nothing to say back.
 
+![](images/illustrations/worlds-lies-her-best-friend.png){.illustration width=80%}
+
 If you're single, it's still a grown man giving his heat and his evening to a woman who doesn't know his name and will never give a thing back. Men have a word for that. It's simping, done alone in the dark.
+
+![](images/illustrations/worlds-lies-simping-alone.png){.illustration width=80%}
 
 So the chain runs straight. The hand needs the film. The film is porn. Porn is a woman who isn't yours. Ask yourself how often it's ever happened with no film at all, and you have your answer.
 
