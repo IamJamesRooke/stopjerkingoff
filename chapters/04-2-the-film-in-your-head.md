@@ -1,0 +1,25 @@
+# The Film in Your Head {#the-film-in-your-head}
+
+Here are the two fair points, and I'll grant both.
+
+First, the Bible never mentions masturbation by name. If you were hoping for a verse that says "you shall not", there isn't one, and this book won't pretend there is. But Jesus didn't need to name the act. He went behind it. In Matthew 5:28 he put the sin in the look and in the heart, and that's where masturbation lives.
+
+Don't take that on faith. Check what's playing while you do it. Almost always, it's a woman. That's a film, and you're the one directing it. Porn is the same film, shot by somebody else and turned up brighter. One plays on a screen, the other plays behind your eyes. The hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself.
+
+![](images/illustrations/worlds-lies-same-film.png){.illustration width=80%}
+
+Now ask who's in it. Not your wife, or she wouldn't need to be imagined. If you have a woman, somebody else is standing in her place. Tell her the truth one night: tonight it starred her best friend. She'd call that cheating, and you'd have nothing to say back.
+
+If you're single, it's still a grown man giving his heat and his evening to a woman who doesn't know his name and will never give a thing back. Men have a word for that. It's simping, done alone in the dark.
+
+So the chain runs straight. The hand needs the film. The film is porn. Porn is a woman who isn't yours. Ask yourself how often it's ever happened with no film at all, and you have your answer.
+
+The Catholic Church goes further. It teaches that the act is wrong in itself, because sex was made to join a husband and wife. Many Protestant pastors get to the same place through Jesus's words about the look.
+
+Second, the numbers. I have to borrow from porn here, because porn is what gets studied. In one 2017 study of adults who watch porn, nearly nine in ten weren't compulsive in the sense a clinic uses. About one in eight used porn little and still felt great distress over it. If that's you, the war has hurt you as much as the habit. This book means to end both. It doesn't call every man with the habit a clinical addict. Its judgment is moral, not medical. And you didn't pick up a book with this title because you were fine.
+
+None of this is a ban. You can still do it tonight, and nobody's stopping you. Just know who's asking. It's the pipsqueak upstairs, and he's hungry.
+
+One of the world's lies wears a white coat, and it gets quoted more than the rest. It's worth a closer look.
+
+<!-- 2026-11-29 SPLIT (James: 'chapter 15 is too long and needs to be split'). The World's Lies split into three bite-sized chapters at its seams: The World's Lies (opening, Who's behind it), The Lies About the Hand (six lies, the opposite lie, the quiet pulpit) and The Film in Your Head (the two fair points and the chain). Source notes for all three stay in 04-the-worlds-lies.md. -->

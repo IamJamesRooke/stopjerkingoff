@@ -24,65 +24,7 @@ If you lived alone on an island with the Little Monster, starving him would be s
 
 And the world doesn't work alone. It sells the lies. Your own mind repeats them, in your voice, at the worst moment. Your fear finishes the job: fear of a long evening with nothing to do, fear of a bad day without him, fear that you'll try and fail again. The world, your mind and your fear all push the same way. Up the stairs, with his plate.
 
-## The lies about the hand {-}
-
-Start with the loudest lies, the ones about masturbation. Your grandfather was told it would make him go blind, grow hair on his palms and land him in an asylum. Nonsense, and it got laughed out of the room. But when the scare stories went in the trash, the truth went with them. Now a boy hears the opposite sermon, just as confident. It has six points.
-
-**"Everyone does it."** Nearly true. But a crowded trap is still a trap. Since when do you take directions from a crowd that's lost?
-
-![](images/illustrations/worlds-lies-crowded-trap.png){.illustration width=80%}
-
-**"It's healthy. It's harmless. Doctors say so."** Medicine says it doesn't hurt your body. Fine, but the doctor is answering a question you never asked. You didn't ask about your prostate. You asked why you can't stop, and why you feel like a smaller man afterward. A Christian writer put the distinction neatly: "But just because something isn't harmful physically doesn't mean it's not harmful spiritually."
-
-**"I'm not doing anything wrong."** Then say it out loud. Say it to your wife, or your mother, or the father of the woman on the screen. A thing that's fine can be said at the dinner table. You've never said this one to anybody.
-
-**"It's natural."** So is plenty you wouldn't copy. One preacher, who was bound by masturbation for years himself, answers in nine words: "We also see in nature where pigs eat trash." Natural isn't the same as good.
-
-![](images/illustrations/worlds-lies-pigs-eat-trash.png){.illustration width=80%}
-
-**"A man needs the release."** You need air, water and food. Skip those and you die. No man has ever died from going a week without it.
-
-**"It keeps you out of worse trouble."** It doesn't even work. Ask the men who quit porn but kept masturbating. The hand let the porn back in. And nowhere does the Bible tell a man to commit one sin to avoid another.
-
-## The opposite lie {-}
-
-The hype runs the other way too. Stop, whole corners of the internet promise, and you'll get superpowers. The biggest forum of them all started with a thread about a study claiming a testosterone spike after seven days. The study was retracted in 2021.
-
-All that hype ought to get men out. Instead it keeps them in, because it turns stopping into a feat. You count days, take vows, call yourself a warrior. That's a lot of armor for evicting a pipsqueak.
-
-![](images/illustrations/worlds-lies-armor-for-a-pipsqueak.png){.illustration width=80%}
-
-Then day thirty comes, the prize hasn't shown up, and back you go.
-
-Both sermons, "it's good for you" and "quitting gives you powers", agree on one thing: stopping is a big deal. It isn't.
-
-## The quiet pulpit {-}
-
-You'd expect the church to push back. Mostly it says nothing. A man can sit in a pew for thirty years and never hear masturbation named once. A boy hears jokes about it on the school bus and silence in church. He decides it doesn't matter, or that he's the only one. Some kind and respected Christian teachers even said it was fine, to spare teenagers sleepless nights of guilt.
-
-## Two things to be fair about {-}
-
-The habit's defenders have two fair points, and I'll grant both.
-
-First, the Bible never mentions masturbation by name. If you were hoping for a verse that says "you shall not", there isn't one, and this book won't pretend there is. But Jesus didn't need to name the act. He went behind it. In Matthew 5:28 he put the sin in the look and in the heart, and that's where masturbation lives.
-
-Don't take that on faith. Check what's playing while you do it. Almost always, it's a woman. That's a film, and you're the one directing it. Porn is the same film, shot by somebody else and turned up brighter. One plays on a screen, the other plays behind your eyes. The hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself.
-
-![](images/illustrations/worlds-lies-same-film.png){.illustration width=80%}
-
-Now ask who's in it. Not your wife, or she wouldn't need to be imagined. If you have a woman, somebody else is standing in her place. Tell her the truth one night: tonight it starred her best friend. She'd call that cheating, and you'd have nothing to say back.
-
-If you're single, it's still a grown man giving his heat and his evening to a woman who doesn't know his name and will never give a thing back. Men have a word for that. It's simping, done alone in the dark.
-
-So the chain runs straight. The hand needs the film. The film is porn. Porn is a woman who isn't yours. Ask yourself how often it's ever happened with no film at all, and you have your answer.
-
-The Catholic Church goes further. It teaches that the act is wrong in itself, because sex was made to join a husband and wife. Many Protestant pastors get to the same place through Jesus's words about the look.
-
-Second, the numbers. I have to borrow from porn here, because porn is what gets studied. In one 2017 study of adults who watch porn, nearly nine in ten weren't compulsive in the sense a clinic uses. About one in eight used porn little and still felt great distress over it. If that's you, the war has hurt you as much as the habit. This book means to end both. It doesn't call every man with the habit a clinical addict. Its judgment is moral, not medical. And you didn't pick up a book with this title because you were fine.
-
-None of this is a ban. You can still do it tonight, and nobody's stopping you. Just know who's asking. It's the pipsqueak upstairs, and he's hungry.
-
-One of those lies wears a white coat, and it gets quoted more than the rest. It's worth a closer look.
+Now hear what it's been selling you.
 
 <!-- SOURCES (Chapter 4): every quote below is from the research files; check each against its page before publishing.
 - NO LONGER QUOTED in the body (cut 2026-11-18): "Virtually every man and almost as many women have tried it." — John Piper, "Missions and Masturbation", https://www.desiringgod.org/articles/missions-and-masturbation. Confirmed word for word on desiringgod.org, 2026-11-14 (research/quote-verification.md), and restored as a quote.
@@ -167,3 +109,5 @@ One of those lies wears a white coat, and it gets quoted more than the rest. It'
 <!-- 2026-11-28: the expert material (DSM/ICD, the counselor, white coat, not holier than thou, forgiveness) moved to the new chapter My Doctor Says It's Okay (04a-my-doctor-says-its-okay.md), James's title, to keep this chapter under 1,500 words and keep the six lies flowing. -->
 
 <!-- 2026-11-29 PROOF LOOP (g) (James, reading this section: 'still not convinced that masturbation is bad'; make it MORE clear that masturbation is porn, a film in your mind; porn is the same but more vivid; porn is cheating and simping). First fair point now carries the chain with plain reasons beside the verse: the hand needs the film; the film is porn you direct; the woman isn't yours (best-friend test); single men: simping alone. Not quoted back to James. -->
+
+<!-- 2026-11-29 SPLIT (James: 'chapter 15 is too long and needs to be split'). The World's Lies split into three bite-sized chapters at its seams: The World's Lies (opening, Who's behind it), The Lies About the Hand (six lies, the opposite lie, the quiet pulpit) and The Film in Your Head (the two fair points and the chain). Source notes for all three stay in 04-the-worlds-lies.md. -->
