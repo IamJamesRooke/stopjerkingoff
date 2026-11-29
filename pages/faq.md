@@ -4,7 +4,7 @@ Short, straight answers to the questions men ask most about quitting masturbatio
 
 ## What is this book about? {-}
 
-Conquering lust. You stop watching porn, stop masturbating, and stop making bad decisions with women because you're thinking with the wrong head. The book starts with the habit, which is porn and masturbation, and then follows lust everywhere else it goes. One method deals with all of it. See the [Introduction](index.html) and [The Empty House](the-empty-house.html). A man ruled by lust is like a soldier who shows up for duty drunk. He is still loved, and he is unfit for service. The book gets you fit. See [Can You Be Trusted?](can-you-be-trusted.html) and [Fit for Service](fit-for-service.html).
+Conquering lust. You stop watching porn, stop masturbating, and stop making bad decisions with women because you're thinking with the wrong head. The book starts with the habit, which is porn and masturbation, and then follows lust everywhere else it goes. One method deals with all of it. See the [Introduction](index.html) and [The Empty House](the-empty-house.html). A man ruled by lust is like a soldier who shows up for duty drunk. He is still loved, and he is unfit for service. The book gets you fit. See [Can You Be Trusted?](both-sides-of-the-rope.html) and [Fit for Service](fit-for-service.html).
 
 ## How do I stop masturbating? {-}
 
@@ -32,7 +32,7 @@ Yes. You don't have to be a Christian to use it. When the book mentions God or s
 
 ## How is this different from NoFap? {-}
 
-NoFap-style quitting usually means a streak counter, a day count, a reset after every slip, and a lot of willpower. This book has no counter and no streak. Counting days keeps the habit at the center of your life and turns every bad night into a disaster. It also skips the forum promises about superpowers and 90-day badges, because a reward you're waiting for keeps you thinking about what you gave up. See [The Counter](the-counter.html) and [Wrong Reasons to Stop](avoid-false-incentives.html).
+NoFap-style quitting usually means a streak counter, a day count, a reset after every slip, and a lot of willpower. This book has no counter and no streak. Counting days keeps the habit at the center of your life and turns every bad night into a disaster. It also skips the forum promises about superpowers and 90-day badges, because a reward you're waiting for keeps you thinking about what you gave up. See [The Counter](the-counter.html) and [Wrong Reasons to Stop](can-i-compartmentalise.html).
 
 ## Do I have to stop while I'm reading? {-}
 
@@ -76,7 +76,7 @@ Yes. Many men thought the wedding would end it and found it came with them on th
 
 ## Will I miss it? {-}
 
-No. You can't miss something that never gave you anything. What you'll notice is the time and the clear head you get back. Hard days get easier to handle, and good days are properly good. See [Will I Miss It?](will-i-miss-it.html), [What Am I Giving Up?](what-am-i-giving-up.html) and [Getting Your Time Back](getting-your-time-back.html).
+No. You can't miss something that never gave you anything. What you'll notice is the time and the clear head you get back. Hard days get easier to handle, and good days are properly good. See [Will I Miss It?](timing.html), [What Am I Giving Up?](what-am-i-giving-up.html) and [Getting Your Time Back](getting-your-time-back.html).
 
 ## Should I block my phone and avoid temptation? {-}
 

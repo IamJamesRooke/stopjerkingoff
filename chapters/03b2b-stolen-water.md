@@ -47,3 +47,54 @@ There's one more thing the trap never tells you. Whatever gives you the kick thi
 <!-- 2026-11-28 NEW CHAPTER, split from But It Feels Good (James, reading ch 10, on 'The naughty part': 'Good section. And we can say that this is part of the reason we don't tell you to cut now. I was told as a kid to not watch so many cartoons, but now that I can, I don't want to. I grew up. I wasn't told to. I just moved on. No shame. No no cartoon streaks. No Anonymous no cartoon meetings. Just stopped because I'm not a [swear] kid anymore. It's time to put away childish things. And jerking off like a monkey hiding away... That's not what a man on a mission does. Could you imagine Jesus saying he needed to rub one out one last time at the last supper before going to the cross?'). The opening three paragraphs and the orange-juice drawing are moved unchanged from But It Feels Good. New: 'Why nobody's forbidding you' (with a 'feed him if you like' reminder), 'Cartoons', and 'Childish things' (1 Cor 13:11, WEB). James's f-word kept out per the swearing cap. The Last Supper line is reworded reverently: it's kept as an image of the absurd, without crude words next to Jesus's name. -->
 
 <!-- 2026-11-28 Author polish pass (James: 'one polish pass' on the three chapters that replaced chapter 10). Small fixes only: see the commit. -->
+
+## Crossing the red line {-}
+
+Whatever you repeat goes stale. The memory that worked last month doesn't work this month. The video that shocked you last year bores you now. The same meal keeps him quiet for less time. So you go looking for a bit more, or something new.
+
+Porn is built on this. It never runs out of new, so a man can chase "a bit more" for hours, tab after tab, and finish emptier than he started. Screwtape, Lewis's senior devil, states the recipe: "An ever increasing craving for an ever diminishing pleasure is the formula."
+
+So the fantasy creeps. First it's a daydream you barely notice. Then a memory. Then a woman you actually know: someone at work, a friend's wife, the neighbor across the street. Then a little help from the phone: a photo, a feed, a "harmless" video. Then porn, and then harder porn.
+
+Every man has a red line, a limit he swears he'll never cross.
+
+- "I only use my imagination."
+- "I'd never think about a real person."
+- "I'd never watch that kind of thing."
+
+![](images/illustrations/red-line-toes-on-the-line.png){.illustration width=80%}
+
+Every man knows the tug of war at that line. His conscience pulls one way and the Little Monster the other. Paul described that tug of war in his letter to the Galatians. The flesh wants one thing, the Spirit wants the opposite, and you're the rope.
+
+![](images/illustrations/red-line-tug-of-war.png){.illustration width=80%}
+
+So you cross the line, or you go right up to it, and afterward you feel better than you did ten minutes earlier. Yet you're more restless and less at peace than the man who never started.
+
+And the line moves. A man will jerk off to anything: a stranger's vacation photos, a swimsuit ad, the woman on a box of hair dye.
+
+We do it when we're sick. We do it when we're so tired we can't see straight, when we're sad and when we aren't remotely in the mood. Married men do it an hour after making love to their wives. Does that sound like enjoyment? It sounds like a man feeding something.
+
+The Little Monster wants feeding, and you pick the times. They come in two pairs of opposites.
+
+- **Boredom and concentration.** You reach for it when you're bored, and when you need to focus.
+- **Stress and relaxation.** You reach for it when you're wound tight, and when you want to unwind.
+
+What kind of medicine wakes you up and puts you to sleep, calms you down and gives you a lift? There's no such medicine.
+
+![](images/illustrations/red-line-no-such-medicine.png){.illustration width=80%}
+
+The habit does none of those things. It ends an itch it created, and then you carry on with whatever you were doing.
+
+Thinking of retreating to a "milder" version? Imagination only, weekends only, never with a screen? Everything in this book applies to all of it. Same loop, same monster.
+
+So you're hooked. Is that bad news?
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 03-the-flesh.Rmd; the source notes for everything here are in that file. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). The Little Monster doesn't want or plot; he is quieted for a shorter time. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-25 CHAPTER 10 PASS (James: prepare the next chapters, 'be generous with the images'): Screwtape and Paul's letter named in place; three drawings (toes on the red line, the tug of war with you as the rope, no such medicine). -->
+
+<!-- 2026-11-25 reader panel: 'red line' glossed; the two pairs of opposites spelled out so the medicine question lands. -->
