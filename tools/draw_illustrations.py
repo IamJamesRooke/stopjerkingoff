@@ -3291,6 +3291,26 @@ def batch37(OUT):
     s+='<rect x="580" y="372" width="14" height="10" fill="#C0C6D0" stroke-width="2"/>'
     s+=TAIL; open(OUT+"body-quiet-phone.svg","w").write(s)
 
+def batch41(OUT):
+    W,H=680,440
+    # Same film, bigger screen: the film in your head and the film on the phone (The World's Lies)
+    s=head(W,H,"#FFF6E5")
+    s+=T(340,56,"SAME FILM.",30,"#141414")+T(340,92,"BIGGER SCREEN.",30,"#FF3B30")
+    # left: man with thought bubble holding a small screen
+    s+=man(150,300,"blank","#2F6BFF")
+    s+='<circle cx="196" cy="252" r="6" fill="#fff"/><circle cx="212" cy="228" r="9" fill="#fff"/>'
+    s+='<path d="M120,210 q-40,-10 -30,-50 q-10,-40 40,-44 q20,-30 70,-12 q50,-10 60,30 q30,20 0,56 q-10,26 -60,20 q-40,20 -80,0 Z" fill="#fff"/>'
+    s+='<rect x="120" y="140" width="110" height="64" rx="6" fill="#3E4256"/>'+T(175,170,"&#9733; NOW SHOWING",11,"#FFD23F")+T(175,190,"not your wife",12,"#fff")
+    s+=T(62,330,"in your",16,"#141414")+T(62,350,"head",16,"#141414")
+    # equals
+    s+=T(340,250,"=",70,"#141414")
+    # right: big phone with same screen
+    s+='<rect x="440" y="130" width="170" height="290" rx="22" fill="#141414"/><rect x="452" y="150" width="146" height="250" rx="8" fill="#3E4256"/>'
+    s+=T(525,250,"&#9733; NOW SHOWING",16,"#FFD23F")+T(525,282,"not your wife",18,"#fff")
+    s+='<circle cx="525" cy="410" r="5" fill="#555"/>'
+    s+=T(525,122,"on the screen",16,"#141414")
+    s+=TAIL; open(OUT+"worlds-lies-same-film.svg","w").write(s)
+
 if __name__=="__main__":
-    which=sys.argv[2:] or ["5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40"]
+    which=sys.argv[2:] or ["5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41"]
     for b in which: globals()["batch"+b](OUT)

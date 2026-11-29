@@ -1,4 +1,4 @@
-# Draws four drawings for The World's Lies (the film, the best-friend test, simping alone) and
+# Draws three drawings for The World's Lies (the best-friend test, simping alone) and
 # My Doctor Says It's Okay (experts have monsters too), in the style of tools/draw_illustrations.py.
 # Kept in its own file so it doesn't collide with the batches there.
 # Usage: python3 tools/draw_film_and_doctor.py images/illustrations/
@@ -86,22 +86,6 @@ def sweat(x,y): return f'<path d="M{x},{y} q-8,12 0,16 q8,-4 0,-16 Z" fill="#4FB
 
 def draw(OUT):
     W,H=680,440
-    # 1. The World's Lies: one film behind his eyes, the same film on a screen, brighter
-    s=head(W,H,"#2B3A8F")
-    s+='<line x1="30" y1="410" x2="650" y2="410" stroke="#fff"/>'
-    s+='<path d="M160,182 L232,64 L232,176 Z" fill="#FFF3B0" fill-opacity="0.6" stroke="none"/>'
-    s+='<rect x="230" y="50" width="180" height="128" rx="10" fill="#FFF6E5" fill-opacity="0.55"/>'
-    s+=scaled(woman(0,0,"#FF5FA2"),320,96,0.42,0.45)
-    s+='<rect x="70" y="300" width="110" height="20" rx="6" fill="#9C6B3C"/><line x1="80" y1="320" x2="80" y2="408" stroke="#fff"/><line x1="170" y1="320" x2="170" y2="408" stroke="#fff"/>'
-    s+=man(130,190,"blank")+'<path d="M126,342 L170,346 L176,408"/><path d="M144,342 L184,336 L196,404"/>'
-    s+='<path d="M116,236 L104,290 L124,312"/><path d="M144,236 L160,290 L140,312"/>'
-    s+='<rect x="450" y="200" width="190" height="140" rx="12" fill="#141414"/><rect x="464" y="214" width="162" height="112" rx="4" fill="#BFE3FF"/>'
-    s+=scaled(woman(0,0,"#FF5FA2"),545,256,0.4)
-    s+='<path d="M545,340 L545,370 M500,370 L590,370" stroke="#fff" stroke-width="6"/>'
-    for (x1,y1,x2,y2) in [(440,196,420,180),(650,196,664,180),(436,270,414,270),(654,270,668,270),(545,186,545,164)]:
-        s+=f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{YEL}" stroke-width="6"/>'
-    s+=TAIL; open(OUT+"worlds-lies-one-film-two-screens.svg","w").write(s)
-
     # 2. The World's Lies: tonight it starred her best friend
     s=head(W,H,"#FF8FB1")
     s+='<line x1="30" y1="410" x2="650" y2="410"/>'
