@@ -84,25 +84,7 @@ Lewis warned where it ends: "The danger is that of coming to love the prison."
 
 That's the thought life. Each visit, the cell gets a little more comfortable.
 
-## Taking thoughts captive {-}
-
-So what does a man do with a head like that? Paul, writing to the church at Corinth, gives one line: "bringing every thought into captivity to the obedience of Christ". The picture is a soldier's. A thought turns up at the gate. It doesn't wander where it likes. It's seen for what it is, and it goes no further.
-
-That doesn't mean "try not to think about it". You've tried that. It turns the thought into the biggest thing in the room. An old saying does better. You can't stop a bird flying over your head, but you can stop it building a nest in your hair.
-
-![](images/illustrations/would-bird-not-nest.png){.illustration width=80%}
-
-The bird is the first thought. It comes by itself, and it's no sin and no failure. The nest is what a man builds out of it afterward.
-
-Watch a nest go up. A man's stopped at a red light, and a woman crosses in front of his car. He thinks, "She's attractive." That's the bird, and so far nothing has happened. Then he plays it forward in his head. Then he tells himself, "Nobody's hurt. It's only a thought." And tonight, alone, the choice feels sudden. It isn't. He made most of it at the red light, when he let the bird stay.
-
-So act at the start, where it costs almost nothing. One man who had broken the habit wrote, "The easiest thought for me to say, 'No' to, is the first one. And if I don't entertain the thought, I'm not going to do it." He isn't fighting the thought. He just doesn't invite it in.
-
-That's the whole instruction. Let the bird fly over. Don't build it a nest.
-
-It's easier than you fear. A man builds the nest because he believes there's something in it for him. Once he sees there isn't, the bird finds nowhere to land and flies on.
-
-That's the women who aren't there. The next excuse is about the ones who are. "Fine. But I can't walk around with my eyes shut."
+So what does a man do with a head like that?
 
 <!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 15-fantasy-and-the-thought-life.Rmd; the source notes for everything here are in that file. -->
 

@@ -1,4 +1,30 @@
-# Whose Voice Is That? {#whose-voice-is-that}
+# Isn't It Marvelous? {#isnt-it-marvelous}
+
+One bell is louder than all the others, and it may ring years from now. Picture a man who's been free for years. His father dies. Some fool tells him, "Go on, just tonight, it'll help you through." Suppose he does. The habit can't calm him, because he has no itch for it to relieve. At best he gets a few seconds that feel good and five minutes of distraction. A walk or a bad movie would've done as well. Then the grief is still there, plus shame, and the Little Monster is back in the house. Tomorrow night he has a choice he didn't have before: put up with the itch or feed it. Many a free man has gone back in through that door.
+
+So settle it now. You don't need the habit on the good nights or on the worst night of your life. It was never a crutch.
+
+## Name it {-}
+
+Whichever kind of urge turns up, accept it. The feeling isn't bad. What hurts is *wanting something and believing you're denied it*. So don't mope. Name it:
+
+"I know what this is. It's the Little Monster starving. Men in the trap live with this every day of their lives. Free men don't have it. ISN'T IT MARVELOUS that I'm nearly rid of it?"
+
+For a few weeks there'll be a small rumble in you, and all through those weeks something wonderful is happening. You're starving the Little Monster, and the old lies will try every trick to get him fed. One will catch you off guard, when something flashes up on your feed and for a second you forget you've stopped. Each trick you see through leaves them weaker.
+
+Paul says two things about these moments. "No temptation has taken you except what is common to man", so you're not a special case. And "God is faithful", he says, and will "make the way of escape". So there's always a way out. Usually it's simply to let the moment pass.
+
+If you're a Christian, take one more thing to heart. It's not a sin to be tempted. Look at Jesus. The letter to the Hebrews says he was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is weather. It says nothing about you.
+
+**Don't try not to think about it.** Willpower men spend their days trying to forget. That works about as well as trying to fall asleep by staring at the clock. You can't forget in the first few days anyway. The Little Monster will remind you, and so will every bus-stop ad. And you don't need to, because nothing bad is happening. If it crosses your mind a hundred times a day, enjoy it a hundred times: *I'm free.* You'll be surprised how soon you stop thinking of it at all.
+
+**Don't doubt your decision.** Doubt comes first, then moping, then the slide. If you catch yourself feeling low, remember that the habit caused most of the lowness you knew. If you're still low weeks from now, that's a different problem, and a doctor is the person to see. If a friend sends you something, be glad to say, "I don't bother with that anymore."
+
+You had strong reasons for stopping, and now's the time to take them down off the shelf. Remember the lost years, the lost hours, the hiding and the distance from God. A voice will tell you they weren't so bad.
+
+You know that voice very well. It sounds like your own.
+
+## Whose voice is that? {-}
 
 The voice that talks a man back into the habit sounds like his own. Here's a tool for telling them apart. It's for the man who has seen through every lie in this book and still gets tripped up. It's a technique from addiction recovery.
 
@@ -16,7 +42,7 @@ Here's a second test. Hold up your hand and wiggle your fingers. Now ask the urg
 
 Hearing the voice doesn't mean you believe the lies again. A man hears "I want it" in his own head and his stomach drops: "The book hasn't worked." Ask one question: *do I actually believe what that voice just said?* If the honest answer is no, your understanding is fine. You've only heard a recording. In Romans 7, Paul drew the same line: "So now it is no more I that do it, but sin which dwells in me." That doesn't make it someone else's fault. It means you don't have to obey it.
 
-## Lines for a hard moment {-}
+### Lines for a hard moment {-}
 
 These lines aren't spells, and they aren't answers to the voice. It gets none. Each one is a true sentence for you, a reminder of what you already know. Pick the two or three that fit, and keep those.
 
