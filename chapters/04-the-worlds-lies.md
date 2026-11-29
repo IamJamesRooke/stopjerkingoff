@@ -64,7 +64,17 @@ You'd expect the church to push back. Mostly it says nothing. A man can sit in a
 
 The habit's defenders have two fair points, and I'll grant both.
 
-First, the Bible never mentions masturbation by name. If you were hoping for a verse that says "you shall not", there isn't one, and this book won't pretend there is. But Jesus didn't need to name the act. He went behind it. In Matthew 5:28 he put the sin in the look and in the heart, and that's where masturbation lives. Ask yourself how often it's happened without lust, and you have your answer. The Catholic Church goes further. It teaches that the act is wrong in itself, because sex was made to join a husband and wife. Many Protestant pastors get to the same place through Jesus's words about the look.
+First, the Bible never mentions masturbation by name. If you were hoping for a verse that says "you shall not", there isn't one, and this book won't pretend there is. But Jesus didn't need to name the act. He went behind it. In Matthew 5:28 he put the sin in the look and in the heart, and that's where masturbation lives.
+
+Don't take that on faith. Check what's playing while you do it. Almost always, it's a woman. That's a film, and you're the one directing it. Porn is the same film, shot by somebody else and turned up brighter. One plays on a screen, the other plays behind your eyes. The hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself.
+
+Now ask who's in it. Not your wife, or she wouldn't need to be imagined. If you have a woman, somebody else is standing in her place. Tell her the truth one night: tonight it starred her best friend. She'd call that cheating, and you'd have nothing to say back.
+
+If you're single, it's still a grown man giving his heat and his evening to a woman who doesn't know his name and will never give a thing back. Men have a word for that. It's simping, done alone in the dark.
+
+So the chain runs straight. The hand needs the film. The film is porn. Porn is a woman who isn't yours. Ask yourself how often it's ever happened with no film at all, and you have your answer.
+
+The Catholic Church goes further. It teaches that the act is wrong in itself, because sex was made to join a husband and wife. Many Protestant pastors get to the same place through Jesus's words about the look.
 
 Second, the numbers. I have to borrow from porn here, because porn is what gets studied. In one 2017 study of adults who watch porn, nearly nine in ten weren't compulsive in the sense a clinic uses. About one in eight used porn little and still felt great distress over it. If that's you, the war has hurt you as much as the habit. This book means to end both. It doesn't call every man with the habit a clinical addict. Its judgment is moral, not medical. And you didn't pick up a book with this title because you were fine.
 
@@ -153,3 +163,5 @@ One of those lies wears a white coat, and it gets quoted more than the rest. It'
 <!-- 2026-11-28 (James: experts have monsters too; Christianity isn't 'holier than thou' like Globo Gym in Dodgeball (2004); all are sinners and need forgiveness, which starts with admitting it; doctors too). Three short paragraphs after the counselor section. WEB: Romans 3:23 'all have sinned', Romans 6:23 'the wages of sin is death', 1 John 1:8 'If we say that we have no sin, we deceive ourselves'. Narrator says what Christianity teaches, never claims to be Christian; plain recovery reason for non-believers. -->
 
 <!-- 2026-11-28: the expert material (DSM/ICD, the counselor, white coat, not holier than thou, forgiveness) moved to the new chapter My Doctor Says It's Okay (04a-my-doctor-says-its-okay.md), James's title, to keep this chapter under 1,500 words and keep the six lies flowing. -->
+
+<!-- 2026-11-29 PROOF LOOP (g) (James, reading this section: 'still not convinced that masturbation is bad'; make it MORE clear that masturbation is porn, a film in your mind; porn is the same but more vivid; porn is cheating and simping). First fair point now carries the chain with plain reasons beside the verse: the hand needs the film; the film is porn you direct; the woman isn't yours (best-friend test); single men: simping alone. Not quoted back to James. -->
