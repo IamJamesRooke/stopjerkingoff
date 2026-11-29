@@ -6,7 +6,25 @@
 
 The flesh supplies the itch. The world supplies the reasons to scratch it.
 
-Two things keep a man in this trap. One is the flesh, with its small, restless itch: the Little Monster. The other is the lies, and they're far bigger, so they get a name too: the Big Monster. It's every lie you were told about the habit, and every lie you told yourself. It's no creature. It lives in your head, and it does all the talking.
+Picture a man with a rash. He goes to the doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!" You'd walk out and find another doctor. That's the world's whole medical advice for this itch, and you've been taking it for years.
+
+![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
+
+The itch is small. The lies are far bigger, and once you believe them they move into your head and do all the talking. That's the Big Monster: every lie you were told about the habit, and every lie you told yourself.
+
+## Who's behind it {-}
+
+The Bible says plainly who runs the world's sales pitch. John, one of Jesus's closest friends, wrote that "the whole world lies in the power of the evil one." Jesus called Satan "the prince of this world." Paul called him "the god of this world," who "has blinded the minds of the unbelieving."
+
+Blinded is the word. He doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying up there.
+
+If you don't believe in a devil, look at who profits. Every site, app and ad that keeps you scratching gets paid when you do. You don't need horns to explain that.
+
+If you lived alone on an island with the Little Monster, starving him would be simple. You don't. You live in the devil's world, and he wants you sedated, weak and small. A man like that is no trouble to anybody.
+
+And the world doesn't work alone. It sells the lies. Your own mind repeats them, in your voice, at the worst moment. Your fear finishes the job: fear of a long evening with nothing to do, fear of a bad day without him, fear that you'll try and fail again. The world, your mind and your fear all push the same way. Up the stairs, with his plate.
+
+## The lies about the hand {-}
 
 Start with the loudest lies, the ones about masturbation. Your grandfather was told it would make him go blind, grow hair on his palms and land him in an asylum. Nonsense, and it got laughed out of the room. But when the scare stories went in the trash, the truth went with them. Now a boy hears the opposite sermon, just as confident. It has six points.
 
@@ -22,7 +40,7 @@ Start with the loudest lies, the ones about masturbation. Your grandfather was t
 
 ![](images/illustrations/worlds-lies-pigs-eat-trash.png){.illustration width=80%}
 
-**"A man needs the release."** You need air, water and food. Skip those and you die. No man has ever died from going a week without it, on a camping trip or anywhere else.
+**"A man needs the release."** You need air, water and food. Skip those and you die. No man has ever died from going a week without it.
 
 **"It keeps you out of worse trouble."** It doesn't even work. Ask the men who quit porn but kept masturbating. The hand let the porn back in. And nowhere does the Bible tell a man to commit one sin to avoid another.
 
@@ -32,7 +50,9 @@ The hype runs the other way too. Stop, whole corners of the internet promise, an
 
 All that hype ought to get men out. Instead it keeps them in, because it turns stopping into a feat. You count days, take vows, call yourself a warrior. That's a lot of armor for evicting a pipsqueak.
 
-![](images/illustrations/worlds-lies-armor-for-a-pipsqueak.png){.illustration width=80%} Then day thirty comes, the prize hasn't shown up, and back you go.
+![](images/illustrations/worlds-lies-armor-for-a-pipsqueak.png){.illustration width=80%}
+
+Then day thirty comes, the prize hasn't shown up, and back you go.
 
 Both sermons, "it's good for you" and "quitting gives you powers", agree on one thing: stopping is a big deal. It isn't.
 
@@ -42,15 +62,25 @@ You'd expect the church to push back. Mostly it says nothing. A man can sit in a
 
 ## Two things to be fair about {-}
 
-Its defenders have two fair points, and I'll grant both.
+The habit's defenders have two fair points, and I'll grant both.
 
-First, the Bible never mentions masturbation by name. If you were hoping for a verse that says "you shall not", there isn't one, and this book won't pretend there is. But Jesus didn't need to name the act. He went behind it. In Matthew 5:28 he put the sin in the look and in the heart, and that's where masturbation lives. Ask yourself how often it's happened without lust, and you have your answer. The Catholic Church goes further. It teaches that the act is wrong in itself, because sex was made to join a husband and wife. Many Protestant pastors get to the same place through Jesus's words about the look.
+First, the Bible never mentions masturbation by name. If you were hoping for a verse that says "you shall not", there isn't one, and this book won't pretend there is. But Jesus didn't need to name the act. He went behind it. In Matthew 5:28 he put the sin in the look and in the heart, and that's where masturbation lives.
 
-Second, the numbers. I have to borrow from porn here, because porn is what gets studied. In one 2017 study of adults who watch porn, nearly nine in ten weren't compulsive in the sense a clinic uses. About one in eight used porn little and still felt great distress over it. If that's you, the war has hurt you as much as the habit. This book means to end both. It doesn't call every man with the habit a clinical addict. Its judgment is moral and spiritual, not medical, and most doctors wouldn't make it. It rests on what Jesus said about lust, and on what men say the habit has cost them. Besides, you didn't pick up a book with this title because you were fine.
+Don't take that on faith. Check what's playing while you do it. Almost always, it's a woman. That's a film, and you're the one directing it. Porn is the same film, shot by somebody else and turned up brighter. One plays on a screen, the other plays behind your eyes. The hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself.
+
+Now ask who's in it. Not your wife, or she wouldn't need to be imagined. If you have a woman, somebody else is standing in her place. Tell her the truth one night: tonight it starred her best friend. She'd call that cheating, and you'd have nothing to say back.
+
+If you're single, it's still a grown man giving his heat and his evening to a woman who doesn't know his name and will never give a thing back. Men have a word for that. It's simping, done alone in the dark.
+
+So the chain runs straight. The hand needs the film. The film is porn. Porn is a woman who isn't yours. Ask yourself how often it's ever happened with no film at all, and you have your answer.
+
+The Catholic Church goes further. It teaches that the act is wrong in itself, because sex was made to join a husband and wife. Many Protestant pastors get to the same place through Jesus's words about the look.
+
+Second, the numbers. I have to borrow from porn here, because porn is what gets studied. In one 2017 study of adults who watch porn, nearly nine in ten weren't compulsive in the sense a clinic uses. About one in eight used porn little and still felt great distress over it. If that's you, the war has hurt you as much as the habit. This book means to end both. It doesn't call every man with the habit a clinical addict. Its judgment is moral, not medical. And you didn't pick up a book with this title because you were fine.
 
 None of this is a ban. You can still do it tonight, and nobody's stopping you. Just know who's asking. It's the pipsqueak upstairs, and he's hungry.
 
-Those are the lies about the hand. Porn has its own set, and somebody else pays for those too.
+One of those lies wears a white coat, and it gets quoted more than the rest. It's worth a closer look.
 
 <!-- SOURCES (Chapter 4): every quote below is from the research files; check each against its page before publishing.
 - NO LONGER QUOTED in the body (cut 2026-11-18): "Virtually every man and almost as many women have tried it." — John Piper, "Missions and Masturbation", https://www.desiringgod.org/articles/missions-and-masturbation. Confirmed word for word on desiringgod.org, 2026-11-14 (research/quote-verification.md), and restored as a quote.
@@ -117,3 +147,21 @@ Those are the lies about the hand. Porn has its own set, and somebody else pays 
 <!-- 2026-11-27 CHAPTER 13 PASS (James: prepare ahead, generous with drawings): the sermon has six points, not five; epigraph credited to Paul; three drawings (the crowded trap, pigs eat trash, armor for a pipsqueak). -->
 
 <!-- 2026-11-27 reader panel: the tent line and 'kept the hand' made plain. The 2017 figures checked against the source note (Vaillancourt-Morel et al.; the distressed group used little). -->
+
+<!-- 2026-11-28 (James: the world belongs to the devil in Christian belief; the world tells you to keep feeding the monster; 'the world, your own mind, your fear, will conspire against you'). Opening reworded now that chapter 6 introduces the Big Monster; new section 'Who's behind it' with WEB 1 John 5:19, John 12:31, 2 Corinthians 4:4 (verified verbatim), a plain profit reason for non-believers, and the world/mind/fear paragraph. New heading 'The lies about the hand' before the six lies. -->
+
+<!-- 2026-11-28 (James: make it a common theme: alone with the monster would be one thing, but you live in the devil's world, he wants you sedated, weak and pathetic, distracted not destroyed; the world, the devil and your own mind keep telling you to feed him). Light callback added here; others in The World's Lies, The World It Made, The Best Liar of All, Whose Voice Is That?, If You Slip (Fit for Service and The Devil's Data Scientists already carry it). -->
+
+<!-- 2026-11-28 (James: 'Could you imagine having a rash and the doctor says keep scratching!!!!! More. MORE!'). Added after the opening line, with drawing worlds-lies-keep-scratching (batch39). Not a repeat of the cream-and-rash picture in What Am I Giving Up?, which is about the cure, not the advice. -->
+
+<!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
+
+<!-- 2026-11-28 (James: the quack doctor image sticks; name him and give light reminders; DSM-5 vs ICD-11; a counselor who said it wasn't that bad and cheered a threesome idea, told as an anonymous archetype). Dr. Scratchmore named in The World's Lies and called back here. ICD-11 6C72 Compulsive sexual behaviour disorder (WHO, adopted 2019); DSM-5 (2013) has no porn or sex addiction diagnosis. -->
+
+<!-- 2026-11-28 (James: doctors, nurses and psychologists have notorious cheating rates? 'My doctor says it's okay' as a chapter?). Research: the 'doctors and nurses cheat most' lists come from Ashley Madison marketing surveys (no method, not peer-reviewed); the one peer-reviewed study found (Guerrero et al. 2021, IJERPH 18:5575, mostly Dominican volunteers, non-random) makes no comparison with the general population. So no claim about doctors' cheating rates is made. Used instead: Pope, Levenson and Schover 1979, American Psychologist 34(8):682-689, 12% of male and 3% of female psychotherapists reported sexual contact with clients. Kept as part of the counselor section rather than a new chapter, which would have been thin. -->
+
+<!-- 2026-11-28 (James: experts have monsters too; Christianity isn't 'holier than thou' like Globo Gym in Dodgeball (2004); all are sinners and need forgiveness, which starts with admitting it; doctors too). Three short paragraphs after the counselor section. WEB: Romans 3:23 'all have sinned', Romans 6:23 'the wages of sin is death', 1 John 1:8 'If we say that we have no sin, we deceive ourselves'. Narrator says what Christianity teaches, never claims to be Christian; plain recovery reason for non-believers. -->
+
+<!-- 2026-11-28: the expert material (DSM/ICD, the counselor, white coat, not holier than thou, forgiveness) moved to the new chapter My Doctor Says It's Okay (04a-my-doctor-says-its-okay.md), James's title, to keep this chapter under 1,500 words and keep the six lies flowing. -->
+
+<!-- 2026-11-29 PROOF LOOP (g) (James, reading this section: 'still not convinced that masturbation is bad'; make it MORE clear that masturbation is porn, a film in your mind; porn is the same but more vivid; porn is cheating and simping). First fair point now carries the chain with plain reasons beside the verse: the hand needs the film; the film is porn you direct; the woman isn't yours (best-friend test); single men: simping alone. Not quoted back to James. -->

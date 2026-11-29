@@ -6,7 +6,7 @@
 
 I hope you never need this chapter. It gives no permission. The rule stands: not once, for any reason.
 
-The rule is strict, and the grace is real. A soldier who trips on the march doesn't desert. He gets up and gets back in line. Here's how.
+The grace is real. A soldier who trips on the march doesn't desert. He gets up and gets back in line. Here's how.
 
 ## Am I back to zero? {-}
 
@@ -16,13 +16,13 @@ No. There's no counter in this book, so there's no zero to go back to. Your free
 
 Don't shrug it off, though. You fed the Little Monster and your conscience knows it. Porn, the hand, a message to a woman you'd sworn off, a bed: same thing. Do three things, in this order.
 
-*Confess it today.* Don't wait until you've punished yourself for a week. If you're Catholic, that means Confession, and don't put it off. "If we confess our sins, he is faithful". That promise wasn't only for the first time. The proverb says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you're married, don't start a new secret. Agree with your wife what she wants to be told, and tell the man you told. And remember the father in Jesus's story of the runaway son. He saw the boy coming while he was still far off, and he ran to meet him.
+*Confess it today.* Don't wait until you've punished yourself for a week. If you're Catholic, that means Confession, and don't put it off. "If we confess our sins, he is faithful". That promise wasn't only for the first time. The proverb says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you're married, don't start a new secret. Agree with your wife what she wants to be told, and tell the man you told. And remember the prodigal son's father. He saw the boy coming while he was still far off, and he ran to meet him.
 
 *Refuse the second one.* The real danger was never the fall. It's the thought that shows up an hour later: "Well, I've ruined it now, so I may as well." That's the streak counter talking. One fall is a fall. A week of "may as well" is the trap. After a fall, what you mostly feel is fear, and a man who decides he's "hooked for life" after one slip has scared himself right back inside.
 
 ![](images/illustrations/may-as-well.png){.illustration width=80%}
 
-*Find the lie that crept back.* A fall usually means an old lie got back in. You doubted, or you waited, or you kept a substitute, or you "tested" yourself, or you kept a way back. Nothing you learned in this book has been unlearned. Find the gap, read that part again if it helps, take the final step again and be glad again.
+*Find the lie that crept back.* A fall usually means an old lie got back in. You doubted, or you waited, or you kept a substitute, or you "tested" yourself, or you kept a way back. Nothing you learned in this book has been unlearned. Find the gap, close it, take the final step again and be glad again.
 
 ## The lies that follow a slip {-}
 
@@ -47,7 +47,7 @@ See that for what it is: the old lie in a holy costume. Brooding and self-punish
 
 If a slip has you shuffling around like a mourner at a funeral, remember the men on the forum who were trying not to drink bleach.
 
-If you slipped, the lesson is not "try harder". Somewhere you started believing again that the glass had something to offer. The world repeats its lies daily, so hearing the truth twice does no harm.
+If you slipped, the lesson is not "try harder". Somewhere you started believing again that the glass had something to offer. The world repeats its lies daily, and your enemy would like nothing better than to see you stay down. Hearing the truth twice does no harm.
 
 That is everything you need for yourself. The last job is for somebody else.
 
@@ -82,3 +82,5 @@ That is everything you need for yourself. The last job is for somebody else.
 <!-- 2026-11-23 FLOW PASS (book-wide): empty 'But' dropped from 'But the rule is strict, and the grace is real' (it claimed a contrast with 'The rule stands'). Nothing moved or cut. -->
 
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-28 (James: make it a common theme: alone with the monster would be one thing, but you live in the devil's world, he wants you sedated, weak and pathetic, distracted not destroyed; the world, the devil and your own mind keep telling you to feed him). Light callback added here; others in The World's Lies, The World It Made, The Best Liar of All, Whose Voice Is That?, If You Slip (Fit for Service and The Devil's Data Scientists already carry it). -->

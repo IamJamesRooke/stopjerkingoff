@@ -27,7 +27,7 @@ There is no dragon.
 
 That overwhelming urge when temptation hits? That faint, fidgety itch, that craving? It's no dragon. It's a little monster. He isn't real. He's a picture of that craving, and this book calls him the Little Monster.
 
-Think of your life as a house. Up in the back room lurks the Little Monster. A scrawny pipsqueak, the size of a house cat, who reeks like cheese left to rot in a car in midsummer. This pest has never paid a dime of rent. He doesn't even buy his own food, because you're the one who feeds him.
+Think of your head as a house. Up in the back room lurks the Little Monster. A scrawny pipsqueak, the size of a house cat, who reeks like cheese left to rot in a car in midsummer. This pest has never paid a dime of rent. He doesn't even buy his own food, because you're the one who feeds him.
 
 ![](images/illustrations/intro-back-room.png){.illustration width=80%}
 
@@ -71,7 +71,7 @@ He hasn't. It isn't.
 
 That lie didn't come alone. It brought the whole family.
 
-The world sold you some.
+The world sold you some, and it never stops selling.
 
 - "A man needs it."
 - "It's healthy."
@@ -211,3 +211,5 @@ SOURCES (Introduction): every quote below is from the research files; check each
 <!-- 2026-11-23: every section rewritten harder with concrete pictures (car alarm, slashed tires, sword in the doorway, dog food, waiter, bricks). James's lines, the monster passage and the menu untouched. -->
 
 <!-- 2026-11-23: three readers all said too many images stacked: cut tire-slasher, nails, waiter (kept car alarm, dog food, bricks). 'But not tonight' confused all three; reworded. 'Up in the back room lurks' restored. -->
+
+<!-- 2026-11-28 small flow change (James allowed small changes in locked chapters): 'The world sold you some, and it never stops selling.' seeds the world's role that chapter 6 maps. -->
