@@ -47,6 +47,10 @@ Tormented. Day after day. He hated what he saw.
 
 He stayed anyway.
 
+Look at what the years there did to him. One night a mob surrounded his house, demanding the two visitors staying under his roof. They were angels, though the mob didn't know it. Lot went out to stop them. And to calm the crowd down, he offered them his own two daughters instead.
+
+A father said that. That's how far the city had bent a man who hated it.
+
 Then the morning came when the city was going to burn. Two angels told him to grab his family and run. Here's what Genesis says Lot did next:
 
 > "But he lingered."
@@ -106,3 +110,5 @@ SOURCES:
 <!-- 2026-11-27 reader panel: Febreze described as built to destroy smells (the maker's claim); 'You know him by now' cut so the line doesn't lean back. -->
 
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
+
+<!-- 2026-11-30 (James, reading 'The man who lingered': 'how Lot tried giving up his own daughters to the crowd'). Genesis 19:4-8 told briefly in place, non-graphic, as proof of how far Sodom bent even the man who lingered there. -->
