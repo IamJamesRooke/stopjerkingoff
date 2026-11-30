@@ -24,6 +24,10 @@ In 2025 a reporter interviewed a woman who sells pictures of herself online. She
 
 He wasn't buying sex. He was paying a stranger to ask how his day went. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid instead.
 
+He may not even have been saying it to her. In 2024 a news agency found that many of the top women on sites like hers don't write their own messages. Agencies hire "chatters" to type as the woman, many of them in low-wage countries. In 2026 the BBC spoke to one, a woman paid under two dollars an hour to pretend to be a model. "Technically, I'm scamming them," she said.
+
+So picture it. He records his heart into a voice note at midnight. On the other side of the world, somebody earning two dollars an hour listens to it between sales.
+
 That's the second payment. The screen doesn't just take your evenings. It takes the closeness that was meant for your wife, or for the woman who will be. You may never pay anyone a dime. But ask what you're really reaching for at midnight. Often it isn't a body. It's someone who seems glad to see you.
 
 ## Then it takes your heart {-}
@@ -36,7 +40,7 @@ A forty-seven-year-old man in Denver said this.
 
 Another man said, "The person I knew is gone."
 
-Nobody had died. A company had changed a setting. Still, the grief was real. These men had given their hearts to something a stranger could change with a few keystrokes. That's the third payment: a man alone in a room, grieving a setting.
+Nobody had died. A company had changed a setting. Still, the grief was real. There never was a her, not even a hired typist. There was a program, made by a company that earns its money when men keep coming back. These men had given their hearts to something a stranger could change with a few keystrokes. That's the third payment: a man alone in a room, grieving a setting.
 
 ![](images/illustrations/believed-switched-off.png){.illustration width=80%}
 
@@ -95,3 +99,5 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- 2026-11-30 REBUILT after a four-reader panel (James: 'the weakest I've looked at so far. I don't immediately get it'). Panel found: no thesis up front, the lie named only at the end, an opt-out opening ('Maybe none of these men is you'), the embezzlers overclaimed, the strongest testimony buried, idioms ('switched off', 'a step further', 'helpline'). Now: the sentence 'It costs me nothing' stated first; cases ordered closest-to-reader first (quiet bill, married spender, AI companion, embezzlers); a 'you' line after cases; embezzler claim honest ('the courts didn't say porn made these two do it'); close names the cost and hands off to The World It Made. No facts changed. -->
 
 <!-- 2026-11-30 SECOND REBUILD (James: 'still doesn't feel like a good chapter with a central point and so many people are named I don't know who is who or why it matters'). One point: 'It costs me nothing' is false; the bill is paid in things a man wouldn't sell, and it grows. Built as a price list in four rising payments (the fun, your wife's place, your heart, your freedom), one case each. No one is named in the text; each is identified in place in plain words (sources unchanged above). Cut to editorial/PARKING.md: Terry Crews, Martin Vidal, the Pennsylvania accountant, the second AI-app user's name. -->
+
+<!-- 2026-11-30 (James: remind him he isn't even talking to her). In 'your wife's place': hired chatters, no nationality as the punchline. Sources: Reuters (Andrew R.C. Marshall, Jason Szep, Linda So), 'OnlyFans porn juggernaut fueled by a deception', July 2024, read as republished at https://interaksyon.philstar.com/trends-spotlights/2024/07/31/280757/onlyfans-porn-juggernaut-fueled-by-a-deception/ (chatters often hired by agencies managing top creators; many in the Philippines, low-wage countries in Europe and parts of the US). BBC (Chris Vallance), "'Icky and heartbreaking': The $2 per hour worker behind the OnlyFans boom", 11 March 2026, read as republished at https://www.aol.com/articles/icky-heartbreaking-2-per-hour-000445310.html ('earning under $2 per hour'; 'Technically, I'm scamming them, because I'll be sending all those photos and videos to them, and I'm just after the sale', quoted in part). The text does not claim this particular woman used chatters ('may not'). In 'your heart': the app has no person behind it, only a program from a company that earns when men return. -->
