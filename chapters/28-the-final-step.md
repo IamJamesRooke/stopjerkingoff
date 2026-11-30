@@ -16,6 +16,8 @@ One thing doesn't count against you. The orgasm feels good for a few seconds, an
 
 You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
 
+![](images/illustrations/final-step-same-step.png){.illustration width=80%}
+
 Nobody *decides* to fall into this trap. You wandered in as a boy. But the trap is built to hold you for life, and few men wander out of it by accident. Getting out takes one clear, positive decision, and you're about to make it.
 
 ## "But I've promised this before" {-}
@@ -25,6 +27,8 @@ Of course you have, and you broke it every time. Maybe you're afraid of breaking
 What were you promising then? You promised to go without something you still wanted. That was a vow against yourself, and half of you never signed it. This time is different. There's nothing left you want from lust. You're only putting into words what's already happened in your head.
 
 So don't think about failing. You're not climbing by willpower this time. You're walking out through an open door, and you can enjoy the walk. If you're a Christian, you also have something stronger than your own word to stand on. A Christian counselor wrote it about pornography, and it holds for every form lust takes: "Jesus' grace to change you is stronger than pornography's power to destroy you."
+
+![](images/illustrations/final-step-the-open-door.png){.illustration width=80%}
 
 Maybe you feel you've failed too often to come back again. Hear a man who felt exactly that. He pictures the prodigal son, the runaway in Jesus's story, halfway home. In his picture the son protests, "But God, I still smell like yesterday." And the Father answers with two words: "Just come." He adds, for every man reading: "You're not too dirty. You're not too far."
 

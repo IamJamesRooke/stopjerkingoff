@@ -18,11 +18,15 @@ He's sure it must be harder for him. Thirty years in the rut can't be the same a
 
 It's the same. The Little Monster is no bigger at fifty than he was at fifteen, and the lies are the same lies. One man told his story online, and another man in the comments did the math on his own life: from thirteen to forty-four, more than thirty years of it. A longer sentence doesn't change how the door opens. All it changes is the size of the relief.
 
+![](images/illustrations/harder-no-bigger.png){.illustration width=80%}
+
 ## The man who thinks he's built this way {-}
 
 Plenty of men believe they're a special case. "I've got an unusually high drive." "I've got an addictive personality." Christians have their own version: "This is my besetting sin, my thorn. I'll carry it to the grave." That man is borrowing from Paul, who wrote of a "thorn in the flesh". But Paul's thorn was a suffering God allowed. It was never a sin he was told to keep. Usually a man picks up the belief from too many failed streaks and too many alarming videos.
 
 Nobody's born needing to do this to get to sleep. You weren't lying in your crib plotting it. The trap catches a man. His character has far less to do with it than he thinks, and the trap is clever enough to make him blame it. Drop that belief. A man who thinks he's in for life will behave like it long after the Little Monster has starved quiet.
+
+![](images/illustrations/harder-the-crib.png){.illustration width=80%}
 
 ## The student and the single man {-}
 

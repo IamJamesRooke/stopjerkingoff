@@ -10,6 +10,8 @@ Whichever kind of urge turns up, accept it. The feeling isn't bad. What hurts is
 
 "I know what this is. It's the Little Monster starving. Men in the trap live with this every day of their lives. Free men don't have it. ISN'T IT MARVELOUS that I'm nearly rid of it?"
 
+![](images/illustrations/marvelous-nearly-rid-of-him.png){.illustration width=80%}
+
 For a few weeks there'll be a small rumble in you, and all through those weeks something wonderful is happening. You're starving the Little Monster, and the old lies will try every trick to get him fed. One will catch you off guard, when something flashes up on your feed and for a second you forget you've stopped. Each trick you see through leaves them weaker.
 
 Paul says two things about these moments. "No temptation has taken you except what is common to man", so you're not a special case. And "God is faithful", he says, and will "make the way of escape". So there's always a way out. Usually it's simply to let the moment pass.
@@ -17,6 +19,8 @@ Paul says two things about these moments. "No temptation has taken you except wh
 If you're a Christian, take one more thing to heart. It's not a sin to be tempted. Look at Jesus. The letter to the Hebrews says he was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is weather. It says nothing about you.
 
 **Don't try not to think about it.** Willpower men spend their days trying to forget. That works about as well as trying to fall asleep by staring at the clock. You can't forget in the first few days anyway. The Little Monster will remind you, and so will every bus-stop ad. And you don't need to, because nothing bad is happening. If it crosses your mind a hundred times a day, enjoy it a hundred times: *I'm free.* You'll be surprised how soon you stop thinking of it at all.
+
+![](images/illustrations/marvelous-staring-at-the-clock.png){.illustration width=80%}
 
 **Don't doubt your decision.** Doubt comes first, then moping, then the slide. If you catch yourself feeling low, remember that the habit caused most of the lowness you knew. If you're still low weeks from now, that's a different problem, and a doctor is the person to see. If a friend sends you something, be glad to say, "I don't bother with that anymore."
 

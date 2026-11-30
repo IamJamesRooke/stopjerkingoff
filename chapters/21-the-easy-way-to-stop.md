@@ -47,6 +47,8 @@ One man, who now teaches other men about this, spent years repenting and falling
 
 Let your sorrow look up, not in. Be sorry for what this has cost the people you love. Then get up.
 
+![](images/illustrations/easy-way-get-up.png){.illustration width=80%}
+
 Guilt loads the gun. The man who decides and then spends three weeks feeling filthy is moping in religious clothes, and he ends up in the same place. Grace is what makes instruction two possible. The believer rejoices because the past really is dealt with. A man of forty-three, who'd fasted and read his Bible over it for years, summed up his freedom in three words and capital letters: "JESUS DID IT!" That's what rejoicing sounds like, and you can start on day one.
 
 Dr. Kanojia, the psychiatrist, has noticed what frightens his patients about stopping: "if I stop, I have to face the guilt of having screwed up the last 10 years of my life." That fear has an answer. For the believer, the ten years are confessed and forgiven. You don't have to carry them, and you don't have to keep the habit going to avoid looking at them.
@@ -62,6 +64,8 @@ You probably thought self-control meant gripping the rail, a strong man holding 
 Real self-control is quieter. It belongs to a man whose mind is no longer divided. He isn't holding anything down, because nothing's pushing up. Thomas Chalmers, a Scottish preacher of two hundred years ago, explained how a desire leaves a heart: "the only way to dispossess it of an old affection is by the expulsive power of a new one." For Chalmers the new affection was love for God himself, and he held that nothing smaller is strong enough. If you're not a believer, take the half that holds for any man. A want is never pushed out by force. It goes when you see it never gave you anything.
 
 The payoff comes at once. The moment you decide and mean it, you've given your word and you're going to keep it. For the first time in years you can believe your own promises. Trust starts there, and your wife, your friends and your work will feel it in time.
+
+![](images/illustrations/easy-way-shake-on-it.png){.illustration width=80%}
 
 ## Two warnings {-}
 

@@ -40,6 +40,8 @@ Nobody can give you a date, and you don't need one. The leftover itch is so fain
 
 So don't wait for the urge to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone.
 
+![](images/illustrations/questions-is-it-gone-yet.png){.illustration width=80%}
+
 If a twinge comes and you're a praying man, pray. One man wrote that whenever he does, he feels completely normal again. If you don't pray, say "I'm free" and get on with your day.
 
 **"I still want it."**
@@ -55,6 +57,8 @@ Hear this too. Say you've followed all of it, read the book twice, and you're st
 ## And what about sex? {-}
 
 This book has nothing against sex. It's against the counterfeit.
+
+![](images/illustrations/questions-the-counterfeit.png){.illustration width=80%}
 
 You already know where the line is. Sex belongs inside marriage. The letter to the Hebrews, in the New Testament, says, "Let marriage be held in honor among all, and let the bed be undefiled". That isn't because sex is dirty. It's because sex is strong. It ties two people together, and lust wants the tie without the promise. Within marriage, sex is a gift both give freely, never one to demand. A married man who's stopped the habit brings his wife the whole of himself.
 
