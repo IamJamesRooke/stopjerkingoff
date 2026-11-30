@@ -16,7 +16,7 @@ Here's the thing. He's got it.
 
 The picture that stops your thumb on the feed isn't there by luck. Neither is the video that starts playing on its own at midnight, or the next face on the dating app. Putting it in front of you is a job. Somebody has that job, with a desk and a salary.
 
-The porn site, the dating app and the feed all earn the same way. Not by pleasing you. By keeping you there. Every extra minute is money, so every extra minute is somebody's target for the quarter.
+The porn site, the dating app and the feed all earn the same way. They get paid by the minute you stay. Every minute you scroll is another ad they can sell, or another day closer to the subscription you'll pay for. So every extra minute of yours is somebody's target for the quarter.
 
 In 2017 the head of Netflix told his investors who the real competition was. Sleep.
 
