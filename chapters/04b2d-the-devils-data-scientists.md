@@ -1,6 +1,6 @@
 # The Devil's Data Scientists {#the-devils-data-scientists}
 
-It isn't luck. It's a job. Somebody has that job, with a desk and a salary.
+The picture that stops your thumb on the feed isn't there by luck. Neither is the video that starts playing on its own at midnight, or the next face on the dating app. Putting it in front of you is a job. Somebody has that job, with a desk and a salary.
 
 ## The business {-}
 
@@ -59,3 +59,5 @@ No drawing yet. -->
 <!-- 2026-11-27 reader panel: 'some preachers'; the tempter 'had to study his man' instead of 'had to guess'; 'the pest' is 'the Little Monster' here so the name doesn't drift. -->
 
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
+
+<!-- 2026-11-30 (James: 'The intro doesn't make sense isolated'). Opening rewritten to stand alone and still answer the previous chapter's closing question. -->
