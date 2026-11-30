@@ -60,7 +60,7 @@ Second, their whole machine runs on one thing they can't make. They can cook the
 
 All that cleverness, and it only works on a man who believes the lie.
 
-So much for *I choose what I look at.* Mostly, you were served. But the one choice that matters was always yours, and it still is. Nobody can make you take the plate, and nobody's forcing you to put it down either.
+You thought you were choosing. Mostly, you were served. But the one choice that matters was always yours, and it still is. The plate's yours to take or leave.
 
 That's the last of the world's lies. One liar is left, and he isn't out in the world. He's the most persuasive of all, and he talks in your voice.
 
@@ -83,3 +83,5 @@ No drawing yet. -->
 <!-- 2026-11-30 (James: 'thin; doesn't start with the drama of the devil reading everybody's mind and giving them their own personal bait; then he doesn't have to because data analysts do that'). Rebuilt around that arc: the clerk with a file on every man; the turn; the business; the file and the recommendation engine; bait cut to fit. Sources added: Gomez-Uribe and Hunt, 'The Netflix Recommender System', ACM Transactions on Management Information Systems, 2015 (about 80% of hours streamed come from recommendations); Neal Mohan, YouTube chief product officer, CES January 2018, as reported by CNET (recommendations drive more than 70% of watch time). -->
 
 <!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie stated first: "I choose what I look at." New order: now hands off to The Best Liar of All. -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Varied the close. -->

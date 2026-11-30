@@ -12,7 +12,7 @@ Picture a man with a rash. He goes to the doctor. Call him Dr. Scratchmore. The 
 
 ![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
 
-Most men would swear nobody's selling them anything. *It's my own choice. I just like it.* That's the first lie, and it hides all the rest. Every reason you've ever had for scratching came from somewhere.
+Most men would swear nobody's selling them anything. *It's my own choice. I just like it.* That's the first lie, and it hides all the rest. Your choice, yes. But every reason you've ever had for making it came from somewhere: a song, a site, a joke in the locker room, a voice that said every man does it. You didn't invent one of them. They were handed to you.
 
 The itch is small. The lies are far bigger, and once you believe them they move into your head and do all the talking. That's the Big Monster: every lie you were told about the habit, and every lie you told yourself.
 
@@ -117,3 +117,5 @@ Here's the good news. A lie only works while you believe it. Once you see it, it
 <!-- 2026-11-29 SPLIT (James: 'chapter 15 is too long and needs to be split'). The World's Lies split into three bite-sized chapters at its seams: The World's Lies (opening, Who's behind it), The Lies About the Hand (six lies, the opposite lie, the quiet pulpit) and The Film in Your Head (the two fair points and the chain). Source notes for all three stay in 04-the-worlds-lies.md. -->
 
 <!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Part opener. Lie added: "It's my own choice. I just like it." Hope and no-pressure close. -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). The opening lie is now actually taken apart (readers: named but not answered). -->

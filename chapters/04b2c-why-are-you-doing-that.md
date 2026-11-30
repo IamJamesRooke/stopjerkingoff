@@ -63,7 +63,7 @@ Notice what just happened. A minute ago she was material. Now she's a person, an
 
 Once you've seen it, you can't unsee it. The pout looks silly. The caption looks like a cry for attention. The Little Monster stops getting his snack, and you didn't have to fight anybody.
 
-You just asked a question. So much for *looking is free.* Every look was a meal for him, and she was paying for it too. Nobody's stopping you from looking. You'll just see a girl in a bathroom now.
+You just asked a question. Looking was never free. Every look was a meal for him, and she was paying for it too. Look all you like. You'll just see a girl in a bathroom now.
 
 It works on the woman in the video too. Someone got paid to point a camera at her. Ask her the same question, and watch what it does to the Little Monster's dinner.
 
@@ -80,3 +80,5 @@ One question is left. Who keeps putting it in front of you?
 <!-- 2026-11-30 REORDER (James approved the Big Monster plan: 'Apply.'). Split back out into its own chapter. -->
 
 <!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie stated: "It's just a picture. Looking is free." Released at the close. -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Varied the close. -->

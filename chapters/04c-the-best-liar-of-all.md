@@ -4,7 +4,7 @@ The most persuasive voice in all this is your own, and its favorite line is shor
 
 *I like it. I could stop if I wanted to.*
 
-The world pitches the lies, and the one behind the world wants them believed. Neither one can close the sale. You do that. A lie you've bought moves in and starts talking in your voice, and that's the Big Monster at his most convincing.
+The world pitches the lies, but it can't close the sale. You do that. A lie you've bought moves in and starts talking in your voice, and that's the Big Monster at his most convincing.
 
 ## The dare {-}
 
@@ -26,13 +26,9 @@ He likes it so much that he won't risk finding out.
 
 Don't take that dare yourself. You know how a month by force goes. Just notice that the man who could stop any time never seems to pick a time.
 
-## Where the strength goes {-}
+## Who guards the plate {-}
 
-Men in the trap aren't weak-willed. It takes real stamina to keep a secret for twenty years. The trouble is where the strength goes. Some part of you knows the Little Monster expects feeding, and it guards his plate against any argument. That's fear: the fear of that empty, fidgety feeling. So we pour our strength into defending the habit, and when we try to quit and fail, we turn it on ourselves.
-
-Failing is one thing. Hating yourself for it is another, and that seeps into everything. You skip the gym. The diet lasts until Thursday. Your kids get the worst of your temper.
-
-Nobody argues with himself about whether to give up golf. About the habit we argue every night, and we think that's normal.
+Why defend a habit you'd love to be rid of? Fear. Some part of you knows the Little Monster expects feeding, and it dreads the empty, fidgety feeling when he isn't fed. So it guards his plate against every argument, and it uses your voice to do it. Men in the trap aren't weak-willed. They're pouring real strength into guarding the wrong thing.
 
 From now on, treat every word in favor of the habit like a salesman with his foot in your door, your own words included. Smile, nod, and don't sign.
 
@@ -40,7 +36,7 @@ From now on, treat every word in favor of the habit like a salesman with his foo
 
 That goes for "you need it" and "it's who you are". It goes for the safe version too. "Only in the shower", "only without a screen" and "only on weekends" are all the Big Monster, bargaining for the Little Monster's dinner. Keep asking yourself two questions. "Why am I doing this? Do I actually need to?"
 
-Of course you don't.
+Ask honestly, and you'll find you don't.
 
 ## "Giving up" {-}
 
@@ -54,7 +50,7 @@ The world says the man who stops is missing out. Wrong man. It's the man who car
 
 Say it once more. *I like it. I could stop if I wanted to.*
 
-You don't need to prove you could. You don't need a month of white knuckles to win an argument with yourself. When the time comes, you'll just stop, because there's nothing on the other side worth keeping. Until then, nobody's forcing you. Like it all you want. You'll just hear who's talking.
+You don't need to prove you could. You don't need a month of white knuckles to win an argument with yourself. When the time comes, you'll just stop, because there's nothing on the other side worth keeping. Until then, like it all you want. You'll just hear who's talking.
 
 That voice still has some lines left. The world's lies are general. Your own are specific: the habit helps me with this trouble, at this hour.
 
@@ -79,3 +75,5 @@ So let's go through your day and find them.
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the Big Monster is believed lies in your voice; the world sells some lies and you write some. -->
 
 <!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie: "I like it. I could stop if I wanted to." Dialogue moved up as proof; "giving up" framed as the lie under it; new close restates and releases, no pressure. -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Middle cut to one idea, fear guarding the plate (both readers: it drifted); the gym, diet and temper lines parked. "Of course you don't" softened. -->

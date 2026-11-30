@@ -1,8 +1,8 @@
 # The World It Made {#the-world-it-made}
 
-About sixty years ago, the whole world bought the same sentence: sex can cost nothing. It promised that if everybody believed it, everybody would eat.
+About sixty years ago, the whole world bought that same sentence: sex can cost nothing. It promised that if everybody believed it, everybody would eat.
 
-A lot of men look at what it actually served, and they end up believing a new lie. It goes like this.
+Look at what it actually served, and you can end up believing a new lie. It goes like this.
 
 *The women all went to a few men, and I'm not one of them. The screen is my share. Who could blame me for taking it?*
 
@@ -106,3 +106,5 @@ Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second vic
 <!-- 2026-11-30 test reader (single, 27, porn most nights): lie 'partly' broken (the share half cracked; the few-men half conceded as true). Fixes: clumsy lead-in, stats split for the ear, 'rigged the table' softened (porn sellers are not the pill's makers), the waiting study reframed for a man who isn't waiting, a first step added, the hand-off clarified (the last liar isn't out in the world). -->
 
 <!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). New order: now hands off to The Lies About the Hand. -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Smoother opening, tied to the previous chapter's sentence. -->

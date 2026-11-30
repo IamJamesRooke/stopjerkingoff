@@ -2469,3 +2469,14 @@ A few good seconds. Then a few minutes of the calm the free man has all day long
 The world's lies are general. Your own are specific. The habit helps me with this trouble, at this hour.
 
 So let's go through your day and find them.
+
+
+## 2026-11-30 Cut from The Best Liar of All (two-reader pass)
+
+## Where the strength goes {-}
+
+Men in the trap aren't weak-willed. It takes real stamina to keep a secret for twenty years. The trouble is where the strength goes. Some part of you knows the Little Monster expects feeding, and it guards his plate against any argument. That's fear: the fear of that empty, fidgety feeling. So we pour our strength into defending the habit, and when we try to quit and fail, we turn it on ourselves.
+
+Failing is one thing. Hating yourself for it is another, and that seeps into everything. You skip the gym. The diet lasts until Thursday. Your kids get the worst of your temper.
+
+Nobody argues with himself about whether to give up golf. About the habit we argue every night, and we think that's normal.

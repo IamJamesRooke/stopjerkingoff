@@ -97,7 +97,7 @@ You don't have to fight anything, and you don't have to hide from the world. Jus
 
 ![](images/illustrations/dirty-house-door-open-fresh-air.png){.illustration width=80%}
 
-So much for *it's normal.* Normal only means you've stopped smelling it. Nobody's making you open the window, either. The fresh air is just there whenever you want it.
+*Normal* turns out to mean you've stopped smelling it. The window's right there, whenever you want the air.
 
 You'll start to smell it. And once you smell it, you'll want to know who keeps tracking it in.
 
@@ -122,3 +122,5 @@ SOURCES:
 <!-- 2026-11-30 (James: the Paris Olympics and the Last Supper). Paris 2024 opening ceremony tableau; organizers' Dionysian-feast explanation and their apology to anyone offended (Paris 2024 spokesperson, 28 July 2024) stated; French bishops' objection. James's memory that the director, Thomas Jolly, was struck by lightning is a hoax (fake AP screenshot; Full Fact, Lead Stories, August 2024), so it is not included. Vague on any sexual details. -->
 
 <!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie stated first: "It's normal. Everybody watches this stuff." Restated and released before the hand-off. -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Varied the close. -->

@@ -30,7 +30,7 @@ Everything in a man says he should be the one in the story. Porn sits him in the
 
 Notice what just happened. You saw the thing clearly for one second, and your first move was to find a way to keep it. The seat hasn't changed. You're still outside the window, and you're still alone.
 
-So much for *I'm the one in the scene.* You never were. And here's the good part: the seat outside the window was never the prize, so leaving it costs you nothing. Nobody's dragging you out of it. Sit there as long as you like. You'll just know where you're sitting.
+It was never you in the scene. And here's the good part: the seat outside the window was never the prize, so leaving it costs you nothing. Sit there as long as you like. You'll just know where you're sitting.
 
 Still, the men who sat there longest will tell you the seat isn't free.
 
@@ -45,3 +45,5 @@ Still, the men who sat there longest will tell you the seat isn't free.
 <!-- 2026-11-30 (James: porn lies first, then the hand: 'first the super stimuli... then go after masturbation too'). Order and hand-offs updated. -->
 
 <!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie stated first: "When I watch, I'm the one in the scene." New close releases it and hands off to The Men Who Believed It (new order). -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Varied the close. -->

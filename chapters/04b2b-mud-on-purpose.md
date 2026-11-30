@@ -45,11 +45,7 @@ That's not a new idea from a record label. In the Garden of Eden, the serpent to
 
 ## The gasp was booked {-}
 
-The same goes for the shock itself. Start with the line, because it's the same for everybody. Sex belongs in marriage, between a husband and his wife, because marriage is the one place sex comes with a promise. That rules out the straight couple in the show, and it rules out what's on your screen tonight.
-
-Now think back to the first famous same-sex kisses on stage. In 2003, at the MTV Video Music Awards, Madonna kissed Britney Spears and Christina Aguilera. The kiss was kept secret before the show, so the gasp would be real. Whatever you believe about how people live, notice how that moment was made. Gay people didn't write that playbook. Marketers did, and they've sold straight shock the same way for decades. Then the next show had to go further, because a gasp only works once.
-
-It's the same ladder porn climbs, and the same ladder your own habit climbed. First it shocks. Then it bores. Then it needs something stronger.
+Even the shocks you thought were spontaneous were planned. In 2003, at the MTV Video Music Awards, Madonna kissed Britney Spears and Christina Aguilera, one of the first famous same-sex kisses on a big stage. It was kept secret before the show so the gasp would be real. Whoever's kissing, the people who stage it are selling one thing: your shock.
 
 ## Why pay them? {-}
 
@@ -65,7 +61,7 @@ That's the deal every time you hit play. They want your time, because every hour
 
 Paul told the first Christians not to cheer that stuff on, but to expose it. "For it is a shame even to speak of the things which are done by them in secret," he wrote. Today it isn't done in secret. It's done at halftime.
 
-So much for *it's just a show.* They mean it, and they're proud of the stain. That's good news, oddly. Something done to you on purpose is easy to stop paying for, once you see it.
+*Just a show*? They booked the gasp and sent you the bill. That's good news, oddly. Something done to you on purpose is easy to stop paying for, once you see it.
 
 You don't have to start a boycott or picket anybody. Watch whatever you like. Just name it in your head when it comes on: that's a boot. You'll be amazed at how little of it you miss.
 
@@ -167,3 +163,5 @@ SOURCES:
 
 [why-pay-them note] 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. 
  -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Gasp section cut to the one point James asked for (staged shock), without the marriage-line detour or a second shock ladder (Dirty House has it). Intent claim softened to what the record shows. Old text in git. -->

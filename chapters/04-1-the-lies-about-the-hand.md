@@ -40,7 +40,7 @@ You'd expect the church to push back. Mostly it says nothing. A man can sit in a
 
 So take the sentence apart. *Every man does it*: plenty do, and plenty are stuck. *It does no harm*: you've never once said it out loud to anyone you respect. *It's normal* turns out to mean common, and common was never the same as good.
 
-That's good news. A habit you only kept because everybody seemed to is an easy one to drop once you see it. Nobody's asking you to drop it tonight.
+That's good news. A habit you only kept because everybody seemed to is an easy one to drop once you see it. You don't have to drop it tonight. Just stop calling it normal.
 
 One voice goes further than normal, though. It says the habit is healthy, and it wears a white coat.
 
@@ -51,3 +51,5 @@ One voice goes further than normal, though. It says the habit is healthy, and it
 <!-- 2026-11-30 (James: porn lies first, then the hand: 'first the super stimuli... then go after masturbation too'). Order and hand-offs updated. -->
 
 <!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie: "It's normal. Every man does it, and it does no harm." The doctor bullet moved into My Doctor Says It's Okay (it repeated there). New closing section restates the lie and releases it. Old body in PARKING.md. -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Varied the close. -->

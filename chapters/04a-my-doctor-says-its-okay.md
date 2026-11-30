@@ -44,7 +44,7 @@ So listen to your doctor about your body. On right and wrong, a white coat is ju
 
 Take the coat off the lie and look at what's left. *It's fine. Keep going.* That's Dr. Scratchmore, and at least his name gives him away. You don't have to argue with him, and you don't have to stop seeing your doctor. Just stop taking moral advice from the coat.
 
-Still, the habit's defenders have two fair points. They deserve a straight answer.
+Still, the men who defend the hand have two fair points. They deserve a straight answer.
 
 <!-- 2026-11-28 NEW CHAPTER (James: 'Maybe can be a chapter that "my doctor says it's okay!!!"'; experts have monsters too; a counselor who said it wasn't that bad and cheered a threesome idea, told as an anonymous archetype; not holier than thou; forgiveness starts with admitting it). Material moved from The World's Lies the same day. Sources: DSM-5 (2013) has no porn or sex addiction diagnosis; WHO ICD-11 6C72 Compulsive sexual behaviour disorder (adopted 2019). Pope, Levenson and Schover 1979, American Psychologist 34(8):682-689 (12% of male, 3% of female psychotherapists reported sexual contact with clients). 'Doctors and nurses cheat most' NOT claimed: only Ashley Madison marketing surveys support it. WEB: Romans 3:23, 6:23, 1 John 1:8. Dodgeball (2004), Globo Gym. -->
 
@@ -55,3 +55,5 @@ Still, the habit's defenders have two fair points. They deserve a straight answe
 <!-- 2026-11-30 REORDER (James approved the Big Monster plan: 'Apply.'). Split back out into its own chapter. -->
 
 <!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie: "My doctor says it's okay." Took in the prostate passage from The Lies About the Hand. Cut the "Not holier than thou" section (a tangent; the forgiveness door already stands in The One-Way Mirror) to PARKING.md. New close: take the coat off. -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Clearer hand-off (readers: "two fair points" dangled). -->
