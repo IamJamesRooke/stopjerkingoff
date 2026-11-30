@@ -56,6 +56,8 @@ Take the thrill apart. It has a before and an after.
 
 Before, a question hangs over him. Does she want me? He checks his phone every ten minutes for the answer. That's not excitement. That's a man waiting for a test result.
 
+![](images/illustrations/chase-waiting-for-a-result.png){.illustration width=80%}
+
 Then she says yes, and the question goes quiet. The joy is an alarm shutting off. It lasts about as long as the walk to her door.
 
 Then the question comes back, because her yes settled nothing about him. So he needs another woman to ask. What did the fortieth yes tell him that the fourth didn't?
@@ -73,6 +75,8 @@ The app is fifty faces. The opposite case is one.
 You check your phone forty times an hour. You know her last message by heart. You write your answer five times before you send it. You know when she was last online. It feels like love. It even feels like the opposite of the harem, because she's one woman and she's real.
 
 Look closer. You aren't thinking about her. You're thinking about what you want from her, and how you look to her. You love the longing. She's become a picture in your head, and you're texting the picture. It's the harem with one face in it.
+
+![](images/illustrations/chase-texting-the-picture.png){.illustration width=80%}
 
 A free man can like a woman, tell her so plainly, and get on with his day while he waits for her answer. If she says no, he's sorry, and he's still himself. That's the kind of man a woman can say yes to.
 

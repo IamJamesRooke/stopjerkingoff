@@ -16,6 +16,8 @@ One fair point. She sent the picture, and she isn't a child. Her part is real, a
 
 And if you were the one who asked for the picture, hear it plainly. That's making your own porn, with a woman you know. A picture, once sent, belongs to whoever's holding the phone. A free man doesn't ask for it. If she offers, he says no, and she'll remember that he did.
 
+![](images/illustrations/marry-her-the-phone-passed-on.png){.illustration width=80%}
+
 The photograph is half of it. The other half is the bed. You know the old word, fornication. It doesn't ask whether he loves her. It asks whether he's married her. "We're as good as married", he says. Listen to the words. Everything that makes a marriage is in the part he hasn't done yet: the promise, said aloud in front of witnesses, with the door closed behind him. If they really are as good as married, the wedding is good news, and it can be small and soon. If there's a reason he can't marry her yet, he already knows the two aren't the same.
 
 Maybe you say the promise is already made, in private, and a wedding adds nothing. Then ask what the private promise leaves open. A way out that costs nothing and needs nobody's leave. She knows that door is there, and so do you. A promise in front of witnesses makes that door cost something. If you'd pay that gladly, pay it. If you wouldn't, you have your answer.
@@ -25,6 +27,8 @@ Yes, people break public promises too. That's a reason to keep a promise. It's n
 You may be thinking this is a lot of fuss over a few months. Look at what those months are for.
 
 She's about to trust one man with the rest of her life. There'll be a year when she's sick in bed, or eight months pregnant, or three thousand miles away. That year she'll need a man whose desire for her doesn't turn into a demand. He can show her now that she's getting one. No ring says it half as well.
+
+![](images/illustrations/marry-her-the-sick-year.png){.illustration width=80%}
 
 So he tells her. He doesn't make a speech about sin. He says something closer to this: "I want you more than I can say, and I'm glad to keep it for our wedding." She may laugh. She may be hurt, and hear it as a no to her. So he says the other half plainly: he doesn't want her less. She may need an evening to think. She'll remember it on her wedding day. Read this chapter with her, if you like. Waiting is something the two of you give each other, and she should have a say in how you keep it.
 

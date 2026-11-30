@@ -30,6 +30,8 @@ One Friday he's out with friends, and a woman he half knows starts talking to hi
 
 He doesn't make one. He walks home with his chest out. "See? I'm a faithful man."
 
+![](images/illustrations/would-faithful-man.png){.illustration width=80%}
+
 But he knows why he left, and it wasn't his girlfriend. It was the work. The drinks to buy, the talk to keep going for another hour, then the morning, and her messages, and the lies to keep straight. He never wanted her. He wanted to use her, and using her was too much trouble.
 
 So at home he takes the cheap way. He lies down in the dark and thinks of her face. "Nobody's hurt", he tells himself. "She'll never know."
@@ -47,6 +49,8 @@ That man isn't gritting his teeth. He's stopped wanting it, so there's nothing l
 The single man thinks none of this touches him. He has nobody to betray. But look at what he's practicing. Every night he takes a woman who has no say, no needs and no name tomorrow. If he wants a wife one day, he's training to be a man she can't trust. If he never marries, he still has to live in that head. And the film is part of why he has nobody. A woman made of memory never says no, so real ones start to feel like work.
 
 Try one test. The woman from work is in his film tonight. Could he describe it to her at lunch tomorrow? If the film were harmless, he could.
+
+![](images/illustrations/would-lunch-test.png){.illustration width=80%}
 
 Same question again. What has the film ever given him, except the itch for the next showing?
 
@@ -71,6 +75,8 @@ It's the same thing the screen sells, made at home. It isn't the safe option.
 Everybody starts there, and the scenes don't stay tame. Soon the mind wants a real face: a coworker, a friend's wife, the girl who serves his coffee. Then it wants "just a photo, to get started".
 
 This man is proud that no one else's sin is on his screen. But he's the director, the casting agent and the whole audience of his own private movie theater, and the women in it never agreed to appear.
+
+![](images/illustrations/would-private-theater.png){.illustration width=80%}
 
 Even the husband who only ever pictures his wife isn't safe. He's still teaching his body that the finish line is himself, alone, on his own schedule. The version of her in his head never says "not like that" and never needs anything.
 
