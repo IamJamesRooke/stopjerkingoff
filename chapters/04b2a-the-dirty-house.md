@@ -73,6 +73,8 @@ In 2023 Pepsi aired that same commercial again, at the MTV Video Music Awards, a
 
 The commercial hadn't changed in thirty-four years. The audience had.
 
+And the ladder kept climbing. In 2024 the opening ceremony of the Paris Olympics went out to the whole world. In one scene, drag performers posed along a long table. Millions saw a mockery of the Last Supper, Jesus's final meal with his disciples the night before he died, as Leonardo da Vinci famously painted it. The organizers said it was meant to be a feast for Dionysus, the Greek god of wine. Church leaders in France, and plenty of people who never set foot in church, didn't buy it, and the organizers said sorry to anyone they'd offended. Either way, it went out on a show families sit down to watch together. It's hard to picture that a generation ago.
+
 The world trained you, yes. But nobody else carried those plates up the stairs. You did that yourself, every time. Which means you can stop.
 
 ![](images/illustrations/dirty-house-the-shock-ladder.png){.illustration width=80%}
@@ -112,3 +114,5 @@ SOURCES:
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
 
 <!-- 2026-11-30 (James, reading 'The man who lingered': 'how Lot tried giving up his own daughters to the crowd'). Genesis 19:4-8 told briefly in place, non-graphic, as proof of how far Sodom bent even the man who lingered there. -->
+
+<!-- 2026-11-30 (James: the Paris Olympics and the Last Supper). Paris 2024 opening ceremony tableau; organizers' Dionysian-feast explanation and their apology to anyone offended (Paris 2024 spokesperson, 28 July 2024) stated; French bishops' objection. James's memory that the director, Thomas Jolly, was struck by lightning is a hoax (fake AP screenshot; Full Fact, Lead Stories, August 2024), so it is not included. Vague on any sexual details. -->
