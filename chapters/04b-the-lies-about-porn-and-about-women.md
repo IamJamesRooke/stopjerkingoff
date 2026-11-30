@@ -30,6 +30,18 @@ The same book doesn't stop at the verdict. It offers forgiveness, and forgivenes
 
 If you don't believe, the plain version holds. No man stops doing what he won't admit is wrong.
 
+## "But she wants to be there" {-}
+
+Say you know she's willing. She smiles, she signed the papers, she says she loves it. Fine. Walk it through.
+
+Start with how she got there. Porn is prostitution with a camera. Plenty of the women in it came by a hard road, and the work leaves marks of its own. In a 2003 study of 854 people in prostitution across nine countries, sixty-eight in a hundred met the criteria for post-traumatic stress disorder, the diagnosis soldiers bring home from war. Eighty-nine in a hundred said they wanted out and had no way. Not every woman on camera carries that. One 2013 study of porn actresses found they reported no more childhood sexual abuse than other women. You still can't tell which one she is from your couch.
+
+Now picture a girl at a party who's had far too much to drink. She says yes. Any decent man knows that yes doesn't count. She isn't herself, and the man who takes it is taking advantage. A yes shaped by old wounds is the same kind of yes. The man who takes it, even through a screen, is the same kind of man.
+
+And say she's the rare one. Healthy, clear-headed, glad to do it. You're still paying her to believe that the best thing about her is her body. Her laugh, her mind, the kids she might raise, the woman she could be at sixty: none of that sells. Every click tells her to keep selling the one thing that won't last.
+
+There's no version where she's fine and you're off the hook.
+
 Whoever she is, she's somebody's daughter.
 
 ![](images/illustrations/porn-lies-somebodys-daughter.png){.illustration width=80%}
@@ -199,3 +211,5 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- 2026-11-30 (James's passage: the one-way-mirror peep show where the woman is there against her will; the reader judges the men, then it turns on him: a screen instead of a mirror). Kept his back-and-forth; non-graphic; his 'Kill them all!' rendered as the reader's gut 'Lock them up and throw away the key' so the book never calls for violence. Backed by the facts just above it (NYT 2020, the ten million removed videos, the 2025 GirlsDoPorn sentence). -->
 
 <!-- 2026-11-30 (James: 'this is what is meant by we are all guilty of something that deserves death. There's forgiveness from that. But it starts by admitting it is wrong'). Gut verdict restored as a moral verdict ('Men like that deserve to die'), followed by Romans 6:23 (WEB, 'the wages of sin is death') explained as a verdict, not a call to violence; forgiveness through admitting it; plain reason for non-believers. Narrator makes no faith claim. -->
+
+<!-- 2026-11-30 (James: 'what if you do know she's willing'; they almost all have trauma, research it; drunk girl's yes doesn't count, nor a yes shaped by trauma; even a healthy woman is taught her highest use is her body). New section. Sources: Prostitution and trafficking in nine countries, Journal of Trauma Practice 2(3/4):33-74, 2003 (Farley et al.; 854 people; 68% met PTSD criteria; 89% wanted to escape). 'Almost all have trauma' NOT claimed: Griffith, Mitchell, Hart, Adams and Gu 2013, Journal of Sex Research 50(7), found porn actresses did not differ from matched women in reported childhood sexual abuse (stated as the concession). -->
