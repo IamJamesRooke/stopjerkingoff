@@ -3365,6 +3365,52 @@ def batch43(OUT):
     s+=T(140,120,"A FEW",22,"#FF3B30")+T(460,120,"EVERYBODY ELSE",22,"#2F6BFF")
     s+=TAIL; open(OUT+"world-the-feast.svg","w").write(s)
 
+def bubble(x,y,w,h,txt,size,col):
+    o=f'<ellipse cx="{x}" cy="{y}" rx="{w/2}" ry="{h/2}" fill="#fff"/>'
+    return o+T(x,y+size*0.35,txt,size,col)
+def batch44(OUT):
+    W,H=680,440
+    # Two panels: the world's voices yelling MORE at a calm man; then silence once he knows it's a lie (The Men Who Believed It)
+    s=head(W,H,"#FFF6E5")
+    s+='<line x1="340" y1="20" x2="340" y2="420" stroke-width="4"/>'
+    # left panel: angry bg, many bubbles
+    s+='<rect x="24" y="24" width="300" height="392" rx="18" fill="#FFD9D2" stroke="none"/>'
+    for (x,y,w,h,t,sz) in [(90,70,130,46,"MORE!",22),(250,64,130,46,"MORE!!",22),(80,140,120,44,"FEED HIM!",17),(262,138,124,44,"SCRATCH!",17),(66,196,104,40,"JUST ONCE",14),(274,194,110,40,"YOU EARNED IT",12)]:
+        s+=bubble(x,y,w,h,t,sz,RED)
+    s+=man(170,236,"happy")
+    s+='<path d="M150,276 l-40,20 M194,276 l40,20" stroke-width="5"/>'
+    s+=T(170,409,"LET THEM YELL",19,"#141414")
+    # right panel: calm, sun, no bubbles
+    s+='<rect x="356" y="24" width="300" height="392" rx="18" fill="#DFF3D4" stroke="none"/>'
+    s+=f'<circle cx="590" cy="84" r="34" fill="{YEL}"/>'
+    s+='<path d="M590,30 l0,-6 M640,84 l8,0 M540,84 l-8,0 M626,48 l6,-6 M554,48 l-6,-6" stroke-width="4"/>'
+    s+=T(450,90,"...",30,"#9a9a9a") if False else T(450,96,"quiet.",24,"#7a7a7a")
+    s+=man(506,236,"happy")
+    s+='<path d="M486,276 l-40,20 M530,276 l40,20" stroke-width="5"/>'
+    s+=T(506,409,"ONCE YOU KNOW IT'S A LIE",16,"#141414")
+    s+=TAIL; open(OUT+"believed-let-them-yell.svg","w").write(s)
+
+def batch45(OUT):
+    W,H=680,440
+    # The voice note at midnight, and the hired typist on the other side of the world (The Men Who Believed It)
+    s=head(W,H,"#FFF6E5")
+    s+='<line x1="340" y1="20" x2="340" y2="420" stroke-width="4" stroke-dasharray="10 12"/>'
+    s+='<rect x="24" y="24" width="300" height="392" rx="18" fill="#2B2D5C" stroke="none"/>'
+    s+=moon(70,70)
+    s+=man(170,200,"blank")
+    s+=f'<rect x="196" y="222" width="26" height="42" rx="6" fill="{GLOW}"/>'
+    s+=bubble(150,104,170,44,"I miss you...",17,"#141414") if False else bubble(140,108,180,44,"How was your day?",15,"#141414")
+    s+=T(170,395,"HIS MIDNIGHT",20,"#fff")
+    s+='<rect x="356" y="24" width="300" height="392" rx="18" fill="#FFF0B8" stroke="none"/>'
+    s+=f'<circle cx="610" cy="70" r="26" fill="{YEL}"/>'
+    s+='<rect x="400" y="290" width="230" height="16" fill="#9C6B3C"/>'
+    s+='<rect x="430" y="230" width="90" height="60" rx="4" fill="#cfd8e3"/>'
+    s+=man(560,200,"flat","#7a7a7a")
+    s+='<path d="M528,196 q32,-56 64,0" stroke-width="5"/><rect x="522" y="190" width="10" height="20" rx="3" fill="#141414"/>'
+    s+=bubble(470,108,150,44,"SALE #47",18,RED)
+    s+=T(506,395,"HER $2 AN HOUR",20,"#141414")
+    s+=TAIL; open(OUT+"believed-the-chatter.svg","w").write(s)
+
 if __name__=="__main__":
-    which=sys.argv[2:] or ["5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43"]
+    which=sys.argv[2:] or ["5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45"]
     for b in which: globals()["batch"+b](OUT)

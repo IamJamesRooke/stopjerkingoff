@@ -28,6 +28,8 @@ He may not even have been saying it to her. In 2024 a news agency found that man
 
 So picture it. He records his heart into a voice note at midnight. On the other side of the world, somebody earning two dollars an hour listens to it between sales.
 
+![](images/illustrations/believed-the-chatter.png){.illustration width=80%}
+
 That's the second payment. The screen doesn't just take your evenings. It takes the closeness that was meant for your wife, or for the woman who will be. You may never pay anyone a dime. But ask what you're really reaching for at midnight. Often it isn't a body. It's someone who seems glad to see you.
 
 ## Then it takes your heart {-}
@@ -63,6 +65,8 @@ All of them believed the same sentence. That sentence is the Big Monster talking
 Now the good news. Nothing on this list is lost for good. The bill only grows while the Little Monster gets fed, so stop feeding him and it stops growing. The fun goes back to things that are actually fun. The closeness goes back to the woman it was meant for.
 
 You don't have to fight anybody to get there. When the itch comes, you don't scratch it. When the world piles on, and Dr. Scratchmore yells "More! MORE!" louder than ever, you let the quack yell.
+
+![](images/illustrations/believed-let-them-yell.png){.illustration width=80%}
 
 And nobody's forcing you. If you'd rather keep paying, you can. The bill will be right there whenever you want it.
 
@@ -110,3 +114,5 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 
 
 <!-- 2026-11-30 (James on the close: 'Need to give hope. No hope is lost. Stop feeding the monster. Stop scratching the itch. And ignore the world's lies when Dr Scratchmore screams more and more! But we aren't forcing you now. Keep going if you want.'). Hope, the itch, Dr. Scratchmore and the no-pressure line added before the hand-off. -->
+
+<!-- 2026-11-30 (James: 26 and 27 should have images; one of all the evil voices yelling more, scratch more, feed more, and the man peacefully ignoring them until they stop once he knows it's a lie). Two drawings added: the chatter (his midnight, her $2 an hour) and let-them-yell (two panels). Chapter now has four drawings; The World It Made has three. -->
