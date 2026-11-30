@@ -8,6 +8,22 @@ One case out of many: a California company promised young women their videos wou
 
 Ordinary men watched those videos. Not one thought he was watching a crime. But the man who watches isn't a bystander. He's the customer. The video was made for him, and his visit pays for the next one. Nobody told him. He was sold harmless entertainment, and so were you. It never was.
 
+Try a darker picture. An old peep show. A row of booths, and in each one a window of one-way glass. On the other side is a woman who can't see who's watching. Men pay, step in, and do their business in the dark.
+
+Now find out she wasn't there by choice. Somebody forced her. Every man in those booths was getting off on a crime.
+
+What should happen to those men? Your gut answers before you can stop it. Lock them up and throw away the key.
+
+"But they didn't know."
+
+They should have checked.
+
+"They couldn't check."
+
+Then they never should have walked in.
+
+You just passed sentence. Now look at your own booth. You can't check either. The only difference is a screen instead of a mirror.
+
 Whoever she is, she's somebody's daughter.
 
 ![](images/illustrations/porn-lies-somebodys-daughter.png){.illustration width=80%}
@@ -173,3 +189,5 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- 2026-11-27 reader panel (fact check): Florida case is $12.86 million over June 2014 to November 2019 ('nearly thirteen million', 'more than five years'); prosecutors 'described', not 'listed'; the Pennsylvania case was May 2021, so 'In 2021'; the big spender is 'by her account'. -->
 
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
+
+<!-- 2026-11-30 (James's passage: the one-way-mirror peep show where the woman is there against her will; the reader judges the men, then it turns on him: a screen instead of a mirror). Kept his back-and-forth; non-graphic; his 'Kill them all!' rendered as the reader's gut 'Lock them up and throw away the key' so the book never calls for violence. Backed by the facts just above it (NYT 2020, the ten million removed videos, the 2025 GirlsDoPorn sentence). -->
