@@ -2117,3 +2117,7 @@ In 2024 Ariana Grande sat down with a radio host to talk about her new album. Sh
 - In 2016 the superstar Beyonce releases *Lemonade*, a film set to her album. In it she recites a poem by the Somali-British poet Warsan Shire, about a wife trying to win back a cheating husband. One line goes, "I bathed in bleach, and plugged my menses with pages from the holy book." Menses means her period. The next year, at the Grammys, the music industry's biggest awards night, she performs dressed as a goddess, in a crown and veil styled like old paintings of the Virgin Mary.
 - In 2018 the singer Ariana Grande releases "God Is a Woman," a video that mixes church imagery and sex. On an awards show that year she stages it like the famous painting of Jesus's last meal with his disciples.
 - In 2026 the crime video game *Grand Theft Auto VI*, one of the most awaited games ever made, comes out rated for sexual content and nudity. An optional side quest even has cultists chanting to Satan.
+
+## Cut from The Lies About Porn, 2026-11-30 (duplicate of The One-Way Mirror's healthy-woman rung)
+
+And when it's her own choice, she's been fed a lie of her own: that her worth is her body, and men's hunger is a way to make a living. What ruins the man who watches ruins the woman who's watched.
