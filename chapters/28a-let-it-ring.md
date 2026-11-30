@@ -12,6 +12,8 @@ Notice two things. First, the ringing has no power. A bell is a noise in the air
 
 Every cue you'll meet is that telephone. The empty apartment. The photo in the feed. The hotel room on a work trip. The bad day. A message from a woman you'd sworn off. Let it ring. It will stop, usually sooner than you'd think. An itch you don't scratch for a few seconds starts to fade on its own.
 
+That holds even if the phone's already at your ear. Say you catch yourself halfway in, at the screen, hand already busy. You don't need a fight. Take your hand away and give it a minute. The itch fades there too. If you need a picture to help, think of the men in those peep-show booths, and the verdict you passed on them before you knew it was yours. Then hang up.
+
 The caller gets four answers, and you've given the first: you said it once, and you said it outright. The other three keep it said. Give no reason. Don't let him down gently. Never answer again.
 
 You know your hour: the shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A bell you saw coming is only a bell.
@@ -125,3 +127,5 @@ That's the method, start to finish. When it goes wrong, it usually goes wrong in
 <!-- 2026-11-23 FLOW PASS (book-wide): in 'Your wife' the three sentences on getting advice first when there was an affair, a crime or a health risk moved up to stand before 'Tell her once' (they came after the telling). Wording unchanged, nothing cut. -->
 
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-30 PROOF LOOP (h) (James: watching porn this morning, stopped by thinking of the peep-show chapter and how those men deserve to die; 'all I had to do was stop touching myself for a minute and it would go away. It did.'). Added the mid-act case (take your hand away, give it a minute) and a light peep-show callback. Not quoted back to James. -->
