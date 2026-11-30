@@ -3411,6 +3411,27 @@ def batch45(OUT):
     s+=T(506,395,"HER $2 AN HOUR",20,"#141414")
     s+=TAIL; open(OUT+"believed-the-chatter.svg","w").write(s)
 
+def batch46(OUT):
+    W,H=680,440
+    # The bill torn up: a man and his wife laughing as the pieces of THE BILL flutter away (The Men Who Believed It)
+    s=head(W,H,"#E4F4FF")
+    s+=f'<circle cx="600" cy="80" r="38" fill="{YEL}"/>'
+    s+='<path d="M600,24 l0,-8 M656,80 l10,0 M544,80 l-10,0 M640,40 l7,-7 M560,40 l-7,-7" stroke-width="4"/>'
+    s+='<path d="M20,400 L660,400" /><rect x="24" y="360" width="632" height="40" fill="#9BD13A" stroke="none"/>'
+    s+=man(230,200,"happy")
+    s+=woman(380,200)
+    # his arms up, tossing pieces
+    s+='<path d="M214,240 L170,170 M246,240 L290,170" stroke-width="5"/>'
+    # torn pieces of the bill
+    import random
+    random.seed(3)
+    for (x,y,r) in [(150,120,-20),(200,90,15),(260,70,-8),(320,100,25),(120,170,10),(300,140,-30)]:
+        s+=f'<rect x="{x-18}" y="{y-12}" width="36" height="24" fill="#fff" transform="rotate({r} {x} {y})"/>'
+    s+=T(200,94,"BI",12,RED)+T(260,74,"LL",12,RED)
+    s+=T(340,50,"BILL CANCELED",30,"#141414")
+    s+=T(470,150,"Ha!",22,"#FF3B30")+T(140,240,"Ha!",22,"#2F6BFF")
+    s+=TAIL; open(OUT+"believed-bill-cancelled.svg","w").write(s)
+
 if __name__=="__main__":
-    which=sys.argv[2:] or ["5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45"]
+    which=sys.argv[2:] or ["5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46"]
     for b in which: globals()["batch"+b](OUT)

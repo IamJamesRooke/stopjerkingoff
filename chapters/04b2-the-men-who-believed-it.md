@@ -64,6 +64,8 @@ All of them believed the same sentence. That sentence is the Big Monster talking
 
 Now the good news. Nothing on this list is lost for good. The bill only grows while the Little Monster gets fed, so stop feeding him and it stops growing. The fun goes back to things that are actually fun. The closeness goes back to the woman it was meant for.
 
+![](images/illustrations/believed-bill-cancelled.png){.illustration width=80%}
+
 You don't have to fight anybody to get there. When the itch comes, you don't scratch it. When the world piles on, and Dr. Scratchmore yells "More! MORE!" louder than ever, you let the quack yell.
 
 ![](images/illustrations/believed-let-them-yell.png){.illustration width=80%}
@@ -116,3 +118,5 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- 2026-11-30 (James on the close: 'Need to give hope. No hope is lost. Stop feeding the monster. Stop scratching the itch. And ignore the world's lies when Dr Scratchmore screams more and more! But we aren't forcing you now. Keep going if you want.'). Hope, the itch, Dr. Scratchmore and the no-pressure line added before the hand-off. -->
 
 <!-- 2026-11-30 (James: 26 and 27 should have images; one of all the evil voices yelling more, scratch more, feed more, and the man peacefully ignoring them until they stop once he knows it's a lie). Two drawings added: the chatter (his midnight, her $2 an hour) and let-them-yell (two panels). Chapter now has four drawings; The World It Made has three. -->
+
+<!-- 2026-11-30 (James: 'We need a wholesome or funny picture there'). Drawing bill-canceled (a man and his wife laughing as the torn bill flies away) placed after the good-news paragraph. -->
