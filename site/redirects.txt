@@ -9,7 +9,7 @@ porn-and-sex.html feedback.html
 crossing-the-red-line.html stolen-water.html
 the-lies-about-the-hand.html the-worlds-lies.html
 my-doctor-says-its-okay.html the-film-in-your-head.html
-the-other-man-on-the-screen.html the-lies-about-porn-and-about-women.html
+# (2026-11-30) the-other-man-on-the-screen.html is a chapter again
 why-are-you-doing-that.html why-pay-them.html
 the-world-it-made.html the-devils-data-scientists.html
 can-you-be-trusted.html both-sides-of-the-rope.html
@@ -22,4 +22,4 @@ substitutes.html will-it-be-harder-for-me.html
 who-needs-to-know.html let-it-ring.html
 mothers-sisters-daughters.html taking-thoughts-captive.html
 whose-voice-is-that.html isnt-it-marvelous.html
-the-men-who-believed-it.html the-lies-about-porn-and-about-women.html
+the-men-who-believed-it.html the-other-man-on-the-screen.html
