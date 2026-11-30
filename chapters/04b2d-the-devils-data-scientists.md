@@ -1,6 +1,8 @@
 # The Devil's Data Scientists {#the-devils-data-scientists}
 
-Picture the devil at work. Forget the horns and the pitchfork. Picture a clerk in a back office, with a file on every man alive.
+Every man believes he picks what's on his screen. *I choose what I look at.*
+
+Now picture the devil at work. Forget the horns and the pitchfork. Picture a clerk in a back office, with a file on every man alive.
 
 He pulls yours. He reads what you looked at last Tuesday at one in the morning. He knows your weak hour: Sunday night, when the week ahead sits on your chest. He knows which faces stop your thumb and which ones you scroll right past. He knows you're sick of your job, a little lonely, and that a woman laughing into the camera gets you every time.
 
@@ -58,7 +60,9 @@ Second, their whole machine runs on one thing they can't make. They can cook the
 
 All that cleverness, and it only works on a man who believes the lie.
 
-That's what gets carried into your house, and who carries it. Now look at what it cost the men who bought it.
+So much for *I choose what I look at.* Mostly, you were served. But the one choice that matters was always yours, and it still is. Nobody can make you take the plate, and nobody's forcing you to put it down either.
+
+That's the last of the world's lies. One liar is left, and he isn't out in the world. He's the most persuasive of all, and he talks in your voice.
 
 <!-- 2026-11-27 NEW CHAPTER (James's idea and title: the makers of dating apps, porn sites and social media earn by keeping you hooked, track everything and tailor the bait; 'the devil doesn't need to destroy you if he can distract you'; 'the PERFECT trap TAILORED to you').
 SOURCES:
@@ -77,3 +81,5 @@ No drawing yet. -->
 <!-- 2026-11-30 (James: 'The intro doesn't make sense isolated'). Opening rewritten to stand alone and still answer the previous chapter's closing question. -->
 
 <!-- 2026-11-30 (James: 'thin; doesn't start with the drama of the devil reading everybody's mind and giving them their own personal bait; then he doesn't have to because data analysts do that'). Rebuilt around that arc: the clerk with a file on every man; the turn; the business; the file and the recommendation engine; bait cut to fit. Sources added: Gomez-Uribe and Hunt, 'The Netflix Recommender System', ACM Transactions on Management Information Systems, 2015 (about 80% of hours streamed come from recommendations); Neal Mohan, YouTube chief product officer, CES January 2018, as reported by CNET (recommendations drive more than 70% of watch time). -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie stated first: "I choose what I look at." New order: now hands off to The Best Liar of All. -->

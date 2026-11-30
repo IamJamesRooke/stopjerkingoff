@@ -58,7 +58,7 @@ The first half is partly true. The second half is the world talking. You don't n
 
 And nobody's forcing you. The screen will still be there if you want it. You'll just know what it is: a picture of food, sold by the world that promised you a meal.
 
-That's the last of the world's lies. One liar is left, and he isn't out in the world. He's the most persuasive of all, and he talks in your voice.
+Those are the lies about the screen. Say you're convinced, and you never open another video. The world has one more set of lies waiting, about what a man does on his own.
 
 <!-- 2026-11-22 NEW CHAPTER (James: 'Men need to see how the lie of lust has destroyed other men and society as a whole'). Research dossier: research/society-dossier-2026-11-22.md. The chapter states plainly that the researchers do not blame porn; it argues only that lust's promise was not kept. CHECK EACH QUOTATION AND FIGURE AGAINST ITS PAGE BEFORE PRINT.
 
@@ -104,3 +104,5 @@ Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second vic
 <!-- 2026-11-30 THIRD REBUILD (James: 'a lot of content but it isn't coherent. Seems long but I don't feel a real behavior change that a lie has been stripped from me'). Now built around ONE lie in the reader's words: 'The women all went to a few men, and I'm not one of them. The screen is my share.' Steps: the true part conceded (old deal, pill, Peterson, OkCupid, Tinder; men share the blame); the screen is a picture of a meal sold by those who rigged the table; the real table (Busby 2010) goes to the man who shows up; the screen keeps you practicing being alone; the lie restated and seen through, no pressure. Sources unchanged from the notes above. Cut to editorial/PARKING.md: the Akerlof and Yellen shotgun-wedding passage, the scoreboard (sexless young men, single men, friendless men) with its caveats and the divorce-courts concession, the GirlsDoPorn and Aylo passage, and Unwin. The world-scoreboard drawing is no longer used here. -->
 
 <!-- 2026-11-30 test reader (single, 27, porn most nights): lie 'partly' broken (the share half cracked; the few-men half conceded as true). Fixes: clumsy lead-in, stats split for the ear, 'rigged the table' softened (porn sellers are not the pill's makers), the waiting study reframed for a man who isn't waiting, a first step added, the hand-off clarified (the last liar isn't out in the world). -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). New order: now hands off to The Lies About the Hand. -->

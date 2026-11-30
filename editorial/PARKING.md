@@ -2218,3 +2218,254 @@ The promise wasn't kept. It was never meant to be. The world doesn't need men ha
 
 That's what the world's lies delivered. One liar is left, and he's the most persuasive of all. He talks in your voice.
 
+
+
+## 2026-11-30 Lies part rebuild: old bodies of the rewritten chapters, verbatim
+
+### 04-1-the-lies-about-the-hand.md
+
+# The Lies About the Hand {#the-lies-about-the-hand}
+
+These lies are older than any screen. Your grandfather was told it would make him go blind, grow hair on his palms and land him in an asylum. Nonsense, and it got laughed out of the room. But when the scare stories went in the trash, the truth went with them. Now a boy hears the opposite sermon, just as confident. It has six points.
+
+**"Everyone does it."** Nearly true. But a crowded trap is still a trap. Since when do you take directions from a crowd that's lost?
+
+![](images/illustrations/worlds-lies-crowded-trap.png){.illustration width=80%}
+
+**"It's healthy. It's harmless. Doctors say so."** Medicine says it doesn't hurt your body. Fine, but the doctor is answering a question you never asked. You didn't ask about your prostate. You asked why you can't stop, and why you feel like a smaller man afterward. A Christian writer put the distinction neatly: "But just because something isn't harmful physically doesn't mean it's not harmful spiritually."
+
+**"I'm not doing anything wrong."** Then say it out loud. Say it to your wife, or your mother, or the father of the woman on the screen. A thing that's fine can be said at the dinner table. You've never said this one to anybody.
+
+**"It's natural."** So is plenty you wouldn't copy. One preacher, who was bound by masturbation for years himself, answers in nine words: "We also see in nature where pigs eat trash." Natural isn't the same as good.
+
+![](images/illustrations/worlds-lies-pigs-eat-trash.png){.illustration width=80%}
+
+**"A man needs the release."** You need air, water and food. Skip those and you die. No man has ever died from going a week without it.
+
+**"It keeps you out of worse trouble."** It doesn't even work. Ask the men who quit porn but kept masturbating. The hand let the porn back in. And nowhere does the Bible tell a man to commit one sin to avoid another.
+
+## The opposite lie {-}
+
+The hype runs the other way too. Stop, whole corners of the internet promise, and you'll get superpowers. The biggest forum of them all started with a thread about a study claiming a testosterone spike after seven days. The study was retracted in 2021.
+
+All that hype ought to get men out. Instead it keeps them in, because it turns stopping into a feat. You count days, take vows, call yourself a warrior. That's a lot of armor for evicting a pipsqueak.
+
+![](images/illustrations/worlds-lies-armor-for-a-pipsqueak.png){.illustration width=80%}
+
+Then day thirty comes, the prize hasn't shown up, and back you go.
+
+Both sermons, "it's good for you" and "quitting gives you powers", agree on one thing: stopping is a big deal. It isn't.
+
+## The quiet pulpit {-}
+
+You'd expect the church to push back. Mostly it says nothing. A man can sit in a pew for thirty years and never hear masturbation named once. A boy hears jokes about it on the school bus and silence in church. He decides it doesn't matter, or that he's the only one. Some kind and respected Christian teachers even said it was fine, to spare teenagers sleepless nights of guilt.
+
+One of those lies wears a white coat, and it gets quoted more than the rest. It's worth a closer look.
+
+### 04a-my-doctor-says-its-okay.md
+
+# My Doctor Says It's Okay {#my-doctor-says-its-okay}
+
+"Doctors say it's healthy." Of all the world's lies, that one sounds the most like a fact. It comes with a white coat.
+
+![](images/illustrations/doctor-scratchmore-bottle.png){.illustration width=80%}
+
+Take the medical part as true. Now look at the rest of what gets said in the doctor's name.
+
+## Which experts? {-}
+
+The experts don't even agree among themselves. The manual American psychiatrists use, the DSM-5, doesn't list porn or sex addiction at all. The World Health Organization does. Since 2019 its list of diseases, the ICD-11, has included compulsive sexual behavior disorder. So when you hear that the experts say it's fine, ask which experts.
+
+![](images/illustrations/film-which-experts.png){.illustration width=80%}
+
+Then ask what year it is. Expert verdicts move with the times.
+
+- In 1973 the American Psychiatric Association voted homosexuality off its list of mental disorders. The year before, it was on it.
+- In 2013 the same manual renamed gender identity disorder "gender dysphoria." In 2019 the World Health Organization moved its version out of mental disorders altogether, into sexual health.
+- In 1851 a Louisiana doctor named Samuel Cartwright claimed that slaves who ran away were sick. He called the disease drapetomania. It never became real medicine. It was the prejudice of his day dressed up as a diagnosis.
+
+This book won't argue any of those calls. Just notice that the experts keep moving. A verdict that changes with the decade is a reading of the times, not a first principle. You can't build a life on it.
+
+![](images/illustrations/film-weathervane.png){.illustration width=80%}
+
+## Experts have monsters too {-}
+
+Then ask whose life is backing the advice. Picture a man who finally tells a counselor about his habit. The counselor tells him it's not really that bad. A few sessions later, the counselor is cheering on his idea of a threesome with his girlfriend. Is that medicine? Or is it somebody feeding the same monster, telling him what they tell themselves?
+
+Experts are people. They live in the same world and hear the same pitch. A white coat doesn't keep the Little Monster out. In 2018 the cheating website Ashley Madison surveyed its own members, and among the women, medical workers were the biggest group. That's a company talking about its customers, not a study, so take it lightly. Still, the coat didn't keep them off the site. In a 1977 national survey of American psychologists, about twelve in a hundred of the men admitted sexual contact with their own patients, something their own profession forbids. And a verdict on what's right and wrong is an opinion, even when a doctor gives it. It isn't a lab result.
+
+![](images/illustrations/doctor-experts-have-monsters-too.png){.illustration width=80%}
+
+At least Dr. Scratchmore's name gives him away. Plenty of counselors help men get free, and if you need one, go find one. Just pick one whose life matches the advice.
+
+## Not holier than thou {-}
+
+None of this makes the Christian the better man. Plenty of people picture Christianity as a club that thinks it's better than you and knows it, like the smug Globo Gym team in the comedy *Dodgeball* that says, "We're better than you, and we know it!" That's not what it teaches. It says everybody's messed up. We've all done wrong, helped somebody else do it, or sat on our hands when we should have acted. Paul wrote that "all have sinned," and that "the wages of sin is death." So everyone needs forgiveness: the counselor, the doctor and you.
+
+Forgiveness has a door, and the door is admitting it. John wrote, "If we say that we have no sin, we deceive ourselves." A man who's sure he's doing nothing wrong can't be forgiven, because he isn't asking. That goes for the man in the white coat too. "It's natural, it's fine" can be a diagnosis. It can also be a man letting himself off before anyone asked.
+
+![](images/illustrations/film-the-door.png){.illustration width=80%}
+
+If you don't believe, you know this from every recovery program there is. Step one is admitting you have a problem. Nobody fixes what he won't name.
+
+Still, the habit's defenders have two fair points. They deserve a straight answer.
+
+### 04b2b2-why-pay-them.md
+
+# Why Pay Them? {#why-pay-them}
+
+> "Have no fellowship with the unfruitful deeds of darkness, but rather even reprove them."
+>
+> — Ephesians 5:11
+
+Whoever wrote the script, look at what keeps getting poked:
+
+- The church your grandmother knelt in.
+- The vow a man and a woman make for life.
+- A girl's modesty.
+- A father's place at the table.
+
+Provoking pays, and those are the easiest things to provoke with. That's no accident. It's the business plan.
+
+Now picture a comedian whose whole act is mocking your mother's faith and laughing at your wedding ring. Maybe he's funny. Every week he holds out his hand for twenty dollars.
+
+Would you keep paying him?
+
+![](images/illustrations/mud-would-you-pay-him.png){.illustration width=80%}
+
+That's the deal you're offered every time you hit play. They want three things from you:
+
+- **Your time.** Every hour you watch is an hour they sell.
+- **Your money.** The ticket, the subscription, the seventy-dollar game.
+- **Your attention.** The most valuable of the three, because that's what they sell to advertisers.
+
+The business is real, and it isn't neutral. It's shown you what it thinks of what you hold sacred. And look at what it's selling between the jokes. It's an ad for the same appetite you've been carrying dinner upstairs to. Nobody takes your dime. You hand it over.
+
+## The first kiss was booked for the gasp {-}
+
+One more boot needs talking about, and it needs care. So start with the line, because it's the same for everybody. Sex belongs in marriage, between a husband and his wife. That's not only because the Bible says so. Marriage is the one place sex comes with a promise, and nobody is being used. That line rules out the straight couple in the show, and the straight couple in the video. It rules out what's on your screen tonight.
+
+Now think back to the first famous same-sex kisses on stage and screen. In 2003, at the MTV Video Music Awards, Madonna kissed Britney Spears and Christina Aguilera. In 2008 Katy Perry had a hit called "I Kissed a Girl," about doing it "just to try it." Whatever you believe about how people live, notice how those moments were made. The 2003 kiss was kept secret before the show, so the gasp would be real. Then the next show had to go further, because a gasp only works once.
+
+Gay people didn't write that playbook. Marketers did, and they've sold straight shock the exact same way for decades. It's the same ladder porn climbs, and the same ladder your own habit climbed. First it shocks. Then it bores. Then it needs something stronger.
+
+The point isn't who's kissing whom. The point is that someone was selling your shock, and you bought it.
+
+## Wiping your feet {-}
+
+Paul told the first Christians not to cheer that stuff on, but to expose it. In his letter to the church in Ephesus he wrote, "For it is a shame even to speak of the things which are done by them in secret."
+
+Today it isn't done in secret. It's done at halftime.
+
+You don't have to start a boycott. You don't have to picket Netflix. You only have to see it for what it is: mud on purpose, carried in by people who are proud of the stain. Next time the ad plays or the halftime show starts, just say it in your head. That's a boot. Once you see that, you'll be amazed at how little of it you miss.
+
+![](images/illustrations/why-pay-thats-a-boot.png){.illustration width=80%}
+
+There's one more kind of mud. This kind isn't on a stage. It's on your phone right now, pouting at you.
+
+### 04b2b-mud-on-purpose.md
+
+# Mud on Purpose {#mud-on-purpose}
+
+> "Woe to those who call evil good, and good evil; who put darkness for light, and light for darkness; who put bitter for sweet, and sweet for bitter!"
+>
+> — Isaiah 5:20
+
+Some dirt gets in by accident. You forget to wipe your feet. Some dirt gets carried in by a man who looks you in the eye, stamps his boots on your carpet and grins.
+
+Here's a short list of boots. Every one is on the record.
+
+## The boots on the carpet {-}
+
+- In 2021 the rapper Lil Nas X releases a music video set in hell, built around seducing Satan. It gets thirty-eight million views in three days. An art company called MSCHF sells 666 pairs of matching "Satan Shoes," each with a drop of human blood in the sole. They sell out in under a minute.
+- In 2023, at the Grammys, Sam Smith and Kim Petras sing "Unholy," with devil horns, cages and flames.
+- In 2023 the singer Sabrina Carpenter films a music video inside a Catholic church in Brooklyn, with coffins in the aisle. The bishop says he's "appalled." He takes away the pastor's power to run the parish, and holds a special Mass to restore the church. Carpenter answers with a joke on her own last name: "Jesus was a carpenter."
+- In 2026 Netflix releases a show called *The Body*, about teenage girls at a Catholic high school, full of sex and a mock satanic ritual. Even the episode titles mock God. It turns Communion, the bread Catholics believe becomes the body of Christ, into a dirty joke, and treats the cross as a costume. By November 2026 nearly 170,000 people have signed a petition asking Netflix to pull it.
+
+![](images/illustrations/mud-boots-on-the-carpet.png){.illustration width=80%}
+
+## Why the holy things? {-}
+
+Notice what keeps showing up. Not just bodies. Altars. Crosses. The Virgin Mary. The Last Supper. Satan.
+
+Why drag church into a pop song?
+
+Because sex hardly shocks anyone anymore. The house is already too dirty. A stage that wants a gasp needs something people still care about, and there isn't much left. One thing still works. What's holy.
+
+You don't have to believe in anything holy to see why. Even a man with no faith knows that people's churches, funerals and vows matter to them. Poke at those and you get a reaction. A shocked grandmother is free advertising. An angry bishop is a headline. Every outraged post pushes the video higher. A dirty stage once had to hide from church. Now it rents the church.
+
+## "Do they really believe in Satan?" {-}
+
+Most of them, probably not. Let's be fair about that, because this book has no right to guess what's in anyone's heart. It won't tell you these singers worship the devil. Nobody named here has said they worship Satan.
+
+Even the Satanists mostly don't believe in Satan. The Church of Satan, founded in San Francisco in 1966, says its members don't think he exists. For them he's a symbol of pride and indulging your animal desires. The Satanic Temple, founded around 2013, is the same. It uses Satan as a symbol of rebelling against rules, and it pulls stunts on purpose to get attention.
+
+When the Grammys put on "Unholy," a leader of the Church of Satan watched it. His review? "Nothing particularly special."
+
+Think about that. The devil horns didn't even impress the Satanists.
+
+![](images/illustrations/mud-the-monster-at-the-awards.png){.illustration width=80%}
+
+Here's the thing, though. Whether the man on stage believes or not, the message the business sells never changes. It's the oldest one there is:
+
+- What you were taught is holy is a joke.
+- The rules your grandmother lived by are a cage.
+- Whatever your body wants, give it.
+
+That's not a new idea from a record label. It's the oldest pitch in the Bible. In the Garden of Eden, the serpent told the first woman that God's one rule was keeping something good from her, and the fruit would make her like God. You don't need to believe the story to see the point. The pitch is old. It's only wearing a better outfit.
+
+The singer doesn't have to know whose pitch it is. An actor can read a script without ever meeting the man who wrote it. Either way the pitch comes with a bill, and you're the one paying it.
+
+### 04c-the-best-liar-of-all.md
+
+# The Best Liar of All {#the-best-liar-of-all}
+
+The most persuasive voice in all this is your own.
+
+The world pitches the lies, and the one behind the world wants them believed. Neither one can close the sale. You do that. A lie you've bought moves in and starts talking in your voice, and that's the Big Monster at his most convincing.
+
+Once you're in the trap, the lies get help from inside. Some part of you knows the Little Monster expects feeding, and it will guard his dinner plate against any argument. That's fear: the fear of that empty, fidgety feeling.
+
+Men in the trap aren't weak-willed. It takes real stamina to keep a secret for twenty years. The trouble is where the strength goes. We pour it into defending the habit, and when we try to quit and fail, we turn it on ourselves. Failing is one thing. Hating yourself for it is another, and that seeps into everything. You skip the gym. The diet lasts until Thursday. Your kids get the worst of your temper.
+
+Nobody argues with himself about whether to give up golf. About the habit we argue every night, and we think that's normal.
+
+From now on, treat every word in favor of the habit like a salesman with his foot in your door, your own words included. Smile, nod, and don't sign.
+
+![](images/illustrations/best-liar-foot-in-the-door.png){.illustration width=80%}
+
+That goes for "you need it" and "it's who you are". It goes for the safe version too. "Only in the shower", "only without a screen" and "only on weekends" are all the Big Monster, bargaining for the Little Monster's dinner. Keep asking yourself two questions. "Why am I doing this? Do I actually need to?"
+
+Of course you don't.
+
+The trap closes slowly. Most men don't know they're in it until the day they try to leave, and plenty won't admit it even then. Anyone who's raised the subject with a young man knows how it goes:
+
+You ask him, "You know the only reason you keep doing it is that you can't stop?"
+
+"Nonsense," he says. "I like it. If I didn't, I'd stop."
+
+"Then stop for a month, just to show me."
+
+"Why would I? I like it."
+
+"Stop for a month to show yourself."
+
+"There's no point," he says. "I told you, I like it."
+
+He likes it so much that he won't risk finding out.
+
+Don't take that dare yourself. You know how a month by force goes.
+
+## "Giving up" {-}
+
+One more thing keeps the lies standing: we never question them. We believe what we've always heard, most of all from the people we trust.
+
+The world says the man who stops is missing out. Wrong man. It's the man who carries on. He hands over his energy, his time, his confidence and his peace of mind. And what does he get for it?
+
+A few good seconds. Then a few minutes of the calm the free man has all day long.
+
+"Giving up" is the lie in two words. It smuggles in a sacrifice, and there's nothing to give up. You'll be throwing out a pest and gaining a great deal. So the phrase is gone, here and now. In this book you don't "give up" the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
+
+The world's lies are general. Your own are specific. The habit helps me with this trouble, at this hour.
+
+So let's go through your day and find them.

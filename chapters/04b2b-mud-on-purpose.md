@@ -4,9 +4,13 @@
 >
 > — Isaiah 5:20
 
-Some dirt gets in by accident. You forget to wipe your feet. Some dirt gets carried in by a man who looks you in the eye, stamps his boots on your carpet and grins.
+Some dirt gets in by accident. You forget to wipe your feet. Some gets carried in by a man who looks you in the eye, stamps his boots on your carpet and grins.
 
-Here's a short list of boots. Every one is on the record.
+Most of us wave it off.
+
+*It's just a show. Nobody means anything by it.*
+
+So look at the boots and decide for yourself whether anybody means anything. Every one is on the record.
 
 ## The boots on the carpet {-}
 
@@ -19,36 +23,55 @@ Here's a short list of boots. Every one is on the record.
 
 ## Why the holy things? {-}
 
-Notice what keeps showing up. Not just bodies. Altars. Crosses. The Virgin Mary. The Last Supper. Satan.
+Notice what keeps showing up. Not just bodies. Altars. Crosses. Communion. Satan.
 
-Why drag church into a pop song?
-
-Because sex hardly shocks anyone anymore. The house is already too dirty. A stage that wants a gasp needs something people still care about, and there isn't much left. One thing still works. What's holy.
+Why drag church into a pop song? Because sex hardly shocks anyone anymore. A stage that wants a gasp needs something people still care about, and there isn't much left. One thing still works: what's holy.
 
 You don't have to believe in anything holy to see why. Even a man with no faith knows that people's churches, funerals and vows matter to them. Poke at those and you get a reaction. A shocked grandmother is free advertising. An angry bishop is a headline. Every outraged post pushes the video higher. A dirty stage once had to hide from church. Now it rents the church.
 
 ## "Do they really believe in Satan?" {-}
 
-Most of them, probably not. Let's be fair about that, because this book has no right to guess what's in anyone's heart. It won't tell you these singers worship the devil. Nobody named here has said they worship Satan.
-
-Even the Satanists mostly don't believe in Satan. The Church of Satan, founded in San Francisco in 1966, says its members don't think he exists. For them he's a symbol of pride and indulging your animal desires. The Satanic Temple, founded around 2013, is the same. It uses Satan as a symbol of rebelling against rules, and it pulls stunts on purpose to get attention.
-
-When the Grammys put on "Unholy," a leader of the Church of Satan watched it. His review? "Nothing particularly special."
-
-Think about that. The devil horns didn't even impress the Satanists.
+Most of them, probably not. This book has no right to guess what's in anyone's heart, and nobody named here has said they worship Satan. Even the Church of Satan, founded in San Francisco in 1966, says its members don't think he exists. When the Grammys put on "Unholy," one of its leaders watched it. His review? "Nothing particularly special." The devil horns didn't even impress the Satanists.
 
 ![](images/illustrations/mud-the-monster-at-the-awards.png){.illustration width=80%}
 
-Here's the thing, though. Whether the man on stage believes or not, the message the business sells never changes. It's the oldest one there is:
+Still, whether the man on stage believes or not, the message never changes. It's the oldest one there is:
 
 - What you were taught is holy is a joke.
 - The rules your grandmother lived by are a cage.
 - Whatever your body wants, give it.
 
-That's not a new idea from a record label. It's the oldest pitch in the Bible. In the Garden of Eden, the serpent told the first woman that God's one rule was keeping something good from her, and the fruit would make her like God. You don't need to believe the story to see the point. The pitch is old. It's only wearing a better outfit.
+That's not a new idea from a record label. In the Garden of Eden, the serpent told the first woman that God's one rule was keeping something good from her. You don't need to believe the story to see the point. The pitch is old. It's only wearing a better outfit. The singer doesn't have to know whose pitch it is. An actor can read a script without ever meeting the man who wrote it.
 
-The singer doesn't have to know whose pitch it is. An actor can read a script without ever meeting the man who wrote it. Either way the pitch comes with a bill, and you're the one paying it.
+## The gasp was booked {-}
 
+The same goes for the shock itself. Start with the line, because it's the same for everybody. Sex belongs in marriage, between a husband and his wife, because marriage is the one place sex comes with a promise. That rules out the straight couple in the show, and it rules out what's on your screen tonight.
+
+Now think back to the first famous same-sex kisses on stage. In 2003, at the MTV Video Music Awards, Madonna kissed Britney Spears and Christina Aguilera. The kiss was kept secret before the show, so the gasp would be real. Whatever you believe about how people live, notice how that moment was made. Gay people didn't write that playbook. Marketers did, and they've sold straight shock the same way for decades. Then the next show had to go further, because a gasp only works once.
+
+It's the same ladder porn climbs, and the same ladder your own habit climbed. First it shocks. Then it bores. Then it needs something stronger.
+
+## Why pay them? {-}
+
+Picture a comedian whose whole act is mocking your mother's faith and laughing at your wedding ring. Maybe he's funny. Every week he holds out his hand for twenty dollars.
+
+Would you keep paying him?
+
+![](images/illustrations/mud-would-you-pay-him.png){.illustration width=80%}
+
+That's the deal every time you hit play. They want your time, because every hour you watch is an hour they sell. They want your money: the ticket, the subscription, the seventy-dollar game. Most of all they want your attention, because that's what they sell to advertisers. And between the jokes, they're selling the same appetite you've been carrying dinner upstairs to.
+
+## That's a boot {-}
+
+Paul told the first Christians not to cheer that stuff on, but to expose it. "For it is a shame even to speak of the things which are done by them in secret," he wrote. Today it isn't done in secret. It's done at halftime.
+
+So much for *it's just a show.* They mean it, and they're proud of the stain. That's good news, oddly. Something done to you on purpose is easy to stop paying for, once you see it.
+
+You don't have to start a boycott or picket anybody. Watch whatever you like. Just name it in your head when it comes on: that's a boot. You'll be amazed at how little of it you miss.
+
+![](images/illustrations/why-pay-thats-a-boot.png){.illustration width=80%}
+
+There's one more kind of mud. This kind isn't on a stage. It's on your phone right now, pouting at you.
 
 <!-- 2026-11-26 VAGUE PASS (James: 'don't want to tempt men to check too many of these scenes themselves... should be vague to not tempt'): sexual details, episode titles, the underwear shot and where to find the GTA quest were cut from the text. The details stay in these notes and in research/pop-culture-dossier-2026-11-26.md. -->
 
@@ -82,3 +105,65 @@ SOURCES:
 <!-- 2026-11-27 reader panel (fact check): the Lemonade poem credited to Warsan Shire; Satan Shoes made by MSCHF; Satanic Temple 'around 2013'; GTA VI's Satan material is an optional side quest; the disclaimer now says 'worship Satan' so it doesn't clash with the Del Rey and Grande paragraphs; the serpent's pitch follows Genesis 3:5; Isaiah 5:20 epigraph given whole (WEB). -->
 
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). MERGED with Why Pay Them? (both halves served one lie). Lie: "It's just a show. Nobody means anything by it." Kiss section kept short (James asked for the point); the list of poked things, Katy Perry and the time/money/attention bullets folded or cut. Old bodies of both in PARKING.md; the why-pay-them notes and sources are kept below.
+# Why Pay Them? {#why-pay-them}
+
+> "Have no fellowship with the unfruitful deeds of darkness, but rather even reprove them."
+>
+> — Ephesians 5:11
+
+Whoever wrote the script, look at what keeps getting poked:
+
+- The church your grandmother knelt in.
+- The vow a man and a woman make for life.
+- A girl's modesty.
+- A father's place at the table.
+
+Provoking pays, and those are the easiest things to provoke with. That's no accident. It's the business plan.
+
+Now picture a comedian whose whole act is mocking your mother's faith and laughing at your wedding ring. Maybe he's funny. Every week he holds out his hand for twenty dollars.
+
+Would you keep paying him?
+
+![](images/illustrations/mud-would-you-pay-him.png){.illustration width=80%}
+
+That's the deal you're offered every time you hit play. They want three things from you:
+
+- **Your time.** Every hour you watch is an hour they sell.
+- **Your money.** The ticket, the subscription, the seventy-dollar game.
+- **Your attention.** The most valuable of the three, because that's what they sell to advertisers.
+
+The business is real, and it isn't neutral. It's shown you what it thinks of what you hold sacred. And look at what it's selling between the jokes. It's an ad for the same appetite you've been carrying dinner upstairs to. Nobody takes your dime. You hand it over.
+
+## The first kiss was booked for the gasp {-}
+
+One more boot needs talking about, and it needs care. So start with the line, because it's the same for everybody. Sex belongs in marriage, between a husband and his wife. That's not only because the Bible says so. Marriage is the one place sex comes with a promise, and nobody is being used. That line rules out the straight couple in the show, and the straight couple in the video. It rules out what's on your screen tonight.
+
+Now think back to the first famous same-sex kisses on stage and screen. In 2003, at the MTV Video Music Awards, Madonna kissed Britney Spears and Christina Aguilera. In 2008 Katy Perry had a hit called "I Kissed a Girl," about doing it "just to try it." Whatever you believe about how people live, notice how those moments were made. The 2003 kiss was kept secret before the show, so the gasp would be real. Then the next show had to go further, because a gasp only works once.
+
+Gay people didn't write that playbook. Marketers did, and they've sold straight shock the exact same way for decades. It's the same ladder porn climbs, and the same ladder your own habit climbed. First it shocks. Then it bores. Then it needs something stronger.
+
+The point isn't who's kissing whom. The point is that someone was selling your shock, and you bought it.
+
+## Wiping your feet {-}
+
+Paul told the first Christians not to cheer that stuff on, but to expose it. In his letter to the church in Ephesus he wrote, "For it is a shame even to speak of the things which are done by them in secret."
+
+Today it isn't done in secret. It's done at halftime.
+
+You don't have to start a boycott. You don't have to picket Netflix. You only have to see it for what it is: mud on purpose, carried in by people who are proud of the stain. Next time the ad plays or the halftime show starts, just say it in your head. That's a boot. Once you see that, you'll be amazed at how little of it you miss.
+
+![](images/illustrations/why-pay-thats-a-boot.png){.illustration width=80%}
+
+There's one more kind of mud. This kind isn't on a stage. It's on your phone right now, pouting at you.
+
+[why-pay-them note] 2026-11-26 NEW CHAPTER, split from Mud on Purpose after the reader panel (it ran past 1,500 words). James: 'Even if you think witchcraft as bullshit do you want to give time Money and attention who is doing that to you?' and 'Even the shocking gay and lesbian scenes, whatever your lifestyle, when they came out their purpose was to shock you.' Reader panel (2026-11-26) changes: the marriage line and its plain reason come first in the kiss section; 'Gay people didn't write that playbook. Marketers did'; the spitting-man picture became a comedian who mocks your mother's faith (fairer to the named artists); the money argument is tied back to the reader's own habit.
+
+SOURCES:
+- 2003 VMAs kiss, kept secret before the show: https://www.history.com/this-day-in-history/august-28/britney-spears-madonna-vmas-kiss ; https://ca.news.yahoo.com/madonna-kept-infamous-2003-vmas-194000671.html
+- Katy Perry, 'I Kissed a Girl' (2008); the lyric 'just to try it'.
+- Ephesians 5:11 and 5:12 (WEB). 
+
+[why-pay-them note] 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. 
+ -->

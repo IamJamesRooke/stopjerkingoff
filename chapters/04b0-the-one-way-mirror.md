@@ -34,6 +34,12 @@ And say she's the rare one. Healthy, clear-headed, glad to do it. You're still p
 
 There's no version where she's fine and you're off the hook.
 
+So much for *I'm only watching.* The man in the booth was only watching too.
+
+The good news hasn't changed. The door is open, and walking through it costs you nothing but a habit that was never harmless. Nobody's pushing you through it.
+
 One more thing is on that screen, and you've looked straight past him for years.
 
 <!-- 2026-11-30 NEW CHAPTER, split from The Lies About Porn (James: 'Seems like that chapter is getting long'). James's peep-show passage, his verdict and forgiveness point, and his 'what if she's willing' rungs. Sources are in the notes of The Lies About Porn (04b), entries of 2026-11-30. -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie named at the close: "I'm only watching." Hope and no-pressure close. -->

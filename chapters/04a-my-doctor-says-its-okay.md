@@ -1,10 +1,16 @@
 # My Doctor Says It's Okay {#my-doctor-says-its-okay}
 
-"Doctors say it's healthy." Of all the world's lies, that one sounds the most like a fact. It comes with a white coat.
+Of all the world's lies, this one sounds the most like a fact.
+
+*My doctor says it's okay.*
+
+It comes with a white coat.
 
 ![](images/illustrations/doctor-scratchmore-bottle.png){.illustration width=80%}
 
-Take the medical part as true. Now look at the rest of what gets said in the doctor's name.
+Take the medical part as true. Medicine says it doesn't hurt your body. Fine, but the doctor is answering a question you never asked. You didn't ask about your prostate. You asked why you can't stop, and why you feel like a smaller man afterward. A Christian writer put the difference neatly: "But just because something isn't harmful physically doesn't mean it's not harmful spiritually."
+
+Now look at the rest of what gets said in the doctor's name.
 
 ## Which experts? {-}
 
@@ -26,21 +32,17 @@ This book won't argue any of those calls. Just notice that the experts keep movi
 
 Then ask whose life is backing the advice. Picture a man who finally tells a counselor about his habit. The counselor tells him it's not really that bad. A few sessions later, the counselor is cheering on his idea of a threesome with his girlfriend. Is that medicine? Or is it somebody feeding the same monster, telling him what they tell themselves?
 
-Experts are people. They live in the same world and hear the same pitch. A white coat doesn't keep the Little Monster out. In 2018 the cheating website Ashley Madison surveyed its own members, and among the women, medical workers were the biggest group. That's a company talking about its customers, not a study, so take it lightly. Still, the coat didn't keep them off the site. In a 1977 national survey of American psychologists, about twelve in a hundred of the men admitted sexual contact with their own patients, something their own profession forbids. And a verdict on what's right and wrong is an opinion, even when a doctor gives it. It isn't a lab result.
+Experts are people. They live in the same world and hear the same pitch. A white coat doesn't keep the Little Monster out. In 2018 the cheating website Ashley Madison surveyed its own members, and among the women, medical workers were the biggest group. That's a company talking about its customers, not a study, so take it lightly. Still, the coat didn't keep them off the site. In a 1977 national survey of American psychologists, about twelve in a hundred of the men admitted sexual contact with their own patients, something their own profession forbids.
 
 ![](images/illustrations/doctor-experts-have-monsters-too.png){.illustration width=80%}
 
-At least Dr. Scratchmore's name gives him away. Plenty of counselors help men get free, and if you need one, go find one. Just pick one whose life matches the advice.
+Plenty of counselors help men get free, and if you need one, go find one. Just pick one whose life matches the advice.
 
-## Not holier than thou {-}
+## Take the coat off {-}
 
-None of this makes the Christian the better man. Plenty of people picture Christianity as a club that thinks it's better than you and knows it, like the smug Globo Gym team in the comedy *Dodgeball* that says, "We're better than you, and we know it!" That's not what it teaches. It says everybody's messed up. We've all done wrong, helped somebody else do it, or sat on our hands when we should have acted. Paul wrote that "all have sinned," and that "the wages of sin is death." So everyone needs forgiveness: the counselor, the doctor and you.
+So listen to your doctor about your body. On right and wrong, a white coat is just a coat. A verdict on what's right is an opinion, even when a doctor gives it. It isn't a lab result.
 
-Forgiveness has a door, and the door is admitting it. John wrote, "If we say that we have no sin, we deceive ourselves." A man who's sure he's doing nothing wrong can't be forgiven, because he isn't asking. That goes for the man in the white coat too. "It's natural, it's fine" can be a diagnosis. It can also be a man letting himself off before anyone asked.
-
-![](images/illustrations/film-the-door.png){.illustration width=80%}
-
-If you don't believe, you know this from every recovery program there is. Step one is admitting you have a problem. Nobody fixes what he won't name.
+Take the coat off the lie and look at what's left. *It's fine. Keep going.* That's Dr. Scratchmore, and at least his name gives him away. You don't have to argue with him, and you don't have to stop seeing your doctor. Just stop taking moral advice from the coat.
 
 Still, the habit's defenders have two fair points. They deserve a straight answer.
 
@@ -51,3 +53,5 @@ Still, the habit's defenders have two fair points. They deserve a straight answe
 <!-- 2026-11-29 (James: experts have their own little monster; Ashley Madison showed medical professionals most unfaithful). Added as what the company reported about its own members in 2018 (women in medical professions the largest share of female respondents, per Business Insider 2018 and Monster), flagged as not a study. 'Most unfaithful profession' not claimed. -->
 
 <!-- 2026-11-30 REORDER (James approved the Big Monster plan: 'Apply.'). Split back out into its own chapter. -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie: "My doctor says it's okay." Took in the prostate passage from The Lies About the Hand. Cut the "Not holier than thou" section (a tangent; the forgiveness door already stands in The One-Way Mirror) to PARKING.md. New close: take the coat off. -->

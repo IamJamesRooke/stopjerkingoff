@@ -1,6 +1,10 @@
 # The Lies About Porn {#the-lies-about-porn-and-about-women}
 
-Start with the loudest lies, the ones about the screen. Believe them, and they join the Big Monster in your head.
+Start with the screen. The world says a lot of things about porn, but under all of them sits one sentence.
+
+*It's harmless.*
+
+Nobody gets hurt, nobody pays, nobody's betrayed. Here's that sentence in every outfit it wears.
 
 **"Porn is just entertainment. Nobody gets hurt."** Somebody always does. You can't know whether the woman on the screen wanted to be there. You can't check her age, and often the sites haven't either. In 2020 a New York Times report found videos of rape and of underage girls on the biggest porn site in the world. The big card companies cut off its payments. Within days the site yanked nearly ten million videos. It had let anyone upload, without checking who they were.
 
@@ -27,6 +31,8 @@ Some couples have agreed to an open door, and that's theirs to answer for. If yo
 **"It does a marriage no harm."** One American study followed about two thousand married people between 2006 and 2014. Some of them began watching porn between one interview and the next. By the next interview, about eleven in a hundred of those were divorced. Among those who didn't start, it was six in a hundred. The authors are careful. They can't rule out that some of those marriages were failing first.
 
 None of this is here to pile on guilt. It's here to take away your last excuse. You were lied to, and so was the woman on the screen. It was never harmless.
+
+That's good news, in a way. Something that was never harmless was never a treat you'd be giving up. And nobody's forcing you to agree yet.
 
 If that still sounds like a lecture, try a picture instead.
 
@@ -61,3 +67,5 @@ If that still sounds like a lecture, try a picture instead.
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
 
 <!-- 2026-11-30 (James: porn lies first, then the hand: 'first the super stimuli... then go after masturbation too'). Order and hand-offs updated. -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie: "It's harmless." The bold lies now read as its outfits. Hope and no-pressure close. -->

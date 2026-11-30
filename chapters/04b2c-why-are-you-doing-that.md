@@ -12,6 +12,8 @@ A girl you sort of knew in high school. She's in the bathroom mirror, back arche
 
 You know what used to happen next. The second look. The zoom. Maybe a tap to see the other nine pictures. That was a free snack for the Little Monster, the pathetic freeloader in the back room upstairs. He'd stop banging long enough to lick his fingers, and then he'd bang for more.
 
+You'd have called it harmless. *It's just a picture. Looking is free.*
+
 Here's a different reaction. Try it next time and see how it feels.
 
 **Why are you doing that?**
@@ -61,7 +63,7 @@ Notice what just happened. A minute ago she was material. Now she's a person, an
 
 Once you've seen it, you can't unsee it. The pout looks silly. The caption looks like a cry for attention. The Little Monster stops getting his snack, and you didn't have to fight anybody.
 
-You just asked a question.
+You just asked a question. So much for *looking is free.* Every look was a meal for him, and she was paying for it too. Nobody's stopping you from looking. You'll just see a girl in a bathroom now.
 
 It works on the woman in the video too. Someone got paid to point a camera at her. Ask her the same question, and watch what it does to the Little Monster's dinner.
 
@@ -76,3 +78,5 @@ One question is left. Who keeps putting it in front of you?
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
 
 <!-- 2026-11-30 REORDER (James approved the Big Monster plan: 'Apply.'). Split back out into its own chapter. -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie stated: "It's just a picture. Looking is free." Released at the close. -->

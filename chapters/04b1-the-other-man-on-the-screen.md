@@ -1,12 +1,12 @@
 # The Other Man on the Screen {#the-other-man-on-the-screen}
 
-Count the people in the video.
+You tell yourself it's you in there. *When I watch, I'm the one in the scene.* So count the people in the video.
 
 There's a woman. And in most of what men watch, there's a man. He's the one with her. He's the one she's looking at.
 
 So where are you?
 
-You're not in that room. You're outside it, alone, pants around your ankles, watching another man get what you want. You tell yourself it's you in there. It isn't. He got the woman, and he got paid. You got the view.
+You're not in that room. You're outside it, alone, pants around your ankles, watching another man get what you want. It isn't you in there. He got the woman, and he got paid. You got the view.
 
 ![](images/illustrations/other-man-outside-the-window.png){.illustration width=80%}
 
@@ -30,7 +30,9 @@ Everything in a man says he should be the one in the story. Porn sits him in the
 
 Notice what just happened. You saw the thing clearly for one second, and your first move was to find a way to keep it. The seat hasn't changed. You're still outside the window, and you're still alone.
 
-Those are the lies, and that's the seat they bought you. Say you're convinced, and you never open another video. The world has one more set of lies waiting, about what a man does on his own.
+So much for *I'm the one in the scene.* You never were. And here's the good part: the seat outside the window was never the prize, so leaving it costs you nothing. Nobody's dragging you out of it. Sit there as long as you like. You'll just know where you're sitting.
+
+Still, the men who sat there longest will tell you the seat isn't free.
 
 <!-- 2026-11-25 PROOF LOOP, new bite-sized chapter (James: a friend got off porn when he realized he was getting off on watching other men with women; 'seems chapter worthy'). The friend appears as an anonymous 'one man'; no quote is given because none was verified. James's phrase 'beta male' rendered as 'the cheap seats' (evergreen rule, no trendy slang). No outside testimony found and verified for this point; if one turns up, add it with its source. -->
 
@@ -41,3 +43,5 @@ Those are the lies, and that's the seat they bought you. Say you're convinced, a
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
 
 <!-- 2026-11-30 (James: porn lies first, then the hand: 'first the super stimuli... then go after masturbation too'). Order and hand-offs updated. -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie stated first: "When I watch, I'm the one in the scene." New close releases it and hands off to The Men Who Believed It (new order). -->

@@ -4,7 +4,9 @@
 >
 > — Ephesians 4:19
 
-Here's how a whole world gets used to a smell. In the 1990s Procter & Gamble, the company behind Tide and Pampers, made a spray that wiped out bad smells. It was built to destroy smells, not just cover them up. The company was sure it would sell like crazy.
+*It's normal. Everybody watches this stuff.*
+
+That's what a man says after he's lived with a smell too long. Here's how a whole world gets used to one. In the 1990s Procter & Gamble, the company behind Tide and Pampers, made a spray that wiped out bad smells. It was built to destroy smells, not just cover them up. The company was sure it would sell like crazy.
 
 It didn't sell.
 
@@ -95,6 +97,8 @@ You don't have to fight anything, and you don't have to hide from the world. Jus
 
 ![](images/illustrations/dirty-house-door-open-fresh-air.png){.illustration width=80%}
 
+So much for *it's normal.* Normal only means you've stopped smelling it. Nobody's making you open the window, either. The fresh air is just there whenever you want it.
+
 You'll start to smell it. And once you smell it, you'll want to know who keeps tracking it in.
 
 Some of them are proud of it.
@@ -116,3 +120,5 @@ SOURCES:
 <!-- 2026-11-30 (James, reading 'The man who lingered': 'how Lot tried giving up his own daughters to the crowd'). Genesis 19:4-8 told briefly in place, non-graphic, as proof of how far Sodom bent even the man who lingered there. -->
 
 <!-- 2026-11-30 (James: the Paris Olympics and the Last Supper). Paris 2024 opening ceremony tableau; organizers' Dionysian-feast explanation and their apology to anyone offended (Paris 2024 spokesperson, 28 July 2024) stated; French bishops' objection. James's memory that the director, Thomas Jolly, was struck by lightning is a hoax (fake AP screenshot; Full Fact, Lead Stories, August 2024), so it is not included. Vague on any sexual details. -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie stated first: "It's normal. Everybody watches this stuff." Restated and released before the hand-off. -->

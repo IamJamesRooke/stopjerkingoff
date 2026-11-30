@@ -1,3 +1,5 @@
+# (PART\*) The Lies {-}
+
 # The World's Lies
 
 > "Be careful that you don't let anyone rob you through his philosophy and vain deceit, after the tradition of men"
@@ -9,6 +11,8 @@ The flesh supplies the itch. The world supplies the reasons to scratch it.
 Picture a man with a rash. He goes to the doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!" You'd walk out and find another doctor. That's the world's whole medical advice for this itch, and you've been taking it for years.
 
 ![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
+
+Most men would swear nobody's selling them anything. *It's my own choice. I just like it.* That's the first lie, and it hides all the rest. Every reason you've ever had for scratching came from somewhere.
 
 The itch is small. The lies are far bigger, and once you believe them they move into your head and do all the talking. That's the Big Monster: every lie you were told about the habit, and every lie you told yourself.
 
@@ -24,7 +28,7 @@ If you lived alone on an island with the Little Monster, starving him would be s
 
 And the world doesn't work alone. It sells the lies. Your own mind repeats them, in your voice, at the worst moment. Your fear finishes the job: fear of a long evening with nothing to do, fear of a bad day without him, fear that you'll try and fail again. The world, your mind and your fear all push the same way. Up the stairs, with his plate.
 
-Now hear what it's been selling you.
+Here's the good news. A lie only works while you believe it. Once you see it, it's finished, and you don't have to fight anything. Nobody's asking you to stop yet, either. Just listen to what the world's been selling you.
 
 <!-- SOURCES (Chapter 4): every quote below is from the research files; check each against its page before publishing.
 - NO LONGER QUOTED in the body (cut 2026-11-18): "Virtually every man and almost as many women have tried it." — John Piper, "Missions and Masturbation", https://www.desiringgod.org/articles/missions-and-masturbation. Confirmed word for word on desiringgod.org, 2026-11-14 (research/quote-verification.md), and restored as a quote.
@@ -111,3 +115,5 @@ Now hear what it's been selling you.
 <!-- 2026-11-29 PROOF LOOP (g) (James, reading this section: 'still not convinced that masturbation is bad'; make it MORE clear that masturbation is porn, a film in your mind; porn is the same but more vivid; porn is cheating and simping). First fair point now carries the chain with plain reasons beside the verse: the hand needs the film; the film is porn you direct; the woman isn't yours (best-friend test); single men: simping alone. Not quoted back to James. -->
 
 <!-- 2026-11-29 SPLIT (James: 'chapter 15 is too long and needs to be split'). The World's Lies split into three bite-sized chapters at its seams: The World's Lies (opening, Who's behind it), The Lies About the Hand (six lies, the opposite lie, the quiet pulpit) and The Film in Your Head (the two fair points and the chain). Source notes for all three stay in 04-the-worlds-lies.md. -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Part opener. Lie added: "It's my own choice. I just like it." Hope and no-pressure close. -->
