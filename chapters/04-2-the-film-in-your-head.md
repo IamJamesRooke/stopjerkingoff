@@ -10,15 +10,23 @@ Don't take that on faith. Check what's playing while you do it. Almost always, i
 
 Now ask who's in it. Not your wife, or she wouldn't need to be imagined. If you have a woman, somebody else is standing in her place. Tell her the truth one night: tonight it starred her best friend. She'd call that cheating, and you'd have nothing to say back.
 
+![](images/illustrations/worlds-lies-her-best-friend.png){.illustration width=80%}
+
 If you're single, it's still a grown man giving his heat and his evening to a woman who doesn't know his name and will never give a thing back. Men have a word for that. It's simping, done alone in the dark.
 
+![](images/illustrations/worlds-lies-simping-alone.png){.illustration width=80%}
+
 So the chain runs straight. The hand needs the film. The film is porn. Porn is a woman who isn't yours. Ask yourself how often it's ever happened with no film at all, and you have your answer.
+
+![](images/illustrations/film-the-chain.png){.illustration width=80%}
 
 The Catholic Church goes further. It teaches that the act is wrong in itself, because sex was made to join a husband and wife. Many Protestant pastors get to the same place through Jesus's words about the look.
 
 Second, the numbers. I have to borrow from porn here, because porn is what gets studied. In one 2017 study of adults who watch porn, nearly nine in ten weren't compulsive in the sense a clinic uses. About one in eight used porn little and still felt great distress over it. If that's you, the war has hurt you as much as the habit. This book means to end both. It doesn't call every man with the habit a clinical addict. Its judgment is moral, not medical. And you didn't pick up a book with this title because you were fine.
 
 None of this is a ban. You can still do it tonight, and nobody's stopping you. Just know who's asking. It's the pipsqueak upstairs, and he's hungry.
+
+![](images/illustrations/film-hungry-pipsqueak.png){.illustration width=80%}
 
 One of the world's lies wears a white coat, and it gets quoted more than the rest. It's worth a closer look.
 
@@ -36,6 +44,8 @@ Take the medical part as true. Now look at the rest of what gets said in the doc
 
 The experts don't even agree among themselves. The manual American psychiatrists use, the DSM-5, doesn't list porn or sex addiction at all. The World Health Organization does. Since 2019 its list of diseases, the ICD-11, has included compulsive sexual behavior disorder. So when you hear that the experts say it's fine, ask which experts.
 
+![](images/illustrations/film-which-experts.png){.illustration width=80%}
+
 Then ask what year it is. Expert verdicts move with the times.
 
 - In 1973 the American Psychiatric Association voted homosexuality off its list of mental disorders. The year before, it was on it.
@@ -44,11 +54,15 @@ Then ask what year it is. Expert verdicts move with the times.
 
 This book won't argue any of those calls. Just notice that the experts keep moving. A verdict that changes with the decade is a reading of the times, not a first principle. You can't build a life on it.
 
+![](images/illustrations/film-weathervane.png){.illustration width=80%}
+
 ### Experts have monsters too {-}
 
 Then ask whose life is backing the advice. Picture a man who finally tells a counselor about his habit. The counselor tells him it's not really that bad. A few sessions later, the counselor is cheering on his idea of a threesome with his girlfriend. Is that medicine? Or is it somebody feeding the same monster, telling him what they tell themselves?
 
 Experts are people. They live in the same world and hear the same pitch. A white coat doesn't keep the Little Monster out. In 2018 the cheating website Ashley Madison surveyed its own members, and among the women, medical workers were the biggest group. That's a company talking about its customers, not a study, so take it lightly. Still, the coat didn't keep them off the site. In a 1977 national survey of American psychologists, about twelve in a hundred of the men admitted sexual contact with their own patients, something their own profession forbids. And a verdict on what's right and wrong is an opinion, even when a doctor gives it. It isn't a lab result.
+
+![](images/illustrations/doctor-experts-have-monsters-too.png){.illustration width=80%}
 
 At least Dr. Scratchmore's name gives him away. Plenty of counselors help men get free, and if you need one, go find one. Just pick one whose life matches the advice.
 
@@ -57,6 +71,8 @@ At least Dr. Scratchmore's name gives him away. Plenty of counselors help men ge
 None of this makes the Christian the better man. Plenty of people picture Christianity as a club that thinks it's better than you and knows it, like the smug Globo Gym team in the comedy *Dodgeball* that says, "We're better than you, and we know it!" That's not what it teaches. It says everybody's messed up. We've all done wrong, helped somebody else do it, or sat on our hands when we should have acted. Paul wrote that "all have sinned," and that "the wages of sin is death." So everyone needs forgiveness: the counselor, the doctor and you.
 
 Forgiveness has a door, and the door is admitting it. John wrote, "If we say that we have no sin, we deceive ourselves." A man who's sure he's doing nothing wrong can't be forgiven, because he isn't asking. That goes for the man in the white coat too. "It's natural, it's fine" can be a diagnosis. It can also be a man letting himself off before anyone asked.
+
+![](images/illustrations/film-the-door.png){.illustration width=80%}
 
 If you don't believe, you know this from every recovery program there is. Step one is admitting you have a problem. Nobody fixes what he won't name.
 
