@@ -1,8 +1,20 @@
 # The Devil's Data Scientists {#the-devils-data-scientists}
 
-The picture that stops your thumb on the feed isn't there by luck. Neither is the video that starts playing on its own at midnight, or the next face on the dating app. Putting it in front of you is a job. Somebody has that job, with a desk and a salary.
+Picture the devil at work. Forget the horns and the pitchfork. Picture a clerk in a back office, with a file on every man alive.
 
-## The business {-}
+He pulls yours. He reads what you looked at last Tuesday at one in the morning. He knows your weak hour: Sunday night, when the week ahead sits on your chest. He knows which faces stop your thumb and which ones you scroll right past. He knows you're sick of your job, a little lonely, and that a woman laughing into the camera gets you every time.
+
+So he builds your bait. Not bait for men in general. Bait for you. He sets it where you'll walk past it, at the hour you'll be weakest, and he waits.
+
+Now picture him doing that for every man on earth. Billions of files, every night, each one cut to fit. Even the devil would need help.
+
+![](images/illustrations/data-scientists-devil-clerk.png){.illustration width=80%}
+
+Here's the thing. He's got it.
+
+## Somebody else does it for him {-}
+
+The picture that stops your thumb on the feed isn't there by luck. Neither is the video that starts playing on its own at midnight, or the next face on the dating app. Putting it in front of you is a job. Somebody has that job, with a desk and a salary.
 
 The porn site, the dating app and the feed all earn the same way. Not by pleasing you. By keeping you there. Every extra minute is money, so every extra minute is somebody's target for the quarter.
 
@@ -10,13 +22,15 @@ In 2017 the head of Netflix told his investors who the real competition was. Sle
 
 He wasn't joking. Your sleep is the last piece of your day nobody's sold yet.
 
-## They take notes {-}
+## The file on you {-}
 
-So they watch. What you click. What you skip. Where your thumb slows down. What hour you show up, and how long you stay.
+So they keep the file the clerk would have kept. What you click. What you skip. Where your thumb slows down. What hour you show up, and how long you stay.
 
 In 2019 three researchers checked more than twenty-two thousand porn sites. Ninety-three in a hundred were passing data about their visitors to some other company. On about half, the web address alone gave away what the man had gone looking for. A private window made almost no difference.
 
-Then the machine goes to work. It tries one thing after another on millions of men, and keeps whatever held them longest. Nobody at the company has to know your name. The machine just learns what makes your thumb stop, and serves more of it tomorrow.
+Then the machine reads the file. It's called a recommendation engine, and it's very good at its job. In 2015 two of Netflix's own engineers wrote that about four out of every five hours people watched there came from what the service recommended. In 2018 the man in charge of YouTube's product said recommendations drove more than seven in ten minutes watched on the site. You think you're choosing. Mostly, you're being served.
+
+It tries one thing after another on millions of men, and keeps whatever held them longest. Nobody at the company has to know your name. The machine just learns what makes your thumb stop, and serves more of it tomorrow.
 
 Back in the house, it comes to this. You know the Little Monster's menu. They know it better. They run a whole kitchen across town, cooking for him, and delivery is free.
 
@@ -28,9 +42,9 @@ Some preachers have a line about the devil. He doesn't need to destroy a man if 
 
 To distract a man, you only need to know his bait. For one man it's the bottle. For another it's the bet. If you're reading this book, yours is lust.
 
-In the old stories, the tempter had to study his man. Nobody guesses anymore. You've been filling in the form yourself, one click at a time, for years. So the trap in your pocket isn't a trap for men in general. It was cut to fit you.
+In the old stories, the tempter had to study his man for years, watching for the crack. Nobody has to watch anymore. You fill in the file yourself, one click at a time, and a computer reads it overnight. So the trap in your pocket isn't a trap for men in general. It was cut to fit you.
 
-The tempter has help now. Engineers, with bonuses.
+The tempter has help now. Engineers, with bonuses. They don't have to believe in him. They only have to hit their numbers, and their numbers go up every time you feed the Little Monster.
 
 ## What it means {-}
 
@@ -61,3 +75,5 @@ No drawing yet. -->
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
 
 <!-- 2026-11-30 (James: 'The intro doesn't make sense isolated'). Opening rewritten to stand alone and still answer the previous chapter's closing question. -->
+
+<!-- 2026-11-30 (James: 'thin; doesn't start with the drama of the devil reading everybody's mind and giving them their own personal bait; then he doesn't have to because data analysts do that'). Rebuilt around that arc: the clerk with a file on every man; the turn; the business; the file and the recommendation engine; bait cut to fit. Sources added: Gomez-Uribe and Hunt, 'The Netflix Recommender System', ACM Transactions on Management Information Systems, 2015 (about 80% of hours streamed come from recommendations); Neal Mohan, YouTube chief product officer, CES January 2018, as reported by CNET (recommendations drive more than 70% of watch time). -->

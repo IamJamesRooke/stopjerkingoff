@@ -3311,6 +3311,37 @@ def batch41(OUT):
     s+=T(525,122,"on the screen",16,"#141414")
     s+=TAIL; open(OUT+"worlds-lies-same-film.svg","w").write(s)
 
+def batch42(OUT):
+    W,H=680,440
+    # The devil as an overworked clerk buried in files, one marked YOU (The Devil's Data Scientists)
+    s=head(W,H,"#FFF6E5")
+    s+='<line x1="20" y1="400" x2="660" y2="400"/>'
+    # mountains of files
+    import random
+    random.seed(7)
+    for col,(x0,n) in enumerate([(30,9),(110,12),(470,11),(560,8)]):
+        for k in range(n):
+            y=392-k*24
+            dx=random.randint(-6,6)
+            s+=f'<rect x="{x0+dx}" y="{y-20}" width="80" height="22" rx="3" fill="#F2C14E"/>'
+    # desk
+    s+='<rect x="220" y="300" width="240" height="20" fill="#9C6B3C"/><line x1="240" y1="320" x2="240" y2="398"/><line x1="440" y1="320" x2="440" y2="398"/>'
+    # devil clerk
+    dx,dy=340,210
+    s+=f'<path d="M{dx-30},{dy+34} C{dx-50},{dy+60} {dx-46},{dy+90} {dx-36},{dy+92} L{dx+36},{dy+92} C{dx+46},{dy+90} {dx+50},{dy+60} {dx+30},{dy+34} Z" fill="#E0463A"/>'
+    s+=f'<circle cx="{dx}" cy="{dy}" r="34" fill="#E0463A"/>'
+    s+=f'<path d="M{dx-26},{dy-24} l-8,-26 l20,16 Z M{dx+26},{dy-24} l8,-26 l-20,16 Z" fill="#E0463A"/>'
+    s+=f'<circle cx="{dx-12}" cy="{dy-4}" r="8" fill="#fff"/><circle cx="{dx+12}" cy="{dy-4}" r="8" fill="#fff"/>'+dot(dx-12,dy-2,3)+dot(dx+12,dy-2,3)
+    s+=f'<path d="M{dx-22},{dy-16} l14,6 M{dx+22},{dy-16} l-14,6" stroke-width="3"/>'
+    s+=f'<path d="M{dx-10},{dy+18} q10,-8 20,0" stroke-width="3"/>'
+    s+=f'<path d="M{dx+40},{dy-20} q6,8 0,16" stroke="#33A3D6" stroke-width="4"/><path d="M{dx-42},{dy-14} q-6,8 0,16" stroke="#33A3D6" stroke-width="4"/>'
+    s+=f'<path d="M{dx-34},{dy+60} L{dx-70},{dy+88}"/><path d="M{dx+34},{dy+60} L{dx+70},{dy+88}"/>'
+    # folder YOU on desk
+    s+='<rect x="380" y="282" width="70" height="20" rx="3" fill="#FF3B30"/>'+T(415,297,"YOU",14,"#fff")
+    s+='<rect x="236" y="282" width="70" height="20" rx="3" fill="#F2C14E"/>'
+    s+=T(340,70,"BILLIONS OF FILES.",28,"#141414")+T(340,104,"EVERY NIGHT.",24,"#FF3B30")
+    s+=TAIL; open(OUT+"data-scientists-devil-clerk.svg","w").write(s)
+
 if __name__=="__main__":
-    which=sys.argv[2:] or ["5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41"]
+    which=sys.argv[2:] or ["5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42"]
     for b in which: globals()["batch"+b](OUT)
