@@ -32,7 +32,11 @@ Take the price off sex, and something else changes. A woman no longer needs the 
 
 You know the type. He's tall, he's sure of himself, and he's never short of a woman. He doesn't have to stay, so he doesn't. A few men like him get a feast. A lot of good men get a phone.
 
-Dating apps put a number on it. In 2016 researchers in London set up test profiles on one of the big ones. The men's profiles got a match back from about one woman in every 170 they liked. The women's profiles matched with about one man in ten.
+The dating sites have put numbers on it. In 2009 one of the big ones, OkCupid, published its own data. Its women had rated four men in five as worse-looking than average. The men they rated best got eleven times as many messages as the men they rated worst.
+
+In 2016 researchers in London set up test profiles on Tinder. The men's profiles got a match back from about one woman in every 170 they liked. The women's profiles matched with about one man in ten.
+
+Put those together and you get the picture every single man already knows. A few men get most of the attention. Most men get very little.
 
 ![](images/illustrations/world-the-feast.png){.illustration width=80%}
 
@@ -112,3 +116,5 @@ NEW SOURCES:
 - Busby, Carroll and Willoughby, 'Compatibility or restraint? The effects of sexual timing on marriage relationships', Journal of Family Psychology 24(6):766, 2010, DOI 10.1037/a0021690; figures from BYU News, 21 Dec 2010, https://news.byu.edu/news/good-things-come-couples-who-wait (2,035 married individuals; stability 22% higher, satisfaction 20%, sexual quality 15%, communication 12%; middle group about half as strong; controlled for religious involvement).
 - Tyson, Perta, Haddadi and Seto, 'A First Look at User Activity on Tinder', arXiv 1607.01952, July 2016 (preprint; Queen Mary University of London): test male profiles matched 0.6% of likes, female 10.5%. 'One in 170' rounds 0.6%. Not company data; small set of test accounts in two urban areas, per the authors.
 Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second victim quote. Old chapter in git. -->
+
+<!-- 2026-11-30 (James: 'That's easily verified. All dating sites are like that. A few men get everything. Most men get nothing.'). Added OkCupid's own data: Christian Rudder, 'Your Looks and Your Inbox', OkTrends (OkCupid blog), 17 Nov 2009, archived copy at https://gwern.net/doc/psychology/okcupid/yourlooksandyourinbox.html ('women rate an incredible 80% of guys as worse-looking than medium'; 'the most attractive guys get 11x the messages the lowest-rated do'). Company data, not peer-reviewed, one site, 2009. Tinder named (the paper names it). Bruch and Newman 2018 (Science Advances) checked: it shows a desirability hierarchy and that both sexes message up about 25%, but reports no sex difference in how concentrated attention is, so it is not used. Wording kept at 'a few men get most of the attention, most men get very little', not 'nothing'. -->
