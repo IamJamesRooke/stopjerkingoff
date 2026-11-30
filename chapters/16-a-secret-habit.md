@@ -40,6 +40,8 @@ That's one evening. Over the years the secret does four things.
 
 **It splits you in two.** There's the man people meet, and there's the man behind the door. The first spends his energy making sure nobody meets the second. The wall leaks. What a man does in private seeps out in public. C.S. Lewis, writing to a man about this very habit, said that "almost the main work of life is to come out of our selves, out of the little dark prison we are all born in." A secret is that prison with the bolt on the inside.
 
+![](images/illustrations/locked-door-two-men.png){.illustration width=80%}
+
 **It sets you against your own side.** A secret has to be guarded against somebody. This one is guarded against the people who are for you: your wife, your friends, your children. That's a small betrayal, repeated every day. The free man is done with it. He's on the same side as the people who love him.
 
 A man with a secret can't be fully known. And he never feels fully loved, because he's always thinking, "You wouldn't say that if you knew."
@@ -59,6 +61,8 @@ The secret leaks into everything. He turns down the mission trip, lets someone e
 Paul wrote to the Christians in the city of Ephesus, "Have no fellowship with the unfruitful deeds of darkness, but rather even reprove them." To reprove a thing is to show it up for what it is. And he goes on: "But all things, when they are reproved, are revealed by the light, for everything that reveals is light."
 
 In the dark this habit looks big, and it looks like yours alone. In the light it's a small, dull thing that millions of men do, for no gain at all.
+
+![](images/illustrations/locked-door-small-in-the-light.png){.illustration width=80%}
 
 You're already bringing it into the light, one piece at a time. That's why it's shrinking.
 

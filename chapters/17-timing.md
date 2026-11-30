@@ -40,6 +40,8 @@ One piece of getting ready is worth doing now. Look at the three weeks after you
 
 None of it has to put you off. You just need to see it coming. The man who expects the quiet hotel room, and knows he's missing nothing in it, strolls straight through.
 
+![](images/illustrations/timing-the-hotel-room.png){.illustration width=80%}
+
 So the time is the day you reach the final step, whatever kind of week that turns out to be. That's what Paul meant by "now": the day you've set, not some better week.
 
 That leaves the fear under all the others. Once the habit's gone, will you miss it?
@@ -78,6 +80,8 @@ Paul once put a question to the Christians in Rome about their old life: "What f
 
 Nobody warns you about this one. The things that used to pull at you start to look cheap. The billboard, the song, the bedroom scene stuffed into a film to sell tickets. They may hit you the way a fryer hits a man who's quit junk food. The women don't look cheap. The sell does. You see how hard somebody's working to use your appetite against you, and how little he thinks of you. You won't fight it. You'll flip the page, a little disgusted, and get on with your day.
 
+![](images/illustrations/timing-the-cheap-sell.png){.illustration width=80%}
+
 ## The one danger left {-}
 
 The one danger left from outside is other men.
@@ -89,6 +93,8 @@ Strange thought. Every man who never picked the habit up is glad he didn't. Most
 It makes no difference which room you look in. The man with the porn, the man with the hand and the man with a new woman every month are one man. He isn't satisfied.
 
 He doesn't approve of himself either. If he knew you'd walked out, HE WOULD ENVY YOU.
+
+![](images/illustrations/timing-he-would-envy-you.png){.illustration width=80%}
 
 ## Who is doing without? {-}
 

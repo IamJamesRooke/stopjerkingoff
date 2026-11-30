@@ -20,6 +20,8 @@ Tomorrow isn't yours yet.
 
 What you've been given is today.
 
+![](images/illustrations/now-today.png){.illustration width=80%}
+
 So practice one thing. Maybe this week, a thought will bob up: "I could, just now." A second later you'll catch it and think, "That's not me. That's leftover noise from a thing I'm done with." Then comes a small burst of gladness. The thought doesn't give orders anymore. That's another moment of knowing you're free, and you can have it as often as you like.
 
 If you're a Christian, there's a second half. You don't just watch your thoughts go by. You hand them over. If you're not a believer, the watching half is still yours: notice the thought, name it, let it pass. It works all the same.
@@ -33,6 +35,8 @@ You've got your space back: the hours, the energy and the attention the habit us
 For a Christian that means God first. Not as a guard posted at the door, but as the one you were made to enjoy. Pray like a man with nothing to hide, because you've got nothing to hide. Open the Bible because you want to. Sit in church without feeling like a fraud in a pew.
 
 For any man it means the people in front of you. Your wife, who's owed the whole of you now, and who may need time. Your children, who get a father who isn't half elsewhere. Your friends, your work, and the thing you always meant to build. No wife, no children? The list isn't any shorter. It starts with the friends you let drift.
+
+![](images/illustrations/now-the-people-in-front-of-you.png){.illustration width=80%}
 
 If you're not a believer, here's one honest suggestion, and then I'll leave it alone. This book has leaned on an old book from start to finish, and that book has been describing men like you for three thousand years. Ask where those ideas came from. Read the Gospel of Mark. It's the shortest of the four accounts of Jesus's life, and you can read it in an evening. Or pray once, even if you aren't sure anyone's listening: "God, if you're there, show me." You've got nothing to lose. You've just learned that about lust.
 
@@ -49,6 +53,8 @@ That's bigger than quitting a habit. You'll be growing into it for the rest of y
 This book is open. You may copy it, print it, translate it and hand it around without asking anyone. It came the same way, from Allen Carr through the people behind EasyPeasy, and the Attribution page has the details. Jesus put the principle in one short sentence when he sent his disciples out: "Freely you received, so freely give."
 
 So tell one man. You already have his name. Send him the book with one line: "This worked for me." Don't preach it and don't argue it. The men who need it will read it in the dark, alone, the way you probably did.
+
+![](images/illustrations/now-tell-one-man.png){.illustration width=80%}
 
 Lust has been made normal, and the whole machine runs on one fuel: men who can't look away. Every man who walks out stops paying for it. It ends one free man at a time, and you're one of them now.
 

@@ -17,6 +17,8 @@ So, fathers, a few suggestions.
 - **Speak before the world does.** One man who was caught at ten, and now talks about it publicly, tells parents to "be the first presenter of truth to your children." If you wait until you've caught him, you're already late. The conversation starts as a trial.
 - **Tell him the truth about the trap.** Tell him desire is good and God-made. Tell him this habit hijacks it, promises relief and delivers an itch, and that nearly every man who starts wishes he hadn't. This book is the long version. Give him the ten-minute one.
 - **Tell him your own story,** as much of it as is fitting. Nothing takes the shame out of a boy faster than finding out his father's been there and gotten out.
+
+![](images/illustrations/parents-his-fathers-story.png){.illustration width=80%}
 - **Never spy and then explode.** If you find something, wait a day. Then talk to him the way you wish someone had talked to you.
 - **Use ordinary sense about screens.** Fences don't free a man. But a twelve-year-old alone with a screen behind a shut bedroom door isn't being trusted. He's been abandoned to it. Phones out of bedrooms at night is plain parenting, and a good rule for the adults too.
 - **Warn him about the stranger who asks for a picture.** A stranger who looks like a pretty girl may write to your son and ask for a picture. If the boy sends one, the "girl" turns out to be a criminal who demands money and threatens to show the picture to everyone he knows. In the early 2020s the FBI counted more than twelve thousand victims of this in under two years. Most were boys of fourteen to seventeen, and at least twenty of them took their own lives. Tell your son before it happens. Tell him that if it ever does, he can come straight to you and he won't be shamed.
@@ -35,6 +37,8 @@ Say it calmly. Don't make it the worst sin in the catalog, and don't make it a n
 Lead with hope. Your men are already experts in guilt, and guilt is what sends them back up the stairs. Be careful with the usual tools. Pledges, weekly check-ins and streak charts all assume the man wants it and must be stopped. Aim past behavior at belief. A man who no longer wants it doesn't need restraining.
 
 If a man comes to you and confesses, remember what it cost him to knock on your door. Thank him first.
+
+![](images/illustrations/pastors-thank-him-first.png){.illustration width=80%}
 
 If you hear confessions, you know how often this comes through the grille. A man who confesses the same sin every month may need more than absolution and a penance. He may need the trap explained. This book can do that.
 
