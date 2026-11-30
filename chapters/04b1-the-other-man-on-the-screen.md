@@ -16,6 +16,8 @@ Look at how the camera works. It isn't filming her for you. It keeps cutting bac
 
 Try telling your buddies. "What'd you do last night?" "Watched some guy's privates for twenty minutes. Really got me fired up." You'd never live it down. And yet that's the evening, said plainly.
 
+Your buddies would have a word for it, too, and it wouldn't be kind. This book won't use it, because the point isn't who anybody loves. The point is you. If you're a man who likes women, ask yourself the plain question. Is this what you want? Night after night, the habit has had you getting fired up at the sight of another man. You never chose that. It crept in one video at a time, while you thought you were looking at her.
+
 One man said that single thought helped him quit porn. No sermon did it, and no scare. He just couldn't stop seeing it.
 
 Try that in any other part of life. A hungry man goes to a restaurant to watch a stranger eat a steak.
@@ -47,3 +49,5 @@ Still, the men who sat there longest will tell you the seat isn't free.
 <!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie stated first: "When I watch, I'm the one in the scene." New close releases it and hands off to The Men Who Believed It (new order). -->
 
 <!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Varied the close. -->
+
+<!-- 2026-11-30 (James, from a friend: getting hard watching another man is 'borderline gay'; 'so if you're heterosexual, is this what you want?'; 'without making jabs at gay people, it's not the purpose of the book'). One paragraph: the buddies' unkind word is named as unused; the question is put to the reader as what he wants. No label, no jab. -->
