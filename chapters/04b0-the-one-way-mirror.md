@@ -1,6 +1,6 @@
 # The One-Way Mirror {#the-one-way-mirror}
 
-Here's a picture. An old peep show. A row of booths, and in each one a window of one-way glass. On the other side is a woman who can't see who's watching. Men pay, step in, and do their business in the dark.
+Here's a picture from your grandfather's day: the peep show. It was a row of small booths in a back-street shop. A man dropped coins in a slot, and a window opened onto a woman on the other side of one-way glass. He could see her. She couldn't see him. When the coins ran out, the window closed. Men paid, stepped in, and did their business in the dark.
 
 Now find out she wasn't there by choice. Somebody forced her. Every man in those booths was getting off on a crime.
 
