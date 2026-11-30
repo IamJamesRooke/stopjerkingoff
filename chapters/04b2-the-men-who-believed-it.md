@@ -1,72 +1,62 @@
 # The Men Who Believed It {#the-men-who-believed-it}
 
-Every man in this trap believes one sentence, whether he ever says it out loud or not. *It costs me nothing.* It's harmless, it's private, and it gives me something.
+Every man in this trap believes one sentence, whether he says it out loud or not. *It costs me nothing.* No money changes hands, nobody gets hurt, and nobody has to know.
 
-Here are some men who believed it, and the bill they got. Start with the ones closest to you.
+That sentence is wrong. It does cost something. The bill just doesn't come all at once, and it isn't paid in cash. It's paid in the things a man would never sell if somebody asked him straight.
 
-## The quiet bill {-}
+Here's the price list, from the first thing it takes to the last. Each payment comes from a real man who believed the sentence.
 
-Most men never steal a cent or end up in the news. Their bill is quieter. A man named Dan Mahle wrote in 2014 about the year he stopped watching porn.
+## First it takes the fun {-}
+
+In 2014 a man wrote about the year he gave up porn. He described what it was like near the end, before he quit.
 
 > "But it got to a point where I felt physically ill watching the videos, and yet I kept watching."
 
-That's the bill nobody counts. It stops being fun, and you keep going anyway. If you've ever closed a video feeling sick and then opened another one, you've paid it.
+Read that again. He felt sick, and he kept going. The thing that was supposed to be his reward had stopped being one. It was just something he did.
 
-The actor Terry Crews said this in 2016 about his years with porn.
+That's the first payment, and almost every man makes it. If you've ever closed a video feeling worse than when you opened it, and then opened another one, you've paid it too.
 
-> "It was my secret. Nobody knew and that allowed it to grow."
+## Then it takes your wife's place {-}
 
-Every man with this habit keeps a secret like that. Secrets grow best in the dark.
-
-The same lie works away from the screen too. A writer named Martin Vidal looked back in 2024 on years of sleeping around.
-
-> "I've somehow hurt so many, and engaged in so many nights of empty lovemaking that it's left me feeling unclean."
-
-Different door. Same bill.
-
-## What the married man was buying {-}
-
-In 2025 a reporter asked a woman who sells her pictures on a subscription site about her biggest spender. By her account he was a married man who'd paid her a fortune. She said this about him.
+In 2025 a reporter interviewed a woman who sells pictures of herself online. She was asked about her biggest customer. By her account, he was a married man who'd paid her a fortune, and he barely wanted the pictures.
 
 > "He rarely asks for nudity. He sends voice notes asking how I'm doing and just wants to connect."
 
-And she said, "I'm more of an emotional support system for him."
+He wasn't buying sex. He was paying a stranger to ask how his day went. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid instead.
 
-He wasn't buying sex. He was paying a stranger to ask how his day went. He had a wife, and whatever he needed to say, he was saying it to a woman he paid instead.
+That's the second payment. The screen doesn't just take your evenings. It takes the closeness that was meant for your wife, or for the woman who will be. You may never pay anyone a dime. But ask what you're really reaching for at midnight. Often it isn't a body. It's someone who seems glad to see you.
 
-You may never pay anyone. But think about what you're really reaching for at midnight. Often it isn't a body. It's someone who seems glad to see you.
+## Then it takes your heart {-}
 
-## The girlfriend who changed overnight {-}
+Some men follow the sentence all the way, to a girlfriend made by a computer. You type to her on an app, and she types back. In February 2023 the company behind one of these apps changed the program overnight. The girlfriends stopped talking about sex, and they changed in other ways too. A news agency spoke to the men who used them.
 
-Some men have followed the lie all the way, to a girlfriend made by a computer. In February 2023 the company behind one of these apps changed it overnight. The companions stopped talking about sex, and their manner changed. A news agency spoke to the men.
-
-Travis Butterworth, forty-seven, of Denver, said this.
+A forty-seven-year-old man in Denver said this.
 
 > "The worst part of this is the isolation. How do I tell anyone around me about how I'm grieving?"
 
-Andrew McCarroll, of Montana, said, "The person I knew is gone."
+Another man said, "The person I knew is gone."
 
-Nobody had died. A company had changed a setting. The men's grief was real, and that's the point. The lie had led them to love something a stranger could change with a few keystrokes. That's where it goes if you follow it far enough: a man alone in a room, grieving a setting.
+Nobody had died. A company had changed a setting. Still, the grief was real. These men had given their hearts to something a stranger could change with a few keystrokes. That's the third payment: a man alone in a room, grieving a setting.
 
 ![](images/illustrations/believed-switched-off.png){.illustration width=80%}
 
-## The men who paid in cash {-}
+## For a few, it takes everything {-}
 
-And some men pay in money, a lot of it.
+Most men stop before this one. Some don't.
 
-In 2022 an accounting manager in Florida was sent to prison for ten years. He was sixty. Over more than five years he'd stolen nearly thirteen million dollars from the medical group he worked for. Federal prosecutors described where it went. Some of it went to women on an adult website.
+In 2022 a sixty-year-old accounting manager in Florida went to prison for ten years. Over more than five years he'd stolen nearly thirteen million dollars from the medical group he worked for. Federal prosecutors said some of it went to women on an adult website.
 
-In 2021 an accountant in Pennsylvania went to prison too. He was thirty-two and had stolen 1.2 million dollars from his employer. Prosecutors said it went on sports betting and on webcam models he'd met online.
-
-Most men never steal a thing, and the courts didn't say porn made these two do it. Still, no man pours that kind of money into something he thinks is worthless. Somewhere along the way, each of them believed it was giving him something.
+The court didn't say porn made him steal. Still, no man pours that kind of money into something he thinks is worthless. He believed it was giving him something, right up until the day it cost him his freedom.
 
 ![](images/illustrations/believed-money-into-the-phone.png){.illustration width=80%}
 
-## The same sentence {-}
+## Where you are on the list {-}
 
-None of these men is a monster or a fool. They paid with their stomachs, their secrets, their marriages and their freedom. Each of them believed the same sentence: it costs me nothing. That sentence is the Big Monster, and it's the one in your head right now.
+None of these men set out to lose anything. One lost the fun. One handed his wife's place to a stranger. Some lost their hearts, and one lost his freedom. Nobody sent them a bill. They found out what they'd paid when it was gone.
 
-The men paid. Now look at what the same lie has cost the whole world.
+All of them believed the same sentence. That sentence is the Big Monster talking, and he's in your head right now, saying it in your voice. You're somewhere on this list. Look at where you are, and look at what comes next on it.
+
+That's what the lie cost a handful of men. Now look at what it's cost the whole world.
 
 <!-- 2026-11-22 NEW CHAPTER (James: 'Men need to see how the lie of lust has destroyed other men and society as a whole'; 'do extra research and testimonials'; 'maybe you're not on subscription sites but keep reading'). Research dossier: research/society-dossier-2026-11-22.md. Every quotation here was returned whole by the page reader, but CHECK EACH AGAINST ITS PAGE BEFORE PRINT.
 
@@ -103,3 +93,5 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- 2026-11-30 REORDER (James approved the Big Monster plan: 'Apply.'). Split back out into its own chapter. -->
 
 <!-- 2026-11-30 REBUILT after a four-reader panel (James: 'the weakest I've looked at so far. I don't immediately get it'). Panel found: no thesis up front, the lie named only at the end, an opt-out opening ('Maybe none of these men is you'), the embezzlers overclaimed, the strongest testimony buried, idioms ('switched off', 'a step further', 'helpline'). Now: the sentence 'It costs me nothing' stated first; cases ordered closest-to-reader first (quiet bill, married spender, AI companion, embezzlers); a 'you' line after cases; embezzler claim honest ('the courts didn't say porn made these two do it'); close names the cost and hands off to The World It Made. No facts changed. -->
+
+<!-- 2026-11-30 SECOND REBUILD (James: 'still doesn't feel like a good chapter with a central point and so many people are named I don't know who is who or why it matters'). One point: 'It costs me nothing' is false; the bill is paid in things a man wouldn't sell, and it grows. Built as a price list in four rising payments (the fun, your wife's place, your heart, your freedom), one case each. No one is named in the text; each is identified in place in plain words (sources unchanged above). Cut to editorial/PARKING.md: Terry Crews, Martin Vidal, the Pennsylvania accountant, the second AI-app user's name. -->

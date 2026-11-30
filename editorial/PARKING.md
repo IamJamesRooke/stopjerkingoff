@@ -2121,3 +2121,11 @@ In 2024 Ariana Grande sat down with a radio host to talk about her new album. Sh
 ## Cut from The Lies About Porn, 2026-11-30 (duplicate of The One-Way Mirror's healthy-woman rung)
 
 And when it's her own choice, she's been fed a lie of her own: that her worth is her body, and men's hunger is a way to make a living. What ruins the man who watches ruins the woman who's watched.
+
+
+## 2026-11-30 Cut from The Men Who Believed It (second rebuild, James: too many named people, no central point)
+
+- Terry Crews, Good Morning America, 25 Feb 2016: "It was my secret. Nobody knew and that allowed it to grow." Book line after it: "Every man with this habit keeps a secret like that. Secrets grow best in the dark."
+- Martin Vidal, Human Parts (Medium), 29 Oct 2024, on years of sleeping around: "I've somehow hurt so many, and engaged in so many nights of empty lovemaking that it's left me feeling unclean." Book line: "Different door. Same bill."
+- Pennsylvania accountant (Christopher May), 2021: thirty-two, stole $1.2 million from his employer; prosecutors said it went on sports betting and webcam models he'd met online. DOJ EDPA, 18 May 2021.
+- Names in text removed (sources kept in the chapter's notes): Dan Mahle, Travis Butterworth, Andrew McCarroll.
