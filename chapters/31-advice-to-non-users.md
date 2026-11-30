@@ -16,6 +16,8 @@ This part is for you, and it's about you. It isn't about how to help him.
 
 **It was never about you.** He almost certainly carried it into the marriage from his teens, like a suitcase he never unpacked, before he knew your name. It's no verdict on your looks, your body or how often you say yes. Men married to women they adore are caught in it. One pastor's wife, writing about her husband's pornography, put the first question in six words: "Am I not enough for him?" She went on, "I felt ugly and unwanted." You were never the measure. If he's seemed far away in the bedroom, that came from the habit too. It's not your fault.
 
+![](images/illustrations/beside-him-the-suitcase.png){.illustration width=80%}
+
 **You are owed the truth.** One full, honest account: what, for how long, and whether anyone else was involved. He gives it once and whole, not in pieces. You decide how much detail you want. You may ask questions later, and he answers them.
 
 **You set the pace.** He may stop in a day. Trust comes back more slowly, and you don't have to hurry it to reward him. If you want to see his phone, ask, and he should show you. If you don't want that job, don't take it. You're not responsible for whether he stays free, and a fall of his is never your fault.
@@ -37,6 +39,8 @@ If you're his wife, none of this is your job. Skip it if you like. For anyone wh
 He knows.
 
 He's known for years, and he's preached himself that sermon harder than you ever could.
+
+![](images/illustrations/beside-him-his-own-sermon.png){.illustration width=80%}
 
 Here's what's hard to see from outside. He doesn't keep doing it for the few seconds that feel good, whatever he says. He does it because he believes he can't manage without it. He thinks it calms him down, sends him to sleep and gets him through bad days. Underneath sits a bigger dread: that life without it would be gray.
 

@@ -46,6 +46,8 @@ Add it up. You were told this is the best thing in a man's life. For one night y
 
 "But she was warm, and I wasn't alone." You were never more alone than in that minute after. A man can be lonelier beside a stranger than by himself.
 
+![](images/illustrations/hookup-lonelier-beside-her.png){.illustration width=80%}
+
 Maybe one of them was different. You liked her. A minute later you were glad, and you stayed till morning. Grant all of it. What made that night good? Not the few seconds. It was that she knew you, and for a while you both acted as if you were staying. The good part was the part that looked like the promise. Now where is she? If you're reading this single, it ended like the others, only slower, and it cost you both more. Leaving the promise out added nothing. It just kept a door open, and one of you used it.
 
 So that night is no exception. It's the hardest bed in the house to leave. A stranger's bed is empty by morning, and a man leaves it. The warm bed is good enough to stay in, and never good enough to decide in. A man can spend two years there, and then two more with the next woman. It looks so much like the real thing he stops looking for the real thing. Count the years the warm beds cost you. Then count what they cost her.
@@ -55,6 +57,8 @@ So that night is no exception. It's the hardest bed in the house to leave. A str
 Try something. Suppose every night like that came with what sex was built to carry. If you sleep with her, you stay with her. You marry her. If a child comes, that child is a human life, and yours to raise. And count the years. You'll spend far more of them talking with her, eating with her and sitting through her bad days than in bed with her.
 
 Would you still have gone home with her?
+
+![](images/illustrations/hookup-would-you-keep-her.png){.illustration width=80%}
 
 Listen for how fast your answer comes. "No. Not her." Then she was never someone you wanted. You wanted the hit.
 

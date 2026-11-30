@@ -14,6 +14,8 @@ You don't. So who does? There are companies that earn more the longer you sit ar
 
 And it never has to fight you. Take a man with people to love and work to do. Maybe he has a house to frame, a school to start, a song to finish. How do you stop him? Show him a little skin on a screen and he walks himself off the field. Twenty minutes later he's spent, slumped in the blue glow, and no use to anybody until morning. Then you do it again the next night. It's the cheapest victory there is. The enemy of mankind has an old trick, and it still works on a boy of fourteen.
 
+![](images/illustrations/fit-the-house-and-the-bait.png){.illustration width=80%}
+
 None of that is an excuse. The apostle James won't let a man say the devil made him do it: "each one is tempted when he is drawn away by his own lust and enticed." The bait dangles, but the appetite is yours. That's good news, because it means the way out is yours as well.
 
 Think what that says about you. Nobody bothers to distract a man who doesn't matter. You were worth taking out of the fight.
@@ -47,6 +49,8 @@ That's what's asked of you. Not one heroic night. The next ordinary evening, and
 If you're not a believer, you know this already. Any man can be brave for one loud minute. The man people lean on is the one who shows up every day.
 
 And for this one thing, the daily sacrifice costs less than you'd think. Nothing precious goes on the altar. You're just turning down a pest's dinner order.
+
+![](images/illustrations/fit-the-pests-order.png){.illustration width=80%}
 
 ## Drunk on duty {-}
 
