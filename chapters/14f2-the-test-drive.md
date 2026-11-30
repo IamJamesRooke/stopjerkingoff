@@ -50,6 +50,8 @@ A man has to find out some things before he bets his life on a woman. Can he tal
 
 Not one of those is learned in bed. Every one is learned with your clothes on, over a cold dinner and a long drive.
 
+![](images/illustrations/test-drive-the-long-drive.png){.illustration width=80%}
+
 That goes for the bed itself. Talk about it before the wedding, plainly. How often, what each of you hopes for, whether you want children. A couple who can say those things out loud will learn the rest together.
 
 So the test drive isn't caution. It's the old habit in a lab coat.
@@ -79,6 +81,8 @@ The first man has no fiancée. He's dating, or he'd like to be. And he's done th
 Start with who leaves. Some women will. Tell a woman on the third date you're keeping the bed for marriage, and she may be gone by the fourth. Look what you learned, and how cheap. She wanted the nights, or she finds the rule strange. That's no insult to her. Either way, she doesn't want what you want, and you needed to know.
 
 Now look at who stays. She's heard a man say he wants her and he can wait for her. Very few men have said both. It doesn't prove he'll stay. It shows her his wanting doesn't run him.
+
+![](images/illustrations/test-drive-who-stays.png){.illustration width=80%}
 
 And look at what you're afraid to lose. What has your wanting picked for you, year after year? Women who'd sleep with a man who'd promised nothing. And it picked you for them, a man who'd take the night and be gone by breakfast. You know how those ended. You've got the record.
 

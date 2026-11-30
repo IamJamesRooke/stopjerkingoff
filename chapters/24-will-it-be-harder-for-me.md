@@ -103,6 +103,8 @@ Food is the one real substitute, and it doesn't work either. The restless feelin
 
 USE NONE OF THEM.
 
+![](images/illustrations/harder-use-none-of-them.png){.illustration width=80%}
+
 A substitute doesn't make stopping easier. It makes it harder. Answer an urge with a substitute and you haven't ended the urge. You've fed it. And you've told yourself something fatal: "There's a hole here, and I need to stuff it with something." That's handing the screaming toddler the candy. Five minutes of quiet, and the same scene again tomorrow.
 
 Once the flu clears up, you don't go looking for something to replace it. Say "I need something in its place" and you're really saying "I've made a sacrifice". That one belief is what makes the Willpower Method so miserable.

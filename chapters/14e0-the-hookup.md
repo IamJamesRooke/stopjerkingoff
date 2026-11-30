@@ -26,6 +26,8 @@ She is real, and that's the trouble. The screen used a picture. The hand used a 
 
 Same for the girlfriend of two years he has no plan to marry. It's one long night. She's no stranger, and you stay. But ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used. A plan for someday is not a promise.
 
+![](images/illustrations/hookup-one-long-night.png){.illustration width=80%}
+
 "But there might be a future with this one." A maybe isn't a promise. If there's a future, it'll still be there when the promise is made. Sleeping with her first doesn't help you find out. You'll say a careful man tests before he signs. What has the bed ever tested? It tells you she's warm. It can't tell you whether she keeps her word. And she pays tonight for something you may never deliver.
 
 ## Take the night apart {-}

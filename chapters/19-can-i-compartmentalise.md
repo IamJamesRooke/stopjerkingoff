@@ -94,6 +94,8 @@ The Christian version is a bargain with God: "Lord, I'll give this up, and You'l
 
 The badge is the day counter with a finish line. On day ninety-one the badge is won, the reason has expired, and the Big Monster hasn't been touched. Do you want to stop for ninety days, or do you want to be free?
 
+![](images/illustrations/comp-past-the-finish-line.png){.illustration width=80%}
+
 The group version is the pact: six men in a chat, all starting on Monday. When one slips, the rest grab the excuse they were hoping for.
 
 ## Why none of them work {-}

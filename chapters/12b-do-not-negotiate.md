@@ -29,6 +29,8 @@ You have a stalker of your own. De Becker's clients were famous people, the kind
 
 **The Little Monster is the stalker.** Upstairs he bangs on the floor. Stop feeding him, and he'll use the telephone. He's the caller who can't take no for an answer, and every urge is one more voicemail from him.
 
+![](images/illustrations/negotiate-let-the-caller-call.png){.illustration width=80%}
+
 Every "just once" is you calling him back. It makes no difference that you only meant to quiet him. He learns just as the stalker learns, and all he learns is this: nagging gets fed. Hold out ten days and then give in, and you've taught him the price: ten days of nagging. Next time he'll nag for eleven, and whistle while he does it.
 
 Her four instructions are yours, word for word.

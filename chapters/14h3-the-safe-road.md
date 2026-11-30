@@ -46,6 +46,8 @@ Then the line means the single road. It's not an empty one, and it gets its own 
 
 The risk isn't spread evenly, and a man can move it. These are odds, not guarantees. Most come from a large government survey of 2006 to 2010.
 
+![](images/illustrations/safe-road-moving-the-odds.png){.illustration width=80%}
+
 Of the men who married at twenty-five or older, three in four were still married ten years on. Of the men who married in their teens, fewer than half were.
 
 Some men had their first child well after the wedding. About three in four of them were still married at twenty years. Where the child came first, it was about four in ten.
@@ -67,6 +69,8 @@ Now think again about the friends who were cleaned out, and ask how each of them
 A careful man can't bring the risk to zero. He can do what he does with any large bet. He learns the odds, he picks his table, and he doesn't play drunk.
 
 Lust is the drink.
+
+![](images/illustrations/safe-road-push-away-the-drink.png){.illustration width=80%}
 
 That's the last of the easier lines. What's left is to see what the line was keeping for you.
 

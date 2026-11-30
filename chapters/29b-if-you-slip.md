@@ -35,6 +35,8 @@ The forums call it a "relapse" and reset the counter. The word sticks like a bra
 
 Every one of those thoughts feels like repentance, and none of them is. Repentance is quick and it faces forward.
 
+![](images/illustrations/slip-face-forward.png){.illustration width=80%}
+
 ## Wanting it to hurt {-}
 
 Religious men get one snare all to themselves.

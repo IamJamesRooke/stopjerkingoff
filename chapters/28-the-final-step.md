@@ -68,6 +68,8 @@ Here is how.
 >
 > In Jesus's name. Amen.
 
+![](images/illustrations/final-step-on-his-knees.png){.illustration width=80%}
+
 **3. If you don't pray, say this instead.** Say it out loud, on your feet, to the man you intend to be. If you hold another faith, say it to God in the words your own faith gives you.
 
 > I admit it.

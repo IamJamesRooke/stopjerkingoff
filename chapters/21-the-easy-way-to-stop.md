@@ -25,6 +25,8 @@ Because you've done the first half before. You decided, with tears, more times t
 
 Take the man on the couch, the one with his phone face down on the cushion. Here's how it ends for him. He's spent years on the other method: vows at retreats, vows on New Year's Day, vows on mornings when he couldn't look in the mirror. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old flatness.
 
+![](images/illustrations/easy-way-face-down.png){.illustration width=80%}
+
 He talks to men who've quit, expecting to find them barely hanging on. Most of them laugh. "Miss it? You're joking." So he says to himself, out loud: "Like it or not, that was the last time." He braces for months of misery. What he gets is relief on day one, and it doesn't leave.
 
 Why so smooth? The terrible cravings he braced for mostly come from doubt. What's left is a small itch, nothing like the dread. A man suffers most when he wants the habit and thinks he can't have it. Even in the trap you go whole days without it when you're slammed at work or stuck in an airport, and you barely notice. The misery comes from wavering: the "maybe just tonight", the door left open a crack.

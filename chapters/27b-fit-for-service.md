@@ -34,6 +34,8 @@ Notice one thing he didn't say. He never said, "That isn't yours to give." He tu
 
 So picture the world as the devil's shop, for now. Every voice in it telling you to keep feeding the Little Monster comes from someone who took the deal Jesus refused: a kingdom, a market, a crowd, in exchange for a soul.
 
+![](images/illustrations/fit-the-devils-shop.png){.illustration width=80%}
+
 If you don't believe in a devil, the story still lands. Every empire of easy pleasure was built by somebody who said yes to that offer, and you're the one paying for his kingdom.
 
 ## A living sacrifice {-}
