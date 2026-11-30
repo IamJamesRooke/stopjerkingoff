@@ -18,11 +18,15 @@ If you're single, it's still a grown man giving his heat and his evening to a wo
 
 So the chain runs straight. The hand needs the film. The film is porn. Porn is a woman who isn't yours. Ask yourself how often it's ever happened with no film at all, and you have your answer.
 
+![](images/illustrations/film-the-chain.png){.illustration width=80%}
+
 The Catholic Church goes further. It teaches that the act is wrong in itself, because sex was made to join a husband and wife. Many Protestant pastors get to the same place through Jesus's words about the look.
 
 Second, the numbers. I have to borrow from porn here, because porn is what gets studied. In one 2017 study of adults who watch porn, nearly nine in ten weren't compulsive in the sense a clinic uses. About one in eight used porn little and still felt great distress over it. If that's you, the war has hurt you as much as the habit. This book means to end both. It doesn't call every man with the habit a clinical addict. Its judgment is moral, not medical. And you didn't pick up a book with this title because you were fine.
 
 None of this is a ban. You can still do it tonight, and nobody's stopping you. Just know who's asking. It's the pipsqueak upstairs, and he's hungry.
+
+![](images/illustrations/film-hungry-pipsqueak.png){.illustration width=80%}
 
 One of the world's lies wears a white coat, and it gets quoted more than the rest. It's worth a closer look.
 
@@ -40,6 +44,8 @@ Take the medical part as true. Now look at the rest of what gets said in the doc
 
 The experts don't even agree among themselves. The manual American psychiatrists use, the DSM-5, doesn't list porn or sex addiction at all. The World Health Organization does. Since 2019 its list of diseases, the ICD-11, has included compulsive sexual behavior disorder. So when you hear that the experts say it's fine, ask which experts.
 
+![](images/illustrations/film-which-experts.png){.illustration width=80%}
+
 Then ask what year it is. Expert verdicts move with the times.
 
 - In 1973 the American Psychiatric Association voted homosexuality off its list of mental disorders. The year before, it was on it.
@@ -47,6 +53,8 @@ Then ask what year it is. Expert verdicts move with the times.
 - In 1851 a Louisiana doctor named Samuel Cartwright claimed that slaves who ran away were sick. He called the disease drapetomania. It never became real medicine. It was the prejudice of his day dressed up as a diagnosis.
 
 This book won't argue any of those calls. Just notice that the experts keep moving. A verdict that changes with the decade is a reading of the times, not a first principle. You can't build a life on it.
+
+![](images/illustrations/film-weathervane.png){.illustration width=80%}
 
 ### Experts have monsters too {-}
 
@@ -63,6 +71,8 @@ At least Dr. Scratchmore's name gives him away. Plenty of counselors help men ge
 None of this makes the Christian the better man. Plenty of people picture Christianity as a club that thinks it's better than you and knows it, like the smug Globo Gym team in the comedy *Dodgeball* that says, "We're better than you, and we know it!" That's not what it teaches. It says everybody's messed up. We've all done wrong, helped somebody else do it, or sat on our hands when we should have acted. Paul wrote that "all have sinned," and that "the wages of sin is death." So everyone needs forgiveness: the counselor, the doctor and you.
 
 Forgiveness has a door, and the door is admitting it. John wrote, "If we say that we have no sin, we deceive ourselves." A man who's sure he's doing nothing wrong can't be forgiven, because he isn't asking. That goes for the man in the white coat too. "It's natural, it's fine" can be a diagnosis. It can also be a man letting himself off before anyone asked.
+
+![](images/illustrations/film-the-door.png){.illustration width=80%}
 
 If you don't believe, you know this from every recovery program there is. Step one is admitting you have a problem. Nobody fixes what he won't name.
 
