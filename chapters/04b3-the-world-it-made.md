@@ -1,49 +1,78 @@
 # The World It Made {#the-world-it-made}
 
-The world made men a promise. Take off the old rules, it said, and men will have more sex and more happiness than their grandfathers dreamed of.
+About sixty years ago, the whole world bet on one sentence: sex can cost nothing. It promised that if we believed it, everybody would eat. Here's how that bet went.
 
-The rules came off. Every man now carries more naked women in his pocket than a sultan saw in his life. So read the scoreboard.
+## The old deal {-}
 
-![](images/illustrations/world-scoreboard.png){.illustration width=80%}
+For most of history, sex came with a price, and everybody knew what it was. It was a baby.
+
+So a woman had good reason to be choosy. If she might end up raising a child, she needed a man who'd stay. And a man who wanted her had to be that man, or at least promise to be. Two economists studied how that deal worked in America. One was George Akerlof, who later won a Nobel Prize, and the other was Janet Yellen, who later ran America's central bank. They found it held until the early 1970s. One person they quoted, looking back on the 1960s, put the rule plainly.
+
+> "If a girl gets pregnant you married her."
+
+It wasn't always pretty. That's why they called it a shotgun wedding. But it did one thing well. It kept the man around.
+
+## The great experiment {-}
+
+Then came the pill. America approved the first one in 1960, and within a few years millions of women were taking it. Jordan Peterson, the Canadian psychologist whose lectures millions of young men have watched, said in 2023 that it gave women "voluntary control of their reproductive function, really, for the first time in biological history."
+
+That was a huge change, and the world made it a huge promise. With the price gone, the old rules could go too. Men would get more sex than their grandfathers dreamed of. Women would be free. Anyone who still wanted to wait for marriage was a prude, scared of his own body and missing the party.
+
+Plenty of people expected the pill to mean fewer babies born to unmarried mothers. Akerlof and Yellen found the opposite happened. The shotgun wedding faded, and births outside marriage climbed. The price hadn't gone away. It had just stopped landing on the man.
+
+## The prudes had better sex {-}
+
+Here's the joke on the party. In 2010 a team of researchers studied more than two thousand married people. They compared couples who waited until their wedding with couples who had sex early on. The couples who waited rated their marriages 22 percent more stable and 20 percent more satisfying. They rated their sex 15 percent better. Couples who waited a while, but not all the way, landed in between.
+
+Be fair about it. The researchers worked at a religious university, though they did take religion into account. A study like this shows a link, not proof that waiting caused it, and people who wait may be different in other ways. Still, the prudes were supposed to be the ones missing out. By their own account, they're having the better sex.
+
+## Who got the feast {-}
+
+Take the price off sex, and something else changes. A woman no longer needs the man who'll stay. She can choose the one she wants most, even if he'll never stay, and even if he isn't staying with only her.
+
+You know the type. He's tall, he's sure of himself, and he's never short of a woman. He doesn't have to stay, so he doesn't. A few men like him get a feast. A lot of good men get a phone.
+
+Dating apps put a number on it. In 2016 researchers in London set up test profiles on one of the big ones. The men's profiles got a match back from about one woman in every 170 they liked. The women's profiles matched with about one man in ten.
+
+![](images/illustrations/world-the-feast.png){.illustration width=80%}
+
+Don't pin this on women alone. Men wanted sex with no strings too, and that's exactly what the world sold them. The man at the head of the table is a man. And the women lose as well. Plenty of them give their best years to a man who was never going to stay, then look up and find the steady men have gone home to a screen.
+
+That's where the world wants the rest of us. It doesn't need to win you a woman. It's happy to sell you a picture of one.
 
 ## The scoreboard {-}
 
-- In America, about one in five men aged 18 to 24 had gone a year without sex in the early 2000s. In 2016 to 2018 it was nearly one in three.
-- In a 2022 survey, 63 percent of American men under thirty were single. Among women the same age it was 34 percent.
-- In 1990, three American men in a hundred said they had no close friend. In 2021 it was fifteen.
-- In 1975 the typical American man first married at about twenty-three and a half. In 2025 it was nearly thirty-one.
-- In Japan in 2025, fewer than one in five never-married men aged 18 to 34 had a girlfriend. Nearly one in four said he never intends to marry.
-- That year Japan recorded about 671,000 births. It was the fewest since its records began in 1899.
+Here's what the leftover table looks like in America.
 
-## What this does not prove {-}
+- In the early 2000s, about one in five men aged 18 to 24 had gone a year without sex. By 2016 to 2018 it was nearly one in three.
+- In a 2022 survey, 63 percent of men under thirty were single. Among women the same age, it was 34 percent.
+- In 1990, three men in a hundred said they had no close friend. In 2021 it was fifteen.
 
-Don't oversell those numbers. The researchers behind them don't blame porn. They point to money, later marriage, and screens of every kind. One study even found that men who watch porn were more likely to be having sex, not less. Some men would add the divorce courts, and they have a case. A man who watched a friend lose his house and his children is no fool. 
+![](images/illustrations/world-scoreboard.png){.illustration width=80%}
 
-So this book won't tell you porn emptied the bedrooms. It can't prove that, and neither can anyone else.
+Don't oversell those numbers. The pill didn't do all this alone, and the researchers behind them don't blame porn. They point to money, later marriage, and screens of every kind. One study even found that men who watch porn were more likely to be having sex, not less. Some men would add the divorce courts, and they have a case. A man who watched a friend lose his house and his children is no fool.
 
-It says something smaller, and harder to argue with. The world promised a feast. For two generations it's had every tool and no rules. And the men it made the promise to are more alone than their grandfathers were.
+So this book won't tell you one thing emptied the bedrooms. It says something smaller, and harder to argue with. The world promised a feast. For two generations it's had every tool and no rules. And most of the men it made the promise to are hungrier and lonelier than their grandfathers were.
 
-The promise wasn't kept. It was never meant to be. The world doesn't need men happy. It needs them busy, numb and alone with a screen. A numb man carries the plate up the stairs without asking why.
+## Who paid for the menu {-}
 
-![](images/illustrations/data-the-empty-feast.png){.illustration width=80%}
-
-## Who paid {-}
-
-Think of the California company that promised young women their videos would never go online, the one whose owner got twenty-seven years. By 2026 everyone charged in that case had been sentenced, seven in all. The women spoke in court. One said this.
+The women on the screen paid too. One California company told young women their videos would never go online. Its owner got twenty-seven years in prison, and by 2026 all seven people charged in the case had been sentenced. The women spoke in court. One said this.
 
 > "The life I was meant to have, died in that hotel room."
 
-Another said, "This was a theft of my identity, my safety, my dreams and my peace."
+In 2023 the company that owns the biggest porn site admitted it had received money from that operation's sex trafficking. Under a deal with prosecutors, it agreed to pay the government more than 1.8 million dollars. The videos had stayed on its sites until December 2020.
 
-In 2023 the company that owns the biggest porn site admitted to receiving proceeds of sex trafficking from that operation. Under a deal with prosecutors, it agreed to pay the government more than 1.8 million dollars. The videos had stayed on its sites until December 2020.
+## The experiment had been run before {-}
 
-## One old study {-}
+In 1934 a scholar named J. D. Unwin published a long study with Oxford University Press. He compared more than eighty societies. He concluded that the ones which kept sex inside strict marriage had the most of what he called social energy, and that they lost it within a few generations of loosening the rule. He wrote that he began with no thesis to prove.
 
-In 1934 a scholar named J. D. Unwin published a long study with Oxford University Press. He compared more than eighty societies. He concluded that those which kept sex inside strict marriage had the most of what he called social energy. He also concluded that they lost it within a few generations of loosening the rule. He wrote that he began with no thesis to prove.
+His methods are ninety years old, later scholars have criticized them, and nobody has repeated the work with modern ones. Take it as one man's finding and no more. Still, a scholar asked what happens when a society takes the price off sex, and that was the answer he got.
 
-His methods are ninety years old, later scholars have criticized them, and nobody has repeated the work with modern ones. Take it as one man's finding and no more. Still, a scholar asked the question, and that was the answer he got.
+![](images/illustrations/data-the-empty-feast.png){.illustration width=80%}
 
-That's what the world's lies delivered, to other men and to the world. One liar is left, and he's the most persuasive of all. He talks in your voice.
+The promise wasn't kept. It was never meant to be. The world doesn't need men happy. It needs them busy, numb and alone with a screen. A numb man carries the plate up the stairs without asking why.
+
+That's what the world's lies delivered. One liar is left, and he's the most persuasive of all. He talks in your voice.
 
 <!-- 2026-11-22 NEW CHAPTER (James: 'Men need to see how the lie of lust has destroyed other men and society as a whole'). Research dossier: research/society-dossier-2026-11-22.md. The chapter states plainly that the researchers do not blame porn; it argues only that lust's promise was not kept. CHECK EACH QUOTATION AND FIGURE AGAINST ITS PAGE BEFORE PRINT.
 
@@ -74,3 +103,12 @@ SOURCES:
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
 
 <!-- 2026-11-30 REORDER (James approved the Big Monster plan: 'Apply.'). Split back out into its own chapter. -->
+
+<!-- 2026-11-30 REBUILT (James: 'feels like stats at me... not connecting'; 'I'm kind of getting the point of breaking tradition promised us a feast'; 'not sure what point I'm making but 27 doesn't feel strong'; ideas: Peterson on the pill as the great experiment, waiting mocked as prudish though waiters have better sex, the pill freeing women to choose the most wanted man, one man with a harem while most men go empty; Hoe_math a lead only). ONE POINT: the world took the price off sex and promised a feast for everyone; a few got the feast, most men got a screen, and the waiters ate best. 'Chad and Tyrone' replaced by a plain description of the type (no race). 'Hypergamy' not claimed as a finding; stated as reasoning. The 'harem' point rests on the 2016 test-profile figures only; the 2017 Hinge engineer's post (half of women's likes to 15% of men) was deleted by the company, so it is NOT used.
+NEW SOURCES:
+- Akerlof and Yellen (with Michael Katz in the journal version), 'An Analysis of Out-of-Wedlock Childbearing in the United States', Quarterly Journal of Economics 111(2), May 1996; popular version 'New Mothers, Not Married: Technology Shock, the Demise of Shotgun Marriage, and the Increase in Out-of-Wedlock Births', Brookings, 1 Sept 1996, https://www.brookings.edu/articles/new-mothers-not-married-technology-shock-the-demise-of-shotgun-marriage-and-the-increase-in-out-of-wedlock-births/ ('Until the early 1970s, shotgun marriage was the norm'; quoted resident 'If a girl gets pregnant you married her.'; 'many observers expected liberalized abortion and contraception to lead to fewer out-of-wedlock births, the opposite happened'). Akerlof: Nobel 2001; Yellen: Fed chair 2014 to 2018.
+- Jordan Peterson, The Jordan B. Peterson Podcast EP 331 with Louise Perry, 'Against the Sexual Revolution', 13 Feb 2023, transcript with speaker labels at https://singjupost.com/the-case-against-the-sexual-revolution-louise-perry-transcript/ . Quote is his words verbatim, a fragment.
+- Pill approval: the FDA approved Enovid for contraception in 1960.
+- Busby, Carroll and Willoughby, 'Compatibility or restraint? The effects of sexual timing on marriage relationships', Journal of Family Psychology 24(6):766, 2010, DOI 10.1037/a0021690; figures from BYU News, 21 Dec 2010, https://news.byu.edu/news/good-things-come-couples-who-wait (2,035 married individuals; stability 22% higher, satisfaction 20%, sexual quality 15%, communication 12%; middle group about half as strong; controlled for religious involvement).
+- Tyson, Perta, Haddadi and Seto, 'A First Look at User Activity on Tinder', arXiv 1607.01952, July 2016 (preprint; Queen Mary University of London): test male profiles matched 0.6% of likes, female 10.5%. 'One in 170' rounds 0.6%. Not company data; small set of test accounts in two urban areas, per the authors.
+Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second victim quote. Old chapter in git. -->

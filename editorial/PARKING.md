@@ -2129,3 +2129,12 @@ And when it's her own choice, she's been fed a lie of her own: that her worth is
 - Martin Vidal, Human Parts (Medium), 29 Oct 2024, on years of sleeping around: "I've somehow hurt so many, and engaged in so many nights of empty lovemaking that it's left me feeling unclean." Book line: "Different door. Same bill."
 - Pennsylvania accountant (Christopher May), 2021: thirty-two, stole $1.2 million from his employer; prosecutors said it went on sports betting and webcam models he'd met online. DOJ EDPA, 18 May 2021.
 - Names in text removed (sources kept in the chapter's notes): Dan Mahle, Travis Butterworth, Andrew McCarroll.
+
+
+## 2026-11-30 Cut from The World It Made (rebuild around one point: the feast that wasn't)
+
+- In 1975 the typical American man first married at about twenty-three and a half. In 2025 it was nearly thirty-one. (US Census Bureau, 2 Dec 2025)
+- In Japan in 2025, fewer than one in five never-married men aged 18 to 34 had a girlfriend. Nearly one in four said he never intends to marry. (17th National Fertility Survey)
+- That year Japan recorded about 671,000 births, the fewest since its records began in 1899. (Jiji Press, 3 June 2026)
+- Second GirlsDoPorn victim quote: "This was a theft of my identity, my safety, my dreams and my peace."
+- Old lines: "The rules came off. Every man now carries more naked women in his pocket than a sultan saw in his life. So read the scoreboard."
