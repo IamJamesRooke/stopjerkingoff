@@ -1,82 +1,64 @@
 # The World It Made {#the-world-it-made}
 
-About sixty years ago, the whole world bet on one sentence: sex can cost nothing. It promised that if we believed it, everybody would eat. Here's how that bet went.
+About sixty years ago, the whole world bought the same sentence: sex can cost nothing. It promised that if everybody believed it, everybody would eat.
 
-## The old deal {-}
+A lot of men look at what it actually served, and they end up believing a new lie. It goes like this.
 
-For most of history, sex came with a price, and everybody knew what it was. It was a baby.
+*The women all went to a few men, and I'm not one of them. The screen is my share. Who could blame me for taking it?*
 
-So a woman had good reason to be choosy. If she might end up raising a child, she needed a man who'd stay. And a man who wanted her had to be that man, or at least promise to be. Two economists studied how that deal worked in America. One was George Akerlof, who later won a Nobel Prize, and the other was Janet Yellen, who later ran America's central bank. They found it held until the early 1970s. One person they quoted, looking back on the 1960s, put the rule plainly.
+That one doesn't feel like an excuse. It feels like plain honesty. So take it apart honestly.
 
-> "If a girl gets pregnant you married her."
+## The part that's true {-}
 
-It wasn't always pretty. That's why they called it a shotgun wedding. But it did one thing well. It kept the man around.
+For most of history, sex came with a price, and the price was a baby. So a woman needed a man who'd stay, and a man who wanted her had to be that man. Then in 1960 America approved the birth control pill. Jordan Peterson, the Canadian psychologist whose lectures millions of young men have watched, said it gave women "voluntary control of their reproductive function, really, for the first time in biological history."
 
-## The great experiment {-}
+With the price gone, a woman no longer needed the man who'd stay. She could go after the one she wanted most, even if he'd never stay with only her. The dating sites have put numbers on what came next. In 2009 OkCupid published its own data. Its women had rated four men in five as worse-looking than average. The best-rated men got eleven times the messages of the worst-rated. In 2016 researchers set up test profiles on Tinder. The men's profiles got a match back from about one woman in every 170 they liked. The women's profiles matched with about one man in ten.
 
-Then came the pill. America approved the first one in 1960, and within a few years millions of women were taking it. Jordan Peterson, the Canadian psychologist whose lectures millions of young men have watched, said in 2023 that it gave women "voluntary control of their reproductive function, really, for the first time in biological history."
+So yes. A few men get most of the attention, and most men get very little. If you're in the second group, you're not imagining it, and it isn't all your fault.
 
-That was a huge change, and the world made it a huge promise. With the price gone, the old rules could go too. Men would get more sex than their grandfathers dreamed of. Women would be free. Anyone who still wanted to wait for marriage was a prude, scared of his own body and missing the party.
+Don't pin it all on women, either. Men wanted sex with no strings too, and the world sold it to them. Plenty of women lose at this table as well. They give their best years to a man who was never going to stay.
 
-Plenty of people expected the pill to mean fewer babies born to unmarried mothers. Akerlof and Yellen found the opposite happened. The shotgun wedding faded, and births outside marriage climbed. The price hadn't gone away. It had just stopped landing on the man.
+## The screen isn't your share {-}
 
-## The prudes had better sex {-}
+Now look at what you're calling your share.
 
-Here's the joke on the party. In 2010 a team of researchers studied more than two thousand married people. They compared couples who waited until their wedding with couples who had sex early on. The couples who waited rated their marriages 22 percent more stable and 20 percent more satisfying. They rated their sex 15 percent better. Couples who waited a while, but not all the way, landed in between.
+It's a picture of a meal. You can stare at a photo of a steak all night and still go to bed hungry. Worse, you go to bed a little less hungry for the real thing, and that's the whole point of the photo.
 
-Be fair about it. The researchers worked at a religious university, though they did take religion into account. A study like this shows a link, not proof that waiting caused it, and people who wait may be different in other ways. Still, the prudes were supposed to be the ones missing out. By their own account, they're having the better sex.
+Then look at who's handing it out. It's the same world that took the price off sex and promised you a feast. When the feast went to somebody else, the world didn't apologize. It sold you a picture of the feast, by the month. Your consolation prize comes from the same world that broke its promise.
 
-## Who got the feast {-}
-
-Take the price off sex, and something else changes. A woman no longer needs the man who'll stay. She can choose the one she wants most, even if he'll never stay, and even if he isn't staying with only her.
-
-You know the type. He's tall, he's sure of himself, and he's never short of a woman. He doesn't have to stay, so he doesn't. A few men like him get a feast. A lot of good men get a phone.
-
-The dating sites have put numbers on it. In 2009 one of the big ones, OkCupid, published its own data. Its women had rated four men in five as worse-looking than average. The men they rated best got eleven times as many messages as the men they rated worst.
-
-In 2016 researchers in London set up test profiles on Tinder. The men's profiles got a match back from about one woman in every 170 they liked. The women's profiles matched with about one man in ten.
-
-Put those together and you get the picture every single man already knows. A few men get most of the attention. Most men get very little.
+That's not your share. That's the world keeping you in the stands, buying snacks, never getting in the game.
 
 ![](images/illustrations/world-the-feast.png){.illustration width=80%}
 
-Don't pin this on women alone. Men wanted sex with no strings too, and that's exactly what the world sold them. The man at the head of the table is a man. And the women lose as well. Plenty of them give their best years to a man who was never going to stay, then look up and find the steady men have gone home to a screen.
+## The real table {-}
 
-That's where the world wants the rest of us. It doesn't need to win you a woman. It's happy to sell you a picture of one.
+Here's what the lie leaves out. The feast the world promised was never the best meal in the house.
 
-## The scoreboard {-}
+In 2010 a team of researchers studied more than two thousand married people. They compared couples who waited until their wedding with couples who had sex early on. The couples who waited rated their marriages 22 percent more stable and 20 percent more satisfying. They rated their sex 15 percent better.
 
-Here's what the leftover table looks like in America.
+Be fair about it. The researchers worked at a religious university, though they took religion into account, and a study like this shows a link, not proof. Still, the couples the world would call prudes were the most satisfied, in bed and out of it. The best meal wasn't the one with the most choices. It was one man and one woman who built something first.
 
-- In the early 2000s, about one in five men aged 18 to 24 had gone a year without sex. By 2016 to 2018 it was nearly one in three.
-- In a 2022 survey, 63 percent of men under thirty were single. Among women the same age, it was 34 percent.
-- In 1990, three men in a hundred said they had no close friend. In 2021 it was fifteen.
+That's the table that matters: one woman who stays. It was never run by the apps, and nobody wins a seat there by being the best-looking man on one. It goes to the man who shows up and keeps his word. That's the man the old deal rewarded, and the man the world spent sixty years calling a loser.
 
-![](images/illustrations/world-scoreboard.png){.illustration width=80%}
+You don't get there tonight. You start by getting off the couch. Stop feeding the Little Monster, and spend the hours he used to eat on becoming that man.
 
-Don't oversell those numbers. The pill didn't do all this alone, and the researchers behind them don't blame porn. They point to money, later marriage, and screens of every kind. One study even found that men who watch porn were more likely to be having sex, not less. Some men would add the divorce courts, and they have a case. A man who watched a friend lose his house and his children is no fool.
+## Who the screen makes you {-}
 
-So this book won't tell you one thing emptied the bedrooms. It says something smaller, and harder to argue with. The world promised a feast. For two generations it's had every tool and no rules. And most of the men it made the promise to are hungrier and lonelier than their grandfathers were.
-
-## Who paid for the menu {-}
-
-The women on the screen paid too. One California company told young women their videos would never go online. Its owner got twenty-seven years in prison, and by 2026 all seven people charged in the case had been sentenced. The women spoke in court. One said this.
-
-> "The life I was meant to have, died in that hotel room."
-
-In 2023 the company that owns the biggest porn site admitted it had received money from that operation's sex trafficking. Under a deal with prosecutors, it agreed to pay the government more than 1.8 million dollars. The videos had stayed on its sites until December 2020.
-
-## The experiment had been run before {-}
-
-In 1934 a scholar named J. D. Unwin published a long study with Oxford University Press. He compared more than eighty societies. He concluded that the ones which kept sex inside strict marriage had the most of what he called social energy, and that they lost it within a few generations of loosening the rule. He wrote that he began with no thesis to prove.
-
-His methods are ninety years old, later scholars have criticized them, and nobody has repeated the work with modern ones. Take it as one man's finding and no more. Still, a scholar asked what happens when a society takes the price off sex, and that was the answer he got.
+Every night at the screen is a night spent watching. You aren't becoming the man who shows up. You're practicing being alone.
 
 ![](images/illustrations/data-the-empty-feast.png){.illustration width=80%}
 
-The promise wasn't kept. It was never meant to be. The world doesn't need men happy. It needs them busy, numb and alone with a screen. A numb man carries the plate up the stairs without asking why.
+The world doesn't need you to win a woman. It's happy to sell you a picture of one, as long as you stay on the couch. So the screen doesn't comfort the man who's been shut out. It keeps him busy while the door he could walk through stays shut.
 
-That's what the world's lies delivered. One liar is left, and he's the most persuasive of all. He talks in your voice.
+## Without the lie {-}
+
+Say it again and listen to how it sounds now. *The women all went to a few men, so the screen is my share.*
+
+The first half is partly true. The second half is the world talking. You don't need a share of the feast it promised. You need one woman, one table, and to be a man worth sitting at it. None of that is on a screen.
+
+And nobody's forcing you. The screen will still be there if you want it. You'll just know what it is: a picture of food, sold by the world that promised you a meal.
+
+That's the last of the world's lies. One liar is left, and he isn't out in the world. He's the most persuasive of all, and he talks in your voice.
 
 <!-- 2026-11-22 NEW CHAPTER (James: 'Men need to see how the lie of lust has destroyed other men and society as a whole'). Research dossier: research/society-dossier-2026-11-22.md. The chapter states plainly that the researchers do not blame porn; it argues only that lust's promise was not kept. CHECK EACH QUOTATION AND FIGURE AGAINST ITS PAGE BEFORE PRINT.
 
@@ -118,3 +100,7 @@ NEW SOURCES:
 Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second victim quote. Old chapter in git. -->
 
 <!-- 2026-11-30 (James: 'That's easily verified. All dating sites are like that. A few men get everything. Most men get nothing.'). Added OkCupid's own data: Christian Rudder, 'Your Looks and Your Inbox', OkTrends (OkCupid blog), 17 Nov 2009, archived copy at https://gwern.net/doc/psychology/okcupid/yourlooksandyourinbox.html ('women rate an incredible 80% of guys as worse-looking than medium'; 'the most attractive guys get 11x the messages the lowest-rated do'). Company data, not peer-reviewed, one site, 2009. Tinder named (the paper names it). Bruch and Newman 2018 (Science Advances) checked: it shows a desirability hierarchy and that both sexes message up about 25%, but reports no sex difference in how concentrated attention is, so it is not used. Wording kept at 'a few men get most of the attention, most men get very little', not 'nothing'. -->
+
+<!-- 2026-11-30 THIRD REBUILD (James: 'a lot of content but it isn't coherent. Seems long but I don't feel a real behavior change that a lie has been stripped from me'). Now built around ONE lie in the reader's words: 'The women all went to a few men, and I'm not one of them. The screen is my share.' Steps: the true part conceded (old deal, pill, Peterson, OkCupid, Tinder; men share the blame); the screen is a picture of a meal sold by those who rigged the table; the real table (Busby 2010) goes to the man who shows up; the screen keeps you practicing being alone; the lie restated and seen through, no pressure. Sources unchanged from the notes above. Cut to editorial/PARKING.md: the Akerlof and Yellen shotgun-wedding passage, the scoreboard (sexless young men, single men, friendless men) with its caveats and the divorce-courts concession, the GirlsDoPorn and Aylo passage, and Unwin. The world-scoreboard drawing is no longer used here. -->
+
+<!-- 2026-11-30 test reader (single, 27, porn most nights): lie 'partly' broken (the share half cracked; the few-men half conceded as true). Fixes: clumsy lead-in, stats split for the ear, 'rigged the table' softened (porn sellers are not the pill's makers), the waiting study reframed for a man who isn't waiting, a first step added, the hand-off clarified (the last liar isn't out in the world). -->
