@@ -4,7 +4,7 @@ Here are the two fair points, and I'll grant both.
 
 First, the Bible never mentions masturbation by name. If you were hoping for a verse that says "you shall not", there isn't one, and this book won't pretend there is. But Jesus didn't need to name the act. He went behind it. In Matthew 5:28 he put the sin in the look and in the heart, and that's where masturbation lives.
 
-Don't take that on faith. Check what's playing while you do it. Almost always, it's a woman. That's a film, and you're the one directing it. Porn is the same film, shot by somebody else and turned up brighter. One plays on a screen, the other plays behind your eyes. The hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself.
+Don't take that on faith. Check what's playing while you do it. Almost always, it's a woman. That's a film, and you're the one directing it. Porn is the same film, shot by somebody else and turned up brighter. You've seen through that one on the screen. This is the same picture with the lights down. One plays on a screen, the other plays behind your eyes. The hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself.
 
 ![](images/illustrations/worlds-lies-same-film.png){.illustration width=80%}
 
@@ -28,6 +28,8 @@ None of this is a ban. You can still do it tonight, and nobody's stopping you. J
 
 ![](images/illustrations/film-hungry-pipsqueak.png){.illustration width=80%}
 
-That's the film you make yourself. Now look at the one somebody else makes for you, and what the world says about it.
+That's the film you make yourself. So why does none of this seem strange to you anymore?
 
 <!-- 2026-11-29 SPLIT (James: 'chapter 15 is too long and needs to be split'). The World's Lies split into three bite-sized chapters at its seams: The World's Lies (opening, Who's behind it), The Lies About the Hand (six lies, the opposite lie, the quiet pulpit) and The Film in Your Head (the two fair points and the chain). Source notes for all three stay in 04-the-worlds-lies.md. -->
+
+<!-- 2026-11-30 (James: porn lies first, then the hand: 'first the super stimuli... then go after masturbation too'). Order and hand-offs updated. -->

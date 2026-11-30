@@ -30,7 +30,7 @@ Everything in a man says he should be the one in the story. Porn sits him in the
 
 Notice what just happened. You saw the thing clearly for one second, and your first move was to find a way to keep it. The seat hasn't changed. You're still outside the window, and you're still alone.
 
-Those are the lies, and that's the seat they bought you. So why does none of it seem strange to you anymore?
+Those are the lies, and that's the seat they bought you. Say you're convinced, and you never open another video. The world has one more set of lies waiting, about what a man does on his own.
 
 <!-- 2026-11-25 PROOF LOOP, new bite-sized chapter (James: a friend got off porn when he realized he was getting off on watching other men with women; 'seems chapter worthy'). The friend appears as an anonymous 'one man'; no quote is given because none was verified. James's phrase 'beta male' rendered as 'the cheap seats' (evergreen rule, no trendy slang). No outside testimony found and verified for this point; if one turns up, add it with its source. -->
 
@@ -39,3 +39,5 @@ Those are the lies, and that's the seat they bought you. So why does none of it 
 <!-- 2026-11-27 reader panel: 'got him off porn' (misreads aloud) is now 'helped him quit porn'; 'Run any other part of life this way' made plain. -->
 
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
+
+<!-- 2026-11-30 (James: porn lies first, then the hand: 'first the super stimuli... then go after masturbation too'). Order and hand-offs updated. -->

@@ -1,6 +1,6 @@
 # The Lies About the Hand {#the-lies-about-the-hand}
 
-Start with the loudest lies, the ones about masturbation. Your grandfather was told it would make him go blind, grow hair on his palms and land him in an asylum. Nonsense, and it got laughed out of the room. But when the scare stories went in the trash, the truth went with them. Now a boy hears the opposite sermon, just as confident. It has six points.
+These lies are older than any screen. Your grandfather was told it would make him go blind, grow hair on his palms and land him in an asylum. Nonsense, and it got laughed out of the room. But when the scare stories went in the trash, the truth went with them. Now a boy hears the opposite sermon, just as confident. It has six points.
 
 **"Everyone does it."** Nearly true. But a crowded trap is still a trap. Since when do you take directions from a crowd that's lost?
 
@@ -39,3 +39,5 @@ One of those lies wears a white coat, and it gets quoted more than the rest. It'
 <!-- 2026-11-29 SPLIT (James: 'chapter 15 is too long and needs to be split'). The World's Lies split into three bite-sized chapters at its seams: The World's Lies (opening, Who's behind it), The Lies About the Hand (six lies, the opposite lie, the quiet pulpit) and The Film in Your Head (the two fair points and the chain). Source notes for all three stay in 04-the-worlds-lies.md. -->
 
 <!-- 2026-11-30 REORDER (James approved the Big Monster plan: 'Apply.'). Split back out into its own chapter. -->
+
+<!-- 2026-11-30 (James: porn lies first, then the hand: 'first the super stimuli... then go after masturbation too'). Order and hand-offs updated. -->

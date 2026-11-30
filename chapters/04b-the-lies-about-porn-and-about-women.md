@@ -1,6 +1,6 @@
 # The Lies About Porn {#the-lies-about-porn-and-about-women}
 
-The world has a second set of lies, for the screen. Believe them, and they join the Big Monster in your head.
+Start with the loudest lies, the ones about the screen. Believe them, and they join the Big Monster in your head.
 
 **"Porn is just entertainment. Nobody gets hurt."** Somebody always does. You can't know whether the woman on the screen wanted to be there. You can't check her age, and often the sites haven't either. In 2020 a New York Times report found videos of rape and of underage girls on the biggest porn site in the world. The big card companies cut off its payments. Within days the site yanked nearly ten million videos. It had let anyone upload, without checking who they were.
 
@@ -59,3 +59,5 @@ If that still sounds like a lecture, try a picture instead.
 <!-- 2026-11-27 reader panel: absolutes trimmed to what the sources say ('often', 'let anyone upload without checking', deepfake figure called an industry report, 'six in a hundred'). -->
 
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
+
+<!-- 2026-11-30 (James: porn lies first, then the hand: 'first the super stimuli... then go after masturbation too'). Order and hand-offs updated. -->
