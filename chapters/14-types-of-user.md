@@ -1,3 +1,5 @@
+# (PART\*) Every Man in the Trap {-}
+
 # Every Man in the Trap {#types-of-user}
 
 > "God, I thank you that I am not like the rest of men"

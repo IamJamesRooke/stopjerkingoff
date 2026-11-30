@@ -1,3 +1,5 @@
+# (PART\*) Why Willpower Fails {-}
+
 # The Willpower Method
 
 > "For I don't practice what I desire to do; but what I hate, that I do."

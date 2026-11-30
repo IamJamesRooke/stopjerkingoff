@@ -1,3 +1,5 @@
+# (PART\*) The Way Out {-}
+
 # The Button {#a-warning}
 
 It sits on the nightstand, an arm's length from the man with the phone.
