@@ -60,6 +60,12 @@ None of these men set out to lose anything. One lost the fun. One handed his wif
 
 All of them believed the same sentence. That sentence is the Big Monster talking, and he's in your head right now, saying it in your voice. You're somewhere on this list. Look at where you are, and look at what comes next on it.
 
+Now the good news. Nothing on this list is lost for good. The bill only grows while the Little Monster gets fed, so stop feeding him and it stops growing. The fun goes back to things that are actually fun. The closeness goes back to the woman it was meant for.
+
+You don't have to fight anybody to get there. When the itch comes, you don't scratch it. When the world piles on, and Dr. Scratchmore yells "More! MORE!" louder than ever, you let the quack yell.
+
+And nobody's forcing you. If you'd rather keep paying, you can. The bill will be right there whenever you want it.
+
 That's what the lie cost a handful of men. Now look at what it's cost the whole world.
 
 <!-- 2026-11-22 NEW CHAPTER (James: 'Men need to see how the lie of lust has destroyed other men and society as a whole'; 'do extra research and testimonials'; 'maybe you're not on subscription sites but keep reading'). Research dossier: research/society-dossier-2026-11-22.md. Every quotation here was returned whole by the page reader, but CHECK EACH AGAINST ITS PAGE BEFORE PRINT.
@@ -101,3 +107,6 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- 2026-11-30 SECOND REBUILD (James: 'still doesn't feel like a good chapter with a central point and so many people are named I don't know who is who or why it matters'). One point: 'It costs me nothing' is false; the bill is paid in things a man wouldn't sell, and it grows. Built as a price list in four rising payments (the fun, your wife's place, your heart, your freedom), one case each. No one is named in the text; each is identified in place in plain words (sources unchanged above). Cut to editorial/PARKING.md: Terry Crews, Martin Vidal, the Pennsylvania accountant, the second AI-app user's name. -->
 
 <!-- 2026-11-30 (James: remind him he isn't even talking to her). In 'your wife's place': hired chatters, no nationality as the punchline. Sources: Reuters (Andrew R.C. Marshall, Jason Szep, Linda So), 'OnlyFans porn juggernaut fueled by a deception', July 2024, read as republished at https://interaksyon.philstar.com/trends-spotlights/2024/07/31/280757/onlyfans-porn-juggernaut-fueled-by-a-deception/ (chatters often hired by agencies managing top creators; many in the Philippines, low-wage countries in Europe and parts of the US). BBC (Chris Vallance), "'Icky and heartbreaking': The $2 per hour worker behind the OnlyFans boom", 11 March 2026, read as republished at https://www.aol.com/articles/icky-heartbreaking-2-per-hour-000445310.html ('earning under $2 per hour'; 'Technically, I'm scamming them, because I'll be sending all those photos and videos to them, and I'm just after the sale', quoted in part). The text does not claim this particular woman used chatters ('may not'). In 'your heart': the app has no person behind it, only a program from a company that earns when men return. -->
+
+
+<!-- 2026-11-30 (James on the close: 'Need to give hope. No hope is lost. Stop feeding the monster. Stop scratching the itch. And ignore the world's lies when Dr Scratchmore screams more and more! But we aren't forcing you now. Keep going if you want.'). Hope, the itch, Dr. Scratchmore and the no-pressure line added before the hand-off. -->

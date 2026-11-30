@@ -3342,6 +3342,29 @@ def batch42(OUT):
     s+=T(340,70,"BILLIONS OF FILES.",28,"#141414")+T(340,104,"EVERY NIGHT.",24,"#FF3B30")
     s+=TAIL; open(OUT+"data-scientists-devil-clerk.svg","w").write(s)
 
+def batch43(OUT):
+    W,H=680,440
+    # The feast they promised: one man with a heaped table, a row of men with empty plates and phones (The World It Made)
+    s=head(W,H,"#FFF6E5")
+    s+='<line x1="20" y1="400" x2="660" y2="400"/>'
+    s+='<rect x="30" y="300" width="620" height="18" fill="#9C6B3C"/><line x1="50" y1="318" x2="50" y2="398"/><line x1="630" y1="318" x2="630" y2="398"/>'
+    # the one man, behind the table at left, with a towering heap
+    s+=man(110,190,"happy",RED)
+    for k,(w,c) in enumerate([(120,"#F2C14E"),(104,"#E0463A"),(90,"#9BD13A"),(76,"#F2C14E"),(60,"#E0463A"),(44,"#9BD13A")]):
+        y=286-k*26
+        s+=f'<ellipse cx="200" cy="{y}" rx="{w/2}" ry="13" fill="{c}"/>'
+    s+=f'<ellipse cx="200" cy="296" rx="70" ry="10" fill="#fff"/>'
+    s+=f'<path d="M150,250 L176,262" stroke-width="6"/>'
+    # the row of men with empty plates and phones
+    for x in (360,460,560):
+        s+=man(x,200,"blank")
+        s+=f'<ellipse cx="{x}" cy="296" rx="34" ry="9" fill="#fff"/>'
+        s+=f'<rect x="{x+18}" y="248" width="22" height="36" rx="5" fill="{GLOW}"/>'
+        s+=f'<path d="M{x+16},{y_} " stroke="none"/>'.replace("{y_}","260") if False else ""
+    s+=T(340,62,"THE FEAST THEY PROMISED",30,"#141414")
+    s+=T(140,120,"A FEW",22,"#FF3B30")+T(460,120,"EVERYBODY ELSE",22,"#2F6BFF")
+    s+=TAIL; open(OUT+"world-the-feast.svg","w").write(s)
+
 if __name__=="__main__":
-    which=sys.argv[2:] or ["5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42"]
+    which=sys.argv[2:] or ["5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43"]
     for b in which: globals()["batch"+b](OUT)
