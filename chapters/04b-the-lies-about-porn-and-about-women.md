@@ -8,6 +8,28 @@ One case out of many: a California company promised young women their videos wou
 
 Ordinary men watched those videos. Not one thought he was watching a crime. But the man who watches isn't a bystander. He's the customer. The video was made for him, and his visit pays for the next one. Nobody told him. He was sold harmless entertainment, and so were you. It never was.
 
+Try a darker picture. An old peep show. A row of booths, and in each one a window of one-way glass. On the other side is a woman who can't see who's watching. Men pay, step in, and do their business in the dark.
+
+Now find out she wasn't there by choice. Somebody forced her. Every man in those booths was getting off on a crime.
+
+What should happen to those men? Your gut answers before you can stop it. Men like that deserve to die.
+
+"But they didn't know."
+
+They should have checked.
+
+"They couldn't check."
+
+Then they never should have walked in.
+
+You just passed sentence. Now look at your own booth. You can't check either. The only difference is a screen instead of a mirror.
+
+That's what the Bible means when Paul writes that "the wages of sin is death." It isn't a call to round anybody up. It's a verdict, and you just reached it yourself, about men doing what you do.
+
+The same book doesn't stop at the verdict. It offers forgiveness, and forgiveness has one door: admitting it was wrong. A man who's still telling himself nobody gets hurt never reaches that door.
+
+If you don't believe, the plain version holds. No man stops doing what he won't admit is wrong.
+
 Whoever she is, she's somebody's daughter.
 
 ![](images/illustrations/porn-lies-somebodys-daughter.png){.illustration width=80%}
@@ -173,3 +195,7 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- 2026-11-27 reader panel (fact check): Florida case is $12.86 million over June 2014 to November 2019 ('nearly thirteen million', 'more than five years'); prosecutors 'described', not 'listed'; the Pennsylvania case was May 2021, so 'In 2021'; the big spender is 'by her account'. -->
 
 <!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
+
+<!-- 2026-11-30 (James's passage: the one-way-mirror peep show where the woman is there against her will; the reader judges the men, then it turns on him: a screen instead of a mirror). Kept his back-and-forth; non-graphic; his 'Kill them all!' rendered as the reader's gut 'Lock them up and throw away the key' so the book never calls for violence. Backed by the facts just above it (NYT 2020, the ten million removed videos, the 2025 GirlsDoPorn sentence). -->
+
+<!-- 2026-11-30 (James: 'this is what is meant by we are all guilty of something that deserves death. There's forgiveness from that. But it starts by admitting it is wrong'). Gut verdict restored as a moral verdict ('Men like that deserve to die'), followed by Romans 6:23 (WEB, 'the wages of sin is death') explained as a verdict, not a call to violence; forgiveness through admitting it; plain reason for non-believers. Narrator makes no faith claim. -->
