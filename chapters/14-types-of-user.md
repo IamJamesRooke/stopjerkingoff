@@ -60,6 +60,8 @@ Start with the one man who isn't in the trap, the man who never started. He's ra
 
 You don't need to envy any of these men, or look down on any of them.
 
+![](images/illustrations/types-one-jar.png){.illustration width=80%}
+
 Jesus told a story about two men who went up to the temple to pray. The first was a Pharisee, and the Pharisees were the strictest religious men of that day. He stood and prayed, "God, I thank you that I am not like the rest of men".
 
 Every man in the trap says a version of that prayer.

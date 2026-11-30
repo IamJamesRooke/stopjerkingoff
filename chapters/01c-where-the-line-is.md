@@ -14,11 +14,15 @@ So where's the line? Here's the test in full. Is this a gift, given inside a pro
 
 A gift has a person at the other end and a promise underneath it. A hit has only you.
 
+![](images/illustrations/line-gift-or-hit.png){.illustration width=80%}
+
 Run the five through it once more. The screen is a hit. So is the hand, and so is the private film. The chase is a man playing a woman for what he can get out of her, which is the opposite of a gift.
 
 That leaves the bed, and the test is hardest there. She's in it too, and she may want it as much as he does. So look at what sex is. It ties two people together. It can make a child. It's the most one body can say to another: all of me, to you. With no promise under it, his body says that and he doesn't mean it. No wonder it so often leaves a flat feeling, even when both were willing.
 
 The Bible drew the line in the same place three thousand years ago. Sex belongs inside marriage. The book of Proverbs says it the way a father would say it to his son: "Drink water out of your own cistern, and running water out of your own well." Inside a marriage, sex is a gift. A husband and wife who give themselves to each other are on the right side of the line. The screen, the hand, the private film of another woman, the chase and any bed outside marriage are on the other side.
+
+![](images/illustrations/line-your-own-well.png){.illustration width=80%}
 
 Think of it as one drug in two strengths. Porn with the hand was the strong one. The hand without the screen was the same drug, and the hold was no weaker. Take both away, and the wanting of the orgasm was still there, banging for a feed, a daydream or a bed. One drug all along.
 

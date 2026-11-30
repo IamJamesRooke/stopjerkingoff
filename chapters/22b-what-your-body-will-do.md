@@ -22,6 +22,8 @@ Here's how it goes. A man stops, and for the first days his desire is loud. Then
 
 Nobody warned him, so he draws the obvious conclusion. Stopping has broken him.
 
+![](images/illustrations/body-he-thinks-it-broke-him.png){.illustration width=80%}
+
 He gets scared. One night he decides to check, just to be sure everything still works. It works. And that ends his freedom for a long time, because he comes away sure of one thing: stopping is dangerous. It's false, and it keeps him in the trap.
 
 Look at who gains. For years the old voice told you that you wanted it too much to stop. Now it says you don't want it enough, and you'd better do something about it. The complaint has done a full U-turn. The cure hasn't changed at all.

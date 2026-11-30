@@ -18,6 +18,8 @@ Whoever she is, she's somebody's daughter.
 
 **"It isn't cheating."** If you have a wife or a girlfriend, try it the other way around. She's in the next room with a screen full of other men, or with her eyes shut and one of them in her head. Is she being faithful to you?
 
+![](images/illustrations/lies-the-other-way-around.png){.illustration width=80%}
+
 Now try a second test. She walks in and finds you at it, and the woman on the screen is her coworker. Or the neighbor. Or her best friend. Would she call that cheating? You know she would. So what changes when the woman is a stranger? Nothing but the name.
 
 Some couples have agreed to an open door, and that's theirs to answer for. If you haven't, the woman on the screen isn't her, and neither is the one in your head. You can't call that faithful.

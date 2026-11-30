@@ -28,6 +28,8 @@ That's within reach. You don't have to wait to become that man. You started bein
 
 You are already a free man.
 
+![](images/illustrations/ring-already-free.png){.illustration width=80%}
+
 Don't build your life around having stopped. Do that and you'll turn something that cost you nothing into a sacrifice. You haven't given up living. You've been let out. The habit was a pest in the back room, never the story of your life. The weeks will pass, and your energy and your conscience will come back. Your good days will run brighter and your bad days softer than they ever did.
 
 And whenever the thought of it crosses your mind, tomorrow or in forty years, be glad. You're free.

@@ -53,6 +53,8 @@ If you had that kind of willpower to spare, you'd have stopped years ago. Stoppi
 
 A limit is indulgence with a schedule.
 
+![](images/illustrations/cutting-down-dinner-by-appointment.png){.illustration width=80%}
+
 The same goes for every half-measure dressed up as progress. Edging is one. A man goes right up to the end and stops, and tells himself, "At least I didn't finish." He's kept the engine revving for an hour. Looking without touching is another. So is touching without looking. So is "just checking". They're all ways of cutting down. One man who'd tried edging left this for the men coming after him:
 
 > "Don't edge. Really. Don't do it. It's the absolutely worst thing to do."

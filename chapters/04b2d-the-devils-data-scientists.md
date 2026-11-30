@@ -87,6 +87,8 @@ It says something smaller, and harder to argue with. The world promised a feast.
 
 The promise wasn't kept. It was never meant to be. The world doesn't need men happy. It needs them busy, numb and alone with a screen. A numb man carries the plate up the stairs without asking why.
 
+![](images/illustrations/data-the-empty-feast.png){.illustration width=80%}
+
 ### Who paid {-}
 
 Think of the California company that promised young women their videos would never go online, the one whose owner got twenty-seven years. By 2026 everyone charged in that case had been sentenced, seven in all. The women spoke in court. One said this.

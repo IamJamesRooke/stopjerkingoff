@@ -74,6 +74,8 @@ So what does a man look like with the lever gone? Put him in a room full of wome
 
 He can still see that a woman is beautiful. Her beauty just stops deciding things. He doesn't buy the drink or laugh at the joke that wasn't funny. He doesn't give her the favor, the job or the last word because of her face. He treats her like he treats everyone else, which is fairly.
 
+![](images/illustrations/led-free-at-the-party.png){.illustration width=80%}
+
 That's better for him. He keeps his money, his judgment and his self-respect. It's better for her, because she's treated as a person. And it's better for the plain woman standing beside her, whom men on the hunt have looked straight through all her life.
 
 ## At home {-}
