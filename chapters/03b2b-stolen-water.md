@@ -46,7 +46,7 @@ Now picture the habit honestly. A grown man behind a locked door, with one ear o
 
 No man wants that picture of himself. It isn't who you are. It's who the habit makes you, ten minutes at a time.
 
-That's who you're growing into. Not a boy who's been told no. A man who's got better things to do.
+Here's who you're growing into. Not a boy who's been told no. A man who's got better things to do.
 
 The trap keeps one more thing quiet. If it's this good, why does it take more every year?
 
