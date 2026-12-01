@@ -1,6 +1,8 @@
 # Isn't It Marvelous? {#isnt-it-marvelous}
 
-One bell is louder than all the others, and it may ring years from now. Picture a man who's been free for years. His father dies. Some fool tells him, "Go on, just tonight, it'll help you through." Suppose he does. The habit can't calm him, because he has no itch for it to relieve. At best he gets a few seconds that feel good and five minutes of distraction. A walk or a bad movie would've done as well. Then the grief is still there, plus shame, and the Little Monster is back in the house. Tomorrow night he has a choice he didn't have before: put up with the itch or feed it. Many a free man has gone back in through that door.
+*Just tonight. It'll help me through.*
+
+Picture a man who's been free for years. His father dies. Some fool tells him, "Go on, just tonight, it'll help you through." Suppose he does. The habit can't calm him, because he has no itch for it to relieve. At best he gets a few seconds that feel good and five minutes of distraction. A walk or a bad movie would've done as well. Then the grief is still there, plus shame, and the Little Monster is back in the house. Tomorrow night he has a choice he didn't have before: put up with the itch or feed it. Many a free man has gone back in through that door.
 
 So settle it now. You don't need the habit on the good nights or on the worst night of your life. It was never a crutch.
 
@@ -50,30 +52,29 @@ Hearing the voice doesn't mean you believe the lies again. A man hears "I want i
 
 These lines aren't spells, and they aren't answers to the voice. It gets none. Each one is a true sentence for you, a reminder of what you already know. Pick the two or three that fit, and keep those.
 
-1. "A feeling is not an order. I can feel this and do nothing about it, and it'll go."
-2. "It never fixed a bad day. I got the same bad day back with shame added."
-3. "I'm uncomfortable. I'm not in danger."
-4. "I failed before. That's a fact about some days in my past, and it's no forecast."
-5. "Loneliness hurts, and it's telling me to go and find people. It isn't telling me to shut the door."
-6. "Boredom is not an emergency."
-7. "I'm tired. Tired men believe lies more easily. I'll go to bed."
-8. "I am forgiven. I don't have to earn it by being miserable."
-9. "This was never my idea. The world's been selling it to me since I was a boy, and it gets paid when I buy."
+- "A feeling is not an order. I can feel this and do nothing about it, and it'll go."
+- "It never fixed a bad day. I got the same bad day back with shame added."
+- "I'm uncomfortable. I'm not in danger."
+- "Loneliness hurts, and it's telling me to go and find people. It isn't telling me to shut the door."
+- "I'm tired. Tired men believe lies more easily. I'll go to bed."
+- "This was never my idea. The world's been selling it to me since I was a boy, and it gets paid when I buy."
 
 None of this is a fight. You're letting something starve, and you can be cheerful while it does.
 
 Your body, meanwhile, will do a few things nobody warned you about.
 
-<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 22-the-first-weeks.Rmd; the source notes for everything here are in that file. -->
+<!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Just tonight. It'll help me through.' Kept, with the reader's lie added at the top. The nine lines for a hard moment are now six. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
-<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method H2: the test no longer asks for a fresh No each time. -->
+<!-- CARRIED OVER from chapters/22a-isnt-it-marvelous.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 22-the-first-weeks.Rmd; the source notes for everything here are in that file. -->
 
-<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+<!-- CARRIED OVER from chapters/22a-isnt-it-marvelous.md (some items below are no longer quoted in the body): 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method H2: the test no longer asks for a fresh No each time. -->
 
-<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
+<!-- CARRIED OVER from chapters/22a-isnt-it-marvelous.md (some items below are no longer quoted in the body): 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
 
-<!-- 2026-11-23 FLOW PASS (book-wide): one pointer fixed: 'These' at the top of 'Lines for a hard moment' pointed at nothing before it. Nothing moved or cut. -->
+<!-- CARRIED OVER from chapters/22a-isnt-it-marvelous.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
 
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+<!-- CARRIED OVER from chapters/22a-isnt-it-marvelous.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): one pointer fixed: 'These' at the top of 'Lines for a hard moment' pointed at nothing before it. Nothing moved or cut. -->
 
-<!-- 2026-11-28 (James: make it a common theme: alone with the monster would be one thing, but you live in the devil's world, he wants you sedated, weak and pathetic, distracted not destroyed; the world, the devil and your own mind keep telling you to feed him). Light callback added here; others in The World's Lies, The World It Made, The Best Liar of All, Whose Voice Is That?, If You Slip (Fit for Service and The Devil's Data Scientists already carry it). -->
+<!-- CARRIED OVER from chapters/22a-isnt-it-marvelous.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- CARRIED OVER from chapters/22a-isnt-it-marvelous.md (some items below are no longer quoted in the body): 2026-11-28 (James: make it a common theme: alone with the monster would be one thing, but you live in the devil's world, he wants you sedated, weak and pathetic, distracted not destroyed; the world, the devil and your own mind keep telling you to feed him). Light callback added here; others in The World's Lies, The World It Made, The Best Liar of All, Whose Voice Is That?, If You Slip (Fit for Service and The Devil's Data Scientists already carry it). -->

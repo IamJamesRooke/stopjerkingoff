@@ -19,7 +19,7 @@ two-wills.html the-counter.html
 # (2026-12-01: chapter again) the-first-touch.html just-once.html
 no-woman-will-wait.html but-im-going-to-marry-her.html
 will-i-miss-it.html timing.html
-avoid-false-incentives.html can-i-compartmentalise.html
+avoid-false-incentives.html the-counter.html
 substitutes.html will-it-be-harder-for-me.html
 who-needs-to-know.html let-it-ring.html
 mothers-sisters-daughters.html only-in-my-head.html
@@ -61,3 +61,7 @@ if-you-never-marry.html the-screen-is-my-share.html
 the-world-it-made.html the-screen-is-my-share.html
 the-rigged-game.html all-in.html
 the-safe-road.html all-in.html
+can-i-compartmentalise.html a-city-without-walls.html
+the-easy-way-to-stop.html decide-and-be-glad.html
+should-i-avoid-temptation.html off-the-diving-board.html
+the-moment-of-revelation.html never-test-it.html

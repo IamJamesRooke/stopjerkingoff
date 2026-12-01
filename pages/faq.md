@@ -12,7 +12,7 @@ Change the way you think about it, and stopping becomes easy. Most men try to qu
 
 ## Can I stop without willpower? {-}
 
-Yes, that's the aim of the whole method. Willpower means you still want it and you're holding yourself back, so every day feels like a loss and the urge wins in the end. When you no longer want it, you don't need willpower. [The Counter](the-counter.html) explains why gritting your teeth keeps failing, and [The Easy Way to Stop](the-easy-way-to-stop.html) explains what to do instead.
+Yes, that's the aim of the whole method. Willpower means you still want it and you're holding yourself back, so every day feels like a loss and the urge wins in the end. When you no longer want it, you don't need willpower. [The Counter](the-counter.html) explains why gritting your teeth keeps failing, and [Decide, and Be Glad](decide-and-be-glad.html) explains what to do instead.
 
 ## Why is it so hard to stop masturbating? {-}
 
@@ -32,7 +32,7 @@ Yes. You don't have to be a Christian to use it. When the book mentions God or s
 
 ## How is this different from NoFap? {-}
 
-NoFap-style quitting usually means a streak counter, a day count, a reset after every slip, and a lot of willpower. This book has no counter and no streak. Counting days keeps the habit at the center of your life and turns every bad night into a disaster. It also skips the forum promises about superpowers and 90-day badges, because a reward you're waiting for keeps you thinking about what you gave up. See [The Counter](the-counter.html) and [Wrong Reasons to Stop](can-i-compartmentalise.html).
+NoFap-style quitting usually means a streak counter, a day count, a reset after every slip, and a lot of willpower. This book has no counter and no streak. Counting days keeps the habit at the center of your life and turns every bad night into a disaster. It also skips the forum promises about superpowers and 90-day badges, because a reward you're waiting for keeps you thinking about what you gave up. See [The Counter](the-counter.html) and [The Counter](the-counter.html).
 
 ## Do I have to stop while I'm reading? {-}
 
@@ -76,11 +76,11 @@ Yes. Many men thought the wedding would end it and found it came with them on th
 
 ## Will I miss it? {-}
 
-No. You can't miss something that never gave you anything. What you'll notice is the time and the clear head you get back. Hard days get easier to handle, and good days are properly good. See [Will I Miss It?](timing.html), [What Am I Giving Up?](what-am-i-giving-up.html) and [Ten Minutes](ten-minutes.html).
+No. You can't miss something that never gave you anything. What you'll notice is the time and the clear head you get back. Hard days get easier to handle, and good days are properly good. See [What Am I Giving Up?](what-am-i-giving-up.html), [What Am I Giving Up?](what-am-i-giving-up.html) and [Ten Minutes](ten-minutes.html).
 
 ## Should I block my phone and avoid temptation? {-}
 
-There's no single rule, because it depends on your life. Avoid two opposite mistakes. One is the fortress, where you ban the internet and look at your shoes, which only tells you you've given up something great. The other is the dare, like lying in bed at midnight with the phone on your chest to prove you're strong. Charge the phone in the kitchen because bed is a stupid place for it, not because you're in danger. Flee what's stupid and live the rest normally. See [Should I Avoid Temptation?](should-i-avoid-temptation.html) and [The phone in the bedroom](should-i-avoid-temptation.html#the-phone-in-the-bedroom).
+There's no single rule, because it depends on your life. Avoid two opposite mistakes. One is the fortress, where you ban the internet and look at your shoes, which only tells you you've given up something great. The other is the dare, like lying in bed at midnight with the phone on your chest to prove you're strong. Charge the phone in the kitchen because bed is a stupid place for it, not because you're in danger. Flee what's stupid and live the rest normally. See [Off the Diving Board](off-the-diving-board.html) and [The phone in the bedroom](should-i-avoid-temptation.html#the-phone-in-the-bedroom).
 
 ## How long does the book take to read? {-}
 

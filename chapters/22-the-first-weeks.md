@@ -1,8 +1,8 @@
-# The First Weeks
+# The First Weeks {#the-first-weeks}
 
-> "No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it."
->
-> — 1 Corinthians 10:13
+*What if the banging never stops?*
+
+It stops. Here's what the weeks in between are made of.
 
 For a few weeks after you stop, you may feel an occasional urge. Urges come in two kinds, and most of the misery of the Willpower Method comes from mixing them up.
 
@@ -53,9 +53,21 @@ A recovery coach found out how little a cue can do when it's left alone. An urge
 
 Now compare two men. The willpower man believes he's made a sacrifice, so every ring of the bell reminds him of his loss. He sits moping and waiting for the urges to stop, which is the surest way to keep them coming. The man who stopped to gain superpowers is worse off. He's been checking daily for his transformation. He tells himself a real man wouldn't be having these thoughts at all, so every stray thought becomes proof he's failing. Both men are making the bell louder.
 
-There's one more bell, and it's the loudest.
+## "When does it go for good?" {-}
 
-<!-- SOURCES (Chapter 22): every quote below is from the research files; check each against its page before publishing.
+Nobody can give you a date, and you don't need one. The leftover itch is so faint you can't tell it from hunger, a yawn or a gray Monday.
+
+So don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone.
+
+![](images/illustrations/questions-is-it-gone-yet.png){.illustration width=80%}
+
+If a twinge comes and you pray, pray. If you don't, say "I'm free" and get on with your day. Each bell is fainter than the last, like a caller who's stopped expecting an answer.
+
+One bell is louder than the rest, and it may ring years from now.
+
+<!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'What if the banging never stops?' Kept, with the reader's lie added at the top and the epigraph removed (it is saved in PARKING.md). Takes 'When does the urge go for good?' from Questions Men Ask. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
+
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): SOURCES (Chapter 22): every quote below is from the research files; check each against its page before publishing.
 - "Whose voice is that?" (the old lie says "I"; say No and it switches to "you"; the hand test): from the essay in EasyPeasy's appendix, which borrows Jack Trimpey's Addictive Voice Recognition Technique. The body no longer names either (2026-11-18, names kept out of the body); the credit stays here and on the Attribution page.
 - "Dost thou cast us off?" — Augustine, Confessions, Book 8, ch. 11, §26, E.B. Pusey translation (public domain), https://faculty.georgetown.edu/jod/augustine/Pusey/book08
 - "once I got home I didn't do anything because ... the feeling had already passed" / "I don't respond to them I don't try to push them away I don't judge them" / "fades after maybe a minute or two" — QuitByHealing (Chris), "How to Deal With Urges (my strategy to never relapse)", https://www.youtube.com/watch?v=Dgvg8Je9Jdk (auto-captions; the first reads in full "but then once I got home I didn't do anything because of the feeling had already passed", and the ellipsis drops the stray "of"; second in full: "when I notice sexual thoughts appear in my mind I don't respond to them..."; third: "the urge fades after maybe a minute or two"; he sells a course, which the book does not mention; research/round2/sources-log.md)
@@ -80,33 +92,32 @@ There's one more bell, and it's the loudest.
 - Not quoted: 1 Corinthians 7:5 lies behind the note to married men.
 - "it's not about overcoming the drive it's actually about waiting it out" — Dr Alok Kanojia ("Dr. K", psychiatrist), HealthyGamerGG, "How to Kick Your P**n Habit in 35 Minutes", https://www.youtube.com/watch?v=QJvHglNMsqc (auto-captions, checked against research/transcripts/healthygamer-QJvHglNMsqc.md; research/round3/findings.md)
 - "The main thing that you have to do is nothing" / "The good news is that that impact is generally speaking temporary." — Dr Alok Kanojia ("Dr. K", psychiatrist), HealthyGamerGG, "Bouncing From One Addiction to Another", https://www.youtube.com/watch?v=7hj1gnmm1s8 (auto-captions, checked against research/transcripts/healthygamer-7hj1gnmm1s8.md; research/round3/findings.md; the first continues "so it's not it's the avoidance of behavior right ... just tolerate it because your body will recalibrate")
-- Scripture (World English Bible): 1 Corinthians 10:13 (the phrase "common to man" is repeated in the text).
--->
+- Scripture (World English Bible): 1 Corinthians 10:13 (the phrase "common to man" is repeated in the text). -->
 
-<!-- 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
 
-<!-- 2026-11-19 psych review fixes applied (editorial/PSYCH-REVIEW.md): see that file for the reasoning and sources. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-19 psych review fixes applied (editorial/PSYCH-REVIEW.md): see that file for the reasoning and sources. -->
 
-<!-- 2026-11-19 listener's pass: 'the superpowers man' explained in place; 'Mark' became 'Pick' for audio; two filler attributions and an institution's name cut (evergreen; sources still listed above); the second 'One caution' varied. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-19 listener's pass: 'the superpowers man' explained in place; 'Mark' became 'Pick' for audio; two filler attributions and an institution's name cut (evergreen; sources still listed above); the second 'One caution' varied. -->
 
-<!-- 2026-11-20 structure pass (James: right sections in the right chapters, right sizes, one flow): the sections on the body ('Things that are not a relapse', 'Try it and see') moved out to the new chapter 'What Your Body Will Do' (22b-what-your-body-will-do.Rmd); their source lines above now apply there. One closing line added. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: right sections in the right chapters, right sizes, one flow): the sections on the body ('Things that are not a relapse', 'Try it and see') moved out to the new chapter 'What Your Body Will Do' (22b-what-your-body-will-do.Rmd); their source lines above now apply there. One closing line added. -->
 
-<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). -->
 
-<!-- 2026-11-20 (James): callback to the four instructions from 'Just Once' (say it once and outright; give no reason; don't let him down gently; never answer again), restated in place with no pointer back. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-20 (James): callback to the four instructions from 'Just Once' (say it once and outright; give no reason; don't let him down gently; never answer again), restated in place with no pointer back. -->
 
-<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
 
-<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
 
-<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
 
-<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). Matches the next chapter (the voice only sounds like his); the Little Monster was gone, not asleep; pleasure not denied. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). Matches the next chapter (the voice only sounds like his); the Little Monster was gone, not asleep; pleasure not denied. -->
 
-<!-- 2026-11-22 last book-wide pass: sentences over 25 words split. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-22 last book-wide pass: sentences over 25 words split. -->
 
-<!-- 2026-11-23 FLOW PASS (book-wide): 'On the worst night' followed from nothing; one linking sentence added at its head to tie it to the bell. Nothing moved or cut. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): 'On the worst night' followed from nothing; one linking sentence added at its head to tie it to the bell. Nothing moved or cut. -->
 
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
-<!-- 2026-11-28 (James's proof loop: tempted, 'the idea of the itch stuck. Just waited a few seconds'; and the devil's-world theme). Light callback added. -->
+<!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-28 (James's proof loop: tempted, 'the idea of the itch stuck. Just waited a few seconds'; and the devil's-world theme). Light callback added. -->
