@@ -108,7 +108,7 @@ Save your grit for something that deserves it. There are mountains to climb and 
 
 ## While you read {-}
 
-Just not yet. The Little Monster goes out when you finish the book, not before. Until then, two rules.
+Throw him out, but not yet. The Little Monster goes out when you finish the book, not before. Until then, two rules.
 
 **Don't try to quit.** Not yet. Make no vows. Start no streaks. Delete no apps. Don't cut down. You've done it all before, and here you are. You'll quit once, for good, on the last page. So call off the war.
 
