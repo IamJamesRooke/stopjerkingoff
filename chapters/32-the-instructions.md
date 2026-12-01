@@ -1,4 +1,4 @@
-# The Rules in One Place {#the-instructions}
+# The Rules in One Place {- #the-instructions}
 
 Here's the whole method, to carry in your pocket. Two words: decide and rejoice. These ten rules spell it out. They're for the man who's taken the final step. If you haven't yet, you have one instruction. Read the book in order.
 
@@ -8,7 +8,7 @@ Here's the whole method, to carry in your pocket. Two words: decide and rejoice.
 2. Ignore advice to count days, cut down or "moderate". Never ignore your doctor, your counselor or your pastor.
 3. Refuse every stopgap and every substitute.
 4. Get it straight: the few seconds feel good, and you pay for them before and after. Lust has no benefits at all. You're giving up nothing.
-5. Don't wait for a better day. You stopped at the final step. Stay stopped.
+5. Don't wait for a better day. You stopped at the final step. Nothing is left to wait for.
 6. You said your plain No, once and outright. Give no reason, don't soften it, and never answer again.
 7. "Just once" does not exist.
 8. Never go back. Not to the porn, the hand, the feed or the fantasy, and not to the chase or any bed outside marriage.
@@ -35,7 +35,7 @@ Four older lines to keep. Learn one or two by heart. They're not for shouting at
 >
 > — John 8:36
 
-That's the list. Time to send you off.
+That's the list. One idea before you go.
 
 <!-- SOURCES (Chapter 32): no quotations other than Scripture.
 - The first ten instructions follow EasyPeasy's list in order, reworded for this book. The eleventh (go back for one man) is ours, added in the 2026-11-17 editorial pass. Instruction 8 swaps the bare decision in EasyPeasy's eighth instruction for the prayer and vow of Chapter 28.

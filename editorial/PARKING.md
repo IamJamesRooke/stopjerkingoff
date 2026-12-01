@@ -8893,3 +8893,595 @@ Do it now.
 <!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
 
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/28a-let-it-ring.md
+
+(Saved whole on 2026-12-01, before the Part Nine rebuild.)
+
+### Let It Ring {#let-it-ring}
+
+You've said your No. Now you live as a free man. The telephone will still ring now and then. Here's what to do about it.
+
+You know the caller, and you know answering is what taught him to keep calling. Maxwell Maltz, a surgeon turned writer, gave us a picture with an armchair in it.
+
+You're sitting in it and the telephone rings. Same telephone the caller always uses. All your life you've jumped up and answered it. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not white-knuckling the armrests. You just don't get up.
+
+![](images/illustrations/let-it-ring-armchair.png){.illustration width=80%}
+
+Notice two things. First, the ringing has no power. A bell is a noise in the air, and a noise can't lift a man out of a chair. It only moved you because you'd gotten in the habit of obeying it. Second, not answering takes no effort. You're not wrestling the phone. You're doing nothing, and doing it comfortably.
+
+Every cue you'll meet is that telephone. The empty apartment. The photo in the feed. The hotel room on a work trip. The bad day. A message from a woman you'd sworn off. Let it ring. It will stop, usually sooner than you'd think. An itch you don't scratch for a few seconds starts to fade on its own.
+
+That holds even if the phone's already at your ear. Say you catch yourself halfway in, at the screen, hand already busy. You don't need a fight. Take your hand away and give it a minute. The itch fades there too. If you need a picture to help, think of the men in those peep-show booths, and the verdict you passed on them before you knew it was yours. Then hang up.
+
+The caller gets four answers, and you've given the first: you said it once, and you said it outright. The other three keep it said. Give no reason. Don't let him down gently. Never answer again.
+
+You know your hour: the shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A bell you saw coming is only a bell.
+
+Lie awake the first night or two? Lie there and be glad. You know who's starving.
+
+#### You are already free {-}
+
+Only two things can make this hard: doubting and waiting. So don't doubt the decision. You know it's right. Start questioning it and you can't win. You'll be miserable if you hold out and worse if you give in.
+
+What are you really after? Not just "never doing it again". Plenty of men manage that and feel robbed until they die. Think about the man who never had the habit. He's not different because he resists. He doesn't want it. No craving, no willpower spent.
+
+That's within reach. You don't have to wait to become that man. You started being him when you said your No.
+
+You are already a free man.
+
+![](images/illustrations/ring-already-free.png){.illustration width=80%}
+
+Don't build your life around having stopped. Do that and you'll turn something that cost you nothing into a sacrifice. You haven't given up living. You've been let out. The habit was a pest in the back room, never the story of your life. The weeks will pass, and your energy and your conscience will come back. Your good days will run brighter and your bad days softer than they ever did.
+
+And whenever the thought of it crosses your mind, tomorrow or in forty years, be glad. You're free.
+
+#### A final warning {-}
+
+Men who've walked out and lived happily for years do go back in. People assume he was still hooked. Rarely. Stopping was so easy that he lost his respect for the trap. He thought, "I could allow myself one now and then. If things go badly, I know how to get out again."
+
+It doesn't work like that. Stopping the habit is easy. Controlling it is impossible. An easy door swings both ways.
+
+**Don't fall for that.**
+
+However long you've been free, and however sure you are that nothing can catch you again, keep one rule for life. Not once, for any reason. Not on a lonely anniversary, not "to help me sleep", not "just to see". The Little Monster starves and stops calling. Years from now, on some quiet evening, drying a dish, an old thought may drift past. It's like reaching for the light switch in an old apartment you moved out of long ago. Nothing's behind it. It's only the memory of a call. Notice it, smile, and don't pick up. "Just once" is the one thing that could put the Little Monster back in the room.
+
+![](images/illustrations/ring-drying-dish.png){.illustration width=80%}
+
+The rule is strict, and the grace is real. A man who falls confesses it that day, refuses the second one, and gets up. Don't plan on needing that.
+
+That's why Paul told people who were already free to stand firm. He didn't tell them to try to get free. He told them to hold on to the freedom they had.
+
+You're free, so stand firm.
+
+Sometime in the first week or so, tell one person you trust.
+
+Which person? And who else needs to know?
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 28-the-final-step.Rmd; the source notes for everything here are in that file. -->
+
+<!-- 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md), callback added: 'The old inclination is asleep. Don't wake it.' became the immortal head under the rock (four sentences). -->
+
+<!-- 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method H3: the tenant no longer telephones for life; the Little Monster starves, and what is left is the memory of a call. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The narrator no longer speaks as a Christian. -->
+
+<!-- 2026-11-22 last book-wide pass: sentences over 25 words split. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-28 (James's proof loop: tempted, 'the idea of the itch stuck. Just waited a few seconds'; and the devil's-world theme). Light callback added. -->
+
+#### Who needs to know {-}
+
+> "Confess your offenses to one another, and pray for one another, that you may be healed."
+>
+> — James 5:16
+
+Should you tell your wife? Your pastor? A friend? The habit fed on secrecy, so you get a straight answer. If you prayed, you've told God already. If you're Catholic, that means Confession too. As for people, here's what I'd do.
+
+#### Tell one man {-}
+
+Tell one man. A pastor, a priest, an elder, or an older friend with some sense. Nobody like that? A counselor or a doctor counts, and so does a helpline. Under eighteen? Tell a parent, a school counselor or a doctor. That's what the apostle James told believers to do, and it works. A thing said out loud to another man loses half its size.
+
+![](images/illustrations/tell-one-man.png){.illustration width=80%}
+
+Know what you're asking him for. You're not hiring a cop. A weekly "did you or didn't you" is the Willpower Method with a witness, and it keeps the habit at the center of your life. Tell him like a free man giving news: "This had me for years. It's over. I wanted one person to know." Then let him ask whenever he likes.
+
+#### Your wife {-}
+
+A marriage is better with no locked rooms, so yes. Tell her, and don't wait years. She may already know, or half know.
+
+Be clear what this is to her. To you it felt like a private habit. To her it may be a betrayal, and she's entitled to call it that. So tell her for her sake. If you just want to dump your guilt in her lap so *you* feel lighter, you're using her again.
+
+Was there an affair, or something against the law, or something that puts her health at risk? Then talk to a pastor or counselor first about how to tell her well. Do it soon.
+
+Tell her once, and tell her the truth: what it was, for how long, and whether there was porn or another woman. Don't bring it to her as good news. Say something like, "I've hidden this from you for years. I've stopped, and I'll tell you if that ever changes." Don't make her pull it out of you like a splinter, a piece at a time, for six months. Half a confession now and the rest later does more harm than the whole truth told once. Spare her the details unless she asks, and answer what she asks.
+
+Then let her set the pace. She may be angry, or cold, or want to see your phone, or need time. None of that is failing to forgive. Trust comes back an inch at a time, and you don't get to say when. Don't ask her to keep score for you. But if she asks to look, show her.
+
+Ask her what she needs, and mean it. If she wants a counselor, a pastor or a friend of her own, help her get one. If there was another person or paid sex, both of you should see a doctor and get tested before you're intimate again.
+
+She doesn't owe you praise for stopping. You owe her a husband who's all there.
+
+#### The woman you are seeing {-}
+
+If you share a bed with a woman you haven't married, tell her, and soon. Your No changes her life as well as yours. Tell her what you decided and why. Tell her it's not a No to her. Don't ask her to agree that night. She may be hurt, or glad, or she may leave. That's hers to choose, and none of it reopens the door.
+
+#### Nobody else {-}
+
+Nobody else needs to know. Don't post "Day 1" anywhere. You don't need a crowd clapping.
+
+That's the method, start to finish. When it goes wrong, it usually goes wrong in one of four ways, and men ask about every one of them.
+
+<!-- 2026-11-20 structure pass (James: right sections in the right chapters, right sizes, one flow): NEW CHAPTER, moved whole out of 'Questions Men Ask', where it was a 600-word answer inside a list. It follows 'The Final Step', which asks the man to tell one person. Wording unchanged apart from headings, the opening line and James 5:16 quoted in place (WEB, first sentence; checked 2026-11-20). James approved the wife section in the pastor review (2026-11-19). -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). New short section for the man with a girlfriend; the narrator no longer assumes the reader prayed. -->
+
+<!-- 2026-11-22 last book-wide pass: sentences over 25 words split. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): in 'Your wife' the three sentences on getting advice first when there was an affair, a crime or a health risk moved up to stand before 'Tell her once' (they came after the telling). Wording unchanged, nothing cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-30 PROOF LOOP (h) (James: watching porn this morning, stopped by thinking of the peep-show chapter and how those men deserve to die; 'all I had to do was stop touching myself for a minute and it would go away. It did.'). Added the mid-act case (take your hand away, give it a minute) and a light peep-show callback. Not quoted back to James. -->
+
+
+## Previous text of chapters/29-feedback.md
+
+(Saved whole on 2026-12-01, before the Part Nine rebuild.)
+
+### Questions Men Ask {#feedback}
+
+> "for a righteous man falls seven times, and rises up again"
+>
+> — Proverbs 24:16
+
+This book has no quarrel with the man in the trap. Its quarrel is with the trap. When the method goes wrong, it's usually one of four things. Two are fears that creep back and make him doubt. Two are mistakes in carrying it out.
+
+![](images/illustrations/falls-seven-rises.png){.illustration width=80%}
+
+#### 1. Fear of failure {-}
+
+Failing is no disgrace. If the fear of failing creeps back after you've decided, ask what it's protecting. Nothing. A man who falls has fed the Little Monster once more, and he gets up the same day.
+
+#### 2. Fear of being miserable {-}
+
+Ask the cold question. What terrible thing happens if you never touch the habit again? Nothing. Every terrible thing lies the other way.
+
+The panic is part of what the habit did to you, and it passes. Breathe slowly. If the day is grinding you down, step outside and stand in the parking lot for five minutes.
+
+![](images/illustrations/parking-lot-breathe.png){.illustration width=80%}
+
+And if you feel like crying, cry. We teach boys to clench their jaws and swallow it, and it does them no good. King David wept. So did Jesus.
+
+One serious word. What you feel may be darker than a bad day. If you find yourself thinking about harming yourself, put this book down and talk to someone today: a doctor, a pastor, a crisis line. That isn't the Little Monster, and no book is the right tool for it.
+
+One more, said as gently as I know how. For some men this habit didn't begin with curiosity. It began with something done to them as children. One therapist was abused himself. He says most of the men who come to him were too, and most have never told a soul. If that's your story, hear two things. What was done to you was not your sin. And telling someone trained in trauma is part of getting free. This book can clear away the lies about the habit, but it can't do that work for you. A counselor trained in trauma is the place to start.
+
+#### 3. Not following the rules {-}
+
+A man says the method didn't work. Then he describes ignoring nearly every page. He cut down, kept the folder, skipped the final step and counted days. The rules fit on one page, so nobody can say he wasn't told.
+
+#### 4. Misunderstanding the rules {-}
+
+These are the most common, in the words men use.
+
+**"When does the urge go for good?"**
+
+Nobody can give you a date, and you don't need one. The leftover itch is so faint you can't tell it from hunger, a yawn or a gray Monday. That's why willpower quitters never know if they've made it. Months later they feel hungry or low, and a voice says, "That's it again. You're owed one."
+
+So don't wait for the urge to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone.
+
+![](images/illustrations/questions-is-it-gone-yet.png){.illustration width=80%}
+
+If a twinge comes and you're a praying man, pray. One man wrote that whenever he does, he feels completely normal again. If you don't pray, say "I'm free" and get on with your day.
+
+**"I still want it."**
+
+Then ask who's talking. A twinge is not a wish. The Little Monster is thumping for his dinner, and you don't want what comes after. But if you really do believe there's still something in it for you, one of the old lies is still standing. No shame in that. Find which one, and go through it again slowly.
+
+**"I'm miserable and irritable."**
+
+Then something hasn't clicked yet. It happens. Some men believe every word of this book and still shuffle off like a man walking to the gallows. Yet you're doing the thing you most wanted to do, the thing every man in the trap wishes he could do. Whatever method a man uses, the goal is the same. Every thought of the habit ends with "I'm free". If that's where you want to finish, why not begin there?
+
+Hear this too. Say you've followed all of it, read the book twice, and you're still struggling after a couple of months. That doesn't mean you misunderstood. Some men need a counselor as well as a book. That's the next step, and no defeat. And if you've felt low most of every day for more than two weeks, see a doctor.
+
+#### And what about sex? {-}
+
+This book has nothing against sex. It's against the counterfeit.
+
+![](images/illustrations/questions-the-counterfeit.png){.illustration width=80%}
+
+You already know where the line is. Sex belongs inside marriage. The letter to the Hebrews, in the New Testament, says, "Let marriage be held in honor among all, and let the bed be undefiled". That isn't because sex is dirty. It's because sex is strong. It ties two people together, and lust wants the tie without the promise. Within marriage, sex is a gift both give freely, never one to demand. A married man who's stopped the habit brings his wife the whole of himself.
+
+If you're not a believer, the gift-or-hit test gives the same answer. A gift, inside a promise already made? Or a hit?
+
+**"I'm single."**
+
+Then keep it for marriage. What you keep isn't lost. It's saved for her. And if she never comes, you've gone without a good thing, and that's a real cost. But it was never on your table. What you put down was an itch. The man who never does it isn't starving. Don't go hunting for somebody to use in place of your hand. That's the same lust with another person in it.
+
+**"I've already lived the other way."**
+
+Nobody here is piling on guilt. Christians will tell you they aren't the people who got it right. They're the people who admitted they couldn't, and asked for help. Your past is forgiven the same way as everything else in this book. You confess it, and you start again.
+
+That leaves the question nobody likes to ask out loud. What if you fall?
+
+<!-- SOURCES (Chapter 29): every quote below is from the research files; check each against its page before publishing.
+- "Whenever i feel little urge and i pray, i feel completely normal and i also get strength." — Gideon, Covenant Eyes comments, 16 Aug 2015, https://covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-4
+- "The only fatal thing is to sit down content with anything less than perfection" — C.S. Lewis, *Mere Christianity*, Book III, ch. 5, fragment as quoted at https://restlesspilgrim.net/blog/tag/sexual-morality/ (in copyright: do not extend; chapter text not opened)
+- "If you want to quit a habit, then get accountable" — Chris McKenna, Covenant Eyes staff comment, 19 Oct 2017, https://covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-8 (the book calls him "a Christian writer on the subject")
+- Abuse and trauma paragraph: Dr Doug Weiss, "The Real Way to Quit Masturbating for Good", https://www.youtube.com/watch?v=Vmlk6YdWLuY ("I was sexually abused and most of my clients, 80% are sexual abuse survivors and most have never told anybody."; his clinic's figure, not a study, so the book says "most" and gives no number). See also the commenters and testimonies noted as SENSITIVE in research/round2/sources-log.md and testimonies-wives-critics.md; none is quoted.
+- "You are not your past you are how you respond to your past" — Jotivation, "How God SAVED Me From My P*rn Addiction (MY TESTIMONY)", https://www.youtube.com/watch?v=dwFpVHZWxDg (auto-captions). "Just come" is a callback to the Ezekiel quote in Chapter 28.
+- "only temporary" — Michael A. Perelman, "Delayed Ejaculation: Informed Diagnosis and Treatment", Psychology Today, 31 Dec 2018 ("It is often necessary to remind repeatedly that the need for such restraint is only temporary."). The coach's timeline is paraphrased from Noah Church, "How to Heal Delayed Ejaculation | Death Grip", https://www.youtube.com/watch?v=6BzPBrlE6RA ("about 2 and 1/2 months ... another 6 months after that of gradual progress"). "A few men report longer": a commenter at nine months. All in research/round2/death-grip.md.
+- (No longer quoted in the body since 2026-11-17; the wet-dream answer now points to Chapter 22.) "Normal bodily functions cannot be viewed as a relapse." — YBOP, "What about wet dreams and porn dreams?", https://www.yourbrainonporn.com/rebooting-porn-use-faqs/what-about-wet-dreams-and-porn-dreams/
+- "They don't mean anything is wrong." — Cleveland Clinic, "Are 'Wet Dreams' Normal and Healthy?", https://health.clevelandclinic.org/wet-dreams
+- The "survived three weeks" conversation is an illustration, told about "a man"; it follows the shape of the equivalent anecdote in EasyPeasy and is not a documented event.
+- The advice on telling a wife or pastor is the book's own counsel, not drawn from a source. James 5:16 is paraphrased, not quoted. David and Jesus weeping (e.g. Psalm 6:6; John 11:35) are referred to, not quoted.
+- The crisis-line sentence follows the research note in more-sources.md section 6; it assumes the Appendix (Chapter 34) will list lines, as the outline plans.
+- "you cleanly got over ten and then you kind of stumbled on like the 11th but that doesn't mean that you've fallen over and you have to start again" — a member of a NoFap group (not Dr. K) on HealthyGamerGG, "Porn Addiction Pt. 2: How to Deal with Relapse and Relationships", https://www.youtube.com/watch?v=lUVeUSIlQiI (auto-captions, checked against research/transcripts/healthygamer-lUVeUSIlQiI.md; the speaker's own image: "imagine the journey is like a series of hurdles"; research/round3/findings.md)
+- Scripture (World English Bible): Proverbs 24:16 (first half); 1 John 1:9 (opening words, quoted in full in Chapter 21); Psalm 127:2 (the clause "he gives sleep to his loved ones"). All verified against the WEB text, 2026-11-14.
+-->
+
+<!-- 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
+
+<!-- 2026-11-19 psych review fixes applied (editorial/PSYCH-REVIEW.md): see that file for the reasoning and sources. -->
+
+<!-- 2026-11-19 listener's pass: 'The Appendix lists some' removed, since the Appendix no longer lists helplines. -->
+
+<!-- 2026-11-20 structure pass (James: right sections in the right chapters, right sizes, one flow): two long answers moved to chapters of their own: 'Should I tell my wife or my pastor?' is now the chapter 'Who Needs to Know', and the question about erection trouble with a wife is in 'What Your Body Will Do'. Their source lines above still apply there. 'More questions' renamed 'Porn, and sex'; a pointer to 'If You Slip' cut; one repeated image trimmed. -->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). -->
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (H5): 'Porn, and Sex' (29a-porn-and-sex.md) merged into this chapter as its last section, 'And what about sex?'. Its 'What about porn?' question and the paragraph on what the culture sells men and women were cut (parked). 'The man who goes back in' moved into 'A final warning' in Let It Ring, without the river. The comment lines below came with the merged file. -->
+
+<!-- from 29a-porn-and-sex.md: -->
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 29-feedback.Rmd; the source notes for everything here are in that file. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): reader report 3 and 5. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). No longer makes the man who goes home with a woman the winner; answers 'I may never marry'. -->
+
+<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- 2026-11-22 SKEPTIC READ, final stage: 'nothing but an itch' no longer unsays what If You Never Marry concedes; the loved woman's bed is told apart from the rest without handing the room back. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/29b-if-you-slip.md
+
+(Saved whole on 2026-12-01, before the Part Nine rebuild.)
+
+### If You Slip {#if-you-slip}
+
+> "Don't rejoice against me, my enemy. When I fall, I will arise."
+>
+> — Micah 7:8
+
+I hope you never need this chapter. It gives no permission. The rule stands: not once, for any reason.
+
+The grace is real. A soldier who trips on the march doesn't desert. He gets up and gets back in line. Here's how.
+
+#### Am I back to zero? {-}
+
+No. There's no counter in this book, so there's no zero to go back to. Your freedom was never a number. A man in a recovery group pictured a row of hurdles. You cleared ten and clipped the eleventh. You don't start the race over.
+
+![](images/illustrations/slip-hurdles-clipped-the-eleventh.png){.illustration width=80%}
+
+Don't shrug it off, though. You fed the Little Monster and your conscience knows it. Porn, the hand, a message to a woman you'd sworn off, a bed: same thing. Do three things, in this order.
+
+*Confess it today.* Don't wait until you've punished yourself for a week. If you're Catholic, that means Confession, and don't put it off. "If we confess our sins, he is faithful". That promise wasn't only for the first time. The proverb says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you're married, don't start a new secret. Agree with your wife what she wants to be told, and tell the man you told. And remember the prodigal son's father. He saw the boy coming while he was still far off, and he ran to meet him.
+
+*Refuse the second one.* The real danger was never the fall. It's the thought that shows up an hour later: "Well, I've ruined it now, so I may as well." That's the streak counter talking. One fall is a fall. A week of "may as well" is the trap. After a fall, what you mostly feel is fear, and a man who decides he's "hooked for life" after one slip has scared himself right back inside.
+
+![](images/illustrations/may-as-well.png){.illustration width=80%}
+
+*Find the lie that crept back.* A fall usually means an old lie got back in. You doubted, or you waited, or you kept a substitute, or you "tested" yourself, or you kept a way back. Nothing you learned in this book has been unlearned. Find the gap, close it, take the final step again and be glad again.
+
+#### The lies that follow a slip {-}
+
+The forums call it a "relapse" and reset the counter. The word sticks like a brand. It turns one stupid act into an identity: *I'm a relapser.* What happened is smaller. You slipped, you fed the Little Monster, and now the Big Monster is lying to you. Learn to spot the lies.
+
+- **"I'll never be free."** One slip has become a life sentence. Would you say that to a friend?
+- **"From now on I must be perfect: up at five, a ten-mile run, an hour of prayer, no sugar."** That's guilt posing as discipline. You'll keep it up for four days, collapse, and reach for the phone.
+- **"Other men are on day two hundred and I can't manage twenty. I must be a hopeless case."** You're comparing yourself with a number on a stranger's screen. You don't know how he's doing, and it doesn't matter.
+- **"I shouldn't even feel desire."** Yes, you should. If you believe in God, desire was his idea. You're a man, not a statue. Noticing that a woman is beautiful is not a fall. The sin was never the noticing. It was the second look, the one you take on purpose.
+
+Every one of those thoughts feels like repentance, and none of them is. Repentance is quick and it faces forward.
+
+![](images/illustrations/slip-face-forward.png){.illustration width=80%}
+
+#### Wanting it to hurt {-}
+
+Religious men get one snare all to themselves.
+
+A man follows this method and finds stopping easy. Then he feels guilty that it was easy. After all those years, surely it ought to cost something. Surely he should suffer a little, as payment. So he sets about making it hard. He sulks. He punishes himself. He even half welcomes a fall, so he can feel truly wretched afterward.
+
+See that for what it is: the old lie in a holy costume. Brooding and self-punishment aren't humility. If you're a Christian you know perfectly well who paid, and it wasn't you. Christ paid the debt in full. If you're Catholic and your priest gives you a penance, that's a different thing. It's medicine for the soul. It doesn't pay for your forgiveness. Christ did that. You don't owe misery on top. Take the freedom and be glad of it.
+
+#### Remember the bleach {-}
+
+If a slip has you shuffling around like a mourner at a funeral, remember the men on the forum who were trying not to drink bleach.
+
+If you slipped, the lesson is not "try harder". Somewhere you started believing again that the glass had something to offer. The world repeats its lies daily, and your enemy would like nothing better than to see you stay down. Hearing the truth twice does no harm.
+
+That is everything you need for yourself. The last job is for somebody else.
+
+<!-- SOURCES (If You Slip): this unnumbered chapter was made on 2026-11-17 by joining the slip guidance from Chapter 29 ("I fell. Am I back to zero?") and Chapter 31 ("Slipping", "Wanting it to hurt", "The bully", "The men who quit the pebble"), so that it has one home. No new quotations were added.
+- "you cleanly got over ten and then you kind of stumbled on like the 11th but that doesn't mean that you've fallen over and you have to start again" — a member of a NoFap group on a HealthyGamerGG video; full source line in Chapter 29's SOURCES.
+- "The only fatal thing is to sit down content with anything less than perfection" (C.S. Lewis) and "You are not your past you are how you respond to your past": full source lines in Chapter 29's SOURCES.
+- "just come" refers back to the testimony quoted in Chapter 28.
+- The pebble forum is invented for this book and says so in the text. The idea comes from Guillaco's bleach parody ("Meditations of a Porn Addict"), which EasyPeasy quotes. Guillaco and EasyPeasy were named in the text until 2026-11-18; the names now stay here and on the Attribution page.
+- Scripture (World English Bible): Micah 7:8 (first two sentences, checked 2026-11-17); 1 John 1:9 (opening words, quoted in full in Chapter 21); Proverbs 24:16 is paraphrased.
+-->
+
+<!-- 2026-11-19 psych review fixes applied (editorial/PSYCH-REVIEW.md): see that file for the reasoning and sources. -->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). -->
+
+<!-- 2026-11-20 (James: should be 55): now a numbered chapter (printed Ch 55); the chapters after it move up one and the book ends at 58, Now. The page URL is unchanged. -->
+
+<!-- 2026-11-20 (James: the pebble adaptation lost the effect of the original; copy the original and give credit): the invented pebble forum is replaced by Guillaco's bleach forum, taken from EasyPeasy's chapter "Advice to Non-users", section "Slipping (relapse)" (source file 29-advice-to-non-users.Rmd, https://gitlab.com/snuggy/easypeasy, content CC BY-SA 4.0; EasyPeasy spells the name "Gulliaco" in that chapter and "Guillaco" in its Resources list, which links meditations.pdf). The forum welcome and the five posts are the original with light edits for grammar and reading aloud (e.g. "19" spelled out, "container" became "cupboard", "after debating with myself whether I should do it or not" became "after debating with myself all day"). The two short quotations in the paragraph after the posts are verbatim. Left out: his "hackbook" paragraph and the "watch a glass for five minutes" exercise. The pebble version is kept in editorial/PARKING.md. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): pastor M2 and the penance line. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The bleach story answers 'bleach doesn't feel good; this does'; every room named; the narrator doesn't assert God. -->
+
+<!-- 2026-11-22: the bleach forum moved to its own chapter before the Final Step; a short callback stays here. 'You fell forward.' cut (it called a fall progress). -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): empty 'But' dropped from 'But the rule is strict, and the grace is real' (it claimed a contrast with 'The rule stands'). Nothing moved or cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-28 (James: make it a common theme: alone with the monster would be one thing, but you live in the devil's world, he wants you sedated, weak and pathetic, distracted not destroyed; the world, the devil and your own mind keep telling you to feed him). Light callback added here; others in The World's Lies, The World It Made, The Best Liar of All, Whose Voice Is That?, If You Slip (Fit for Service and The Devil's Data Scientists already carry it). -->
+
+
+## Previous text of chapters/30-help-those-on-the-sinking-ship.md
+
+(Saved whole on 2026-12-01, before the Part Nine rebuild.)
+
+### The Men Still on the Ship {#help-those-on-the-sinking-ship}
+
+> "Brothers, even if a man is caught in some fault, you who are spiritual must restore such a one in a spirit of gentleness, looking to yourself so that you also aren't tempted."
+>
+> — Galatians 6:1
+
+One last picture. The trap is a ship, sitting low in the water, and you're off it. Before you walk up the beach, turn around and look at who's still aboard.
+
+![](images/illustrations/ship-men-still-aboard.png){.illustration width=80%}
+
+Your brother's on it. So are half the men you work with, most of the guys at your gym, and quite possibly your son. From the shore you can see what none of them can. It's going down.
+
+Nothing keeps men aboard like the willpower quitter. He's on day nineteen of his streak, gray in the face, snapping at his wife, telling anyone who'll listen how hard it is. The men on the ship take one look and think, "If that's freedom, pass me my phone." His misery is the best advertising the habit ever had.
+
+You can be better advertising for the shore.
+
+#### How to help {-}
+
+Remember what kept you aboard. Not love. Fear. Fear of the long nights, of white-knuckled weekends, of failing yet again. Fear keeps a man on a sinking ship, and shouting from the beach only adds to it.
+
+So don't shout. Take away the fear.
+
+Tell him what it's like on shore. Tell him how good it is to wake up with a clear head and no dread in your stomach. Tell him you sleep. Tell him you can look a woman in the face with nothing to hide. If you pray, tell him you can do it without feeling like a fraud. Tell him the fog has lifted, and you miss nothing.
+
+Then tell him the one thing he's sure is false. He's not alone. Every man on the ship thinks he's the only one aboard, and it helps to hear otherwise from a man he respects.
+
+Best of all, get him to read this book. One link's all it takes: [stopjerkingoff.com](https://stopjerkingoff.com/). Think of his name now, before you go on. He may be the man you asked to be shown.
+
+#### Don't kick a man who's drowning {-}
+
+Whatever you do, don't look down on him.
+
+They say nobody's harder on a sinner than a reformed one. Nearly always, the Willpower Method is to blame. The man who quit by gritting his teeth still half believes he gave up a treasure. That makes him shaky, and a shaky man defends himself by attacking. He lectures, sighs and fires sermons at his friends. They feel worse than before and head for the one comfort they know.
+
+You don't need that. You're not shaky. You gave up nothing and you know it.
+
+Paul told one of his churches what to do with a man caught in some fault. Those who are spiritual, he said, "must restore such a one in a spirit of gentleness". Restore him, and gently. Then comes the warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
+
+![](images/illustrations/reach-hand.png){.illustration width=80%}
+
+So never tell a married man he's as good as cheating. Never tell a teenager he's filthy. Both already say worse to themselves, every time the screen goes dark.
+
+#### Fences don't free anybody {-}
+
+Some well-meant help drills another hole in the hull.
+
+A father finds out and takes the phone away for a month. A youth leader gets thirty boys to sign a pledge card. A man goes on a mission trip, shares a room with five others, and comes home proud of two clean weeks.
+
+All three stop the hand. All three leave the wanting right where it was.
+
+Ask the man back from the mission trip how his first night alone went. Being kept from the habit didn't shrink the desire. It taught him two things. The habit must be precious, since everyone works so hard to keep it from him. And he must be helpless, since he can't be trusted alone.
+
+A son's the same. He doesn't need a fence. He needs what you've got now, an explanation. He needs a father who can say, "I was caught in that for years. Here's how it works. Here's the way out."
+
+One thing here isn't a fence. A wife who asks to see her husband's phone is rebuilding trust, and that's hers to ask.
+
+On the night Jesus was arrested, Peter said three times that he didn't know him. Jesus saw it coming, and told Peter beforehand what to do afterward: "You, when once you have turned again, establish your brothers." Believer or not, nobody's found a better use for a rescued man.
+
+You've turned again. Now go back for your brothers.
+
+Take the method with you when you go. It fits in ten lines.
+
+<!-- SOURCES (Chapter 30): every quote below is from the research files; check each against its page before publishing.
+- "You are not alone in the battle." — John Piper, "Missions and Masturbation", https://www.desiringgod.org/articles/missions-and-masturbation. Confirmed word for word on desiringgod.org, 2026-11-14 (research/quote-verification.md), and restored as a quote.
+- "I wrote in hopes that someone will read this letter and know that they're not standing alone." — male, 19, "My Constant Companion", ChristianAnswers.net, https://christiananswers.net/love/story-m-mast1.html
+- "if we don't talk about it in the church no one gets help or encouragement or truth or grace or forgiveness" — Pastor Mike Novotny, Time of Grace, "What Does God and the Bible Say About Masturbation?", https://www.youtube.com/watch?v=hcra9n8aMyg (auto-captions; research/round2/sources-log.md)
+- "We shouldn't beat people up because of their sin." — sermon/podcast page credited to "Pastor J.D.", https://jdgreear.com/podcasts/is-masturbation-a-sin (the page says only "Pastor J.D.", but it is on J.D. Greear's own site, so the attribution is safe; the line continues "But we shouldn't indulge their sin either.")
+- No statistics are given for men leaving the habit. "Forums full of them" refers to r/NoFap and similar (research/nofap-movement.md section 2.1); no figure is quoted.
+- The father, youth leader, husband and mission-trip examples are illustrations written for this book, standing in for EasyPeasy's travel-ban and adolescent passages. They are not testimonies.
+- Scripture (World English Bible): Galatians 6:1; Luke 22:32 (second sentence).
+
+- ADDED 2026-11-19: sextortion warning for sons. FBI press release, 16 Jan 2024, "Sextortion: A Growing Threat Targeting Minors": Oct 2021 to Mar 2023, over 13,000 reports, at least 12,600 victims, mostly boys aged 14 to 17, at least 20 suicides (https://www.fbi.gov/news/press-releases/sextortion-a-growing-threat-targeting-minors).
+-->
+
+<!-- 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
+
+<!-- 2026-11-19 listener's pass: 'turn the page' reworded for audio. -->
+
+<!-- 2026-11-20 structure pass (James: right sections in the right chapters, right sizes, one flow): the warning to tell a son about strangers who ask for pictures moved to 'To parents' in 'For the People Beside Him', where parents will look for it (source line above applies there). -->
+
+<!-- 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md), callback added: a three-sentence paragraph before the last line: the reader brings the fire to the next man. -->
+
+<!-- 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/33-now.md
+
+(Saved whole on 2026-12-01, before the Part Nine rebuild.)
+
+### Now
+
+> "Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient."
+>
+> — Matthew 6:34
+
+You've reached the end of the book. Congratulations. You were caught in a trap that holds many men for life, and you walked out. Over the coming months you'll find that life was better than you thought. The habit had been standing in front of the window, blocking the view.
+
+#### Today is the only day you've got {-}
+
+One idea before you go, and it'll outlast the rest.
+
+The habit lived in two places, and neither was real. It lived in the past: the shame of last night, the tally of broken promises. And it lived in the future: "How will I manage a whole lifetime without it?" Nobody can manage a lifetime. A lifetime never arrives in one piece. It comes one ordinary day at a time, and no man has ever had to stay free on any day but this one.
+
+Jesus told his friends the same thing. Leave tomorrow alone. It has worries enough of its own.
+
+Yesterday is confessed and finished.
+
+Tomorrow isn't yours yet.
+
+What you've been given is today.
+
+![](images/illustrations/now-today.png){.illustration width=80%}
+
+So practice one thing. Maybe this week, a thought will bob up: "I could, just now." A second later you'll catch it and think, "That's not me. That's leftover noise from a thing I'm done with." Then comes a small burst of gladness. The thought doesn't give orders anymore. That's another moment of knowing you're free, and you can have it as often as you like.
+
+If you're a Christian, there's a second half. You don't just watch your thoughts go by. You hand them over. If you're not a believer, the watching half is still yours: notice the thought, name it, let it pass. It works all the same.
+
+Right now, nothing's wrong. You're free, you're forgiven, and you're breathing. Start from there, and start again from there tomorrow.
+
+#### What goes in the space {-}
+
+You've got your space back: the hours, the energy and the attention the habit used to swallow. The room was never his, and it isn't empty. It's yours, and if you're a Christian, you share it with its owner. Spend those hours well.
+
+For a Christian that means God first. Not as a guard posted at the door, but as the one you were made to enjoy. Pray like a man with nothing to hide, because you've got nothing to hide. Open the Bible because you want to. Sit in church without feeling like a fraud in a pew.
+
+For any man it means the people in front of you. Your wife, who's owed the whole of you now, and who may need time. Your children, who get a father who isn't half elsewhere. Your friends, your work, and the thing you always meant to build. No wife, no children? The list isn't any shorter. It starts with the friends you let drift.
+
+![](images/illustrations/now-the-people-in-front-of-you.png){.illustration width=80%}
+
+If you're not a believer, here's one honest suggestion, and then I'll leave it alone. This book has leaned on an old book from start to finish, and that book has been describing men like you for three thousand years. Ask where those ideas came from. Read the Gospel of Mark. It's the shortest of the four accounts of Jesus's life, and you can read it in an evening. Or pray once, even if you aren't sure anyone's listening: "God, if you're there, show me." You've got nothing to lose. You've just learned that about lust.
+
+#### What it was for {-}
+
+Stopping was never the whole point. A man can stop and still be small.
+
+The point was to become a man whose desires are in their right order. A man in command of himself. A man who can love a woman without using her, and look at any woman without taking. A man with his strength back, spending it on something greater than himself. That's what your grit was for.
+
+That's bigger than quitting a habit. You'll be growing into it for the rest of your life.
+
+#### Pass it on {-}
+
+This book is open. You may copy it, print it, translate it and hand it around without asking anyone. It came the same way, from Allen Carr through the people behind EasyPeasy, and the Attribution page has the details. Jesus put the principle in one short sentence when he sent his disciples out: "Freely you received, so freely give."
+
+So tell one man. You already have his name. Send him the book with one line: "This worked for me." Don't preach it and don't argue it. The men who need it will read it in the dark, alone, the way you probably did.
+
+![](images/illustrations/now-tell-one-man.png){.illustration width=80%}
+
+Lust has been made normal, and the whole machine runs on one fuel: men who can't look away. Every man who walks out stops paying for it. It ends one free man at a time, and you're one of them now.
+
+#### One last look {-}
+
+Look back at the house for a moment. The Little Monster had no body of his own. He lived on what you lent him: your eyes, your mind, your hand, your feet and your bed. You didn't get rid of him by sweeping harder. You saw that he'd never paid a day's rent, and you showed him the door. The lies came down one at a time. Open the windows. The smell will be gone in a day or two. If an old thought ever drifts past, you know what it is. Let it go by.
+
+![](images/illustrations/open-windows.png){.illustration width=80%}
+
+And the man on the couch? His phone's lying face up on the cushion tonight, and he hasn't given it a thought.
+
+![](images/illustrations/now-phone-face-up.png){.illustration width=80%}
+
+And the man in the bed at two in the morning? He's asleep. His phone is charging in the kitchen.
+
+And the single man? He had dinner with friends on Friday, and on Saturday morning nobody was looking for shoes.
+
+And the button you'd have broken the nightstand to press? There never was one. You did what it does.
+
+#### A blessing {-}
+
+I don't know your name, and you don't know mine. But I've thought about you through every chapter, and I'd like to end with a blessing. These are the oldest words of blessing I know. If you don't believe, take them as a stranger wishing you well with his whole heart.
+
+> "The LORD bless you, and keep you.
+>
+> The LORD make his face to shine on you, and be gracious to you.
+>
+> The LORD lift up his face toward you, and give you peace."
+>
+> — Numbers 6:24-26
+
+You're free, and you're fit for service. Go in peace.
+
+<!-- SOURCES (Chapter 33): every quote below is from the research files; check each against its page before publishing.
+- "may it not be supplanted by the love of that which is more worthy than itself?" — Thomas Chalmers, "The Expulsive Power of a New Affection" (public domain), as seen at https://www.preceptaustin.org/expulsive-power-of-a-new-affection ("the heart's old attachment" is the book's paraphrase of what "it" refers to; check against the sermon)
+- "Take up and read; Take up and read." — Augustine, *Confessions*, Book 8, ch. 12, §29, tr. E.B. Pusey (public domain), https://faculty.georgetown.edu/jod/augustine/Pusey/book08. The fig tree, the weeping, the child's voice "from the house next door" and the book lying beside him are told from general knowledge of the passage (§28-29), not from the research extract: check the details against Pusey. "Not yet" refers to the prayer quoted in earlier chapters.
+- No web address is given for this book because the outline says stopjerkingoff.com comes later; add it under "Pass it on" when it exists. "Send it in" assumes the public source repository linked in the book's sidebar.
+- EasyPeasy is shared under CC BY-SA at https://easypeasymethod.org/. On 2026-11-18 the claims that this book is free and always will be were removed at James's direction; the licence is still stated.
+- "A great work ... can't come down" echoes Nehemiah 6:3, quoted in "Fit for Service"; the lever is a callback to Chapter 9 and the fight to "Fit for Service" (research/round4/findings.md).
+- "Lust has been made normal ... people who were forced, and some of them are children" (Pass it on) is from general knowledge, the same claim as Chapter 4's porn section. Verify before print. Added 2026-11-17 at James's request for a stronger call to spread the book.
+- Scripture (World English Bible): Matthew 6:34; Matthew 10:8 (last sentence); Numbers 6:24-26. All three verified against the WEB text, 2026-11-14 (Matthew 6:34 was corrected: "for tomorrow", not "because tomorrow").
+-->
+
+<!-- 2026-11-20 structure pass (James: right sections in the right chapters, right sizes, one flow): 'the last chapter' became 'the end of the book' (an unnumbered chapter for the people beside him now follows). -->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). -->
+
+<!-- 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md), callback added: the payoff paragraph after the opening: five heads, nothing grew back, one voice under the rock. -->
+
+<!-- 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method H3 and H5: no lifelong caller; 'an empty room doesn't stay empty for long' (substitute logic) became 'the room was never his, and it isn't empty'. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (H5): reordered so the three payoffs (the house, the man on the couch, the button) come last before the blessing, under 'One last look'; 'Pass it on' cut to three short paragraphs (the cut text is in the rooms parking file parked-H5.md); 'play along one last time' reworded. -->
+
+<!-- 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). The single man from the Introduction's first scene now walks out of the book too. -->
+
+<!-- 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). A sentence for the single man in the last chapter. -->
+
+<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): in "Pass it on", the Attribution pointer moved behind the sentence it cut off ("It came the same way" now points at the book again). -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->

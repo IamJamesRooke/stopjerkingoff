@@ -48,7 +48,7 @@ No. Porn and masturbation feed each other, and "porn-free but still doing it" us
 
 ## How do I stop watching porn? {-}
 
-The same way. Porn is fully covered in this book. It's the same trap with a screen attached, and it goes with the rest, not afterward and not gradually. Every lie the book takes apart about masturbation has a twin about porn: that it's harmless, that it teaches you something, that nobody gets hurt. This book was inspired by [EasyPeasy](https://easypeasymethod.org/), which deals with porn alone. See [The One-Way Mirror](the-one-way-mirror.html) and [Questions Men Ask](feedback.html)
+The same way. Porn is fully covered in this book. It's the same trap with a screen attached, and it goes with the rest, not afterward and not gradually. Every lie the book takes apart about masturbation has a twin about porn: that it's harmless, that it teaches you something, that nobody gets hurt. This book was inspired by [EasyPeasy](https://easypeasymethod.org/), which deals with porn alone. See [The One-Way Mirror](the-one-way-mirror.html) and [If You Slip](if-you-slip.html)
 
 ## What does "thinking with the wrong head" mean? {-}
 

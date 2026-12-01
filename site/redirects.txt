@@ -5,7 +5,7 @@ the-ladder.html types-of-user.html
 at-least-im-not-him.html types-of-user.html
 the-king-who-turned-his-face-to-the-wall.html the-chase.html
 just-one-little-look.html just-once.html
-porn-and-sex.html feedback.html
+porn-and-sex.html where-the-line-is.html
 crossing-the-red-line.html the-moving-line.html
 # (2026-11-30 reorder: chapter again) the-lies-about-the-hand.html the-worlds-lies.html
 # (2026-11-30 reorder: chapter again) my-doctor-says-its-okay.html the-film-in-your-head.html
@@ -65,3 +65,4 @@ can-i-compartmentalise.html a-city-without-walls.html
 the-easy-way-to-stop.html decide-and-be-glad.html
 should-i-avoid-temptation.html off-the-diving-board.html
 the-moment-of-revelation.html never-test-it.html
+feedback.html if-you-slip.html
