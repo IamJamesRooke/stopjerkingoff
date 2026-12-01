@@ -1,121 +1,158 @@
 # The Chase {#the-chase}
 
-Here lust borrows a man's feet. This is the chase. If that's never been you, read this for the man you know who's living it. Its excuse is that the women are real. Ask what he's talking to them for.
+*I'm talking to real women now.*
 
-You text an old girlfriend from the parking lot after work. You stay in something you know is wrong, because leaving means going without. You'd tell a friend he was being a fool. The reasons you gave yourself were made up afterward, because the decision was already made, lower down. That's thinking with the wrong head.
+He texts one woman all day. He keeps twelve more talking, as backups. He checks his phone every ten minutes.
 
-It's the same loop as the screen: cue, urge, relief. A woman pays you attention, the itch stirs, and you do whatever makes it stop. That's not love and it's not courage. A man who loves a woman can think. A man led by the itch can't.
+He'd tell you he's a man with options. He isn't. He's found thirteen ways to be anxious.
 
-You've seen the man at the party. He walks in and goes straight to the women. He doesn't say hello to the men. He buys a round, and every glass goes to a girl. Ask him why, and he says, "I'm only being friendly. I'm a generous guy."
+If that's never been you, read this for the man you know who's living it. His excuse is that the women are real. Ask what he's talking to them for.
 
-Try a test. Does he buy the men a drink? Does he talk to the men as long? A generous man is generous with everybody. This man isn't giving, he's shopping, and he knows what's on the list. It's a hit dressed up as a gift.
+## Shopping {-}
 
-## The man who waits {-}
+You've seen him at the party. He walks in and goes straight to the women. He buys a round, and every glass goes to a girl. Ask him why, and he says, "I'm only being friendly."
 
-The man at the party is the loud kind. There's a quiet kind, and there are far more of him.
+Try a test. Does he buy the men a drink? A generous man is generous with everybody. This man isn't giving. He's shopping, and he knows what's on the list. It's a hit dressed up as a gift.
 
-He has a friend who's a woman, and he's been in love with her for three years. He drives her to the airport. He fixes her computer. He listens for an hour while she talks about the man she's actually seeing. He calls it friendship.
+There's a quiet kind too, and there are far more of him. He has a friend who's a woman, and he's wanted her for three years. He drives her to the airport. He fixes her computer. He listens for an hour while she talks about the man she's actually seeing.
 
-But a friend wants nothing back, and this man is keeping count. Every favor is a deposit in an account he's sure will pay out one day. She may know it and enjoy the service, or have no idea. Either way, he isn't being kind. He's waiting to be paid, and under the good manners he's angry the check hasn't come.
+He calls it friendship. But a friend wants nothing back, and this man is keeping count. Every favor is a deposit in an account he's sure will pay out one day.
 
 ![](images/illustrations/chase-favors-in-the-bank.png){.illustration width=80%}
 
-Put the same test to him. Would he do all this for a man? Would he do it for her if he knew for certain that nothing would ever come of it? If the answer is no, it was never a gift.
+Put the same test to him. Would he do all this for a man? If not, it was never a gift.
 
-If that's you, the way out is plain. Stop the favors that are really payments. Tell her once, outright, what you want, or step back and say nothing. Then see what's left. Either the friendship stands on its own or it never was one.
-
-## The man who swipes {-}
+## The swipe {-}
 
 The chase has a pocket version, and it looks respectable. The dating app.
 
-Wanting a wife is good, and so is meeting her through a phone. Plenty of good marriages began that way. But be honest about why you open it. A man looking for a wife reads slowly and writes to one woman. A hungry man swipes. Fifty faces in five minutes, each sorted in half a second, all for the little jolt when one matches.
+Wanting a wife is good, and plenty of good marriages began on a phone. But be honest about why you open it. A man looking for a wife reads slowly and writes to one woman. A hungry man swipes. Fifty faces in five minutes, each sorted in half a second, all for the little jolt when one matches.
 
-One man had been on an app for eight years. Then he met a woman at a party, and they decided to get married. He wrote on a forum that he was still swiping, though he never spoke to a single match. He had what the app was supposed to be for, and he couldn't put it down. Somebody answered him, "Don't you get it? You already won. Close the app."
-
-Same itch, better clothes. The swipe is the scroll, with a chance attached.
-
-And look who the machine pays. In 2022 the Pew Research Center asked Americans who'd used a dating app in the past year how it went. More than half the women said they'd felt swamped by messages. About two in three men said they'd felt insecure because so few came.
-
-Same app, two different evenings. Three in ten of those men said casual sex was a major reason they were on it. Among the women it was about one in eight. So most men on the thing are fishing for something most of the women aren't offering. They sit waiting for a buzz that doesn't come. A slot machine at least takes your money fast. This one takes your evenings, and pays in maybes.
-
-Now ask how the app makes its money. You pay by the month for more swipes and better odds. A man who finds his wife cancels. A man who almost finds her pays again. Nobody has to cheat you for that to matter. The app's best customer is the man who never quite gets there.
-
-In 2024 six users took the owner of two of the biggest apps to court in San Francisco. Their complaint said the apps were built like games, to lock users into paying, and that users "will chase the elusive high of matching". The company called the suit ridiculous. Leave that to the lawyers. You don't need a verdict to know how a slot machine works. It pays a little, now and then, on no schedule you can learn. That's what keeps a man in the chair.
+A slot machine pays a little, now and then, on no schedule you can learn. That's what keeps a man in the chair. A match is the same jolt.
 
 ![](images/illustrations/chase-slot-machine.png){.illustration width=80%}
 
-A match is the same little jolt. It lands just often enough to keep your thumb moving.
+And look at who earns. A man who finds his wife cancels. A man who almost finds her pays again. The app's best customer is the man who never quite gets there.
 
-So the test is simple. Are you looking for a wife, or looking for a hit? If it's a wife, you won't need fifty at a time. If it's a hit, you know what to call it.
+So the test is simple. Are you looking for a wife, or looking for a hit?
 
 ## The man who wins {-}
 
-So far the men in this chapter lose. One man doesn't. He matches, he meets her, and he takes her home. He'll tell you this is when he feels most alive. Without it, life goes flat.
+One man doesn't lose. He matches, he meets her, and he takes her home. He keeps a number. He wouldn't tell his mother what it is, but he knows it exactly.
 
-Take the thrill apart. It has a before and an after.
-
-Before, a question hangs over him. Does she want me? He checks his phone every ten minutes for the answer. That's not excitement. That's a man waiting for a test result.
+Take his thrill apart. Before each woman, a question hangs over him. Does she want me? Then she says yes, and the question goes quiet. The joy is an alarm shutting off. It lasts about as long as the walk to her door.
 
 ![](images/illustrations/chase-waiting-for-a-result.png){.illustration width=80%}
 
-Then she says yes, and the question goes quiet. The joy is an alarm shutting off. It lasts about as long as the walk to her door.
-
 Then the question comes back, because her yes settled nothing about him. So he needs another woman to ask. What did the fortieth yes tell him that the fourth didn't?
 
-A man who knows he's worth having doesn't need a vote every weekend.
+Picture a man at a buffet who stacks plate after plate, because he's afraid he'll never be back. The man who takes every woman who offers isn't the rich man in the room. He's the hungry one.
 
-Where does a man learn that he's worth having? Not from a yes. A yes wears off by Monday. He learns it from promises kept and work finished. He learns it from people who'd call him at three in the morning. None of that can be won in a bar. The winner of the chase is the most anxious man in it.
+![](images/illustrations/collector-the-buffet.png){.illustration width=80%}
 
-Life without it doesn't go flat. Flat is what he feels now, between women.
+## Who's leading {-}
 
-## The one girl {-}
+Each of these men thinks he's the hunter. He has it backward.
 
-The app is fifty faces. The opposite case is one.
+**A man ruled by what he wants ends up ruled by whoever can give it to him.**
 
-You check your phone forty times an hour. You know her last message by heart. You write your answer five times before you send it. You know when she was last online. It feels like love. It even feels like the opposite of the harem, because she's one woman and she's real.
+Think of his wanting as a lever sticking out of him. Anyone who grabs it can steer him. The advertiser knows it. So does the stranger online who thinks he's wonderful, and then needs his credit card.
 
-Look closer. You aren't thinking about her. You're thinking about what you want from her, and how you look to her. You love the longing. She's become a picture in your head, and you're texting the picture. It's the harem with one face in it.
+![](images/illustrations/led-by-woman-the-lever.png){.illustration width=80%}
 
-![](images/illustrations/chase-texting-the-picture.png){.illustration width=80%}
+The oldest account of that lever is in the Bible, and it's about a man named Samson. He was the strongest man in his country. No army could hold him. His weakness was women, and his enemies knew it.
 
-A free man can like a woman, tell her so plainly, and get on with his day while he waits for her answer. If she says no, he's sorry, and he's still himself. That's the kind of man a woman can say yes to.
+He fell in love with a woman named Delilah. His enemies offered her silver to find the secret of his strength. Three times she asked him. Three times he lied, and each time she tried the answer on him, with armed men hiding in the next room.
+
+Stop and look at him. Three times this woman has tried to hand him over to men who want him dead. He knows it, and he stays. He isn't fooled. He just can't leave.
+
+Then she used the oldest line there is. "How can you say, 'I love you,' when your heart is not with me?" She pressed him daily until he was worn out, and he told her. His strength was tied to a vow to God, and the sign of it was his uncut hair. She put him to sleep on her knees and called a man to shave his head.
+
+His enemies put out his eyes. The strongest man in the country ended up blind, pushing a millstone in a prison.
+
+![](images/illustrations/led-samson-at-the-mill.png){.illustration width=80%}
+
+Delilah sold him, and that was treachery. But nobody took his secret. He gave it away.
+
+That's not quite the end of him. On his last day, blind and brought out to be laughed at, he prayed, and God heard him. A ruined man can still be heard.
 
 ## If she has said no {-}
 
-This part isn't for every reader. But maybe a woman has told you no, and you're still writing to her.
+One man in the chase needs a plain word. A woman has told him no, and he's still writing to her.
 
-A woman who wants a man to stop calling is usually told to say no once and outright, to give no reason, not to let him down gently, and never to answer again. Now hear that advice from the other side.
+Her no may have come as a slow reply, then "I'm busy this week", then silence. That's a no. Her silence is the answer. If you have to wonder, she's answered.
 
-She may never have said the word. Many women don't. They want to be kind, or polite, or they're a little afraid of how you'll take it. So her no comes as a slow reply, then "I'm busy this week", then silence. Don't wait to hear it outright. A woman who wants to hear from you makes that easy to tell. If you have to wonder, she's answered.
+Stop all contact today. No last message, no apology, no explanation, and no friend sent to ask. Every message since her no has frightened her a little more. If you find you can't stop, tell a doctor or a counselor today.
 
-You wouldn't call yourself a stalker. You'd say you're persistent, or in love. From where she stands, she said no and she meant it. Every message since has frightened her a little more. That isn't love. Love wants her good, and she's told you what her good is.
+## The free man in the room {-}
 
-The best thing you can do is also the only thing. Respect her decision, and stop all contact today. No last message, no apology, no explanation. Stay away from her house and from her pictures.
+Now put a man with no lever in a room full of women.
 
-- **It's the only way to leave with your dignity.** Every further message spends a little more of it.
-- **Expect nothing from it.** If she ever thinks differently, it'll be her doing and on her terms. It will never be because you pushed.
-- **You're thinking like a starving man.** She's not the only woman in the world. There are women who'd be glad of you, and you could be with one who wants you back.
+He can still see that a woman is beautiful. Her beauty just stops deciding things. He doesn't buy the drink or laugh at the joke that wasn't funny. He treats her the way he treats everyone, which is fairly. He can like a woman, tell her so plainly, and get on with his day while he waits for her answer.
 
-It'll be hard for a few days. That's the Little Monster banging on the floor, and it passes. If you find you can't stop, tell a doctor or a counselor today. In many places this is also a crime.
+![](images/illustrations/led-free-at-the-party.png){.illustration width=80%}
 
-Six men, then. One at the party, one who waits, one who swipes and one who wins. One texting a woman who lives mostly in his head, and one who can't let go. Each of them thinks he's the hunter. Look again at who's doing the leading.
+Where does a man learn he's worth having? Not from a yes. A yes wears off by Monday. He learns it from promises kept and work finished, and from people who'd call him at three in the morning.
 
-<!-- SOURCES (The Chase). New chapter 2026-11-21 (five-star pass): the first half of 'The Man Led by a Woman' split off so that both stay bite-sized. Holds: the opening; 'Thinking with the wrong head' (moved from 03c-crossing-the-red-line.md, heading dropped, last clause cut); the party man, 'The man who waits', 'The man who swipes', 'The one girl' (source notes in 14b-the-man-led-by-a-woman.md and 15-fantasy-and-the-thought-life.md); 'If you find yourself obsessed with a woman' (moved from 12b-do-not-negotiate.md, now 'If she has said no', with a one-sentence callback to de Becker's four instructions; its comment history is in 13-just-once.md). This file used to hold 'The King Who Turned His Face to the Wall', which was merged into 14b. -->
+A man who knows he's worth having doesn't need a vote every weekend.
 
-<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). Long sentence split. -->
+No vow is asked at this door either. If you've seen who was holding the lever, you may find you've already let go.
 
-<!-- 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). New section 'The man who wins': the chapter covered only men who lose, and the lie 'without the chase, life is flat' had no answer. -->
+The chase was only ever going to one place.
 
-<!-- 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). Where a man learns he is worth having; the count of men corrected to six. -->
+<!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'm talking to real women now.' Merges The Chase, The Man Led by a Woman and the collector. One Bible story (Samson). Parked: Herod, Ahab and the Driscoll rule; the Pew figures and the 2024 lawsuit; the man who swiped for eight years; 'the one girl'; 'At home' and the husband's lever; most of 'If she has said no' (a short plain version is kept). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
-<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+<!-- CARRIED OVER from chapters/14d-the-chase.md (some items below are no longer quoted in the body): SOURCES (The Chase). New chapter 2026-11-21 (five-star pass): the first half of 'The Man Led by a Woman' split off so that both stay bite-sized. Holds: the opening; 'Thinking with the wrong head' (moved from 03c-crossing-the-red-line.md, heading dropped, last clause cut); the party man, 'The man who waits', 'The man who swipes', 'The one girl' (source notes in 14b-the-man-led-by-a-woman.md and 15-fantasy-and-the-thought-life.md); 'If you find yourself obsessed with a woman' (moved from 12b-do-not-negotiate.md, now 'If she has said no', with a one-sentence callback to de Becker's four instructions; its comment history is in 13-just-once.md). This file used to hold 'The King Who Turned His Face to the Wall', which was merged into 14b. -->
 
-<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+<!-- CARRIED OVER from chapters/14d-the-chase.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). Long sentence split. -->
 
-<!-- 2026-11-23 FLOW PASS (book-wide): in the opening the 'if that has never been you' sentence moved up beside 'This is the chase', so the excuse and the question run unbroken into the chapter. Nothing cut. -->
+<!-- CARRIED OVER from chapters/14d-the-chase.md (some items below are no longer quoted in the body): 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). New section 'The man who wins': the chapter covered only men who lose, and the lie 'without the chase, life is flat' had no answer. -->
 
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+<!-- CARRIED OVER from chapters/14d-the-chase.md (some items below are no longer quoted in the body): 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). Where a man learns he is worth having; the count of men corrected to six. -->
 
-<!-- 2026-11-23 (James sent X posts on dating apps; posts are leads only). Kernel kept: the apps pay out unevenly and eat the average man's evenings. Figures from Pew Research Center, 'Key findings about online dating in the U.S.' (2 Feb 2023; survey 5-17 July 2022, 6,034 U.S. adults): past-year users, overwhelmed by messages 54% women vs 25% men; insecure from lack of messages 64% men vs 40% women; casual sex a major reason 31% men vs 13% women. Not used: the jabs at women ('cat lady', 'simps'); the book mocks the habit, not people. -->
+<!-- CARRIED OVER from chapters/14d-the-chase.md (some items below are no longer quoted in the body): 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
 
-<!-- 2026-11-23 (James: explain how the apps are built to keep you hooked and paying; a matched man quits and they lose money). Incentive stated as logic, not as proven intent. Lawsuit: proposed class action against Match Group (Tinder, Hinge), filed 14 Feb 2024, U.S. District Court N.D. California, six plaintiffs; quotes and Match's 'ridiculous and has zero merit' as reported by NPR, 14 Feb 2024. Outcome not stated in the book because not verified. -->
+<!-- CARRIED OVER from chapters/14d-the-chase.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- CARRIED OVER from chapters/14d-the-chase.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): in the opening the 'if that has never been you' sentence moved up beside 'This is the chase', so the excuse and the question run unbroken into the chapter. Nothing cut. -->
+
+<!-- CARRIED OVER from chapters/14d-the-chase.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- CARRIED OVER from chapters/14d-the-chase.md (some items below are no longer quoted in the body): 2026-11-23 (James sent X posts on dating apps; posts are leads only). Kernel kept: the apps pay out unevenly and eat the average man's evenings. Figures from Pew Research Center, 'Key findings about online dating in the U.S.' (2 Feb 2023; survey 5-17 July 2022, 6,034 U.S. adults): past-year users, overwhelmed by messages 54% women vs 25% men; insecure from lack of messages 64% men vs 40% women; casual sex a major reason 31% men vs 13% women. Not used: the jabs at women ('cat lady', 'simps'); the book mocks the habit, not people. -->
+
+<!-- CARRIED OVER from chapters/14d-the-chase.md (some items below are no longer quoted in the body): 2026-11-23 (James: explain how the apps are built to keep you hooked and paying; a matched man quits and they lose money). Incentive stated as logic, not as proven intent. Lawsuit: proposed class action against Match Group (Tinder, Hinge), filed 14 Feb 2024, U.S. District Court N.D. California, six plaintiffs; quotes and Match's 'ridiculous and has zero merit' as reported by NPR, 14 Feb 2024. Outcome not stated in the book because not verified. -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): SOURCES (The Man Led by a Woman). New chapter 2026-11-19, split out of 'Every Man in the Trap' at James's word. Closing paragraph is the book's own.
+- Epigraph: Proverbs 7:22 (WEB), part; checked against the WEB text 2026-11-19.
+- 2026-11-19 (method check): Samson cut to about half (three ropes in one sentence, short temple scene) and Ahab to one paragraph.
+- 2026-11-19: section "The man led by a woman" holds Samson and Delilah (moved whole from Chapter 9) and Ahab and Jezebel (shortened from Chapter 9). Samson: Judges 16:4-30; WEB quotations from 16:5, 16:6, 16:9, 16:15, 16:16, 16:20, 16:21, 16:22, 16:28; Hebrews 11:32. Ahab: 1 Kings 21:1-29 (WEB quotations from 21:7; "sold himself" and "stirred up" from 21:25); "three years" 22:1; the prophet jailed 22:26-27; death in battle 22:34-35.
+- ADDED 2026-11-19 (moral foundations pass): 'the free man in the same room' closes The man led by a woman (James's idea: beauty becomes a non-factor; fairness and self-respect). Illustration, no source.
+- ADDED 2026-11-19 (James): the man at the party who buys drinks only for the women, and the test (does he buy the men a drink?). Archetype, invented as illustration.
+- ADDED 2026-11-19 (James's idea): the man at home who can't be moved by the threat of the couch ("it feels like camping"). Illustration, not a quotation. Framed as steadiness and self-respect, with fairness to her. -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-19 REWRITE (James: "I agree. Rewrite." after the Author's critique). New order: the modern man first (drinks), spine sentence and the lever stated at the top, new sections "The man who waits" and "Whoever knows what he wants" (both the book's own illustrations, no source; the romance-scam and honey-trap points are stated generally as common knowledge), Samson with the mill cut short, Ahab retold from 1 Kings 21 so that it serves the spine (he lends his name and seal because she is getting him what he wants), then the free man at the party and the couch passage (unchanged) as the ending.
+- Ahab, WEB quotations checked 2026-11-19: 1 Kings 21:4 ("laid himself down on his bed, and turned away his face, and would eat no bread."), 21:7 ("Do you now govern the kingdom of Israel? Arise, and eat bread, and let your heart be merry. I will give you the vineyard", stopping before "of Naboth the Jezreelite"), 21:8 ("wrote letters in Ahab's name, and sealed them with his seal"), 21:25 ("sold himself"). 21:15-16 paraphrased.
+- "If you tolerate, they will dominate." — Pastor Mark Driscoll, "29 Signs of the Jezebel Spirit" (Real Men, Trinity Church, Scottsdale), https://www.youtube.com/watch?v=qDJCU5WEFeU, about 4:08 and again at 7:30 (YouTube transcript, read 2026-11-19; sent by James). Ideas taken from the same talk, not quoted: Ahab as the passive, silent man; Ahab sulking "like a petulant child"; the "say no and see what happens" test (about 10:28). NOT used: the talk's "Jezebel spirit" / demon framing and its list of signs, which would not suit the non-church reader and would turn the chapter toward blaming women.
+- Parked (see editorial/PARKING.md): Samson's temple scene and "If you have been at the mill for years, he still hears that prayer"; Ahab's "Being sorry is not the same as turning around". -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): reader report 5: a front-door line. Pastor: 'the strongest man who ever lived' became 'in the Bible'. -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-21 five-star pass (H3; review items B4 and B8 as limited by the author's rulings 2 and 3): 'The King Who Turned His Face to the Wall' (14d-the-king-who-turned-his-face-to-the-wall.md) merged into this chapter. Samson stays in full. Ahab is cut to one short section, 'The king who sulked', opening with the cold-listener fix (a vineyard, not a woman; the lever is the same). WEB quotations kept verbatim: 1 Kings 21:4, 21:7 (the last sentence only, "I will give you the vineyard"), 21:25 ("sold himself"); 21:8 is now paraphrased. Driscoll's line stays, credited (source in the block above). 'The free man in the room' moved in unchanged. 'The lever at home' rewritten as 'At home': one fair statement that a wife sometimes knows and uses it and far more often has no idea; the couch and the pillow are cut. 'Simping' cut (dated slang). In from 15c-mothers-sisters-daughters.md: 'The app' (now 'The man who swipes', one of its two men cut) and 'The one girl'; their source notes are in 15-fantasy-and-the-thought-life.md. Two placeholders mark where sections arriving from other chapters fit. Carried from the dissolved file's comment lines: 2026-11-20 structure pass (split out of this file; sources here); 2026-11-20 Hydra version (closing hook leads to 'The Collector and the Customer'); 2026-11-20 review batch (reader report 5); 2026-11-21 overnight round. Cut text is in the scratchpad file parked-H3.md. -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-22 LADDER (James: go after each behavior in turn; PMO is the enhanced version, MO the mild version, 'the O is only for one person'; no pressure; name fornication; PMO to MO is progress because porn hurts others). Added the no-pressure door before the closing hook. Plan: /mnt/project-files/easy-peasy/ladder-plan-2026-11-22.md -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-22 SKEPTIC READ, stage 3 (an atheist who thinks marriage is rigged against men): the law's lever named; the two-year girlfriend argued and not just asserted; overclaims trimmed. -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): in 'At home' the three sentences on the law's lever (a note on what comes later) had split 'free to tell her the truth' from 'That is better for her as well'; they now stand before 'Now take the husband'. Nothing cut. -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-23 (James: Herod, seduced, killed John the Baptist; 'men are willing to destroy half their empire or do evil to innocent men'). Added as 'Half a kingdom for a dance' (Mark 6:17-28, WEB phrases only). The girl is Herodias's daughter, Herod's stepdaughter. James's Xerxes/Esther idea not used: in Esther the 'half the kingdom' offer is a king's formula to his queen and she uses it to save her people, so it doesn't show lust wrecking a man. -->

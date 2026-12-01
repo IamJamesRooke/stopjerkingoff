@@ -3,7 +3,7 @@
 # 2026-11-21 five-star pass: these chapters were folded into their neighbors.
 the-ladder.html types-of-user.html
 at-least-im-not-him.html types-of-user.html
-the-king-who-turned-his-face-to-the-wall.html the-man-led-by-a-woman.html
+the-king-who-turned-his-face-to-the-wall.html the-chase.html
 just-one-little-look.html just-once.html
 porn-and-sex.html feedback.html
 crossing-the-red-line.html the-moving-line.html
@@ -22,7 +22,7 @@ will-i-miss-it.html timing.html
 avoid-false-incentives.html can-i-compartmentalise.html
 substitutes.html will-it-be-harder-for-me.html
 who-needs-to-know.html let-it-ring.html
-mothers-sisters-daughters.html taking-thoughts-captive.html
+mothers-sisters-daughters.html only-in-my-head.html
 whose-voice-is-that.html isnt-it-marvelous.html
 # (2026-11-30 reorder: chapter again) the-men-who-believed-it.html the-other-man-on-the-screen.html
 # 2026-12-01 outline rebuild, Part One: both merged into The Empty House.
@@ -50,3 +50,9 @@ advantages-of-lust.html what-am-i-giving-up.html
 the-willpower-method.html the-counter.html
 beware-of-cutting-down.html saturdays-only.html
 do-not-negotiate.html just-once.html
+why-are-you-doing-that.html fantasy-and-the-thought-life.html
+you-would-if-you-could.html only-in-my-head.html
+taking-thoughts-captive.html only-in-my-head.html
+the-man-led-by-a-woman.html the-chase.html
+the-hookup.html shes-real.html
+the-collector-and-the-customer.html shes-real.html

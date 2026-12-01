@@ -48,7 +48,7 @@ When you wake up hard, it's plumbing. It's not a summons. Get up and make the co
 
 ![](images/illustrations/first-touch-make-the-coffee.png){.illustration width=80%}
 
-The lie has one more trick. It points at another man and says, "Look at him. He has it under control."
+The lie has one more move. It points at another man and says, "Look at him. At least you're not that bad."
 
 <!-- 2026-11-22 NEW CHAPTER (James: 'a chapter kind of idea on Stop touching your junk... morning erection, you have some time, nobody is around, you touch once... then twice... it does feel good, especially if you haven't done it in a while... Then you don't want to stop. Like a heroin addict. Once the needle is in... It's in... I wish I could just see those cravings as a drug dealer on the street offering me a hit... A little sample. But like Lays Chips you can never eat just one. It's easier to fast than to diet.'). The dealer is 'the lie', since the Little Monster never talks. Lay's slogan 'Betcha can't eat just one' (introduced 1963) is given in place. Morning erections as plumbing: sourced in What Your Body Will Do. The closing hook was the last paragraph of Just Once. -->
 

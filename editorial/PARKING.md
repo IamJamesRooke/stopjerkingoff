@@ -5596,3 +5596,993 @@ There's a smaller "just once" than any of these, and it's the one that gets most
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-01 SPLIT (split rule; about 1,800 words): The First Touch is its own chapter again (13b-the-first-touch.md), right after this one. -->
+
+
+## Previous text of chapters/14-types-of-user.md
+
+(Saved whole on 2026-12-01, before the Part Six rebuild.)
+
+### (PART\*) Every Man in the Trap {-}
+
+### Every Man in the Trap {#types-of-user}
+
+> "God, I thank you that I am not like the rest of men"
+>
+> — a Pharisee at prayer, Luke 18:11
+
+Men who masturbate every day envy the man who doesn't. We've all met him, or read his posts. "Honestly, I can go a couple of weeks and not even think about it." We wish we were built like that.
+
+Don't. No man in the trap is happy about it, however lightly he wears it. Keep three things in view:
+
+- No man ever decided to get hooked, lightly or heavily.
+- So every man in the trap feels like a fool.
+- So every man in the trap has to lie, to himself and to everyone else, to make it look like a choice.
+
+Listen to how people talk about what they really enjoy. A serious fisherman tells you how often he gets out on the water, and wishes it were more. So why does a man boast about how *little* he does it? If going without is the thing to be proud of, the trophy belongs to the man who never does it at all.
+
+Say a friend tells you, "I can go two whole weeks without toast, and it doesn't bother me in the slightest." You'd wonder what was wrong with him. If he likes toast, why go without? If he doesn't, why bring it up? A man only makes that speech about something that has a hold on him. What the two-week man is really saying is, "I survived two weeks." And if two weeks took survival, imagine how sweet the next time felt.
+
+![](images/illustrations/every-man-toast.png){.illustration width=80%}
+
+So the man who masturbates rarely is, in one way, more firmly caught than the man who does it daily. The relief looks bigger to him, the way water does after a long dry hike. He has less reason to get out, too. It eats less of his week, and the damage hides better. Things do go wrong: a gray mood, a mind that wanders in bed beside his wife, prayers that go nowhere. He blames his job, his sleep, his age.
+
+A man in the trap makes two mistakes about other men. He envies the one who does it less, and he looks down on the one who does it more. "At least I'm not him." Both mistakes rest on one belief, that these are different kinds of men. They aren't.
+
+#### Why every man doesn't do it all day {-}
+
+If the light man is caught as firmly as the heavy one, why do they look so different? It isn't strength. An itch that never quite goes gets scratched whenever it nags, and each scratch works a little less well than the last. So the drift is always toward more: more often, for longer, with rougher material. Then why isn't every man in the trap doing it five times a day? Four things hold him back.
+
+1. **Time.** He has a job, a family and a life, and most days are packed solid.
+2. **The body.** A man can only go so many rounds, and fewer as he gets older and more tired.
+3. **Privacy.** A wife in the bed, a roommate, children who don't knock, thin walls. For many men, all that stands between them and twice as often is a shortage of locked doors.
+4. **Conscience.** Every man in the trap is in a tug of war with himself. Some of it comes from how he was raised, some from a wife's opinion, and some from a plain dislike of the man he sees when he shaves.
+
+The daily man thinks he's weak, and can't see how other men keep it to once a week. But the once-a-week man is usually no stronger. One of those four brakes is just on harder. He shares a small apartment, or he's fifty-five, or he works fourteen-hour days. Take the brake off, say with a week alone in a hotel, and watch what he does.
+
+So the men in the trap differ in their brakes, and in where their lust goes, and in nothing else. Line them up, shallow end to deep, and you'll find yourself among them.
+
+![](images/illustrations/every-man-one-pit.png){.illustration width=80%}
+
+#### The line-up {-}
+
+You may be in it more than once. Notice, as you go, that nearly every man in it has a reason he's not as bad as the next one.
+
+Start with the one man who isn't in the trap, the man who never started. He's rare, and he shouldn't be smug. He's outside by upbringing, luck or the grace of God. Every man inside was once sure he'd never be caught.
+
+- **The beginner.** Usually a boy of twelve or thirteen. Don't envy him. He's a fly strolling about on the rim of the jar.
+- **The nightly man.** Once a day, in bed, lights off. He calls it his sleeping pill. He eases his itch for ten minutes out of every twenty-four hours and carries it the other twenty-three hours and fifty.
+- **The streak counter.** When he's doing it, he wishes he weren't. When he's stopped, he feels deprived and counts the days. He has the worst of both.
+- **The single man who'll stop when he's married.** "When I'm married" is the most comfortable way there is of saying "not yet".
+- **The married man.** He thought the wedding would end it. At least, he says, he's never cheated.
+- **The man on porn.** The screen never runs out, so he loses hours where another man loses minutes. He ends up watching clips that would have turned his stomach at eighteen. He's no monster, and the way out is no steeper for him.
+- **The man who quit porn and kept the hand.** He tells himself the hand alone is a different thing.
+- **The man who keeps it all in his head.** No screen at all. At least, he says, he doesn't look at anything.
+- **The man who says no real woman is involved.** He reads sex stories, or looks at drawings. Or he talks every night to a girlfriend made by a computer. The lust is real, and it's his.
+- **The man led by women.** He follows, flatters, pays and waits. Or he swipes on dating apps every night and never meets a soul.
+- **The collector.** He hops from bed to bed, keeps count, and takes the number as proof he's somebody.
+- **The man who pays.** A monthly fee for one woman's private pictures, or a back room, or a trip abroad where nobody knows him. He tells himself it's at least honest.
+
+#### One trap {-}
+
+You don't need to envy any of these men, or look down on any of them.
+
+![](images/illustrations/types-one-jar.png){.illustration width=80%}
+
+Jesus told a story about two men who went up to the temple to pray. The first was a Pharisee, and the Pharisees were the strictest religious men of that day. He stood and prayed, "God, I thank you that I am not like the rest of men".
+
+Every man in the trap says a version of that prayer.
+
+- "At least I don't look at porn."
+- "At least it's only once a week."
+- "At least it's only in my head."
+- "At least I've never cheated."
+- "At least I've never paid for it."
+
+The second man was a tax collector, a man everyone despised. He compared himself with nobody. He only said, "God, be merciful to me, a sinner!" Jesus said he was the one who went home right with God that day.
+
+![](images/illustrations/every-man-pharisee-and-tax-collector.png){.illustration width=80%}
+
+There aren't really any types. There's one trap, and men are standing at different depths in it. The way out is the same for all of them.
+
+Every one of these men is feeding the same Little Monster. And every "at least" is a room he hasn't opened yet.
+
+#### One hit, three strengths {-}
+
+Shut one room on the Little Monster and he doesn't leave. He moves down the hall. So follow him, one door at a time.
+
+The rooms come in order of strength. First is porn, the hand and the orgasm together. Men on the recovery forums write it as three letters, PMO. That's the strong dose. Next is the hand and the orgasm with no screen, which they write MO. Men call that the weaker dose. It holds a man just as well. After that comes the wanting of the orgasm itself. It goes looking in a feed, in a daydream, and at last in a woman's bed.
+
+It's one hit at three strengths. Where the orgasm does belong is the last question on the walk.
+
+The doors shut in order, because each excuse leans on the one before it. And a door shuts only one way. You look inside, and you see there's nothing in the room you want.
+
+So there's no pressure on this walk. Nobody asks you to give up a room before you've looked inside it. At each door, ask one thing. What has this ever given me?
+
+You've already looked inside the first two rooms, the screen and the hand. Start with the next one down the hall.
+
+<!-- SOURCES (Chapter 14): every quote below is from the research files; check each against its page before publishing.
+- "Their masturbation isn't a calculated moral decision; it's a compulsion." — Johnathan Arnold, "Is Masturbation a Sin?", Holy Joys, 11 Apr 2026, https://holyjoys.org/is-masturbation-sin/ (the book says "the men who come to him"; check that Arnold is describing people he counsels)
+- "I was beside myself over how I had grieved God and my wife" — Fred, Covenant Eyes comments, 22 Oct 2014, https://covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-4 (same commenter as the "selfish act" quote in Chapter 3)
+- "Both of them are bad." / "It's not that much better." — FitXFearless, "Nofap made me more attractive (here's why)", https://www.youtube.com/watch?v=mBgA7jORnXU (auto-captions; research/transcripts/fitxfearless-mBgA7jORnXU.md). Context: he says he would rather a man use his imagination than watch porn, calls it "the worst of the two evils" and adds "It is better than you consuming pornography." The book reports that fairly but check.
+- Removed: the Gospel Coalition line "in the vast majority of cases, masturbation involves lustful thoughts" (Rogers and Tarwater). The quote check could not find it: the URL now lands on a Themelios index page. Restore it only if the article is found.
+- "I got to a point of mastery where I didn't need sexual thoughts to engage in it." / "Every time I was done, I felt guilty. I felt that this was something I couldn't talk to anybody about." — Ezekiel ("Brother Zeke"), We Need to Talk, "How Mast*rbation Had Me Bound but God", https://www.youtube.com/watch?v=mppw_mrhlIY (auto-captions; research/round2/sources-log.md)
+- "Well, that's concerning" and the tree out of the window — Pastor Mike Novotny, Time of Grace, "What Does God and the Bible Say About Masturbation?", https://www.youtube.com/watch?v=hcra9n8aMyg (auto-captions; research/round2/sources-log.md) (as captioned: "what if I'm just like staring at a tree out the window" / "well that's concerning")
+- Paraphrase, not quoted: "intimacy anorexia" — Dr Doug Weiss, "The Real Way to Quit Masturbating for Good", https://www.youtube.com/watch?v=Vmlk6YdWLuY ("If you're starving your wife sexually and you're not having sex with her, but you're over here masturbating, you might have intimacy anorexia"; "free for now almost 40 years" is his own description; research/round2/sources-log.md)
+- "When I was married, I bought that into my marriage because I was used to doing it." — YouTube commenter under "How Mast*rbation Had Me Bound but God", https://www.youtube.com/watch?v=mppw_mrhlIY (research/round2/sources-log.md) (40 likes; "bought" as written; the comment begins "I started at the age of 10 as well.")
+- "He was disguised as a harmless and sinless supplementary act of sexual gratitude that would hold me over until marriage." — male, 19, "My Constant Companion", ChristianAnswers.net, https://christiananswers.net/love/story-m-mast1.html ("constant companion", "He joined a church with me, he prayed with me" are paraphrased from the same testimony; research/round2/testimonies-wives-critics.md)
+- "it's just very very dangerous to start developing a sexuality in a way that is disconnected from the person that will share it with you" — Pastor Mike Novotny, Time of Grace, "What Does God and the Bible Say About Masturbation?", https://www.youtube.com/watch?v=hcra9n8aMyg (auto-captions; research/round2/sources-log.md)
+- Removed: "I Feel Dirty When I Go Before God And Am Losing My Self" (Dan, Covenant Eyes comments, 18 Sep 2017). The commenter also voiced suicidal thoughts, so the quote is no longer used; the Ezekiel line above takes its place.
+- "From that moment on, I began rejoicing that Jesus had delivered me from this 5 year addiction" — anonymous man, 19, ChristianAnswers.net, https://christiananswers.net/love/story-m-mast13.html
+- Paraphrase, not quoted: Dobson's concern about carrying the habit into marriage — James Dobson, Bringing Up Boys, Dobson Library excerpt, https://dobsonlibrary.com/resource/article/62636b45-ecd9-4346-afde-aa6681775ce2 (see Chapter 4)
+- Not quotes: "A week in the life of a ration" is an illustration written for this book, not a testimony; it stands in for EasyPeasy's two case studies. The "retention monk" follows the research note on the "SR monk chasing superpowers". The man "who'd quit porn twice" is the YBOP quote in the Introduction.
+- New sections "The man on porn" (formerly "The porn user") and "The man led by women" (2026-11-17) are the book's own. "as an ox goes to the slaughter" — Proverbs 7:22 (WEB), part; checked in research/round4/findings.md.
+- Scripture (World English Bible): Luke 18:11 (part of the Pharisee's prayer); Luke 18:14 paraphrased.
+
+- ADDED 2026-11-19 (ladder: the collector, the man who pays, the man with a machine, the man who "only reads"). Facts checked 2026-11-19, sources in research/round8/findings.md: OnlyFans fiscal 2024 fan payments of $7.22 billion (company annual report, reported by Net Influencer); Reuters investigation, July 2024, on "chatters" who impersonate creators (15 interviewed, 8 of them men, many in the Philippines; kept secret from subscribers); Wheatley Institute (BYU), "Counterfeit Connections", Feb 2025 (31% of young adult men had chatted with an AI romantic partner; 21% of those who had chatted preferred it to a real person). "Simp", "body count" and "hentai" are explained in the text per the context rule.
+
+- ADDED 2026-11-19: section "The collector". An illustration, not a testimony (STYLE.md, archetypal stories). The buffet picture and the "what sex was built to carry" question are the author's own. Condoms and birth control are deliberately not listed as rules.
+
+-->
+
+<!-- ADDED 2026-11-19 (James: prostitution): ladder item 'The man who buys it in person' (escorts, massage parlors, sex tourism). No statistics. The trafficking, age, health and legal points are stated generally, as common knowledge, with no numbers and no named cases. No instruction to the reader beyond what Ch 28 already asks (nothing illegal, nothing that harms another person). -->
+
+<!-- 2026-11-19 psych review fixes applied (editorial/PSYCH-REVIEW.md): see that file for the reasoning and sources. -->
+
+<!-- 2026-11-19 listener's pass: Lewis's harem is restated in place for the man with a machine; 'women are cheap' became 'sex is cheap' (sanctity rule). -->
+
+<!-- 2026-11-19 (James: section breaks and coherence): 'The man led by a woman' now has five sub-sections (Samson and Delilah; At the mill; The king who sold himself; The man who buys the drinks; The lever at home). Spine for the whole chapter: every man in the trap compares himself with another man ('at least I'm not him'); each section opens with a hand-off; closing section 'One trap' tells the Pharisee and the tax collector in place (Luke 18:10-14, quotes from 18:11 and 18:13 WEB). The simp definition moved out of 'The man who pays' so it is said once. Couch passage unchanged. -->
+
+<!-- 2026-11-19 (James: 'Change it'): the section 'The man led by a woman' moved out to its own chapter straight after this one (14b-the-man-led-by-a-woman.Rmd). The ladder keeps one line for him; 'Five men' became 'Four'. -->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (H3; review items B4 and cold-listener 3.7): 'The Ladder' (14a-the-ladder.md) folded into this chapter as the short list 'The line-up' (one or two sentences a man, no statistics; the pool image kept, the ladder title gone; the man who never started is named as outside the trap). 'At Least I'm Not Him' (14c-at-least-im-not-him.md) dissolved: its closing section 'One trap' (the Pharisee and the tax collector, Luke 18:10-14, quotes from 18:11 and 18:13 WEB) and the hook into 'The Back Door' now end this chapter; the married man went to 'You Would If You Could', the imagination-only man to the same chapter's harem section, the church guy to the handoff file for 'The Locked Door'. The source notes for all of that material were already listed in this file's SOURCES block above. Carried from the dissolved files' comment lines: 2026-11-20 structure pass (both split out of this file); 2026-11-20 Hydra version (the long 'man who buys it in person' bullet and 'The collector' moved to 'The Collector and the Customer'); 2026-11-20 review batch (reader report 5 and 12); 2026-11-21 editorial pass, overnight round and room-by-room reorder. Cut text is in the scratchpad file parked-H3.md. -->
+
+<!-- 2026-11-22 LADDER (James: go after each behavior in turn; PMO is the enhanced version, MO the mild version, 'the O is only for one person'; no pressure; name fornication; PMO to MO is progress because porn hurts others). New closing section 'One hit, three strengths' is the map of the walk: PMO, MO, then the wanting of the orgasm; no pressure. The next chapter is now The Screen. Plan: /mnt/project-files/easy-peasy/ladder-plan-2026-11-22.md -->
+
+<!-- 2026-11-22 AT LEAST (James: 'What I really want is for ME to be convinced and not even want these things... I'm jerking off but at least not watching porn / I'm not jerking off but at least I'm with a real woman / I'm jerking off but it's only thinking about other woman, not doing anything about it... I still feel myself believing the lies'; 'each door must be sequentially shut'). The map now says the doors shut in order, and that a door shuts by being seen through. -->
+
+<!-- 2026-11-22 LEAKS closed after a test reader who bargains as James does. 'Mild dose' was usable as permission. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). 'Illusion of pleasure' is now 'relief'; 'weaker' is what men call it. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): empty 'So' dropped from 'A man in the trap makes two mistakes'. Nothing cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/15-fantasy-and-the-thought-life.md
+
+(Saved whole on 2026-12-01, before the Part Six rebuild.)
+
+### A Scroll Isn't Porn {#fantasy-and-the-thought-life}
+
+> "but I tell you that everyone who gazes at a woman to lust after her has committed adultery with her already in his heart."
+>
+> — Matthew 5:28
+
+This room has no porn in it. It has a phone.
+
+Take a man who's quit porn, and means it. Hasn't opened one of those sites in months. He's drawn a red line and he stays on the right side of it.
+
+Trouble is, the right side of that line holds every feed a phone can show. The fitness models. The women trying on clothes for the camera. The pool-party photos of a woman who once sat behind him in math class. Not one of them trips a filter.
+
+Maybe you're that man. You know how the evening goes. Your wife is tired, or you have no wife, and you feel you're owed something. "I won't look at porn. I'll just scroll for a bit." Forty minutes later you're in the bathroom. Or you never finish, and you go to bed proud of yourself and wide awake.
+
+The scroll is worse than it looks. It feeds the belief that you're being deprived. Every swipe says the real feast is over the line, and you're a good boy for eating crumbs on the doorstep. And it eats your self-respect. An honest man finds himself tilting his screen away from his wife.
+
+#### Crumbs are still a meal {-}
+
+The Little Monster doesn't care where his food comes from. Scraps keep him alive as well as a banquet. The soft stuff in your feed eases the itch for a moment, and a moment is all he needs to stay up until next time.
+
+A furnace has a pilot light, a tiny flame that burns all day on almost no gas, so the main burner can fire the instant it's asked. That's the scroll and the daydream. The urge never comes out of nowhere. The pilot light's been on since breakfast.
+
+![](images/illustrations/scroll-pilot-light.png){.illustration width=80%}
+
+And the feed learns. Pause on one photo for two seconds and it brings you ten more tomorrow. It's a machine for finding your red line and parking you next to it.
+
+The woman on the screen is beautiful. Nobody denies it. If she were your wife, and in the room, she'd be a gift. But she isn't in the room. She's light on a piece of glass. Gift or hit? Nothing is given and nobody is kept. It's a hit.
+
+#### "Then I'll look and not touch" {-}
+
+Hear what Jesus said: "everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." He doesn't draw the line at the hand, or at some kind of website. He draws it at the gaze.
+
+He doesn't say seeing a beautiful woman is a sin, or that a thought arriving is a sin. A veteran of the recovery forums put it well: "Admiration of beauty is not lust, know the difference." The difference is in three small words: "to lust after". That's a look with a purpose. The second look, the one you go back for. Most men know which look they're giving.
+
+A word for the man who doesn't. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. When you can't tell, call it noticing and move on. Don't confess the same thing twice. You'll never feel certain, so don't wait for it. This checking has a name, scrupulosity, and a doctor or a counselor can treat it. If you're Catholic, tell your confessor too. Priests know it well.
+
+For everyone else, be honest about the scroll. It's a purposeful gaze pretending to be an accident.
+
+So look once more at the man who quit porn and kept the feed. He's still standing at his red line, with a phone full of crumbs.
+
+![](images/illustrations/scroll-crumbs-at-the-line.png){.illustration width=80%}
+
+AND HE CALLS IT BEING FREE!
+
+Same question again. Has the feed ever given you anything but the itch for the next swipe? If not, there's nothing in this room, and the door is shut.
+
+Before the second look, there's one question worth asking.
+
+<!-- SOURCES (Chapter 15): every quote below is from the research files; check each against its page before publishing.
+- "sends the man back into the prison of himself, there to keep a harem of imaginary brides." / "this harem, once admitted, works against his ever getting out and really uniting with a real woman." / "The danger is that of coming to love the prison." — C.S. Lewis, letter to Keith Masson, 1956 (Collected Letters, vol. 3), fragments as quoted at https://www.pintswithjack.com/?p=341 and https://www.catholiceducation.org/en/marriage-and-family/sexuality/c-s-lewis-on-lust-women-and-masturbation.html (in copyright: three short fragments, do not extend; the first was also used in Chapter 5; the sentences between them are paraphrase from research/more-sources.md; the full letter was not read)
+- "you're settling for the consolation prize" / "the first thing you must do to desexualize your brain is to stop fantasizing about women you don't know" — FitXFearless, "How To Desexualize Your Brain", https://www.youtube.com/watch?v=5YssueIJrZI (auto-captions, unpunctuated; research/transcripts/fitxfearless-5YssueIJrZI.md)
+- "Well, was it worth it?" and the two-second hesitation, told of himself "about 28 years ago"; the four steps ("a thought ... imagination ... justification ... the choice"); "a moment of lust is sin. And it's never, ever ... worth it." (paraphrased) — Craig Groeschel, Life.Church, "When the Urge Is Too Strong", https://www.youtube.com/watch?v=7xzzJ6uLnbQ (professional captions; research/round2/sources-log.md)
+- "Lustful thoughts are just as addictive and as awful as the act" — YouTube commenter under "How Mast*rbation Had Me Bound but God", https://www.youtube.com/watch?v=mppw_mrhlIY (research/round2/sources-log.md) (430 likes)
+- "The easiest thought for me to say, 'No' to, is the first one. And if I don't entertain the thought, I'm not going to do it." — a reader of EasyPeasy, talkingsober.com, "Struggling with fantasies", https://talkingsober.com/t/struggling-with-fantasies/197816, Aug 2025 (research/round2/easypeasy-readers.md)
+- "I stopped looking at girl's boobs/butts/legs and started noticing much more interesting things about them. Smiles, gestures" — NoFap forum, "Over 100 days of NoFap", 28 Jul 2014, https://forum.nofap.com/index.php?threads/over-100-days-of-nofap.18284/ (research/round2/sources-log.md)
+- "Admiration of beauty is not lust, know the difference." — Phineas 808, "16 Principles of Recovery" (RebootNation, reproduced on YBOP), https://www.yourbrainonporn.com/tools-for-change-recovery-from-porn-addiction/rebooting-advice-observations-from-successful-rebooters/16-principles-of-recovery/
+- "You can't stop a bird flying over your head…" — traditional saying (often attributed to Luther), given as "an old saying" and not quoted from any source; not in the research files, so cut it if that is a problem.
+- Not quotes: "You know how the evening goes" and "the 'porn-free' man's week" are illustrations written for this book; they stand in for EasyPeasy's forum testimony. The pilot light replaces EasyPeasy's Columbo analogy.
+- "satisfying yourself to her pixels like a loser" / "you're just another like on her photo" — Bismarck Ebiweh, FitXFearless, "Desexualizing Your Brain Is a Cheat Code..{ HOW TO GUIDE!!! }", https://www.youtube.com/watch?v=gIkrQevaPh8 (auto-captions, checked against research/transcripts/fitxfearless-gIkrQevaPh8.md; research/round3/findings.md)
+- "she got the leverage" — Bismarck Ebiweh, FitXFearless, "Desexualizing Your Brain Is a Cheat Code..{ HOW TO GUIDE!!! }", https://www.youtube.com/watch?v=gIkrQevaPh8 (auto-captions; in full: "okay, she got the leverage: are you thirsty idiots wanna sleep with me, so I'm the prize"; research/round4/findings.md)
+- "lest strangers feast on your wealth, and your labors enrich another man's house." — Proverbs 5:10 (WEB), checked in research/round4/findings.md.
+- New section "The woman in the room" (2026-11-17) is the book's own. "the elder women as mothers; the younger as sisters, in all purity." — 1 Timothy 5:2 (WEB); checked against the WEB JSON, 2026-11-17.
+- Scripture (World English Bible): Matthew 5:28; 2 Corinthians 10:5 (second half of the verse).
+-->
+
+<!-- ADDED 2026-11-19: section 'Mothers, sisters, daughters' (James's idea). Scripture (WEB): 1 Timothy 5:2, quoted as before. 'Daughters' is the book's extension and is not presented as Paul's words. No testimony; the claim that women notice is stated as common sense, with 'Don't do it for that' so it isn't a false incentive (Ch 20). -->
+
+<!-- 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
+
+<!-- 2026-11-19 psych review fixes applied (editorial/PSYCH-REVIEW.md): see that file for the reasoning and sources. -->
+
+<!-- 2026-11-19 listener's pass: an unnamed attribution in 'the one girl' was cut and the point made in the book's own voice (source still listed above). -->
+
+<!-- 2026-11-19 (James: 'Do it all'): 'Taking thoughts captive' rewritten around one picture (the bird and the nest), with the verse explained, the four steps shown in one worked case (the gym) and one instruction; it now follows 'The harem in your head'. The app section split into 'The app', 'The one girl' and 'The pictures'. New closing section 'Seeing people again' restates the red-line man in place. Cut: the consolation prize, the plastic lure, the abstract 'I could, and I don't' paragraph (the Friday-night story makes the point), the named treatment for scrupulosity, 'who had read EasyPeasy', 'You don't have to fight it yet. For now, just watch.' Groeschel's four steps are now shown, not listed. -->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): pastor: the Catholic line on scrupulosity. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (H3; cold-listener joins 5 and 6): the chapter is now the feed and the look only; the film in the head has the next chapter. The 'kept the feed ... AND HE CALLS IT BEING FREE!' lines moved here from 'Mothers, Sisters, Daughters'. A new title is proposed in the H3 report (ruling 16); the title is unchanged here. -->
+
+<!-- 2026-11-22 LADDER (James: go after each behavior in turn; PMO is the enhanced version, MO the mild version, 'the O is only for one person'; no pressure; name fornication; PMO to MO is progress because porn hurts others). Added the no-pressure door before the closing hook. Plan: /mnt/project-files/easy-peasy/ladder-plan-2026-11-22.md -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The door is shut by seeing, not 'nobody is making you'; the gift test fixed; the Little Monster no longer shrugs or owns a film. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): in 'Crumbs are still a meal' the pilot-light paragraph moved up to follow the crumbs paragraph it explains; the section now ends on 'it is a hit', which the next heading answers. Nothing cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/04b2c-why-are-you-doing-that.md
+
+(Saved whole on 2026-12-01, before the Part Six rebuild.)
+
+### Why Are You Doing That? {#why-are-you-doing-that}
+
+You're scrolling. Your cousin's dog. A meme. A guy selling knives.
+
+Then her.
+
+A girl you sort of knew in high school. She's in the bathroom mirror, back arched like she pulled a muscle, phone held high, lips pushed out like she's trying to kiss a fish. Under it, the caption:
+
+- "Carpe diem." That's Latin for "seize the day."
+- "Living my best life."
+- "Blessed."
+
+You know what used to happen next. The second look. The zoom. Maybe a tap to see the other nine pictures. That was a free snack for the Little Monster, the pathetic freeloader in the back room upstairs. He'd stop banging long enough to lick his fingers, and then he'd bang for more.
+
+You'd have called it harmless. *It's just a picture. Looking is free.*
+
+Here's a different reaction. Try it next time and see how it feels.
+
+**Why are you doing that?**
+
+#### Just be normal {-}
+
+Look at the picture again, but this time look at her, not at the body. What is she doing?
+
+She's standing in a bathroom, alone, pulling a strange face at a phone. She's asking strangers to tell her she's worth something. The caption says she's seizing the day. The picture says she's spent an hour on it.
+
+It's not sexy. It's sad. And if you're honest, it's a little weird.
+
+So say what any decent friend would say. Say it in your head, kindly.
+
+- Why are you doing that?
+- Just be nice.
+- Just be normal.
+- Put some clothes on.
+- Find a nice guy. Have a family.
+- Stop doing weird stuff for attention.
+
+It's what her grandmother would say. It's what her father would say if he saw it. It's what you'd say to your own sister.
+
+The same question works on the guy flexing shirtless in the gym mirror. Why are you doing that, man? Just be normal.
+
+#### Picture him trying it {-}
+
+Here's a test that never fails. Take any pose that's meant to make you hungry, and give it to the Little Monster.
+
+Picture him in front of the mirror. Lips pushed out. Belly sucked in, then popping right back out. One hip cocked. Hair slicked down with something you don't want to ask about. A green stink cloud rising off him like steam off a swamp. He still smells like cheese left to rot in a car in midsummer.
+
+![](images/illustrations/why-monster-duck-face-selfie.png){.illustration width=80%}
+
+That's the pose with the filter off. The same move, the same pout, the same begging for eyes. On her it's dressed up. On him you can see it for what it is.
+
+![](images/illustrations/why-monster-pinup.png){.illustration width=80%}
+
+#### She grew up in the same world {-}
+
+Don't blame her for your reaction. She grew up in the same world you did. The same stages taught her that her body is her best feature and her attention is her paycheck. The likes are her own little monster, and he bangs on her floor just like yours bangs on yours. Every heart under the picture is one more meal.
+
+Let's be fair the other way too. Some women do this on purpose, for money, and they know what it does to men. That's on them. It still doesn't make the man who keeps looking any less of a fool. You can't control her. You can control whether you pay her with your eyes.
+
+Somewhere there's a father who'd give anything for her to put the phone down. If you pray, pray for her. If you don't, at least don't feed it. Either way, scroll on.
+
+Notice what just happened. A minute ago she was material. Now she's a person, and a little bit of a sad one. The Big Monster can't survive that switch. Its whole pitch needs her to be a picture. Pity sees a girl in a bathroom who wants to be loved and is going about it all wrong.
+
+Once you've seen it, you can't unsee it. The pout looks silly. The caption looks like a cry for attention. The Little Monster stops getting his snack, and you didn't have to fight anybody.
+
+You just asked a question. Looking was never free. Every look was a meal for him, and she was paying for it too. Look all you like. You'll just see a girl in a bathroom now.
+
+It works on the woman in the video too. Someone got paid to point a camera at her. Ask her the same question, and watch what it does to the Little Monster's dinner.
+
+![](images/illustrations/why-scroll-on.png){.illustration width=80%}
+
+Take the phone away and the excuse only changes. There's a film in a man's own head. "Fine. No scroll. But what goes on in my own head is nobody's business. A thought isn't cheating."
+
+<!-- 2026-11-26 NEW CHAPTER (James: 'When you see a girl sexualizing herself on Instagram, your reaction should be, why are you doing that, with that stupid duck face and generic Carpe Diem message. Just be nice. Just be normall. Just put some clothes on. Find a nice guy. Have a family. Stop doing weird stuff like that for attention.' And: 'make it funny by having the monster try to look sexy but be gross at the same time'). James's list is kept nearly word for word, in bullet points. Tone: pity, not contempt (book rule: say once that women can manipulate, then return to what the man can change). The Little Monster does not speak; he only poses in the picture. No outside sources. -->
+
+<!-- 2026-11-27: closing hook now leads into the new chapter The Devil's Data Scientists, which carries the old 'step out on the porch' hook into The World It Made. -->
+
+<!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
+
+<!-- 2026-11-30 REORDER (James approved the Big Monster plan: 'Apply.'). Split back out into its own chapter. -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie stated: "It's just a picture. Looking is free." Released at the close. -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Varied the close. -->
+
+
+## Previous text of chapters/15b-you-would-if-you-could.md
+
+(Saved whole on 2026-12-01, before the Part Six rebuild.)
+
+### You Would If You Could {#you-would-if-you-could}
+
+This room has no screen in it. The film plays in a man's own head.
+
+Start with the man who has a wife or a girlfriend. He's never touched another woman. He only thinks about them.
+
+He says it like this. "I'm jerking off, but I'm only thinking about other women. I'm not doing anything about it."
+
+He's doing something about it. He's doing the only part he can reach.
+
+Notice when "it isn't cheating" sounds true. Only while he's worked up. Catch him ten minutes later, with his pulse back to normal, and nobody has to explain it to him. A calm man knows what he was just doing behind her back. The lie only works on a man with his blood up.
+
+What's the fantasy? A rehearsal. In his head he's already said yes. Let her walk into the room and make the offer for real. In the fantasy, he has never once said no.
+
+So what's keeping him faithful? Not his heart. Only that she isn't in the room.
+
+Chris Rock, the American comedian, has a hard joke about this. A man, he says, is only as faithful as his options. Big laugh, because every man in the audience knows exactly what he means.
+
+Is that the man you want to be?
+
+**Faithful only because nobody offered.**
+
+That's what Jesus meant by adultery in the heart. He wasn't exaggerating. He was describing a man who would if he could.
+
+Some men will say, "That's not me. I could, and I don't." Look at why you don't.
+
+Take a man with a girlfriend, and it's getting serious.
+
+One Friday he's out with friends, and a woman he half knows starts talking to him. She laughs at everything he says. She touches his arm. She's not really his type. But she's pretty enough for tonight, and he can tell that if he made a move, she'd say yes.
+
+He doesn't make one. He walks home with his chest out. "See? I'm a faithful man."
+
+![](images/illustrations/would-faithful-man.png){.illustration width=80%}
+
+But he knows why he left, and it wasn't his girlfriend. It was the work. The drinks to buy, the talk to keep going for another hour, then the morning, and her messages, and the lies to keep straight. He never wanted her. He wanted to use her, and using her was too much trouble.
+
+So at home he takes the cheap way. He lies down in the dark and thinks of her face. "Nobody's hurt", he tells himself. "She'll never know."
+
+The next evening his girlfriend is cooking dinner. She looks up, smiles, and asks how his night was. "Quiet", he says.
+
+Then a question lands in him that he can't put down. How can she trust a man like this?
+
+She can't. He hasn't touched anyone. But all that stood between her and a betrayal was the bother. He sees it now, and he doesn't like the man he sees.
+
+She deserves a man who wouldn't, even if he could. Not a man whose loyalty depends on his luck.
+
+That man isn't gritting his teeth. He's stopped wanting it, so there's nothing left to offer him.
+
+The single man thinks none of this touches him. He has nobody to betray. But look at what he's practicing. Every night he takes a woman who has no say, no needs and no name tomorrow. If he wants a wife one day, he's training to be a man she can't trust. If he never marries, he still has to live in that head. And the film is part of why he has nobody. A woman made of memory never says no, so real ones start to feel like work.
+
+Try one test. The woman from work is in his film tonight. Could he describe it to her at lunch tomorrow? If the film were harmless, he could.
+
+![](images/illustrations/would-lunch-test.png){.illustration width=80%}
+
+Same question again. What has the film ever given him, except the itch for the next showing?
+
+#### Filling the gap {-}
+
+The married man has one more line. At least he's never cheated. He believes he's owed a release every day or two, and his wife isn't always of the same mind. She's tired, or pregnant, or away, or they've had a fight. So he "fills the gap", and the film in his head plays while he does.
+
+Her tiredness is no excuse, and the habit doesn't stay inside the gap anyway. Soon it happens on nights when she'd have said yes, because it's quicker, because it asks nothing, because nobody has to be won over. In time he's half glad when she turns over.
+
+And when she does reach for him, he's already spent, or his mind is on a reel she isn't in. He gave the best of it to nobody, and she gets the leftovers. One husband wrote, after he finally saw it:
+
+> "I was beside myself over how I had grieved God and my wife"
+
+Whatever you believe about marriage, you promised her this part of yourself. A man who takes it back in secret, a little at a time, is keeping something from her. Some part of her knows, even if she couldn't say what's wrong.
+
+#### The harem in your head {-}
+
+No filter blocks a memory. That's why some men think the film in the head is the safe option. "I don't look at anything. It's all in my head."
+
+It's the same thing the screen sells, made at home. It isn't the safe option.
+
+Everybody starts there, and the scenes don't stay tame. Soon the mind wants a real face: a coworker, a friend's wife, the girl who serves his coffee. Then it wants "just a photo, to get started".
+
+This man is proud that no one else's sin is on his screen. But he's the director, the casting agent and the whole audience of his own private movie theater, and the women in it never agreed to appear.
+
+![](images/illustrations/would-private-theater.png){.illustration width=80%}
+
+Even the husband who only ever pictures his wife isn't safe. He's still teaching his body that the finish line is himself, alone, on his own schedule. The version of her in his head never says "not like that" and never needs anything.
+
+In a private letter in 1956, C.S. Lewis wrote about a harem of imaginary brides, and he saw what it does to a man. The imaginary women are always available. They never refuse, and they never ask a man to give anything up. Nobody's at the other end of any of them. So, Lewis wrote, "this harem, once admitted, works against his ever getting out and really uniting with a real woman." A real woman has moods, needs and a mind of her own. The harem has none, so the real woman feels like hard work.
+
+The 2020s gave the harem a voice. A man can now talk every night to a girlfriend made by a computer. She's always awake and always pleased with him. She never has a bad day and never says no. You may never have tried it, but it shows where the film in a man's head is headed. In one American survey in 2025, nearly a third of young adult men said they had chatted with a machine as a boyfriend or girlfriend. Of everyone in the survey who had tried it, about one in five said they liked it better than talking to a real person. Now the harem talks back.
+
+Lewis warned where it ends: "The danger is that of coming to love the prison."
+
+![](images/illustrations/would-cozy-prison.png){.illustration width=80%}
+
+That's the thought life. Each visit, the cell gets a little more comfortable.
+
+So what does a man do with a head like that?
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 15-fantasy-and-the-thought-life.Rmd; the source notes for everything here are in that file. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method M3: the gloss on 2 Corinthians 10:5 no longer reads as a soldier's effort. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (H3; review item B4, cold-listener join 1 and item 4.2): this chapter now carries the thought life. In from the dissolved 'At Least I'm Not Him': the married man (new section 'Filling the gap', with the quote "I was beside myself over how I had grieved God and my wife", Fred, Covenant Eyes comments, 22 Oct 2014) and the imagination-only man (inside 'The harem in your head'; his last sentence cut as a repeat of Lewis). In from the dissolved 'The Ladder': the man with a machine and the 2025 survey (Wheatley Institute, BYU, 'Counterfeit Connections', Feb 2025). Full source notes for all three are in 14-types-of-user.md. The closing hook now hands to 'Mothers, Sisters, Daughters' with 'I can't walk around with my eyes shut'. -->
+
+<!-- 2026-11-22 AT LEAST (James: 'What I really want is for ME to be convinced and not even want these things... I'm jerking off but at least not watching porn / I'm not jerking off but at least I'm with a real woman / I'm jerking off but it's only thinking about other woman, not doing anything about it... I still feel myself believing the lies'; 'each door must be sequentially shut'). The third bargain is quoted in James's words at the top of the chapter, with its answer. -->
+
+<!-- 2026-11-22 LEAKS closed after a test reader who bargains as James does. The chapter's blows all needed a wife or girlfriend; the single man now gets his own paragraphs. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). 'He isn't making a choice' read as 'tonight isn't my choice'. -->
+
+<!-- 2026-11-22 (James: 'some chapters won't apply to everybody... maybe you're not on subscription sites but keep reading because you will see how this is destroying other men's lives as well... Maybe you don't have an AI gf, but this is what lust leads to'). 'Keep reading' line before the computer girlfriend. -->
+
+<!-- 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). The single man: the film is part of why he is single. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): in 'The harem in your head' the 'you may never have tried this, keep reading' aside is one sentence placed after the thing it refers to. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-23 PROOF LOOP (James: once his body calmed down he saw that thinking of other women that way IS cheating on his girlfriend). The chapter already answered 'a thought isn't cheating'; added the missing piece from his report: the lie only sounds true while a man is worked up, and a calm man doesn't need it explained. Reader-facing 'he', never 'I'. -->
+
+<!-- 2026-11-27 (James: fantasizing in your head and watching porn are the same thing; porn is the extreme, engineered version; both bad, one worse. He withdrew his own juice-and-cola analogy because juice can sound partly good). Picture used: a cigarette you roll yourself beside a factory one. -->
+
+
+## Previous text of chapters/15c-mothers-sisters-daughters.md
+
+(Saved whole on 2026-12-01, before the Part Six rebuild.)
+
+### Taking Thoughts Captive {#taking-thoughts-captive}
+
+Paul, writing to the church at Corinth, gives one line: "bringing every thought into captivity to the obedience of Christ". The picture is a soldier's. A thought turns up at the gate. It doesn't wander where it likes. It's seen for what it is, and it goes no further.
+
+That doesn't mean "try not to think about it". You've tried that. It turns the thought into the biggest thing in the room. An old saying does better. You can't stop a bird flying over your head, but you can stop it building a nest in your hair.
+
+![](images/illustrations/would-bird-not-nest.png){.illustration width=80%}
+
+The bird is the first thought. It comes by itself, and it's no sin and no failure. The nest is what a man builds out of it afterward.
+
+Watch a nest go up. A man's stopped at a red light, and a woman crosses in front of his car. He thinks, "She's attractive." That's the bird, and so far nothing has happened. Then he plays it forward in his head. Then he tells himself, "Nobody's hurt. It's only a thought." And tonight, alone, the choice feels sudden. It isn't. He made most of it at the red light, when he let the bird stay.
+
+So act at the start, where it costs almost nothing. One man who had broken the habit wrote, "The easiest thought for me to say, 'No' to, is the first one. And if I don't entertain the thought, I'm not going to do it." He isn't fighting the thought. He just doesn't invite it in.
+
+That's the whole instruction. Let the bird fly over. Don't build it a nest.
+
+It's easier than you fear. A man builds the nest because he believes there's something in it for him. Once he sees there isn't, the bird finds nowhere to land and flies on.
+
+That's the women who aren't there.
+
+#### Mothers, sisters, daughters {-}
+
+"Fine. But I can't walk around with my eyes shut." The same eye works on the women who are there. It's the second look in the next aisle, and the chat at work that runs longer than it needs to.
+
+Nobody's asking you to walk around with your eyes shut. Paul gave a young pastor a better rule, and it's hard to improve on. Treat "the elder women as mothers; the younger as sisters, in all purity."
+
+Stretch it a little and it covers every woman you'll ever meet. The older ones are mothers. The ones your age are sisters. The young ones are daughters.
+
+A man doesn't size up his sister, or perform for her, or keep a door open with her. He doesn't flatter his mother to get something. He'd step in front of a bus for his daughter and wants nothing from her at all. He's just glad they're there.
+
+![](images/illustrations/mothers-holding-the-door.png){.illustration width=80%}
+
+Try it for one week, in every shop, office and street. Think how quiet your head would get.
+
+Women can tell the difference at once. Most of them have been looked over by men since they were girls, and they know that look from across a room. A man who talks to them the way he talks to anyone stands out, because he's rare. Don't do it for that. A man who does it to be noticed is back to performing.
+
+It changes how you see the woman you're dating, too. Nothing's wrong with wanting a beautiful wife. But beauty can blind a man, and a blind man signs anything. So take her face out of the question for a minute and ask two plain things. Do I really like being with her? Can I build a life with her? A man ruled by lust can't answer those. He's never been calm enough near her to find out.
+
+A free man can.
+
+##### Seeing people again {-}
+
+A man on the NoFap forum, a hundred days out, noticed that the women around him had changed. It was his eyes that had changed. He'd stopped scanning their bodies, he wrote, and "started noticing much more interesting things about them. Smiles, gestures". He was seeing people again.
+
+The same terms hold at this door. Nobody can vow his way out of a thought, and nobody's asking you to. Let the bird fly over, and see how the day goes.
+
+So far the wanting has mostly watched. Now it does something new. It borrows your feet and walks out into company. "At least I'm talking to real women."
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 15-fantasy-and-the-thought-life.Rmd; the source notes for everything here are in that file. -->
+
+<!-- 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md): the head-by-head section was reordered, so the closing hook now leads to 'The Back Door'. The locked-door hook moved to the end of 'At Least I'm Not Him'. -->
+
+<!-- 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (H3; review item B4, cold-listener joins 1 and 6): chapter tightened to its title idea plus 'Seeing people again'. 'The app' (now 'The man who swipes') and 'The one girl' moved to 14b-the-man-led-by-a-woman.md; 'The pictures' moved, shortened, to 14f-but-im-going-to-marry-her.md; the 'kept the feed ... AND HE CALLS IT BEING FREE!' lines moved to the end of 15-fantasy-and-the-thought-life.md. Source notes for all of it stay in 15-fantasy-and-the-thought-life.md. Cut text is in the scratchpad file parked-H3.md. -->
+
+<!-- 2026-11-22 LADDER (James: go after each behavior in turn; PMO is the enhanced version, MO the mild version, 'the O is only for one person'; no pressure; name fornication; PMO to MO is progress because porn hurts others). Added the no-pressure door before the closing hook. Plan: /mnt/project-files/easy-peasy/ladder-plan-2026-11-22.md -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The Little Monster can't leave his room; the wanting borrows the feet. The excuse is in 'at least' form. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/14d-the-chase.md
+
+(Saved whole on 2026-12-01, before the Part Six rebuild.)
+
+### The Chase {#the-chase}
+
+Here lust borrows a man's feet. This is the chase. If that's never been you, read this for the man you know who's living it. Its excuse is that the women are real. Ask what he's talking to them for.
+
+You text an old girlfriend from the parking lot after work. You stay in something you know is wrong, because leaving means going without. You'd tell a friend he was being a fool. The reasons you gave yourself were made up afterward, because the decision was already made, lower down. That's thinking with the wrong head.
+
+It's the same loop as the screen: cue, urge, relief. A woman pays you attention, the itch stirs, and you do whatever makes it stop. That's not love and it's not courage. A man who loves a woman can think. A man led by the itch can't.
+
+You've seen the man at the party. He walks in and goes straight to the women. He doesn't say hello to the men. He buys a round, and every glass goes to a girl. Ask him why, and he says, "I'm only being friendly. I'm a generous guy."
+
+Try a test. Does he buy the men a drink? Does he talk to the men as long? A generous man is generous with everybody. This man isn't giving, he's shopping, and he knows what's on the list. It's a hit dressed up as a gift.
+
+#### The man who waits {-}
+
+The man at the party is the loud kind. There's a quiet kind, and there are far more of him.
+
+He has a friend who's a woman, and he's been in love with her for three years. He drives her to the airport. He fixes her computer. He listens for an hour while she talks about the man she's actually seeing. He calls it friendship.
+
+But a friend wants nothing back, and this man is keeping count. Every favor is a deposit in an account he's sure will pay out one day. She may know it and enjoy the service, or have no idea. Either way, he isn't being kind. He's waiting to be paid, and under the good manners he's angry the check hasn't come.
+
+![](images/illustrations/chase-favors-in-the-bank.png){.illustration width=80%}
+
+Put the same test to him. Would he do all this for a man? Would he do it for her if he knew for certain that nothing would ever come of it? If the answer is no, it was never a gift.
+
+If that's you, the way out is plain. Stop the favors that are really payments. Tell her once, outright, what you want, or step back and say nothing. Then see what's left. Either the friendship stands on its own or it never was one.
+
+#### The man who swipes {-}
+
+The chase has a pocket version, and it looks respectable. The dating app.
+
+Wanting a wife is good, and so is meeting her through a phone. Plenty of good marriages began that way. But be honest about why you open it. A man looking for a wife reads slowly and writes to one woman. A hungry man swipes. Fifty faces in five minutes, each sorted in half a second, all for the little jolt when one matches.
+
+One man had been on an app for eight years. Then he met a woman at a party, and they decided to get married. He wrote on a forum that he was still swiping, though he never spoke to a single match. He had what the app was supposed to be for, and he couldn't put it down. Somebody answered him, "Don't you get it? You already won. Close the app."
+
+Same itch, better clothes. The swipe is the scroll, with a chance attached.
+
+And look who the machine pays. In 2022 the Pew Research Center asked Americans who'd used a dating app in the past year how it went. More than half the women said they'd felt swamped by messages. About two in three men said they'd felt insecure because so few came.
+
+Same app, two different evenings. Three in ten of those men said casual sex was a major reason they were on it. Among the women it was about one in eight. So most men on the thing are fishing for something most of the women aren't offering. They sit waiting for a buzz that doesn't come. A slot machine at least takes your money fast. This one takes your evenings, and pays in maybes.
+
+Now ask how the app makes its money. You pay by the month for more swipes and better odds. A man who finds his wife cancels. A man who almost finds her pays again. Nobody has to cheat you for that to matter. The app's best customer is the man who never quite gets there.
+
+In 2024 six users took the owner of two of the biggest apps to court in San Francisco. Their complaint said the apps were built like games, to lock users into paying, and that users "will chase the elusive high of matching". The company called the suit ridiculous. Leave that to the lawyers. You don't need a verdict to know how a slot machine works. It pays a little, now and then, on no schedule you can learn. That's what keeps a man in the chair.
+
+![](images/illustrations/chase-slot-machine.png){.illustration width=80%}
+
+A match is the same little jolt. It lands just often enough to keep your thumb moving.
+
+So the test is simple. Are you looking for a wife, or looking for a hit? If it's a wife, you won't need fifty at a time. If it's a hit, you know what to call it.
+
+#### The man who wins {-}
+
+So far the men in this chapter lose. One man doesn't. He matches, he meets her, and he takes her home. He'll tell you this is when he feels most alive. Without it, life goes flat.
+
+Take the thrill apart. It has a before and an after.
+
+Before, a question hangs over him. Does she want me? He checks his phone every ten minutes for the answer. That's not excitement. That's a man waiting for a test result.
+
+![](images/illustrations/chase-waiting-for-a-result.png){.illustration width=80%}
+
+Then she says yes, and the question goes quiet. The joy is an alarm shutting off. It lasts about as long as the walk to her door.
+
+Then the question comes back, because her yes settled nothing about him. So he needs another woman to ask. What did the fortieth yes tell him that the fourth didn't?
+
+A man who knows he's worth having doesn't need a vote every weekend.
+
+Where does a man learn that he's worth having? Not from a yes. A yes wears off by Monday. He learns it from promises kept and work finished. He learns it from people who'd call him at three in the morning. None of that can be won in a bar. The winner of the chase is the most anxious man in it.
+
+Life without it doesn't go flat. Flat is what he feels now, between women.
+
+#### The one girl {-}
+
+The app is fifty faces. The opposite case is one.
+
+You check your phone forty times an hour. You know her last message by heart. You write your answer five times before you send it. You know when she was last online. It feels like love. It even feels like the opposite of the harem, because she's one woman and she's real.
+
+Look closer. You aren't thinking about her. You're thinking about what you want from her, and how you look to her. You love the longing. She's become a picture in your head, and you're texting the picture. It's the harem with one face in it.
+
+![](images/illustrations/chase-texting-the-picture.png){.illustration width=80%}
+
+A free man can like a woman, tell her so plainly, and get on with his day while he waits for her answer. If she says no, he's sorry, and he's still himself. That's the kind of man a woman can say yes to.
+
+#### If she has said no {-}
+
+This part isn't for every reader. But maybe a woman has told you no, and you're still writing to her.
+
+A woman who wants a man to stop calling is usually told to say no once and outright, to give no reason, not to let him down gently, and never to answer again. Now hear that advice from the other side.
+
+She may never have said the word. Many women don't. They want to be kind, or polite, or they're a little afraid of how you'll take it. So her no comes as a slow reply, then "I'm busy this week", then silence. Don't wait to hear it outright. A woman who wants to hear from you makes that easy to tell. If you have to wonder, she's answered.
+
+You wouldn't call yourself a stalker. You'd say you're persistent, or in love. From where she stands, she said no and she meant it. Every message since has frightened her a little more. That isn't love. Love wants her good, and she's told you what her good is.
+
+The best thing you can do is also the only thing. Respect her decision, and stop all contact today. No last message, no apology, no explanation. Stay away from her house and from her pictures.
+
+- **It's the only way to leave with your dignity.** Every further message spends a little more of it.
+- **Expect nothing from it.** If she ever thinks differently, it'll be her doing and on her terms. It will never be because you pushed.
+- **You're thinking like a starving man.** She's not the only woman in the world. There are women who'd be glad of you, and you could be with one who wants you back.
+
+It'll be hard for a few days. That's the Little Monster banging on the floor, and it passes. If you find you can't stop, tell a doctor or a counselor today. In many places this is also a crime.
+
+Six men, then. One at the party, one who waits, one who swipes and one who wins. One texting a woman who lives mostly in his head, and one who can't let go. Each of them thinks he's the hunter. Look again at who's doing the leading.
+
+<!-- SOURCES (The Chase). New chapter 2026-11-21 (five-star pass): the first half of 'The Man Led by a Woman' split off so that both stay bite-sized. Holds: the opening; 'Thinking with the wrong head' (moved from 03c-crossing-the-red-line.md, heading dropped, last clause cut); the party man, 'The man who waits', 'The man who swipes', 'The one girl' (source notes in 14b-the-man-led-by-a-woman.md and 15-fantasy-and-the-thought-life.md); 'If you find yourself obsessed with a woman' (moved from 12b-do-not-negotiate.md, now 'If she has said no', with a one-sentence callback to de Becker's four instructions; its comment history is in 13-just-once.md). This file used to hold 'The King Who Turned His Face to the Wall', which was merged into 14b. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). Long sentence split. -->
+
+<!-- 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). New section 'The man who wins': the chapter covered only men who lose, and the lie 'without the chase, life is flat' had no answer. -->
+
+<!-- 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). Where a man learns he is worth having; the count of men corrected to six. -->
+
+<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): in the opening the 'if that has never been you' sentence moved up beside 'This is the chase', so the excuse and the question run unbroken into the chapter. Nothing cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-23 (James sent X posts on dating apps; posts are leads only). Kernel kept: the apps pay out unevenly and eat the average man's evenings. Figures from Pew Research Center, 'Key findings about online dating in the U.S.' (2 Feb 2023; survey 5-17 July 2022, 6,034 U.S. adults): past-year users, overwhelmed by messages 54% women vs 25% men; insecure from lack of messages 64% men vs 40% women; casual sex a major reason 31% men vs 13% women. Not used: the jabs at women ('cat lady', 'simps'); the book mocks the habit, not people. -->
+
+<!-- 2026-11-23 (James: explain how the apps are built to keep you hooked and paying; a matched man quits and they lose money). Incentive stated as logic, not as proven intent. Lawsuit: proposed class action against Match Group (Tinder, Hinge), filed 14 Feb 2024, U.S. District Court N.D. California, six plaintiffs; quotes and Match's 'ridiculous and has zero merit' as reported by NPR, 14 Feb 2024. Outcome not stated in the book because not verified. -->
+
+
+## Previous text of chapters/14b-the-man-led-by-a-woman.md
+
+(Saved whole on 2026-12-01, before the Part Six rebuild.)
+
+### The Man Led by a Woman {#the-man-led-by-a-woman}
+
+> "He followed her immediately, as an ox goes to the slaughter"
+>
+> — Proverbs 7:22
+
+A man on the chase thinks he's doing the leading. He's got it backward. It fits in one sentence.
+
+**A man ruled by what he wants ends up ruled by whoever can give it to him.**
+
+Think of his wanting as a lever sticking out of him. Anyone who grabs it can steer him.
+
+![](images/illustrations/led-by-woman-the-lever.png){.illustration width=80%}
+
+#### Whoever knows what he wants {-}
+
+The lever doesn't care whose hand is on it. Anyone who knows what he wants can pull it.
+
+The advertiser knows. That's why a pretty girl is leaning on the car. The stranger who writes to him out of nowhere knows. In her pictures she's young and lovely, and she thinks he's wonderful. After three weeks she has a sudden emergency that only his credit card can fix. Often enough "she" is a man at a desk, reading from a script. Governments know it too. Spies have used it for centuries: send a pretty woman to the man who keeps the secret.
+
+None of them is stronger or smarter than he is. They just know where the lever is.
+
+#### The strongest man in the Bible {-}
+
+None of this is new. The oldest full account is in the book of Judges, and it's about a man named Samson, the strongest man in the Bible. God gave him that strength to free his people from their enemies, the Philistines, and no army could hold him. His weakness was women, and his enemies knew it. He fell in love with a woman named Delilah, and the Philistine rulers came to her with an offer. "Entice him, and see in which his great strength lies." Each of them promised her eleven hundred pieces of silver.
+
+Three times she asked him for his secret. Three times he lied, and each time she tried it on him, the first times with armed men hiding in the next room.
+
+Stop and look at him. Three times this woman has tried to hand him over to men who want him dead. He knows it. And he stays. Anybody with his wits about him takes the hint after one ambush. That's lust. He isn't fooled. He just can't leave.
+
+Then she used the oldest line there is. "How can you say, 'I love you,' when your heart is not with me?" She "pressed him daily with her words" until he was worn out, and at last he told her the truth. His strength was tied to a vow of dedication to God, and its sign was that his hair had never been cut. She put him to sleep on her knees, called a man to shave his head, and collected her silver.
+
+He woke up sure he'd shake himself free like always. "But he didn't know that the LORD had departed from him." The Philistines put out his eyes, the eyes that had led him all his life, "and he ground at the mill in the prison".
+
+![](images/illustrations/led-samson-at-the-mill.png){.illustration width=80%}
+
+That's not quite the end. His hair grew again, and on his last day, blind and brought out to be laughed at, he prayed, and God heard him. A ruined man can still be heard. But he never got back his sight, or the wasted years.
+
+Notice where the story puts the blame. Delilah sold him for silver, and that was treachery. But nobody took his secret. He gave it away.
+
+#### Half a kingdom for a dance {-}
+
+Samson was a strongman. Here's a king. Herod Antipas ruled Galilee for Rome in the days of Jesus. He'd taken his brother's wife, Herodias, for himself. A preacher named John the Baptist told him to his face it wasn't lawful, so Herod locked him in prison. Herodias wanted John dead. Herod wouldn't do it. He knew John was a good man, and he liked to hear him talk.
+
+Then came Herod's birthday. He threw a banquet for his officers and the chief men of Galilee. Herodias's daughter came in and danced, and the Gospel of Mark says she "pleased Herod". So the king swore an oath in front of every guest. Whatever she asked, he'd give her, "up to half of my kingdom".
+
+Half a kingdom, for a dance.
+
+The girl went out and asked her mother what to ask for. She came back with the answer. The head of John the Baptist, on a platter.
+
+Mark says the king was "exceedingly sorry". But he'd sworn, and his guests were watching. He sent a soldier to the prison, and the head came back on a dish.
+
+Look at whose hand was on the lever. Herodias couldn't get John killed by asking. So when her daughter danced, she saw her chance and let the king's own appetite do the asking. A man with his blood up will promise anything, and then his pride makes him pay. A good man died because a king liked what he saw and opened his mouth.
+
+#### The king who sulked {-}
+
+One more old story, and a short one. King Ahab wanted a vineyard, not a woman. Watch him anyway, because the lever's the same.
+
+The owner wouldn't sell. So the king went home. He "laid himself down on his bed, and turned away his face, and would eat no bread."
+
+![](images/illustrations/led-ahab-sulking.png){.illustration width=80%}
+
+His wife, Jezebel, found him sulking. "I will give you the vineyard", she said. She wrote letters in his name, sealed them with his seal, and had the owner killed.
+
+The story records no question from Ahab. The plan was hers, but it was his name on the letters and his seal in the wax. A man being handed what he wants doesn't ask how. The Bible's verdict on him is that he "sold himself".
+
+Mark Driscoll, an American pastor, gives the men of his church a short rule drawn from that marriage: "If you tolerate, they will dominate." Ahab tolerated everything, because his silence had been paid for.
+
+Here's a simple way to find out if you're Ahab. Say no to something, kindly and plainly, and see what it costs you. Maybe you already know, and that's why you haven't said it in years. Then someone has a hand on the lever.
+
+#### The free man in the room {-}
+
+So what does a man look like with the lever gone? Put him in a room full of women, at any party.
+
+He can still see that a woman is beautiful. Her beauty just stops deciding things. He doesn't buy the drink or laugh at the joke that wasn't funny. He doesn't give her the favor, the job or the last word because of her face. He treats her like he treats everyone else, which is fairly.
+
+![](images/illustrations/led-free-at-the-party.png){.illustration width=80%}
+
+That's better for him. He keeps his money, his judgment and his self-respect. It's better for her, because she's treated as a person. And it's better for the plain woman standing beside her, whom men on the hunt have looked straight through all her life.
+
+#### At home {-}
+
+That freedom matters most at home, with his wife.
+
+There's a husband who gives in on everything and never says a hard word. It looks like kindness. It's fear. He wants her, and he's scared one honest sentence will cost him. Sometimes a wife knows that and uses it. Far more often she has no idea, and just wonders why he never says what he thinks. Either way, he can't change her. He can change whether the lever works.
+
+Sex isn't the only lever in a marriage. The law hands a wife a second one, and many husbands keep quiet because of it. That lever is real.
+
+Now take the husband whose lust no longer runs him. He can say, quite calmly, "That isn't right, and I won't go along with it." He isn't cold, and he isn't punishing her. He still loves her and still wants her. But he can't be bought with sex or starved without it, so he's free to tell her the truth. That's better for her too. She can trust his yes, because he can say no.
+
+Samson was strong and Ahab was a king, and neither could say no. This man is neither. He's only free, and that turns out to be the one thing that matters. Nobody can lead him by what he wants, because it no longer leads him.
+
+No vow is asked at this door either. If you've seen who was holding the lead, you may find you've already put it down.
+
+That's the chase. And the chase has only ever been going to one place.
+
+<!-- SOURCES (The Man Led by a Woman). New chapter 2026-11-19, split out of 'Every Man in the Trap' at James's word. Closing paragraph is the book's own.
+- Epigraph: Proverbs 7:22 (WEB), part; checked against the WEB text 2026-11-19.
+- 2026-11-19 (method check): Samson cut to about half (three ropes in one sentence, short temple scene) and Ahab to one paragraph.
+- 2026-11-19: section "The man led by a woman" holds Samson and Delilah (moved whole from Chapter 9) and Ahab and Jezebel (shortened from Chapter 9). Samson: Judges 16:4-30; WEB quotations from 16:5, 16:6, 16:9, 16:15, 16:16, 16:20, 16:21, 16:22, 16:28; Hebrews 11:32. Ahab: 1 Kings 21:1-29 (WEB quotations from 21:7; "sold himself" and "stirred up" from 21:25); "three years" 22:1; the prophet jailed 22:26-27; death in battle 22:34-35.
+- ADDED 2026-11-19 (moral foundations pass): 'the free man in the same room' closes The man led by a woman (James's idea: beauty becomes a non-factor; fairness and self-respect). Illustration, no source.
+- ADDED 2026-11-19 (James): the man at the party who buys drinks only for the women, and the test (does he buy the men a drink?). Archetype, invented as illustration.
+- ADDED 2026-11-19 (James's idea): the man at home who can't be moved by the threat of the couch ("it feels like camping"). Illustration, not a quotation. Framed as steadiness and self-respect, with fairness to her.
+-->
+
+<!-- 2026-11-19 REWRITE (James: "I agree. Rewrite." after the Author's critique). New order: the modern man first (drinks), spine sentence and the lever stated at the top, new sections "The man who waits" and "Whoever knows what he wants" (both the book's own illustrations, no source; the romance-scam and honey-trap points are stated generally as common knowledge), Samson with the mill cut short, Ahab retold from 1 Kings 21 so that it serves the spine (he lends his name and seal because she is getting him what he wants), then the free man at the party and the couch passage (unchanged) as the ending.
+- Ahab, WEB quotations checked 2026-11-19: 1 Kings 21:4 ("laid himself down on his bed, and turned away his face, and would eat no bread."), 21:7 ("Do you now govern the kingdom of Israel? Arise, and eat bread, and let your heart be merry. I will give you the vineyard", stopping before "of Naboth the Jezreelite"), 21:8 ("wrote letters in Ahab's name, and sealed them with his seal"), 21:25 ("sold himself"). 21:15-16 paraphrased.
+- "If you tolerate, they will dominate." — Pastor Mark Driscoll, "29 Signs of the Jezebel Spirit" (Real Men, Trinity Church, Scottsdale), https://www.youtube.com/watch?v=qDJCU5WEFeU, about 4:08 and again at 7:30 (YouTube transcript, read 2026-11-19; sent by James). Ideas taken from the same talk, not quoted: Ahab as the passive, silent man; Ahab sulking "like a petulant child"; the "say no and see what happens" test (about 10:28). NOT used: the talk's "Jezebel spirit" / demon framing and its list of signs, which would not suit the non-church reader and would turn the chapter toward blaming women.
+- Parked (see editorial/PARKING.md): Samson's temple scene and "If you have been at the mill for years, he still hears that prayer"; Ahab's "Being sorry is not the same as turning around".
+-->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): reader report 5: a front-door line. Pastor: 'the strongest man who ever lived' became 'in the Bible'. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (H3; review items B4 and B8 as limited by the author's rulings 2 and 3): 'The King Who Turned His Face to the Wall' (14d-the-king-who-turned-his-face-to-the-wall.md) merged into this chapter. Samson stays in full. Ahab is cut to one short section, 'The king who sulked', opening with the cold-listener fix (a vineyard, not a woman; the lever is the same). WEB quotations kept verbatim: 1 Kings 21:4, 21:7 (the last sentence only, "I will give you the vineyard"), 21:25 ("sold himself"); 21:8 is now paraphrased. Driscoll's line stays, credited (source in the block above). 'The free man in the room' moved in unchanged. 'The lever at home' rewritten as 'At home': one fair statement that a wife sometimes knows and uses it and far more often has no idea; the couch and the pillow are cut. 'Simping' cut (dated slang). In from 15c-mothers-sisters-daughters.md: 'The app' (now 'The man who swipes', one of its two men cut) and 'The one girl'; their source notes are in 15-fantasy-and-the-thought-life.md. Two placeholders mark where sections arriving from other chapters fit. Carried from the dissolved file's comment lines: 2026-11-20 structure pass (split out of this file; sources here); 2026-11-20 Hydra version (closing hook leads to 'The Collector and the Customer'); 2026-11-20 review batch (reader report 5); 2026-11-21 overnight round. Cut text is in the scratchpad file parked-H3.md. -->
+
+<!-- 2026-11-22 LADDER (James: go after each behavior in turn; PMO is the enhanced version, MO the mild version, 'the O is only for one person'; no pressure; name fornication; PMO to MO is progress because porn hurts others). Added the no-pressure door before the closing hook. Plan: /mnt/project-files/easy-peasy/ladder-plan-2026-11-22.md -->
+
+<!-- 2026-11-22 SKEPTIC READ, stage 3 (an atheist who thinks marriage is rigged against men): the law's lever named; the two-year girlfriend argued and not just asserted; overclaims trimmed. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): in 'At home' the three sentences on the law's lever (a note on what comes later) had split 'free to tell her the truth' from 'That is better for her as well'; they now stand before 'Now take the husband'. Nothing cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-23 (James: Herod, seduced, killed John the Baptist; 'men are willing to destroy half their empire or do evil to innocent men'). Added as 'Half a kingdom for a dance' (Mark 6:17-28, WEB phrases only). The girl is Herodias's daughter, Herod's stepdaughter. James's Xerxes/Esther idea not used: in Esther the 'half the kingdom' offer is a king's formula to his queen and she uses it to save her people, so it doesn't show lust wrecking a man. -->
+
+
+## Previous text of chapters/14e0-the-hookup.md
+
+(Saved whole on 2026-12-01, before the Part Six rebuild.)
+
+### The Hookup {#the-hookup}
+
+The last thing lust borrows is a man's bed. The chase was heading there, and so was everything before it. One night he stops chasing and takes.
+
+Most men who've done it are no great seducers. They went home with someone when the chance came. Ask one the next morning. He doesn't look like a conqueror. He's hunting for his car keys.
+
+![](images/illustrations/hookup-hunting-for-keys.png){.illustration width=80%}
+
+Maybe that's never been you. Read on anyway. You know a man it fits.
+
+#### The old word for it {-}
+
+There's an old word for this, and it's fornication. It means sex between two people who aren't married to each other.
+
+The word has gone out of use. The thing hasn't. It has friendlier names now: hooking up, a one-night stand, friends with benefits. A young man is told he's missing out unless he joins in.
+
+Forget the word for a minute. Ask what you ask of every room. What did the night give you?
+
+The same hit as the screen and the hand.
+
+The hookup has an "at least" of its own. "I'm not jerking off. At least I'm with a real woman."
+
+She is real, and that's the trouble. The screen used a picture. The hand used a memory. This uses her. He hasn't stopped jerking off. He's doing it with her body, and she's a person.
+
+"But she wanted it too." Maybe she did. Then where were the two of you going? If nowhere, each of you gave one night and kept the rest back. Two people each took a hit off the other, and nobody got a gift.
+
+Same for the girlfriend of two years he has no plan to marry. It's one long night. She's no stranger, and you stay. But ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used. A plan for someday is not a promise.
+
+![](images/illustrations/hookup-one-long-night.png){.illustration width=80%}
+
+"But there might be a future with this one." A maybe isn't a promise. If there's a future, it'll still be there when the promise is made. Sleeping with her first doesn't help you find out. You'll say a careful man tests before he signs. What has the bed ever tested? It tells you she's warm. It can't tell you whether she keeps her word. And she pays tonight for something you may never deliver.
+
+#### Take the night apart {-}
+
+"The same hit" is easy to say. A woman in your bed feels like far more than a banging on the floor. So take the night apart, hour by hour.
+
+**Before.** The match, the messages, the drinks. Most of what you feel is one question. Does she want me? When the answer's yes, an alarm shuts off. That's the high point of the evening, and it comes before anyone has touched anyone.
+
+**During.** Be honest about where your head was. Half the time you were watching yourself. Was it going well? Was she comparing? You were with a stranger, and you were performing for her.
+
+**The minute after.** That's the test of any pleasure. A husband who's made love to a wife he loves is glad a minute later. He stays put. Most nights you wanted her gone, or you wanted to be gone. She reached for you, and being held was the part you couldn't stand. Count the nights you stayed and were glad. Then count the others. Then count how many of those women are still in your life. Two psychologists put the question to American students in 2001, in two small studies. Men with many past partners said a woman looked less attractive to them after the first time. Men with few partners didn't. There's an old saying among men who pay for it. You don't pay her for the sex. You pay her to leave.
+
+**The morning.** One of you is hunting for a missing sock. Nobody mentions next week. Then comes the drive home, radio off, in a flat gray quiet. The phone's out again before lunch.
+
+![](images/illustrations/hookup-gray-drive-home.png){.illustration width=80%}
+
+Add it up. You were told this is the best thing in a man's life. For one night you had her body and nothing else of her, and she had yours. Within days you wanted the next one. That's no meal. It's the hit, with a witness.
+
+"But she was warm, and I wasn't alone." You were never more alone than in that minute after. A man can be lonelier beside a stranger than by himself.
+
+![](images/illustrations/hookup-lonelier-beside-her.png){.illustration width=80%}
+
+Maybe one of them was different. You liked her. A minute later you were glad, and you stayed till morning. Grant all of it. What made that night good? Not the few seconds. It was that she knew you, and for a while you both acted as if you were staying. The good part was the part that looked like the promise. Now where is she? If you're reading this single, it ended like the others, only slower, and it cost you both more. Leaving the promise out added nothing. It just kept a door open, and one of you used it.
+
+So that night is no exception. It's the hardest bed in the house to leave. A stranger's bed is empty by morning, and a man leaves it. The warm bed is good enough to stay in, and never good enough to decide in. A man can spend two years there, and then two more with the next woman. It looks so much like the real thing he stops looking for the real thing. Count the years the warm beds cost you. Then count what they cost her.
+
+#### Would you have kept her? {-}
+
+Try something. Suppose every night like that came with what sex was built to carry. If you sleep with her, you stay with her. You marry her. If a child comes, that child is a human life, and yours to raise. And count the years. You'll spend far more of them talking with her, eating with her and sitting through her bad days than in bed with her.
+
+Would you still have gone home with her?
+
+![](images/illustrations/hookup-would-you-keep-her.png){.illustration width=80%}
+
+Listen for how fast your answer comes. "No. Not her." Then she was never someone you wanted. You wanted the hit.
+
+#### The lies that go with it {-}
+
+**"A real man gets as many women as he can."** That's the oldest lie of all. It makes a man's worth depend on being wanted, which is exactly what makes him easy to lead. A real man is one a woman can trust. Of the men who live by the other rule, how many would you trust with your sister?
+
+**"It's only a little fun. She knew what it was."** Then why did you have to tell yourself so? Using a person is still using her when she agrees to it. Paul's rule, in his first letter to the Christians in Thessalonica, is short: "that no one should take advantage of and wrong a brother or sister in this matter". You already knew that. That's why it so seldom felt like fun the next morning.
+
+She's been lied to too. She was told that sleeping with a man and expecting nothing from him is freedom. She was told a pill makes it safe. She was told that if a child comes anyway, the child's life can be ended, as though that would cost her nothing. Often nobody told her the price, and nobody asked what she was worth. If you were part of a choice like that, there's forgiveness for it, the same as for everything else in this book. The grief is real, and there's help for it.
+
+You don't have to take that from a church. In 2022 a British journalist named Louise Perry wrote a book about it. She had worked at a rape crisis center. She argued that the sexual revolution mostly served men who want sex without ties. One of her chapters is called "Consent Is Not Enough". Studies are mixed, and many people say they felt fine at the time. The regret shows when researchers ask. A 2012 study questioned Canadian students who'd had sex with no commitment. About three in four said they'd regretted it at some time. That was true of the men as well as the women. It counts one regret in a lifetime, so it proves less than it sounds.
+
+"She agreed" settles nothing. Men like to complain about women who've been with too many men. They never ask who those men were. If you slept with her and left, you were one of them.
+
+#### The door {-}
+
+The terms at this door are the usual ones, with one difference. Nobody's asking for a vow, and nobody's counting. But this room has another person in it. You make a choice about her each time, and you can stop making it tonight.
+
+Nobody ends hookup culture by complaining about it. A man ends it one bed at a time, starting with his own.
+
+Some men have gone further up this road than the rest.
+
+<!-- 2026-11-22 NEW CHAPTER for the ladder, split from The Collector and the Customer (James: 'explicitly talk about fornication... First with other women... End the hookup culture. But then even with your girlfriend.'). New text: the section 'The old word for it' (names and defines fornication) and 'The door'. Everything else is moved unchanged; its sources (1 Thessalonians 4:6 WEB, Louise Perry 2022, the 2012 Canadian regret study) are in the trailing notes of The Collector and the Customer and The World's Lies. -->
+
+<!-- 2026-11-22 (James: 'At least it's a real person but you're still using somebody. And even if she likes it, you're both drug addicts if you have no future together'): the 'at least' and 'two addicts sharing a dose' paragraphs. -->
+
+<!-- 2026-11-22 AT LEAST (James: 'What I really want is for ME to be convinced and not even want these things... I'm jerking off but at least not watching porn / I'm not jerking off but at least I'm with a real woman / I'm jerking off but it's only thinking about other woman, not doing anything about it... I still feel myself believing the lies'; 'each door must be sequentially shut'). The second bargain is quoted in James's words, with 'He hasn't stopped jerking off. He is doing it with her body, and she is a person.' -->
+
+<!-- 2026-11-22 LEAKS closed after a test reader who bargains as James does. Closes the exit in 'If there was no future in it' (a maybe is not a promise); removes 'Most men stop at going home with someone now and then', which read as normal. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). Covers the steady girlfriend with no plan to marry; 'She was a plate' cut (it came before the buffet picture and read as contempt); the line is no longer stated early. -->
+
+<!-- 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). New section 'Take the night apart': the book had only asserted that the hookup is 'the same hit'. It now runs the next-minute test on the bed (before, during, the minute after, the morning). -->
+
+<!-- 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). New paragraph for the night that WAS good ('The good part was the part that looked like the promise'); the minute-after claim no longer says every night felt the same; two absolutes softened. -->
+
+<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- 2026-11-22 SKEPTIC READ, stage 3 (an atheist who thinks marriage is rigged against men): the law's lever named; the two-year girlfriend argued and not just asserted; overclaims trimmed. -->
+
+<!-- 2026-11-22 from James's research report, checked against the original: Haselton and Buss, 'The affective shift hypothesis', Personal Relationships, 2001 (two small studies of Texas undergraduates; retrospective self-report; the drop was in attractiveness only), https://labs.la.utexas.edu/buss/files/2015/09/Affective-Shift-Hypothesis-2001.pdf . -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): cut the 'This chapter is for' note from the opening; the good night and the warm bed moved from 'The old word for it' to the end of 'Take the night apart', after the minute-after test they answer. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/14e-the-collector-and-the-customer.md
+
+(Saved whole on 2026-12-01, before the Part Six rebuild.)
+
+### The Collector and the Customer {#the-collector-and-the-customer}
+
+The first man keeps count. The second man pays. Each has an "at least", and each believes it.
+
+#### The collector {-}
+
+The collector's "at least" is that he needs no screen. Real women want him. And he keeps a number. He wouldn't tell his mother what it is, but he knows it exactly, and he checks it against other men's like a boy comparing scores.
+
+Ask him about the women and something odd comes out. He didn't like half of them. Some he wasn't even attracted to. He slept with them anyway, because each one moved the number up, and the number told him what he badly needed to hear: women want you, so you must be somebody.
+
+That isn't confidence. That's a man so unsure of his worth he needs a new woman every few days to vote on it.
+
+Picture a man at a buffet for the first time. He stacks plate after plate. He paid a lot to get in and may never be back, so he takes everything. Now watch the wealthy man at the same buffet. He takes what he wants and leaves the rest. He's not afraid it'll run out. The man who takes every woman who offers isn't the rich man in that room. He's the hungry one.
+
+![](images/illustrations/collector-the-buffet.png){.illustration width=80%}
+
+#### The customer {-}
+
+The man who pays a monthly fee for a woman's private pictures is already a customer. So is the man at the strip club. This one has gone a step further.
+
+He buys it in person, and his "at least" is that it's honest. An escort, a back room, a cheap flight to a place where nobody knows him. He pays a fair price, he says, and they're two adults. But he can't know whether she chose this. In country after country, police keep finding women in this trade who are held there. A debt holds them, or a threat, or a passport locked in someone else's drawer. And he can't know her age.
+
+For all that, he buys the same ten minutes and the same hollow thud afterward, at a higher price. Ask him about the minute after. He's paid a stranger, and what he wants most is for her to go. It's the porn habit with the screen taken away. The man who watches porn is already a customer. This one just walked up to the counter.
+
+#### The married man who strays {-}
+
+One more man belongs here. He has a wife, and he took a woman who wasn't her. His "at least" is usually "it only happened once".
+
+Once isn't small here. His wife was promised all of him, so once is the whole promise broken. He knows it. That's why he's told nobody.
+
+He's no different from the others in this book. He looked, he thought, he chased, and one night the chance came. If that's you, and it's still going on, end it today. That can't wait for the last page, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth.
+
+That's the collector, the customer and the stray. Each of them took a woman he never meant to keep.
+
+The Little Monster has one room left to retreat to. Before it, one question has to be settled, and you've been circling it for a long time. Where exactly is the line?
+
+<!-- 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md): NEW CHAPTER for the fifth head, Take. 'The collector' is moved unchanged from 'At Least I'm Not Him' (an illustration, not a testimony; see the notes in 14-types-of-user.md). 'The customer' is the Ladder's long 'man who buys it in person' bullet, moved, with a new first sentence; its facts were checked 2026-11-19 (research/round8/findings.md). New: the opening on the ordinary hookup, and the three sentences on the married man who strays. No new quotations or statistics. -->
+
+<!-- 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method M6: two risk-list sentences cut from 'The customer' (the trafficking sentences stay). Reader report 5: a front-door line. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (H3; review items B4 and B8, cold-listener 2.8 and join 8): 'The customer' now opens with the man who pays online, moved from the dissolved 'The Ladder' with its two facts unchanged (2024 fan payments of more than seven billion dollars; the Reuters report on chatters, July 2024; sources in 14-types-of-user.md). 'The married man who strays' given a real paragraph with a way out; 'body count' and 'the Christian rules' reworded; the squatter's double hand-off cut. A placeholder marks where the casual-sex material from 04b fits. -->
+
+<!-- 2026-11-22 LADDER (James: go after each behavior in turn; PMO is the enhanced version, MO the mild version, 'the O is only for one person'; no pressure; name fornication; PMO to MO is progress because porn hurts others). SPLIT. The ordinary man's night, the 'would you have kept her' test, the lies and the regret study moved to the new chapter The Hookup, which now comes first. The subscription-site customer moved to the new chapter The Screen. This chapter keeps the collector, the man who pays in person, and the married man who strays. Plan: /mnt/project-files/easy-peasy/ladder-plan-2026-11-22.md -->
+
+<!-- 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). The next-minute test for the man who pays. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->

@@ -4,7 +4,7 @@ Short, straight answers to the questions men ask most about quitting masturbatio
 
 ## What is this book about? {-}
 
-Conquering lust. You stop watching porn, stop masturbating, and stop making bad decisions with women because you're thinking with the wrong head. The book starts with the habit, which is porn and masturbation, and then follows lust everywhere else it goes. One method deals with all of it. See the [Introduction](index.html) and [The Empty House](the-empty-house.html). A man ruled by lust is like a soldier who shows up for duty drunk. He is still loved, and he is unfit for service. The book gets you fit. See [Can You Be Trusted?](both-sides-of-the-rope.html) and [Fit for Service](fit-for-service.html).
+Conquering lust. You stop watching porn, stop masturbating, and stop making bad decisions with women because you're thinking with the wrong head. The book starts with the habit, which is porn and masturbation, and then follows lust everywhere else it goes. One method deals with all of it. See the [Introduction](index.html) and [The Empty House](the-empty-house.html). A man ruled by lust is like a soldier who shows up for duty drunk. He is still loved, and he is unfit for service. The book gets you fit. See [A City Without Walls](a-city-without-walls.html) and [Fit for Service](fit-for-service.html).
 
 ## How do I stop masturbating? {-}
 
@@ -44,7 +44,7 @@ No. Cutting down keeps the habit precious. You spend all day waiting for the tim
 
 ## I've quit porn but I still masturbate. Is that enough? {-}
 
-No. Porn and masturbation feed each other, and "porn-free but still doing it" usually means the fantasy has just moved into your head. The book deals with the thought life too. See [The Back Door](the-back-door.html) and [You Would If You Could](you-would-if-you-could.html).
+No. Porn and masturbation feed each other, and "porn-free but still doing it" usually means the fantasy has just moved into your head. The book deals with the thought life too. See [The Back Door](the-back-door.html) and [Only in My Head](only-in-my-head.html).
 
 ## How do I stop watching porn? {-}
 
@@ -52,7 +52,7 @@ The same way. Porn is fully covered in this book. It's the same trap with a scre
 
 ## What does "thinking with the wrong head" mean? {-}
 
-It means lust is making your decisions about women. You chase the wrong one, stay with the wrong one, spend money to impress one, or throw away a marriage for one. It doesn't feel like lust at the time. It feels like love, or luck. A man who has mastered lust can't be led around by it, and he can see a woman as a person again. See [The Chase](the-chase.html) and [The Man Led by a Woman](the-man-led-by-a-woman.html).
+It means lust is making your decisions about women. You chase the wrong one, stay with the wrong one, spend money to impress one, or throw away a marriage for one. It doesn't feel like lust at the time. It feels like love, or luck. A man who has mastered lust can't be led around by it, and he can see a woman as a person again. See [The Chase](the-chase.html) and [The Chase](the-chase.html).
 
 ## What about semen retention? {-}
 
@@ -72,7 +72,7 @@ Confess, get up, and find the lie you started believing again. One slip is not a
 
 ## I'm married. Does this apply to me? {-}
 
-Yes. Many men thought the wedding would end it and found it came with them on the honeymoon. Sex within marriage is a gift, and this book is not against sex. It's against a counterfeit of it that takes from your wife what you promised her. See [You Would If You Could](you-would-if-you-could.html).
+Yes. Many men thought the wedding would end it and found it came with them on the honeymoon. Sex within marriage is a gift, and this book is not against sex. It's against a counterfeit of it that takes from your wife what you promised her. See [Only in My Head](only-in-my-head.html).
 
 ## Will I miss it? {-}
 
