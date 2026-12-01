@@ -110,13 +110,13 @@ Save your grit for something that deserves it. There are mountains to climb and 
 
 Throw him out, but not yet. He goes out near the end of the book, and not before. Until then, two rules.
 
-First, don't try to quit. Make no vows. Start no streaks. Delete no apps. Don't cut down. You've done all that before, and here you are. You'll quit once, for good, when the book tells you to. So call off the war.
+**First, don't try to quit.** Make no vows. Start no streaks. Delete no apps. Don't cut down. You've done all that before, and here you are. You'll quit once, for good, when the book tells you to. So call off the war.
 
 Feed him as much as you like. Give in to every tantrum. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it. You're waiting on a dirty, sulking little freeloader, and he's treating you like his slave.
 
 That's not an order. Nobody's telling you to sin. If you've already stopped, stay stopped. And if your lust is hurting someone else, that part stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law. Those can't wait.
 
-Second, don't skip chapters. Read them in order. The lies are stacked like bricks, and each chapter pulls one out. Skip ahead, and the wall's still standing when you reach the end.
+**Second, don't skip chapters.** Read them in order. The lies are stacked like bricks, and each chapter pulls one out. Skip ahead, and the wall's still standing when you reach the end.
 
 ## Two in the morning {-}
 
