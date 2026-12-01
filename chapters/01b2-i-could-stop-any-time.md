@@ -20,6 +20,8 @@ Think of a TV show you like. If somebody said, "Skip it for a month," you'd shru
 
 You'll say this is a bigger pleasure than a show. All right. Make it steak, or your team's whole season. You'd grumble. You wouldn't bargain.
 
+![](images/illustrations/stop-any-time-the-shrug.png){.illustration width=80%}
+
 Most men don't shrug at this one. Most men hear a quick, reasonable voice.
 
 - "Sure. Just not this month. Work's brutal."
@@ -34,9 +36,13 @@ The man who could stop any time has one odd habit. He never picks a time.
 
 Ask him at twenty, and he'll stop when he has a girlfriend. Ask him at thirty, with the girlfriend asleep in the next room, and there's no need. Ten years have gone by, and "any time" hasn't once landed on a date.
 
+![](images/illustrations/stop-any-time-no-date-circled.png){.illustration width=80%}
+
 Another man boasts the other way. "Honestly, I can go two weeks and not even think about it."
 
 Imagine a friend who told you, "I can go two whole weeks without toast, and it doesn't bother me a bit." You'd wonder what was going on between him and toast. Maybe every word is true. Listen to what he's proud of, though. He's proud of going without. Nobody boasts about going without a thing that has no hold on him.
+
+![](images/illustrations/stop-any-time-two-weeks-without-toast.png){.illustration width=80%}
 
 ## If it's nothing {-}
 
@@ -47,6 +53,8 @@ If it's nothing, it'll be nothing to drop. You'll finish this book, set the habi
 And if you find you can't set it down, it wasn't nothing. Then you'll be glad you kept reading.
 
 You can still be a happy man. Nobody said you weren't. Plenty of men in this trap have good jobs, good marriages and good lives. The pest doesn't need you miserable. A few evenings a week and a locked door will keep him fed for thirty years. He only needs you never to look at him closely.
+
+![](images/illustrations/stop-any-time-the-locked-door.png){.illustration width=80%}
 
 ## Don't prove it {-}
 
