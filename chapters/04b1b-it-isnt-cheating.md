@@ -36,6 +36,8 @@ Look at what the screen does about it. It doesn't bring her one inch closer. It 
 
 You come to bed with nothing to say and nothing you need. She feels the distance, and she can't name it.
 
+![](images/illustrations/cheating-two-backs-cold-bed.png){.illustration width=80%}
+
 A cold bed has many causes, and some of them aren't yours. Quitting doesn't put her in your debt. It only stops you from adding to the cold.
 
 The screen never warmed a marriage. It only makes a cold one easier to live in.
