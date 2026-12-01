@@ -28,6 +28,8 @@ Most nights there's no woman at the bar at all. Then he's only one thing.
 
 **Faithful, because nobody offered.**
 
+![](images/illustrations/would-nobody-offered.png){.illustration width=80%}
+
 ## A rehearsal {-}
 
 What is a fantasy? It's a rehearsal. In his head he's already said yes. Let her walk into the room and make the offer for real, and he's had a hundred practice runs.
