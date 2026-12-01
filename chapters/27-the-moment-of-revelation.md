@@ -32,6 +32,8 @@ And thinking you're the one man who can is pride. An old proverb from the Bible 
 
 That test is also the Little Monster's first meal in weeks. He was nearly gone. One plate, and he's back at the top of the stairs.
 
+![](images/illustrations/revelation-back-at-the-top-of-the-stairs.png){.illustration width=80%}
+
 So never again means never. Not once, to check. If a man does fall, he gets up the same day, and this book will say how. But he never falls on purpose to run a test. That isn't a vow you strain to keep. A man who's seen the needle for what it is doesn't want it, and he doesn't need to find out.
 
 ## Don't wait for the feeling {-}

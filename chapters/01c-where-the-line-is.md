@@ -74,6 +74,8 @@ You may think marriage is a bad bet for a man. That charge gets its answer too.
 
 And if you've spent years on the wrong side of the line, so has nearly every man who ever lived. The line isn't a verdict on your past. It's a map. You can't leave a place until you know where its edge is.
 
+![](images/illustrations/line-every-man-who-ever-lived.png){.illustration width=80%}
+
 Don't drag yourself across it tonight by force. That's sweeping the house again. A man crosses the line when nothing on the wrong side is worth having. The one exception is another person. If someone else is in it, you're making a choice about her, and you can stop today.
 
 You drew every easier line to keep something. What did the thing you kept ever give you?
