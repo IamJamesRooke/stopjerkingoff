@@ -16,7 +16,7 @@ why-pay-them.html mud-on-purpose.html
 # (2026-11-30 reorder: chapter again) the-world-it-made.html the-devils-data-scientists.html
 can-you-be-trusted.html both-sides-of-the-rope.html
 two-wills.html the-counter.html
-the-first-touch.html just-once.html
+# (2026-12-01: chapter again) the-first-touch.html just-once.html
 no-woman-will-wait.html the-test-drive.html
 will-i-miss-it.html timing.html
 avoid-false-incentives.html can-i-compartmentalise.html

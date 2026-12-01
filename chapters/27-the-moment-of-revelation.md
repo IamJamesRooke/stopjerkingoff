@@ -34,7 +34,11 @@ For the man on the couch it comes like this. His wife reaches across and picks u
 
 A few weeks in, a man senses that the desire has gone, and he wants proof. "I'll just see. If it does nothing for me, I'll know I've beaten it." That test is the Little Monster's first meal in weeks, and it's how a great many willpower attempts end.
 
-You'll never need to test your freedom. Every test of it is the habit under another name.
+Picture a man who's been off heroin for a year. He's working, sleeping through the night, laughing again. One evening he thinks, *I'm so far past this. I could do one and walk away, just to prove it.* Anyone who loved him would grab his arm. Nobody ever proved he was free of heroin by putting the needle back in. The test is the relapse.
+
+Look at what the test takes for granted: that you can have one and then stop on willpower. That's the Willpower Method dressed up as a victory lap. There's no moderating this. There's the whole chain or none of it. And thinking you're the one man who can is pride. The Bible's proverb has it right: "Pride goes before destruction, and an arrogant spirit before a fall." You don't need faith to have watched it happen to somebody.
+
+You'll never need to test your freedom. Every test of it is the habit under another name. Never again means never, not even once to check. That isn't a vow you strain to keep. A man who's seen the needle for what it is doesn't want it, and he doesn't need to find out.
 
 ## Don't wait for it {-}
 
@@ -76,3 +80,5 @@ Before you decide, look past the door. What is all this freedom for?
 <!-- 2026-11-23 FLOW PASS (book-wide): empty 'So' dropped from the first line of 'Don't wait for it' (it did not follow from 'Don't test it'). Nothing moved or cut. -->
 
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-01 (James: 'Porn and lust is a hell of a drug and it needs to be seen like heroin. You stop. Not want it. But NEVER put the needle in your arm back again just to test if you've conquered it. Do not be arrogant. Do not believe the lie that you can take heroin and then use will power to moderate it. There is no moderation.'). Heroin picture, the moderation lie and pride added to 'Don't test it'. Proverbs 16:18, WEB (as printed by Bible Study Tools; Bible Hub lists "a haughty spirit", so check against the WEB source text before print). Kept to one heroin picture (The First Touch already uses the needle for the first touch). -->
