@@ -1,77 +1,137 @@
 # But I'm Going to Marry Her {#but-im-going-to-marry-her}
 
-"But this is different. I love her."
+*This is different. I love her. And nobody buys a car without a test drive.*
 
-There's a man you may recognize. Maybe he's you, maybe a friend. He's no collector, and he's never paid for anything. He's found the right woman, and he's thinking about a ring.
+There's a man you may recognize. He's no collector, and he's never paid for anything. He's found the right woman, and he's thinking about a ring.
 
 One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks himself an honest question. Was that lust? She's the woman I'm going to spend my life with.
 
 His "at least" is the best one in this book. At least I love her.
 
-Take it seriously, and look at what happened. She sent him something of herself. He took it into a room alone, used it for ten minutes, and felt flat afterward. The old habit, with her face on it. For those ten minutes the woman he loves was material.
+Take it seriously, and look at what happened. She did nothing wrong here. She sent him something of herself. He took it into a room alone, used it for ten minutes, and felt flat afterward. It was the old habit, with her face on it. For those ten minutes the woman he loves was material.
 
-That's lust. It doesn't care who she is. It'll chew up a stranger or your future wife, and it chews them the same way.
-
-One fair point. She sent the picture, and she isn't a child. Her part is real, and it's hers to answer for. But you're the one reading this book, so you move first.
-
-And if you were the one who asked for the picture, hear it plainly. That's making your own porn, with a woman you know. A picture, once sent, belongs to whoever's holding the phone. A free man doesn't ask for it. If she offers, he says no, and she'll remember that he did.
+Lust doesn't care who she is. It'll chew up a stranger or your future wife, and it chews them the same way.
 
 ![](images/illustrations/marry-her-the-phone-passed-on.png){.illustration width=80%}
 
-The photograph is half of it. The other half is the bed. You know the old word, fornication. It doesn't ask whether he loves her. It asks whether he's married her. "We're as good as married", he says. Listen to the words. Everything that makes a marriage is in the part he hasn't done yet: the promise, said aloud in front of witnesses, with the door closed behind him. If they really are as good as married, the wedding is good news, and it can be small and soon. If there's a reason he can't marry her yet, he already knows the two aren't the same.
+## "We're as good as married" {-}
 
-Maybe you say the promise is already made, in private, and a wedding adds nothing. Then ask what the private promise leaves open. A way out that costs nothing and needs nobody's leave. She knows that door is there, and so do you. A promise in front of witnesses makes that door cost something. If you'd pay that gladly, pay it. If you wouldn't, you have your answer.
+The photograph is half of it. The other half is the bed.
 
-Yes, people break public promises too. That's a reason to keep a promise. It's no reason to avoid making one.
+"We're as good as married," he says. Listen to the words. Everything that makes a marriage is in the part he hasn't done yet. It's the promise, said aloud in front of witnesses, with the door closed behind him.
 
-You may be thinking this is a lot of fuss over a few months. Look at what those months are for.
+Maybe you say the promise is already made in private. Then ask what the private promise leaves open. A way out that costs nothing. She knows that door is there, and so do you.
+
+If you really are as good as married, the wedding is good news. It can be small and soon. If there's a reason you can't marry her yet, you already know the two aren't the same.
+
+## She isn't a car {-}
+
+"But how can I marry a woman I've never slept with? Nobody buys a car without a test drive."
+
+It's the most reasonable excuse in the house. Start with the picture. A car is a thing. You kick the tires, and if it disappoints, you toss the keys back on the salesman's desk. The car feels nothing.
+
+Now notice who never gets tested in that picture. You. Turn it around. She drove you for a few months, then traded you in for a newer model. Want to be the car?
+
+![](images/illustrations/test-drive-the-car.png){.illustration width=80%}
+
+A car is the same on the first day as on the thousandth. That's why a test drive works. Sex isn't like that. Two people learn it together, over years. Ask a couple married twenty years whether their first night was the sample. They'll laugh, and then they'll tell you what year it finally got good.
+
+And the test spoils the result. Sex ties two people together. That's its job. Sleep with her, and you've fogged the windshield before you've read the map.
+
+![](images/illustrations/test-drive-fogged-windshield.png){.illustration width=80%}
+
+That's how a man stays two years with the wrong woman, because the bed was good. It's how he leaves the right one, because the first night was awkward.
+
+If testing worked, the people who tested most would have the marriages that last. Researchers have counted. In large surveys, people with more partners before marriage divorce more often. Nobody has proved why, and faith may be part of it. But nobody has found that testing first makes a marriage last.
+
+## What you need to know {-}
+
+A man has to find out some things before he bets his life on a woman. Can he talk to her for three hours? Does she tell the truth when it costs her? How does she treat a waiter, her mother and his money? What does she do when he says no?
+
+Not one of those is learned in bed. Every one is learned with your clothes on, over a cold dinner and a long drive.
+
+![](images/illustrations/test-drive-the-long-drive.png){.illustration width=80%}
+
+That goes for the bed itself. Talk about it before the wedding, plainly. How often, what each of you hopes for, whether you want children. A couple who can say those things out loud will learn the rest together.
+
+## What the months are for {-}
+
+You may think this is a lot of fuss over a few months. Look at what those months show her.
 
 She's about to trust one man with the rest of her life. There'll be a year when she's sick in bed, or eight months pregnant, or three thousand miles away. That year she'll need a man whose desire for her doesn't turn into a demand. He can show her now that she's getting one. No ring says it half as well.
 
 ![](images/illustrations/marry-her-the-sick-year.png){.illustration width=80%}
 
-So he tells her. He doesn't make a speech about sin. He says something closer to this: "I want you more than I can say, and I'm glad to keep it for our wedding." She may laugh. She may be hurt, and hear it as a no to her. So he says the other half plainly: he doesn't want her less. She may need an evening to think. She'll remember it on her wedding day. Read this chapter with her, if you like. Waiting is something the two of you give each other, and she should have a say in how you keep it.
+So he tells her. He doesn't make a speech about sin. He says something closer to this: "I want you more than I can say, and I'm glad to keep it for our wedding."
 
-If you're not a believer, use the plain test. Is this a gift given inside a promise already made? The gift is real. The promise isn't made yet. Make it, and the bed is yours to share. One caution. A ring doesn't turn using her into giving. The photograph, alone in a locked room, is still a hit after the wedding.
+She may laugh. She may be hurt, and hear it as a no to her. So he says the other half plainly. He doesn't want her less. Waiting is something the two of you give each other, and she should have a say in how you keep it.
 
 ## If you already share a bed {-}
 
-Maybe you're long past this line with the woman you love. Maybe you've lived together for years. You haven't ruined anything. You start from the same place as every other man in these pages.
+Maybe you're long past this line with the woman you love. You haven't ruined anything. You start from the same place as every other man in these pages.
 
 But you can't settle this alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her what you've seen about yourself. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
 
-After that, you two have real choices. You can bring the wedding forward. Plenty of couples have married within a month, with ten guests and a sheet cake. Or you can keep the bed for the wedding from here on. That's not simple under one roof, so some men rent a spare room for the months between. If she doesn't share your conviction, listen to her. Don't preach, and don't make her the problem. The line doesn't move. How the two of you get behind it is yours to work out together. Working it out is no reason to keep the bed in the meantime.
+After that, the two of you have real choices. You can bring the wedding forward. Plenty of couples have married within a month, with ten guests and a sheet cake. Or you can keep the bed for the wedding from here on. If she doesn't share your conviction, listen to her. A no, or a not yet, is hers to give. Don't preach, and don't make her the problem.
 
 ![](images/illustrations/marry-her-small-wedding.png){.illustration width=80%}
 
 Only one choice is closed. Don't tell yourself you'll sort it out later and go on as before. "Later" is the oldest lie in the house.
 
-That's every room in the house. One excuse is left over from this one, and it wears a lab coat.
+One man has shaken his head through all of this. He doesn't expect a wife at all.
 
-<!-- 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md): NEW CHAPTER, the hardest case under the fifth head, Take. The man is an anonymous archetype (STYLE.md, archetypal stories), written at James's direction: keep the biblical view as the ideal. No quotations and no statistics. -->
+<!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'This is different. I love her. And nobody buys a car without a test drive.' Merges But I'm Going to Marry Her and The Test Drive. The studies shrink to a line. Parked: who sent or asked for the picture; 'What you compare her to'; the Driscoll line; the 2023 studies in detail; 'No woman will wait', 'How to say it' and 'A smaller field' (parked whole; the divorce-law and dating-field material stays parked by James's call of 12-01). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
-<!-- 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md): NEW CHAPTER, the hardest case under the fifth head, Take. The man is an anonymous archetype (STYLE.md, archetypal stories), written at James's direction: keep the biblical view as the ideal. No quotations and no statistics. -->
 
-<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method H4 and M1, reader report: 'a man who can wait' (endurance) became desire that doesn't turn into a demand, kept for the wedding; 'she may be hurt for an evening' softened; one practical line (read it with her); a front-door line; the closing hook now leads to 'The Locked Door'. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
 
-<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method H4 and M1, reader report: 'a man who can wait' (endurance) became desire that doesn't turn into a demand, kept for the wedding; 'she may be hurt for an evening' softened; one practical line (read it with her); a front-door line; the closing hook now leads to 'The Locked Door'. -->
 
-<!-- 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
 
-<!-- 2026-11-21 five-star pass (H3; cold-listener 1.7): 'The pictures' arrived, shortened, from 'Mothers, Sisters, Daughters'; the non-believer paragraph's last two sentences made plain; the 'fair point' no longer generalizes about women. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
 
-<!-- 2026-11-22 LADDER (James: go after each behavior in turn; PMO is the enhanced version, MO the mild version, 'the O is only for one person'; no pressure; name fornication; PMO to MO is progress because porn hurts others). Fornication is named once, in the bed paragraph. No 'no pressure' door here: another person is involved, and the chapter already sets out the choices. Plan: /mnt/project-files/easy-peasy/ladder-plan-2026-11-22.md -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-21 five-star pass (H3; cold-listener 1.7): 'The pictures' arrived, shortened, from 'Mothers, Sisters, Daughters'; the non-believer paragraph's last two sentences made plain; the 'fair point' no longer generalizes about women. -->
 
-<!-- 2026-11-22 LEAKS closed after a test reader who bargains as James does. Closes 'a committed couple with a private promise passes every test; why witnesses?' and 'people divorce anyway'. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-22 LADDER (James: go after each behavior in turn; PMO is the enhanced version, MO the mild version, 'the O is only for one person'; no pressure; name fornication; PMO to MO is progress because porn hurts others). Fornication is named once, in the bed paragraph. No 'no pressure' door here: another person is involved, and the chapter already sets out the choices. Plan: /mnt/project-files/easy-peasy/ladder-plan-2026-11-22.md -->
 
-<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The Little Monster has no words; the excuse matches Where the Line Is; fornication is not defined twice. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-22 LEAKS closed after a test reader who bargains as James does. Closes 'a committed couple with a private promise passes every test; why witnesses?' and 'people divorce anyway'. -->
 
-<!-- 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). New closing hook into the two new chapters for the dating man and the man who may never marry. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The Little Monster has no words; the excuse matches Where the Line Is; fornication is not defined twice. -->
 
-<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). New closing hook into the two new chapters for the dating man and the man who may never marry. -->
 
-<!-- 2026-11-22 Skeptic read: witnesses make the door cost something; they don't shut it. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
 
-<!-- 2026-11-23 FLOW PASS (book-wide): cut the 'This chapter is for' note; the two paragraphs on who sent and who asked for the picture moved up to join the photograph, before the bed. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-22 Skeptic read: witnesses make the door cost something; they don't shut it. -->
 
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): cut the 'This chapter is for' note; the two paragraphs on who sent and who asked for the picture moved up to join the photograph, before the bed. -->
+
+<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 NEW CHAPTER (James: 'Mark Driscoll has lots of stuff on the lies men tell themselves like you need to test drive the woman first'). The argument here is the book's own; no study, quote or person is cited yet. Research on Driscoll's wording and on studies of premarital partners, cohabitation and divorce is in progress and will be folded in only where verified. The closing hook was the last paragraph of But I'm Going to Marry Her. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 RESEARCH FOLDED IN (full notes and limits in research/marriage-dossier-2026-11-22.md). CHECK EACH QUOTATION AGAINST ITS PAGE BEFORE PRINT. Sources: (1) Driscoll, sermon on 1 Corinthians 6:12-7:7, 23 April 2006, transcript on his own site, https://realfaith.com/sermons/good-sex-bad-sex/ ; the words are a fragment of a longer sentence. His reported 'test drive' wording could NOT be verified and is not quoted. (2) Smith and Wolfinger, 'Re-Examining the Link Between Premarital Sex and Divorce', Journal of Family Issues, published online 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10989935/ ; 7,030 ever-married people; odds 3.20 for nine or more partners in the late-marrying group; 'There is no evidence of gender differences.' Correlation; early marriages only. (3) Stanley and Rhoades, 'What's the Plan? Cohabitation, Engagement, and Divorce', Institute for Family Studies, April 2023, N = 1,621, https://ifstudies.org/reports/whats-the-plan-cohabitation/2023/executive-summary ; 34% against 23%; 'testing the relationship' was linked to greater odds of the marriage ending. (4) The dissent: Kuperberg 2014 and 2018 (age at moving in), https://thesocietypages.org/ccf/?p=1769 . -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 Skeptic read: the religion confound is named. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): one pronoun fixed ('It held' became 'The finding held'); nothing moved or cut. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 NEW CHAPTER from the whole-book test as James (lie 6: 'No woman my age will date a man who won't sleep with her. The rule means no relationship.' The book only scripted the fiancé). No facts, studies or quotes; the argument is who leaves, who stays, and what the old way selected. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). Admits the field may be small and who is in it; two overclaims fixed. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 SKEPTIC READ, stage 5 (an atheist who thought marriage a scam; at the final No he said every clause, and 'any bed outside marriage' only as a policy for a woman he loves). The book now admits that this one clause asks for waiting and costs something. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->

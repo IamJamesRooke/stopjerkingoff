@@ -1,8 +1,8 @@
 # All In {#all-in}
 
-So far this walk has only shut doors. This one opens.
+*So all you've left me is a list of things I can't have.*
 
-You may have read the last few chapters as a list of things taken away. Look at what's on offer.
+You may have read the last few chapters that way. Look at what's on offer.
 
 ## Forty first chapters {-}
 
@@ -14,11 +14,13 @@ A man who's been married to one woman for thirty years has read the whole book. 
 
 ![](images/illustrations/all-in-thirty-years.png){.illustration width=80%}
 
-New is the cheapest thing in the world. The screen taught you that. The forty-first tab was no better than the first, and a new woman is a new tab. Being known is the one thing you can't get new. It takes years. You can't buy it, match it or download it.
+New is the cheapest thing in the world. The screen taught you that. The forty-first tab was no better than the first, and a new woman is a new tab.
+
+Being known is the one thing you can't get new. It takes years. You can't buy it, match it or download it.
 
 ## What the bet buys {-}
 
-The bet buys someone who knows the worst of you and stays.
+It buys someone who knows the worst of you and stays.
 
 It buys a bed with no performance in it, no clock running, and nobody creeping out before morning.
 
@@ -26,50 +28,95 @@ It buys a witness to your whole life, and a reason to climb out of bed that isn'
 
 And it gives your desire somewhere to go. Everywhere else it went, it was spent. Here it lays another brick each time.
 
-## Two men who said so {-}
-
-Hugh Grant, the British actor, stayed a bachelor into his fifties. In 2015 he told a magazine, "I'm not really a believer in marriage." He married in 2018, at fifty-seven. A radio host asked him about it the year after. "Well, I was just plain wrong," he said. "It was another thing I put off too many decades."
-
-Don't hear a plan in that. Hear a man counting decades he can't get back.
-
 Jeff Bridges, the American actor, has been married to the same woman since 1977. "What they don't tell you about marriage is that it just keeps getting better on all levels," he told an interviewer. He named three of them: "emotion, sex, intimacy."
 
-The surveys agree with them, as far as a survey can. In a large American survey in 2022, married men were about twice as likely as unmarried men to say they were very happy. Married people also have sex more often than single people, on average. An average is no promise. Some marriages go cold, and no vow guarantees a man a willing wife. So talk about it before the wedding, and ask what each of you would do.
+## The bet is real {-}
 
-Be fair to that too. Happier men are more likely to marry, so the ring isn't the whole cause. And it holds only for a good marriage. A Harvard study followed 724 men from 1938 into old age. The men happiest in their relationships at fifty were the healthiest at eighty. The marriages full of conflict were very bad for the men in them.
-
-## The bet {-}
-
-Marriage is an all-in bet, and nobody should tell you otherwise. You shove everything to the middle of the table. Your money, your name, your future. You can't take it back without losing half of yourself.
+Marriage is an all-in bet, and nobody should tell you otherwise. You shove everything to the middle of the table. Your money, your name, your future.
 
 ![](images/illustrations/all-in-the-bet.png){.illustration width=80%}
 
-It can go wrong, and you've seen the numbers. Men have been ruined by a bad marriage, and so have women. Some wives lie, and some walk out, just as some husbands do.
+Men lose it. In America, wives do most of the leaving, and the children mostly go with them. A man who's watched it happen to a friend is right to check the ice before he steps on it. The table is tilted less than men tell each other over beers, but it's tilted.
 
-That's no argument against the bet. It's an argument for choosing with clear eyes. And the habit never let you choose that way. A man ruled by lust picks a wife with the one part of him that can't read character.
+Skipping the wedding doesn't make it safe. Most of the risk follows the child, not the paper. And a man with one hand on the door is never fully known, because nobody shows everything to someone who may be leaving.
+
+So that's no argument against the bet. It's an argument for choosing with clear eyes. A careful man does what he does with any large bet. He learns the odds, he picks his table, and he doesn't play drunk.
+
+Lust is the drink.
+
+![](images/illustrations/safe-road-push-away-the-drink.png){.illustration width=80%}
+
+The habit never let you choose sober. A man ruled by lust picks a wife with the one part of him that can't read character.
 
 ## How a free man chooses {-}
 
 A free man has two advantages. He isn't hungry, so he can walk away from the wrong woman. And he isn't in a hurry, so he can watch.
 
-Watch for these. Does she tell the truth when it costs her? How does she speak about people who can do nothing for her? Does she want the same life you want, in children, in faith, in money, and in where to live? Can she say sorry? Can you? Do you like her at breakfast, hair flat, eggs burnt, nothing to gain?
+Watch for these.
+
+- Does she tell the truth when it costs her?
+- How does she speak about people who can do nothing for her?
+- Does she want the same life you want, in children, in faith, in money?
+- Can she say sorry? Can you?
 
 She's choosing too. Her risks aren't the same as yours, and they're real. So be a man that such a woman would bet on.
 
-Nobody can promise you a wife. But a man who keeps his word, who wants one woman, and who isn't looking over her shoulder is rare.
+Some men shouldn't marry, and nobody here will push you. A bad marriage is worse than none. The line never said "marry or else". It says no bed without the promise.
 
-One man in the hall has heard all of this and shaken his head. He doesn't expect a wife at all.
+## What's on offer {-}
 
-<!-- 2026-11-22 NEW CHAPTER (James: 'make me not want to sleep with lots of different women. Make me want to commit and get married and yeah, marriage is an all in bet. So you have to choose carefully.'). The argument is the book's own; no study, quote or person is cited. 'Some wives lie, and some leave, just as some husbands do' keeps the standing tone rule (men take responsibility, but the book doesn't pretend women are angels). The closing hook was the last paragraph of If You Never Marry. -->
+Nobody can promise you a wife. But a man who keeps his word, wants one woman, and isn't looking over her shoulder is rare. Women notice rare.
 
-<!-- 2026-11-22 RESEARCH FOLDED IN (full notes and limits in research/marriage-dossier-2026-11-22.md). CHECK EACH QUOTATION AGAINST ITS PAGE BEFORE PRINT. Sources: Hugh Grant: People magazine 2015 and Chris Evans's Virgin Radio Breakfast Show, 16 December 2019, both as reported by Yahoo News UK, 16 December 2019, https://uk.news.yahoo.com/i-was-plain-wrong-hugh-grant-backtracks-on-marriage-and-children-views-121534712.html (secondary; married 2018 aged 57). Jeff Bridges: AARP The Magazine interview by Kenneth Miller, https://www.aarp.org/entertainment/beauty-style/jeff-bridges-aarp-interview-2014/ ; the original runs 'on all levels' straight into 'emotion, sex, intimacy' with a dash, split here without changing a word. Happiness: 2022 General Social Survey, ages 18-55, Wilcox and Wang, Institute for Family Studies, 12 September 2023, https://ifstudies.org/blog/who-is-happiest-married-mothers-and-fathers-per-the-latest-general-social-survey . Sex more often: Jean Twenge quoted in Lehman, IFS, 19 November 2018. Selection (happier people marry): Lucas and others, 2003. Harvard Study of Adult Development: Robert Waldinger, TED talk recorded November 2015 ('The people who were the most satisfied in their relationships at age 50, were the healthiest at age 80'; high-conflict marriages 'very bad for our health'). Divorce: Pew Research Center, 16 October 2025, on 2023 data, https://www.pewresearch.org/short-reads/2025/10/16/8-facts-about-divorce-in-the-united-states/ . -->
+There'll be hard Tuesdays too, when she's angry and you're wrong. Now picture an ordinary one, years from now. Burnt eggs. Her hair flat on one side. Nothing to gain and nobody to impress. And across the table, somebody who knows you all the way down and stays.
 
-<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+That's what the line leaves room for.
 
-<!-- 2026-11-22 Skeptic read: 'she is risking as much' was false by the book's own count and is changed; the cold bed is admitted. -->
+One thing has kept the pest alive in every room, and it was never desire.
 
-<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+<!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'So all you've left me is a list of things I can't have.' Keeps All In and takes one paragraph each from The Rigged Game and The Safe Road, which are parked whole (James's call of 12-01: the divorce-law chapters stay parked; the anonymous 'man who lost the bet' is in PARKING.md with them). Parked from All In: Hugh Grant, the 2022 survey and the Harvard study. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
-<!-- 2026-11-23 FLOW PASS (book-wide): one pronoun fixed ('It buys' became 'The bet buys' at the top of 'What the bet buys'); nothing moved or cut. -->
+<!-- CARRIED OVER from chapters/14i-all-in.md (some items below are no longer quoted in the body): 2026-11-22 NEW CHAPTER (James: 'make me not want to sleep with lots of different women. Make me want to commit and get married and yeah, marriage is an all in bet. So you have to choose carefully.'). The argument is the book's own; no study, quote or person is cited. 'Some wives lie, and some leave, just as some husbands do' keeps the standing tone rule (men take responsibility, but the book doesn't pretend women are angels). The closing hook was the last paragraph of If You Never Marry. -->
 
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+<!-- CARRIED OVER from chapters/14i-all-in.md (some items below are no longer quoted in the body): 2026-11-22 RESEARCH FOLDED IN (full notes and limits in research/marriage-dossier-2026-11-22.md). CHECK EACH QUOTATION AGAINST ITS PAGE BEFORE PRINT. Sources: Hugh Grant: People magazine 2015 and Chris Evans's Virgin Radio Breakfast Show, 16 December 2019, both as reported by Yahoo News UK, 16 December 2019, https://uk.news.yahoo.com/i-was-plain-wrong-hugh-grant-backtracks-on-marriage-and-children-views-121534712.html (secondary; married 2018 aged 57). Jeff Bridges: AARP The Magazine interview by Kenneth Miller, https://www.aarp.org/entertainment/beauty-style/jeff-bridges-aarp-interview-2014/ ; the original runs 'on all levels' straight into 'emotion, sex, intimacy' with a dash, split here without changing a word. Happiness: 2022 General Social Survey, ages 18-55, Wilcox and Wang, Institute for Family Studies, 12 September 2023, https://ifstudies.org/blog/who-is-happiest-married-mothers-and-fathers-per-the-latest-general-social-survey . Sex more often: Jean Twenge quoted in Lehman, IFS, 19 November 2018. Selection (happier people marry): Lucas and others, 2003. Harvard Study of Adult Development: Robert Waldinger, TED talk recorded November 2015 ('The people who were the most satisfied in their relationships at age 50, were the healthiest at age 80'; high-conflict marriages 'very bad for our health'). Divorce: Pew Research Center, 16 October 2025, on 2023 data, https://www.pewresearch.org/short-reads/2025/10/16/8-facts-about-divorce-in-the-united-states/ . -->
+
+<!-- CARRIED OVER from chapters/14i-all-in.md (some items below are no longer quoted in the body): 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- CARRIED OVER from chapters/14i-all-in.md (some items below are no longer quoted in the body): 2026-11-22 Skeptic read: 'she is risking as much' was false by the book's own count and is changed; the cold bed is admitted. -->
+
+<!-- CARRIED OVER from chapters/14i-all-in.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- CARRIED OVER from chapters/14i-all-in.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): one pronoun fixed ('It buys' became 'The bet buys' at the top of 'What the bet buys'); nothing moved or cut. -->
+
+<!-- CARRIED OVER from chapters/14i-all-in.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- CARRIED OVER from chapters/14h2-the-rigged-game.md (some items below are no longer quoted in the body): 2026-11-22 NEW CHAPTER after the skeptic read (James: read 'as an atheist who... still thinks that marriage is a joke, it's a scam which is against men. Women have a legal incentive to divorce. The family courts are against men. This IS true. But try and get it so, by the end, he agrees'). Every fact is conceded with no 'but' in the same sentence, as the test reader asked. Full notes, limits and URLs are in research/divorce-dossier-2026-11-22.md. CHECK EACH FIGURE AGAINST ITS PAGE BEFORE PRINT (the researcher's page reader returned text in short pieces). Sources: who wants the divorce: Rosenfeld, 'Who wants the Breakup?', How Couples Meet and Stay Together survey 2009-2015 (69% of 92 divorces), https://web.stanford.edu/~mrosenfe/Rosenfeld_gender_of_breakup.pdf ; court records: Brinig and Allen, American Law and Economics Review, 2000 (Connecticut, Virginia, Oregon, Montana, 1995, n = 46,547; about 60% in the nineteenth century). No-fault in every state: New York was last, 2010 (ABA Journal, 1 November 2010). Custody: Census P60-269 (79.9% of 12.9 million custodial parents were mothers, 2018; custodial mothers' poverty rate 27%; 45.9% of parents owed support got all of it, 2017). Payers: Census P70BR-158, 'Support Providers: 2013' (90.6% fathers). Judges: Andrea Miller, 2018, as reported by the University of Illinois, 19 April 2018 (secondary). Jail: Turner v. Rogers, 564 U.S. 431 (2011), $5,728.76 behind, 12 months. Paternity: HHS/ASPE symposium summary, 2007. Suicide: Kposowa, Journal of Epidemiology and Community Health, 2000 (1979-1989 data; relative risk 2.38). Fathers apart: Pew, 'A Tale of Two Fathers', 2011 (27% no visit in the past year; includes never-married fathers). Falling divorce rate and 1970s marriages: Pew, 16 October 2025. Graduates: Bureau of Labor Statistics, Monthly Labor Review, 2013 (men born 1957-1964 with a degree: 23.7% by age 46). Judge-decided cases: Mnookin, 'Child Custody Revisited', 2014 (California study, 14 of 933). Equal-time states: Stateline, September 2026 (secondary; Kentucky, Arkansas, West Virginia, Florida, Missouri, Louisiana, Mississippi). Alimony: Associated Press, 22 December 2017 (secondary; counts disagree, 178,000 to 568,000); Florida CS/SB 1416, 2023. Not covered because no honest count was found: false accusations in custody fights. -->
+
+<!-- CARRIED OVER from chapters/14h2-the-rigged-game.md (some items below are no longer quoted in the body): 2026-11-22 Additions after the skeptic's second look: removal orders (the mechanism only: courts can issue temporary protective orders before the other side is heard; NOT in the dossier, CHECK before print); high-school men 48.7% (Bureau of Labor Statistics, as above); no-fault raised divorce 'for about a decade' (Wolfers, NBER working paper 10014, 2003, seen in fragments, CHECK). -->
+
+<!-- CARRIED OVER from chapters/14h2-the-rigged-game.md (some items below are no longer quoted in the body): 2026-11-22 THE MAN TELLING YOU THIS (the skeptic reader asked what the narrator's own divorce cost him and whether he would bet again; James: 'The divorce made me hate women. I was red pilled seeing women in the state of nature as amoral and hypergamous willing to trade me up the instant I was no longer useful. Like my stomach, I've fed it every day for all my life but it doesn't care because it asks when did you feed me lately. Women are the same way. You actually do need a church and a community to say till death do us part. There is no leaving. Ever. Even then there is a risk because like many christian women the holy spirit conveniently tells them to divorce in order to be happy. But to attract the good ones you need to be a believing man. I am making the same bet again knowing all of this.'). His words are kept as close as the sentence rules allow. THE AUTHOR'S OWN ADDITION, for James to confirm or strike: the paragraph 'Some of that is true of some women... call it realism', which shows the hatred as where he was and not where the book lands. 'I am not one yet' keeps the faith stance (the narrator is not a Christian). -->
+
+<!-- CARRIED OVER from chapters/14h2-the-rigged-game.md (some items below are no longer quoted in the body): 2026-11-22 passage rewritten on James's notes ('Sometimes the sentences are too long... "I saw women like my stomach..."'; 'a lot of these things ARE still true, not saying I believed it and don't believe it now... can't deny it, being with modern women is a nightmare, i lived it, but still gotta figure it out'). Short sentences, present tense; the earlier paragraph that called the view 'a lie, and a handy one' is cut. THE AUTHOR'S ADDITION, for James to confirm or strike: 'But hating them fixed nothing. And I was no prize. I used women for years, and this book is the record.' (the tone rule: men take responsibility, women aren't angels). NOT USED: a chart James found on X (one user's own tabulation of the General Social Survey 1988-2024, ever-divorced by group). It can't be checked without rerunning the survey data, so no figure from it is printed; the published studies already cited in The Test Drive, The Rigged Game and The Safe Road point the same way. -->
+
+<!-- CARRIED OVER from chapters/14h2-the-rigged-game.md (some items below are no longer quoted in the body): 2026-11-22 James's own line replaces the author's paragraph: 'but hating them fixes nothing, and I ain't no angel'. -->
+
+<!-- CARRIED OVER from chapters/14h2-the-rigged-game.md (some items below are no longer quoted in the body): 2026-11-22 (James: 'THIS BOOK IS NOT ABOUT ME. If we can cut stuff about me, BETTER'): the divorce passage is now an anonymous man in the third person; the lines about the narrator's own faith ('I'm not one yet') are cut. The first-person version is in editorial/PARKING.md. -->
+
+<!-- CARRIED OVER from chapters/14h2-the-rigged-game.md (some items below are no longer quoted in the body): 2026-11-22 from James's research report, checked against the original: Census P60-285, 'Custodial Parents and Their Child Support: 2022' (August 2025): custodial fathers due $4.8 billion, received $3.0 billion; 49.5% of parents owed support received all of it; fathers 21.8% of custodial parents. The chapter's 2018 custody figures are from the earlier edition, P60-269. -->
+
+<!-- CARRIED OVER from chapters/14h2-the-rigged-game.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- CARRIED OVER from chapters/14h2-the-rigged-game.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- CARRIED OVER from chapters/14h3-the-safe-road.md (some items below are no longer quoted in the body): 2026-11-22 NEW CHAPTER after the skeptic read (James's test reader: an atheist who thinks marriage is rigged against men; James: 'This IS true. But try and get it so, by the end, he agrees'). Answers 'I'll have the woman without the contract'. Full notes and limits in research/divorce-dossier-2026-11-22.md. CHECK EACH FIGURE AGAINST ITS PAGE BEFORE PRINT. Sources: no gap among the unmarried: Rosenfeld, 'Who wants the Breakup?' (cohabiting 56%, dating 53%, neither distinguishable from half). Prenups: Arizona Revised Statutes 25-203(B) (follows the Uniform Premarital Agreement Act); American Bar Association, 1 May 2023. Never-married men: Lin and Brown, The Gerontologist, 2012 (2009 American Community Survey, baby boomers aged 45-63: never-married men 20.2% in poverty, 73.0% living alone; married boomers of both sexes 4.2% in poverty), https://pmc.ncbi.nlm.nih.gov/articles/PMC3304891 . Odds: CDC/NCHS, National Health Statistics Reports no. 49, 2012 (National Survey of Family Growth 2006-2010; men married at 25 or over 76% intact at ten years, under 20, 48%; first child 8 or more months after the wedding 74% intact at twenty years, before the marriage 43%; lived together unengaged 49% against 60%), https://www.cdc.gov/nchs/data/nhsr/nhsr049.pdf . Work: Killewald, American Sociological Review, 2016 (3.3% against 2.5% a year). 'A blind man signs anything' calls back to Mothers, Sisters, Daughters. The closing hook was the last paragraph of If You Never Marry. -->
+
+<!-- CARRIED OVER from chapters/14h3-the-safe-road.md (some items below are no longer quoted in the body): 2026-11-22 Additions after the skeptic's second look: why sign the state's paper (it removes the cheap exit); the Killewald finding owned as sitting badly with the vow. -->
+
+<!-- CARRIED OVER from chapters/14h3-the-safe-road.md (some items below are no longer quoted in the body): 2026-11-22 SKEPTIC READ, stage 5 (an atheist who thought marriage a scam; at the final No he said every clause, and 'any bed outside marriage' only as a policy for a woman he loves). The book now admits that this one clause asks for waiting and costs something. -->
+
+<!-- CARRIED OVER from chapters/14h3-the-safe-road.md (some items below are no longer quoted in the body): 2026-11-22 (James: 'for the divorces, it's conditional... if the woman is making more money and a career type boss babe, then the percentage skyrockets'). Checked: the evidence is mixed and does not support 'skyrockets'. Sources: Bertrand, Kamenica and Pan, Quarterly Journal of Economics, 2015 (National Survey of Families and Households, 1987-88 and 1992-94: divorce about 6 points higher on a 12% base when the wife earns more; read in the NBER working paper w19023); Schwartz and Gonalons-Pons, RSF, 2016 (hazard ratio 1.70 for 1968-79 marriages, 1.04 for the 1990s), https://pmc.ncbi.nlm.nih.gov/articles/PMC5021537/ ; Folke and Rickne, American Economic Journal: Applied Economics, 2020 (Sweden 1991-2012, mayors and members of parliament: about 7 points on a 6% base; concentrated where the husband was much older and the wife had taken nearly all the parental leave; no effect in more equal couples); Killewald 2016 (wives' earnings not associated with divorce; the earlier wording 'What she earned made no difference' is replaced). CHECK BEFORE PRINT. -->
+
+<!-- CARRIED OVER from chapters/14h3-the-safe-road.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- CARRIED OVER from chapters/14h3-the-safe-road.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): in 'The paper and the promise', 'It also says so' moved up next to 'Signing it', which it refers to; nothing cut. -->
+
+<!-- CARRIED OVER from chapters/14h3-the-safe-road.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->

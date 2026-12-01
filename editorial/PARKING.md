@@ -6586,3 +6586,786 @@ The Little Monster has one room left to retreat to. Before it, one question has 
 <!-- 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). The next-minute test for the man who pays. -->
 
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/01c-where-the-line-is.md
+
+(Saved whole on 2026-12-01, before the Part Seven rebuild.)
+
+### (PART\*) Marriage {-}
+
+### Where the Line Is {#where-the-line-is}
+
+You've followed the Little Monster through every room but one. Look, think, touch, chase, take. Those are the five ways he's been fed, with your eyes, your mind, your hand, your feet and your bed. In room after room the same small test did the work. Is this a gift, or a hit I'm taking?
+
+Before the last room, that test needs a proper look, because the last room is where men argue with it.
+
+Start with what it doesn't condemn.
+
+Noticing a beautiful woman isn't lust. Wanting a wife isn't lust. Wanting your own wife certainly isn't. Desire isn't the enemy. If you believe in God, it was his idea. It's strong on purpose, strong enough to pull a man out of his father's house and into a promise.
+
+Lust is desire with the promise taken out. It wants the woman without the vow, and the pleasure without the person.
+
+So where's the line? Here's the test in full. Is this a gift, given inside a promise I've already made? Or a hit I'm taking?
+
+A gift has a person at the other end and a promise underneath it. A hit has only you.
+
+![](images/illustrations/line-gift-or-hit.png){.illustration width=80%}
+
+Run the five through it once more. The screen is a hit. So is the hand, and so is the private film. The chase is a man playing a woman for what he can get out of her, which is the opposite of a gift.
+
+That leaves the bed, and the test is hardest there. She's in it too, and she may want it as much as he does. So look at what sex is. It ties two people together. It can make a child. It's the most one body can say to another: all of me, to you. With no promise under it, his body says that and he doesn't mean it. No wonder it so often leaves a flat feeling, even when both were willing.
+
+The Bible drew the line in the same place three thousand years ago. Sex belongs inside marriage. The book of Proverbs says it the way a father would say it to his son: "Drink water out of your own cistern, and running water out of your own well." Inside a marriage, sex is a gift. A husband and wife who give themselves to each other are on the right side of the line. The screen, the hand, the private film of another woman, the chase and any bed outside marriage are on the other side.
+
+![](images/illustrations/line-your-own-well.png){.illustration width=80%}
+
+Think of it as one drug in two strengths. Porn with the hand was the strong one. The hand without the screen was the same drug, and the hold was no weaker. Take both away, and the wanting of the orgasm was still there, banging for a feed, a daydream or a bed. One drug all along.
+
+But it was only ever a drug outside the promise. Inside the promise the same thing is a gift, and it's for one person.
+
+You may be single, past forty, and unsure you'll ever marry. Then the line seems to offer you nothing but an empty plate. That's a fair worry, and it gets a straight answer.
+
+Or you may think marriage itself is a rigged deal for a man. That's a fair charge too, and it can be checked against the numbers.
+
+You don't have to accept the line yet to keep reading. Keep the test in your pocket and try it on your own life.
+
+#### Who decides? {-}
+
+You may be thinking a grown man ought to draw his own line. Fair enough. When did you last redraw yours? Not on a calm Sunday morning with a cup of coffee. At eleven at night, phone in hand. The line drawn at that hour has an author, and it isn't you.
+
+Nobody should write his grocery list while he's starving.
+
+![](images/illustrations/line-grocery-list-starving.png){.illustration width=80%}
+
+So the line has to sit outside you, where your wanting can't reach over and nudge it. You've moved your own line a hundred times. It always crept the same way.
+
+#### Why not an easier line? {-}
+
+You could draw the line somewhere easier. Most men do. Every easier line has a name, and you've said each one in your own voice.
+
+- "At least I'm not watching porn."
+- "At least it's only in my head."
+- "At least she's a real woman."
+- "At least I love her."
+
+Each one shuts some rooms and keeps one ready. And you know what happens to a room that's kept ready. The whole habit moves in. A man with one room left is nowhere near free. He's fed in full, through one door.
+
+Only one line leaves no room for the hit. That isn't a religious claim. Count the rooms.
+
+Marriage isn't one more room, with a license on the door. Inside the promise the same test still runs. Sex there is a gift, or it's the old using, and a ring doesn't change which.
+
+One question for any man, believer or not. Suppose you'd lived by that rule: sex only with the woman you've promised to keep. Would you have made better decisions, or worse?
+
+Then test the lines the way you'd test a bridge. Put weight on them.
+
+![](images/illustrations/line-bridge-test.png){.illustration width=80%}
+
+**Who gets used?** Behind every easier line, somebody is used. It's a woman on a screen, or a woman in your head who never agreed. It's a woman in a bed, or it's you. Inside the promise nobody has to be. Both of them gave everything first, and both have promised to stay.
+
+**What has to be hidden?** Every easier line needs a locked door, a wiped history, or a "Quiet" when she asks about your night. A husband and wife hide nothing about their bed.
+
+**Would you hand it on?** Would you teach your easier line to your son? Would you accept it from the man who dates your daughter? "At least she's a real woman" sounds different when the woman is her. For her you want the man who waits and then stays. Some other father wants that man for his daughter.
+
+**Does it let you find out who she is?** The fair-sounding line goes like this. Sleep with a woman you like, be honest with her, and see where it goes. Check that against your own record. How often did you sleep with her early and then lose interest? The wanting was doing your choosing, and once it got paid, it packed up and left. That line doesn't help a man find a wife. It stops him finding out whether he wants her. A man who waits has to like her with his clothes on.
+
+**Where does the desire go?** On every easier line it's spent, on a screen or a tissue or a stranger. Inside the promise the same force builds a bond, a home and perhaps children. One line burns it. The other puts it to work.
+
+I'm not saying this from a pulpit. Check it against your own years. You drew every easier line to keep something. What did the thing you kept ever give you?
+
+The old line isn't the strict one among many good ones. It's the only one that holds. It didn't last three thousand years by being old.
+
+#### Not a verdict {-}
+
+If you've spent years on the wrong side of the line, so has nearly every man who ever lived. This chapter isn't a verdict on you. It's a map, and you can't leave a place until you know where its edge is.
+
+Don't try to drag yourself across the line tonight by force. That's sweeping the house again. Nobody's asking you to white-knuckle it. If you've already stopped, stay stopped. A man crosses it when nothing on the wrong side is worth having. The one exception is another person. If someone else is in it, you're making a choice about her, and you can stop today.
+
+That's the line. The last room is the hardest in the house. The man in it isn't using a stranger. He's found the right woman, and he means to keep her. The best excuse in the house has been saved for him.
+
+<!-- 2026-11-20 for the Hydra version (editorial/HYDRA-PLAN.md). In the book build since 2026-11-20 as new printed Ch 3, leading into "Why Is It Difficult to Stop?".
+SOURCES: Epigraph and body quotation: Proverbs 5:15 (WEB, checked 2026-11-20). "out of his father's house" alludes to Genesis 2:24 without quoting it. The man with the right woman and no promise yet is an anonymous archetype (James's direction 2026-11-20: stick with the biblical view as the ideal). The Introduction's caution still stands for the reader in an affair or using a woman: stop that today. -->
+
+<!-- 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
+
+<!-- 2026-11-20 review batch (reader report 3, change 3; pastor H1, M5, M6; method H4, L1): the chapter now ARGUES the line before stating it. It leads with the gift-or-hit test, runs the five through it, and gives a reason for the bed, then says the Bible drew the line in the same place. The position is unchanged. Out: 'Someday isn't one. A promise has a date on it, and witnesses', 'twenty minutes and a ring', 'waiting is the kindest thing he can do for her', 'a man who can wait', and the dog and the grocery list. In: 'An engagement is a promise to make one', 'a ring and a wedding, and the wedding can be small', 'what he keeps for the wedding isn't lost. It is kept', 'any bed outside marriage', and the exception for when another person is involved. -->
+
+<!-- 2026-11-21 opening rewrite (James: the opening must grip and reward quickly; tested on three cold readers). Before and after: editorial/OPENING-REWRITE-2026-11-21.md. Cut text is in editorial/PARKING.md. -->
+
+<!-- 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (H3; ruling 6): the 'One room is left' formula varied; the last line now hands the squatter's line to the next chapter's opening. -->
+
+<!-- 2026-11-22 LADDER (James: go after each behavior in turn; PMO is the enhanced version, MO the mild version, 'the O is only for one person'; no pressure; name fornication; PMO to MO is progress because porn hurts others). Added the two paragraphs that close James's frame: one drug at three strengths, and inside the promise 'it is for one person'. Plan: /mnt/project-files/easy-peasy/ladder-plan-2026-11-22.md -->
+
+<!-- 2026-11-22 AT LEAST (James: 'What I really want is for ME to be convinced and not even want these things... I'm jerking off but at least not watching porn / I'm not jerking off but at least I'm with a real woman / I'm jerking off but it's only thinking about other woman, not doing anything about it... I still feel myself believing the lies'; 'each door must be sequentially shut'). New section 'Why not an easier line?': the case for the biblical line on its merits for any reader (every easier line keeps a room ready; four tests: who gets used, what has to be hidden, would you hand it on, where does the desire go). The narrator says he is not speaking from a pulpit. -->
+
+<!-- 2026-11-22 LEAKS closed after a test reader who bargains as James does. Closes: 'count the rooms proves abstinence, not marriage' and 'nobody is used' overclaim (marriage is not a licensed room; the test still runs); the single man past forty who may never marry; 'three thousand years is age, not argument'; 'for now it's enough to know' (read as permission). 'Desire was God's idea' no longer asserts God to an unconvinced reader. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The single man's answer now covers the bed as well as the hand; the 'one question for any man' paragraph moved here from The Hookup, where it stated the line early. -->
+
+<!-- 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). New test under 'Why not an easier line?': the honest-relationship line fails on the reader's own record. -->
+
+<!-- 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). Overclaim fixed. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): the two deferred objections (single past forty; marriage is rigged) moved out of the five tests to where the line is first stated; 'Marriage is not one more room' moved up beside 'Count the rooms'. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/14f-but-im-going-to-marry-her.md
+
+(Saved whole on 2026-12-01, before the Part Seven rebuild.)
+
+### But I'm Going to Marry Her {#but-im-going-to-marry-her}
+
+"But this is different. I love her."
+
+There's a man you may recognize. Maybe he's you, maybe a friend. He's no collector, and he's never paid for anything. He's found the right woman, and he's thinking about a ring.
+
+One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks himself an honest question. Was that lust? She's the woman I'm going to spend my life with.
+
+His "at least" is the best one in this book. At least I love her.
+
+Take it seriously, and look at what happened. She sent him something of herself. He took it into a room alone, used it for ten minutes, and felt flat afterward. The old habit, with her face on it. For those ten minutes the woman he loves was material.
+
+That's lust. It doesn't care who she is. It'll chew up a stranger or your future wife, and it chews them the same way.
+
+One fair point. She sent the picture, and she isn't a child. Her part is real, and it's hers to answer for. But you're the one reading this book, so you move first.
+
+And if you were the one who asked for the picture, hear it plainly. That's making your own porn, with a woman you know. A picture, once sent, belongs to whoever's holding the phone. A free man doesn't ask for it. If she offers, he says no, and she'll remember that he did.
+
+![](images/illustrations/marry-her-the-phone-passed-on.png){.illustration width=80%}
+
+The photograph is half of it. The other half is the bed. You know the old word, fornication. It doesn't ask whether he loves her. It asks whether he's married her. "We're as good as married", he says. Listen to the words. Everything that makes a marriage is in the part he hasn't done yet: the promise, said aloud in front of witnesses, with the door closed behind him. If they really are as good as married, the wedding is good news, and it can be small and soon. If there's a reason he can't marry her yet, he already knows the two aren't the same.
+
+Maybe you say the promise is already made, in private, and a wedding adds nothing. Then ask what the private promise leaves open. A way out that costs nothing and needs nobody's leave. She knows that door is there, and so do you. A promise in front of witnesses makes that door cost something. If you'd pay that gladly, pay it. If you wouldn't, you have your answer.
+
+Yes, people break public promises too. That's a reason to keep a promise. It's no reason to avoid making one.
+
+You may be thinking this is a lot of fuss over a few months. Look at what those months are for.
+
+She's about to trust one man with the rest of her life. There'll be a year when she's sick in bed, or eight months pregnant, or three thousand miles away. That year she'll need a man whose desire for her doesn't turn into a demand. He can show her now that she's getting one. No ring says it half as well.
+
+![](images/illustrations/marry-her-the-sick-year.png){.illustration width=80%}
+
+So he tells her. He doesn't make a speech about sin. He says something closer to this: "I want you more than I can say, and I'm glad to keep it for our wedding." She may laugh. She may be hurt, and hear it as a no to her. So he says the other half plainly: he doesn't want her less. She may need an evening to think. She'll remember it on her wedding day. Read this chapter with her, if you like. Waiting is something the two of you give each other, and she should have a say in how you keep it.
+
+If you're not a believer, use the plain test. Is this a gift given inside a promise already made? The gift is real. The promise isn't made yet. Make it, and the bed is yours to share. One caution. A ring doesn't turn using her into giving. The photograph, alone in a locked room, is still a hit after the wedding.
+
+#### If you already share a bed {-}
+
+Maybe you're long past this line with the woman you love. Maybe you've lived together for years. You haven't ruined anything. You start from the same place as every other man in these pages.
+
+But you can't settle this alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her what you've seen about yourself. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
+
+After that, you two have real choices. You can bring the wedding forward. Plenty of couples have married within a month, with ten guests and a sheet cake. Or you can keep the bed for the wedding from here on. That's not simple under one roof, so some men rent a spare room for the months between. If she doesn't share your conviction, listen to her. Don't preach, and don't make her the problem. The line doesn't move. How the two of you get behind it is yours to work out together. Working it out is no reason to keep the bed in the meantime.
+
+![](images/illustrations/marry-her-small-wedding.png){.illustration width=80%}
+
+Only one choice is closed. Don't tell yourself you'll sort it out later and go on as before. "Later" is the oldest lie in the house.
+
+That's every room in the house. One excuse is left over from this one, and it wears a lab coat.
+
+<!-- 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md): NEW CHAPTER, the hardest case under the fifth head, Take. The man is an anonymous archetype (STYLE.md, archetypal stories), written at James's direction: keep the biblical view as the ideal. No quotations and no statistics. -->
+
+<!-- 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method H4 and M1, reader report: 'a man who can wait' (endurance) became desire that doesn't turn into a demand, kept for the wedding; 'she may be hurt for an evening' softened; one practical line (read it with her); a front-door line; the closing hook now leads to 'The Locked Door'. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (H3; cold-listener 1.7): 'The pictures' arrived, shortened, from 'Mothers, Sisters, Daughters'; the non-believer paragraph's last two sentences made plain; the 'fair point' no longer generalizes about women. -->
+
+<!-- 2026-11-22 LADDER (James: go after each behavior in turn; PMO is the enhanced version, MO the mild version, 'the O is only for one person'; no pressure; name fornication; PMO to MO is progress because porn hurts others). Fornication is named once, in the bed paragraph. No 'no pressure' door here: another person is involved, and the chapter already sets out the choices. Plan: /mnt/project-files/easy-peasy/ladder-plan-2026-11-22.md -->
+
+<!-- 2026-11-22 LEAKS closed after a test reader who bargains as James does. Closes 'a committed couple with a private promise passes every test; why witnesses?' and 'people divorce anyway'. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The Little Monster has no words; the excuse matches Where the Line Is; fornication is not defined twice. -->
+
+<!-- 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). New closing hook into the two new chapters for the dating man and the man who may never marry. -->
+
+<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- 2026-11-22 Skeptic read: witnesses make the door cost something; they don't shut it. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): cut the 'This chapter is for' note; the two paragraphs on who sent and who asked for the picture moved up to join the photograph, before the bed. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/14f2-the-test-drive.md
+
+(Saved whole on 2026-12-01, before the Part Seven rebuild.)
+
+### The Test Drive {#the-test-drive}
+
+"How can I marry a woman I have never slept with? Nobody buys a car without a test drive."
+
+It's the most reasonable excuse in the house, so take it seriously.
+
+#### She is not a car {-}
+
+Start with the picture. A car is a thing. You kick the tires, and if it disappoints, you toss the keys back on the salesman's desk. The car feels nothing.
+
+Now notice who never gets tested in that picture. You. Turn it around. She drove you around for a few months, then traded you in for a newer model. Want to be the car?
+
+![](images/illustrations/test-drive-the-car.png){.illustration width=80%}
+
+#### What the drive tests {-}
+
+A car is the same on the first day as on the thousandth. That's why a test drive works. Sex isn't like that. Two people learn it together, over years. The first night tells you about a first night.
+
+Ask a couple who've been married twenty years whether their first night was the sample. They'll laugh in your face, and then they'll tell you what year it finally got good.
+
+#### What you compare her to {-}
+
+A test needs a standard, and you've got one. Every woman who came before her, and every video you ever watched. Each new test adds a name to the list she has to beat.
+
+So the man with the most test drives isn't the best judge of cars. He's the man who can't buy one, because none of them ever matches the showroom in his head.
+
+#### The test spoils the result {-}
+
+Sex ties two people together. That's its job. Sleep with her, and you've fogged the windshield before you've read the map.
+
+![](images/illustrations/test-drive-fogged-windshield.png){.illustration width=80%}
+
+That's how a man stays two years with the wrong woman, because the bed was good. It's how he leaves the right one, because the first night was awkward. Either way, the test gave him the wrong answer.
+
+Driscoll put it in one line in a 2006 sermon: "you can't really get to know someone when you're sleeping with them".
+
+#### What the count shows {-}
+
+If testing worked, the people who tested most would have the marriages that last. Researchers have counted. It's the opposite.
+
+In 2023 two American sociologists published a study of about seven thousand married people, followed from their teens. Those who'd had sexual partners before marriage were more likely to divorce than those who'd had none. Among those who married later, nine partners or more meant about three times the odds. Those are odds across thousands of people, not a sentence on you. The finding held for the men as much as for the women. The authors were plain about the limits: "Premarital sex predicts divorce, but we do not know why."
+
+Living together is the long test drive. A 2023 report surveyed about 1,600 Americans who first married between 2010 and 2019. Of those who moved in before they were engaged, 34 percent had seen the marriage end. Of those who waited for the engagement or the wedding, 23 percent had. The ones who said they moved in to test the relationship did worse than the ones who gave other reasons.
+
+Be fair to the numbers. They count what happened. Many of the people with no earlier partners are religious, and that may be part of it. The numbers don't prove what caused it. Researchers still argue over why, and some say the real danger is moving in too young. But nobody in that argument has found that testing first makes a marriage last.
+
+#### What you need to know {-}
+
+A man has to find out some things before he bets his life on a woman. Can he talk to her for three hours? Does she tell the truth when it costs her? How does she treat a waiter, her mother and his money? What does she do when he says no?
+
+Not one of those is learned in bed. Every one is learned with your clothes on, over a cold dinner and a long drive.
+
+![](images/illustrations/test-drive-the-long-drive.png){.illustration width=80%}
+
+That goes for the bed itself. Talk about it before the wedding, plainly. How often, what each of you hopes for, whether you want children. A couple who can say those things out loud will learn the rest together.
+
+So the test drive isn't caution. It's the old habit in a lab coat.
+
+Three men are still standing in the hall, and none has a fiancée.
+
+<!-- 2026-11-22 NEW CHAPTER (James: 'Mark Driscoll has lots of stuff on the lies men tell themselves like you need to test drive the woman first'). The argument here is the book's own; no study, quote or person is cited yet. Research on Driscoll's wording and on studies of premarital partners, cohabitation and divorce is in progress and will be folded in only where verified. The closing hook was the last paragraph of But I'm Going to Marry Her. -->
+
+<!-- 2026-11-22 RESEARCH FOLDED IN (full notes and limits in research/marriage-dossier-2026-11-22.md). CHECK EACH QUOTATION AGAINST ITS PAGE BEFORE PRINT. Sources: (1) Driscoll, sermon on 1 Corinthians 6:12-7:7, 23 April 2006, transcript on his own site, https://realfaith.com/sermons/good-sex-bad-sex/ ; the words are a fragment of a longer sentence. His reported 'test drive' wording could NOT be verified and is not quoted. (2) Smith and Wolfinger, 'Re-Examining the Link Between Premarital Sex and Divorce', Journal of Family Issues, published online 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10989935/ ; 7,030 ever-married people; odds 3.20 for nine or more partners in the late-marrying group; 'There is no evidence of gender differences.' Correlation; early marriages only. (3) Stanley and Rhoades, 'What's the Plan? Cohabitation, Engagement, and Divorce', Institute for Family Studies, April 2023, N = 1,621, https://ifstudies.org/reports/whats-the-plan-cohabitation/2023/executive-summary ; 34% against 23%; 'testing the relationship' was linked to greater odds of the marriage ending. (4) The dissent: Kuperberg 2014 and 2018 (age at moving in), https://thesocietypages.org/ccf/?p=1769 . -->
+
+<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- 2026-11-22 Skeptic read: the religion confound is named. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): one pronoun fixed ('It held' became 'The finding held'); nothing moved or cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+#### No woman will wait {-}
+
+The first man has no fiancée. He's dating, or he'd like to be. And he's done the arithmetic.
+
+"No woman my age will date a man who won't sleep with her. If I hold that line, I'll be alone."
+
+Start with who leaves. Some women will. Tell a woman on the third date you're keeping the bed for marriage, and she may be gone by the fourth. Look what you learned, and how cheap. She wanted the nights, or she finds the rule strange. That's no insult to her. Either way, she doesn't want what you want, and you needed to know.
+
+Now look at who stays. She's heard a man say he wants her and he can wait for her. Very few men have said both. It doesn't prove he'll stay. It shows her his wanting doesn't run him.
+
+![](images/illustrations/test-drive-who-stays.png){.illustration width=80%}
+
+And look at what you're afraid to lose. What has your wanting picked for you, year after year? Women who'd sleep with a man who'd promised nothing. And it picked you for them, a man who'd take the night and be gone by breakfast. You know how those ended. You've got the record.
+
+The old way doesn't find a wife faster. It stuffs the years with nights, so a man never notices he isn't looking.
+
+#### How to say it {-}
+
+You may dread the sentence itself. Say it early and plainly, over coffee, not in bed, and don't preach. "I like you. I've decided to keep sex for marriage. That is about me. It is no verdict on you."
+
+![](images/illustrations/wait-over-coffee.png){.illustration width=80%}
+
+If she laughs, let her laugh. If she asks why, tell her the truth. You've seen what the other way did to you. If she asks about the women before her, tell her the truth about that too.
+
+And don't hide behind the line. A man who's stopped using women still has to cross the room, ask her to dinner, and risk a no. The line doesn't make that easier. It makes you a man who can hear the no and still stand up straight.
+
+#### A smaller field {-}
+
+Does the line shrink the field? It does. It shrinks it to the women who want what you want. That was always the only field you had.
+
+Be honest about the size of it. It may be small. Many of the women in it will be believers, and they'll ask where you stand. Tell them the truth. Some will say no to that, and some won't. Either way, you both know early. And the field is wider than the women who already hold this line. It includes any woman who hears your reasons and says yes. Some have had enough of the other road themselves. But compare the two fields fairly. The wide one has had you for years, and you've combed it. It gave you nights and no wife. And waiting isn't stalling. A man who's watched a woman with clear eyes doesn't need five years to know his mind.
+
+The second man in the hall has listened to all of this with his arms crossed.
+
+<!-- 2026-11-22 NEW CHAPTER from the whole-book test as James (lie 6: 'No woman my age will date a man who won't sleep with her. The rule means no relationship.' The book only scripted the fiancé). No facts, studies or quotes; the argument is who leaves, who stays, and what the old way selected. -->
+
+<!-- 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). Admits the field may be small and who is in it; two overclaims fixed. -->
+
+<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- 2026-11-22 SKEPTIC READ, stage 5 (an atheist who thought marriage a scam; at the final No he said every clause, and 'any bed outside marriage' only as a policy for a woman he loves). The book now admits that this one clause asks for waiting and costs something. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/14h-if-you-never-marry.md
+
+(Saved whole on 2026-12-01, before the Part Seven rebuild.)
+
+### If You Never Marry {#if-you-never-marry}
+
+He's past forty, and single. One sentence has been waiting in him through every page.
+
+"I will probably never marry. So your line means no sex for the rest of my life."
+
+That deserves a straight answer. Yes. If you never marry, it means that. This book won't pretend otherwise. And it won't tell you what a husband and wife have is nothing. It's a good thing, and you may miss it.
+
+But be exact about what you're asked to put down. It isn't that good thing. You don't have it. Look at what's on your table tonight.
+
+The screen. The hand. The stranger from the app, gone by morning. The woman you pay to leave. The woman you like and won't promise, until she gives up and goes. You've had some of these for twenty or thirty years. If they fed a man, you'd be full by now. Are you?
+
+They're not a smaller helping of what the husband has. They're a photograph of his dinner. A man can chew photographs for thirty years and starve.
+
+#### Why you are single {-}
+
+Now a harder question, and no blaming yourself. Why are you single at forty-five?
+
+Nobody can answer that for you, and a hundred things go into it. But count what the habit took out, and check which of these is yours. Every night it used up the shove that sends a man across a room. It taught you to lose interest in a woman the day after you had her. It kept a dozen women on a phone, like coats on a rack, so you never had to choose one.
+
+A man can't train for twenty years in the opposite of marriage and then wonder why he isn't married.
+
+#### Two roads {-}
+
+So the choice in front of you was never sex or no sex. It's this road or that one.
+
+Follow this road to sixty-five. You're still swiping, on whatever the phone has become. Or you're two years into another woman you like and won't promise. Every year you're older than the women you meet by one more year, and nobody has a key to your door.
+
+The other road carries no promise. Nobody can tell you a wife is at the end of it. But it's the only road she could be on.
+
+![](images/illustrations/never-marry-two-roads.png){.illustration width=80%}
+
+And it's not an empty road.
+
+**Company.** You'll miss being touched. Say so plainly. It's no small thing, and it's not the itch. But the old nights never cured it. A hookup gave you skin, and you drove home lonelier than you came. What you were short of is people who know you. Those are made in daylight, with your clothes on. A brother, two old friends, a table where you eat every Thursday. A softball team, a church or a club, and kids who call you uncle. The habit ate the evenings those take.
+
+**Use.** A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul was unmarried. He wrote that an unmarried man is free to give his whole mind to his work for God. Believer or not, the point holds. That strength was built to be spent on something, and a tissue isn't something.
+
+#### Thirty years {-}
+
+And the thirty years? Nobody lives thirty years. He lives today. So what does today cost you? The good thing was never on your table. The photographs were. What you go without today is the itch for them.
+
+The man who never does it doesn't lie awake counting decades. He isn't starving. He's spared the itch you quiet for ten minutes.
+
+He may still want a wife. That wanting is good, and it's not the itch. It sends a man across a room. The itch only ever sent him up the stairs with a plate.
+
+That's every room in the house, and every man in the hall. One more thing has kept the Little Monster alive in all of them for years, and it isn't desire. It's a locked door.
+
+<!-- 2026-11-22 NEW CHAPTER from the whole-book test as James (lies 2 and 5: 'I'll probably never marry. So this is no sex for thirty years'; 'No touch, no one in the bed, for years'). It admits the married man's good may be missed and shows what is actually on the single man's table. 'It taught you to lose interest in a woman the day after you had her' and 'a dozen women on a phone' echo the narrator's own story in Who Is Telling You This. Paul: paraphrase of 1 Corinthians 7:32, not quoted. No studies or invented people. The closing hook was the last paragraph of But I'm Going to Marry Her. -->
+
+<!-- 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). The narrator's own history is no longer stated as the reader's; the 'daughter' prophecy cut; small fixes. -->
+
+<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/04b3-the-world-it-made.md
+
+(Saved whole on 2026-12-01, before the Part Seven rebuild.)
+
+### The World It Made {#the-world-it-made}
+
+About sixty years ago, the whole world bought one sentence: sex can cost nothing. It promised that if everybody believed it, everybody would eat.
+
+Look at what it actually served, and you can end up believing a new lie. It goes like this.
+
+*The women all went to a few men, and I'm not one of them. The screen is my share. Who could blame me for taking it?*
+
+That one doesn't feel like an excuse. It feels like plain honesty. So take it apart honestly.
+
+#### The part that's true {-}
+
+For most of history, sex came with a price, and the price was a baby. So a woman needed a man who'd stay, and a man who wanted her had to be that man. Then in 1960 America approved the birth control pill. Jordan Peterson, the Canadian psychologist whose lectures millions of young men have watched, said it gave women "voluntary control of their reproductive function, really, for the first time in biological history."
+
+With the price gone, a woman no longer needed the man who'd stay. She could go after the one she wanted most, even if he'd never stay with only her. The dating sites have put numbers on what came next. In 2009 OkCupid published its own data. Its women had rated four men in five as worse-looking than average. The best-rated men got eleven times the messages of the worst-rated. In 2016 researchers set up test profiles on Tinder. The men's profiles got a match back from about one woman in every 170 they liked. The women's profiles matched with about one man in ten.
+
+So yes. A few men get most of the attention, and most men get very little. If you're in the second group, you're not imagining it, and it isn't all your fault.
+
+Don't pin it all on women, either. Men wanted sex with no strings too, and the world sold it to them. Plenty of women lose at this table as well. They give their best years to a man who was never going to stay.
+
+#### The screen isn't your share {-}
+
+Now look at what you're calling your share.
+
+It's a picture of a meal. You can stare at a photo of a steak all night and still go to bed hungry. Worse, you go to bed a little less hungry for the real thing, and that's the whole point of the photo.
+
+Then look at who's handing it out. It's the same world that took the price off sex and promised you a feast. When the feast went to somebody else, the world didn't apologize. It sold you a picture of the feast, by the month. Your consolation prize comes from the same world that broke its promise.
+
+That's not your share. That's the world keeping you in the stands, buying snacks, never getting in the game.
+
+![](images/illustrations/world-the-feast.png){.illustration width=80%}
+
+#### The real table {-}
+
+Here's what the lie leaves out. The feast the world promised was never the best meal in the house.
+
+In 2010 a team of researchers studied more than two thousand married people. They compared couples who waited until their wedding with couples who had sex early on. The couples who waited rated their marriages 22 percent more stable and 20 percent more satisfying. They rated their sex 15 percent better.
+
+Be fair about it. The researchers worked at a religious university, though they took religion into account, and a study like this shows a link, not proof. Still, the couples the world would call prudes were the most satisfied, in bed and out of it. The best meal wasn't the one with the most choices. It was one man and one woman who built something first.
+
+That's the table that matters: one woman who stays. It was never run by the apps, and nobody wins a seat there by being the best-looking man on one. It goes to the man who shows up and keeps his word. That's the man the old deal rewarded, and the man the world spent sixty years calling a loser.
+
+You don't get there tonight. You start by getting off the couch. Stop feeding the Little Monster, and spend the hours he used to eat on becoming that man.
+
+#### Who the screen makes you {-}
+
+Every night at the screen is a night spent watching. You aren't becoming the man who shows up. You're practicing being alone.
+
+![](images/illustrations/data-the-empty-feast.png){.illustration width=80%}
+
+The world doesn't need you to win a woman. It's happy to sell you a picture of one, as long as you stay on the couch. So the screen doesn't comfort the man who's been shut out. It keeps him busy while the door he could walk through stays shut.
+
+#### Without the lie {-}
+
+Say it again and listen to how it sounds now. *The women all went to a few men, so the screen is my share.*
+
+The first half is partly true. The second half is the world talking. You don't need a share of the feast it promised. You need one woman, one table, and to be a man worth sitting at it. None of that is on a screen.
+
+And nobody's forcing you. The screen will still be there if you want it. You'll just know what it is: a picture of food, sold by the world that promised you a meal.
+
+<!-- 2026-11-22 NEW CHAPTER (James: 'Men need to see how the lie of lust has destroyed other men and society as a whole'). Research dossier: research/society-dossier-2026-11-22.md. The chapter states plainly that the researchers do not blame porn; it argues only that lust's promise was not kept. CHECK EACH QUOTATION AND FIGURE AGAINST ITS PAGE BEFORE PRINT.
+
+SOURCES:
+- No sex in the past year, men 18 to 24: 18.9% (2000 to 2002) to 30.9% (2016 to 2018); porn use associated with LOWER odds of sexual inactivity: Ueda, Mercer, Ghaznavi and Herbenick, JAMA Network Open, 2020, https://pmc.ncbi.nlm.nih.gov/articles/PMC7293001 . Causes named by researchers (later marriage, money, screens): the same paper and Jean Twenge's commentary in the same journal, 2020.
+- 63% of men under 30 single, 34% of women: Pew Research Center, survey of 5 to 17 July 2022, published 8 Feb 2023, https://www.pewresearch.org/short-reads/2023/02/08/for-valentines-day-5-facts-about-single-americans/
+- Men with no close friends, 3% (1990, Gallup) to 15% (2021): Daniel A. Cox, Survey Center on American Life, May 2021 survey, https://www.americansurveycenter.org/commentary/american-men-suffer-a-friendship-recession/
+- Median age at first marriage for men, 23.5 (1975) and 30.8 (2025): US Census Bureau, 2 Dec 2025, https://www.census.gov/newsroom/press-releases/2025/families-and-living-arrangements.html
+- Japan 2025, never-married men aged 18 to 34: 19.6% have a romantic partner; 24.0% never intend to marry: 17th National Fertility Survey, https://www.ipss.go.jp/ps-doukou/j/doukou17/JNFS17gaiyoEng.pdf . 'A girlfriend' in the text stands for the survey's 'romantic partner'.
+- Japan, 671,236 births in 2025, fewest since 1899: health ministry figures via Jiji Press, 3 June 2026, https://www.nippon.com/en/news/yjj2026060300610/
+- Seven defendants sentenced, 2021 to January 2026, and the victims' statements in court: US Attorney, Southern District of California, https://www.justice.gov/usao-sdca/pr/girlsdoporn-owner-michael-pratt-sentenced-27-years-sex-trafficking-hundreds-women and https://www.justice.gov/usao-sdca/pr/final-charged-defendant-girlsdoporn-sex-trafficking-conspiracy-sentenced-adult-film . The first quotation ends with a comma in the release; it is closed with a period here.
+- 2023 admission, $1,844,952.83, content on its platforms until December 2020: US Attorney, Eastern District of New York, 21 Dec 2023, https://www.justice.gov/usao-edny/pr/pornhub-parent-company-admits-receiving-proceeds-sex-trafficking-and-agrees-three-year . It was a deferred prosecution agreement, not a guilty plea.
+- Unwin, Sex and Culture (Oxford University Press, 1934): Preface, pages vii, xiii and xiv, scan at https://ia801309.us.archive.org/11/items/b20442580/b20442580.pdf ; 'more than eighty societies' and 'within a few generations' follow the summary at https://en.wikipedia.org/wiki/Sex_and_Culture . Not quoted. No modern replication was found, and no scholarly critique could be opened, so the text hedges.
+- 'More naked women in his pocket than a sultan saw in his life' is a figure of speech, not a fact claim. -->
+
+<!-- 2026-11-22 SKEPTIC READ (James: read 'as an atheist who reads despite the god talk and still thinks that marriage is a joke, it's a scam which is against men... Women have a legal incentive to divorce. The family courts are against men. This IS true. But try and get it so, by the end, he agrees'). Stage 1 fixes: a plain reason set beside each claim that stood on God alone; the divorce courts conceded early. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): in 'What this does not prove' the sentence on the study's own finding moved up beside the researchers, ahead of the aside on the divorce courts. No words changed. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-27: 'Remember the California company...' sent the reader back; the case is now restated in place. -->
+
+<!-- 2026-11-27 reader panel (fact check): 2016-2018 for the no-sex figure; 23.5 for 1975; Japan's figure is never-married men 18 to 34; births rounded for the ear; Unwin's 'social energy' and the criticism of his methods; the Aylo payment was under a deferred prosecution agreement. -->
+
+<!-- 2026-11-28 (James: make it a common theme: alone with the monster would be one thing, but you live in the devil's world, he wants you sedated, weak and pathetic, distracted not destroyed; the world, the devil and your own mind keep telling you to feed him). Light callback added here; others in The World's Lies, The World It Made, The Best Liar of All, Whose Voice Is That?, If You Slip (Fit for Service and The Devil's Data Scientists already carry it). -->
+
+<!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
+
+<!-- 2026-11-30 REORDER (James approved the Big Monster plan: 'Apply.'). Split back out into its own chapter. -->
+
+<!-- 2026-11-30 REBUILT (James: 'feels like stats at me... not connecting'; 'I'm kind of getting the point of breaking tradition promised us a feast'; 'not sure what point I'm making but 27 doesn't feel strong'; ideas: Peterson on the pill as the great experiment, waiting mocked as prudish though waiters have better sex, the pill freeing women to choose the most wanted man, one man with a harem while most men go empty; Hoe_math a lead only). ONE POINT: the world took the price off sex and promised a feast for everyone; a few got the feast, most men got a screen, and the waiters ate best. 'Chad and Tyrone' replaced by a plain description of the type (no race). 'Hypergamy' not claimed as a finding; stated as reasoning. The 'harem' point rests on the 2016 test-profile figures only; the 2017 Hinge engineer's post (half of women's likes to 15% of men) was deleted by the company, so it is NOT used.
+NEW SOURCES:
+- Akerlof and Yellen (with Michael Katz in the journal version), 'An Analysis of Out-of-Wedlock Childbearing in the United States', Quarterly Journal of Economics 111(2), May 1996; popular version 'New Mothers, Not Married: Technology Shock, the Demise of Shotgun Marriage, and the Increase in Out-of-Wedlock Births', Brookings, 1 Sept 1996, https://www.brookings.edu/articles/new-mothers-not-married-technology-shock-the-demise-of-shotgun-marriage-and-the-increase-in-out-of-wedlock-births/ ('Until the early 1970s, shotgun marriage was the norm'; quoted resident 'If a girl gets pregnant you married her.'; 'many observers expected liberalized abortion and contraception to lead to fewer out-of-wedlock births, the opposite happened'). Akerlof: Nobel 2001; Yellen: Fed chair 2014 to 2018.
+- Jordan Peterson, The Jordan B. Peterson Podcast EP 331 with Louise Perry, 'Against the Sexual Revolution', 13 Feb 2023, transcript with speaker labels at https://singjupost.com/the-case-against-the-sexual-revolution-louise-perry-transcript/ . Quote is his words verbatim, a fragment.
+- Pill approval: the FDA approved Enovid for contraception in 1960.
+- Busby, Carroll and Willoughby, 'Compatibility or restraint? The effects of sexual timing on marriage relationships', Journal of Family Psychology 24(6):766, 2010, DOI 10.1037/a0021690; figures from BYU News, 21 Dec 2010, https://news.byu.edu/news/good-things-come-couples-who-wait (2,035 married individuals; stability 22% higher, satisfaction 20%, sexual quality 15%, communication 12%; middle group about half as strong; controlled for religious involvement).
+- Tyson, Perta, Haddadi and Seto, 'A First Look at User Activity on Tinder', arXiv 1607.01952, July 2016 (preprint; Queen Mary University of London): test male profiles matched 0.6% of likes, female 10.5%. 'One in 170' rounds 0.6%. Not company data; small set of test accounts in two urban areas, per the authors.
+Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second victim quote. Old chapter in git. -->
+
+<!-- 2026-11-30 (James: 'That's easily verified. All dating sites are like that. A few men get everything. Most men get nothing.'). Added OkCupid's own data: Christian Rudder, 'Your Looks and Your Inbox', OkTrends (OkCupid blog), 17 Nov 2009, archived copy at https://gwern.net/doc/psychology/okcupid/yourlooksandyourinbox.html ('women rate an incredible 80% of guys as worse-looking than medium'; 'the most attractive guys get 11x the messages the lowest-rated do'). Company data, not peer-reviewed, one site, 2009. Tinder named (the paper names it). Bruch and Newman 2018 (Science Advances) checked: it shows a desirability hierarchy and that both sexes message up about 25%, but reports no sex difference in how concentrated attention is, so it is not used. Wording kept at 'a few men get most of the attention, most men get very little', not 'nothing'. -->
+
+<!-- 2026-11-30 THIRD REBUILD (James: 'a lot of content but it isn't coherent. Seems long but I don't feel a real behavior change that a lie has been stripped from me'). Now built around ONE lie in the reader's words: 'The women all went to a few men, and I'm not one of them. The screen is my share.' Steps: the true part conceded (old deal, pill, Peterson, OkCupid, Tinder; men share the blame); the screen is a picture of a meal sold by those who rigged the table; the real table (Busby 2010) goes to the man who shows up; the screen keeps you practicing being alone; the lie restated and seen through, no pressure. Sources unchanged from the notes above. Cut to editorial/PARKING.md: the Akerlof and Yellen shotgun-wedding passage, the scoreboard (sexless young men, single men, friendless men) with its caveats and the divorce-courts concession, the GirlsDoPorn and Aylo passage, and Unwin. The world-scoreboard drawing is no longer used here. -->
+
+<!-- 2026-11-30 test reader (single, 27, porn most nights): lie 'partly' broken (the share half cracked; the few-men half conceded as true). Fixes: clumsy lead-in, stats split for the ear, 'rigged the table' softened (porn sellers are not the pill's makers), the waiting study reframed for a man who isn't waiting, a first step added, the hand-off clarified (the last liar isn't out in the world). -->
+
+<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). New order: now hands off to The Lies About the Hand. -->
+
+<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Smoother opening, tied to the previous chapter's sentence. -->
+
+
+## Previous text of chapters/14i-all-in.md
+
+(Saved whole on 2026-12-01, before the Part Seven rebuild.)
+
+### All In {#all-in}
+
+So far this walk has only shut doors. This one opens.
+
+You may have read the last few chapters as a list of things taken away. Look at what's on offer.
+
+#### Forty first chapters {-}
+
+A man who's slept with forty women thinks he knows a great deal about women. He's read the first chapter of forty books.
+
+First chapters are all alike. The nerves, the pressed shirt, the performance. He's never read a chapter ten. He doesn't know what a woman is like when she trusts him, because none of them had a reason to.
+
+A man who's been married to one woman for thirty years has read the whole book. He's in it.
+
+![](images/illustrations/all-in-thirty-years.png){.illustration width=80%}
+
+New is the cheapest thing in the world. The screen taught you that. The forty-first tab was no better than the first, and a new woman is a new tab. Being known is the one thing you can't get new. It takes years. You can't buy it, match it or download it.
+
+#### What the bet buys {-}
+
+The bet buys someone who knows the worst of you and stays.
+
+It buys a bed with no performance in it, no clock running, and nobody creeping out before morning.
+
+It buys a witness to your whole life, and a reason to climb out of bed that isn't you.
+
+And it gives your desire somewhere to go. Everywhere else it went, it was spent. Here it lays another brick each time.
+
+#### Two men who said so {-}
+
+Hugh Grant, the British actor, stayed a bachelor into his fifties. In 2015 he told a magazine, "I'm not really a believer in marriage." He married in 2018, at fifty-seven. A radio host asked him about it the year after. "Well, I was just plain wrong," he said. "It was another thing I put off too many decades."
+
+Don't hear a plan in that. Hear a man counting decades he can't get back.
+
+Jeff Bridges, the American actor, has been married to the same woman since 1977. "What they don't tell you about marriage is that it just keeps getting better on all levels," he told an interviewer. He named three of them: "emotion, sex, intimacy."
+
+The surveys agree with them, as far as a survey can. In a large American survey in 2022, married men were about twice as likely as unmarried men to say they were very happy. Married people also have sex more often than single people, on average. An average is no promise. Some marriages go cold, and no vow guarantees a man a willing wife. So talk about it before the wedding, and ask what each of you would do.
+
+Be fair to that too. Happier men are more likely to marry, so the ring isn't the whole cause. And it holds only for a good marriage. A Harvard study followed 724 men from 1938 into old age. The men happiest in their relationships at fifty were the healthiest at eighty. The marriages full of conflict were very bad for the men in them.
+
+#### The bet {-}
+
+Marriage is an all-in bet, and nobody should tell you otherwise. You shove everything to the middle of the table. Your money, your name, your future. You can't take it back without losing half of yourself.
+
+![](images/illustrations/all-in-the-bet.png){.illustration width=80%}
+
+It can go wrong, and you've seen the numbers. Men have been ruined by a bad marriage, and so have women. Some wives lie, and some walk out, just as some husbands do.
+
+That's no argument against the bet. It's an argument for choosing with clear eyes. And the habit never let you choose that way. A man ruled by lust picks a wife with the one part of him that can't read character.
+
+#### How a free man chooses {-}
+
+A free man has two advantages. He isn't hungry, so he can walk away from the wrong woman. And he isn't in a hurry, so he can watch.
+
+Watch for these. Does she tell the truth when it costs her? How does she speak about people who can do nothing for her? Does she want the same life you want, in children, in faith, in money, and in where to live? Can she say sorry? Can you? Do you like her at breakfast, hair flat, eggs burnt, nothing to gain?
+
+She's choosing too. Her risks aren't the same as yours, and they're real. So be a man that such a woman would bet on.
+
+Nobody can promise you a wife. But a man who keeps his word, who wants one woman, and who isn't looking over her shoulder is rare.
+
+One man in the hall has heard all of this and shaken his head. He doesn't expect a wife at all.
+
+<!-- 2026-11-22 NEW CHAPTER (James: 'make me not want to sleep with lots of different women. Make me want to commit and get married and yeah, marriage is an all in bet. So you have to choose carefully.'). The argument is the book's own; no study, quote or person is cited. 'Some wives lie, and some leave, just as some husbands do' keeps the standing tone rule (men take responsibility, but the book doesn't pretend women are angels). The closing hook was the last paragraph of If You Never Marry. -->
+
+<!-- 2026-11-22 RESEARCH FOLDED IN (full notes and limits in research/marriage-dossier-2026-11-22.md). CHECK EACH QUOTATION AGAINST ITS PAGE BEFORE PRINT. Sources: Hugh Grant: People magazine 2015 and Chris Evans's Virgin Radio Breakfast Show, 16 December 2019, both as reported by Yahoo News UK, 16 December 2019, https://uk.news.yahoo.com/i-was-plain-wrong-hugh-grant-backtracks-on-marriage-and-children-views-121534712.html (secondary; married 2018 aged 57). Jeff Bridges: AARP The Magazine interview by Kenneth Miller, https://www.aarp.org/entertainment/beauty-style/jeff-bridges-aarp-interview-2014/ ; the original runs 'on all levels' straight into 'emotion, sex, intimacy' with a dash, split here without changing a word. Happiness: 2022 General Social Survey, ages 18-55, Wilcox and Wang, Institute for Family Studies, 12 September 2023, https://ifstudies.org/blog/who-is-happiest-married-mothers-and-fathers-per-the-latest-general-social-survey . Sex more often: Jean Twenge quoted in Lehman, IFS, 19 November 2018. Selection (happier people marry): Lucas and others, 2003. Harvard Study of Adult Development: Robert Waldinger, TED talk recorded November 2015 ('The people who were the most satisfied in their relationships at age 50, were the healthiest at age 80'; high-conflict marriages 'very bad for our health'). Divorce: Pew Research Center, 16 October 2025, on 2023 data, https://www.pewresearch.org/short-reads/2025/10/16/8-facts-about-divorce-in-the-united-states/ . -->
+
+<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
+
+<!-- 2026-11-22 Skeptic read: 'she is risking as much' was false by the book's own count and is changed; the cold bed is admitted. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): one pronoun fixed ('It buys' became 'The bet buys' at the top of 'What the bet buys'); nothing moved or cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/14h2-the-rigged-game.md
+
+(Saved whole on 2026-12-01, before the Part Seven rebuild.)
+
+### The Rigged Game {#the-rigged-game}
+
+He's heard every word about the promise, and he has his answer loaded.
+
+"Marriage is a scam, and it's rigged against men. She can leave whenever she likes. She takes the children, the house and half my pay. I watched it happen to my friends."
+
+He's no fool, and much of what he says is true. So take it one piece at a time, with the numbers. All of them are American.
+
+#### What is true {-}
+
+**Wives do most of the leaving.** One national study followed couples from 2009 to 2015. In about two of every three divorces, the wife wanted out. Court records from four states in 1995 show the same. Wives filed about two thirds of the time.
+
+**Either one can leave, for no reason.** Every American state now grants a divorce without proof that anyone did wrong. Usually the one who breaks the vow pays no penalty for breaking it. The state's paper doesn't make anyone stay.
+
+**The children mostly live with her.** In 2018, four of every five parents with custody were mothers.
+
+**The money mostly comes from him.** In 2013, nine of every ten parents paying child support were fathers.
+
+**Judges lean.** In a study published in 2018, 372 sitting judges read the same custody case. Only the sex of the parent was changed. They gave the mother about half a day more each week.
+
+**A man can be jailed for the debt.** In 2011 the Supreme Court heard the case of a father about $5,700 behind. He'd served twelve months. He'd had no lawyer, and the judge never found that he was able to pay. The Court ruled he'd been jailed unlawfully.
+
+**A man can pay for a child who isn't his.** The law presumes a husband is the father of his wife's child.
+
+**A man can be put out of his house on a sworn statement.** A court can order it before he's been heard. Most such orders protect someone who needs protecting. Nobody has an honest count of how often one is misused in a custody fight.
+
+**Divorce hits men hard.** One large study followed Americans through the 1980s. Divorced men were more than twice as likely as married men to die by suicide. And a 2011 report looked at fathers living apart from their children, divorced or never married. About one in four hadn't seen them in a year.
+
+None of that is in your head. A man who's watched it happen is right to check the ice before he steps on it.
+
+![](images/illustrations/rigged-check-the-ice.png){.illustration width=80%}
+
+#### A man who lost the bet {-}
+
+One man lost that bet, and the habit helped him lose it.
+
+The divorce made him hate women. He went red pill, with the crowd online that says women only use men. He decided that women, left to themselves, have no loyalty and will trade a man in for a better one. The instant he was no longer useful, he was gone.
+
+He came to see women like hunger. It doesn't thank you for yesterday's meal. It only asks what you've fed it lately.
+
+He won't tell you that was all wrong. A lot of it is still true. Being with modern women was a nightmare, and he lived it.
+
+But hating them fixes nothing, he says, and he's no angel himself.
+
+So what holds a vow? Two people alone don't, he says. "Till death do us part" needs a church and a community behind it. No leaving. Ever.
+
+Even then there's a risk. Even in church, he says, plenty of wives decide God wants them divorced and happy.
+
+He hasn't figured it all out. He's making the same bet again, knowing all of this.
+
+#### What is exaggerated {-}
+
+Some of what men tell each other over beers is wrong. You should know which parts.
+
+**"Half of all marriages fail."** That was close to true for couples who married in the 1970s. The divorce rate has fallen by about a third since 1980. Take male college graduates born around 1960. By age forty-six, fewer than one in four of their first marriages had ended in divorce. That's the best-placed group. For men who stopped at high school, it was nearly half.
+
+**"The court takes the kids."** In the best study of it, a judge decided 14 custody cases out of 933. The parents settled the rest between them. Be fair to the skeptic here. A father who expects to lose may never ask. The law is moving, though. By 2026, seven states had made equal time with each parent the starting point.
+
+**"Alimony for life."** It's rare. The counts are rough, and they find a few hundred thousand people receiving it in the whole country. Florida ended permanent alimony in 2023. Where it's paid, it's nearly always a man who pays it.
+
+**"She walks away rich."** Mostly she doesn't. About a quarter of mothers with custody live in poverty, though many of those never married. Fewer than half of the parents owed support get all of it. That goes for fathers with custody too. In 2022 they were owed $4.8 billion, and they received $3.0 billion.
+
+**"No-fault divorce did this."** Wives were already filing about six divorces in ten in the nineteenth century. The best study of the new laws found they raised divorce for about ten years. Then the effect faded.
+
+So the table is tilted against a husband. It's less tilted than men tell each other, and in some states it's tilting back.
+
+![](images/illustrations/rigged-tilted-table.png){.illustration width=80%}
+
+That's the charge, heard in full. "Fine", he says. "Tilted is enough for me. I'll have the woman and skip the paper."
+
+That's the last easier line in the house, and it has a price list of its own.
+
+<!-- 2026-11-22 NEW CHAPTER after the skeptic read (James: read 'as an atheist who... still thinks that marriage is a joke, it's a scam which is against men. Women have a legal incentive to divorce. The family courts are against men. This IS true. But try and get it so, by the end, he agrees'). Every fact is conceded with no 'but' in the same sentence, as the test reader asked. Full notes, limits and URLs are in research/divorce-dossier-2026-11-22.md. CHECK EACH FIGURE AGAINST ITS PAGE BEFORE PRINT (the researcher's page reader returned text in short pieces). Sources: who wants the divorce: Rosenfeld, 'Who wants the Breakup?', How Couples Meet and Stay Together survey 2009-2015 (69% of 92 divorces), https://web.stanford.edu/~mrosenfe/Rosenfeld_gender_of_breakup.pdf ; court records: Brinig and Allen, American Law and Economics Review, 2000 (Connecticut, Virginia, Oregon, Montana, 1995, n = 46,547; about 60% in the nineteenth century). No-fault in every state: New York was last, 2010 (ABA Journal, 1 November 2010). Custody: Census P60-269 (79.9% of 12.9 million custodial parents were mothers, 2018; custodial mothers' poverty rate 27%; 45.9% of parents owed support got all of it, 2017). Payers: Census P70BR-158, 'Support Providers: 2013' (90.6% fathers). Judges: Andrea Miller, 2018, as reported by the University of Illinois, 19 April 2018 (secondary). Jail: Turner v. Rogers, 564 U.S. 431 (2011), $5,728.76 behind, 12 months. Paternity: HHS/ASPE symposium summary, 2007. Suicide: Kposowa, Journal of Epidemiology and Community Health, 2000 (1979-1989 data; relative risk 2.38). Fathers apart: Pew, 'A Tale of Two Fathers', 2011 (27% no visit in the past year; includes never-married fathers). Falling divorce rate and 1970s marriages: Pew, 16 October 2025. Graduates: Bureau of Labor Statistics, Monthly Labor Review, 2013 (men born 1957-1964 with a degree: 23.7% by age 46). Judge-decided cases: Mnookin, 'Child Custody Revisited', 2014 (California study, 14 of 933). Equal-time states: Stateline, September 2026 (secondary; Kentucky, Arkansas, West Virginia, Florida, Missouri, Louisiana, Mississippi). Alimony: Associated Press, 22 December 2017 (secondary; counts disagree, 178,000 to 568,000); Florida CS/SB 1416, 2023. Not covered because no honest count was found: false accusations in custody fights. -->
+
+<!-- 2026-11-22 Additions after the skeptic's second look: removal orders (the mechanism only: courts can issue temporary protective orders before the other side is heard; NOT in the dossier, CHECK before print); high-school men 48.7% (Bureau of Labor Statistics, as above); no-fault raised divorce 'for about a decade' (Wolfers, NBER working paper 10014, 2003, seen in fragments, CHECK). -->
+
+<!-- 2026-11-22 THE MAN TELLING YOU THIS (the skeptic reader asked what the narrator's own divorce cost him and whether he would bet again; James: 'The divorce made me hate women. I was red pilled seeing women in the state of nature as amoral and hypergamous willing to trade me up the instant I was no longer useful. Like my stomach, I've fed it every day for all my life but it doesn't care because it asks when did you feed me lately. Women are the same way. You actually do need a church and a community to say till death do us part. There is no leaving. Ever. Even then there is a risk because like many christian women the holy spirit conveniently tells them to divorce in order to be happy. But to attract the good ones you need to be a believing man. I am making the same bet again knowing all of this.'). His words are kept as close as the sentence rules allow. THE AUTHOR'S OWN ADDITION, for James to confirm or strike: the paragraph 'Some of that is true of some women... call it realism', which shows the hatred as where he was and not where the book lands. 'I am not one yet' keeps the faith stance (the narrator is not a Christian). -->
+
+<!-- 2026-11-22 passage rewritten on James's notes ('Sometimes the sentences are too long... "I saw women like my stomach..."'; 'a lot of these things ARE still true, not saying I believed it and don't believe it now... can't deny it, being with modern women is a nightmare, i lived it, but still gotta figure it out'). Short sentences, present tense; the earlier paragraph that called the view 'a lie, and a handy one' is cut. THE AUTHOR'S ADDITION, for James to confirm or strike: 'But hating them fixed nothing. And I was no prize. I used women for years, and this book is the record.' (the tone rule: men take responsibility, women aren't angels). NOT USED: a chart James found on X (one user's own tabulation of the General Social Survey 1988-2024, ever-divorced by group). It can't be checked without rerunning the survey data, so no figure from it is printed; the published studies already cited in The Test Drive, The Rigged Game and The Safe Road point the same way. -->
+
+<!-- 2026-11-22 James's own line replaces the author's paragraph: 'but hating them fixes nothing, and I ain't no angel'. -->
+
+<!-- 2026-11-22 (James: 'THIS BOOK IS NOT ABOUT ME. If we can cut stuff about me, BETTER'): the divorce passage is now an anonymous man in the third person; the lines about the narrator's own faith ('I'm not one yet') are cut. The first-person version is in editorial/PARKING.md. -->
+
+<!-- 2026-11-22 from James's research report, checked against the original: Census P60-285, 'Custodial Parents and Their Child Support: 2022' (August 2025): custodial fathers due $4.8 billion, received $3.0 billion; 49.5% of parents owed support received all of it; fathers 21.8% of custodial parents. The chapter's 2018 custody figures are from the earlier edition, P60-269. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/14h3-the-safe-road.md
+
+(Saved whole on 2026-12-01, before the Part Seven rebuild.)
+
+### The Safe Road {#the-safe-road}
+
+"I'll have the woman and skip the paper." It sounds like prudence. So put the same weight on it that every other line had to bear.
+
+#### What follows the child {-}
+
+Look at where the danger sits. Custody and child support don't follow the marriage license. They follow the child. An unmarried father owes support the same as a divorced one.
+
+So skip the wedding, and you've skipped none of that. You've only made a child with a woman who promised you nothing.
+
+It doesn't keep her, either. In the study of who leaves, the gap showed up only among the married. Unmarried couples split at his wish about as often as at hers. Read that both ways. Marriage is where more women want out, and no arrangement stops a woman leaving. Living together doesn't stop the leaving. It makes leaving cheap, for both of you, as easy as sliding a box into a car trunk.
+
+Then what does the paper add to your risk? Mostly property, and sometimes alimony. In most states a prenuptial agreement can cover both. It can't touch custody or child support. Signing one is no insult to her. Each of you hires a lawyer, and you sign it months before the wedding, not on the morning of.
+
+#### The paper and the promise {-}
+
+The state's paper is flimsy, and this book never meant the paper. It meant the promise. That's what you say to her, out loud, in front of the people who'll hold you both to it.
+
+No law can make either of you keep it. Only the two of you can. So the woman you say it to matters far more than anything a court does afterward.
+
+Then why sign the state's paper at all? Because a vow that costs nothing to break is the hand on the door again. Refusing the paper keeps the cheap exit, for you and for her. Signing it puts your name and your money where your vow is. It also says so in the one form everybody else recognizes. You can only take your own hand off the door. Hers is hers, which is why you choose her with such care.
+
+#### What the safe road keeps {-}
+
+Now ask what "the woman without the paper" keeps for you. The exit. That's its whole purpose.
+
+A man with one hand on the door isn't all in, and she knows it. So she keeps a hand on her own door. Two people can live that way for years. Each keeps a packed bag in the closet, and each calls it being careful. Neither is ever fully known, because nobody shows everything to someone who may be leaving.
+
+![](images/illustrations/safe-road-packed-bags.png){.illustration width=80%}
+
+You've met this before. It's a room kept ready. The habit kept every room for the same reason, so you'd never have to choose.
+
+Follow the safe road to sixty. A study of 2009 counted American men then aged forty-five to sixty-three. Of the never-married men, about three in four lived alone, and one in five was poor. Of married people that age, about one in twenty-five was poor.
+
+Those numbers can't say the ring made the difference. Poorer men marry less, and some of those men had a woman and no paper. But the road is real, and those men are on it.
+
+#### Who should not sign {-}
+
+Some men shouldn't marry, and nobody here will push you.
+
+If you can't find a woman you'd trust with that lever, don't sign. If the bed is the reason, or a pregnancy, don't sign. A bad marriage is worse than none.
+
+Then the line means the single road. It's not an empty one, and it gets its own answer. The line never said "marry or else". It says no bed without the promise.
+
+#### How the odds move {-}
+
+The risk isn't spread evenly, and a man can move it. These are odds, not guarantees. Most come from a large government survey of 2006 to 2010.
+
+![](images/illustrations/safe-road-moving-the-odds.png){.illustration width=80%}
+
+Of the men who married at twenty-five or older, three in four were still married ten years on. Of the men who married in their teens, fewer than half were.
+
+Some men had their first child well after the wedding. About three in four of them were still married at twenty years. Where the child came first, it was about four in ten.
+
+Men who moved in with a woman before they were engaged did worse than men who didn't.
+
+A steady paycheck counts. A long study of American couples found that a husband without full-time work ran a higher risk of divorce each year. That sits badly beside "for richer, for poorer", and it's a fact all the same. So find out how she acted the last time money ran short.
+
+And when she earns more than he does? Men say the risk skyrockets. The studies say it rises some, and mostly in one kind of couple.
+
+An American survey from around 1990 found divorce about half again as likely when the wife earned more. A later study found the link had faded for couples who married in the 1990s. In Sweden, women who became mayors or members of parliament were about twice as likely to divorce within three years. That held in traditional couples. It didn't hold in couples who'd shared the load from the start.
+
+So her paycheck isn't the danger. The danger is two people who signed up for one kind of marriage and got another. Settle which kind before the wedding.
+
+Her record counts, the same as yours. Has she kept her word when it cost her? Does she own her part when she tells you about the men before you?
+
+Now think again about the friends who were cleaned out, and ask how each of them chose. Some chose well and were wronged anyway. That happens, and it's a real injustice. How many chose with the bed?
+
+A careful man can't bring the risk to zero. He can do what he does with any large bet. He learns the odds, he picks his table, and he doesn't play drunk.
+
+Lust is the drink.
+
+![](images/illustrations/safe-road-push-away-the-drink.png){.illustration width=80%}
+
+That's the last of the easier lines. What's left is to see what the line was keeping for you.
+
+<!-- 2026-11-22 NEW CHAPTER after the skeptic read (James's test reader: an atheist who thinks marriage is rigged against men; James: 'This IS true. But try and get it so, by the end, he agrees'). Answers 'I'll have the woman without the contract'. Full notes and limits in research/divorce-dossier-2026-11-22.md. CHECK EACH FIGURE AGAINST ITS PAGE BEFORE PRINT. Sources: no gap among the unmarried: Rosenfeld, 'Who wants the Breakup?' (cohabiting 56%, dating 53%, neither distinguishable from half). Prenups: Arizona Revised Statutes 25-203(B) (follows the Uniform Premarital Agreement Act); American Bar Association, 1 May 2023. Never-married men: Lin and Brown, The Gerontologist, 2012 (2009 American Community Survey, baby boomers aged 45-63: never-married men 20.2% in poverty, 73.0% living alone; married boomers of both sexes 4.2% in poverty), https://pmc.ncbi.nlm.nih.gov/articles/PMC3304891 . Odds: CDC/NCHS, National Health Statistics Reports no. 49, 2012 (National Survey of Family Growth 2006-2010; men married at 25 or over 76% intact at ten years, under 20, 48%; first child 8 or more months after the wedding 74% intact at twenty years, before the marriage 43%; lived together unengaged 49% against 60%), https://www.cdc.gov/nchs/data/nhsr/nhsr049.pdf . Work: Killewald, American Sociological Review, 2016 (3.3% against 2.5% a year). 'A blind man signs anything' calls back to Mothers, Sisters, Daughters. The closing hook was the last paragraph of If You Never Marry. -->
+
+<!-- 2026-11-22 Additions after the skeptic's second look: why sign the state's paper (it removes the cheap exit); the Killewald finding owned as sitting badly with the vow. -->
+
+<!-- 2026-11-22 SKEPTIC READ, stage 5 (an atheist who thought marriage a scam; at the final No he said every clause, and 'any bed outside marriage' only as a policy for a woman he loves). The book now admits that this one clause asks for waiting and costs something. -->
+
+<!-- 2026-11-22 (James: 'for the divorces, it's conditional... if the woman is making more money and a career type boss babe, then the percentage skyrockets'). Checked: the evidence is mixed and does not support 'skyrockets'. Sources: Bertrand, Kamenica and Pan, Quarterly Journal of Economics, 2015 (National Survey of Families and Households, 1987-88 and 1992-94: divorce about 6 points higher on a 12% base when the wife earns more; read in the NBER working paper w19023); Schwartz and Gonalons-Pons, RSF, 2016 (hazard ratio 1.70 for 1968-79 marriages, 1.04 for the 1990s), https://pmc.ncbi.nlm.nih.gov/articles/PMC5021537/ ; Folke and Rickne, American Economic Journal: Applied Economics, 2020 (Sweden 1991-2012, mayors and members of parliament: about 7 points on a 6% base; concentrated where the husband was much older and the wife had taken nearly all the parental leave; no effect in more equal couples); Killewald 2016 (wives' earnings not associated with divorce; the earlier wording 'What she earned made no difference' is replaced). CHECK BEFORE PRINT. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): in 'The paper and the promise', 'It also says so' moved up next to 'Signing it', which it refers to; nothing cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
