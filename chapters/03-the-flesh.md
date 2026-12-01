@@ -1,3 +1,5 @@
+# (PART\*) How Small He Is {-}
+
 # The Flesh
 
 > "For the flesh lusts against the Spirit, and the Spirit against the flesh; and these are contrary to one another, that you may not do the things that you desire."

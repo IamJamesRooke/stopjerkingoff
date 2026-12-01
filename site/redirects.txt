@@ -25,3 +25,6 @@ who-needs-to-know.html let-it-ring.html
 mothers-sisters-daughters.html taking-thoughts-captive.html
 whose-voice-is-that.html isnt-it-marvelous.html
 # (2026-11-30 reorder: chapter again) the-men-who-believed-it.html the-other-man-on-the-screen.html
+# 2026-12-01 outline rebuild, Part One: both merged into The Empty House.
+why-is-it-difficult-to-stop.html the-empty-house.html
+a-master-not-a-habit.html the-empty-house.html

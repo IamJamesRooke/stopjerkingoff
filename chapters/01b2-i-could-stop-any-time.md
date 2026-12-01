@@ -1,0 +1,59 @@
+# I Could Stop Any Time {#i-could-stop-any-time}
+
+Maybe you've never sworn off anything. You never had to.
+
+You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's over in ten minutes, and nobody's the worse for it. You've just read about a slave and his master, and you're thinking one thing.
+
+*That's not me. I'm fine. I just like it. I could stop if I wanted to.*
+
+You may be right. Let's find out. It won't cost you a thing.
+
+## A month off {-}
+
+Don't do anything. Only picture it.
+
+Starting tonight, a month without. No porn and no hand for thirty days. Then you carry on as before.
+
+What did you just feel?
+
+Think of a TV show you like. If somebody said, "Skip it for a month," you'd shrug. You wouldn't ask what that would prove. You wouldn't check the calendar for a better month.
+
+You'll say this is a bigger pleasure than a show. All right. Make it steak, or your team's whole season. You'd grumble. You wouldn't bargain.
+
+Most men don't shrug at this one. Most men hear a quick, reasonable voice.
+
+- "Sure. Just not this month. Work's brutal."
+- "What would that prove?"
+- "I could. I just don't see the point."
+
+A reason isn't always a lie. Some months really are brutal. Just notice how fast the reason came. Faster than it would for the steak.
+
+## The time he never picks {-}
+
+The man who could stop any time has one odd habit. He never picks a time.
+
+Ask him at twenty, and he'll stop when he has a girlfriend. Ask him at thirty, with the girlfriend asleep in the next room, and there's no need. Ten years have gone by, and "any time" hasn't once landed on a date.
+
+Another man boasts the other way. "Honestly, I can go two weeks and not even think about it."
+
+Imagine a friend who told you, "I can go two whole weeks without toast, and it doesn't bother me a bit." You'd wonder what was going on between him and toast. Maybe every word is true. Listen to what he's proud of, though. He's proud of going without. Nobody boasts about going without a thing that has no hold on him.
+
+## If it's nothing {-}
+
+So take your own word for it. You say it's nothing. A small pleasure, like dessert.
+
+If it's nothing, it'll be nothing to drop. You'll finish this book, set the habit down like a show that got dull, and never think of it again. All you've lost is a few evenings of reading.
+
+And if you find you can't set it down, it wasn't nothing. Then you'll be glad you kept reading.
+
+You can still be a happy man. Nobody said you weren't. Plenty of men in this trap have good jobs, good marriages and good lives. The pest doesn't need you miserable. A few evenings a week and a locked door will keep him fed for thirty years. He only needs you never to look at him closely.
+
+## Don't prove it {-}
+
+Don't take the dare. Don't grit your teeth through a month to win an argument with yourself. You know the rule. No vows, no streaks and no cutting down while you read. A month by force proves only that you can hold your breath.
+
+Just keep what you noticed. Somebody offered you a month off from a thing you can take or leave. And something in you found a reason not to, before the sentence was finished.
+
+So what is it, this thing you can take or leave, and never leave?
+
+<!-- 2026-12-01 NEW CHAPTER, OUTLINE REBUILD, PART ONE (James approved editorial/OUTLINE-NEXT.md). ONE LIE, in the reader's words: 'I'm fine. I just like it. I could stop if I wanted to.' Four cold readers of the outline said no chapter killed this lie, and that the functional, moderate man would put the book down without it. Built from the dare in The Best Liar of All ('the man who could stop any time never seems to pick a time') and the two-week man and his toast in Every Man in the Trap. Until Parts Three and Six are rebuilt, those two passages still stand in their old chapters as well; they come out there when those parts are rebuilt. The chapter does not ask the reader to stop for a month (the Introduction's rule: no vows, no streaks, no cutting down while you read). It concedes that he may be a happy man (skeptic rule: concede the true fact with no 'but' in the same sentence). No drawings yet: the drawings thread may add them (ideas: the calendar with no date circled; the man and his toast). -->

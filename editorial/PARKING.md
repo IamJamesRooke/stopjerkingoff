@@ -2480,3 +2480,390 @@ Men in the trap aren't weak-willed. It takes real stamina to keep a secret for t
 Failing is one thing. Hating yourself for it is another, and that seeps into everything. You skip the gym. The diet lasts until Thursday. Your kids get the worst of your temper.
 
 Nobody argues with himself about whether to give up golf. About the habit we argue every night, and we think that's normal.
+
+
+---
+
+# 2026-12-01 Outline rebuild, Part One: previous text, saved whole
+
+James approved the outline (editorial/OUTLINE-NEXT.md). Part One trims Who Is Telling You This and merges The Empty House, Why Is It Difficult to Stop? and A Master, Not a Habit into one chapter. The four files as they stood are below, without their editor comments (those are in git, and on the branch backup/pre-rebuild-2026-12-01).
+
+
+## Previous text of chapters/01a-who-is-telling-you-this.md
+
+### Who Is Telling You This {#who-is-telling-you-this}
+
+This book is about you. But if I'm going to tell you the habit has no benefits at all, you should know how I know.
+
+#### The awkward boy {-}
+
+I was the awkward boy who couldn't talk to girls. Never went to a school dance. Who'd even want me?
+
+At sixteen I found masturbation, and it became my drug. Several times a day. At twenty-one I got fast internet, and the porn came with it. Nobody would've guessed.
+
+When I got my first girlfriend, I couldn't finish with her. My body had been trained on a screen. A real woman was in my bed, and I kept watching porn.
+
+It cost me three relationships, an engagement and a marriage.
+
+#### Thirteen ways to be anxious {-}
+
+Then I went the other way. I chased woman after woman, just to raise my number. I spent my nights in bed with the phone, swiping and sexting. When I liked one, I checked for her texts all day. To calm my nerves, I kept twelve others talking as backups. That's not a man with options. That's a man with thirteen ways to be anxious.
+
+![](images/illustrations/who-thirteen-ways-to-be-anxious.png){.illustration width=80%}
+
+Then I started paying for it. I'd love to tell you I was lonely. I wasn't. Getting dates wasn't the problem. I wanted one thing, and once I got it, I lost interest in the woman. Paying seemed more honest. It was cheaper, too, and faster.
+
+Men like me have a saying. You don't pay her for the sex. You pay her to leave.
+
+I used to think that was clever. Now I hear what it says. That's a man talking about a human being like a rental car. The habit taught me to talk like that.
+
+And none of it was ever enough.
+
+#### Men are sedated {-}
+
+What was I using it for? To go numb. Lust was my sedative. It wasn't my only one, and it probably isn't yours. Look at one ordinary evening.
+
+A man comes home tired and pours a drink to take the edge off. Dinner's a burger and fries out of a paper bag, then a whole sleeve of cookies. He games till his eyes sting. He scrolls in bed for an hour. He finishes on a porn site.
+
+![](images/illustrations/who-the-ordinary-evening.png){.illustration width=80%}
+
+Another man's evening comes with a weed pen, or a betting app and fifty bucks on a game he doesn't even care about. The drug changes. The job's the same. Every one of them is sold as taking the edge off. What it takes off is *his* edge, the part of a man that gets things done. None of it's a crime. All of it's a sedative.
+
+And a sedated man fixes nothing. Not his job, not his marriage, not a world he's sure is rigged against him.
+
+#### One drug {-}
+
+I couldn't clear every drug off that list. I wanted to be cured of one. Lust.
+
+I'd fought it for years, mostly with willpower. A free book, [*The Easy Peasy Way to Quit Porn*](https://easypeasymethod.org/), kept me clean for almost a year. I went back, because I didn't do what it said. That's on me, not the book.
+
+I looked for a book like it that went past porn to lust itself. Couldn't find one. So I made this one, for one reader. Me. Then I put it out for anyone to take, because I'm not the only one.
+
+I've been most of the men you'll meet in this book. I gave the habit every chance to pay me back, and it never did. With my record, I'm the last man who could sell you a benefit.
+
+That's enough about me.
+
+#### Where the method comes from {-}
+
+I didn't invent this way of quitting. A man named Allen Carr did, for smokers. His book, *The Easy Way to Stop Smoking*, has helped a huge number of smokers stub out their last cigarette without a fight. The free book that helped me took Carr's method and turned it on porn. This book borrows from both and takes the method all the way to lust itself. The credit's theirs. Any mistakes are mine.
+
+#### If you believe, and if you don't {-}
+
+The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you. When you hear God or sin mentioned, take it as your conscience talking. If you hold another faith, bring it with you.
+
+If you're a Christian, hear one verse early. Romans 8:1 says, "There is therefore now no condemnation to those who are in Christ Jesus". When this book says "sin", it's telling you the truth. It isn't beating you.
+
+Paul, the apostle who wrote much of the New Testament, told the Christians in Rome to "be transformed by the renewing of your mind". He didn't say try harder. "Be transformed" is something done *to* you, as your mind is made new. A believer will say God does it. If you're not one, call it changing your mind. Either way, it starts with seeing clearly.
+
+So start with the Little Monster. If he does nothing for you, why has every attempt to get rid of him failed? The best answer anyone's given is two thousand years old. It's a story about a house.
+
+
+## Previous text of chapters/01b-the-empty-house.md
+
+### The Empty House {#the-empty-house}
+
+Jesus once told a short story about an evil spirit and the man it lived in. It's in the Gospel of Matthew, and it takes four sentences.
+
+The Bible calls it an unclean spirit. One day it goes out of the man. It wanders through dry, empty country looking for a place to rest, and finds none. So it says, "I will return into my house from which I came out". The house is the man it left.
+
+It goes back and finds the house "empty, swept, and put in order". Nobody has moved in. So the spirit goes and gets seven other spirits, each one worse than itself, and they all move in together. Jesus ends the story in one line: "The last state of that man becomes worse than the first."
+
+![](images/illustrations/empty-house-seven-tough-spirits.png){.illustration width=80%}
+
+He told it as a warning to the crowd in front of him. But nobody has drawn a better picture of a man who cleans up his life and leaves it empty.
+
+You don't have to believe in spirits to know that house. Nobody's telling you that you have one. You know the house because you've lived in it.
+
+#### The house is your head {-}
+
+You've swept it clean more than once. Maybe one of these is yours.
+
+- You swore off porn and stayed clean for three weeks. Then you were losing an hour a night to a feed where every third square is a girl arching her back on a beach towel. You called it nothing.
+- You deleted every app and blocked every site. Then your memory started playing old scenes in their place, like reruns of a TV show.
+- You stopped the hand cold, by sheer force, and poured the same hunger into texting a woman who'd quit answering.
+
+Each time, you swept the house. Each time, you ended up worse off than before. The shape fits: swept clean, left empty, and worse off at the end.
+
+#### He waits on the front step {-}
+
+Here's how it goes with the Little Monster. You throw him out by force, and he doesn't go far. He sits down on the front step and waits. He knows his room is still up there, because you never gave it to anybody else. You never even took his name off the door.
+
+![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
+
+The next time you open the door, he slips back in, and he comes back starving. In Jesus's story the spirit brings seven worse than itself. Your pest brings a bigger appetite and a stack of new plates.
+
+- The feed.
+- The old scenes in your head.
+- The texts.
+
+Same pipsqueak, same reek of rotten cheese, a longer menu. And you end up worse off than when you started.
+
+![](images/illustrations/empty-house-stack-of-plates.png){.illustration width=80%}
+
+No wonder it feels unbeatable. No wonder you decided the fault was in you.
+
+#### A pipsqueak in a back room {-}
+
+It can feel like being possessed. Something's running you that you never invited, and you want it out. No shame in that.
+
+But keep two things straight. He has never once made you do it. He banged on the floor, and you climbed the stairs. And he isn't ten feet tall. He's a pipsqueak sulking in a back room with no reach at all. You could punt him halfway down a football field.
+
+![](images/illustrations/empty-house-punt.png){.illustration width=80%}
+
+On his own he can't do a thing. He can't look, or touch, or go anywhere. Everything he gets, he gets with what you lend him: your eyes, your mind and your hand.
+
+#### Why he got back in {-}
+
+One detail in the story explains everything. Why could the spirit move back in? Because the house was empty. Swept, tidy and empty.
+
+The man did everything right, as far as he knew. He put the thing out. He swept up. And he left its room standing ready, bed made, door open.
+
+![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
+
+That's quitting by force. A man stops the act and goes on believing it gave him something. So he misses it. There's a gap in his life where it used to be, and he keeps the room ready, just in case.
+
+The gap feels real. But look at what's in it. Boredom and loneliness were there before he moved in, and he never fixed either one. What's left is only the belief that he gave you something. Lose the belief, and there's no gap and no room kept ready.
+
+#### What rent did he ever pay? {-}
+
+This book works the other way around. Before anybody gets put out, look at what he's done for you. Call him a tenant for one minute. What rent has he paid? What has he ever fixed? Has he taken out the trash even once?
+
+You'll say he settles you. He gets you to sleep. He takes the edge off a bad day.
+
+Look closer. He bangs on the floor until you bring his dinner up. Then he stops banging. The house goes quiet, and you take the quiet for a gift. That quiet is the only rent he's ever paid, and it was your quiet to begin with.
+
+So he's no tenant. He's a freeloader. He eats your food and leaves the plate on the floor. And who pays his bills and carries his meals up the stairs? You do.
+
+![](images/illustrations/empty-house-dinner-upstairs.png){.illustration width=80%}
+
+#### What keeps him there {-}
+
+Then why is he still there? Nobody wants a freeloader. You kept him because you believed he was paying.
+
+That belief is a lie, and it lives in your head, not in the back room. He can't say a word. The lies do the talking, and they talk in your own voice.
+
+- "It helps me sleep."
+- "I've earned it."
+- "It's not hurting anybody."
+
+Between him and the lies, he's the easy one. Stop feeding him and he goes quiet in days. The lies are what have held you for years, and this book takes them down one at a time.
+
+Nobody else can put him out for you. And you've never put him out for good, because part of you still thought he was worth keeping.
+
+Once you see he never paid, there's no room kept ready. There's nothing for him to come back to.
+
+#### Knowing comes first {-}
+
+Jesus put the order of things in one line: "You will know the truth, and the truth will make you free." He said it to people who'd started to believe him, and he was talking about his own teaching. A Christian will take it that way. But notice the order, because it holds for any man. Knowing comes first, and freedom follows.
+
+A Christian will say more. In Jesus's story the danger was a house left empty, and a house isn't meant to stand empty. It has an owner, and he means to live in it. God isn't a patch for a gap. It was his house all along, and a believer asks him back in.
+
+#### He moves down the hall {-}
+
+One warning. Porn and the hand are only where he starts. Shut that room, and he doesn't leave the house. He shuffles down the hall to the next room. You'll hear it in your own voice: "Fine, not that. But surely this is all right."
+
+When you hear that sentence, smile. That's him, changing rooms.
+
+This book follows him room by room, and it goes further than you'd expect. You don't have to agree to anything in advance. Judge each room when we get there.
+
+#### Don't throw anything out yet {-}
+
+So don't throw anything out yet. Look first, all the way to the last page.
+
+![](images/illustrations/empty-house-look-first.png){.illustration width=80%}
+
+Until then, he'll throw his tantrums, and you may well trudge up with his plate. If you do, notice which of you is fetching and which of you is being served.
+
+The day will come, near the end, when you show him the door. You'll do it once, and it'll be easy, because by then you'll know he has nothing you want. There'll be no wrestling match on the stairs. Sweeping never got rid of him. You stop believing he pays. You stop carrying his dinner up. Then out he goes, and this time there's no room waiting for him.
+
+That leaves the question you've asked yourself a hundred times. You aren't stupid. You've wanted him out for years.
+
+Why does it feel so hard?
+
+
+## Previous text of chapters/02-why-is-it-difficult-to-stop.md
+
+### (PART\*) The Trap {-}
+
+### Why Is It Difficult to Stop?
+
+> "Most certainly I tell you, everyone who commits sin is the bondservant of sin."
+>
+> — Jesus, in John 8:34
+
+Ask a man why it's so hard to stop, and he'll give you a reason. Ask him next year, and he'll give you a different one.
+
+#### The answer keeps changing {-}
+
+In the early years the reason is casual. "I'll stop. Just not tonight."
+
+Augustine was a young teacher from North Africa, about sixteen hundred years ago, and for years lust ran his life. Later he turned to God and became one of the great teachers of the early church. Before that, he prayed a prayer you may know by heart: "Give me chastity and continency, only not yet." In plain words: make me pure, give me self-control, just not yet. Sixteen centuries later, men still pray it.
+
+Then comes the night that changes the answer. A man says no out loud, and watches his own thumb unlock the phone.
+
+![](images/illustrations/difficult-thumb-unlocks-the-phone.png){.illustration width=80%}
+
+After enough nights like that, you decide the fault is in you. "I just don't have the willpower." Or you decide it's nature. "Men are built this way. There must be something in it I can't live without."
+
+Nobody in the trap can explain it. He just knows where he keeps ending up.
+
+#### One of millions {-}
+
+Here's the strange part. Millions of men do this, many of them every day, and most of them spend ten, twenty or thirty years wishing they could leave it alone. It doesn't take thirty years to feel like a lifetime. One young man wrote:
+
+> "I've been struggling with lust for 14 years. Worst part? I'm only 23."
+
+You never told a soul. You figured you were the only man you knew who couldn't stop.
+
+You're not unique. You're one of millions.
+
+So why does it seem so hard? And under that sits a bigger question. Why does anybody do it at all?
+
+#### What you get for it {-}
+
+Start with what the habit pays you. A pleasure you regret before you've caught your breath, and plan again by the next evening. You wish you weren't doing it while you do it. You're restless for it when you don't.
+
+Then comes the bill. A man says "never again" on Monday night and breaks it on Tuesday. He clears the history while his wife sleeps in the next room. He lies in bed on Saturday morning, too drained to get up for the hike he planned. Each time he thinks a little less of himself. He may run every other part of his life well, and he still carries that around all day like a stone in his pocket.
+
+![](images/illustrations/difficult-stone-in-his-pocket.png){.illustration width=80%}
+
+What does he get for carrying it? One man looked back over twenty years and gave the honest answer:
+
+> "I wasted 20 years using porn and masturbating. It got me nothing but further away from God."
+
+Nothing. That's all it ever pays.
+
+#### The usual explanations {-}
+
+"Fine," you say. "I know all that. But once you're in, it's hard to get out."
+
+Why? What makes it hard? Men give three answers.
+
+**"The urges are unbearable."** They aren't. I know it hasn't felt mild. Some nights it's felt like a hand on the back of your neck. That weight isn't him. It's fear, the fear that you can't live without him, and fear can be taken away. Take it away, and what's left? A creature the size of a cat, banging on a floor. You've sat through worse in a dentist's waiting room.
+
+![](images/illustrations/difficult-dentist-waiting-room.png){.illustration width=80%}
+
+**"A man's body needs it."** Pressure builds, they say, and it has to go somewhere. But your body has its own way to let off pressure, in your sleep, and it did that long before your hand got involved. It still knows how. You've gone days without, and nothing burst.
+
+**"I simply enjoy it."** A man can enjoy barbecue ribs. He doesn't need them every night behind a locked door. He doesn't panic at the thought of a week without them. We enjoy what we like while it lasts, and we don't sit around feeling robbed in between.
+
+That leaves one explanation. It's the most comfortable of them all, and almost every man settles on it.
+
+It's wrong.
+
+
+## Previous text of chapters/02b-a-master-not-a-habit.md
+
+### A Master, Not a Habit {#a-master-not-a-habit}
+
+"It's only a habit. And habits are hard to break."
+
+Are they?
+
+You move to a new house, and for two days your hand slaps the wrong wall for the light switch. By the weekend it doesn't.
+
+![](images/illustrations/master-the-light-switch.png){.illustration width=80%}
+
+You rent a car in a country that drives on the other side. One sweaty mile, and you're fine. Men drop thirty-year habits without a backward glance, even ones they loved.
+
+So why not this one? You don't even like it. Skip it and you're restless. Do it and you're ashamed. And stopping asks nothing of you. You only have to not do one thing.
+
+Why can't you?
+
+Because it isn't a habit.
+
+#### The right word {-}
+
+Jesus had the word for it. He was arguing with men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin."
+
+A bondservant is a slave.
+
+A man with a habit is in charge of it. This thing is in charge of you. Call it sin, or addiction, or a trap. Men call it the habit, and so will this book. Just don't forget what it is.
+
+**IT'S A MASTER, NOT A HABIT.**
+
+Men who've gotten out reach for the same word without being told. One of them, eight months clean, wrote that he'd been a slave to it since he was twelve. He was thirty.
+
+And there's only one master. The thing that sends you to the bathroom is the same thing that opens the porn site. Two habits, one boss.
+
+Here's his whole grip. The slave thinks his master is also his comforter.
+
+#### Some master {-}
+
+Now look at who's been giving the orders.
+
+A pipsqueak in your own back room. He bangs, he wails, he kicks his little feet, and you come running with his plate.
+
+Why do you come running? The lies. They told you he was paying his way, and they made a pipsqueak look like a king.
+
+![](images/illustrations/master-the-pipsqueak-king.png){.illustration width=80%}
+
+Take the lies away, and your master is a pest in a back room.
+
+#### The quiet trap {-}
+
+How did a pest like that ever get hold of you?
+
+Quietly.
+
+![](images/illustrations/master-the-quiet-trap.png){.illustration width=80%}
+
+A boy gets no warning. Cigarettes at least bring a cough and a label on the box. His own hand brings no dealer, no price, no hangover and no smell on his clothes. Nothing flashes red.
+
+Then comes the first guilt, or the first prayer he doesn't quite want to finish. By then the routine is laid down.
+
+So whose fault is it? One man who got out said it well: "I would say it is our fault and not our fault at the same time". Nobody chooses to walk into the trap. A man does have to choose to walk out.
+
+#### Why he never gets out {-}
+
+Watch when a man tries. It's never on a good day. He tries after something goes wrong.
+
+- He's nearly caught.
+- A friend says something that lands.
+- He looks at his wife and feels like a fraud.
+- He's with a real woman, and his body lets him down.
+
+So he quits on the day he feels worst. That's the very day he most wants his old comforter. He's stacked a second misery on the first.
+
+![](images/illustrations/master-two-boxes-in-the-rain.png){.illustration width=80%}
+
+A few days of that, and his resolve melts. "I picked a bad week. I'll do it after finals. When I've got a girlfriend. Once I'm married."
+
+Then things calm down. The pressure's off, and the reason to stop goes with it. He drifts until the next scare.
+
+![](images/illustrations/master-calendar-pages-fly.png){.illustration width=80%}
+
+Every year the calm weeks get fewer. Job, rent, wife, kids. Life, he decides, just gets more stressful as you go.
+
+Not that much. He wasn't carefree at fourteen. He was a bundle of nerves. What's grown is the habit's share of the load. It doesn't calm him down. It winds him up, one guilty night at a time. Another secret to keep. Another promise broken. Another morning started behind.
+
+He blames the job.
+
+![](images/illustrations/master-wind-up-key.png){.illustration width=80%}
+
+You're not quitting yet, and nobody's asking you to cut down. So the next time a day flattens you, go ahead and carry his plate up. Just ask one thing on the way back down the stairs. Did you take the edge off? Or did you give in to a tantrum?
+
+#### Two things hold you {-}
+
+Only two things keep the trap shut.
+
+**THE FLESH SUPPLIES THE ITCH. THE WORLD SUPPLIES THE REASONS TO SCRATCH IT.**
+
+That's the whole trap in two lines. The book keeps coming back to a few words for it, so here they are in plain English.
+
+- **The flesh** is the Bible's word for appetite with nobody steering. It wants what it wants, now. In this habit, its hunger has a face: the Little Monster, banging in the back room.
+- **The world** is everything outside you that sells you reasons to feed him. The ads, the feed, the sites, the buddy who swears everybody does it.
+- **The Big Monster** is what those reasons turn into once you believe them. They move into your head and talk in your voice.
+- **The devil**, in Christian teaching, stands behind the world's lies. If you don't believe in him, follow the money. Somebody gets paid every time you feed the Little Monster.
+
+![](images/illustrations/master-the-map.png){.illustration width=80%}
+
+The itch is small. The lies are what make it look big. Take those two away, and nothing's left to hold you.
+
+The men who've walked out aren't clenching their jaws or staring back with longing. If anything, they look faintly puzzled that they ever bothered.
+
+![](images/illustrations/master-walked-out-puzzled.png){.illustration width=80%}
+
+Before long you'll be one of them.
+
+Take the flesh first. It's the smaller of the two, and it's not what you think it is.

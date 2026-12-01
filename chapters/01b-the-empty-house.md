@@ -1,152 +1,132 @@
 # The Empty House {#the-empty-house}
 
+You've thrown him out before.
+
+Maybe it went like this. You got scared, or sick of yourself, and this time you meant it. You deleted the apps. You blocked the sites. If you pray, you confessed it, and felt clean for the first time in months.
+
+Three weeks went by. Then came one bone-tired Tuesday, and by midnight you were back. Worse than before, like a man making up for missed meals.
+
+So you drew the obvious conclusion. *I've quit before. It never lasts. I just don't have the willpower.*
+
+The conclusion is wrong. And the best account of that Tuesday is two thousand years old.
+
+## Swept, and empty {-}
+
 Jesus once told a short story about an evil spirit and the man it lived in. It's in the Gospel of Matthew, and it takes four sentences.
 
-The Bible calls it an unclean spirit. One day it goes out of the man. It wanders through dry, empty country looking for a place to rest, and finds none. So it says, "I will return into my house from which I came out". The house is the man it left.
+One day the spirit goes out of the man. It wanders through dry, empty country looking for a place to rest, and finds none. So it says, "I will return into my house from which I came out". The house is the man it left.
 
-It goes back and finds the house "empty, swept, and put in order". Nobody has moved in. So the spirit goes and gets seven other spirits, each one worse than itself, and they all move in together. Jesus ends the story in one line: "The last state of that man becomes worse than the first."
+It goes back and finds the house "empty, swept, and put in order". Nobody has moved in. So it fetches seven other spirits, each one worse than itself, and they all move in together. Jesus ends the story in one line: "The last state of that man becomes worse than the first."
 
 ![](images/illustrations/empty-house-seven-tough-spirits.png){.illustration width=80%}
 
-He told it as a warning to the crowd in front of him. But nobody has drawn a better picture of a man who cleans up his life and leaves it empty.
+You don't have to believe in spirits to know that house. Nobody's telling you that you have one. You know the house because you've lived in it. Swept clean, left empty, and worse off at the end.
 
-You don't have to believe in spirits to know that house. Nobody's telling you that you have one. You know the house because you've lived in it.
+## Why he got back in {-}
 
-## The house is your head {-}
+One detail in the story explains your Tuesday. The house was empty.
 
-You've swept it clean more than once. Maybe one of these is yours.
+The man put the thing out and swept up. Then he left its room standing ready, with the bed made and the door open.
 
-- You swore off porn and stayed clean for three weeks. Then you were losing an hour a night to a feed where every third square is a girl arching her back on a beach towel. You called it nothing.
-- You deleted every app and blocked every site. Then your memory started playing old scenes in their place, like reruns of a TV show.
-- You stopped the hand cold, by sheer force, and poured the same hunger into texting a woman who'd quit answering.
+![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
 
-Each time, you swept the house. Each time, you ended up worse off than before. The shape fits: swept clean, left empty, and worse off at the end.
+You did the same, every time. You stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed it, and you kept the room.
 
-## He waits on the front step {-}
-
-Here's how it goes with the Little Monster. You throw him out by force, and he doesn't go far. He sits down on the front step and waits. He knows his room is still up there, because you never gave it to anybody else. You never even took his name off the door.
+The Little Monster can tell. Throw him out by force, and he doesn't go far. He sits down on the front step and waits. You never even took his name off the door.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-The next time you open the door, he slips back in, and he comes back starving. In Jesus's story the spirit brings seven worse than itself. Your pest brings a bigger appetite and a stack of new plates.
+On the first tired Tuesday he slips back in, and he comes back starving. In the story the spirit brings seven worse than itself. Your pest brings a bigger appetite and a stack of new plates.
 
-- The feed.
-- The old scenes in your head.
-- The texts.
-
-Same pipsqueak, same reek of rotten cheese, a longer menu. And you end up worse off than when you started.
+- The feed, where every third square is a girl arching her back on a beach towel.
+- The old scenes, rerun in your head.
+- The texts to a woman who quit answering.
 
 ![](images/illustrations/empty-house-stack-of-plates.png){.illustration width=80%}
 
 No wonder it feels unbeatable. No wonder you decided the fault was in you.
 
-## A pipsqueak in a back room {-}
+## It was never your willpower {-}
 
-It can feel like being possessed. Something's running you that you never invited, and you want it out. No shame in that.
-
-But keep two things straight. He has never once made you do it. He banged on the floor, and you climbed the stairs. And he isn't ten feet tall. He's a pipsqueak sulking in a back room with no reach at all. You could punt him halfway down a football field.
+Look at what your will was up against. It wasn't him. He's a pipsqueak sulking in a back room, with no reach at all. You could punt him halfway down a football field.
 
 ![](images/illustrations/empty-house-punt.png){.illustration width=80%}
 
-On his own he can't do a thing. He can't look, or touch, or go anywhere. Everything he gets, he gets with what you lend him: your eyes, your mind and your hand.
+The Little Monster has never once carried you up those stairs. All he can do is bang on the floor. You did the climbing, and you climbed because you believed he was paying rent.
 
-## Why he got back in {-}
+So check the books. What rent has he ever paid? You'll say he settles you. He takes the edge off a bad day.
 
-One detail in the story explains everything. Why could the spirit move back in? Because the house was empty. Swept, tidy and empty.
-
-The man did everything right, as far as he knew. He put the thing out. He swept up. And he left its room standing ready, bed made, door open.
-
-![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
-
-That's quitting by force. A man stops the act and goes on believing it gave him something. So he misses it. There's a gap in his life where it used to be, and he keeps the room ready, just in case.
-
-The gap feels real. But look at what's in it. Boredom and loneliness were there before he moved in, and he never fixed either one. What's left is only the belief that he gave you something. Lose the belief, and there's no gap and no room kept ready.
-
-## What rent did he ever pay? {-}
-
-This book works the other way around. Before anybody gets put out, look at what he's done for you. Call him a tenant for one minute. What rent has he paid? What has he ever fixed? Has he taken out the trash even once?
-
-You'll say he settles you. He gets you to sleep. He takes the edge off a bad day.
-
-Look closer. He bangs on the floor until you bring his dinner up. Then he stops banging. The house goes quiet, and you take the quiet for a gift. That quiet is the only rent he's ever paid, and it was your quiet to begin with.
-
-So he's no tenant. He's a freeloader. He eats your food and leaves the plate on the floor. And who pays his bills and carries his meals up the stairs? You do.
+Look closer. He bangs until you bring his dinner up. Then he stops banging. The house goes quiet, and you take the quiet for a gift. That quiet is the only rent he's ever paid, and it was your quiet to begin with.
 
 ![](images/illustrations/empty-house-dinner-upstairs.png){.illustration width=80%}
 
-## What keeps him there {-}
+Willpower can drag a man away from something he wants. It can't do it forever. The man gets tired, and then it's Tuesday.
 
-Then why is he still there? Nobody wants a freeloader. You kept him because you believed he was paying.
+You never ran short of will. You spent it holding yourself back from a thing you still believed was good. Confess, resolve, fail, and around again. Confessing was never the mistake. The loop kept turning because the belief never changed.
 
-That belief is a lie, and it lives in your head, not in the back room. He can't say a word. The lies do the talking, and they talk in your own voice.
+## A master, not a habit {-}
 
-- "It helps me sleep."
-- "I've earned it."
-- "It's not hurting anybody."
+"It's only a habit," men say. "And habits are hard to break."
 
-Between him and the lies, he's the easy one. Stop feeding him and he goes quiet in days. The lies are what have held you for years, and this book takes them down one at a time.
+Are they? You move to a new house, and for two days your hand slaps the wrong wall for the light switch. By the weekend it doesn't.
 
-Nobody else can put him out for you. And you've never put him out for good, because part of you still thought he was worth keeping.
+![](images/illustrations/master-the-light-switch.png){.illustration width=80%}
 
-Once you see he never paid, there's no room kept ready. There's nothing for him to come back to.
+This one you don't even like, and you can't drop it. So it isn't a habit.
 
-## Knowing comes first {-}
+Jesus had the word for it. He was arguing with men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave.
 
-Jesus put the order of things in one line: "You will know the truth, and the truth will make you free." He said it to people who'd started to believe him, and he was talking about his own teaching. A Christian will take it that way. But notice the order, because it holds for any man. Knowing comes first, and freedom follows.
+A man with a habit is in charge of it. Who's in charge of this one? You said "never again", and you were back by Tuesday. Men call it the habit, and so will this book. Just don't forget what it is.
 
-A Christian will say more. In Jesus's story the danger was a house left empty, and a house isn't meant to stand empty. It has an owner, and he means to live in it. God isn't a patch for a gap. It was his house all along, and a believer asks him back in.
+And here's the master's whole grip. The slave thinks his master is his comforter.
+
+Some master. Take away the belief that he comforts you, and he's a pest in a back room.
+
+A slave can be freed. Slavery is where you start. It isn't where you stay.
+
+![](images/illustrations/master-the-pipsqueak-king.png){.illustration width=80%}
+
+## Two things hold you {-}
+
+Only two things keep the trap shut.
+
+**THE FLESH SUPPLIES THE ITCH. THE WORLD SUPPLIES THE REASONS TO SCRATCH IT.**
+
+That's the whole trap in two lines. Here are those two words in plain English.
+
+- **The flesh** is the Bible's word for appetite with nobody steering. It wants what it wants, now. In this habit, its hunger has a face: the Little Monster, banging in the back room.
+- **The world** is everything outside you that sells you reasons to feed him. The ads, the feed, the sites, the buddy who swears everybody does it.
+
+Two more names finish the map.
+
+- **The Big Monster** is what the world's reasons turn into once you believe them. They move into your head and talk in your voice.
+- **The devil**, in Christian teaching, stands behind the world's lies. If you don't believe in him, follow the money. Somebody gets paid every time you feed the Little Monster.
+
+Say it once more, short. The flesh is the itch. The world sells the reasons. The Big Monster is those reasons, living in your head. And somebody profits.
+
+![](images/illustrations/master-the-map.png){.illustration width=80%}
+
+The itch is small. The reasons are what make it look big. Stop feeding him, and he goes quiet in days. That Tuesday, three weeks in, it wasn't the itch that walked you back upstairs. It was the reasons. They've held you for years, and this book takes them down one at a time.
+
+When the last one's gone, there's no room kept ready. There's nothing for him to come back to.
+
+A Christian will say more. Jesus didn't stop at the word "slave". He went on, "If therefore the Son makes you free, you will be free indeed." And a house isn't meant to stand empty. It has an owner, and he means to live in it. A believer asks him back in.
 
 ## He moves down the hall {-}
 
-One warning. Porn and the hand are only where he starts. Shut that room, and he doesn't leave the house. He shuffles down the hall to the next room. You'll hear it in your own voice: "Fine, not that. But surely this is all right."
+One warning. Porn and the hand are only where he starts. Shut that room, and he doesn't leave the house. He shuffles down the hall to the next one. You'll hear it in your own voice: "Fine, not that. But surely this is all right."
 
 When you hear that sentence, smile. That's him, changing rooms.
 
-This book follows him room by room, and it goes further than you'd expect. You don't have to agree to anything in advance. Judge each room when we get there.
+This book follows him room by room. You don't have to agree to anything in advance. Judge each room when we get there.
 
-## Don't throw anything out yet {-}
-
-So don't throw anything out yet. Look first, all the way to the last page.
+Until then, don't sweep anything. Just look.
 
 ![](images/illustrations/empty-house-look-first.png){.illustration width=80%}
 
-Until then, he'll throw his tantrums, and you may well trudge up with his plate. If you do, notice which of you is fetching and which of you is being served.
+Maybe none of this is your story. You never swore off anything, because you never had to. You could stop any time.
 
-The day will come, near the end, when you show him the door. You'll do it once, and it'll be easy, because by then you'll know he has nothing you want. There'll be no wrestling match on the stairs. Sweeping never got rid of him. You stop believing he pays. You stop carrying his dinner up. Then out he goes, and this time there's no room waiting for him.
-
-That leaves the question you've asked yourself a hundred times. You aren't stupid. You've wanted him out for years.
-
-Why does it feel so hard?
-
-<!-- 2026-11-20 (James: "keep everything from the Bible as much as possible"): this chapter REPLACES "The Hydra", written and withdrawn the same day. James doubted that the Greek myth matched the rest of the book, after it needed two repairs (what the fire meant, and whether the sword made willpower necessary). The frame is now Jesus's picture of the swept and empty house.
-SOURCES: Matthew 12:43-45 (WEB, checked 2026-11-20). Quoted verbatim: "I will return into my house from which I came out" (the WEB's inner quotation), "empty, swept, and put in order", and "The last state of that man becomes worse than the first." The rest is retold. Jesus applies the saying to "this evil generation"; the book uses it as his picture of how a thing put out by force returns, and says plainly that it is not telling the reader he has a spirit. Epigraph and body quotation: John 8:32, second sentence (WEB, checked 2026-11-20); the text notes that he was speaking of remaining in his word (8:31). "Tenant" picks up the Little Monster chapter's "you have a tenant ... he pays no rent"; the Little Monster is not named here because the reader has not met him yet. The five (look, think, touch, chase, take) are this book's own list. -->
-
-<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): pastor M1: Jesus doesn't say 'by force'; it is one spirit with seven others; the owner of the house gets full weight and is not a substitute. -->
-
-<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
-
-<!-- 2026-11-21 opening rewrite (James: the opening must grip and reward quickly; tested on three cold readers). Before and after: editorial/OPENING-REWRITE-2026-11-21.md. Cut text is in editorial/PARKING.md. -->
-
-<!-- 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
-
-<!-- 2026-11-22 chapters 1 to 5 rebuild (James: 'the same level of attention to detail' as the Introduction; show, don't tell; concrete details; simple sentences; section headers). Section headers added; 'tenant' appears only in the rent passage; he bangs and the man climbs the stairs (he no longer 'asks'); the two piles of lies match the Introduction word for word; 'leaves the plate on the floor' replaces dishes in the sink; 'with the bed made and the door open' is the editor's detail in the application, not in the quoted story; first line 'seven friends' is the editor's word. The previous text is saved whole in editorial/PARKING.md. -->
-
-<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
-
-<!-- 2026-11-23 FLOW PASS (book-wide): 'That is why' at the head of the last section pointed at nothing in the hall warning before it; it is now 'Judge first.', which grows out of 'Judge each room when we get there'. -->
-
-<!-- 2026-11-23 Squared with the rebuilt Introduction: the smell is now James's rotten cheese (was the gym bag), and the list of lies the Introduction already gives is not repeated here. -->
-
-<!-- 2026-11-23 COHERENCE REPAIR after a cold-reader check of the first five chapters: missing links added, nothing cut. -->
-
-<!-- 2026-11-23 Callback to the Introduction's 'feed him as much as you like, just watch yourself do it' (James's request). -->
-
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
-
-<!-- 2026-11-23: Author's pass: evergreen fixes ('Explore page', 'left you on read'). -->
-
-<!-- 2026-11-23: cold readers: 'no body' / 'out in the world', the friends, 'the gap is the belief', 'the easy one' and 'Judge first' each tripped two or three; made plain. -->
-
-<!-- 2026-11-24 CHAPTER 4 TO THE LOCKED STANDARD (James: 'the opening didn't make sense because that one thing out of his house is an evil spirit'). The story is now told plainly first: an unclean (evil) spirit goes out of a man, wanders, returns to the house it left, finds it empty, swept and put in order, and brings seven worse spirits. Matthew 12:43-45 (WEB) quotations unchanged; Jesus told it as a warning to 'this evil generation', said here as 'the crowd in front of him'. The picture is squared with the Little Monster: he can't leave on his own, so when thrown out by force he waits on the front step because his room is kept ready; the 'seven' become a bigger appetite and new plates (the old 'seven friends who are the same pest' was muddled). The lies the chapter said 'you've met' are now restated in place. John 8:32 context (said to those who had begun to believe, 8:31). 'Nobody gets dragged out' became 'no wrestling match on the stairs' so it doesn't contradict throwing him out. 'Feed him' is no longer an order. Two new drawings: the front step, the stack of plates. -->
-
-<!-- 2026-11-25 (James: 'add more drawings, like one with cute little evil spirits who are a bit bigger and tougher'): three more drawings: the seven tougher spirits marching in behind the Little Monster, the swept room kept ready, and looking first. -->
+<!-- 2026-12-01 OUTLINE REBUILD, PART ONE (James approved editorial/OUTLINE-NEXT.md and said 'nothing is sacred'). This chapter now merges three: The Empty House, Why Is It Difficult to Stop? and A Master, Not a Habit. ONE LIE, in the reader's words: 'I've quit before. It never lasts. I just don't have the willpower.' It opens on the man and his tired Tuesday, then tells the parable (cold readers asked for a man first, the Bible story second). It names the confess, resolve, fail loop. It ends on the terms map James asked for on 11-28 ('The flesh supplies the itch. The world supplies the reasons to scratch it.'), the hall warning, and the hook into I Could Stop Any Time. About 2,900 words across the three old files became about 1,150. The previous text of all three files is saved whole in editorial/PARKING.md. Kept by rule: the pipsqueak and the punt joke; the Little Monster never speaks; 'tenant' is not used; the Big Monster is named here in the map.
+Not carried over (in PARKING.md): Augustine's 'only not yet'; the two forum quotations ('14 years... I'm only 23', 'I wasted 20 years'); the stone in his pocket; the three usual explanations (the unbearable urge is fear, with the dentist's waiting room; 'a man's body needs it' is answered in Good News, Twice; 'I simply enjoy it' is the next chapter and But It Feels Good); the quiet trap; 'Why he never gets out' (the bad-week cycle is The Week That Never Comes); the proof-loop question 'Did you take the edge off, or give in to a tantrum?' (its home is After a Bad Day); John 8:32. Drawings no longer used here: difficult-thumb-unlocks-the-phone, difficult-stone-in-his-pocket, difficult-dentist-waiting-room, master-the-quiet-trap, master-two-boxes-in-the-rain, master-calendar-pages-fly, master-wind-up-key, master-walked-out-puzzled. They are free for later chapters.
+Cold readers of Part One (Boss, Listener, Skeptic, Pastor), 12-01: the map now gives the two things first, then 'two more names', then one short restatement for the ear; 'he never made you do it' no longer contradicts the banging; 'Confessing was never the mistake' and 'A slave can be freed' protect the scrupulous and the ashamed man; John 8:36 added in the believer's paragraph.
+SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quoted verbatim: "I will return into my house from which I came out", "empty, swept, and put in order", "The last state of that man becomes worse than the first." The rest is retold; Jesus applied it to "this evil generation", and the book says plainly it is not telling the reader he has a spirit. John 8:34 (WEB, Jesus's words only), said to men who claimed they had never been anyone's slaves (John 8:33). Earlier history of this file is in git. -->
