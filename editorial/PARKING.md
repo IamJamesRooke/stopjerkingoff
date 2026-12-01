@@ -4965,3 +4965,634 @@ And one thing you get back can be counted on a clock.
 <!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). The empty chapter now answers the one advantage the reader will name. -->
 
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/11-the-willpower-method.md
+
+(Saved whole on 2026-12-01, before the Part Five rebuild.)
+
+### (PART\*) Why Willpower Fails {-}
+
+### The Willpower Method
+
+> "For I don't practice what I desire to do; but what I hate, that I do."
+>
+> — Romans 7:15
+
+You've seen how the trap is built and what it charges. Now for the way most men try to climb out of it.
+
+Everybody knows stopping is hard. The forums say so. The apps say so. The men who've tried say so, and add that it's misery for life. Every book opens with a warning about the brutal road ahead.
+
+Your own attempts were every bit as hard as you remember. But the hardness came from the method.
+
+Stopping is absurdly easy.
+
+I know how that sounds. A three-hour marathon is hard. You'd need years of training, and you still might not have the legs. Stopping doesn't ask you to *do* anything. You just don't do something. Nobody's holding you down. Your body doesn't need it the way it needs bread and water. So where exactly is the difficulty?
+
+There isn't one. Men build it themselves, with the Willpower Method. That's any way of quitting that leaves a man feeling he's sacrificed something. He blocks the sites, and a week later he unblocks them.
+
+It's the swept and empty house Jesus told of. A man drives the Little Monster out by force and leaves the room swept and ready, and he comes back with company.
+
+Some men are sorry to hear it's easy. They wanted a war, with long nights, a clenched jaw and a medal at the far end. A pipsqueak gives no medals. And nobody wants it on his gravestone that he fought his own hand for fifty years.
+
+![](images/illustrations/willpower-armor-for-a-pipsqueak.png){.illustration width=80%}
+
+#### The first attempts {-}
+
+It takes years to realize you're hooked, thanks to one stubborn illusion. We assume men keep the habit because they enjoy it. So on the nights we plainly don't, we figure we could quit any time. "I don't even like it that much. I could drop it tomorrow." That's the confidence trap. Somehow tomorrow is never the day you want to.
+
+After a few failed attempts, a man falls back on hope. One morning, he tells himself, he'll just wake up and not want it anymore. Stories feed the hope. "My cousin just stopped. Got married and never thought about it again." Look into those stories and they're never that simple. Either he'd been working up to it for a year, or something scared him. Nobody drifts out of this trap by accident. **It won't happen unless you make it happen.**
+
+#### Why willpower is so hard {-}
+
+Now watch the Willpower Method at work.
+
+For most of our lives we shove it in a drawer: "I'll deal with it later." Then something jolts a man into an attempt. He knows he'd be better off without the habit. That was never in doubt. What trips him is the belief that he's making a sacrifice. He can't say what he's giving up. He just feels that, in good times and bad, the habit *helps*. It's an illusion, but a strong one.
+
+On top of that sit the lies he's soaked up from the world, and on top of those sits the heaviest lie of all: that quitting is terrible. He's heard about the man ninety days clean who still thinks about it every hour. He's heard about the man who says it's been a nightly war for fifty years. Most likely he's lived some of those stories himself.
+
+So he doesn't start out thinking, "Wonderful! I don't have to do this anymore!" He starts in dread, like a man staring up at a cliff with no rope. He texts his accountability partner: "Pray for me. This month is going to be rough." Most attempts are beaten before they begin.
+
+![](images/illustrations/willpower-the-cliff.png){.illustration width=80%}
+
+Say he gets through the first few days. He feels brighter, with a little more spring in the mornings. And the reasons that made him stop are already fading.
+
+Fighting wears a man down, too. Every night he holds out by force, the tank runs lower for the next.
+
+![](images/illustrations/willpower-tank-runs-low.png){.illustration width=80%}
+
+Meanwhile the Little Monster hasn't been fed. His hunger doesn't hurt. A sniffle that mild, you wouldn't mention. But that hunger's enough to set the Big Monster talking, and three days ago this man was listing every reason to stop. Now he hunts, just as earnestly, for a reason to start:
+
+- "Life's short. There are worse sins."
+- "I can't think straight. I'm snapping at everyone. I can't do my job like this."
+- "God made men this way. He can't expect the impossible."
+
+And he gives in.
+
+Then comes the strangest minute of all. Real relief, because the Little Monster has been fed and stopped banging. And in the same minute, the flatness, and the old question: *why did I do that?* He draws the obvious conclusion. He's weak. No willpower.
+
+It wasn't only weakness. He changed his mind. At that moment he believed he was suffering, that the habit would end the suffering, and that there was something in it for him after all. Given that, going back was perfectly logical. His will was tired, yes. But he was also running on false information, and that part this book can fix.
+
+Here's the false information in one line. "What's the point of a clean conscience if I'm miserable?" Fair question, and the answer is that you won't be. A life without the habit isn't gray and twitchy. The willpower man's misery doesn't come from the Little Monster, who's tiny. It comes from believing he's given something up. So he feels deprived, and feeling deprived is a strain all by itself. Under strain the old voice says "go on", and now he can't. So he feels more deprived still.
+
+That's why nobody here is asking you to hold out. When he bangs tonight, you can carry the plate up. There's no rule against it, and nobody's keeping score. The only question worth asking is whether you need to. Scratch the itch if you like. Just remember who wrote that prescription. Dr. Scratchmore would be thrilled.
+
+That's the method at its best. Now add a scoreboard.
+
+<!-- SOURCES (Chapter 11): every quote below is from the research files; check each against its page before publishing.
+- "only not yet." (Book 8, ch. 7, §17; the full prayer is quoted in Chapter 2) / "tomorrow, and tomorrow?" (ch. 12, §28; spelling as in the Project Gutenberg text) / "Thus did my two wills, one new, and the other old, one carnal, the other spiritual, struggle within me; and by their discord, undid my soul." (ch. 5, §10) — Augustine, Confessions, tr. E.B. Pusey (public domain), https://faculty.georgetown.edu/jod/augustine/Pusey/book08. The chain and the "iron will" are quoted in Chapter 2 and only referred to here.
+- "difficult for most, yet achievable." / "Resetting means restarting their challenge beginning with day one and starting again." — NoFap, "Rebooting basics", https://nofap.com/?p=6058 (first is from "Ninety days is a challenge duration that is difficult for most, yet achievable."). The book calls NoFap "the big online movement" without naming it.
+- "Don't be in perpetual recovery, or become a serial-relapser." — Phineas 808, "16 Principles of Recovery" (RebootNation, reproduced on YBOP), https://www.yourbrainonporn.com/tools-for-change-recovery-from-porn-addiction/rebooting-advice-observations-from-successful-rebooters/16-principles-of-recovery/
+- "I realized something that I was obsessing over my sin." / "What you set your gaze upon will disciple you." — Ezekiel ("Brother Zeke"), We Need to Talk, "How Mast*rbation Had Me Bound but God", https://www.youtube.com/watch?v=mppw_mrhlIY (auto-captions; research/round2/sources-log.md) (the two-week streaks: "I go on a streak of two weeks and I have success. And then I fail.")
+- "Day 1 of quitting." / "Like this comment so I always get reminders!" — a pattern of comments under Nick Jones, "How I Defeated Lust After 19 Years Of Struggling", https://www.youtube.com/watch?v=vKgjvAP-zrQ (several commenters, 1.2K and 761 likes; used as a pattern, not one man's quote; research/round2/sources-log.md)
+- "You need to stop 'keeping scores' as a way to gauge how delivered you are." — YouTube commenter under "How Mast*rbation Had Me Bound but God", https://www.youtube.com/watch?v=mppw_mrhlIY (research/round2/sources-log.md) (122 likes)
+- "no matter how much willpower that I've had" / "me on my bed disgusted with myself" — Jotivation, "How God SAVED Me From My P*rn Addiction (MY TESTIMONY)", https://www.youtube.com/watch?v=dwFpVHZWxDg (auto-captions; as captioned: "no matter how much willpower that I've had ... it always resulted in the same outcome me on my bed disgusted with myself"; porn-focused)
+- "Every time I think I've escaped this sin, it comes back at me like a bite of a snake." — YouTube commenter under Nick Jones, "How I Defeated Lust After 19 Years Of Struggling", https://www.youtube.com/watch?v=vKgjvAP-zrQ (research/round2/sources-log.md) (3.1K likes)
+- "I've fasted and I've prayed but is even worst now" (5 Aug 2016) / "I've tried al that I cn possibly do to stop but it's al in vain it's been 6 years now." (4 Aug 2016) — Ohenebah Ntim, Covenant Eyes comments, https://www.covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-6/
+- "Every time I failed to shake the affliction I became more and more depressed and my faith was severely stunted." — anonymous man, 19, ChristianAnswers.net, https://christiananswers.net/love/story-m-mast13.html
+- "All other ways of mortification are vain, all helps leave us helpless; it must be done by the Spirit." — John Owen, The Mortification of Sin (1656), as quoted at https://www.kevinhalloran.net/john-owen-quotes-the-mortification-of-sin/ (confirmed in the CCEL full text). "A man may easier see without eyes, speak without a tongue, than truly mortify one sin without the Spirit." — same work, ch. 8, https://www.ccel.org/ccel/o/owen/mort/cache/mort.txt (research/round2/classics.md)
+- "your willpower will fail you every single time." — FitXFearless, "Become Addicted To Discipline With These 6 Strategies", https://www.youtube.com/watch?v=RvOgtkyjJc0 (auto-captions; research/transcripts/fitxfearless-RvOgtkyjJc0.md; source: "Don't rely on your willpower cuz your willpower will fail you every single time." In context he means "remove the temptation instead".)
+- "I thought I had Kicked the habit but the habit came back." — Gretel, Covenant Eyes comments, 11 Sep 2018, https://www.covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-1 (the book says "one commenter")
+- Paraphrase, not quoted: the man who set himself five years and fell at day 280 — NoFap forum, 10 Nov 2026 (quoted in Chapter 5; see its SOURCES). This replaces the "two years ... back at the bottom by the weekend" line, which rested on a video title only. The "old saint who says he's battled it for fifty years" is loosely based on brighthouse98, TalkJesus forum, 15 May 2024 (still struggling at 70), https://www.talkjesus.com/goto/post?id=472239.
+- Paul "beaten, shipwrecked and stoned" — 2 Corinthians 11:25, not quoted.
+- "the more you fight the more you fail and the more you fail the more your brain is learning we're not going to win this might as well give up" — Dr Alok Kanojia ("Dr. K", psychiatrist), HealthyGamerGG, "How Quitting P*rn Can Be Dangerous", https://www.youtube.com/watch?v=uEEfeSuD_Po (auto-captions, checked against research/transcripts/healthygamer-uEEfeSuD_Po.md; research/round3/findings.md)
+- "willpower is a diminishing resource so the more you use it the less you have to resist" — Dr Alok Kanojia ("Dr. K", psychiatrist), HealthyGamerGG, "How to Kick Your P**n Habit in 35 Minutes", https://www.youtube.com/watch?v=QJvHglNMsqc (auto-captions, checked against research/transcripts/healthygamer-QJvHglNMsqc.md; research/round3/findings.md)
+- Scripture (World English Bible): Romans 7:15 (second sentence of the verse); Romans 7:19; Romans 7:24–25 (first sentence of v. 25).
+-->
+
+<!-- 2026-11-19 listener's pass: the willpower quote became the book's own plain sentence (it was an unnamed attribution and the science behind it is contested; source still listed above); the counter is dated to the 2010s and NoFap is named in place. -->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
+
+<!-- 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md), callback added: one short paragraph: willpower is the sword with no fire. -->
+
+<!-- 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): reader report 6: one honest clause for the man with many failed attempts. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): the 'confidence trap' paragraph moved from the opening into 'The first attempts'; 'fighting wears a man down' moved to after the first few days; one lead-in sentence added before the 'clean conscience' question; nothing cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-27 PROOF LOOP (James, tempted: 'I CAN watch it, but do I really need to feed that little monster?'; wants light reminders sprinkled through the book: you can, nobody is stopping you, the urge is the Little Monster asking, no pressure, no force). One short reminder added here, worded differently in each chapter. Never a vow, never willpower. -->
+
+<!-- 2026-11-28 (James: the quack doctor image sticks; name him and give light reminders; DSM-5 vs ICD-11; a counselor who said it wasn't that bad and cheered a threesome idea, told as an anonymous archetype). Dr. Scratchmore named in The World's Lies and called back here. ICD-11 6C72 Compulsive sexual behaviour disorder (WHO, adopted 2019); DSM-5 (2013) has no porn or sex addiction diagnosis. -->
+
+
+## Previous text of chapters/11b-the-counter.md
+
+(Saved whole on 2026-12-01, before the Part Five rebuild.)
+
+### The Counter {#the-counter}
+
+One feature of the Willpower Method does more harm than all the rest, and since the 2010s it's been built into the phone.
+
+Pass a driving test, and you know the moment you've passed, because the examiner tells you. On the Willpower Method nobody tells you. The plan is: "If I can just go long enough without it, the wanting will stop." How long is long enough? Nobody knows. So you count. A climbing number feels like proof. Look at what it's really measuring.
+
+NoFap has made a ritual of counting. There are day counters and badges. There's a ninety-day target that its own site describes as "difficult for most, yet achievable." When a man falls, he performs the routine the site calls a reset: "Resetting means restarting their challenge beginning with day one and starting again."
+
+Think about what a counter measures: the distance from the last time you did it. Every morning it points you straight back at the habit you're trying to leave. A man with a streak tends to think about it more than a man without one. He's keeping score.
+
+And who counts days? A man scratching lines on a cell wall. Prisoners count days. Free men lose count.
+
+![](images/illustrations/counter-cell-wall.png){.illustration width=80%}
+
+Ask a man who used to bite his nails how many days it's been. He couldn't tell you. Every number on that counter says "day forty of doing without", and a man doing without has already decided he's losing something.
+
+Then there's the reset. One slip on day sixty-one and the screen says zero. Sixty-one days, gone! So what does the man at zero do? Most often he thinks, "Well, it's ruined now," and burns the whole weekend, then starts counting again on Monday. The counter turned one bad night into three. A man who'd quit for good and stumbled would pick himself up the same hour. The man with a counter has to climb back up from the bottom of the hill.
+
+![](images/illustrations/counter-back-to-zero.png){.illustration width=80%}
+
+A man who counts is a man who waits. And while he waits, the questions come:
+
+- "How long is this going to last?"
+- "Will I ever enjoy a quiet evening again?"
+- "Will I ever sleep properly?"
+- "What will I do the next time everything goes wrong?"
+
+He's waiting for things to get better, and while he mopes, the habit he's given up grows more precious by the day. Much of what the miserable men on those forums suffer is doubt.
+
+#### Meanwhile, on day forty {-}
+
+Back to our man on his streak. Something really is happening to him, though he can't feel it. If he lasts a few weeks, the Little Monster starves. The itch is so slight he never notices it fade.
+
+Around then he feels he's beaten the habit. So he allows himself one, to prove the point, and the Little Monster gets his first meal in weeks. The man had been out, and he's walked back in.
+
+Some men do get out on willpower. But listen to how they tell it. Long and bitter, because the lie was still in their heads the whole time. The Little Monster had been starved quiet for months and they were still moping. At last they realized they weren't going to give in, the moping stopped, and life went on perfectly well.
+
+Many more fail than succeed that way. And some who succeed stay fragile for life, because a corner of them still believes the habit had something to give. That's how a man can be ten years clear and fall in one bad week.
+
+The most honest account of all this was written two thousand years ago, by a tougher man than you or me. He lost too.
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 11-the-willpower-method.Rmd; the source notes for everything here are in that file. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): the empty 'So' before the list of questions replaced by a sentence that states the link from counting to waiting. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+#### Two wills {-}
+
+If you want the Willpower Method described by someone who wasn't selling an app, read Paul. In Romans 7 he writes:
+
+"For the good which I desire, I don't do; but the evil which I don't desire, that I practice."
+
+No man has written a more honest sentence about himself. And Paul was no weakling. He was beaten, shipwrecked and pelted with stones, and he kept going. If grit were the cure, he had more than you or I ever will. Yet when his will went up against his own flesh, he lost, and he said so.
+
+There are two wills in you. One wants to be free, and the other wants one more night. The Willpower Method sends the first to beat the second, every day, for good. But it's all one man. You're arm-wrestling yourself, and whichever arm wins, you're the one who's tired. One commenter wrote a line that thousands of other men liked: "Every time I think I've escaped this sin, it comes back at me like a bite of a snake."
+
+![](images/illustrations/two-wills-arm-wrestling.png){.illustration width=80%}
+
+These men aren't lazy and they aren't faithless. They tried as hard as anyone could, and trying harder was the one thing that couldn't work.
+
+Now look at how Paul ends the chapter. "What a wretched man I am! Who will deliver me out of the body of this death? I thank God through Jesus Christ, our Lord!"
+
+His question isn't "*how* shall I try harder?" It's "*who* will deliver me?" The answer is a person and a gift, and it comes with a shout of thanks. He never mentions a technique.
+
+If you're not a believer, part of this holds without the theology. The war between two wills doesn't end when one finally wins. **IT ENDS WHEN ONE OF THEM IS GONE.** The will that wants "one more night" lives entirely on the belief that the night has something to offer. Take away the belief and there's no second will left to fight. That's what this book is doing, a chapter at a time. For a believer, that's the work Paul gave thanks for. The one who delivers does it, and this book only clears the ground.
+
+##### Why he really keeps it {-}
+
+The few seconds at the end feel good, and they're not why a man keeps the habit. He keeps it to stop the banging. We call the whole thing enjoyment because the alternative is too insulting to face: twenty years spent on something that gives us nothing. That's why most of it happens half-asleep, on autopilot, in the dark. A man at this habit is content only while his mind is somewhere else.
+
+The Willpower Method gets self-control wrong. It thinks self-control means holding a door shut for life, with something heavy leaning on the other side. That's not self-control. That's a siege, and sooner or later the man's arms give out.
+
+![](images/illustrations/two-wills-the-siege.png){.illustration width=80%}
+
+A soldier who spends every watch wrestling the bottle isn't fit for duty.
+
+He's only dry.
+
+Real self-control looks different. There's nothing leaning on the door. The man opens it and shuts it as he pleases, and half the time he forgets it's there.
+
+The old Christians who say a man must keep watch his whole life are right. Peter, one of the twelve men closest to Jesus, said, "Be sober and self-controlled. Be watchful." But a watchman doesn't wrestle the door every night. He knows what's out there, and he isn't afraid of it.
+
+![](images/illustrations/two-wills-the-watchman.png){.illustration width=80%}
+
+The habit feeds the Little Monster. The lies are the Big Monster. Starve the first, clear out the second, and you'll have **NEITHER THE NEED NOR THE WISH** to go back to any of it.
+
+Some men hear all this and choose what sounds like the sensible middle road. It's the worst road of the lot.
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 11-the-willpower-method.Rmd; the source notes for everything here are in that file. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). No longer denies the pleasure. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/12-beware-of-cutting-down.md
+
+(Saved whole on 2026-12-01, before the Part Five rebuild.)
+
+### Beware of Cutting Down
+
+> "But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
+>
+> — Romans 13:14
+
+Sooner or later almost every man in the trap tries setting himself a limit.
+
+Sometimes he means it as a stepping stone: "I'll ease off gradually, and then I'll stop." Sometimes he means it as a truce with the Little Monster: "I'll never be rid of you, so let's agree on terms." It nearly always follows a failed attempt to stop outright. A few days in, the man cracks, and the next morning he says something like this:
+
+"Never again is too much to ask. So from now on it's Saturdays only. Or only in the shower. Or only from my own head, with no screen. If I can hold it there, I'll trim it further, and one day it'll just fade out."
+
+You may be living on one of these deals already. "Only without porn" is a limit. So is "only the tame videos", and so is "I'll look, but I won't touch".
+
+One man tried such a deal for Lent, the forty days before Easter when many Christians give something up. He dropped porn and kept masturbation. He found he couldn't do the one without thinking about the other. A smaller meal is still a meal, and the Little Monster is still being fed.
+
+![](images/illustrations/cutting-down-one-crumb.png){.illustration width=80%}
+
+A limit sounds like the grown-up option. It keeps plenty of men chained for life. Four things happen to the man who sets one.
+
+1. **He pays twice.** He's still feeding the Little Monster, so the itch never dies. He also thinks about the habit more than he ever did, so the lies get more to work with.
+2. **He wishes his life away.** Monday to Friday become a corridor he has to walk down. He's a grown man counting sleeps until Saturday.
+3. **He carries the itch all week.** Before the limit, he gave in when the urge came, and the restlessness at least eased for a while. Now he drags it behind him six days out of seven. He gets short with his wife and kids and can't think why.
+4. **Every time becomes "special".** Before, most times were automatic. He barely noticed them, and he certainly didn't treasure them. Now that he's waited six days, Saturday night feels like Christmas.
+
+Look hard at number four, because the whole trick is in it. Most of the relief isn't in the act. It's the itch ending. The longer the itch nags, the bigger the relief, and the surer he is that he's enjoying something. He's turned a dull routine into a treat by making himself suffer for it first.
+
+With a limit, the habit's always on offer, because Saturday's always coming. The Little Monster never hears that the kitchen has closed. He just learns the opening hours, and he sits by the door all week.
+
+![](images/illustrations/cutting-down-opening-hours.png){.illustration width=80%}
+
+The hard part of stopping was never the flesh. It's the lie that the habit is a comfort or a reward, and cutting down props that lie up. A man living by a limit ends up convinced the most precious thing in his week is five minutes on a Saturday night. He set out to shrink the habit, and he's made it the center of his calendar.
+
+#### Less is not less {-}
+
+Many men believe that the less they do it, the less they'll want it.
+
+The reverse is true. The wait makes it sweeter, and soon the old favorites aren't enough. He "needs" something a little stronger to make the long wait worth it. That's how a man who swore he'd only ever use his imagination ends up back on his phone.
+
+You can test this without changing anything. Think back to the days you did it twice. How was the second time? Flat and pointless, more than likely. Now think of a time you'd gone ten days without and then gave in. Fireworks.
+
+Same act. Same hand. The only thing that changed was how long you'd been kept waiting. If a thing were truly good, it'd still be good the second time. A second helping of mashed potatoes is still mashed potatoes.
+
+Is the Saturdays-only man in control of anything? He spends six days out of seven in a quiet fight, and the seventh losing it by appointment. His logic doesn't hold, either. Either there's something real in the habit or there isn't. If there is, why wait a week for it? If there isn't, why do it at all?
+
+#### Willpower for life {-}
+
+An appetite that's fed, even a little, comes back asking for more. It never asks for less. So to hold the line at once a week, a man has to push back against the pull every day until he dies.
+
+**Cutting down means willpower for life.**
+
+If you had that kind of willpower to spare, you'd have stopped years ago. Stopping completely is far easier, and it hurts far less.
+
+A limit is indulgence with a schedule.
+
+![](images/illustrations/cutting-down-dinner-by-appointment.png){.illustration width=80%}
+
+The same goes for every half-measure dressed up as progress. Edging is one. A man goes right up to the end and stops, and tells himself, "At least I didn't finish." He's kept the engine revving for an hour. Looking without touching is another. So is touching without looking. So is "just checking". They're all ways of cutting down. One man who'd tried edging left this for the men coming after him:
+
+> "Don't edge. Really. Don't do it. It's the absolutely worst thing to do."
+
+Under one man's testimony, a commenter put this whole chapter in one sentence. God had told him, he wrote, that he couldn't kill something he continued to feed.
+
+This is what Paul means when he tells the Romans to "make no provision for the flesh". "Saturdays only" is a provision. It's a standing reservation: table for one, every Saturday, name on the list. Paul doesn't say to make a smaller provision. He says to make none.
+
+That verse has a history. Augustine, the man who prayed "only not yet," sat one day in a garden in Milan, sick of himself. From next door he heard a child's voice chanting, "Take up and read." He picked up a book of Paul's letters and read the first lines his eyes fell on. They were this verse: "put on the Lord Jesus Christ, and make no provision for the flesh".
+
+He wrote that he had no wish to read any further, and no need to. "Not yet" was over that afternoon.
+
+![](images/illustrations/cutting-down-augustine-garden.png){.illustration width=80%}
+
+Remember:
+
+**DON'T CUT IT DOWN. CUT IT OUT.**
+
+That's where you're headed. For now you're not on a diet. He bangs, and you're free to go up. Just remember who's the hungry one here, and who's the grown man.
+
+That leaves the smallest request of all: just once. The answer to it comes from a strange place, a book about stalkers.
+
+<!-- ADDED 2026-11-19 (pastors' review): Augustine in the garden, Confessions Book 8, chapter 12 (Pusey translation: "Take up and read"; "No further would I read; nor needed I", paraphrased here). The verses he read were Romans 13:13-14. "Give me chastity and continency, only not yet" is Book 8, chapter 7, as in Chapter 2. Lent explained. "Carry on as normal" removed.
+-->
+
+<!-- SOURCES (Chapter 12): every quote below is from the research files; check each against its page before publishing.
+- "Don't edge. Really. Don't do it. It's the absolutely worst thing to do." — user quote on YBOP, https://www.yourbrainonporn.com/book/age-20-much-more-confident-better-mood-made-more-friends-in-last-month-than-prior-2-years/ (cited in YBOP's edging FAQ, https://www.yourbrainonporn.com/rebooting-porn-use-faqs/what-if-i-masturbate-edge-or-watch-porn-without-orgasm/)
+- "I noticed I couldn't MO without thinking about P" — NoFap forum, "Over 100 days of NoFap", 28 Jul 2014, https://forum.nofap.com/index.php?threads/over-100-days-of-nofap.18284/ (he gave up porn but kept masturbation for Lent; research/round2/sources-log.md)
+- "Sometimes I only 'checked' if my body response for touch." — a reader of EasyPeasy, talkingsober.com, "Easypeasy - is it worth?", https://talkingsober.com/t/easypeasy-is-it-worth/189461 (research/round2/easypeasy-readers.md)
+- "if he moed no matter how light he would struggle in bed and so he needed to stop completely" / "MO or a healthy relationship" — a woman on the NoFap forum, "Curing ED (caused by death grip)", 2017–18, https://forum.nofap.com/index.php?threads/curing-ed-caused-by-death-grip.137811/ (fuller lines: "My ex had severe DE from death grip and if he moed no matter how light he would struggle in bed and so he needed to stop completely and did not want to so I ended things." / "that's a choice they have to make MO or a healthy relationship."; research/round2/death-grip.md). The "gentle retraining" advice is described, not quoted (Noah Church and others, same file).
+- "GOD TOLD ME I COULDN'T KILL SOMETHING I CONTINUE TO FEED!" — YouTube commenter under "How Mast*rbation Had Me Bound but God", https://www.youtube.com/watch?v=mppw_mrhlIY (research/round2/sources-log.md)
+- "Most people cannot conquer lust until they stop masturbating for a time" — Johnathan Arnold, "Is Masturbation a Sin?", Holy Joys, 11 Apr 2026, https://holyjoys.org/is-masturbation-sin/ (note "for a time": Arnold may mean a fixed period; the book uses it for "stop, don't cut down". Check the context.)
+- "Employing radical measures is the path to life, while indulging sin is the path to hell." — Heath Lambert, Finally Free (Zondervan, 2013), p. 63, as quoted at https://www.desiringgod.org/articles/20-quotes-from-finally-free (the book is about pornography; the chapter says so)
+- "only not yet" — Augustine, Confessions, Book 8, ch. 7, E.B. Pusey translation (public domain), https://faculty.georgetown.edu/jod/augustine/Pusey/book08 (full line quoted in Chapter 2)
+- Callbacks, not quotes: the smoker on the plane (Chapter 3); edging defined as in YBOP's FAQ, in the book's own words.
+- "two times throughout the day where they are allowed to watch pornography" — Dr Alok Kanojia ("Dr. K", psychiatrist), HealthyGamerGG, "How Quitting P*rn Can Be Dangerous", https://www.youtube.com/watch?v=uEEfeSuD_Po (auto-captions, checked against research/transcripts/healthygamer-uEEfeSuD_Po.md; research/round3/findings.md; a harm-reduction step for severe cases, about pornography; "most severe cases" follows the research summary)
+- Scripture (World English Bible): Romans 13:14.
+-->
+
+<!-- 2026-11-19 listener's pass: the unnamed-pastor paraphrase was cut; its one good line stays in the book's own voice. -->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
+
+<!-- 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md), callback added: one sentence: a smaller head is still a head. -->
+
+<!-- 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): reader report 2: the two-questions passage repeated point four of the list above it and is cut; one opening sentence merged. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The Big Monster is never fed and doesn't grow. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): 'A limit is indulgence with a schedule' moved up from after the edging quote to just before 'The same goes for every half-measure'; nothing cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-11-27 PROOF LOOP (James, tempted: 'I CAN watch it, but do I really need to feed that little monster?'; wants light reminders sprinkled through the book: you can, nobody is stopping you, the urge is the Little Monster asking, no pressure, no force). One short reminder added here, worded differently in each chapter. Never a vow, never willpower. -->
+
+
+## Previous text of chapters/12b-do-not-negotiate.md
+
+(Saved whole on 2026-12-01, before the Part Five rebuild.)
+
+### Do Not Negotiate {#do-not-negotiate}
+
+A woman has a pursuer who won't stop calling. She ignores thirty messages. Then, worn out, she calls him back, only to tell him to leave her alone.
+
+She thinks she's ended it. Now listen to what he hears.
+
+He doesn't hear her words. He doesn't think, "She isn't interested in me." He thinks, "She called. Twenty-nine messages got me nothing, and the thirtieth got me her voice. So the price of her voice is thirty messages."
+
+It makes no difference what she said, or how angrily. She answered, and to him an answer is a prize. She meant to shut the door. She's shown him exactly how many times he has to knock.
+
+![](images/illustrations/negotiate-knocking-on-the-door.png){.illustration width=80%}
+
+That picture comes from Gavin de Becker, an American security specialist who spent his career guarding public figures from stalkers. He put it in a book called *The Gift of Fear*, in 1997. He has one rule for every kind of unwanted pursuit, and it's three words long.
+
+**Do not negotiate.**
+
+He gives the woman four instructions.
+
+- **Say it once, and say it outright.** She tells him that she has no interest in him and is certain she never will.
+- **Give no reason.** A reason is something he can argue with. If she says she doesn't want a relationship "right now", the only words he hears are "right now". A refusal with a condition attached is a discussion.
+- **Don't let him down gently.** A kindness that leaves the door open an inch is heard as hope.
+- **Then never answer again.** She doesn't answer the angry call, or the apology, or the "one last goodbye". She doesn't send a friend to warn him off. Any reply at all buys her weeks more of the same. "The way to stop contact", de Becker wrote, "is to stop contact." And if she's ever afraid of him, she goes to the police.
+
+De Becker himself reaches for the comparison this book needs. The pursuer, he says, is like an addict, and she's the drug. Small doses don't wean him. They keep him hooked. The only cure is none at all.
+
+#### Your own stalker {-}
+
+You have a stalker of your own. De Becker's clients were famous people, the kind a stranger fixes on and won't leave alone. In this story you're the famous one, and you have a fan.
+
+**The Little Monster is the stalker.** Upstairs he bangs on the floor. Stop feeding him, and he'll use the telephone. He's the caller who can't take no for an answer, and every urge is one more voicemail from him.
+
+![](images/illustrations/negotiate-let-the-caller-call.png){.illustration width=80%}
+
+Every "just once" is you calling him back. It makes no difference that you only meant to quiet him. He learns just as the stalker learns, and all he learns is this: nagging gets fed. Hold out ten days and then give in, and you've taught him the price: ten days of nagging. Next time he'll nag for eleven, and whistle while he does it.
+
+Her four instructions are yours, word for word.
+
+- **Say it once, and say it outright.** It's one plain No, with no hope left in it.
+- **Give no reason.** Tell him you're too tired tonight, and he'll be back when you're rested. You don't owe an itch an explanation.
+- **Don't let him down gently.** "Only this week" and "only on Saturdays" are a door left open an inch, and he hears them as hope.
+- **Then never answer again.** Arguing with him is contact. Bargaining with him is contact. Even telling him to go away is contact. When he calls, let it ring.
+
+There's one difference, and it's all in your favor. Her pursuer may be dangerous. Yours isn't. The Little Monster isn't ten feet tall. He's a pipsqueak. He has to stand on a chair to reach the telephone. His only weapon is a whine.
+
+![](images/illustrations/negotiate-on-a-chair.png){.illustration width=80%}
+
+He's an itch, about as strong as a tag scratching the back of your neck. He can't hurt you. All he can do is ask. Men have crossed oceans and built cities, and then taken orders from this.
+
+If he's ever felt enormous, that was the fear of him, and fear can flatten a strong man.
+
+Nobody ever went back because the itch was unbearable. It isn't. If stopping has ever felt like torture, the itch wasn't doing it. The wanting was, and the belief that you were being denied something. Men go back because they believe "just once" will buy some peace. It buys another round of calls.
+
+So don't pick up. The cure is de Becker's: none at all. A caller who's never answered has nothing to learn. Once the Little Monster knows you won't answer, however many times he calls, he gives up. He rings a little less each day, and then he stops.
+
+So how does a caller like that ever get through?
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 13-just-once.Rmd; the source notes for everything here are in that file. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method M2: 'unbearable' contradicted the same chapter. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The Little Monster learns; he doesn't think in sentences. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/13-just-once.md
+
+(Saved whole on 2026-12-01, before the Part Five rebuild.)
+
+### Just Once
+
+> "sin crouches at the door. Its desire is for you, but you are to rule over it."
+>
+> — Genesis 4:7
+
+#### Three times a man picks up {-}
+
+The Little Monster is a caller who won't stop ringing, and a caller nobody answers gives up. So he gets through one way only. A man picks up, just once. That's all "just once" has ever been. It turns up three times in a man's life.
+
+The first is the very first time. No boy ever signed up for twenty years. He signed up for once, and the caller's had his number ever since.
+
+The second comes mid-attempt. A man is four days in and doing great. Then a rough week hits, or a funeral, or a layoff, and he picks up once to get through it. That attempt is over. Look back at your own. A hundred nights didn't beat most of them. One did.
+
+The third is the cruelest. A man's been free for months, or years. The calls stopped long ago. He picks up once to prove he doesn't need the habit anymore, or just to see. It proves the opposite.
+
+Men say afterward that the habit "came back". Nothing came back. He picked up.
+
+#### What answering buys {-}
+
+So what does a man get for picking up?
+
+If the Little Monster's still hungry, a few minutes of quiet, and a lesson for the caller in how many times to ring. If he's long since starved quiet, there's no itch to relieve. The man gets a few seconds, then ten flat minutes, and feels like a fool.
+
+Then the flatness lands. It's so grim he's dead sure nothing this miserable could ever hook him again.
+
+It already has.
+
+Within a day or two the pull for another one arrives. That's the chaser. The caller got through, and now he's ringing again.
+
+John Owen, an English pastor, wrote in 1656 that sin "aims always at the utmost". The caller never wants one. He asks for one to get the rest.
+
+#### What the message says {-}
+
+If answering buys so little, why does anyone answer? Because of the message. The caller can't speak. He's only an itch. The old lie does his talking.
+
+You know the voice. Just one more time. Just one more video, and then you can get back to your purpose. It always sounds so reasonable.
+
+The message is always about one special time. The one after a week away on business. The one after the fight. The one on the night your wife turns over and says she's tired. The one video. The one you've "earned".
+
+Notice what it never says. "Go back to doing this every night for another twenty years." No man would take that deal. So it offers one, because one is the only size it can sell.
+
+Get this fixed in your mind: JUST ONCE DOES NOT EXIST. It's a chain, and each link is forged by the one before.
+
+![](images/illustrations/just-once-the-chain.png){.illustration width=80%}
+
+The myth of the rare special occasion also keeps men moping after they've quit, like a man who's moved to a new town and keeps driving past his old address.
+
+#### One little look {-}
+
+Sometimes the offer comes smaller still. Not once, only a look. A scroll past one certain account, one quick search, a minute of "just touching, not finishing". This finishes off plenty of men on the Willpower Method, three or four days in.
+
+Often the little look is a letdown, and the man is delighted. "That did nothing for me. I must be losing interest." Wrong. The few seconds were never the point. He did it to feed the Little Monster, and that scrap tasted like a steak after four days of starving. The man didn't notice. The Little Monster did.
+
+The little look is also the caller getting his answer. Every call the man let ring taught the caller nothing. The one he picked up taught him to keep ringing.
+
+Job, the suffering man of the Old Testament, had the right idea. "I made a covenant with my eyes", he said; "how then could I look lustfully at a young woman?" He didn't promise to look a little. He made a covenant not to. King David took one long look from a rooftop, and you know what it cost him.
+
+#### How to leave it unanswered {-}
+
+Here's how a man lets it ring.
+
+Never picture the single, harmless time. It's a fantasy in every sense. See the whole chain instead. Thousands of secret nights. Thousands of flat ten minutes afterward. A secret carried into every room you walk into, and the years of your strength poured down a drain. Why choose that, when you could be free?
+
+And when the voice comes, remember the four instructions. The first is said only once, and then it's said for good. The other three are how it stays said. Give no reason. Don't let him down gently. Never answer again. You don't have to win the argument, because there isn't one. A man who's debating whether tonight is an exception has already picked up the phone.
+
+A man who got out called the whole business "just a poisoned cookie." That's the difference between the two methods. The willpower man stands in front of the cookie, telling himself not to take it. You've seen it's poisoned. You don't have to resist it. You just don't eat it.
+
+![](images/illustrations/just-once-poisoned-cookie.png){.illustration width=80%}
+
+Don't let any of this frighten you. Any man can do it. It's absurdly easy, so long as you have three things straight:
+
+1. There's nothing to give up. There's only a great deal to gain.
+2. There's no harmless one. There's only the whole chain or none of it.
+3. When you give your answer, you give it once. After that, you don't reopen the question.
+
+#### At the door {-}
+
+None of this is new. The oldest warning about this caller is near the front of the Bible, in the story of the first two brothers.
+
+Cain and Abel were sons of Adam and Eve. Each brought an offering to God. God accepted Abel's and not Cain's, and Cain was furious. He hadn't done anything yet. He was only angry, and turning over what he might do. That's the moment God spoke to him. He told Cain that if he did well he would be accepted, and then gave him this warning: "sin crouches at the door. Its desire is for you, but you are to rule over it."
+
+Cain didn't listen. He took his brother out into the field and killed him.
+
+It's the stalker's picture, thousands of years before there was a telephone. Something is crouching at your door. It wants you. It won't go away because you ask it nicely. And Cain only had to open the door once.
+
+You are to rule over it. That doesn't mean wrestling him on the doorstep, or leaning on the door all night. He's only knocking. It means you don't open it, and once you've seen what's outside, you don't want to.
+
+And look at what's crouching there. It isn't a dragon. It's a pipsqueak with a telephone. Martin Luther was the monk who started the Protestant Reformation. He's said to have taught that if the devil won't leave any other way, you should jeer at him, because he can't bear scorn. So laugh at the caller all you like. Just don't fight him, and don't answer him.
+
+![](images/illustrations/just-once-crouching-at-the-door.png){.illustration width=80%}
+
+Don't open the door. James, one of the first leaders of the church, put it as a promise: "Be subject therefore to God. Resist the devil, and he will flee from you." That's no call to wrestle. To resist him is simply not to answer. He has nothing else.
+
+There's a smaller "just once" than any of these, and it's the one that gets most men. It takes two seconds.
+
+<!-- SOURCES (Chapter 13): every quote below is from the research files; check each against its page before publishing.
+- "Within seconds after cumming, the phase shift in mental acuity that I felt was simply astounding." — r/NoFap, "decided to relapse on purpose to see if my…", http://www.reddit.com/r/NoFap/comments/1d3k4w/decided_to_relapse_on_purpose_to_see_if_my/ (via YBOP, https://www.yourbrainonporn.com/rebooting-porn-use-faqs/what-is-the-chaser/; Reddit original not opened. The book reads the "phase shift" as a change for the worse and assumes "a long break"; check the thread.)
+- "the moment you taste it, it's like it opens you up into a world of junk food" — Ezekiel ("Brother Zeke"), We Need to Talk, "How Mast*rbation Had Me Bound but God", https://www.youtube.com/watch?v=mppw_mrhlIY (auto-captions; research/round2/sources-log.md)
+- "hey it's just one more time it's just one more video I mean you can get back to your purpose after" — Nick Jones, "How I Defeated Lust After 19 Years Of Struggling", https://www.youtube.com/watch?v=vKgjvAP-zrQ (auto-captions; he presents it as the tempter's voice; research/round2/sources-log.md)
+- "I found that the sin won't be satisfied with a small portion of my life, as time went it demanded a more dominant role." — N.D., 19, "Fighting the Temptation", ChristianAnswers.net, https://christiananswers.net/love/story-m-mast2.html (same man as in Chapter 1)
+- "Sin aims always at the utmost" — John Owen, Of the Mortification of Sin in Believers (1656), ch. 2, https://www.ccel.org/ccel/o/owen/mort/cache/mort.txt (public domain; research/round2/classics.md)
+- Term "chaser" — YBOP, "What is the chaser?" (same URL); introduced in Chapter 3.
+- Scripture (World English Bible): Song of Solomon 2:15. Note: the outline gives "spoil the vineyards"; the WEB wording used here is "plunder", which is verified against the WEB text, 2026-11-14.
+-->
+
+<!-- 2026-11-19 listener's pass: "the chaser" is now explained in place, since the listener has not met the word. -->
+
+<!-- ADDED 2026-11-19 (James's idea): section "Only an itch" with Gavin de Becker's point from The Gift of Fear (1997), the chapter on persistence ("I was trying to let him down easy"). PARAPHRASED, not quoted. As recalled, the passage says that when a woman gets thirty messages from a pursuer and finally returns his calls, whatever she says, he learns that the cost of reaching her is leaving thirty messages. James remembered the number as 63; the Author recalls thirty. NOT YET CHECKED AGAINST THE BOOK (the pages that carry the text could not be opened from this session). Check the number in a copy of the book before the audiobook is recorded. -->
+
+<!-- 2026-11-19 (James): the de Becker story now opens the chapter, with 'only an itch' beside it; the separate section 'Only an itch' was folded into the opening. The verification note above still applies. -->
+
+<!-- 2026-11-19 coherence read with 'Beware of Cutting Down' (James): one sentence squares the 'tiny itch' here with the misery described in the cutting-down chapter (the misery is the wanting, not the itch); the chaser line now picks up the caller picture from the opening. No change to the cutting-down chapter. -->
+
+<!-- 2026-11-19 (James: is everything in the right chapter?): the section "I'm just built this way" moved to 'Will It Be Harder for Me?', where the special cases are. Its source notes stay listed above. The closing fox passage has its own heading. -->
+
+<!-- 2026-11-19 VERIFIED against the book (James supplied a copy): Gavin de Becker, The Gift of Fear (1997), the chapter on persistence. The number is thirty: "When a woman gets thirty messages from a pursuer and doesn't call him back, but then finally gives in and returns his calls, no matter what she says, he learns that the cost of reaching her is leaving thirty messages. For this type of man, any contact will be seen as progress." His advice: "it needs to be said one time, explicitly"; "I suggest one explicit rejection and after that absolutely no contact". The one direct quotation in the text, "The way to stop contact is to stop contact", is verbatim. The earlier "not yet checked" note is superseded. -->
+
+<!-- 2026-11-19 (James): the opening is headed 'Do not negotiate', de Becker's own rule ("the one rule that applies to all types of unwanted pursuit: do not negotiate"), and the rule is also spoken in the body so a narrator who skips headings still says it. -->
+
+<!-- 2026-11-19 restructure (James: something off, and short). New shape: Do not negotiate (the caller and the itch); Three doors (how it gets in: the boy, the attempt, the free man); What one buys (nothing, then the chaser; John Owen's "aims always at the utmost", verbatim, source listed above); The special one (the voice only ever sells one); See the whole of it (the response, and the three things to have straight); The little fox. Nothing was cut. The old third point, "nothing different about you", went with the 'built this way' section to 'Will It Be Harder for Me?'. -->
+
+<!-- 2026-11-19 (James): de Becker's instructions to the woman are now set out in the opening (say it once and outright; give no reason; don't let him down gently; never answer again; the addict and the drug). All of it is PARAPHRASE in this book's own words except the one short line in quotation marks. The model rejection in his book is a full paragraph and is not reproduced; its sense is given in one sentence. Source passages, all in the chapter on persistence: "it needs to be said one time, explicitly"; "he hears only the words 'right now'"; "Conditional rejections are not rejections—they are discussions"; "you buy another six weeks of his unwanted pursuit"; "the stalker is the addict and his object is the drug. Small doses of that drug do not wean him, they engage him." "Go to the police" is this book's own addition. -->
+
+<!-- ADDED 2026-11-19 (James's idea): two paragraphs in 'Do not negotiate' addressed to the reader who is himself the caller, so that he sees himself as she sees him. The book's own words; firm, without contempt. -->
+
+<!-- 2026-11-19 (James): the application of de Becker's picture is now mapped out plainly: the Little Monster is the stalker; 'just once' is calling him back; arguing and bargaining are contact; the one plain No; never answered, he gives up and goes. The itch-size and 'torture is the wanting' sentences are kept inside the mapping. -->
+
+<!-- 2026-11-19 (James: don't gloss over it): the opening now spells out the pursuer's own reasoning after the thirtieth message. His thoughts are this book's dramatization of de Becker's point ("he learns that the cost of reaching her is leaving thirty messages"), not a quotation. -->
+
+<!-- 2026-11-19 (James approved): the little foxes (Song of Solomon 2:15) were replaced. The epigraph is now Genesis 4:7 (WEB, verbatim from the second sentence of the verse: "sin crouches at the door. Its desire is for you, but you are to rule over it."), and the chapter ends on James 4:7 (WEB: "Resist the devil, and he will flee from you."; the verse begins "Be subject therefore to God."). Both checked against the WEB text today. Neither verse is used elsewhere in the body of the book. The closing section is now "At the door". -->
+
+<!-- 2026-11-19 (James): the passage for the reader who is the caller now has its own heading, 'If you find yourself obsessed with a woman', opens by saying it is not for every reader, and gives its steps as a list. The Little Monster mapping follows under a new heading, 'Your own stalker', addressed to every reader. Wording otherwise kept. -->
+
+<!-- 2026-11-19 (James): the 'obsessed with a woman' section now turns on 'respect her decision', with three points (dignity; expect nothing, on her terms; scarcity thinking). Tightened so the section did not grow; this is not a chapter about stalking. -->
+
+<!-- 2026-11-19 whole-chapter coherence read (James): a duplicated sentence ('Small doses don't wean him. They keep him hooked.') now appears once; 'gives up and goes' is saved for the last section; 'locked doors' became 'furtive nights' so that every door in the chapter is the one the caller stands at. -->
+
+<!-- 2026-11-19 structural fix (James: the pieces didn't feel tied together). The caller is now the explicit spine and every section answers one question about him, with a hand-off line at its head: who he is (Do not negotiate; Your own stalker), when a man picks up (Three times a man picks up, formerly "Three doors"), what answering buys, what the message says (formerly "The special one"), how to leave it unanswered (formerly "See the whole of it"), and the oldest warning (At the door). "Door" is now used only for the door the caller stands at. The Cain story is told in place for a listener who doesn't know it (Genesis 4:3-8; "if he did well he would be accepted" paraphrases 4:7a; the quotation is WEB, verbatim). -->
+
+<!-- 2026-11-20 (James, five changes to a locked chapter, all at his request): (1) 'Your own stalker' now maps the woman's four instructions onto the Little Monster as a matching four-point list, replacing two looser paragraphs; (2) 'How to leave it unanswered' echoes the four; (3) James's line 'The Little Monster gives up once he knows that you won't answer, however many times he calls'; (4) the reader as the famous one a stalker fixes on; (5) 'At the door': the devil sends the Little Monster to distract, not defeat (James's own framing, his words tidied), with a version for the reader who doesn't believe, before James 4:7. No new quotations. -->
+
+<!-- 2026-11-20 (James): his image of the Little Monster's size added in 'Your own stalker' (not ten feet tall; ankle-high pipsqueak, no reach, could be punted the length of a football field; his only weapon is to annoy). Sized as a creature, with no word that mocks short people. -->
+
+<!-- 2026-11-20 whole-chapter read (James: coherence, humor, economy; 'the devil hates being mocked'). 'At the door' said 'he gives up' three times and gave the non-believer's version twice; each is now said once. Added: 'you have a fan'; 'Men have crossed oceans and built cities, and then taken orders from this'; the pipsqueak with a telephone; laugh at him but don't answer him. LUTHER: PARAPHRASE, not a quotation. The saying usually given is 'The best way to drive out the devil, if he will not yield to texts of Scripture, is to jeer and flout him, for he cannot bear scorn', attributed to Luther and printed as an epigraph to C. S. Lewis's The Screwtape Letters (1942). NOT CHECKED against Luther's own text; check before recording. -->
+
+<!-- 2026-11-20 (James): 'If you find yourself obsessed with a woman' now closes the loophole 'she never said no directly'. Slow replies, 'I'm busy' and silence are her no. The book's own words. -->
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). The first three sections (Do not negotiate; If you find yourself obsessed with a woman; Your own stalker) moved to the chapter before this one, 12b-do-not-negotiate.Rmd; their source notes stay listed here. -->
+
+<!-- 2026-11-20 quote check: the Luther line is a paraphrase of the saying widely quoted in his name ("The best way to drive out the devil, if he will not yield to texts of Scripture, is to jeer and flout him, for he cannot bear scorn"; C.S. Lewis used it as an epigraph to The Screwtape Letters). The book paraphrases and does not quote, and softens "texts of Scripture" to "any other way". Fine to record as it stands. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method H1 and pastor M7: 'the door stays shut' (a siege) became 'you don't open it'; James 4:7 is now quoted whole, with one line saying that to resist is not to answer. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (editor H2): 'Just One Little Look' (23-just-one-little-peek.md) was dissolved into this chapter as the section 'One little look' plus the poisoned-cookie paragraph in 'How to leave it unanswered'. The two devil paragraphs in 'At the door' were cut (the argument lives in 'Fit for Service'); Luther and James 4:7 stay. Cut text is in the pass's parked-H2 file. The dissolved chapter's source notes follow, unchanged. -->
+
+<!-- SOURCES (Chapter 23): every quote below is from the research files; check each against its page before publishing.
+- "in the past I 'cheat' very often" — a reader of EasyPeasy, talkingsober.com, https://talkingsober.com/t/easypeasy-is-it-worth/189461 (source: "in the past I 'cheat' very often - looked at 'soft' photos as alternatiive to get my body 'ready'."; research/round2/easypeasy-readers.md). This replaces the r/NoFap line "I looked up one word", which came from mirror listings with no permalink.
+- "you're most vulnerable to temptation when you're weak and when you think you're strong" — Craig Groeschel, Life.Church, "When the Urge Is Too Strong", https://www.youtube.com/watch?v=7xzzJ6uLnbQ (professional captions; research/round2/sources-log.md)
+- "just a poisoned cookie." — NoFap forum, "Aren't women amazing? 10 Months of NoFap" (username not confirmed), quoted on YBOP: https://www.yourbrainonporn.com/rebooting-accounts/rebooting-accounts-page-2/age-23-no-brain-fog-shyness-fading-more-motivation-creativity-feeling-connected-to-other-people-again-drive-to-leave-comfort-zone/ (source: "Porn is just a poisoned cookie."; he said it of porn, the book applies it to the habit)
+- Not quoted: David on the rooftop (2 Samuel 11:2).
+- Scripture (World English Bible): Job 31:1.
+-->
+
+<!-- 2026-11-20 structure pass (James: right sections in the right chapters, right sizes, one flow): Job's verse is now quoted in the body (Job 31:1, WEB, split around 'he said') in place of a pointer to the epigraph. -->
+
+<!-- 2026-11-20 (James): callback to the four instructions from 'Just Once' (say it once and outright; give no reason; don't let him down gently; never answer again), restated in place with no pointer back. -->
+
+<!-- 2026-11-20 (James, at printed Ch 44: emphasize that David's look ultimately cost the kingdom): new paragraph after the Job and David lines. Retold, not quoted: 2 Samuel 12:10 (the sword shall never depart from your house); 13:1-29 (Amnon, Tamar, Absalom); 15:13-30 (David flees Jerusalem, weeping, barefoot); 16:15 (Absalom in Jerusalem); 18:9-33 (Absalom's death). The later division of the kingdom is NOT claimed here, since Scripture ties that to Solomon (1 Kings 11). -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): pastor: 'and what he did next'. (The method check asked to cut this paragraph; it stays because James asked for it on 2026-11-20.) -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). Pleasure not denied; the Little Monster no longer whispers (the lie speaks). -->
+
+<!-- 2026-11-22: the closing hook now leads into the new chapter The First Touch; the old hook closes that chapter. -->
+
+<!-- 2026-11-22 SKEPTIC READ, stage 2 (an atheist who thinks marriage is rigged against men): trust runs both ways; the single man gets an argument that needs no wife; plain legs beside the God-only cures. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): two loose pronouns pinned to their nouns ('The man gets', 'The little look is'); empty 'So' dropped from 'Here is how a man lets it ring'. Nothing cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-01 SPLIT (split rule; about 1,800 words): The First Touch is its own chapter again (13b-the-first-touch.md), right after this one. -->

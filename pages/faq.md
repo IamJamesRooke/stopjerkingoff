@@ -12,7 +12,7 @@ Change the way you think about it, and stopping becomes easy. Most men try to qu
 
 ## Can I stop without willpower? {-}
 
-Yes, that's the aim of the whole method. Willpower means you still want it and you're holding yourself back, so every day feels like a loss and the urge wins in the end. When you no longer want it, you don't need willpower. [The Willpower Method](the-willpower-method.html) explains why gritting your teeth keeps failing, and [The Easy Way to Stop](the-easy-way-to-stop.html) explains what to do instead.
+Yes, that's the aim of the whole method. Willpower means you still want it and you're holding yourself back, so every day feels like a loss and the urge wins in the end. When you no longer want it, you don't need willpower. [The Counter](the-counter.html) explains why gritting your teeth keeps failing, and [The Easy Way to Stop](the-easy-way-to-stop.html) explains what to do instead.
 
 ## Why is it so hard to stop masturbating? {-}
 
@@ -40,7 +40,7 @@ You don't have to start a willpower campaign. Don't make a vow you'll break by F
 
 ## Should I cut down gradually? {-}
 
-No. Cutting down keeps the habit precious. You spend all day waiting for the time you've allowed yourself, and each one feels like a reward. It makes the trap tighter, not looser. See [Beware of Cutting Down](beware-of-cutting-down.html) and [Just Once](just-once.html).
+No. Cutting down keeps the habit precious. You spend all day waiting for the time you've allowed yourself, and each one feels like a reward. It makes the trap tighter, not looser. See [Saturdays Only](saturdays-only.html) and [Just Once](just-once.html).
 
 ## I've quit porn but I still masturbate. Is that enough? {-}
 

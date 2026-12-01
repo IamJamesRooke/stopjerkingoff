@@ -1,5 +1,7 @@
 # The First Touch {#the-first-touch}
 
+*A little, and then I'll stop.*
+
 It's morning. You wake up hard, as a healthy man does. Nobody's home, and you have half an hour.
 
 You don't decide anything. Your hand drifts down, only to adjust. One touch. Then a second, a little longer. It feels good, and better if it's been a while. Somewhere around the third, the question is over. You never said yes. You're just a man who doesn't want to stop.

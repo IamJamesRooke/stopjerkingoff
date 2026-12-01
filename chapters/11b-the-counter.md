@@ -1,106 +1,171 @@
+# (PART\*) The Wrong Ways Out {-}
+
 # The Counter {#the-counter}
 
-One feature of the Willpower Method does more harm than all the rest, and since the 2010s it's been built into the phone.
+*If I can just hold out long enough, the wanting will stop.*
 
-Pass a driving test, and you know the moment you've passed, because the examiner tells you. On the Willpower Method nobody tells you. The plan is: "If I can just go long enough without it, the wanting will stop." How long is long enough? Nobody knows. So you count. A climbing number feels like proof. Look at what it's really measuring.
+Most men try to quit the same way. They block the sites, grit their teeth and wait. Call it the Willpower Method. It's any way of quitting that leaves a man feeling he's sacrificed something.
 
-NoFap has made a ritual of counting. There are day counters and badges. There's a ninety-day target that its own site describes as "difficult for most, yet achievable." When a man falls, he performs the routine the site calls a reset: "Resetting means restarting their challenge beginning with day one and starting again."
+Its whole plan is that one sentence. Hold out long enough, and the wanting stops.
 
-Think about what a counter measures: the distance from the last time you did it. Every morning it points you straight back at the habit you're trying to leave. A man with a streak tends to think about it more than a man without one. He's keeping score.
+How long is long enough?
+
+## Nobody tells you {-}
+
+Pass a driving test, and you know the moment you've passed. The examiner tells you. On the Willpower Method nobody tells you. So the man counts.
+
+Since the 2010s the count has been built into the phone. There are day counters and badges and ninety-day targets. A climbing number feels like proof.
+
+Look at what it measures. A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak thinks about the habit more than a man without one. He's keeping score.
 
 And who counts days? A man scratching lines on a cell wall. Prisoners count days. Free men lose count.
 
 ![](images/illustrations/counter-cell-wall.png){.illustration width=80%}
 
-Ask a man who used to bite his nails how many days it's been. He couldn't tell you. Every number on that counter says "day forty of doing without", and a man doing without has already decided he's losing something.
+Every number on that counter says "day forty of doing without". A man doing without has already decided he's losing something.
 
-Then there's the reset. One slip on day sixty-one and the screen says zero. Sixty-one days, gone! So what does the man at zero do? Most often he thinks, "Well, it's ruined now," and burns the whole weekend, then starts counting again on Monday. The counter turned one bad night into three. A man who'd quit for good and stumbled would pick himself up the same hour. The man with a counter has to climb back up from the bottom of the hill.
+## Back to zero {-}
+
+Then there's the reset. One slip on day sixty-one, and the screen says zero. Sixty-one days, gone!
+
+So what does the man at zero do? Most often he thinks, "Well, it's ruined now." He burns the whole weekend and starts counting again on Monday. The counter turned one bad night into three.
 
 ![](images/illustrations/counter-back-to-zero.png){.illustration width=80%}
 
-A man who counts is a man who waits. And while he waits, the questions come:
+## Why holding out is misery {-}
 
-- "How long is this going to last?"
-- "Will I ever enjoy a quiet evening again?"
-- "Will I ever sleep properly?"
-- "What will I do the next time everything goes wrong?"
+Watch the method at work. He doesn't start out thinking, "Wonderful! I never have to do this again!" He starts in dread, like a man staring up at a cliff with no rope. He texts a friend: "Pray for me. This month is going to be rough."
 
-He's waiting for things to get better, and while he mopes, the habit he's given up grows more precious by the day. Much of what the miserable men on those forums suffer is doubt.
+![](images/illustrations/willpower-the-cliff.png){.illustration width=80%}
 
-## Meanwhile, on day forty {-}
+He still believes the habit gave him something. So every night without it is a night of doing without. He feels deprived, and feeling deprived is a strain all by itself.
 
-Back to our man on his streak. Something really is happening to him, though he can't feel it. If he lasts a few weeks, the Little Monster starves. The itch is so slight he never notices it fade.
+Fighting wears him down. Every night he holds out by force, the tank runs lower for the next.
 
-Around then he feels he's beaten the habit. So he allows himself one, to prove the point, and the Little Monster gets his first meal in weeks. The man had been out, and he's walked back in.
+![](images/illustrations/willpower-tank-runs-low.png){.illustration width=80%}
 
-Some men do get out on willpower. But listen to how they tell it. Long and bitter, because the lie was still in their heads the whole time. The Little Monster had been starved quiet for months and they were still moping. At last they realized they weren't going to give in, the moping stopped, and life went on perfectly well.
+Three days ago he was listing every reason to stop. Now he hunts, just as earnestly, for a reason to start.
 
-Many more fail than succeed that way. And some who succeed stay fragile for life, because a corner of them still believes the habit had something to give. That's how a man can be ten years clear and fall in one bad week.
+- "Life's short. There are worse sins."
+- "I can't think straight. I can't do my job like this."
+- "God made men this way. He can't expect the impossible."
 
-The most honest account of all this was written two thousand years ago, by a tougher man than you or me. He lost too.
+He gives in. Then he draws the obvious conclusion. He's weak.
 
-<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 11-the-willpower-method.Rmd; the source notes for everything here are in that file. -->
+He wasn't only weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made perfect sense. He was running on false information.
 
-<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+## The prize {-}
 
-<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+A man short of reasons to hold out adds a prize at the end.
 
-<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+The plain version is a bribe. "If I make it to the end of the month, I'll buy those sneakers." Hear what the bribe tells him. The month is something to endure, and what he's leaving is worth paying him for.
 
-<!-- 2026-11-23 FLOW PASS (book-wide): the empty 'So' before the list of questions replaced by a sentence that states the link from counting to waiting. -->
+The internet offers grander prizes. Stop, and you'll get a deeper voice, clear skin and women drawn across the room by forces unknown. One big quit-porn forum grew out of a thread about a study that claimed a testosterone spike after seven days. The study was retracted in 2021.
 
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+So day twelve arrives. He squints into the bathroom mirror, checking for his cape. It's the same face. Then comes the thought: "It isn't working. I gave it up for nothing." He was promised wages, the wages didn't come, and he goes back to the old job.
 
-## Two wills {-}
+![](images/illustrations/wrong-reasons-cape-in-mirror.png){.illustration width=80%}
 
-If you want the Willpower Method described by someone who wasn't selling an app, read Paul. In Romans 7 he writes:
+One man who got free said the wisest thing on the subject. The so-called superpowers, he wrote, are just the qualities a man would have if he weren't hooked.
 
-"For the good which I desire, I don't do; but the evil which I don't desire, that I practice."
+"I'll quit to get women" is the same bribe in a nicer shirt. It doesn't evict the Little Monster. It moves him down the hall, from the look to the chase.
 
-No man has written a more honest sentence about himself. And Paul was no weakling. He was beaten, shipwrecked and pelted with stones, and he kept going. If grit were the cure, he had more than you or I ever will. Yet when his will went up against his own flesh, he lost, and he said so.
+A prize ties stopping to a payment. If the payment doesn't come, he feels cheated. If it comes, the reason has expired.
 
-There are two wills in you. One wants to be free, and the other wants one more night. The Willpower Method sends the first to beat the second, every day, for good. But it's all one man. You're arm-wrestling yourself, and whichever arm wins, you're the one who's tired. One commenter wrote a line that thousands of other men liked: "Every time I think I've escaped this sin, it comes back at me like a bite of a snake."
+## Arm-wrestling yourself {-}
+
+There are two wills in that man. One wants to be free. The other wants one more night. The Willpower Method sends the first to beat the second, every day, for life.
+
+But it's all one man. He's arm-wrestling himself, and whichever arm wins, he's the one who's tired.
 
 ![](images/illustrations/two-wills-arm-wrestling.png){.illustration width=80%}
 
-These men aren't lazy and they aren't faithless. They tried as hard as anyone could, and trying harder was the one thing that couldn't work.
+The most honest account of that match is two thousand years old. Paul, the apostle, was beaten, shipwrecked and pelted with stones, and he kept going. If grit were the cure, he had plenty. Yet he wrote this about himself. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice."
 
-Now look at how Paul ends the chapter. "What a wretched man I am! Who will deliver me out of the body of this death? I thank God through Jesus Christ, our Lord!"
+Look at how he ends. "Who will deliver me?" He doesn't ask how to try harder. He asks who. Then he gives thanks to God, like a man handed a gift.
 
-His question isn't "*how* shall I try harder?" It's "*who* will deliver me?" The answer is a person and a gift, and it comes with a shout of thanks. He never mentions a technique.
+If you don't pray, the plain half still holds. The war between two wills doesn't end when one finally wins. **IT ENDS WHEN ONE OF THEM IS GONE.**
 
-If you're not a believer, part of this holds without the theology. The war between two wills doesn't end when one finally wins. **IT ENDS WHEN ONE OF THEM IS GONE.** The will that wants "one more night" lives entirely on the belief that the night has something to offer. Take away the belief and there's no second will left to fight. That's what this book is doing, a chapter at a time. For a believer, that's the work Paul gave thanks for. The one who delivers does it, and this book only clears the ground.
+The will that wants one more night lives on a single belief, that the night has something to offer. Take the belief away, and there's no second will left to fight. That's what this book is doing, a chapter at a time.
 
-### Why he really keeps it {-}
+## Lose count {-}
 
-The few seconds at the end feel good, and they're not why a man keeps the habit. He keeps it to stop the banging. We call the whole thing enjoyment because the alternative is too insulting to face: twenty years spent on something that gives us nothing. That's why most of it happens half-asleep, on autopilot, in the dark. A man at this habit is content only while his mind is somewhere else.
+So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When he bangs tonight, you can carry the plate up. The only question worth asking is whether you need to.
 
-The Willpower Method gets self-control wrong. It thinks self-control means holding a door shut for life, with something heavy leaning on the other side. That's not self-control. That's a siege, and sooner or later the man's arms give out.
+One man on a quit-porn forum wrote the sentence all of this aims at: "I realize I do not need a why anymore."
 
-![](images/illustrations/two-wills-the-siege.png){.illustration width=80%}
+Ask a man who quit biting his nails how many days it's been. He has no idea. That's what free looks like.
 
-A soldier who spends every watch wrestling the bottle isn't fit for duty.
+Some men hear all this and choose the sensible middle road. It's the worst road of the lot.
 
-He's only dry.
+<!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'If I can just hold out long enough, the wanting will stop.' Merges The Willpower Method, The Counter and 'Wrong reasons to stop' (that section still sits in Can I Compartmentalize? until its own part is rebuilt). Holds the part header. No day counts are used in praise anywhere in this chapter. Parked: 'Stopping is absurdly easy' and the marathon; the first attempts; 'Meanwhile, on day forty'; the men who do get out on willpower; 'Why he really keeps it', the siege and the watchman (1 Peter); the bargain with God; the pact; Matthew 6:33. The retracted seven-day testosterone study is carried from the old World's Lies chapter ('The opposite lie'); check its source note there before print. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
-Real self-control looks different. There's nothing leaning on the door. The man opens it and shuts it as he pleases, and half the time he forgets it's there.
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): SOURCES (Chapter 11): every quote below is from the research files; check each against its page before publishing.
+- "only not yet." (Book 8, ch. 7, §17; the full prayer is quoted in Chapter 2) / "tomorrow, and tomorrow?" (ch. 12, §28; spelling as in the Project Gutenberg text) / "Thus did my two wills, one new, and the other old, one carnal, the other spiritual, struggle within me; and by their discord, undid my soul." (ch. 5, §10) — Augustine, Confessions, tr. E.B. Pusey (public domain), https://faculty.georgetown.edu/jod/augustine/Pusey/book08. The chain and the "iron will" are quoted in Chapter 2 and only referred to here.
+- "difficult for most, yet achievable." / "Resetting means restarting their challenge beginning with day one and starting again." — NoFap, "Rebooting basics", https://nofap.com/?p=6058 (first is from "Ninety days is a challenge duration that is difficult for most, yet achievable."). The book calls NoFap "the big online movement" without naming it.
+- "Don't be in perpetual recovery, or become a serial-relapser." — Phineas 808, "16 Principles of Recovery" (RebootNation, reproduced on YBOP), https://www.yourbrainonporn.com/tools-for-change-recovery-from-porn-addiction/rebooting-advice-observations-from-successful-rebooters/16-principles-of-recovery/
+- "I realized something that I was obsessing over my sin." / "What you set your gaze upon will disciple you." — Ezekiel ("Brother Zeke"), We Need to Talk, "How Mast*rbation Had Me Bound but God", https://www.youtube.com/watch?v=mppw_mrhlIY (auto-captions; research/round2/sources-log.md) (the two-week streaks: "I go on a streak of two weeks and I have success. And then I fail.")
+- "Day 1 of quitting." / "Like this comment so I always get reminders!" — a pattern of comments under Nick Jones, "How I Defeated Lust After 19 Years Of Struggling", https://www.youtube.com/watch?v=vKgjvAP-zrQ (several commenters, 1.2K and 761 likes; used as a pattern, not one man's quote; research/round2/sources-log.md)
+- "You need to stop 'keeping scores' as a way to gauge how delivered you are." — YouTube commenter under "How Mast*rbation Had Me Bound but God", https://www.youtube.com/watch?v=mppw_mrhlIY (research/round2/sources-log.md) (122 likes)
+- "no matter how much willpower that I've had" / "me on my bed disgusted with myself" — Jotivation, "How God SAVED Me From My P*rn Addiction (MY TESTIMONY)", https://www.youtube.com/watch?v=dwFpVHZWxDg (auto-captions; as captioned: "no matter how much willpower that I've had ... it always resulted in the same outcome me on my bed disgusted with myself"; porn-focused)
+- "Every time I think I've escaped this sin, it comes back at me like a bite of a snake." — YouTube commenter under Nick Jones, "How I Defeated Lust After 19 Years Of Struggling", https://www.youtube.com/watch?v=vKgjvAP-zrQ (research/round2/sources-log.md) (3.1K likes)
+- "I've fasted and I've prayed but is even worst now" (5 Aug 2016) / "I've tried al that I cn possibly do to stop but it's al in vain it's been 6 years now." (4 Aug 2016) — Ohenebah Ntim, Covenant Eyes comments, https://www.covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-6/
+- "Every time I failed to shake the affliction I became more and more depressed and my faith was severely stunted." — anonymous man, 19, ChristianAnswers.net, https://christiananswers.net/love/story-m-mast13.html
+- "All other ways of mortification are vain, all helps leave us helpless; it must be done by the Spirit." — John Owen, The Mortification of Sin (1656), as quoted at https://www.kevinhalloran.net/john-owen-quotes-the-mortification-of-sin/ (confirmed in the CCEL full text). "A man may easier see without eyes, speak without a tongue, than truly mortify one sin without the Spirit." — same work, ch. 8, https://www.ccel.org/ccel/o/owen/mort/cache/mort.txt (research/round2/classics.md)
+- "your willpower will fail you every single time." — FitXFearless, "Become Addicted To Discipline With These 6 Strategies", https://www.youtube.com/watch?v=RvOgtkyjJc0 (auto-captions; research/transcripts/fitxfearless-RvOgtkyjJc0.md; source: "Don't rely on your willpower cuz your willpower will fail you every single time." In context he means "remove the temptation instead".)
+- "I thought I had Kicked the habit but the habit came back." — Gretel, Covenant Eyes comments, 11 Sep 2018, https://www.covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-1 (the book says "one commenter")
+- Paraphrase, not quoted: the man who set himself five years and fell at day 280 — NoFap forum, 10 Nov 2026 (quoted in Chapter 5; see its SOURCES). This replaces the "two years ... back at the bottom by the weekend" line, which rested on a video title only. The "old saint who says he's battled it for fifty years" is loosely based on brighthouse98, TalkJesus forum, 15 May 2024 (still struggling at 70), https://www.talkjesus.com/goto/post?id=472239.
+- Paul "beaten, shipwrecked and stoned" — 2 Corinthians 11:25, not quoted.
+- "the more you fight the more you fail and the more you fail the more your brain is learning we're not going to win this might as well give up" — Dr Alok Kanojia ("Dr. K", psychiatrist), HealthyGamerGG, "How Quitting P*rn Can Be Dangerous", https://www.youtube.com/watch?v=uEEfeSuD_Po (auto-captions, checked against research/transcripts/healthygamer-uEEfeSuD_Po.md; research/round3/findings.md)
+- "willpower is a diminishing resource so the more you use it the less you have to resist" — Dr Alok Kanojia ("Dr. K", psychiatrist), HealthyGamerGG, "How to Kick Your P**n Habit in 35 Minutes", https://www.youtube.com/watch?v=QJvHglNMsqc (auto-captions, checked against research/transcripts/healthygamer-QJvHglNMsqc.md; research/round3/findings.md)
+- Scripture (World English Bible): Romans 7:15 (second sentence of the verse); Romans 7:19; Romans 7:24–25 (first sentence of v. 25). -->
 
-The old Christians who say a man must keep watch his whole life are right. Peter, one of the twelve men closest to Jesus, said, "Be sober and self-controlled. Be watchful." But a watchman doesn't wrestle the door every night. He knows what's out there, and he isn't afraid of it.
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-19 listener's pass: the willpower quote became the book's own plain sentence (it was an unnamed attribution and the science behind it is contested; source still listed above); the counter is dated to the 2010s and NoFap is named in place. -->
 
-![](images/illustrations/two-wills-the-watchman.png){.illustration width=80%}
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
 
-The habit feeds the Little Monster. The lies are the Big Monster. Starve the first, clear out the second, and you'll have **NEITHER THE NEED NOR THE WISH** to go back to any of it.
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
 
-Some men hear all this and choose what sounds like the sensible middle road. It's the worst road of the lot.
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md), callback added: one short paragraph: willpower is the sword with no fire. -->
 
-<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 11-the-willpower-method.Rmd; the source notes for everything here are in that file. -->
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
 
-<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): reader report 6: one honest clause for the man with many failed attempts. -->
 
-<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
 
-<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). No longer denies the pleasure. -->
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
 
-<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
 
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): the 'confidence trap' paragraph moved from the opening into 'The first attempts'; 'fighting wears a man down' moved to after the first few days; one lead-in sentence added before the 'clean conscience' question; nothing cut. -->
+
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-27 PROOF LOOP (James, tempted: 'I CAN watch it, but do I really need to feed that little monster?'; wants light reminders sprinkled through the book: you can, nobody is stopping you, the urge is the Little Monster asking, no pressure, no force). One short reminder added here, worded differently in each chapter. Never a vow, never willpower. -->
+
+<!-- CARRIED OVER from chapters/11-the-willpower-method.md (some items below are no longer quoted in the body): 2026-11-28 (James: the quack doctor image sticks; name him and give light reminders; DSM-5 vs ICD-11; a counselor who said it wasn't that bad and cheered a threesome idea, told as an anonymous archetype). Dr. Scratchmore named in The World's Lies and called back here. ICD-11 6C72 Compulsive sexual behaviour disorder (WHO, adopted 2019); DSM-5 (2013) has no porn or sex addiction diagnosis. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 11-the-willpower-method.Rmd; the source notes for everything here are in that file. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): the empty 'So' before the list of questions replaced by a sentence that states the link from counting to waiting. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 11-the-willpower-method.Rmd; the source notes for everything here are in that file. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). No longer denies the pleasure. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
+
+<!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
