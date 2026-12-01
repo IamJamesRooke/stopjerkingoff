@@ -42,7 +42,7 @@ Jesus made an offer to tired men. "Come to me, all you who labor and are heavily
 
 So the next time life leans on you, ask one small thing. Do I need this, or does he?
 
-You've heard everything it claims to give. So what would you be giving up?
+You've heard everything it claims to give. Now look at what it charges.
 
 <!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 05-the-times-we-reach-for-it.Rmd; the source notes for everything here are in that file. -->
 

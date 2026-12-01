@@ -1,109 +1,118 @@
-# What It's Doing to You
+# (PART\*) The Bill {-}
 
-> "Don't be deceived. God is not mocked, for whatever a man sows, that he will also reap."
->
-> — Galatians 6:7
+# It Costs Me Nothing {#it-costs-me-nothing}
 
-This is where the lies are thickest.
+*So far, so good. It costs me nothing.*
 
-Most men, especially young single ones, figure they've counted the cost of this habit and found it small. "It doesn't hurt anybody. The doctors say so." The doctors are talking about your body, and on your body I take their word. **Most of this book isn't about your body.**
+Most men think they've counted the cost and found it small. Nothing has blown up. The wife doesn't know. The job is fine. The body works.
 
-A doctor can check your blood pressure. Who checks your drive, or your nerve? Who checks whether you can hold a woman's gaze, keep a promise to yourself, or pray without flinching? No clinic runs those tests. You're the only one who can read the results, and you've been reading them for years.
+Listen to the picture inside that thought. It's a landmine, buried somewhere ahead. One day a man might step on it. His wife finds the history, or his boss finds the laptop. Or he might cross the whole field and never touch it. Plenty seem to. So each morning he checks himself over, finds both legs attached, and says, "So far, so good."
 
-Almost nothing here is a medical finding, and where the doctors come in I'll say so. Check every line against your own life. If one doesn't fit, drop it. I don't think you'll drop many.
+That picture is wrong, and it's the one that keeps you walking.
 
-A young man rarely notices the cost. At twenty he's got energy to burn, nobody depending on him, and no wife beside him to feel his absence. He pays out of the surplus. The bill comes later, when life starts asking for everything he's got, and he finds he's been burning a good slice of it in the dark for fifteen years.
-
-## It isn't a landmine {-}
-
-Some men do worry about the cost. But listen to how they picture it. A landmine, buried somewhere ahead. One day they might step on it: the wife finds out, the job goes, the body fails. Or they might cross the whole field and never touch it. Plenty seem to. So each morning a man checks himself over, finds nothing's blown up, and says, "So far, so good."
-
-Wrong picture, and it's the one that keeps you walking.
+## The account {-}
 
 A truer picture is a bank account somebody skims every day. A few coins at a time, never enough to miss. You'd spot a robbery. You don't spot this. Years later you add it up, and a fortune is gone.
 
 ![](images/illustrations/costs-the-bank-account.png){.illustration width=80%}
 
-That's how this habit charges you. The cost isn't buried up ahead. **IT'S ALREADY BEING PAID.** You paid some last night, in the hour you spent and the sleep you lost. You paid some this morning, getting up a little flat and a little ashamed. You'll pay some this afternoon, when your mind slides off your work, and some tonight, when you're a little less present with the people in the room. None of it's big enough to call a disaster. That's why you never see the total.
+That's how the habit charges you. The cost isn't buried up ahead. **IT'S ALREADY BEING PAID.** You paid some last night, in the hour you spent and the sleep you lost. You paid some this morning, getting up a little flat and a little ashamed. You'll pay some this afternoon, when your mind slides off your work.
 
-So don't ask whether the mine will ever go off. Ask what's been going out of the account.
+None of it is big enough to call a disaster. That's why you never see the total.
 
-## What it has been taking {-}
+A young man sees it least. At twenty he has energy to burn and nobody leaning on him. He pays out of the surplus. The bill shows later, when life asks for everything he's got.
 
-No shock treatment here. Nothing that follows will be news. It's a list of what you already know and have trained yourself not to look at.
+So here's the statement. Nothing on it will be news, and almost none of it is a medical finding. Check each line against your own life. Drop any line that doesn't fit.
 
-### Your drive {-}
+## Your drive {-}
 
-One coach masturbated daily for years himself, and he sums up what it does to men in three short sentences: "It kills their drive. It destroys their confidence and it numbs their hunger."
+Think what a man's hunger is for. It gets him up and sends him out. It makes him build something, win someone, become someone. Every night the habit tells that hunger it's been fed. After enough years it stops asking.
 
-Why would it? Think what a man's hunger is for. It's meant to get him up, send him out, make him build something, win someone, become someone. Then every night he tells that hunger it's already been fed. After enough years it stops asking.
-
-That's the flat feeling. You've got your coffee, your list and your good intentions, and nothing behind them. One man on NoFap, the biggest of the quit-porn forums, remembered at ninety days out where he had been: "My drive for life was almost at zero."
+That's the flat feeling. You've got your coffee, your list and your good intentions, and nothing behind them. One man who stopped remembered where he'd been: "My drive for life was almost at zero."
 
 ![](images/illustrations/doing-drive-low-battery.png){.illustration width=80%}
 
-A married pastor says the same from the other end. God put the drive in a husband, he says, partly so he'd pursue his wife: date her, listen to her, win her again. That's no begging. A beggar asks out of need, and this man gives out of strength. Take the drive somewhere else and it's spent. "I don't have it anymore", he says. The husband ends up with a book on one side of the room while his wife gets on with her evening on the other.
+## Your head {-}
 
-None of this is to shame you. It's what the habit has taken, a little more each year, and you're about to stop paying.
+C.S. Lewis, the Christian writer, put it in three words: "indulgence brings fog". Part of the fog is plain tiredness. The bigger part is that the habit rents a corner of your mind. Some part of you is always planning the next time or regretting the last one.
 
-### Your focus {-}
-
-C.S. Lewis put it in three words: "indulgence brings fog". Part of the fog is plain tiredness. A bigger part is that the habit takes up room in your head, with a corner of your mind always planning the next time or regretting the last. One man who stopped wrote, "I feel like coming out from a fog that has been around me all this time." He hadn't known he was in it until it lifted. Nobody does.
+One man who stopped wrote, "I feel like coming out from a fog that has been around me all this time." He hadn't known he was in it. Nobody does until it lifts.
 
 ![](images/illustrations/doing-out-of-the-fog.png){.illustration width=80%}
 
-### Your confidence {-}
+## Your nerve {-}
 
-Men find this one hardest to believe and easiest to recognize. How does something done alone, behind a locked door, change how you stand in a room?
+How does something done behind a locked door change how you stand in a room? You bring it with you. You walk in knowing what you did last night, and you assume it shows.
 
-You bring it with you. You walk in knowing what you did last night with the lights off, and you assume it shows. You can hardly look people in the eye.
-
-It's worst around women. A man who spent last night using them in his head can't face a real one this morning. He's either sizing her up or studying his shoes.
+It's worst around women. A man who spent last night using them in his head has trouble facing a real one in the morning. He's either sizing her up or studying his shoes.
 
 ![](images/illustrations/doing-studying-his-shoes.png){.illustration width=80%}
 
-### The way you see women {-}
+And the eye gets trained. Watch enough, and you sort every woman you meet in half a second, by one measure. The cashier. Your coworker. Your friend's wife. You lose the knack of simply liking a woman and wanting nothing from her. Half the human race turns into a menu.
 
-Porn trains the eye. Watch enough and you start sorting every woman you meet, in half a second, by one measure. The cashier, your coworker, your friend's wife. You don't decide to. It's just how you look now.
+## Your wife {-}
 
-They notice, even when you think they don't. And you lose something you may not have known you had: the ability to simply like a woman, enjoy her company and want nothing from her. Lust takes half the human race and turns it into a menu.
+This means the wife you have, or the one you hope for.
 
-### Your standing before God {-}
-
-If you're a believer, you'll know this one best. If you're not, read it as "your conscience".
-
-One of the Bible's first stories tells it. After Adam, the first man, ate the fruit God had forbidden, he covered himself, and then he hid. God came walking in the garden in the cool of the day, and there was Adam, crouching among the trees. Nobody told him to hide. Shame did it unasked.
-
-![](images/illustrations/doing-adam-hiding.png){.illustration width=80%}
-
-That's the real cost to a Christian man, and it has nothing to do with lightning bolts.
-
-God doesn't leave. You do.
-
-You skip the prayer because of what you did an hour ago. You sit in the back row and keep quiet in the small group. You feel like a fraud with a Bible in your hand. You start to believe you're not the sort of man who gets to answer a calling. That's the shame talking. The door is still open, and you can walk back through it.
-
-### Your marriage {-}
-
-This means the marriage you have, or hope to have. If you expect neither, read it anyway. It shows what the habit does to a man's power to love anyone.
-
-Desire is meant to drive a man out of himself and toward one woman, who has her own mind and her right to say no. The habit turns him around and hands him women in his head. They never have a headache, never need listening to, never ask anything of him. A man can come to prefer that.
+Desire is meant to drive a man out of himself, toward one woman with her own mind and her own bad days. The habit turns him around. It hands him women who never need listening to. A man can come to prefer that.
 
 So the husband lies a foot from his wife and a hundred miles away.
 
 ![](images/illustrations/doing-a-hundred-miles-away.png){.illustration width=80%}
 
-She can't name what's wrong, but she can feel that part of him is being spent elsewhere. Some men find their body gives them away. "I knew there was a serious problem", wrote a man on a sobriety forum, "when I was losing my erection sometimes when I was with my wife". And he can't tell her, so now there's a locked room in the marriage.
+She can't name what's wrong. She can feel that part of him is being spent somewhere else. He can't tell her, so now the marriage has a locked room in it. None of that is her fault.
 
-If she finds out on her own, it can land as betrayal, not a private habit. She wonders what else she doesn't know, and whether she was ever enough. None of that is her fault.
+A single man shouldn't count on a wedding ring to fix it. Ask any married man in the trap. He took the habit on his honeymoon.
 
-A single man shouldn't imagine a wedding ring will fix it. Ask any married man in the trap. He took the habit on his honeymoon.
+## Your body {-}
 
-And then there's the body. Men whisper about this part, and almost nobody tells them straight.
+Doctors say masturbation itself does the body no harm, and this book won't argue. The habit still collects from the body in two places.
 
-<!-- 2026-11-19: James split this chapter. The stories (the city without walls, David and Uriah, Samson, Ahab) are now Chapter 9, "A City Without Walls", and their source notes moved with them. The epigraph here changed from Proverbs 25:28 to Galatians 6:7 (WEB, verbatim), because the proverb now opens Chapter 9. Source lines below that belong to the moved sections are kept for the record.
--->
+The first is sleep. The habit lives after dark. It eats the hour, then the hour after that. A man who rolls out of bed like a sack of wet sand is paying with his body, whatever the textbook says.
 
-<!-- SOURCES (Chapter 8): every quote below is from the research files; check each against its page before publishing.
+![](images/illustrations/body-sack-of-wet-sand.png){.illustration width=80%}
+
+The second is the grip. A hand squeezes harder than a woman's body ever will, and it moves faster. Do it the same way for years, and the body learns to answer to one thing, its owner's fist. Men's slang for this is the death grip.
+
+Then a real woman arrives, warm and soft. To a body trained on a fist, she feels like almost nothing. Some men can't finish with her. Some can't stay ready.
+
+A medical student told his story on a forum for men who are quitting. With his first girlfriend, "even after months, still no orgasm for me." Then comes the line every man should hear: "She started to think it was her fault, but deep inside, I knew what the problem was."
+
+Be fair to the evidence. Death grip isn't an official diagnosis, and nobody has proved how common it is. Worry, drink, medicine and illness can cause the same trouble. If it's gone on for weeks, see a doctor.
+
+When the hand is the cause, some doctors call it training. Picture a man who salts his food a little heavier every year. His tongue isn't ruined, but plain food tastes of nothing. A tongue that learned salt can unlearn it.
+
+![](images/illustrations/body-salting-the-food.png){.illustration width=80%}
+
+The medical student stopped. A little over a month later he wrote: "I had an orgasm during sex, for the first time in my life." For other men it takes many months, and nobody can promise you a date. But men who stop often report that the body mends.
+
+![](images/illustrations/body-it-mends.png){.illustration width=80%}
+
+## One more line, if you pray {-}
+
+You skip the prayer because of what you did an hour ago. You sit in the back row. You feel like a fraud with a Bible in your hand.
+
+One of the Bible's first stories tells it. Adam, the first man, ate the fruit God had forbidden. Then he hid among the trees. Nobody told him to hide. Shame did it unasked.
+
+![](images/illustrations/doing-adam-hiding.png){.illustration width=80%}
+
+God didn't leave. Adam hid. The door is still open, and you can walk back through it.
+
+If you don't pray, read that line as your conscience. It works the same way.
+
+## The skimming stops {-}
+
+That's the statement. Your drive, your clear head, your nerve, your wife, your body. None of it went in one blow. All of it went a few coins at a time.
+
+Now the good part. No lump sum is due. The skimming stops the day you stop, and most of what went comes back. Men say the fog is the first thing to lift.
+
+One cost wasn't on the statement, because you can count it yourself. All you need is a clock.
+
+<!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'So far, so good. It costs me nothing.' Merges What It's Doing to You and What It Does to Your Body (the body is now one section). Parked: the Galatians 6:7 epigraph; the coach's three sentences and the pastor on pursuing your wife; the wife finding out; the erection-trouble surveys (2021, three countries, 2023) and Dr. Kanojia's line (the text now says only that death grip is no diagnosis, nobody has proved how common it is, and to see a doctor); the dry-friction theory; the sex-therapist paragraph. 'Your standing before God' is kept as a short last line for the man who prays, with the conscience reading for the man who doesn't. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
+
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-19: James split this chapter. The stories (the city without walls, David and Uriah, Samson, Ahab) are now Chapter 9, "A City Without Walls", and their source notes moved with them. The epigraph here changed from Proverbs 25:28 to Galatians 6:7 (WEB, verbatim), because the proverb now opens Chapter 9. Source lines below that belong to the moved sections are kept for the record. -->
+
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): SOURCES (Chapter 8): every quote below is from the research files; check each against its page before publishing.
 - "It kills their drive. It destroys their confidence and it numbs their hunger." / "a zombie walking through life wondering where all your motivation went" / "you break that promise you had with yourself." — FitXFearless, "What Happens If You Masturbate TOO MUCH?", https://www.youtube.com/watch?v=ki9kvllX2HU (auto-captions; research/transcripts/fitxfearless-ki9kvllX2HU.md). The same video makes testosterone and grey-matter claims; the book leaves those out on purpose. "The reward without the effort" is now a callback to the quote in Chapter 5, not a second quotation.
 - PARAPHRASED for reading aloud (2026-11-18); original: "can't even make eye contact with people cuz you're so disgusted with yourself" — FitXFearless, "Nofap made me more attractive (here's why)", https://www.youtube.com/watch?v=mBgA7jORnXU (auto-captions; research/transcripts/fitxfearless-mBgA7jORnXU.md; said of the morning after watching porn)
 - "the more lust controls you the easier you are to control" — FitXFearless, "How To Desexualize Your Brain", https://www.youtube.com/watch?v=5YssueIJrZI (also used in the Introduction)
@@ -134,42 +143,59 @@ And then there's the body. Men whisper about this part, and almost nobody tells 
 - "There is therefore now no condemnation to those who are in Christ Jesus" — Romans 8:1 (WEB), the first clause, as in the Introduction and Chapter 21.
 - "how can a girl control you if you don't want to sleep with her? Tell me how. I'll wait." / "keep it, keep your cheeks, I don't need to sleep with you" — Bismarck Ebiweh, FitXFearless, "5 MASCULINE Ways To STOP Looking At Women With LUST", https://www.youtube.com/watch?v=QKAmoWp76rQ (auto-captions, checked against research/transcripts/fitxfearless-QKAmoWp76rQ.md; research/round4/findings.md). His wider frame (quit thirst to attract more women) is left out on purpose.
 - Scripture added in "Nobody's lever" (WEB, each checked against the WEB text in research/round4/findings.md): Proverbs 6:26 (first sentence); Judges 16:5 (with an ellipsis), 16:16 (five words), 16:21, 16:28 (part). WEB has typographic apostrophes; the book uses straight ones. The section "Out of the fight", first added here, now opens the unnumbered chapter "Fit for Service" before Chapter 28.
-- Scripture (World English Bible): Proverbs 25:28; Psalm 32:3.
--->
+- Scripture (World English Bible): Proverbs 25:28; Psalm 32:3. -->
 
-<!-- 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
 
-<!-- 2026-11-19 psych review fixes applied (editorial/PSYCH-REVIEW.md): see that file for the reasoning and sources. -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-19 psych review fixes applied (editorial/PSYCH-REVIEW.md): see that file for the reasoning and sources. -->
 
-<!-- 2026-11-19 listener's pass: "I promised" cross-reference removed; "read twice" and "pages" reworded for the ear; one repeated "in the eye" varied; Lewis named in full. -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-19 listener's pass: "I promised" cross-reference removed; "read twice" and "pages" reworded for the ear; one repeated "in the eye" varied; Lewis named in full. -->
 
-<!-- 2026-11-19 (James): the landmine section slowed down and made concrete (the bank account, the coins in one ordinary day). -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-19 (James): the landmine section slowed down and made concrete (the bank account, the coins in one ordinary day). -->
 
-<!-- ADDED 2026-11-19 (James): "Your body" split off as its own section; "Death grip" expanded.
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): ADDED 2026-11-19 (James): "Your body" split off as its own section; "Death grip" expanded.
 - "feels different from a vagina" — Dr Alok Kanojia (Dr. K, psychiatrist), on Chris Williamson's show, "The Neuroscience Of Porn Addiction: How To Actually Stop", 12 May 2023, https://www.youtube.com/watch?v=y1CkUhfHSxQ (auto-captions via a transcript site, about 6:49; as captioned: "not using lube and using your death grip hand feels different from a vagina like that's just how it works"; he goes on to say men have "de-trained themselves from being stimulated by real physiological interaction with somebody else's body"). CHECK against the video before the audiobook is recorded. He does NOT speak of nerve endings; he describes conditioning.
 - "when he did have sex he felt nothing" — a woman on the NoFap forum, "Curing ED (caused by death grip)", 2017-18 (research/round2/death-grip.md; in full: "when he did have sex he felt nothing and kept saying it was too wet").
 - Mechanism: conditioning / habituation is the mainstream account (Perelman's "idiosyncratic masturbatory style"; Dr Rena Malik: "your hand can create a lot more force and pressure than potentially a vagina can ... your body has now habituated to that sensation"; SMSNA). Nerve damage from dry friction is suggested by some urologists (Dr Justin Houman, quoted on ro.co, updated 21 Oct 2025) but not proven; the book says so. The salt image is the book's own.
 - The study is PubMed 37605604 (2023; 448 men; 2.2-fold).
-- "In a young man the usual cause is worry": the standard clinical view that erection trouble in young men is most often psychological (performance anxiety); research on porn and erection trouble is mixed.
--->
+- "In a young man the usual cause is worry": the standard clinical view that erection trouble in young men is most often psychological (performance anxiety); research on porn and erection trouble is mixed. -->
 
-<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
 
-<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
 
-<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
 
-<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
 
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
 
-<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). 'A real woman' is now 'one woman'; a line for the man who may never marry. -->
 
-<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). 'A real woman' is now 'one woman'; a line for the man who may never marry. -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The quote is no longer in the Introduction, so it is given in full here (same source as before). -->
 
-<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The quote is no longer in the Introduction, so it is given in full here (same source as before). -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-22 SKEPTIC READ, stage 2 (an atheist who thinks marriage is rigged against men): trust runs both ways; the single man gets an argument that needs no wife; plain legs beside the God-only cures. -->
 
-<!-- 2026-11-22 SKEPTIC READ, stage 2 (an atheist who thinks marriage is rigged against men): trust runs both ways; the single man gets an argument that needs no wife; plain legs beside the God-only cures. -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): 'The same coach' (last met a chapter back) is now 'One coach'. Nothing else changed. -->
 
-<!-- 2026-11-23 FLOW PASS (book-wide): 'The same coach' (last met a chapter back) is now 'One coach'. Nothing else changed. -->
+<!-- CARRIED OVER from chapters/08-what-its-doing-to-you.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+<!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 08-what-its-doing-to-you.Rmd; the source notes for everything here are in that file. -->
+
+<!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): pastor M8. -->
+
+<!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). Closes the reading 'quit the hand, get better hookups'. -->
+
+<!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-22 from James's research report, checked against the original: Jacobs and others, JMIR Public Health and Surveillance, 2021 (3,419 men aged 18-35 analysed; 21.48% of the 2,067 sexually active had some erectile dysfunction, mostly mild; linked to the problematic-use score, not viewing time; self-selected web sample), https://publichealth.jmir.org/2021/10/e32542/ . The other side: Landripet and Stulhofer, Journal of Sexual Medicine, 2015 (Croatia, Norway, Portugal). -->
+
+<!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
+
+<!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): in 'Death grip' the medical student's story now follows the woman's line, and the 'keep this honest' caution sits with the doctors, so explanation, cure and recovery run unbroken; nothing cut. -->
+
+<!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->

@@ -20,7 +20,7 @@ Because of what you believe about it, not because of any weakness in you. The ha
 
 ## Is masturbation harmful? {-}
 
-Doctors say masturbation doesn't damage your body, and this book doesn't argue with them. The book is about something else: what the habit does to your mind, your drive, your word and your soul. That part is conviction and the testimony of men who lived it, not a medical finding. Where doctors do have something to add, as with men who find they can't finish with a real woman, the book says so. See [What It's Doing to You](what-its-doing-to-you.html).
+Doctors say masturbation doesn't damage your body, and this book doesn't argue with them. The book is about something else: what the habit does to your mind, your drive, your word and your soul. That part is conviction and the testimony of men who lived it, not a medical finding. Where doctors do have something to add, as with men who find they can't finish with a real woman, the book says so. See [It Costs Me Nothing](it-costs-me-nothing.html).
 
 ## Is masturbation a sin? {-}
 
@@ -76,7 +76,7 @@ Yes. Many men thought the wedding would end it and found it came with them on th
 
 ## Will I miss it? {-}
 
-No. You can't miss something that never gave you anything. What you'll notice is the time and the clear head you get back. Hard days get easier to handle, and good days are properly good. See [Will I Miss It?](timing.html), [What Am I Giving Up?](what-am-i-giving-up.html) and [Getting Your Time Back](getting-your-time-back.html).
+No. You can't miss something that never gave you anything. What you'll notice is the time and the clear head you get back. Hard days get easier to handle, and good days are properly good. See [Will I Miss It?](timing.html), [What Am I Giving Up?](what-am-i-giving-up.html) and [Ten Minutes](ten-minutes.html).
 
 ## Should I block my phone and avoid temptation? {-}
 

@@ -4265,3 +4265,703 @@ A man who believes he needs the habit to cope will reach for it every time life 
 So the next time life leans on you, remember you're allowed. No rule in this book says you can't. Ask one small thing first. Do I need this, or does he? And if you do go up the stairs, listen for Dr. Scratchmore downstairs, yelling "MORE!"
 
 Come to me, Jesus says, and I will give you rest. That's better than relief, and you know the difference. Relief is what you've been buying every night for years, and it has never lasted until morning.
+
+
+## Previous text of chapters/08-what-its-doing-to-you.md
+
+(Saved whole on 2026-12-01, before the Part Four rebuild.)
+
+### What It's Doing to You
+
+> "Don't be deceived. God is not mocked, for whatever a man sows, that he will also reap."
+>
+> — Galatians 6:7
+
+This is where the lies are thickest.
+
+Most men, especially young single ones, figure they've counted the cost of this habit and found it small. "It doesn't hurt anybody. The doctors say so." The doctors are talking about your body, and on your body I take their word. **Most of this book isn't about your body.**
+
+A doctor can check your blood pressure. Who checks your drive, or your nerve? Who checks whether you can hold a woman's gaze, keep a promise to yourself, or pray without flinching? No clinic runs those tests. You're the only one who can read the results, and you've been reading them for years.
+
+Almost nothing here is a medical finding, and where the doctors come in I'll say so. Check every line against your own life. If one doesn't fit, drop it. I don't think you'll drop many.
+
+A young man rarely notices the cost. At twenty he's got energy to burn, nobody depending on him, and no wife beside him to feel his absence. He pays out of the surplus. The bill comes later, when life starts asking for everything he's got, and he finds he's been burning a good slice of it in the dark for fifteen years.
+
+#### It isn't a landmine {-}
+
+Some men do worry about the cost. But listen to how they picture it. A landmine, buried somewhere ahead. One day they might step on it: the wife finds out, the job goes, the body fails. Or they might cross the whole field and never touch it. Plenty seem to. So each morning a man checks himself over, finds nothing's blown up, and says, "So far, so good."
+
+Wrong picture, and it's the one that keeps you walking.
+
+A truer picture is a bank account somebody skims every day. A few coins at a time, never enough to miss. You'd spot a robbery. You don't spot this. Years later you add it up, and a fortune is gone.
+
+![](images/illustrations/costs-the-bank-account.png){.illustration width=80%}
+
+That's how this habit charges you. The cost isn't buried up ahead. **IT'S ALREADY BEING PAID.** You paid some last night, in the hour you spent and the sleep you lost. You paid some this morning, getting up a little flat and a little ashamed. You'll pay some this afternoon, when your mind slides off your work, and some tonight, when you're a little less present with the people in the room. None of it's big enough to call a disaster. That's why you never see the total.
+
+So don't ask whether the mine will ever go off. Ask what's been going out of the account.
+
+#### What it has been taking {-}
+
+No shock treatment here. Nothing that follows will be news. It's a list of what you already know and have trained yourself not to look at.
+
+##### Your drive {-}
+
+One coach masturbated daily for years himself, and he sums up what it does to men in three short sentences: "It kills their drive. It destroys their confidence and it numbs their hunger."
+
+Why would it? Think what a man's hunger is for. It's meant to get him up, send him out, make him build something, win someone, become someone. Then every night he tells that hunger it's already been fed. After enough years it stops asking.
+
+That's the flat feeling. You've got your coffee, your list and your good intentions, and nothing behind them. One man on NoFap, the biggest of the quit-porn forums, remembered at ninety days out where he had been: "My drive for life was almost at zero."
+
+![](images/illustrations/doing-drive-low-battery.png){.illustration width=80%}
+
+A married pastor says the same from the other end. God put the drive in a husband, he says, partly so he'd pursue his wife: date her, listen to her, win her again. That's no begging. A beggar asks out of need, and this man gives out of strength. Take the drive somewhere else and it's spent. "I don't have it anymore", he says. The husband ends up with a book on one side of the room while his wife gets on with her evening on the other.
+
+None of this is to shame you. It's what the habit has taken, a little more each year, and you're about to stop paying.
+
+##### Your focus {-}
+
+C.S. Lewis put it in three words: "indulgence brings fog". Part of the fog is plain tiredness. A bigger part is that the habit takes up room in your head, with a corner of your mind always planning the next time or regretting the last. One man who stopped wrote, "I feel like coming out from a fog that has been around me all this time." He hadn't known he was in it until it lifted. Nobody does.
+
+![](images/illustrations/doing-out-of-the-fog.png){.illustration width=80%}
+
+##### Your confidence {-}
+
+Men find this one hardest to believe and easiest to recognize. How does something done alone, behind a locked door, change how you stand in a room?
+
+You bring it with you. You walk in knowing what you did last night with the lights off, and you assume it shows. You can hardly look people in the eye.
+
+It's worst around women. A man who spent last night using them in his head can't face a real one this morning. He's either sizing her up or studying his shoes.
+
+![](images/illustrations/doing-studying-his-shoes.png){.illustration width=80%}
+
+##### The way you see women {-}
+
+Porn trains the eye. Watch enough and you start sorting every woman you meet, in half a second, by one measure. The cashier, your coworker, your friend's wife. You don't decide to. It's just how you look now.
+
+They notice, even when you think they don't. And you lose something you may not have known you had: the ability to simply like a woman, enjoy her company and want nothing from her. Lust takes half the human race and turns it into a menu.
+
+##### Your standing before God {-}
+
+If you're a believer, you'll know this one best. If you're not, read it as "your conscience".
+
+One of the Bible's first stories tells it. After Adam, the first man, ate the fruit God had forbidden, he covered himself, and then he hid. God came walking in the garden in the cool of the day, and there was Adam, crouching among the trees. Nobody told him to hide. Shame did it unasked.
+
+![](images/illustrations/doing-adam-hiding.png){.illustration width=80%}
+
+That's the real cost to a Christian man, and it has nothing to do with lightning bolts.
+
+God doesn't leave. You do.
+
+You skip the prayer because of what you did an hour ago. You sit in the back row and keep quiet in the small group. You feel like a fraud with a Bible in your hand. You start to believe you're not the sort of man who gets to answer a calling. That's the shame talking. The door is still open, and you can walk back through it.
+
+##### Your marriage {-}
+
+This means the marriage you have, or hope to have. If you expect neither, read it anyway. It shows what the habit does to a man's power to love anyone.
+
+Desire is meant to drive a man out of himself and toward one woman, who has her own mind and her right to say no. The habit turns him around and hands him women in his head. They never have a headache, never need listening to, never ask anything of him. A man can come to prefer that.
+
+So the husband lies a foot from his wife and a hundred miles away.
+
+![](images/illustrations/doing-a-hundred-miles-away.png){.illustration width=80%}
+
+She can't name what's wrong, but she can feel that part of him is being spent elsewhere. Some men find their body gives them away. "I knew there was a serious problem", wrote a man on a sobriety forum, "when I was losing my erection sometimes when I was with my wife". And he can't tell her, so now there's a locked room in the marriage.
+
+If she finds out on her own, it can land as betrayal, not a private habit. She wonders what else she doesn't know, and whether she was ever enough. None of that is her fault.
+
+A single man shouldn't imagine a wedding ring will fix it. Ask any married man in the trap. He took the habit on his honeymoon.
+
+And then there's the body. Men whisper about this part, and almost nobody tells them straight.
+
+<!-- 2026-11-19: James split this chapter. The stories (the city without walls, David and Uriah, Samson, Ahab) are now Chapter 9, "A City Without Walls", and their source notes moved with them. The epigraph here changed from Proverbs 25:28 to Galatians 6:7 (WEB, verbatim), because the proverb now opens Chapter 9. Source lines below that belong to the moved sections are kept for the record.
+-->
+
+<!-- SOURCES (Chapter 8): every quote below is from the research files; check each against its page before publishing.
+- "It kills their drive. It destroys their confidence and it numbs their hunger." / "a zombie walking through life wondering where all your motivation went" / "you break that promise you had with yourself." — FitXFearless, "What Happens If You Masturbate TOO MUCH?", https://www.youtube.com/watch?v=ki9kvllX2HU (auto-captions; research/transcripts/fitxfearless-ki9kvllX2HU.md). The same video makes testosterone and grey-matter claims; the book leaves those out on purpose. "The reward without the effort" is now a callback to the quote in Chapter 5, not a second quotation.
+- PARAPHRASED for reading aloud (2026-11-18); original: "can't even make eye contact with people cuz you're so disgusted with yourself" — FitXFearless, "Nofap made me more attractive (here's why)", https://www.youtube.com/watch?v=mBgA7jORnXU (auto-captions; research/transcripts/fitxfearless-mBgA7jORnXU.md; said of the morning after watching porn)
+- "the more lust controls you the easier you are to control" — FitXFearless, "How To Desexualize Your Brain", https://www.youtube.com/watch?v=5YssueIJrZI (also used in the Introduction)
+- "My drive for life was almost at zero." — NoFap forum, "90 Days of Hard Mode Done - Honest Review", 20 May 2018, https://forum.nofap.com/index.php?threads/90-days-of-hard-mode-done-honest-review.173640/ (research/round2/sources-log.md). This replaces "Motivation picked up too", which is already used in Chapter 5.
+- "even let's say mindlessly masturbating" / "I don't have it anymore" — Pastor Mike Novotny, Time of Grace, "What Does God and the Bible Say About Masturbation?", https://www.youtube.com/watch?v=hcra9n8aMyg (auto-captions; research/round2/sources-log.md). As captioned: "but if i take that drive that's within me and i take it other places even let's say mindlessly masturbating like then that kind of drive that god has put within me i don't have it anymore so let's just let her do her thing i'm good i'm gonna read a book or something". The rest of the paragraph is paraphrase.
+- "the purpose of lust is to make you comfortable" — Nick Jones, "How I Defeated Lust After 19 Years Of Struggling", https://www.youtube.com/watch?v=vKgjvAP-zrQ (auto-captions; he continues "... satisfied ... content with where you are in your life", paraphrased in the book; research/round2/sources-log.md)
+- "so many of us since we were like 12 years old had been killing that desire" — Captain Sinbad, "Women Can Smell the Retention on You", https://www.youtube.com/watch?v=HAmtbdATk3c (auto-captions; he continues "you know through pornography through masturbation"; the "broke actor ... invisible to the world" is his own description; research/round2/sources-log.md)
+- "you fap your urges away, believing that you're fapping your stress away. Other than very temporarily, you're not. Guess what you are actually fapping away? Your manhood. Your desire to meet your obligations and carry out your responsibilities." — NoFap forum, "What I've learned about urges after 90 days", 4 Jan 2018, https://forum.nofap.com/index.php?threads/what-ive-learned-about-urges-after-90-days.149239/ (research/round2/sources-log.md). The list continues "Your mojo to talk to girls. Your self-esteem. Your feeling of masculinity. Your time. Your relationships. Your happiness.", paraphrased in part.
+- "I was washing dishes listening to rock to avoid listening to worship music because the shame." — YouTube commenter under Nick Jones, "How I Defeated Lust After 19 Years Of Struggling", https://www.youtube.com/watch?v=vKgjvAP-zrQ (research/round2/sources-log.md) (3.5K likes on 2026-11-14)
+- "indulgence brings fog" — C.S. Lewis, Mere Christianity, Book III ch. 5, as quoted at https://restlesspilgrim.net/blog/tag/sexual-morality/ (full sentence: "Virtue – even attempted virtue – brings light; indulgence brings fog")
+- "I m not completely focused on my study" — Edward Newton, Covenant Eyes comments, 21 Jun 2018, https://www.covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-1
+- "I was kinda loosing my memory, I became very forgetful" / "I was becoming socially akward. Most times I didn't feel like talking to good old friends let alone strangers." / "I knew there was a serious problem when I was losing my erection sometimes when I was with my wife" — Optimistic, talkingsober.com, 23 Feb 2019, https://talkingsober.com/t/winning-my-fight-against-pornography-and-masturbation/45985 (he attributes these to masturbation and porn together; the first is a fragment)
+- "coming out from a fog" — r/NoFap, "my benefits from nofap" (callback to the Introduction), https://www.reddit.com/r/NoFap/comments/g3m3hn/my_benefits_from_nofap/
+- "I feel like a better person and have a better appreciation for women" — r/NoFap, "90 days no fap", https://www.reddit.com/r/NoFap/comments/g7k0h8/90_days_no_fap/ (via YBOP)
+- "During this time of my life I was not walking with God--I was crawling." — anonymous man, 19, ChristianAnswers.net, https://christiananswers.net/love/story-m-mast13.html
+- "the number one hindrance with my walk with God" — anonymous man, 19, ChristianAnswers.net, https://christiananswers.net/love/story-m-mast11.html (source: "ever since have had become the number one hindrance with my walk with God")
+- "feels unworthy and unable to obey the call of God." / "Masturbation becomes the enemy of missions." — John Piper, "Missions and Masturbation", https://www.desiringgod.org/articles/missions-and-masturbation. Confirmed word for word on desiringgod.org, 2026-11-14 (research/quote-verification.md), and restored as a quote.
+- "the prison of himself" and the "harem of imaginary brides" are a callback to the Lewis quote in Chapter 5 (no longer quoted in full here). (His warning about coming to love the prison is now quoted only in Chapter 15.) — C.S. Lewis, letter to Keith Masson (1956), Collected Letters vol. 3, as quoted at https://www.catholiceducation.org/en/marriage-and-family/sexuality/c-s-lewis-on-lust-women-and-masturbation.html. The sentence before the first quote is paraphrase of Lewis, not quotation.
+- "then feeling like a great failure to God, her, and myself." — Richard davis, Covenant Eyes comments, 1 Mar 2017, https://www.covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-1 (the book assumes "her" is his wife; check the comment)
+- "It takes an act God intends to build relationship and makes it an act of selfish isolation." — Tim Challies, "Self-Centered Sex (Part 2)", 25 Jan 2007, https://www.challies.com/articles/self-centered-sex-part-2/
+- Death grip. "even after months, still no orgasm for me. I couldn't even get close." / "She started to think it was her fault, but deep inside, I knew what the problem was." / "I had an orgasm during sex, for the first time in my life." — NoFap forum, "How NoFap changed my life!", 25 Jan 2016, https://forum.nofap.com/index.php?threads/how-nofap-changed-my-life.57759/ (a Brazilian medical student; "just over a month" is his own timing). "The idea with MO is that it's a dress rehearsal for sex. When you train your body to respond to a stimulus sex can't replicate you will struggle to perform during sex." — NoFap forum, "Curing ED (caused by death grip)", 2017–18, https://forum.nofap.com/index.php?threads/curing-ed-caused-by-death-grip.137811/. "it can be devastating" — Dr Rena Malik, https://www.youtube.com/watch?v=SexciPjCC0s (auto-captions). The study: "Traumatic masturbation and erectile dysfunction: a matched case-control study", PubMed 37605604 (448 men; 2.2-fold risk of at least one atypical masturbatory behaviour; an association only). Clinical names and "stop first": Michael Perelman ("idiosyncratic masturbatory style"; "the man must temporarily suspend masturbatory activity"), Psychology Today, 31 Dec 2018. Sceptics: Richard Santucci in VICE, 28 Aug 2015. "Many months": Noah Church (about 2.5 months, then 6 more) and a commenter still without sensation at 9 months. All in research/round2/death-grip.md.
+- "destroyed four (4) marriages" — Dan, 43, ChristianAnswers.net, https://christiananswers.net/love/story-m-mast12.html (source: "This SIN (habitual masturbation) has destroyed four (4) marriages"; the testimony continues "and left three children from two of those marriages", so they were his own)
+- "Masterbation turns a happy day into a sad day" — ashar, Covenant Eyes comments, 3 Sep 2015, https://www.covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-3 (gender not stated; the book says "his")
+- Not quoted: Nehemiah's wall finished in fifty-two days (Nehemiah 6:15); Adam hiding (Genesis 3:8–10).
+- "we numb the fear and along with it goes the hope." / "When we begin to numb ourselves we shut off the part of our brain that motivates physical action." — Dr Alok Kanojia ("Dr. K", psychiatrist), HealthyGamerGG, "Self Loathing Man of Inaction", https://www.youtube.com/watch?v=wMPTyjl-jvc (auto-captions, checked against research/transcripts/healthygamer-wMPTyjl-jvc.md; research/round3/findings.md; first in full: "we numb ourselves we numb the fear and along with it goes the hope."; he is speaking of numbing in general, not this habit alone)
+- "in like five minutes" — a 23-year-old caller (anonymised) on Bismarck Ebiweh, FitXFearless, ""Why Go Out And Talk To Girls When I Can Save Time Watching Them On A Screen"", https://www.youtube.com/watch?v=u8f4xL5EKcA (auto-captions, checked against research/transcripts/fitxfearless-u8f4xL5EKcA.md; research/round3/findings.md; in full: "Why go out and put out that energy and that time if I can just you know get get over over it in like five minutes."; the rest is paraphrased)
+- "You can't even go up and talk to a girl, but you'll sit up here and look up her images and touch yourself ... You're a coward. You're a weak man." — Bismarck Ebiweh, FitXFearless, "Nofap made me more attractive", https://www.youtube.com/watch?v=mBgA7jORnXU (auto-captions, checked against research/transcripts/fitxfearless-mBgA7jORnXU.md; research/round3/findings.md; the ellipsis drops the caption's "to him", a caption error for "to her"). The mirror is paraphrased from Bismarck Ebiweh, FitXFearless, ""Why Go Out And Talk To Girls When I Can Save Time Watching Them On A Screen"", https://www.youtube.com/watch?v=u8f4xL5EKcA (auto-captions, checked against research/transcripts/fitxfearless-u8f4xL5EKcA.md; research/round3/findings.md; "if you guys are gonna watch porn do me a favor put a big ass mirror in front of you and watch yourself do that.")
+- "There is therefore now no condemnation to those who are in Christ Jesus" — Romans 8:1 (WEB), the first clause, as in the Introduction and Chapter 21.
+- "how can a girl control you if you don't want to sleep with her? Tell me how. I'll wait." / "keep it, keep your cheeks, I don't need to sleep with you" — Bismarck Ebiweh, FitXFearless, "5 MASCULINE Ways To STOP Looking At Women With LUST", https://www.youtube.com/watch?v=QKAmoWp76rQ (auto-captions, checked against research/transcripts/fitxfearless-QKAmoWp76rQ.md; research/round4/findings.md). His wider frame (quit thirst to attract more women) is left out on purpose.
+- Scripture added in "Nobody's lever" (WEB, each checked against the WEB text in research/round4/findings.md): Proverbs 6:26 (first sentence); Judges 16:5 (with an ellipsis), 16:16 (five words), 16:21, 16:28 (part). WEB has typographic apostrophes; the book uses straight ones. The section "Out of the fight", first added here, now opens the unnumbered chapter "Fit for Service" before Chapter 28.
+- Scripture (World English Bible): Proverbs 25:28; Psalm 32:3.
+-->
+
+<!-- 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
+
+<!-- 2026-11-19 psych review fixes applied (editorial/PSYCH-REVIEW.md): see that file for the reasoning and sources. -->
+
+<!-- 2026-11-19 listener's pass: "I promised" cross-reference removed; "read twice" and "pages" reworded for the ear; one repeated "in the eye" varied; Lewis named in full. -->
+
+<!-- 2026-11-19 (James): the landmine section slowed down and made concrete (the bank account, the coins in one ordinary day). -->
+
+<!-- ADDED 2026-11-19 (James): "Your body" split off as its own section; "Death grip" expanded.
+- "feels different from a vagina" — Dr Alok Kanojia (Dr. K, psychiatrist), on Chris Williamson's show, "The Neuroscience Of Porn Addiction: How To Actually Stop", 12 May 2023, https://www.youtube.com/watch?v=y1CkUhfHSxQ (auto-captions via a transcript site, about 6:49; as captioned: "not using lube and using your death grip hand feels different from a vagina like that's just how it works"; he goes on to say men have "de-trained themselves from being stimulated by real physiological interaction with somebody else's body"). CHECK against the video before the audiobook is recorded. He does NOT speak of nerve endings; he describes conditioning.
+- "when he did have sex he felt nothing" — a woman on the NoFap forum, "Curing ED (caused by death grip)", 2017-18 (research/round2/death-grip.md; in full: "when he did have sex he felt nothing and kept saying it was too wet").
+- Mechanism: conditioning / habituation is the mainstream account (Perelman's "idiosyncratic masturbatory style"; Dr Rena Malik: "your hand can create a lot more force and pressure than potentially a vagina can ... your body has now habituated to that sensation"; SMSNA). Nerve damage from dry friction is suggested by some urologists (Dr Justin Houman, quoted on ro.co, updated 21 Oct 2025) but not proven; the book says so. The salt image is the book's own.
+- The study is PubMed 37605604 (2023; 448 men; 2.2-fold).
+- "In a young man the usual cause is worry": the standard clinical view that erection trouble in young men is most often psychological (performance anxiety); research on porn and erection trouble is mixed.
+-->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). 'A real woman' is now 'one woman'; a line for the man who may never marry. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The quote is no longer in the Introduction, so it is given in full here (same source as before). -->
+
+<!-- 2026-11-22 SKEPTIC READ, stage 2 (an atheist who thinks marriage is rigged against men): trust runs both ways; the single man gets an argument that needs no wife; plain legs beside the God-only cures. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): 'The same coach' (last met a chapter back) is now 'One coach'. Nothing else changed. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/08b-what-it-does-to-your-body.md
+
+(Saved whole on 2026-12-01, before the Part Four rebuild.)
+
+### What It Does to Your Body {#what-it-does-to-your-body}
+
+The doctors say masturbation itself does no physical harm, and I won't argue. But the habit hits the body in three places, and you should hear them straight.
+
+The plainest is sleep. The habit lives after dark. It eats the hour, then the sleep after the hour. A man who rolls out of bed like a sack of wet sand after those late hours is paying a physical price, whatever the textbooks say.
+
+![](images/illustrations/body-sack-of-wet-sand.png){.illustration width=80%}
+
+The second is trouble in bed with a real woman. Some men who lean heavily on porn can't get ready with her, or can't stay ready. Careful here. The research is mixed, and nobody has proved porn is the cause. In a 2021 survey of young men, about one in five of the sexually active had some erection trouble. The trouble went with how compulsive his porn use was, not with how many hours he spent. An earlier study in three countries found little link at all. Doctors say a young man's usual cause is worry, and a man carrying a secret has plenty. Drink, medicines and illness can do it too. If it's gone on for weeks, see a doctor.
+
+The third has a name of its own.
+
+#### Death grip {-}
+
+Death grip is men's own slang, and the name fits. A hand squeezes far harder than a woman's body ever will, and moves far faster. Add years of it, hard, hurried, usually dry, always the same way. The body learns. It answers to one thing only: its owner's hand.
+
+Then a real woman arrives, warm and soft, and to a body trained on a fist she feels like almost nothing. Some men can't finish with her, however long it goes on. Some can't stay ready. A woman on a forum for men who are stopping wrote this about the man she had been with: "when he did have sex he felt nothing".
+
+A medical student told his story on NoFap. With his first girlfriend, "even after months, still no orgasm for me. I couldn't even get close." Then comes the line every man should hear: "She started to think it was her fault, but deep inside, I knew what the problem was."
+
+Sex therapists and urologists see these men regularly, and they have drier names for it. In 2023 Dr. Kanojia put it as bluntly as a doctor can. A tight, dry hand, he said, "feels different from a vagina". A man who knows nothing else can train his body away from a real woman.
+
+Let's stay honest. Death grip isn't an official diagnosis. A 2023 study of several hundred young men found that those with erection trouble were about twice as likely to masturbate in these rough ways. That shows a link and no more. Some doctors doubt it's common. And if this is your trouble, see a doctor, because medicines and other conditions can do the same thing.
+
+When the hand is the cause, many doctors call it training. Picture a man who salts his food a little heavier every year. His tongue isn't ruined, but plain food tastes of nothing.
+
+![](images/illustrations/body-salting-the-food.png){.illustration width=80%}
+
+Some doctors go further and say years of dry friction may dull the skin and nerves themselves. Nobody has proved that. Training has the most behind it, and it's the hopeful explanation, because a body that learned one thing can learn another.
+
+Even specialists who call masturbation harmless often start treatment in the same place: they ask a man to stop for a while. This book asks you to stop for good. That's my conviction, not their prescription. If a sex therapist gives you exercises, that's treatment. Tell the therapist your convictions up front. A good one will work with them.
+
+And the medical student? A little over a month after he stopped: "I had an orgasm during sex, for the first time in my life." Leave aside whose bed it was. The point is that the body mends. For other men it's taken many months, and nobody can promise you a date. But men who stop report that the body often recovers.
+
+![](images/illustrations/body-it-mends.png){.illustration width=80%}
+
+The body can mend. So why has a list like this never once made you stop?
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 08-what-its-doing-to-you.Rmd; the source notes for everything here are in that file. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): pastor M8. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). Closes the reading 'quit the hand, get better hookups'. -->
+
+<!-- 2026-11-22 from James's research report, checked against the original: Jacobs and others, JMIR Public Health and Surveillance, 2021 (3,419 men aged 18-35 analysed; 21.48% of the 2,067 sexually active had some erectile dysfunction, mostly mild; linked to the problematic-use score, not viewing time; self-selected web sample), https://publichealth.jmir.org/2021/10/e32542/ . The other side: Landripet and Stulhofer, Journal of Sexual Medicine, 2015 (Croatia, Norway, Portugal). -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): in 'Death grip' the medical student's story now follows the woman's line, and the 'keep this honest' caution sits with the doctors, so explanation, cure and recovery run unbroken; nothing cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/07-getting-your-time-back.md
+
+(Saved whole on 2026-12-01, before the Part Four rebuild.)
+
+### Getting Your Time Back
+
+> "Therefore watch carefully how you walk, not as unwise, but as wise, redeeming the time, because the days are evil."
+>
+> — Ephesians 5:15–16
+
+Ask a man why he wants to stop and he'll give you one of three answers: his conscience, his energy, or his wife.
+
+He almost never mentions the plain slavery of it. Men have bled to end slavery wherever they've found it. Yet here's a man who puts the collar on himself every night and calls it his private business. And on the nights when nothing stops him, he does it and wishes he were a man who didn't. The habit only looks precious on the nights something stops him.
+
+Let's count what that slavery costs. Not to scare you into stopping. Scaring a man rarely works. A thing that gives nothing and costs this much takes no willpower to leave. Conscience, energy and your wife are good reasons too. Leave them on the shelf for now.
+
+The first cost needs no doctor, no pastor and no argument about whether it's a sin. All it needs is a clock.
+
+#### Do the math {-}
+
+Most men call it ten minutes. Is it? Count the scrolling beforehand and the slump afterward. Call it thirty minutes a day, and you know that's low. That's a full working day every two weeks. About a hundred and eighty hours a year, a month of working days. Keep it up for forty years and you've spent three and a half working years of your life on it. What did you make in that time? Who did you get to know? The woman in your head doesn't know you exist.
+
+A man might work out what one week costs him, and that's bad enough. He never does the math for a lifetime.
+
+#### It was never ten minutes {-}
+
+The act is the smallest part of it.
+
+**The hunt.** If porn's still in the picture, you know the hunt. Tab after tab after tab, still searching for the one video that will do. If porn's gone, the hunt has only moved: a scroll through a feed that was supposed to be innocent, or a slow dig through your own memory for a scene that still works.
+
+**The slump.** The half hour afterward, when you lie there like a dropped coat. Sometimes the whole gray evening. Do that daily and you've lost whole days.
+
+![](images/illustrations/time-the-dropped-coat.png){.illustration width=80%}
+
+**The night and the morning.** Eleven o'clock turns into one, and the next morning is gone before it starts.
+
+**The hours in your head.** No clock catches these: the minutes at your desk, at dinner and on the train when part of you is already planning tonight.
+
+Then add the biggest cost: the things that never happened. The book you didn't write. The business you've talked about for five years. The language, the instrument, the friend you never called back. One coach says the habit leaves you "a man with a bunch of ideas, but zero execution". Every man with a drawer full of half-started projects knows what he means.
+
+![](images/illustrations/time-drawer-of-projects.png){.illustration width=80%}
+
+#### The job offer {-}
+
+Suppose I offered you a job tomorrow. Same work, same pay, same boss, plus an extra month off every year, fully paid, for the rest of your career.
+
+You'd sign before I finished the sentence. Your only problem would be where to go. Yet a man in the trap turns that same offer down every year. Why?
+
+Every other decision in your life gets weighed. You look at what you'd gain and what it costs, and you choose. Maybe badly, but you choose. Weigh this habit honestly and the scales crash down on one side, and the verdict comes back as a shout: "STOP. YOU'RE BEING ROBBED." So he doesn't weigh it. He hasn't decided to carry on. He carries on because he believes he can't stop, and he keeps his eyes off the scales so he can live with himself.
+
+![](images/illustrations/time-eyes-off-the-scales.png){.illustration width=80%}
+
+A man who fought this for nineteen years said: "I can't tell you how many years I've wasted battling with the lust". Nobody can hand those years back. But the years ahead are still his to spend, and so are yours.
+
+Men who've stopped report one surprise: how much room there suddenly is. One says, "I'm actually reading books again for the first time in a decade". Another took up the piano in the space the habit left. Put that room to work. Pick one goal you could reach in three or four months, and pour the hours into it.
+
+Once you've made your decision, staying free takes one thing: you don't do it, and you don't fall for "just this once". If that phrase ever tempts you, remember what it costs. Not ten minutes. The years.
+
+Paul has a phrase for what you're about to do: "redeeming the time". To redeem a thing is to buy it back, like a man buying back the watch he pawned. Those hours were always yours. You're about to walk in and take them back, and it won't cost you a dime.
+
+![](images/illustrations/time-buying-back-the-watch.png){.illustration width=80%}
+
+Time is the cost you can count. The others are harder to see, because you've trained yourself not to look.
+
+<!-- SOURCES (Chapter 7): every quote below is from the research files; check each against its page before publishing.
+- "you got 258 tabs pulled just to find a video that you like" — FitXFearless, "What Happens When You QUIT Masturbating?", https://www.youtube.com/watch?v=pde9YeZbCtM (auto-captions, unpunctuated; research/transcripts/fitxfearless-pde9YeZbCtM.md)
+- "One single release can take 30 minutes to an hour to feel recovery. Do that daily and it stacks into lost days, not minutes." / "a man with a bunch of ideas, but zero execution" — FitXFearless, "What Happens If You Masturbate TOO MUCH?", https://www.youtube.com/watch?v=ki9kvllX2HU (auto-captions; research/transcripts/fitxfearless-ki9kvllX2HU.md)
+- "I can't tell you how many years I've wasted battling with the lust" — Nick Jones, "How I Defeated Lust After 19 Years Of Struggling", https://www.youtube.com/watch?v=vKgjvAP-zrQ (auto-captions; research/round2/sources-log.md)
+- Paraphrase, not quoted: one goal you can reach in three or four months — Captain Sinbad, "Retention Makes Everything Easier", 6 Sep 2023, https://www.youtube.com/watch?v=AOnYcufUXkc (his "strategic move"; research/round2/sources-log.md). This replaces the "bored enough to actually build something" line, which is already used in Chapter 5.
+- "I masturbate at night so i get tired because of which i am not able to wake early in the morning." — Siddharth, Covenant Eyes comments, 23 Jul 2016, https://www.covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-6/
+- "It makes me feel guilt and worthless, it also affected my education" / "as I use most of my time for masturbation instead of focusing on my studies." — Leonard, Covenant Eyes comments, 4 Apr 2020, https://www.covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-10 (two fragments joined with an ellipsis)
+- "I am 28 and have had this problem with lust and masturbation since I was 8 years old." — Ceriee, Covenant Eyes comments, 22 Aug 2015, https://www.covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-1 (gender not stated; the book says "a commenter")
+- "I'm saving an hour a day by getting my work done in a timely manner." — mb101010, quoted on YBOP, https://www.yourbrainonporn.com/rebooting-porn-use-faqs/what-benefits-do-people-see-as-they-reboot/
+- "I'm actually reading books again for the first time in a decade" — anonymous, YBOP rebooting account, https://www.yourbrainonporn.com/rebooting-accounts/rebooting-accounts-page-1/age-33-several-benefits-but-most-importantly-i-discovered-the-root-problem/
+- Paraphrase, not quoted: piano and touch-typing — Optimistic, talkingsober.com, 23 Feb 2019 ("I noticed learning piano and touch-typing at my free time now keep my mind busy"), https://talkingsober.com/t/winning-my-fight-against-pornography-and-masturbation/45985
+- The sums (30 minutes a day = 7 hours a fortnight, about 182 hours a year, about 23 eight-hour days; over 40 years about 7,300 hours, about 3.5 working years at 260 days a year) are the book's own arithmetic on an assumed figure, not a statistic.
+- Scripture (World English Bible): Ephesians 5:15–16; Psalm 90:12.
+-->
+
+<!-- 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
+
+<!-- 2026-11-19 (James): final paragraph rewritten. Paul and Moses are no longer named; the Psalm 90:12 quote (WEB, verbatim) stays. -->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). Pointer to chapters removed. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
+
+<!-- 2026-11-23 FLOW PASS (book-wide): the note on why the costs are counted moved ahead of the clock line, so the clock leads straight into 'Do the math'; 'It is here' moved next to the sentence it answers. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/09-a-city-without-walls.md
+
+(Saved whole on 2026-12-01, before the Part Four rebuild.)
+
+### A City Without Walls
+
+> "Like a city that is broken down and without walls is a man whose spirit is without restraint."
+>
+> — Proverbs 25:28
+
+The king was David. His story is very old, and it's about you.
+
+Start with that proverb. It comes from King Solomon, David's son. In his day a city's wall was the city. Inside it were homes, markets, kids playing and a temple. Knock the wall down and you still have all of it, until the first raiding party shows up. A city without walls belongs to whoever arrives, however rich it is.
+
+Solomon says a man without self-control is that city. He doesn't call him wicked. He calls him defenseless. Whatever shows up walks in and puts its feet on the table: a mood, an image, a bad day, a pretty face on a screen. That man doesn't get a vote on his own evening.
+
+![](images/illustrations/city-without-walls.png){.illustration width=80%}
+
+#### The king and his soldier {-}
+
+Solomon knew what he was talking about. His mother was a woman named Bathsheba, and this is how his parents met.
+
+David had been a soldier long before he was a king. One year, at the season when kings went to war, he sent his army out and stayed home. One evening he walked on the palace roof and saw a woman bathing. He asked who she was. The answer should have ended it. She was the wife of Uriah.
+
+David knew that name. The Bible keeps a list of David's mighty men, the fighters who'd stood beside him for years, and Uriah's name is on it. That night Uriah was at the front, fighting David's war.
+
+David sent for her anyway and slept with her. Nobody asked what she wanted. He was the king. Some weeks later she sent him a message: "I am with child."
+
+So David called Uriah home. He wanted him to spend a night with his wife, so the child would pass as his. But Uriah wouldn't go home. He slept at the palace door with the servants. When David asked why, Uriah said the ark and the whole army were living in tents, and his commander was camped in the open field. "Shall I then go into my house to eat and to drink, and to lie with my wife? As you live, and as your soul lives, I will not do this thing!"
+
+The next night David got him drunk. Even drunk, Uriah had more honor than the king had sober. He slept at the door again.
+
+![](images/illustrations/city-uriah-at-the-door.png){.illustration width=80%}
+
+In the morning David wrote a letter to his general. "Send Uriah to the forefront of the hottest battle, and retreat from him, that he may be struck, and die." He gave the letter to Uriah to carry. The man walked back to the war with his own death warrant in his hand and, as far as the Bible tells us, handed it over unopened. Loyal to the end.
+
+The general did as he was told. Uriah died under the city wall, and other soldiers died with him. When the news reached David, he sent back a shrug: "the sword devours one as well as another." Then he married the widow.
+
+Look at what lust made of him. A soldier is supposed to die before he lets down the man beside him. David had that man killed to keep a secret. He got there one step at a time, and the first step was a look from a roof.
+
+It stayed hidden until a prophet named Nathan came to the king with a story. A rich man with many flocks had taken a poor man's one pet lamb and cooked it for a guest. David was furious and said the man deserved to die. Nathan answered, "You are the man."
+
+![](images/illustrations/city-the-pet-lamb.png){.illustration width=80%}
+
+David didn't argue. He said, "I have sinned against the LORD." And Nathan told him, "The LORD also has put away your sin." The heading on Psalm 51 says David wrote it after that day. It begins, "Have mercy on me, God, according to your loving kindness."
+
+He was forgiven. But the child died, and David's family never knew peace again.
+
+Uriah trusted his king, and his king was a city without walls.
+
+#### Your own word {-}
+
+David broke faith with a man who trusted him. The man you've broken faith with most often is yourself.
+
+Count your promises.
+
+- "Never again."
+- "This is the last time."
+- "Starting Monday."
+
+You meant every one, maybe hundreds of times, and you broke every one. Each was a promise to yourself.
+
+Break your word to yourself often enough and you stop believing it. Then a man says "I'll start the business", or "I'll get fit", or "I'll be a better husband", and something inside quietly answers, "No, you won't. I know you." That's the deepest damage the habit does. It makes you a man whose word, in his own ears, is a bounced check.
+
+![](images/illustrations/city-bounced-check.png){.illustration width=80%}
+
+David wasn't weak where the world could see. He had one hole in the wall. So do you.
+
+Don't take that as a verdict. Walls can be rebuilt. A governor named Nehemiah found Jerusalem's walls in ruins and had them back up in fifty-two days. Yours won't go up by straining. They go up as the lies come down. For now, just look at the gap and admit it's there.
+
+![](images/illustrations/city-walls-rebuilt.png){.illustration width=80%}
+
+So far this has been one-sided. You've heard what the habit costs and what stopping gains. A fair book gives both sides, so here's the other one, in full: the advantages of the habit.
+
+<!-- ADDED 2026-11-18 at James's direction: the full story of David, Bathsheba and Uriah in "A city without walls" (2 Samuel 11:1-27 and 12:1-18, retold; WEB quotations from 11:5, 11:11, 11:15, 11:25 and 12:7; Uriah among the mighty men is 2 Samuel 23:39; Solomon as the son of David and Bathsheba is 12:24). In "Nobody's lever": Samson and Delilah told in full (Judges 16:4-21; WEB quotations from 16:5, 16:6, 16:9, 16:15, 16:16, 16:20, 16:21; "seven fresh cords" paraphrases "seven green cords that were never dried") and Ahab and Jezebel added (1 Kings 16:31, 21:1-16, 21:25; WEB quotations from 21:7 and 21:25; the later use of her name is Revelation 2:20). James pointed to Mark Driscoll's sermon "29 Signs of a Jezebel Demon", https://www.youtube.com/watch?v=6YlOjjya9vo, as the prompt for the Jezebel passage. Nothing is quoted from it. Endings added 2026-11-18 at James's direction: Samson's death (Judges 16:22-30; WEB quotations from 16:22 and 16:28; "more in his death than in his life" paraphrases 16:30; his prayer asks vengeance "for my two eyes", 16:28; Samson among the faithful is Hebrews 11:32). Ahab's end (1 Kings 21:17-29, WEB quotations from 21:19 and 21:29; sackcloth 21:27; "three years" is 22:1; the prophet Micaiah imprisoned 22:26-27; the random arrow and the chariot 22:34-35; Jezebel's death 2 Kings 9:30-37, where the dogs eat her on the plot of Jezreel, given in the body as "where it fell"). The sermon calls her "seductive and controlling" on the strength of Revelation 2:20; the body says plainly that 1 Kings does not show her seducing anyone. "The season when kings went to war" and "the eyes that had led him" are the writer's own.
+-->
+
+<!-- SOURCES (Chapter 9): this chapter was split out of Chapter 8 on 2026-11-19. Scripture is the only source quoted here, and the note above lists each passage. The opening lines and the closing "Three men, then" paragraph are the writer's own. "The coach names the price" in "Your own word": the source line is in Chapter 8's SOURCES. Nehemiah's fifty-two days is Nehemiah 6:15.
+
+- 2026-11-19: Samson and Delilah, and Ahab and Jezebel (shortened), moved to Chapter 14, section "The man led by a woman", at James's suggestion. Their verse references above now apply there.
+-->
+
+<!-- 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
+
+<!-- 2026-11-19 listener's pass: the proverb is tied to the epigraph; the lever is introduced before it is used, and "an app" became "a screen" (evergreen); the closing bridge no longer points back at "these last few chapters". -->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/08c-both-sides-of-the-rope.md
+
+(Saved whole on 2026-12-01, before the Part Four rebuild.)
+
+### Both Sides of the Rope {#both-sides-of-the-rope}
+
+Why has no list of costs ever made you stop? Because we picture the wrong fight.
+
+We picture a tug-of-war. One team is fear: "It's a sin, it's draining me, I hate the secrecy." The other team, we think, is pleasure: "It's my comfort and my release, the one thing that's mine."
+
+Look at that second team again. A few seconds of it is pleasure. The rest is fear too. You don't enjoy the habit so much as feel uneasy without it. The man who never started feels no such unease, any more than you miss a drug you've never taken. The habit doesn't soothe the unease. It manufactures it.
+
+![](images/illustrations/rope-fear-on-both-teams.png){.illustration width=80%}
+
+That's why the list never worked. It frightens you, and a frightened man reaches for his comfort. You know what yours is. So instead of stopping, men build excuses. Here are the two favorites.
+
+**"It's my life. Better to enjoy it than to live like a monk."** Fine. Enjoy it. Now tell me honestly that the life you've just been shown is the enjoyable one. Tell me the man hiding in the bushes, the way Adam hid from God, is having a better time than the man walking in the garden.
+
+**"I'm single. Who exactly am I hurting?"** The man you're turning into, for one. Anyone who ever relies on you, for another: they get whatever comes out the other end of this. And you, now. You're a person too.
+
+#### The shadow {-}
+
+There's one more cost, and it's the one you'll be gladdest to lose.
+
+Every man with this habit carries a shadow at the back of his mind. Most days he doesn't look at it. He jokes and works and plays with his kids. But it goes wherever he goes. He knows he's doing something he despises, and he's arranged his life so he doesn't have to think about it.
+
+![](images/illustrations/rope-the-shadow.png){.illustration width=80%}
+
+It's the jolt when the talk turns to porn. The half-second of dread when someone borrows his phone. The low hum of unease at bedtime, which he's always blamed on the day.
+
+The day didn't cause it. A man without the habit has bad days too, and no shadow like this. King David knew it well. He had a secret of his own once, and Psalm 32, which is credited to him, says: "When I kept silence, my bones wasted away through my groaning all day long."
+
+Then he tells you what lifted it. "I acknowledged my sin to you. I didn't hide my iniquity," he wrote, and God "forgave the iniquity of my sin." The shadow goes the same way for you. You tell God the truth, and he forgives, the way he did for David.
+
+If you don't pray, half of that still holds. A shadow needs something hidden. Nothing left to hide, nowhere to stand.
+
+Some gains you'll notice and enjoy on purpose. The time and the energy come back, and you're done with the whole silly business of making love to nobody.
+
+The best gain is the one you won't see arrive. One ordinary afternoon you'll realize the shadow's gone, and has been for days. Nothing to hide. Nothing to dread.
+
+![](images/illustrations/rope-shadow-gone.png){.illustration width=80%}
+
+That day is closer than you think.
+
+So much for how the habit makes you feel. There's also what it makes you worth to the people who count on you.
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 08-what-its-doing-to-you.Rmd; the source notes for everything here are in that file. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). Pleasure admitted. -->
+
+<!-- 2026-11-22 SKEPTIC READ, stage 2 (an atheist who thinks marriage is rigged against men): trust runs both ways; the single man gets an argument that needs no wife; plain legs beside the God-only cures. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+#### Can you be trusted? {-}
+
+There's advice credited to a Benedictine monk, for women who want to marry: "Marry a man who can fast." He meant a man who's learned to say no to himself.
+
+It cuts both ways. A man picking a wife should ask the same of her. Can she say no to herself, and keep her word when it costs her?
+
+Picture a soldier who shows up for duty drunk. Maybe he's on the right side. Maybe everybody loves him. He's still unfit, and the men counting on him are on their own.
+
+![](images/illustrations/trusted-soldier-on-duty-drunk.png){.illustration width=80%}
+
+Self-control is the theme under this whole book, and it comes down to one hard sentence. **A man who can't control his lust can't be trusted.** His wife can't fully trust him. Worst of all, he can't trust himself, because he's broken his own word too many times.
+
+You don't need that proved. Ask the man who said "never again" last night. It's no accusation. It's true of plenty of respectable men in any pew or boardroom.
+
+And look who did this to us. Not a dragon. A grown man, trusted with a job and a family, can't keep his word against a Little Monster the size of a house cat. If that annoys you, good. Be annoyed at the right party.
+
+![](images/illustrations/trusted-cat-sized-monster.png){.illustration width=80%}
+
+The reverse is true too. A man who can say no has a yes that's worth something. His wife can rest her weight on it. So can his children, and the men beside him. So can he.
+
+![](images/illustrations/trusted-they-lean-on-him.png){.illustration width=80%}
+
+Don't hear a clenched jaw in that. A no costs nothing when there's nothing you want on the other side.
+
+You were made for something, and this book is about getting you fit for it.
+
+None of this is new. Three thousand years ago, lust tore apart the family of a king no army could beat.
+
+<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of index.Rmd; the source notes for everything here are in that file. -->
+
+<!-- 2026-11-20 (James): the contact address is given here, his explicit exception to the evergreen rule on addresses. The book stays anonymous: no name. The public repository is linked as it is (James, same day: he doesn't need to be that anonymous, he only doesn't want to be the center of the book). -->
+
+<!-- 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md; James approved the two opening drafts): 'three faces' became 'five heads' in the definition of lust. -->
+
+<!-- 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md), wording pass: 'the habit' is now defined as the first three heads together (look, think, touch); the chase and the taking are named when meant. This matches how the word is already used in all 136 places, so those were left alone. -->
+
+<!-- 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
+
+<!-- 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): reader report 11: the line is kept as James decided, and framed so it doesn't land as an accusation. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-21 opening rewrite (James: the opening must grip and reward quickly; tested on three cold readers). Before and after: editorial/OPENING-REWRITE-2026-11-21.md. Cut text is in editorial/PARKING.md. -->
+
+<!-- 2026-11-21 room-by-room reorder (James approved: nothing arrives before the reader needs it; the rooms come in the order a man retreats through them). Before and after: editorial/ROOM-ORDER-2026-11-21.md. -->
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-22 SKEPTIC READ, stage 2 (an atheist who thinks marriage is rigged against men): trust runs both ways; the single man gets an argument that needs no wife; plain legs beside the God-only cures. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/06-what-am-i-giving-up.md
+
+(Saved whole on 2026-12-01, before the Part Four rebuild.)
+
+### (PART\*) The Real Price {-}
+
+### What Am I Giving Up?
+
+Nothing. Not one thing.
+
+That's the whole chapter. But you don't believe it yet, so let's go slowly.
+
+Stopping looks hard for one reason: fear. You're afraid they're taking a pleasure away, a comfort you lean on like a cane. You're afraid the quiet evening alone, the long shower and the warm bed will never feel as good again. You're afraid the next rotten day will come and you'll have nothing to get you through it.
+
+Underneath sits a bigger fear, the world's favorite lie: that a man can't do without an orgasm on demand. That stopping means denying your own nature. That you'll walk around with a hole in your life where the habit used to be.
+
+Get this straight in your head:
+
+**THE HABIT DOESN'T FILL A HOLE. IT DIGS ONE.**
+
+You've got the proof in your own years. Every year you get less out of it and want it more.
+
+![](images/illustrations/giving-up-digging-the-hole.png){.illustration width=80%}
+
+#### There's nothing to give up {-}
+
+Once the Little Monster has starved and the Big Monster has been cleared out of your head, you won't want to masturbate. You won't want the porn either. You won't be resisting. If he taps now and then, you'll know what he is. You just won't want what he's asking for, any more than you want to chew your pen.
+
+Where does the habit leave a man? Nights he does it, he's flat, guilty and a bit disgusted. Nights he doesn't, he's miserable because he feels robbed. Two kinds of evening, both bad.
+
+Picture yourself at a family gathering, slipping upstairs with your phone. If anyone had known, he wouldn't have thought, "Lucky man, off to enjoy himself." He'd have thought, "Poor guy, he can't sit through dinner." You weren't up there for fun. You couldn't stand being without it. No free man does that.
+
+![](images/illustrations/giving-up-slipping-upstairs.png){.illustration width=80%}
+
+**"But I'd be giving up sex."** No. If you're married, you're about to get it back. The habit has been quietly spending, alone, what belongs to the two of you. C.S. Lewis drew a sharp line between wanting a woman and wanting a sensation. The man after the sensation, he said, "wants a pleasure for which a woman happens to be the necessary piece of apparatus." Masturbation cuts out even the apparatus. Ask the men who've stopped. One wrote that he'd gained a "stronger real sex drive without wanting an easy release like porn".
+
+**"But I'm single. It's all I've got."** Then all you've got is a rehearsal for being alone. And look what it does about that. Every night it takes the edge off the loneliness that might have sent you looking for a wife. No wonder the loneliness never gets bad enough to move you.
+
+So there's nothing to give up, and a great deal to gain. Men think first of energy, sleep or conscience. Good reasons. But I believe the biggest gains are these:
+
+- Your confidence and your courage come back.
+- You stop being a slave.
+- The shadow behind every thought lifts, and the daily contempt for yourself goes with it.
+
+#### The itch and the cream {-}
+
+Say you get an itchy patch on the back of your hand. A friend hands you a little tube of cream and says, "Try this." You rub some in and the itch stops at once. Marvelous.
+
+A few days later it's back, a bit bigger. You use the cream again, and it goes again. Each time, the patch comes back a little bigger, and the gaps get shorter. After a few years it covers both arms and wakes you most nights. You keep a tube in every coat and panic when one's nearly empty.
+
+![](images/illustrations/giving-up-cream-and-rash.png){.illustration width=80%}
+
+Then one day you read that thousands of people have this same rash, and the cause has finally been found. The cream doesn't cure the itch. It pushes it under the skin for a few hours and feeds it while it's down there. The cream is why the rash keeps spreading. Stop using it and the rash dies off by itself, and fast.
+
+Would you use the cream again?
+
+Would you need willpower to leave the tube in the drawer? Would you count the days, or call yourself a warrior? You might be nervous the first week, in case the article was wrong. Then you'd see the patch shrinking, and the wish for the cream would be gone. You wouldn't mope. You'd check your arms every morning and grin at the mirror.
+
+That's exactly what it's like to walk away from the habit.
+
+The rash isn't the guilt, the bleary mornings, the wasted evenings, the distance from your wife or the silence between you and God. Those are extras. The rash is that edgy, hollow, slightly panicky feeling of *I need it*. Men without the habit don't get that one. You didn't have it at nine years old. It arrived with the first time, and every time since has fed it.
+
+The feeling you keep reaching to relieve is the hole, and the cream dug it. When you stop, the hole doesn't yawn open in front of you. It closes.
+
+A skeptic on a recovery forum, halfway through an online book much like this one, raised a fair objection. If you lost nothing, he said, nothing would change and you wouldn't notice anything. Of course something changes. The man with the rash loses his cream, and he notices. He also loses the itch, the scratching, the tube in every coat and the dread of running out. When this book says you give up nothing, it means nothing good. You lose a problem and its false cure, both at once.
+
+Paul said the same of his own life, in his letter to the Philippians: "I consider those things that were gain to me as a loss for Christ." Paul had a list of credentials he'd once counted as profit. He didn't give them up through gritted teeth. He set them beside what he'd found, Christ himself, and moved all of it to the loss column. In the next verse he called them "refuse", meaning garbage, and that's the polite translation. No boasting about a sacrifice. He'd seen what that pile was worth.
+
+That's where you're headed. You won't be a man bravely doing without. You'll look at the tube of cream and wonder how you ever thought it was medicine.
+
+![](images/illustrations/giving-up-cream-in-the-bin.png){.illustration width=80%}
+
+It's a fine thing to be free!
+
+And one thing you get back can be counted on a clock.
+
+<!-- SOURCES (Chapter 6): every quote below is from the research files; check each against its page before publishing.
+- "He made the pleasures: all our research so far has not enabled us to produce one." — C.S. Lewis, The Screwtape Letters, as quoted at https://mereorthodoxy.com/at-his-right-hand-are-pleasures-forevermore and https://desiringgod.org/articles/hell-never-produced-a-single-pleasure (Letter 9 according to the quote check; confirm against the book)
+- "it diminishes pleasure while increasing desire." — C.S. Lewis, The Screwtape Letters, as quoted at https://www.thegospelcoalition.org/blogs/justin-taylor/screwtape-on-the-pleasure-diminishing-desire-increasing-demand-for-constant-change/ (the source sentence reads "In the first place it diminishes pleasure while increasing desire."; the book quotes the last six words. In context "it" is the demand for constant change, in Letter 25; the book now says "a craving for the next new thing" to match.)
+- "wants a pleasure for which a woman happens to be the necessary piece of apparatus." — C.S. Lewis, The Four Loves, ch. 5, as quoted at https://restlesspilgrim.net/blog/2018/03/06/ (source: "He wants a pleasure for which…")
+- "This empty dumb feeling when it's over… & there's nothing left." — vibemaker, NoFap forum, "Opening the window – 60 days success", quoted on YBOP: https://www.yourbrainonporn.com/rebooting-accounts/rebooting-accounts-page-2/age-23-no-brain-fog-shyness-fading-more-motivation-creativity-feeling-connected-to-other-people-again-drive-to-leave-comfort-zone/
+- "stronger real sex drive without wanting an easy release like porn" — ResilienceAtAllCosts, r/pornfree, https://www.reddit.com/r/pornfree/comments/9v0ocg/nofaper_with_a_question_what_has_changed_for_you/ (via YBOP)
+- "sex feels natural and great with wifey" — Optimistic, talkingsober.com, 23 Feb 2019, https://talkingsober.com/t/winning-my-fight-against-pornography-and-masturbation/45985 (fragment of a longer sentence)
+- "counterfeit" is a callback to the Evert quote in Chapter 5; the quote itself is no longer repeated here.
+- "I was placing value on my DOC and felt that I was making a sacrifice by choosing to quit." / "In the past it always looked like I sacrifice something." / "if you lost nothing, nothing would change and you wouldn't notice anything, I don't understand that." — three different readers of EasyPeasy, talkingsober.com, "Easypeasy - is it worth?" (Nov–Dec 2024), https://talkingsober.com/t/easypeasy-is-it-worth/189461 (the second man's fuller line: "I think nobody in my life pointed out that by avoiding PMO I loose nothing ... In the past it always looked like I sacrifice something."; research/round2/easypeasy-readers.md)
+- "every single moment I felt empty." / "Sense of Meaninglessness and Emptiness Vanished Completely" — NoFap forum, "90 Days of Hard Mode Done - Honest Review", 20 May 2018, https://forum.nofap.com/index.php?threads/90-days-of-hard-mode-done-honest-review.173640/ (first line in full: "Before NoFap, every single moment I felt empty."; research/round2/sources-log.md)
+- Scripture (World English Bible): Philippians 3:7; the single word "refuse" from Philippians 3:8.
+-->
+
+<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
+
+<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
+
+<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). 'The real thing' fed the bargain 'at least she's a real woman'. -->
+
+<!-- 2026-11-22 SKEPTIC READ, stage 2 (an atheist who thinks marriage is rigged against men): trust runs both ways; the single man gets an argument that needs no wife; plain legs beside the God-only cures. -->
+
+<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+
+## Previous text of chapters/10-advantages-of-jerking-off.md
+
+(Saved whole on 2026-12-01, before the Part Four rebuild.)
+
+### Advantages of the Habit {#advantages-of-lust}
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+*This chapter has been left empty on purpose.*
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+*That was all of it. Take as long as you like to think of an advantage.*
+
+![](images/illustrations/advantages-empty-thought.png){.illustration width=80%}
+
+&nbsp;
+
+*If you said "it feels good", you're right. It does, for a few seconds. So does sugar. You've seen what those seconds cost.*
+
+<!-- SOURCES (Chapter 10): none. The joke is EasyPeasy's (and Allen Carr's before it); the wording is ours. -->
+
+<!-- 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
+
+<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). The empty chapter now answers the one advantage the reader will name. -->
+
+<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
