@@ -16,7 +16,7 @@ Yes, that's the aim of the whole method. Willpower means you still want it and y
 
 ## Why is it so hard to stop masturbating? {-}
 
-Because of what you believe about it, not because of any weakness in you. The habit feeds a small, real itch. The book calls it the Little Monster. Behind it sits a much bigger set of lies about what the habit does for you. That is the Big Monster. The lies make it feel like a comfort and a reward, so giving it up feels like a sacrifice. See [Why Is It Difficult to Stop?](why-is-it-difficult-to-stop.html) and [The Flesh](the-flesh.html).
+Because of what you believe about it, not because of any weakness in you. The habit feeds a small, real itch. The book calls it the Little Monster. Behind it sits a much bigger set of lies about what the habit does for you. That is the Big Monster. The lies make it feel like a comfort and a reward, so giving it up feels like a sacrifice. See [The Empty House](the-empty-house.html) and [The Little Monster](the-little-monster.html).
 
 ## Is masturbation harmful? {-}
 
@@ -24,7 +24,7 @@ Doctors say masturbation doesn't damage your body, and this book doesn't argue w
 
 ## Is masturbation a sin? {-}
 
-Yes. The book says so plainly, because lust is sin, and for almost every man the two go together. Jesus said that looking at a woman to lust after her is adultery in the heart (Matthew 5:28). But it never leaves you there. "There is therefore now no condemnation to those who are in Christ Jesus" (Romans 8:1). Desire itself is not the sin. It's God's idea. Noticing that a woman is beautiful is not a fall. The book's final step is a prayer, with a plain statement beside it for the man who doesn't pray. See [The Flesh](the-flesh.html) and [The Final Step](the-final-step.html#the-prayer).
+Yes. The book says so plainly, because lust is sin, and for almost every man the two go together. Jesus said that looking at a woman to lust after her is adultery in the heart (Matthew 5:28). But it never leaves you there. "There is therefore now no condemnation to those who are in Christ Jesus" (Romans 8:1). Desire itself is not the sin. It's God's idea. Noticing that a woman is beautiful is not a fall. The book's final step is a prayer, with a plain statement beside it for the man who doesn't pray. See [The Little Monster](the-little-monster.html) and [The Final Step](the-final-step.html#the-prayer).
 
 ## I'm not religious. Will this book still work for me? {-}
 

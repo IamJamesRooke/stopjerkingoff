@@ -6,7 +6,7 @@ at-least-im-not-him.html types-of-user.html
 the-king-who-turned-his-face-to-the-wall.html the-man-led-by-a-woman.html
 just-one-little-look.html just-once.html
 porn-and-sex.html feedback.html
-crossing-the-red-line.html stolen-water.html
+crossing-the-red-line.html the-moving-line.html
 # (2026-11-30 reorder: chapter again) the-lies-about-the-hand.html the-worlds-lies.html
 # (2026-11-30 reorder: chapter again) my-doctor-says-its-okay.html the-film-in-your-head.html
 # (2026-11-30) the-other-man-on-the-screen.html is a chapter again
@@ -28,3 +28,6 @@ whose-voice-is-that.html isnt-it-marvelous.html
 # 2026-12-01 outline rebuild, Part One: both merged into The Empty House.
 why-is-it-difficult-to-stop.html the-empty-house.html
 a-master-not-a-habit.html the-empty-house.html
+# 2026-12-01 outline rebuild, Part Two: both folded into The Little Monster.
+the-flesh.html the-little-monster.html
+the-bent-gift.html the-little-monster.html

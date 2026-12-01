@@ -1,8 +1,8 @@
 # Good News, Twice {#good-news-twice}
 
-Some men find all this alarming. "So I'm hooked. That makes it worse." No. It's the best news you've had in years, for two reasons.
+Some men find all this alarming. "So I'm hooked. That makes it worse. And a man needs the release." No. It's the best news you've had in years, for two reasons.
 
-**First:** the hook is the only reason you do it. We carry on because we think there's something in it for us. We know the costs are bigger than the gains, but we believe in the gains, and we picture a gap in our lives if the habit went. There is no gap. All you ever got was a few good seconds and the Little Monster going quiet. The habit gives you nothing. It takes.
+**First:** the hook is the only reason you do it. We carry on because we think there's something in it for us. We know the costs are bigger than the gains. But we believe in the gains, and we picture a gap in our lives if the habit went. There is no gap. All you ever got was a few good seconds and the Little Monster going quiet. The habit gives you nothing. It takes.
 
 **Second:** you're not badly hooked. You never were. The Little Monster is tiny. The urge, by itself, is so faint you've mistaken it for boredom for half your life.
 
@@ -11,6 +11,8 @@ Then why do so many men find stopping so hard, suffer for months, and still long
 ## The week away {-}
 
 Think of the week you spent at your parents' place or your in-laws', sleeping in the guest room with the thin walls. The camping trip with your friends. The conference where you shared a hotel room with a coworker. Basic training, where a soldier doesn't get a minute to himself for a month. Did you suffer? Most men hardly think about it. You went days, and it cost you nothing.
+
+"A man needs the release," they say. "The pressure has to go somewhere." Then where did it go that week? Your body has its own way to let off pressure, in your sleep. It did that long before your hand got involved. Nothing burst.
 
 ![](images/illustrations/good-news-the-camping-trip.png){.illustration width=80%}
 
@@ -22,7 +24,7 @@ What changed? Not your body. Same body in the tent as in the bedroom. The cue ca
 
 So the flesh's part in the habit is easy to live with, even now, while you're still in it. That's why some men do it once every two weeks all their lives and are every bit as caught as the daily man. It's why a man can go a year clean, have "just one", and be back on the old path within the week.
 
-The flesh isn't the main problem. It's the hook the real problem hangs on. That doesn't make the damage small. Ask any man who's been at it for twenty years what it's taken from him. But the damage isn't permanent. You may have heard the path is worn in for life. That's false.
+The flesh isn't the main problem. It's the hook the real problem hangs on. That doesn't make the damage small. Ask any man who's been at it for twenty years what it's taken from him. But the damage isn't permanent. You may have heard the path is worn in for life. Men walk off it every day.
 
 Grass grows back.
 
@@ -30,7 +32,9 @@ Grass grows back.
 
 Once you stop walking the path, nothing feeds the Little Monster, and he shrivels fast.
 
-It's never too late. One man wrote that he finally got free in the forty-third year of his life. If you've been at this for decades, or several times a day, take heart. It's just as easy for you as for the man who does it once a month, and in one way it's better. The further down it's taken you, the bigger the relief. Many men go from daily to nothing in one step. The so-called withdrawal is a few restless evenings, and a man can even enjoy them, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
+It's never too late. One man wrote that he finally got free in the forty-third year of his life. If you've been at this for decades, or several times a day, take heart. It's just as easy for you as for the man who does it once a month, and in one way it's better. The further down it's taken you, the bigger the relief. Many men go from daily to nothing in one step. For most men the so-called withdrawal is a few restless evenings, and a man can even enjoy them, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
+
+If it turns out harder than that for a while, you aren't lost. It only means a lie is still standing.
 
 ## Try it tonight {-}
 
@@ -64,17 +68,17 @@ Nothing happened. That's the point. It's the evening the man in the trap is so a
 
 ## Fruit, not fists {-}
 
-Now take Paul's words again: "the flesh lusts against the Spirit, and the Spirit against the flesh". Paul never says the flesh is beaten by more flesh, by a harder jaw and a tighter fist. The sentence just before it, Galatians 5:16, reads: "But I say, walk by the Spirit, and you won't fulfill the lust of the flesh." He puts the weight on what to walk toward.
+Paul, the apostle who wrote much of the New Testament, saw the same thing. He told the Christians in Galatia, "walk by the Spirit, and you won't fulfill the lust of the flesh." He never says the flesh is beaten by a harder jaw and a tighter fist. He puts the weight on what a man walks toward.
 
-In his letter to the Romans he does tell believers to put to death the deeds of the body. Look how he says it: "if by the Spirit you put to death the deeds of the body, you will live." The Spirit does the heavy lifting.
+A few lines on, he lists what grows in a man who walks that way. The last item on the list is self-control. He calls it a fruit, and fruit grows on a tree. Nobody ever got an apple by clenching his teeth.
 
-If you don't pray, the point still holds. Nobody grows self-control by gritting his teeth. It grows by itself once the lies stop feeding the itch.
-
-Back in Galatians, a few verses on, he lists what grows in a man who walks by the Spirit. The last item on the list is self-control. He calls it a fruit, and fruit grows on a tree. Nobody ever got an apple by clenching his teeth.
+A Christian calls that fruit a gift. If you don't pray, the point still holds. Self-control grows by itself once the lies stop feeding the itch.
 
 ![](images/illustrations/good-news-clenched-teeth-no-apple.png){.illustration width=80%}
 
 So the flesh is the small part. The big part is what you were told.
+
+Who told you?
 
 <!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 03-the-flesh.Rmd; the source notes for everything here are in that file. -->
 
@@ -93,3 +97,5 @@ So the flesh is the small part. The big part is what you were told.
 <!-- 2026-11-25 reader panel: the two causes named in place; 'you hardly thought about it' no longer universal; Romans 8:13 described in its own words ('deeds of the body', not 'sin'). -->
 
 <!-- 2026-11-27 MISSING-PIECE CHECK (James: 'can't help but feel something is missing' after chapter 10). Three cold readers (a young daily user, a skeptic who quit smoking with Carr, a married Christian who relapsed after confessing) all said the book shows pictures but never lets a man FEEL the monster is small, and that the feared Friday night is never repainted. Added 'Try it tonight' (a ten-minute watch with a timer, explicitly not quitting or a streak; then do whatever you like; rate before and after) and 'A Friday night, later' (the feared evening shown from the far side), with two drawings; the Paul passage now sits under its own heading, 'Fruit, not fists'. -->
+
+<!-- 2026-12-01 OUTLINE REBUILD, PART TWO (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE: 'So I'm hooked. A man needs the release.' Added the answer to 'a man needs the release' (the body's own release in sleep; moved here from the old Why Is It Difficult to Stop?). 'Fruit, not fists' no longer points back to an epigraph in The Flesh (that chapter is parked): Paul is introduced in place, Galatians 5:16 quoted in part (WEB), Romans 8:13 parked. -->

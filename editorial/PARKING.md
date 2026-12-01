@@ -2867,3 +2867,496 @@ The men who've walked out aren't clenching their jaws or staring back with longi
 Before long you'll be one of them.
 
 Take the flesh first. It's the smaller of the two, and it's not what you think it is.
+
+
+---
+
+# 2026-12-01 Outline rebuild, Part Two: previous text, saved whole
+
+Part Two (How Small He Is) folds The Flesh and The Bent Gift into The Little Monster, trims The Plaster Egg, and splits The Moving Line out of Stolen Water. The five files as they stood are below, without editor comments (those are in git, and on the branch backup/pre-rebuild-2026-12-01). From Good News, Twice, one passage was parked: Romans 8:13, 'if by the Spirit you put to death the deeds of the body, you will live', with 'The Spirit does the heavy lifting.' From Stolen Water's red-line section, not carried into The Moving Line: the tug of war at the line (Galatians), and the two pairs of opposites with 'no such medicine' (free for Part Three: After a Bad Day, In Bed with the Phone).
+
+
+## Previous text of chapters/03-the-flesh.md
+
+### (PART\*) How Small He Is {-}
+
+### The Flesh
+
+> "For the flesh lusts against the Spirit, and the Spirit against the flesh; and these are contrary to one another, that you may not do the things that you desire."
+>
+> — Paul, in Galatians 5:17
+
+First, get one thing straight. There's nothing wrong with your sex drive.
+
+A Christian will tell you God made it, and made it strong on purpose. It's the reason any of us are here.
+
+If you don't believe, the point still stands. That drive gets a man out of his room and toward a woman he can build a home with. No family ever started behind a locked door with a phone.
+
+C.S. Lewis, who wrote the Narnia stories, also wrote a book of letters from a senior devil named Screwtape to a junior one, coaching him on how to tempt a man. At one point Screwtape grumbles about God: "He made the pleasures: all our research so far has not enabled us to produce one."
+
+Hell can't make a pleasure. It can only bend one.
+
+That goes for a lot more than sex. Name any sin you like, and dig under it. You'll hit something good, bent out of shape.
+
+#### What bends it {-}
+
+Paul had a name for what does the bending. He called it "the flesh". He wrote that it "lusts against the Spirit", meaning God's own Spirit at work in a man.
+
+He doesn't mean your skin. He means the part of a man that wants what it wants, now, for itself, whatever it costs. If you're not a believer, call it appetite. Either way, you've met it.
+
+The flesh never invents a thing. It's got nothing of its own to work with. All it can do is grab something good and twist it. More. Now. For me.
+
+Augustine saw this too. The young man who once prayed "only not yet" ended up a bishop, after a youth spent chasing women and chasing applause. He said being good comes down to loving things in the right order.
+
+Sin, then, isn't loving something bad. It's loving something good in the wrong place.
+
+Loving your steak is fine. Loving your steak more than your daughter is how a man misses her school play to make a dinner reservation.
+
+#### The oldest list {-}
+
+Christians have been tracking the bends for a long time.
+
+In the late 300s a monk named Evagrius lived out in the Egyptian desert. He wrote down eight bad thoughts that kept dragging monks away from prayer.
+
+Two hundred years later Gregory the Great, a pope in Rome, trimmed the list to seven. He called them the capital sins, from the Latin word for head, because every other sin grows out of one of them. Most people call them the seven deadly sins.
+
+Then Thomas Aquinas, an Italian friar in the 1200s whose books are still the backbone of Catholic teaching, noticed something. Every sin on the list is chasing something good.
+
+Here they are. Watch what's under each one. Then watch what it costs.
+
+#### Pride {-}
+
+Gregory called pride the queen of the sins, the root the rest grow from.
+
+The good under it is self-respect. A carpenter steps back from a cabinet whose doors close flush and says, "That's good work." He's right to say it. In the Bible's first chapter, God looks at what he made and calls it good.
+
+Bent, it stops being about the work and starts being about the next guy. Lewis pointed out that pride gets no pleasure from having something. It only enjoys having more of it than the man beside you.
+
+![](images/illustrations/flesh-pride-wont-ask.png){.illustration width=80%}
+
+Here's how it backfires. A proud man can't be told anything. He'll drive an hour the wrong way before he'll ask for directions. He can't learn, because learning starts with "I don't know."
+
+He wanted to be looked up to. He ends up the guy nobody bothers to correct.
+
+#### Greed {-}
+
+The good under it is ambition. A man works the extra shift so his kids have shoes and his wife isn't scared to open the mail. Wanting more for the people you love built every business on your street.
+
+Bent, it wants more for the sake of more. And it trips over its own feet.
+
+Take the contractor who pads every bill. He gets paid once. Then nobody calls him back, nobody sends him their brother-in-law, and nobody shows up when his truck dies.
+
+![](images/illustrations/flesh-greed-on-the-pile.png){.illustration width=80%}
+
+The less good a man does for others, the fewer people want to do good for him. Greed is terrible at the one thing it cares about. It's lousy at looking out for number one.
+
+#### Envy {-}
+
+The good under it is admiration. You watch a guy at the gym pull a deadlift you can't touch, and something in you says, "I want to do that." That's fuel. It gets you training.
+
+Bent, it says, "I want him to drop it." Aquinas called envy sorrow at another man's good. It isn't wanting what he's got. It's hating that he's got it.
+
+![](images/illustrations/flesh-envy-over-the-fence.png){.illustration width=80%}
+
+Here's the joke. Envy is the one sin on the list with no fun in it. Greed at least gets the money. Gluttony gets the cake.
+
+Envy gets nothing. Your neighbor's new truck gets keyed, and you're not one dollar richer. You just feel smaller, and a little uglier.
+
+#### Wrath {-}
+
+The good under it is a sense of justice. A man sees a grown guy shove a kid in a parking lot, and he steps in. That anger is right. Paul told one of his churches, "Be angry, and don't sin."
+
+Bent, it's about you, not about what's right. The guy who took your parking spot. The coworker who made you look bad in a meeting. You don't want it fixed. You want him to pay.
+
+And rage makes a man stupid. Anger aimed at a wrong gets the wrong put right. Rage aimed at a person gets you a hole in the drywall, a cast on your hand and a text you can't unsend.
+
+![](images/illustrations/flesh-anger-the-drywall.png){.illustration width=80%}
+
+You wanted respect. Now you're the guy everybody tiptoes around.
+
+#### Sloth {-}
+
+The good under it is rest. In the Bible, God rests on the seventh day, then gives his people a day off every week. If you're not a believer, ask any coach. Muscle grows on rest days.
+
+Sloth isn't rest. The old monks called it the noonday demon. Evagrius, the desert monk who started the list, described its victim at midday. He keeps looking out the window to see if the sun has moved. He's sure the day is fifty hours long.
+
+The slothful man isn't tired. He just can't be bothered with what matters. He'll give six hours to a video game and can't spare ten minutes for his kid.
+
+![](images/illustrations/flesh-sloth-the-couch.png){.illustration width=80%}
+
+Rest charges you up for something. Sloth charges you up for nothing. That's why the man who spent all weekend on the couch is more worn out on Monday than the man who built a deck.
+
+#### Gluttony {-}
+
+The good under it is a good meal. Brisket off the smoker. Thanksgiving with the whole family around one table.
+
+Jesus liked a dinner party so much that his enemies, trying to smear him, called him "a gluttonous man and a drunkard". It didn't stick, but it tells you he was no stranger to a full table.
+
+Gregory said there are five ways to bend a meal. You can eat:
+
+- too soon,
+- too expensively,
+- too much,
+- too eagerly,
+- or too fussily.
+
+Only one of those is about how much. The food snob who sends his steak back three times is in the club too.
+
+And gluttony wrecks the taste it's after. The first wing is fantastic. The twentieth tastes like nothing. By the thirtieth you're not enjoying chicken anymore. You're just eating, because it's there.
+
+![](images/illustrations/flesh-gluttony-the-ninth-wing.png){.illustration width=80%}
+
+#### Every bend costs you the thing {-}
+
+Line them up, and you'll see the pattern.
+
+- The proud man wanted respect, and nobody respects him.
+- The greedy man wanted plenty, and nobody will lift a finger for him.
+- The envious man wanted to matter, and he feels like he matters less.
+- The wrathful man wanted justice, and he got a cast and an apology to make.
+- The lazy man wanted rest, and he's never been so tired.
+- The glutton wanted to enjoy his food, and he can't taste it.
+
+You don't need a Bible to see it. You've watched it happen to men you know. Maybe you've watched it in the mirror.
+
+That's the con of the flesh. It promises you more of the good thing, and it hands you less. Every single time.
+
+That's six. Gregory put one more at the end of his list. It bends the biggest good of all, the drive that's meant to make two people one. And it's the one that put this book in your hands.
+
+
+## Previous text of chapters/03a2-the-bent-gift.md
+
+### The Bent Gift {#the-bent-gift}
+
+> "Therefore a man will leave his father and his mother, and will join with his wife, and they will be one flesh."
+>
+> — Genesis 2:24
+
+Every one of the seven deadly sins bends something good. Pride bends self-respect. Greed bends ambition. Lust bends the best gift of the lot.
+
+Here's the gift. The Bible opens with the story of the first man and the first woman. It ends that story with a line about every wedding since: a man "will join with his wife, and they will be one flesh."
+
+One flesh. That's what the drive is for.
+
+It isn't only there to feel good. It's there to pull two people so close they make something new. A home. A table with too many chairs around it. Now and then a kid with her eyes and your nose.
+
+![](images/illustrations/bent-gift-one-flesh.png){.illustration width=80%}
+
+If you're not a believer, ask a man who's been happily married for forty years what the best part is. It won't be one night. It'll be this: somebody knows him all the way down, and wants him anyway.
+
+That's the good thing. Now watch the flesh go to work on it.
+
+#### Desire and lust {-}
+
+Lust is what happens when the flesh gets hold of desire.
+
+Desire says, "She's lovely." Lust says, "I want that, for me, now."
+
+Desire sees a person. Lust sees something to use.
+
+The drive was built to point out, at one woman. Lust bends it until it points back in, at you.
+
+Paul asked his readers, "don't you know that your body is a temple of the Holy Spirit who is in you". He isn't saying your body is dirty. He's saying it's too good for this.
+
+If you're not a believer, think of your grandfather's watch. You'd never use it carelessly. Lust picks up the watch and hammers a nail with it.
+
+![](images/illustrations/flesh-watch-as-a-hammer.png){.illustration width=80%}
+
+Masturbation is the plainest case, so we'll use it to show how lust works. A drive built to bind a man to one woman ends in a wad of tissue. It's a hijacking, and the plane lands nowhere.
+
+![](images/illustrations/flesh-the-hijacked-plane.png){.illustration width=80%}
+
+Like every other bend, it hands you less of what it promised. The drive was after closeness. Lust leaves a man more alone than when he started. He's in the dark with a phone, a screen away from a woman who doesn't know he exists.
+
+#### Lust's daughters {-}
+
+Gregory, the pope who trimmed the list to seven, said each sin has daughters. They're the smaller sins it gives birth to. He named eight daughters of lust, and Aquinas kept all eight.
+
+Here they are, with what they look like on a weeknight.
+
+- **Blindness of mind.** Smart men get stupid. A man who runs a whole business makes choices at one in the morning he'd fire an employee for.
+- **Rashness.** He acts before he thinks. The tab is open before he's decided anything.
+- **Thoughtlessness.** He stops weighing the cost. Tomorrow's meeting, his wife's trust, his own word. None of it gets a vote.
+- **Inconstancy.** He can't keep a promise. He swore it off an hour ago.
+- **Self-love.** Everything bends back toward him. People turn into things that either please him or get in his way.
+- **Hatred of God.** He starts to resent whoever says no, and God says no first. A man hates the rule he keeps breaking, because it keeps catching him.
+- **Love of this world.** He clutches tonight and stops caring about next year.
+- **Despair of the world to come.** He stops believing anything better is coming. That includes the belief that he could ever be free.
+
+Gregory wrote that list fourteen hundred years ago, long before anybody owned a phone. He could have been describing a Tuesday night.
+
+The last daughter is the cruelest, and she's a liar. A man can walk out of this. Plenty already have, and they didn't do it by being tougher than you.
+
+They did it by seeing how the thing works. It's simpler than you'd think.
+
+#### How the loop works {-}
+
+You'll find plenty of videos that explain this habit with brain chemistry and diagrams. Skip them. Some of it is shaky, and you don't need a drop of it. You don't have to understand an engine to notice the car keeps pulling left.
+
+It's simple, and you can check every step against your own life.
+
+1. **A cue.** You get into bed. You step into the shower. The house goes quiet. You're bored, or wound up, or lonely, or a photo on your phone caught your eye.
+2. **An urge.** A small, restless "go on".
+3. **Relief.** You do it, or you open the site. The fidgeting stops.
+
+That's the loop: cue, urge, relief. Every lap teaches you that this cue leads to that relief. Do it a few hundred times and you know the lesson by heart.
+
+Now the cue alone sets off the urge. You step into the shower, and upstairs the banging starts. You don't have to be aroused, or in the mood, or even paying attention.
+
+![](images/illustrations/flesh-the-shower-cue.png){.illustration width=80%}
+
+It's a shortcut across a lawn. The first time, you barely leave a mark. Walk the same line every night for ten years and you've worn a bare strip of dirt, and your feet take it without asking.
+
+![](images/illustrations/flesh-path-across-the-lawn.png){.illustration width=80%}
+
+You don't have a broken brain or a weak character. You have a path worn in the grass. And grass grows back.
+
+The path isn't what keeps you on it. What keeps you on it is the belief that something good waits at the other end.
+
+One more thing. The urge isn't really desire for a woman. It's the wish to end a restless feeling. Hold on to that, because everything hangs on it.
+
+That restless feeling is the Little Monster. Time to meet him properly.
+
+
+## Previous text of chapters/03b-the-little-monster.md
+
+### The Little Monster {#the-little-monster}
+
+Meet him properly, then. When a cue comes, he's the small, restless urge, banging on the floor.
+
+The first thing to know about him is how small he is. The urge doesn't hurt. It only feels huge because of the fear the lies pile on top of it. On its own it's a faint, empty, fidgety sense that something's missing. That's why men mistake it for sex drive, or hunger, or plain boredom. Left alone for a while, it turns into a short temper. It's a hunger for something that doesn't feed you.
+
+In the first months you don't notice him. The itch and its relief are so slight you'd laugh at the idea you were hooked. Later, when you're doing it most days, you tell yourself you've come to enjoy it, or that you've "got into the habit". Really, the Little Monster has moved in. He pays no rent, and every so often you carry his dinner up the stairs.
+
+He isn't picky. A video feeds him. A fantasy feeds him. A long look at a stranger on the train feeds him. It's all one diet, and it all goes to one small belly.
+
+![](images/illustrations/little-monster-one-small-belly.png){.illustration width=80%}
+
+One man in the trap put the entire thing in eight words:
+
+> "I hate it, but I continually feed it."
+
+That's the only reason any man carries on, three times a day or twice a month. He's feeding the Little Monster.
+
+Most of what a man calls the pleasure is just getting back to how he'd have felt anyway. He's trying to return to the peace and ease he had as a boy, before any of this started, and he keeps using the very thing that took it from him.
+
+#### The annoying alarm {-}
+
+Ever had a car alarm going in the street for half the afternoon? You stop hearing it after a while, but your shoulders don't. Then somebody finally shuts it off, and the quiet is wonderful.
+
+![](images/illustrations/little-monster-car-alarm.png){.illustration width=80%}
+
+
+But nothing wonderful has arrived. An irritation has ended.
+
+That's the relief. Before the habit, you were complete. You had no alarm. Each time around the loop you feel better for a moment, and you also set the alarm to go off again.
+
+The relief you just bought sets up the next urge. Men on the recovery forums call that the chaser.
+
+So why can't men see it? Three reasons.
+
+1. **You've been told since boyhood that it's natural and harmless.** There's a grain of truth in that, which is what makes it stick.
+2. **The itch doesn't hurt.** It feels exactly like ordinary restlessness, tiredness or stress, and those are the very moments you reach for relief. So you take the feeling for normal life, never for something the habit put there.
+3. **It works back to front.** This is the big one. You suffer the empty feeling when you're *not* doing it, so you never blame the last time. The moment you start, the feeling eases, so the habit gets the credit. The thing that causes the itch gets thanked for scratching it.
+
+![](images/illustrations/little-monster-firefighter-with-a-match.png){.illustration width=80%}
+
+Men say masturbation is "satisfying". But a man can't be satisfied unless he was dissatisfied first. The free man lies down at night and goes to sleep. He has nothing to satisfy. You can't rest until the Little Monster's been fed.
+
+#### A pleasure or a crutch? {-}
+
+Everything turns on one point. Men find it hard to stop because they believe they'd be giving up a pleasure worth having or a real support. You're giving up nothing at all.
+
+The best way to see that is to compare the habit with eating, because eating is its disguise.
+
+Eat at regular times and you hardly notice hunger. Push a meal back and you feel it: no pain, just an empty, edgy feeling. Then you eat, and that's one of life's real pleasures.
+
+The habit looks the same. There's an empty feeling, you act, and you get relief. That resemblance is what fools us. "It's an appetite, like any other. A man has to eat."
+
+In fact the two are opposites.
+
+- **Food feeds you. This drains you.** You get up from a meal with more than you sat down with. You get up from this with less.
+- **Food is good, and stays good.** You'll still enjoy a good dinner at eighty. The ending still feels good for a few seconds. Everything around it became a chore years ago.
+- **Eating doesn't create hunger. It ends it.** The habit creates its own itch. Far from ending it, each time guarantees the next.
+
+"But isn't sex a God-given appetite too?" It is, and that's the point. Sex with your wife is the meal. If you're single, that meal is still ahead of you. The habit is licking the photo of the steak on the menu instead of eating. It was never what the hunger was for. Sex is the one appetite a man was given in order to give it away. The habit turns it into something he keeps for himself. A husband who'd carried the hand into his marriage came to see it plainly:
+
+> "I've come to realize that masturbation, any way you slice it, is a selfish act"
+
+![](images/illustrations/little-monster-licking-the-menu.png){.illustration width=80%}
+
+One objection is still standing, and it's the honest one.
+
+"But it feels good."
+
+
+## Previous text of chapters/03b2a-the-plaster-egg.md
+
+### The Plaster Egg {#the-plaster-egg}
+
+Right at the peak, your brain tells you this beats sex. Don't argue with it. It's an honest report of what you feel.
+
+Now look at what it's reporting on.
+
+#### The bird and the egg {-}
+
+Last century a Dutch scientist named Niko Tinbergen offered nesting birds plaster eggs. He made them bigger than real eggs, with brighter color and bolder spots. Given the choice, most birds picked the fakes over their own. One fake was so big the mother bird kept sliding off it, and she climbed back on anyway.
+
+![](images/illustrations/feels-good-the-plaster-egg.png){.illustration width=80%}
+
+Nothing was wrong with those birds. Their wiring said "big spotted egg, sit", and somebody built an egg that shouted louder than a real one. Scientists have a name for a fake like that. They call it a supernormal stimulus: the real thing turned up past anything nature ever makes, so it pulls harder than the real thing does.
+
+#### You are that bird {-}
+
+Here it is in plain words.
+
+**YOU ARE THAT BIRD.**
+
+You're built to be drawn to a woman. Her face, her figure, her curves. Nothing's dirty about that. It's wiring, and it's there so a man will want a wife and stay with her.
+
+Look at what that wiring picks out. Clear skin. Bright eyes. A narrow waist over wider hips. Every one of them is a sign of a young, healthy woman who can carry a child. In 1993 the psychologist Devendra Singh showed that the waist-to-hip shape men prefer goes along with a woman's hormones and her long-term health. Your eye isn't shallow. It's hunting for the mother of your kids.
+
+Some wires get crossed. A man can end up aroused by a shoe or a foot, things that say nothing about whether a woman can be a mother. Nobody's settled why. In 1966 the psychologist Stanley Rachman got three volunteers to respond to a photo of women's boots, just by showing it right before pictures of naked women, again and again. When he stopped pairing them, the response faded. A wire that got crossed by repetition can come uncrossed the same way.
+
+Now look at what your phone shows that wiring before breakfast. Breasts a surgeon has enlarged. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in and everything else pushed out with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that. If he had, he'd have told the story till the day he died. Men used to write legends about a woman like that. The old Greeks told of Helen of Troy, so beautiful that a thousand warships sailed to bring her home and a ten-year war was fought over her. The English playwright Christopher Marlowe called hers "the face that launched a thousand ships."
+
+You see a hundred in ten minutes, each one new, and not one of them can turn you down. Feed a man enough of that and Helen herself could walk past him, and he'd shrug.
+
+![](images/illustrations/plaster-egg-helen-is-mid.png){.illustration width=80%}
+
+Nothing in your wiring was built for that, so it scores it off the chart. That's the plaster egg: bigger, brighter and bolder than anything real. The Little Monster doesn't care whether it's real. He only cares that it's loud.
+
+![](images/illustrations/egg-you-are-that-bird.png){.illustration width=80%}
+
+#### Hours for one picture {-}
+
+Take the woman on Instagram who seems to wake up looking like that. She doesn't. Count what went into the one picture you scrolled past in half a second. An hour or two of hair and makeup. A ring light. Two hundred shots from the same spot: chin up, chin down, hip out, try again. Then the best one goes through filters and editing apps until her own mother would squint at it. Then it goes up at the hour her numbers say men are online.
+
+![](images/illustrations/egg-take-two-hundred.png){.illustration width=80%}
+
+Some accounts go further. They post two versions of the same picture to different people and keep whichever one gets more clicks. Marketers call it A/B testing. It means you're the lab rat. Somebody tweaks the egg, watches whether you sit on it, and tweaks it again.
+
+![](images/illustrations/egg-lab-rat.png){.illustration width=80%}
+
+#### The beetle and the bottle {-}
+
+If the bird doesn't make you laugh, this will. In the early 1980s, two scientists in Western Australia found male jewel beetles trying to mate with empty beer bottles. The bottles were brown and shiny, with a row of little bumps around the bottom. To a beetle, that looked like the biggest, glossiest female he'd ever seen. The males crawled all over the glass and ignored the real females nearby. Some stayed on so long that ants swarmed them and ate them.
+
+The beetle thinks he's found the date of his life. He's making love to litter.
+
+![](images/illustrations/egg-beetle-bottle.png){.illustration width=80%}
+
+That's you at one in the morning with your phone. Not because you're a pervert. Because somebody built a better bottle.
+
+#### Made to order {-}
+
+The screen beats the real thing on one more count. It's made to order. You pick the woman, the act and the angle. In your head it's you in the picture, and everything goes exactly your way. Nothing real ever goes exactly your way.
+
+That's the giveaway. A woman who does just what you want, when you want it, with no will of her own, isn't a woman. She's a puppet, and you're working it. You wrote her lines. You're alone in that room, feeling what your body feels when somebody's with you.
+
+A plaster egg never hatches. The bird warms it for nothing, and her own eggs go cold.
+
+There's one more part of the kick, and it has nothing to do with the woman on the screen. It's the locked door.
+
+
+## Previous text of chapters/03b2b-stolen-water.md
+
+### Stolen Water {#stolen-water}
+
+Part of the kick is that it's forbidden. The locked door. The ear cocked for footsteps. The getting away with it. That's real too. The Bible's book of Proverbs, nearly three thousand years old, has a woman called Folly calling to men in the street: "Stolen water is sweet." The very next line says her guests end up among the dead.
+
+Ask what's sweet about it. It isn't the water. It's the stealing. The secret is doing a job the thing itself can't do.
+
+And look at what that tells you. Nobody gets a thrill from sneaking a glass of orange juice. You only sneak what part of you has already judged.
+
+![](images/illustrations/feels-good-sneaking-orange-juice.png){.illustration width=80%}
+
+#### Why nobody's forbidding you {-}
+
+This is part of why this book hasn't told you to stop.
+
+Forbid a thing and you sweeten it. Lock the cookie jar and a boy thinks about nothing else. If this book had opened with "Stop now and don't you dare", it would have handed the habit a fresh coat of forbidden and made it sweeter than ever.
+
+So nobody's forbidding you anything. You can feed the Little Monster if you like. Nobody's stopping you. Try stealing from a fridge that's standing open, and see how sweet it tastes.
+
+#### Cartoons {-}
+
+When you were a boy, somebody probably told you to stop watching so many cartoons. Maybe they switched the TV off. Maybe you snuck an extra hour when they weren't looking, and it was the best hour of your week.
+
+Now you can watch cartoons all day. Nobody's stopping you. Chances are you don't.
+
+Nobody made you quit. You never counted days without cartoons. You never stood up in a church basement and said, "My name is Mike, and it's been ninety days since my last cartoon." You didn't fight it at all. You grew up, and one day they just didn't interest you anymore. No shame, no streak, no meetings. You moved on.
+
+![](images/illustrations/stolen-cartoons.png){.illustration width=80%}
+
+That's how this ends too. Not with a grown man white-knuckling his way past the TV. With a man who glances at it and thinks, "That's for kids."
+
+#### Childish things {-}
+
+Paul, writing to the church in the Greek city of Corinth, put it in one line: "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things."
+
+He didn't say he fought them off. He didn't say he locked them up and stood guard. He put them away, the way a man boxes up his old toys, because he's outgrown them.
+
+![](images/illustrations/stolen-childish-things.png){.illustration width=80%}
+
+Now picture the habit honestly. A grown man at it like a monkey, except the monkey doesn't hide. He does it behind a locked door with one ear on the hallway. Then he wipes up and slips out like a boy who's been in his dad's wallet. That's not what a man on a mission looks like.
+
+Take the man with the biggest mission there ever was. On his last night, Jesus ate supper with his friends, washed their feet, and went out into a garden to pray, knowing what the morning would bring. Try to picture him slipping off first for one last secret release before the cross. You can't even hold the picture in your head. It's absurd, and you know it's absurd, believer or not. A man with something to do has no room for it.
+
+That's who you're growing into. Not a boy who's been told no. A man who's got better things to do.
+
+There's one more thing the trap never tells you. Whatever gives you the kick this year won't give it to you next year.
+
+
+
+
+
+#### Crossing the red line {-}
+
+Whatever you repeat goes stale. The memory that worked last month doesn't work this month. The video that shocked you last year bores you now. The same meal keeps him quiet for less time. So you go looking for a bit more, or something new.
+
+Porn is built on this. It never runs out of new, so a man can chase "a bit more" for hours, tab after tab, and finish emptier than he started. Screwtape, Lewis's senior devil, states the recipe: "An ever increasing craving for an ever diminishing pleasure is the formula."
+
+So the fantasy creeps. First it's a daydream you barely notice. Then a memory. Then a woman you actually know: someone at work, a friend's wife, the neighbor across the street. Then a little help from the phone: a photo, a feed, a "harmless" video. Then porn, and then harder porn.
+
+Every man has a red line, a limit he swears he'll never cross.
+
+- "I only use my imagination."
+- "I'd never think about a real person."
+- "I'd never watch that kind of thing."
+
+![](images/illustrations/red-line-toes-on-the-line.png){.illustration width=80%}
+
+Every man knows the tug of war at that line. His conscience pulls one way and the Little Monster the other. Paul described that tug of war in his letter to the Galatians. The flesh wants one thing, the Spirit wants the opposite, and you're the rope.
+
+![](images/illustrations/red-line-tug-of-war.png){.illustration width=80%}
+
+So you cross the line, or you go right up to it, and afterward you feel better than you did ten minutes earlier. Yet you're more restless and less at peace than the man who never started.
+
+And the line moves. A man will jerk off to anything: a stranger's vacation photos, a swimsuit ad, the woman on a box of hair dye.
+
+We do it when we're sick. We do it when we're so tired we can't see straight, when we're sad and when we aren't remotely in the mood. Married men do it an hour after making love to their wives. Does that sound like enjoyment? It sounds like a man feeding something.
+
+The Little Monster wants feeding, and you pick the times. They come in two pairs of opposites.
+
+- **Boredom and concentration.** You reach for it when you're bored, and when you need to focus.
+- **Stress and relaxation.** You reach for it when you're wound tight, and when you want to unwind.
+
+What kind of medicine wakes you up and puts you to sleep, calms you down and gives you a lift? There's no such medicine.
+
+![](images/illustrations/red-line-no-such-medicine.png){.illustration width=80%}
+
+The habit does none of those things. It ends an itch it created, and then you carry on with whatever you were doing.
+
+Thinking of retreating to a "milder" version? Imagination only, weekends only, never with a screen? Everything in this book applies to all of it. Same loop, same monster.
+
+So you're hooked. Is that bad news?
+
+
+## Parked from Stolen Water after the Part Two cold readers (2026-12-01)
+
+Now picture the habit honestly. A grown man at it like a monkey, except the monkey doesn't hide. He does it behind a locked door with one ear on the hallway. Then he wipes up and slips out like a boy who's been in his dad's wallet. That's not what a man on a mission looks like.
+
+Take the man with the biggest mission there ever was. On his last night, Jesus ate supper with his friends, washed their feet, and went out into a garden to pray, knowing what the morning would bring. Try to picture him slipping off first for one last secret release before the cross. You can't even hold the picture in your head. It's absurd, and you know it's absurd, believer or not. A man with something to do has no room for it.
+
+Also parked from The Little Monster: 'It's a hijacking, and the plane lands nowhere.' (drawing flesh-the-hijacked-plane is free).

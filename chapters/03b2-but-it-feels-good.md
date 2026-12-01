@@ -86,15 +86,9 @@ A minute after a good dinner with friends, you're glad you went. A minute after 
 
 A minute after this, you wish you hadn't. You clear the history. You can't meet your own eyes in the bathroom mirror.
 
-Judge a thing by the whole of it, the bait and the hook together.
+Judge a thing by the whole of it, the bait and the hook together. This book has never said it doesn't feel good. The few seconds are real, and they're the bait.
 
-## What the claim is {-}
-
-Get the claim exactly right. This book has never said it doesn't feel good. It says the habit gives you nothing. The few seconds are real, and they're the bait.
-
-See the few seconds for what they are. They're the one thing you've been defending, and they're how the trap is set.
-
-Right at the peak, your brain makes one more claim. It's the biggest one yet.
+Right at the peak, your brain makes one more claim. It's the biggest one yet. *This beats the real thing.*
 
 <!-- 2026-11-28 SPLIT (James, reading ch 10: 'This might need to split into chapters because the ideas are expanded on'). 'Better than the real thing' moved to the new chapter The Plaster Egg and expanded; 'The naughty part' moved to the new chapter Stolen Water and expanded. -->
 
@@ -125,3 +119,5 @@ Right at the peak, your brain makes one more claim. It's the biggest one yet.
 <!-- 2026-11-28 (James: 'Something is missing' in this chapter; 'drawings are cheap'). Missing piece: 'Why would I ever quit?' was asked and never answered. Now answered: you keep the feeling, you lose the banging, and the man who never started has the quiet all day for free. Five drawings added (fish and worm, candy vs locked door, one-evening diagram, boom-pop-fizzle, the quiet machine; batch37 in tools/draw_illustrations.py). Closing hook no longer states the next chapter's claim, so The Plaster Egg can open on it. -->
 
 <!-- 2026-11-28 (James: we're not saying candy is fine, don't substitute; sugar is its own problem, not this book's focus). One short paragraph added in 'One little vice'. The Jocko Willink 'sugar-coated lies' line he suggested could not be verified in a published source, so it is not quoted. -->
+
+<!-- 2026-12-01 OUTLINE REBUILD, PART TWO (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). Trimmed lightly: 'What the claim is' folded into two sentences at the end of 'The next minute'; the hook now names the next lie. ONE LIE: 'But it feels good.' -->
