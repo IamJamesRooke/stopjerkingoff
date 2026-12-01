@@ -10,7 +10,7 @@ The envy and the sneer are the same mistake. Both rest on one belief, that these
 
 They aren't.
 
-## Don't envy the light man {-}
+## Don't envy the two-week man {-}
 
 Listen to how people talk about what they really enjoy. A fisherman tells you how often he gets out on the water, and he wishes it were more. So why does a man boast about how little he does this?
 

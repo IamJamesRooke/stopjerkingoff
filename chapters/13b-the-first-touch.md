@@ -4,13 +4,13 @@
 
 It's morning. You wake up hard, as a healthy man does. Nobody's home, and you have half an hour.
 
-You don't decide anything. Your hand drifts down, only to adjust. One touch. Then a second, a little longer. It feels good, and better if it's been a while. Somewhere around the third, the question is over. You never said yes. You're just a man who doesn't want to stop.
+You don't decide anything. Your hand drifts down, only to adjust. One touch. Then a second, a little longer. It feels good, and better if it's been a while. Somewhere around the third, the choice is gone. You never said yes. You're just a man who doesn't want to stop.
 
 That's how it nearly always happens. Nobody sits up in bed and announces a plan.
 
 ## The needle {-}
 
-Ask where a heroin addict makes his decision. It isn't when the drug hits. By then nobody's left to decide. It's before the needle goes in. Once it's in, it's in. A man who's swallowed the pill can't unswallow it on the stairs.
+Ask where a heroin addict makes his decision. It isn't when the drug hits. By then nobody's left to decide. It's before the needle goes in.
 
 The first touch is the needle going in. After it he can still stop, but now he's arguing with the drug. The cheap place to choose is before.
 
@@ -44,7 +44,7 @@ This is no rule to grit your teeth over. It's a map of where the choice is. The 
 
 So once your No is said, the instruction fits in four words, and your grandmother could have given it. Stop touching your junk.
 
-When you wake up hard, it's plumbing. It's not a summons. Get up and make the coffee.
+When you wake up hard, it's plumbing. It's not an order. Get up and make the coffee.
 
 ![](images/illustrations/first-touch-make-the-coffee.png){.illustration width=80%}
 

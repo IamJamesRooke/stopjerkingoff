@@ -20,7 +20,7 @@ One flesh. That's what the drive is for.
 
 So a high drive should send you toward a woman. Where does this one send you? To a locked room, alone, with the brightness turned down. No family ever started there.
 
-That isn't a strong drive. It's a strong drive with a bend in it.
+That isn't just a strong drive. It's a strong drive with a bend in it.
 
 ## Bent, not broken {-}
 
@@ -28,7 +28,7 @@ C.S. Lewis wrote the Narnia stories. He also wrote a book of letters from a seni
 
 Hell can't make a pleasure. It can only bend one.
 
-Here's the bend. Desire says, "She's lovely." Lust says, "I want that, for me, now." Desire sees a person. Lust sees something to use. The drive was built to point out, at one woman. Lust bends it until it points back at you.
+Here's the bend. Desire says, "She's lovely." Lust says, "I want that, for me, now." Desire sees a person. Lust sees something to use. The drive was built to point outward, at one woman. Lust bends it until it points back at you.
 
 Think of your grandfather's watch, the good one. Lust picks it up and hammers a nail with it.
 

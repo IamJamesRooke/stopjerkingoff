@@ -1,6 +1,6 @@
 # The Rules in One Place {- #the-instructions}
 
-Here's the whole method, to carry in your pocket. Two words: decide and rejoice. These ten rules spell it out. They're for the man who's taken the final step. If you haven't yet, you have one instruction. Read the book in order.
+Here's the whole method, to carry in your pocket. Two words: decide and be glad. These ten rules spell it out. They're for the man who's taken the final step. If you haven't yet, you have one instruction. Read the book in order.
 
 ![](images/illustrations/pocket-card.png){.illustration width=80%}
 
@@ -35,7 +35,7 @@ Four older lines to keep. Learn one or two by heart. They're not for shouting at
 >
 > — John 8:36
 
-That's the list. One idea before you go.
+That's the list. One fear is left.
 
 <!-- SOURCES (Chapter 32): no quotations other than Scripture.
 - The first ten instructions follow EasyPeasy's list in order, reworded for this book. The eleventh (go back for one man) is ours, added in the 2026-11-17 editorial pass. Instruction 8 swaps the bare decision in EasyPeasy's eighth instruction for the prayer and vow of Chapter 28.

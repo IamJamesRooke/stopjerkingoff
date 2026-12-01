@@ -102,7 +102,7 @@ A pipsqueak can't pin a grown man to that bed. The lies pin him there.
 
 That's why trying harder never worked. Most methods take him for a dragon. They hand you a sword and shove you up the stairs. The filter, the cold shower, the streak counter: all swords. So there you stand in the doorway, blade shaking, facing a thing you still half believe you need. No man swings hard at that.
 
-This book hands you no sword. It pries the lies loose, one at a time, until you see the Little Monster has nothing you want. A man who sees that doesn't need willpower. It takes no willpower to walk past a bowl of dog food. He just stops carrying dinner up the stairs.
+This book hands you no sword. It pries the lies loose, one at a time, until you see the Little Monster has nothing you want. A man who sees that doesn't need willpower. It takes no willpower to walk past a bowl of dog food. That man just stops carrying dinner up the stairs.
 
 Save your grit for something that deserves it. There are mountains to climb and children to raise. This is a pest in a back room. Throw him out, and go climb something.
 

@@ -8,7 +8,7 @@ No two men come to this book from the same place. One's nineteen and one's sixty
 
 He's sure thirty years in the rut can't be the same as three.
 
-It's the same. The Little Monster is no bigger at fifty than he was at fifteen, and the lies are the same lies. A longer sentence doesn't change how the door opens.
+It's the same. The Little Monster is no bigger at fifty than he was at fifteen, and the lies are the same lies. More years inside don't change how the door opens.
 
 ![](images/illustrations/harder-no-bigger.png){.illustration width=80%}
 
@@ -52,7 +52,7 @@ Get this straight before you start. You'll have good days and bad days whether y
 
 The willpower man spends his bad day pacing the kitchen, pining for his comfort. Now he has two problems. The free man has one, and he meets it with a clear head.
 
-So when a rotten day lands on you, say it plainly. "Today is rotten. Feeding him won't fix it. Tomorrow will be better, and in the meantime I've got one enormous thing going for me."
+So when a rotten day lands on you, say it plainly. "Today is rotten. Feeding him won't fix it. Tomorrow will be better. And today I've got one problem, not two."
 
 ## So, will it be harder? {-}
 

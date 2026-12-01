@@ -24,9 +24,9 @@ So don't shout. Tell him what the shore is like.
 
 Tell him how good it is to wake up with a clear head and no dread in your stomach. Tell him you sleep. Tell him you can look a woman in the face with nothing to hide. Tell him the fog has lifted, and you miss nothing.
 
-Then tell him the one thing he's sure is false. He's not alone. Every man on the ship thinks he's the only one aboard. It helps to hear otherwise from a man he respects.
+Then tell him the one thing he won't believe. He's not alone. Every man on the ship thinks he's the only one aboard. It helps to hear otherwise from a man he respects.
 
-Best of all, hand him this book. Think of his name now. He may be the man you asked to be shown.
+Best of all, hand him this book. Think of his name now. He may be the man you're meant to go back for.
 
 ## Don't kick a drowning man {-}
 
@@ -40,7 +40,7 @@ Paul, the apostle, told one of his churches what to do with a man caught in some
 
 ![](images/illustrations/reach-hand.png){.illustration width=80%}
 
-So never tell a married man he's as good as cheating. Never tell a teenager he's filthy. Both already say worse to themselves, every time the screen goes dark.
+So don't lead with the verdict. Don't call a married man a cheat. Don't tell a teenager he's filthy. Both already say worse to themselves, every time the screen goes dark.
 
 ## Fences don't free anybody {-}
 

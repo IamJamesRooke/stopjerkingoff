@@ -16,7 +16,7 @@ Would you use the cream again?
 
 Would you need willpower to leave the tube in the drawer? Would you count the days, or call yourself a warrior? You might be nervous the first week, in case the article was wrong. Then you'd see the patch shrinking. You'd check your arms every morning and grin at the mirror.
 
-Now ask the question. When that man bins the tube, what is he giving up?
+Now ask the question. When that man throws the tube away, what is he giving up?
 
 ## What the rash is {-}
 
@@ -36,7 +36,7 @@ Listen to who asks, "What am I giving up?" It isn't you. It's the part of you th
 
 Some part of you knows the Little Monster expects feeding. It dreads the fidgety feeling when he isn't fed. So it guards his plate against every argument, and it uses your voice to do it.
 
-"Giving up" is the lie in two words. It smuggles in a sacrifice, and there's no sacrifice here. So the phrase is gone. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
+"Giving up" is the lie in two words. It smuggles in a sacrifice, and there's no sacrifice here. So this book drops the phrase. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
 
 ## "But I'd be giving up sex" {-}
 
@@ -54,7 +54,7 @@ Much of that good feeling is the banging stopping, and the habit made the bangin
 
 A skeptic might say that if you lost nothing, you'd notice nothing. Fair. The man with the rash does lose his cream, and he notices. He also loses the itch, the scratching, the tube in every coat and the dread of running out. You give up nothing good. You lose a problem and its false cure, both at once.
 
-Picture yourself at a family dinner, slipping upstairs with your phone. If anyone had known, he wouldn't have thought, "Lucky man." He'd have thought, "Poor guy, he can't sit through dinner."
+Picture yourself at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy, he can't sit through dinner."
 
 ![](images/illustrations/giving-up-slipping-upstairs.png){.illustration width=80%}
 
@@ -82,7 +82,7 @@ If you said "it feels good", you're right. A few good seconds, paid for before a
 
 ![](images/illustrations/giving-up-cream-in-the-bin.png){.illustration width=80%}
 
-So you'll quit. Most men reach for the calendar.
+So one day you'll quit. Most men reach for the calendar.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'd be giving up the one thing that's mine. I'll miss it.' Now closes the part. Takes 'Who guards the plate' and 'Giving up' from The Best Liar of All, 'Will I miss it?' from Timing (Timing keeps its copy until its own part is rebuilt), and the blank page from Advantages of the Habit as the last beat (advantages-of-lust.html redirects here). Parked: the opening fear list, the Lewis apparatus line, the three biggest gains list, most of the Philippians paragraph. AUDIOBOOK: ten seconds of silence at the marked place. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

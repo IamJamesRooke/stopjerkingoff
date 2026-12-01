@@ -54,9 +54,9 @@ Doug Weiss is an American therapist who was caught by this habit as a young man.
 
 So who has to know? Fewer people than you fear, and not today.
 
-**Today, the two who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. He's seen every time, and he hasn't left. If you don't pray, say the plain facts aloud in an empty room. Notice how much smaller they sound.
+**Today, the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. He's seen every time, and he hasn't left. If you don't pray, say the plain facts aloud in an empty room. Notice how much smaller they sound.
 
-**After the last page, one friend.** Not before. He should hear it from a free man who's finished with a secret, not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
+**After your No, one friend.** Not before. He should hear it from a free man who's finished with a secret, not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
 
 ![](images/illustrations/tell-one-man.png){.illustration width=80%}
 
@@ -66,7 +66,7 @@ Know what you're asking him for. You're not hiring a cop. A weekly "did you or d
 
 ## Do I have to tell my wife? {-}
 
-A marriage is better with no locked rooms. So yes, after the last page, and don't wait years. She may already half know.
+A marriage is better with no locked rooms. So yes, after your No, and don't wait years. She may already half know.
 
 Be clear what this is to her. To you it felt like a private habit. To her it may be a betrayal, and she's entitled to call it that. So tell her for her sake. If you only want to dump your guilt in her lap so you feel lighter, you're using her again.
 
@@ -84,7 +84,7 @@ A counselor can help you both, and she may want a friend or a counselor of her o
 
 Most men with this secret live in dread of being found out, and they take the dread for a conscience. Mostly it isn't one. It's the habit guarding itself.
 
-So hear the terms again. Not today. After the last page, one friend, and your wife if you have one. Until then, just notice the sentry shift you've been pulling.
+So hear the terms again. Not today. After your No, one friend, and your wife if you have one. Until then, just notice the sentry shift you've been pulling.
 
 Men walk out into the light every day. The bolt was always on the inside.
 

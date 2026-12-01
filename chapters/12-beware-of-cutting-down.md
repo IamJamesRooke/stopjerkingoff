@@ -15,7 +15,7 @@ It sounds like the grown-up option. It keeps men chained for life.
 Four things happen to the man who sets one.
 
 1. **He pays twice.** He's still feeding the Little Monster, so the itch never dies. And he thinks about the habit more than he ever did.
-2. **He wishes his week away.** Monday to Friday become a corridor he has to walk down. He's a grown man counting sleeps until Saturday.
+2. **He wishes his week away.** Monday to Friday become a corridor he has to walk down. He's a grown man counting the days until Saturday.
 3. **He carries the itch for six days.** Before the limit, he gave in when the urge came. Now he drags it behind him all week. He gets short with his wife and kids and can't think why.
 4. **Every time becomes special.** Before, most times were automatic. He barely noticed them. Now he's waited six days, and Saturday night feels like Christmas.
 
@@ -39,7 +39,7 @@ Same act. Same hand. The only thing that changed was how long you'd been kept wa
 
 If a thing were truly good, it would still be good the second time. A second helping of mashed potatoes is still mashed potatoes.
 
-So his logic doesn't hold. Either there's something real in the habit or there isn't. If there is, why wait a week for it? If there isn't, why do it at all?
+So the limit doesn't hold up. Either there's something real in the habit or there isn't. If there is, why wait a week for it? If there isn't, why do it at all?
 
 ## Willpower for life {-}
 

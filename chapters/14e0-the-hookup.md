@@ -18,7 +18,7 @@ She is real, and that's the trouble. The screen used a picture. The hand used a 
 
 "But she wanted it too." Maybe she did. Then where were the two of you going? If nowhere, each of you gave one night and kept the rest back. Two people each took a hit off the other, and nobody got a gift.
 
-The same goes for the girlfriend of two years he has no plan to marry. It's one long night. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used.
+The same goes for a girlfriend of two years he has no plan to marry. It's one long night. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used.
 
 ![](images/illustrations/hookup-one-long-night.png){.illustration width=80%}
 
@@ -26,11 +26,11 @@ The same goes for the girlfriend of two years he has no plan to marry. It's one 
 
 A woman in your bed feels like far more than a banging on the floor. So take the night apart, hour by hour.
 
-**Before.** The match, the messages, the drinks. Most of what you feel is one question. Does she want me? When the answer is yes, an alarm shuts off. That's the high point of the evening, and it comes before anyone has touched anyone.
+**Before.** The match, the messages, the drinks. The high point of the evening is her yes, and it comes before anyone has touched anyone.
 
 **During.** Be honest about where your head was. Half the time you were watching yourself. Was it going well? Was she comparing? You were with a stranger, and you were performing for her.
 
-**The minute after.** That's the test of any pleasure. A husband who's made love to a wife he loves is glad a minute later. He stays put. Most nights you wanted her gone, or you wanted to be gone. Men who pay for it have a saying. You don't pay her for the sex. You pay her to leave.
+**The minute after.** That's the test of any pleasure. A husband who's made love to a wife he loves is glad a minute later. He stays put. Most nights you wanted her gone, or you wanted to be gone. Men who pay for it have a saying, and it fits here too. You don't pay her for the sex. You pay her to leave.
 
 **The morning.** One of you is hunting for a missing sock. Nobody mentions next week. Then comes the gray drive home with the radio off. The phone is out again before lunch.
 
@@ -44,7 +44,7 @@ Add it up. For one night you had her body and nothing else of her, and she had y
 
 ## The one who was different {-}
 
-Maybe one of them was different. You liked her. A minute later you were glad, and you stayed till morning.
+Maybe one of those nights was different. You liked her. A minute later you were glad, and you stayed till morning.
 
 Grant all of it. What made that night good? Not the few seconds. It was that she knew you, and for a while you both acted as if you were staying. The good part was the part that looked like a promise.
 
@@ -54,7 +54,7 @@ So that night is no exception. It shows what you were after the whole time.
 
 One man buys it outright, and his "at least" is that it's honest. A fair price, he says, between two adults.
 
-He can't know whether she chose this. In country after country, police keep finding women in this trade who are held there by a debt, or a threat, or a passport in someone else's drawer. He can't know her age.
+He can't know whether she chose this. Police keep finding women in this trade who are held there by a debt, a threat, or a passport in someone else's drawer. It happens in country after country. He can't know her age.
 
 For all that, he buys the same ten minutes and the same hollow thud afterward, at a higher price. The man who watches porn is already a customer. This one just walked up to the counter.
 
@@ -66,7 +66,7 @@ Once isn't small here. His wife was promised all of him, so once is the whole pr
 
 ![](images/illustrations/hookup-the-whole-promise.png){.illustration width=80%}
 
-If that's you, and it's still going on, end it today. That can't wait for the last page, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth.
+If that's you, and it's still going on, end it today. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth.
 
 ## She was lied to, too {-}
 

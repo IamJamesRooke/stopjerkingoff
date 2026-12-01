@@ -1,6 +1,6 @@
 # Stolen Water {#stolen-water}
 
-Part of the kick has nothing to do with her. It's the locked door. The ear cocked for footsteps. The getting away with it.
+The locked door. The ear cocked for footsteps. The getting away with it. That part of the kick has nothing to do with her.
 
 *I'm doing nothing wrong*, you say. Then why the lock?
 
@@ -10,7 +10,7 @@ Nobody gets a thrill from sneaking a glass of orange juice. You only sneak what 
 
 ## The stealing is the sweet part {-}
 
-The Bible's book of Proverbs is nearly three thousand years old. In it a woman called Folly calls to men in the street: "Stolen water is sweet." The very next line says her guests end up among the dead.
+The Bible's book of Proverbs is nearly three thousand years old. In it a woman called Folly, who stands for foolishness itself, calls to men in the street: "Stolen water is sweet." The very next line says her guests end up among the dead.
 
 Ask what's sweet about it. It isn't the water. It's the stealing. The secret is doing a job the thing itself can't do.
 
@@ -36,7 +36,7 @@ That's how this ends too. Not with a grown man white-knuckling his way past the 
 
 ## Childish things {-}
 
-Paul, the apostle, was writing to the church in the Greek city of Corinth about growing up in love. His line fits here too: "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things."
+Paul was one of the first Christian leaders, and he wrote much of the New Testament. He was writing to the church in the Greek city of Corinth about growing up in love. His line fits here too: "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things."
 
 He didn't say he fought them off. He didn't say he locked them up and stood guard. He put them away, the way a man boxes up his old toys, because he's outgrown them.
 

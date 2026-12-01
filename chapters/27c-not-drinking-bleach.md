@@ -30,7 +30,7 @@ Guillaco adds that he isn't mocking anyone's feelings. He wants you to see "how 
 
 ## Sugar in the glass {-}
 
-Bleach tastes foul, you say, and the orgasm feels good for a few seconds. Fine. Stir a spoonful of sugar into the glass. It's still bleach.
+You'll say bleach tastes foul, and the orgasm feels good for a few seconds. Fine. Stir a spoonful of sugar into the glass. It's still bleach.
 
 ![](images/illustrations/bleach-sugar-in-the-glass.png){.illustration width=80%}
 

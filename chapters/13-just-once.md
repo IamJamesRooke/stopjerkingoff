@@ -20,7 +20,7 @@ That picture comes from Gavin de Becker, an American security specialist. He spe
 
 You have a pursuer of your own.
 
-Upstairs the Little Monster bangs on the floor. Stop feeding him, and picture him on the telephone. He's the caller who can't take no for an answer. Every urge is one more voicemail from him.
+Upstairs the Little Monster bangs on the floor. Now picture him on the telephone. He's the caller who can't take no for an answer. Every urge is one more call from him.
 
 ![](images/illustrations/negotiate-let-the-caller-call.png){.illustration width=80%}
 
@@ -60,7 +60,7 @@ If answering buys so little, why does anyone answer? Because of the message. The
 
 The message is always about one special time. The one after a week away on business. The one after the fight. The one you've "earned".
 
-Notice what it never says. "Go back to doing this every night for another twenty years." No man would take that deal. So it offers one, because one is the only size it can sell.
+Notice what it never says. "Go back to doing this every night for another twenty years." No man would take that deal. So it offers one night, because one night is the only size it can sell.
 
 Get this fixed in your mind. **JUST ONCE DOES NOT EXIST.** It's a chain, and each link is forged by the one before.
 
@@ -70,7 +70,7 @@ So never picture the single, harmless time. See the whole chain. Thousands of se
 
 ## Let it ring {-}
 
-De Becker gives the woman four instructions. They're yours, word for word.
+De Becker gives the woman four instructions. They're yours too.
 
 - **Say it once, and say it outright.** One plain No, with no hope left in it.
 - **Give no reason.** A reason is something he can argue with. Tell him you're too tired tonight, and he'll be back when you're rested.
@@ -93,7 +93,7 @@ The Bible puts it as a promise. James, one of the first leaders of the church, w
 
 The plain version is de Becker's. A caller who's never answered has nothing to learn. He rings a little less each day, and then he stops.
 
-None of this starts tonight. Until the last chapter of this book you're free to go up, and nobody's keeping score. The four instructions are for the day you give your answer.
+None of this starts tonight. Until the final step of this book you're free to go up, and nobody's keeping score. The four instructions are for the day you give your answer.
 
 That No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once.
 

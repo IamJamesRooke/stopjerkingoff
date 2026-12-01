@@ -52,7 +52,7 @@ Three days ago he was listing every reason to stop. Now he hunts, just as earnes
 
 He gives in. Then he draws the obvious conclusion. He's weak.
 
-He wasn't only weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made perfect sense. He was running on false information.
+He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made perfect sense. He was running on false information.
 
 ## The prize {-}
 
@@ -62,13 +62,13 @@ The plain version is a bribe. "If I make it to the end of the month, I'll buy th
 
 The internet offers grander prizes. Stop, and you'll get a deeper voice, clear skin and women drawn across the room by forces unknown. One big quit-porn forum grew out of a thread about a study that claimed a testosterone spike after seven days. The study was retracted in 2021.
 
-So day twelve arrives. He squints into the bathroom mirror, checking for his cape. It's the same face. Then comes the thought: "It isn't working. I gave it up for nothing." He was promised wages, the wages didn't come, and he goes back to the old job.
+Then day twelve arrives. He squints into the bathroom mirror, checking for his cape. It's the same face. Then comes the thought: "It isn't working. I gave it up for nothing." He was promised wages, the wages didn't come, and he goes back to the old job.
 
 ![](images/illustrations/wrong-reasons-cape-in-mirror.png){.illustration width=80%}
 
 One man who got free said the wisest thing on the subject. The so-called superpowers, he wrote, are just the qualities a man would have if he weren't hooked.
 
-"I'll quit to get women" is the same bribe in a nicer shirt. It doesn't evict the Little Monster. It moves him down the hall, from the look to the chase.
+"I'll quit to get women" is the same bribe in a nicer shirt. It doesn't evict the Little Monster. It moves him down the hall, from the screen to the chase.
 
 A prize ties stopping to a payment. If the payment doesn't come, he feels cheated. If it comes, the reason has expired.
 

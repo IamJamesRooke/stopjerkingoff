@@ -24,11 +24,11 @@ He stands at the edge of his field every morning, looking at the sky. There's al
 
 You've been asking that third question since the day you found you couldn't leave it alone. The answer was always some better week.
 
-It won't be easier next year. It'll be the same job, with another year of rut worn in. Nobody wakes up one morning to find he's simply lost interest.
+Stopping won't be easier next year. It'll be the same job, with another year of rut worn in. Nobody wakes up one morning to find he's simply lost interest.
 
 ## The date is set {-}
 
-So this book doesn't ask you to pick a good week. You aren't choosing a date at all. The book set it. You stop at the final step, a few chapters from here, whatever kind of week that turns out to be.
+So this book doesn't ask you to pick a good week. You aren't choosing a date at all. The book set it. You stop at the final step, near the end of this book, whatever kind of week that turns out to be.
 
 Until then, no vow and no count. If you've already stopped, stay stopped. If you haven't, keep watching who carries the plate upstairs, and why.
 
@@ -38,7 +38,7 @@ You've hauled this thing a long time, and probably told nobody. It deserves a pr
 
 ## See the weeks coming {-}
 
-One piece of getting ready is worth doing now. Look at the three weeks after you expect to finish. A business trip alone? Your wife visiting her mother? A deadline, and a week of takeout in an empty apartment?
+One piece of getting ready is worth doing now. Look at the three weeks after you expect to finish the book. A business trip alone? Your wife visiting her mother? A deadline, and a week of takeout in an empty apartment?
 
 None of that has to put you off. You only need to see it coming. A man who expects the quiet hotel room, and knows he's missing nothing in it, strolls straight through.
 

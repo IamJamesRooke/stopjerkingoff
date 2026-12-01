@@ -16,7 +16,7 @@ Look at how the camera works. It isn't filming her for you. It keeps cutting bac
 
 Try telling your buddies. "What'd you do last night?" "Watched some guy's privates for twenty minutes. Really got me fired up." You'd never live it down. And yet that's the evening, said plainly.
 
-If you're a man who likes women, ask yourself the plain question. Is this what you want? You never chose it. It crept in one video at a time, while you thought you were looking at her. It says nothing about who you are. It says what the habit trained.
+If you're a man who likes women, ask yourself the plain question. Is this what you want? You never chose it. It crept in one video at a time, while you thought you were looking at her. It says nothing about who you are. It only shows what the habit trained into you.
 
 One man said that single thought helped him quit porn. No sermon did it, and no scare. He just couldn't stop seeing it.
 
@@ -34,7 +34,7 @@ Notice what just happened. You saw the thing clearly for one second, and your fi
 
 It was never you in the scene. And here's the good part: the seat outside the window was never the prize, so leaving it costs you nothing. Sit there as long as you like. You'll just know where you're sitting.
 
-You've told yourself one more thing about that seat. *It isn't cheating.* Try telling her.
+You've told yourself one more thing about that seat. *It isn't cheating.* Try telling a woman who loves you.
 
 <!-- 2026-11-25 PROOF LOOP, new bite-sized chapter (James: a friend got off porn when he realized he was getting off on watching other men with women; 'seems chapter worthy'). The friend appears as an anonymous 'one man'; no quote is given because none was verified. James's phrase 'beta male' rendered as 'the cheap seats' (evergreen rule, no trendy slang). No outside testimony found and verified for this point; if one turns up, add it with its source. -->
 

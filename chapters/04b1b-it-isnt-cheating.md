@@ -2,11 +2,11 @@
 
 *It isn't cheating.* No woman was touched. No hotel room, no lipstick on a collar. Only a screen, or a picture behind your eyes.
 
-Maybe you're single. Stay for this one anyway. It ends with a question for you.
+Maybe you're single. Stay for this one anyway. Part of it is for you.
 
 ## Swap places {-}
 
-Try it the other way around. She's in the next room with the door locked and a screen full of other men. Or her eyes are shut, and one of them is in her head.
+Try it the other way around. Your wife or your girlfriend is in the next room with the door locked and a screen full of other men. Or her eyes are shut, and one of them is in her head.
 
 Is she being faithful to you?
 
@@ -16,7 +16,7 @@ You answered that fast.
 
 Now a second test. She walks in and finds you at it, and the woman on the screen is her coworker. Or the neighbor. Or her best friend. Would she call that cheating? You know she would. So what changes when the woman is a stranger? Nothing but the name.
 
-Some couples have agreed to an open door, and that's theirs to answer for. If you haven't, the woman on the screen isn't her.
+Some couples have agreed to an open door, and that's theirs to answer for. If you haven't, she's promised one man, and she expects the same from you.
 
 ## When the lie works {-}
 
@@ -52,7 +52,7 @@ Every night you practice wanting a woman who asks nothing, says nothing, and van
 
 *It isn't cheating.* Nobody had to argue you out of it. You swapped places, and you knew.
 
-This isn't here to pile on guilt. Nobody's asking you to confess anything tonight. Whether to tell her, and how, comes near the end of the book. For now, just stop calling it faithful.
+This isn't here to pile on guilt. Nobody's asking you to confess anything tonight. For now, just stop calling it faithful.
 
 One kind of screen talks back. Some men swear that changes everything.
 

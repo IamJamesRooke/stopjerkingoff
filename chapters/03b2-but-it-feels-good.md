@@ -2,7 +2,7 @@
 
 Yes. It does.
 
-It feels incredible. The lead-up is a thrill, and for a few seconds at the end it's the strongest feeling your body can make. The orgasm is real. The high is real, and it's high. If it weren't, nobody would be hooked. A trap with bad bait catches nothing.
+It feels incredible. The lead-up is a thrill, and for a few seconds at the end it's the strongest feeling your body can make. The orgasm is real. The high is real, and it's a big one. If it weren't, nobody would be hooked. A trap with bad bait catches nothing.
 
 A book that told you otherwise would be lying, and you'd be right to close it.
 

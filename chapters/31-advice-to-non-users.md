@@ -24,7 +24,7 @@ This part is for you, and it's about you. It isn't about how to help him.
 
 **You set the pace.** He may stop in a day. Trust comes back more slowly, and you don't have to hurry it to reward him. If you want to see his phone, ask, and he should show you. If you don't want that job, don't take it. You're not responsible for whether he stays free, and a fall of his is never your fault.
 
-**Your no is yours.** You don't owe him sex to keep him from the habit. Paul does say that husband and wife owe each other this, and he says it to both alike. But he never gives a husband the right to take it, least of all after he's broken your trust. Being tired, sick or hurt is never his excuse, and this book tells him so. If closeness comes back, it comes at your speed.
+**Your no is yours.** You don't owe him sex to keep him from the habit. Paul does say that husband and wife owe each other this, and he says it to both alike. But he never gives a husband the right to take it, least of all after he's broken your trust. Your being tired, sick or hurt was never his excuse, and this book tells him so. If closeness comes back, it comes at your speed.
 
 **You don't owe him cheerfulness.** If he's short-tempered in the first weeks, that's his to carry. You don't have to praise him, manage his mood or make life pleasant for him. Encourage him if you want to. It's not a duty.
 
@@ -40,7 +40,7 @@ If you're his wife, none of this is your job. Skip it if you like. For anyone wh
 
 He knows.
 
-He's known for years, and he's preached himself that sermon harder than you ever could.
+He's known for years, and he's preached that sermon to himself harder than you ever could.
 
 ![](images/illustrations/beside-him-his-own-sermon.png){.illustration width=80%}
 

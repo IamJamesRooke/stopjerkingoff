@@ -20,13 +20,13 @@ Now you can see what a scary list does. It adds fear to a man who's already afra
 
 So the sermon, the statistics and the horror story all end the same way. He goes upstairs.
 
-That's why the bill came with no threats. Nothing on it was a warning about someday. It was a statement of account. It showed what the other team has been charging you for a few seconds.
+That's why the bill came with no threats. Nothing on it was a warning about someday. It was a statement of account. It showed what you've been paying for those few seconds.
 
 ## The shadow {-}
 
 One cost was left off the bill. It's the one you'll be gladdest to lose.
 
-Every man with this habit carries a shadow at the back of his mind. Most days he doesn't look at it. He jokes and works and plays with his kids. It goes wherever he goes.
+Every man with this habit carries a shadow at the back of his mind. Most days he doesn't look at it. He jokes and works and plays with his kids. The shadow goes wherever he goes.
 
 ![](images/illustrations/rope-the-shadow.png){.illustration width=80%}
 
@@ -34,7 +34,7 @@ It's the jolt when the talk turns to porn. It's the half second of dread when so
 
 The day didn't cause it. A man without the habit has bad days too, and no shadow like this.
 
-King David knew it well. He kept a secret of his own once, and a psalm credited to him says: "When I kept silence, my bones wasted away through my groaning all day long."
+King David knew it well. He kept a secret of his own once, and a psalm credited to him, one of the Bible's songs, says: "When I kept silence, my bones wasted away through my groaning all day long."
 
 Then the psalm says what lifted it. "I acknowledged my sin to you. I didn't hide my iniquity." And God, he wrote, "forgave the iniquity of my sin." The shadow goes the same way for you. You tell God the truth, and he forgives.
 

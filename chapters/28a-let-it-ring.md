@@ -28,9 +28,9 @@ You know your hour. The shower, the parked car, a Sunday afternoon with nothing 
 
 Say you catch yourself halfway in. You're at the screen, hand already busy.
 
-You don't need a fight. Take your hand away, and give it one minute. The itch fades there too. An itch you don't scratch starts to fade on its own.
+You don't need a fight. Take your hand away, and give it one minute. An itch you don't scratch starts to fade on its own.
 
-If you need a picture to help, think of the men in the old peep-show booths, each one alone in the dark behind his one-way glass. You passed a verdict on those men once. Then you saw you were one of them. Then hang up.
+If you need a picture to help, think of the men in the old peep-show booths, each one alone in the dark behind his one-way glass. You passed a verdict on those men once. Then you saw you were one of them. Now hang up.
 
 ## Already free {-}
 
@@ -68,7 +68,7 @@ If you have a wife, tell her too, and don't wait years. Tell her once, and tell 
 
 Nobody else needs to know.
 
-The rule is strict, and the grace is real. So one question is left. What if you fall?
+The rule is strict, and the grace is real. One question is left. What if you fall?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART NINE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'One now and then won't hurt. I know the way out.' The first half of the old chapter. Holds the part header 'A Free Man'. 'Who needs to know' moved to The Locked Door and is restated here in a few lines for the day after the No. Parked: the four answers recap, the long wife section (its substance is in The Locked Door), the testing advice after paid sex. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

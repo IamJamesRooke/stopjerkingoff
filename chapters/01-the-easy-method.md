@@ -89,7 +89,7 @@ Tonight, do three things. None of them is "try harder".
 
 Whatever happens while you read, keep reading.
 
-The stopping comes once, at the end. This book ends with a plain No, and you'll be glad to say it. It's not the old vow. The old vow was a promise made on your own strength, before you understood the trap. This one you'll say with your eyes open. If you pray, you'll say it leaning on God.
+The stopping comes once, at the end. This book builds to a plain No, and you'll be glad to say it. It's not the old vow. The old vow was a promise made on your own strength, before you understood the trap. This one you'll say with your eyes open. If you pray, you'll say it leaning on God.
 
 Before any of that, a fair question. "No benefits at all" is a big claim from a stranger. You have every right to ask who he is, and how he knows.
 

@@ -24,7 +24,7 @@ Then a question lands in him that he can't put down. How can she trust a man lik
 
 He hasn't touched anyone. But all that stood between her and a betrayal was the bother.
 
-Most nights there's no woman at the bar at all. Then he's only one thing.
+Most nights there's no woman at the bar at all. On those nights he's only one thing.
 
 **Faithful, because nobody offered.**
 
@@ -36,9 +36,9 @@ What is a fantasy? It's a rehearsal. In his head he's already said yes. Let her 
 
 In all those runs, he has never once rehearsed saying no.
 
-Chris Rock, the American comedian, has a hard joke about this. A man, he says, is only as faithful as his options. It gets a big laugh, because every man in the audience knows what he means.
+Chris Rock, the American comedian, has a blunt joke about this. A man, he says, is only as faithful as his options. It gets a big laugh, because every man in the audience knows what he means.
 
-Is that the man you want to be? She deserves a man who wouldn't, even if he could. That man isn't gritting his teeth. He's stopped wanting it, so there's nothing left to offer him.
+Is that the man you want to be? A woman deserves a man who wouldn't, even if he could. That man isn't gritting his teeth. He's stopped wanting it, so there's nothing left to offer him.
 
 ## "I have nobody to betray" {-}
 
@@ -50,7 +50,7 @@ And look at the cast. He's the director, the casting agent and the whole audienc
 
 ![](images/illustrations/would-private-theater.png){.illustration width=80%}
 
-Try one test. The woman from work is in his film tonight. Could he describe it to her at lunch tomorrow? If the film were harmless, he could.
+Try one test. Say a woman from work is in his film tonight. Could he describe it to her at lunch tomorrow? If the film were harmless, he could.
 
 ![](images/illustrations/would-lunch-test.png){.illustration width=80%}
 
@@ -90,9 +90,9 @@ Try it for a week, and notice how quiet your head gets.
 
 ## Nothing in the room {-}
 
-It's easier than you fear. A man builds the nest because he believes there's something in it for him. Once he sees there isn't, the bird finds nowhere to land and flies on.
+Leaving the nest unbuilt is easier than you fear. A man builds it because he believes there's something in it for him. Once he sees there isn't, the bird finds nowhere to land and flies on.
 
-So ask it. What has the film ever given you, except the itch for the next showing?
+So ask one question. What has the film ever given you, except the itch for the next showing?
 
 Nobody can vow his way out of a thought, and nobody's asking you to. Let the bird fly over, and see how the day goes.
 

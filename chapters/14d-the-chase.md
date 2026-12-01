@@ -14,7 +14,7 @@ You've seen him at the party. He walks in and goes straight to the women. He buy
 
 Try a test. Does he buy the men a drink? A generous man is generous with everybody. This man isn't giving. He's shopping, and he knows what's on the list. It's a hit dressed up as a gift.
 
-There's a quiet kind too, and there are far more of him. He has a friend who's a woman, and he's wanted her for three years. He drives her to the airport. He fixes her computer. He listens for an hour while she talks about the man she's actually seeing.
+There's a quiet kind too, and there are far more of them. He has a friend who's a woman, and he's wanted her for three years. He drives her to the airport. He fixes her computer. He listens for an hour while she talks about the man she's actually seeing.
 
 He calls it friendship. But a friend wants nothing back, and this man is keeping count. Every favor is a deposit in an account he's sure will pay out one day.
 

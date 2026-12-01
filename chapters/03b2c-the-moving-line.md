@@ -42,7 +42,7 @@ If your line has moved, you've wondered what that says about you. Maybe you've w
 
 It says less than you fear. The line didn't move because you're twisted. It moved because the thing wears out, and a worn-out thing needs more to do the same job.
 
-One exception, and it can't wait for the last page. If your line has moved toward anything illegal, get help today.
+One exception, and it can't wait. If your line has moved toward anything illegal, get help today.
 
 Thinking of retreating behind your old line? Imagination only, never with a screen? It's the same loop and the same monster. The line just starts moving again from there.
 

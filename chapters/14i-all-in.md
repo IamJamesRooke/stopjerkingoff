@@ -4,7 +4,7 @@
 
 You may have read the last few chapters that way. Look at what's on offer.
 
-## Forty first chapters {-}
+## Forty books, one chapter each {-}
 
 A man who's slept with forty women thinks he knows a great deal about women. He's read the first chapter of forty books.
 
@@ -20,7 +20,7 @@ Being known is the one thing you can't get new. It takes years. You can't buy it
 
 ## What the bet buys {-}
 
-It buys someone who knows the worst of you and stays.
+Marriage is a bet, and here's what it buys. Someone who knows the worst of you and stays.
 
 It buys a bed with no performance in it, no clock running, and nobody creeping out before morning.
 

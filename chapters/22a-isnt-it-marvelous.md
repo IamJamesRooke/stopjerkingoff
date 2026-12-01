@@ -20,7 +20,7 @@ Paul says two things about these moments. "No temptation has taken you except wh
 
 If you're a Christian, take one more thing to heart. It's not a sin to be tempted. Look at Jesus. The letter to the Hebrews says he was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is weather. It says nothing about you.
 
-**Don't try not to think about it.** Willpower men spend their days trying to forget. That works about as well as trying to fall asleep by staring at the clock. You can't forget in the first few days anyway. The Little Monster will remind you, and so will every bus-stop ad. And you don't need to, because nothing bad is happening. If it crosses your mind a hundred times a day, enjoy it a hundred times: *I'm free.* You'll be surprised how soon you stop thinking of it at all.
+**Don't try not to think about it.** Willpower men spend their days trying to forget. That works about as well as trying to fall asleep by staring at the clock. You can't forget in the first few days anyway. The Little Monster will remind you, and so will every bus-stop ad. And you don't need to forget, because nothing bad is happening. If it crosses your mind a hundred times a day, enjoy it a hundred times: *I'm free.* You'll be surprised how soon you stop thinking of it at all.
 
 ![](images/illustrations/marvelous-staring-at-the-clock.png){.illustration width=80%}
 
@@ -32,7 +32,7 @@ You know that voice very well. It sounds like your own.
 
 ## Whose voice is that? {-}
 
-The voice that talks a man back into the habit sounds like his own. Here's a tool for telling them apart. It's for the man who has seen through every lie in this book and still gets tripped up. It's a technique from addiction recovery.
+The voice that talks a man back into the habit sounds like his own. Here's a tool for telling that voice from your own. It's for the man who has seen through every lie in this book and still gets tripped up. It's a technique from addiction recovery.
 
 **The old lie speaks in your voice and says "I".** The Little Monster is only an itch, and an itch can't talk. The voice belongs to the Big Monster. It never says, "This is your old habit speaking." It says, "I could do with it tonight," or "I've had a rough week," or "I deserve something." It sounds exactly like your own thinking, so you take it for your own.
 

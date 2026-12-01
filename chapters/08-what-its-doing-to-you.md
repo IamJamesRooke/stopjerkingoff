@@ -92,13 +92,13 @@ The medical student stopped. A little over a month later he wrote: "I had an org
 
 You skip the prayer because of what you did an hour ago. You sit in the back row. You feel like a fraud with a Bible in your hand.
 
-One of the Bible's first stories tells it. Adam, the first man, ate the fruit God had forbidden. Then he hid among the trees. Nobody told him to hide. Shame did it unasked.
+One of the Bible's first stories shows how that works. Adam, the first man, ate the fruit God had forbidden. Then he hid among the trees. Nobody told him to hide. Shame did it unasked.
 
 ![](images/illustrations/doing-adam-hiding.png){.illustration width=80%}
 
-God didn't leave. Adam hid. The door is still open, and you can walk back through it.
+God didn't leave. Adam hid. The way back is still open, and you can walk it.
 
-If you don't pray, read that line as your conscience. It works the same way.
+If you don't pray, read that story as your conscience. It works the same way.
 
 ## The skimming stops {-}
 

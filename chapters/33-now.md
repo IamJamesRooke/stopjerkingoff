@@ -26,9 +26,9 @@ So practice one thing. Maybe this week a thought will bob up: "I could, just now
 
 Right now, nothing's wrong. You're free, and you're breathing. Start from there, and start again from there tomorrow.
 
-## What goes in the space {-}
+## Where the hours go {-}
 
-You've got your space back. The hours, the energy and the attention the habit used to swallow are yours. Spend them well.
+You've got your hours back. The energy and the attention the habit used to swallow are yours too. Spend them well.
 
 For any man that means the people in front of you. Your wife, who's owed the whole of you now, and who may need time. Your children, who get a father who isn't half elsewhere. Your friends, your work, and the thing you always meant to build. No wife and no children? The list isn't any shorter. It starts with the friends you let drift.
 
@@ -36,13 +36,13 @@ For any man that means the people in front of you. Your wife, who's owed the who
 
 For a Christian it also means God first. Not as a guard posted at the door. As the one you were made to enjoy. Pray like a man with nothing to hide, because you've got nothing to hide.
 
-If you're not a believer, here's one honest suggestion, and then it's dropped. This book has leaned on an old book from start to finish. That book has been describing men like you for three thousand years. Read the Gospel of Mark. It's the shortest of the four accounts of Jesus's life, and you can read it in an evening. Or pray once, even if you aren't sure anyone's listening. "God, if you're there, show me." You've got nothing to lose. You've just learned that about lust.
+If you're not a believer, here's one honest suggestion, and then it's dropped. This book has leaned on an old book from start to finish. That book has been describing men like you for three thousand years. Read the Gospel of Mark. It's the shortest of the four accounts of Jesus's life, and you can read it in an evening. Or pray once, even if you aren't sure anyone's listening. "God, if you're there, show me." You've got nothing to lose. You found that out when you put lust down.
 
 ## What it was for {-}
 
 Stopping was never the whole point. A man can stop and still be small.
 
-The point was to become a man whose desires are in their right order. A man who can love a woman without using her, and look at any woman without taking. A man with his strength back, spending it on something greater than himself. That's what your grit was for.
+The point was to become a man who wants the right things in the right order. A man who can love a woman without using her, and look at any woman without taking. A man with his strength back, spending it on something greater than himself. That's what your grit was for.
 
 You'll be growing into that for the rest of your life.
 

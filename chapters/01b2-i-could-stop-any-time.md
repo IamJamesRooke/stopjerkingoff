@@ -1,7 +1,5 @@
 # I Could Stop Any Time {#i-could-stop-any-time}
 
-Maybe you've never sworn off anything. You never had to.
-
 You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's over in ten minutes, and nobody's the worse for it. You've just read about a slave and his master, and you're thinking one thing.
 
 *That's not me. I'm fine. I just like it. I could stop if I wanted to.*

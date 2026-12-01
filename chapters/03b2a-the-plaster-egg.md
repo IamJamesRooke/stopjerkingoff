@@ -22,11 +22,11 @@ You're built to be drawn to a woman. Her face, her figure, her curves. Nothing's
 
 Now look at what your phone shows that wiring before breakfast. Bodies a surgeon has reshaped. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in and everything else pushed out with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that. If he had, he'd have told the story till the day he died. Men used to write legends about a woman like that. The old Greeks told of Helen of Troy. She was so beautiful that a thousand warships sailed to bring her home, and a ten-year war was fought over her. The English playwright Christopher Marlowe called hers "the face that launched a thousand ships."
 
-You see a hundred in ten minutes, each one new, and not one of them can turn you down. Feed a man enough of that and Helen herself could walk past him, and he'd shrug.
+You see a hundred women in ten minutes, each one new, and not one of them can turn you down. Feed a man enough of that and Helen herself could walk past him, and he'd shrug.
 
 ![](images/illustrations/plaster-egg-helen-is-mid.png){.illustration width=80%}
 
-Nothing in your wiring was built for that, so it scores it off the chart. That's the plaster egg: bigger, brighter and bolder than anything real. The Little Monster doesn't care whether it's real. He only cares that it's loud.
+Nothing in your wiring was built for that, so the needle swings off the chart. That's the plaster egg: bigger, brighter and bolder than anything real. The Little Monster doesn't care whether it's real. He only cares that it's loud.
 
 ![](images/illustrations/egg-you-are-that-bird.png){.illustration width=80%}
 
@@ -36,7 +36,7 @@ Take the woman on Instagram who seems to wake up looking like that. She doesn't.
 
 ![](images/illustrations/egg-take-two-hundred.png){.illustration width=80%}
 
-Some accounts go further. They post two versions of the same picture to different people and keep whichever one gets more clicks. Marketers call it A/B testing. It means you're the lab rat. Somebody tweaks the egg, watches whether you sit on it, and tweaks it again.
+Some accounts go further. They post two versions of the same picture to different people and keep whichever one gets more clicks. Marketers have a name for that, A/B testing. It means you're the lab rat. Somebody tweaks the egg, watches whether you sit on it, and tweaks it again.
 
 ![](images/illustrations/egg-lab-rat.png){.illustration width=80%}
 

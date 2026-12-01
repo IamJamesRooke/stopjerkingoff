@@ -32,13 +32,13 @@ You don't smell it. Most of us don't. That's not because the house is clean. It'
 
 You weren't born numb. You were trained, one step at a time, and every step was sold as no big deal.
 
-A stage puts on something shocking. People gasp. Ten years later it's wallpaper, so the next stage has to go further to get the same gasp.
+Somebody puts something shocking on a stage. People gasp. Ten years later it's wallpaper, so the next act has to go further to get the same gasp.
 
 One example says it all. In 1989 the pop star Madonna released a music video with burning crosses in it. She had wounds on her hands like the wounds of Jesus on the cross. The Vatican condemned it. Pepsi had paid her five million dollars for a commercial, and after the protests it pulled the commercial off the air.
 
 In 2023 Pepsi aired that same commercial again. This time nobody blinked.
 
-The commercial hadn't changed in thirty-four years. The audience had.
+Nothing on the tape had changed in thirty-four years. The audience had.
 
 ![](images/illustrations/dirty-house-the-shock-ladder.png){.illustration width=80%}
 

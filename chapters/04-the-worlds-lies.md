@@ -58,7 +58,7 @@ If you don't believe in a devil, follow the money. The engineers don't have to b
 
 ## Dr. Scratchmore {-}
 
-All their advice comes down to one line. Picture a man with a rash. He goes to the doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!"
+The world's advice comes down to one line. Picture a man with a rash. He goes to the doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!"
 
 You'd walk out and find another doctor. That's the world's whole medical advice for this itch, and you've been taking it for years.
 

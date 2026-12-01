@@ -2,7 +2,7 @@
 
 The author is a self-confessed degenerate who wrote this book for one reader: himself.
 
-Then he noticed he wasn't the only one. The boat's full of men, and it's a very large boat. The world has plenty of problems, and it needs its men awake to face them. A man run by this habit runs at maybe forty percent. No study produced that number. Having been that man did. Until the habit is broken, he never gets to what he was made for.
+Then he noticed he wasn't the only one. The ship's full of men, and it's a very large ship. The world has plenty of problems, and it needs its men awake to face them. A man run by this habit runs at maybe forty percent. No study produced that number. Having been that man did. Until the habit is broken, he never gets to what he was made for.
 
 ![](images/illustrations/author-very-large-boat.png){.illustration width=80%}
 

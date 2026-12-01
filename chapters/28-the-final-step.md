@@ -10,7 +10,7 @@ Already stopped before you got here? Good. Stay stopped, and take this step anyw
 
 The final step is a decision, spoken out loud. For a believer it's a prayer, and for a man who doesn't pray there's a version right after it. Before you take it, ask yourself one thing. Does some part of you still believe lust has something to give you? If so, don't take the step yet. A passing doubt doesn't count. This is about a benefit you could name.
 
-One thing doesn't count against you. The orgasm feels good for a few seconds, and nobody here says otherwise. Sugar tastes sweet to the man it's ruining. The question is whether those seconds are a benefit. Name the one thing you still think it gives you. Write that one thing down and look at it hard. Is it a benefit, or only the itch talking? Then come straight back here. Putting this step off to read more is just one more way of saying later.
+One thing doesn't count against you. The orgasm feels good for a few seconds, and nobody here says otherwise. Sugar tastes sweet to the man it's ruining. The question is whether those seconds are a benefit. Name the one thing you still think it gives you. Write that one thing down and look at it hard. Is it a benefit, or only the itch talking? Settle it now, then take the step. Putting it off to read more is just one more way of saying later.
 
 You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
 
@@ -28,7 +28,7 @@ So don't think about failing. You're not climbing by willpower this time. You're
 
 ![](images/illustrations/final-step-the-open-door.png){.illustration width=80%}
 
-Maybe you feel you've failed too often to come back again. Hear a man who felt exactly that. He pictures the prodigal son, the runaway in Jesus's story, halfway home. In his picture the son protests, "But God, I still smell like yesterday." And the Father answers with two words: "Just come." He adds, for every man reading: "You're not too dirty. You're not too far."
+Maybe you feel you've failed too often to come back again. Hear a man who felt exactly that. He pictures the prodigal son, the runaway in Jesus's story, halfway home. In his picture the son protests, "But God, I still smell like yesterday." And the Father answers with two words: "Just come." The man adds, for every man reading: "You're not too dirty. You're not too far."
 
 Jesus asked for plain speech: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean. You're showing the Little Monster the door, once, and you already know he has nothing you want. He may bang on the floor for a few days. Nobody's going up. Out there he starves, and in a few weeks he's gone quiet.
 
@@ -38,7 +38,7 @@ One thing comes before the prayer. Make sure that nothing you are doing breaks t
 
 The No you are about to say covers any bed outside marriage. It doesn't cover your wife. Her bed is where the gift belongs. Don't take that as a rule somebody handed you. Check it one last time against your own years. Name the women you liked and stayed with. Where is each of them now, and which of you took the exit? Then ask one question again. Suppose you had kept sex for the woman you promised to keep. Would your decisions have been better, or worse?
 
-If a woman you love is in that bed, this is not a No to her. It is a No to the bed until the promise is made. This clause is not like the others. Wanting her is not the itch, and waiting is not losing her. It asks something of you, and it brings her the whole man. You are not quitting her. You are keeping the bed for the promise. The best thing you can bring her is a man who doesn't need to take.
+If a woman you love is in that bed, this is not a No to her. It is a No to the bed until the promise is made. This part of the No is not like the rest. Wanting her is not the itch, and waiting is not losing her. It asks something of you, and it brings her the whole man. You are not quitting her. You are keeping the bed for the promise. The best thing you can bring her is a man who doesn't need to take.
 
 ## The prayer {-}
 
@@ -48,7 +48,7 @@ Here is how.
 
 ![](images/illustrations/final-step-kneel.png){.illustration width=80%}
 
-**2. Pray this.** Use your own words if you prefer, but don't make it long or clever. Near the end you will ask to be shown a man to go back for. He is some man you know who is still where you were. A freed man goes back for one.
+**2. Pray this.** Use your own words if you prefer, but don't make it long or clever. Near the end you will ask to be shown a man to go back for. He is a man you know who is still where you were. A freed man goes back for one.
 
 > Father, I confess it.
 >

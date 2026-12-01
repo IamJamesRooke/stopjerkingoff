@@ -2,7 +2,7 @@
 
 Some men find all this alarming. "So I'm hooked. That makes it worse. And a man needs the release." No. It's the best news you've had in years, for two reasons.
 
-**First:** the hook is the only reason you do it. We carry on because we think there's something in it for us. We know the costs are bigger than the gains. But we believe in the gains, and we picture a gap in our lives if the habit went. There is no gap. All you ever got was a few good seconds and the Little Monster going quiet. The habit gives you nothing. It takes.
+**First:** there's nothing in it for you. We carry on because we think there is. We know the costs are bigger than the gains. But we believe in the gains, and we picture a gap in our lives if the habit went. There is no gap. All you ever got was a few good seconds and the Little Monster going quiet. The habit gives you nothing. It takes.
 
 **Second:** you're not badly hooked. You never were. The Little Monster is tiny. The urge, by itself, is so faint you've mistaken it for boredom for half your life.
 
@@ -32,7 +32,7 @@ Grass grows back.
 
 Once you stop walking the path, nothing feeds the Little Monster, and he shrivels fast.
 
-It's never too late. One man wrote that he finally got free in the forty-third year of his life. If you've been at this for decades, or several times a day, take heart. It's just as easy for you as for the man who does it once a month, and in one way it's better. The further down it's taken you, the bigger the relief. Many men go from daily to nothing in one step. For most men the so-called withdrawal is a few restless evenings, and a man can even enjoy them, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
+It's never too late. One man wrote that he finally got free in the forty-third year of his life. If you've been at this for decades, or several times a day, take heart. It's just as easy for you as for the man who does it once a month, and in one way it's better. The further down it's taken you, the bigger the relief. Many men go from daily to nothing in one step. For most men the so-called withdrawal is a few restless evenings. A man can even enjoy them, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
 
 If it turns out harder than that for a while, you aren't lost. It only means a lie is still standing.
 
@@ -50,7 +50,7 @@ While you wait, notice three things.
 
 You may find the number drops before the timer does. The banging comes in waves, and every wave passes. The loudest thing in the room isn't him. It's the voice saying you can't stand this.
 
-And if you do go up afterward, give yourself a number then too. Then ask one question. Do you feel better than the man you were before the banging started? Or are you just back where he was?
+And if you do go up afterward, give yourself a number then too. Then ask one question. Do you feel better than the man you were before the banging started? Or are you only back where you started?
 
 You're not proving you're strong. You're finding out how small he is.
 
@@ -68,7 +68,7 @@ Nothing happened. That's the point. It's the evening the man in the trap is so a
 
 ## Fruit, not fists {-}
 
-Paul, the apostle who wrote much of the New Testament, saw the same thing. He told the Christians in Galatia, "walk by the Spirit, and you won't fulfill the lust of the flesh." He never says the flesh is beaten by a harder jaw and a tighter fist. He puts the weight on what a man walks toward.
+Paul, the apostle who wrote much of the New Testament, saw the same thing. He told the Christians in Galatia, "walk by the Spirit, and you won't fulfill the lust of the flesh." He never said the flesh is beaten by a harder jaw and a tighter fist. He puts the weight on what a man walks toward.
 
 A few lines on, he lists what grows in a man who walks that way. The last item on the list is self-control. He calls it a fruit, and fruit grows on a tree. Nobody ever got an apple by clenching his teeth.
 

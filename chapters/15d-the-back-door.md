@@ -14,7 +14,7 @@ What changed upstairs? Nothing. The Little Monster got his dinner. He can't tell
 
 The hand's lie is different from the screen's. The screen says, "This is exciting." The hand says, "This is nothing." Natural. Free. Maintenance, like trimming your nails.
 
-Don't take anybody's word against it. Check what's playing behind your eyes while it happens.
+Don't take this book's word that it's something. Check what's playing behind your eyes while it happens.
 
 Almost always, it's a woman. That's a film, and you're the director. Porn is the same film, shot by somebody else and turned up brighter. One plays on a screen. The other plays inside your skull.
 
@@ -26,7 +26,7 @@ One man rolls his own cigarettes, and another buys them by the carton. It's the 
 
 So the hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself. Ask how often it's ever happened with no film at all, and you have your answer.
 
-Now ask who's in it. Not your wife, or she wouldn't need imagining. You swapped places on that one already, and you knew what to call it.
+Now ask who's in it. Not your wife, or she wouldn't need imagining. Picture her doing the same with another man, and you know what to call it.
 
 If you're single, it's still a grown man giving his heat and his evening to a woman who doesn't know his name. She'll never give a thing back. Men have a word for pouring yourself out on a woman who gives nothing back. Simping. This is simping, done alone in the dark.
 

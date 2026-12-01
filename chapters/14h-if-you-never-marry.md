@@ -10,7 +10,7 @@ A few men get most of the attention, and most men get very little. The dating ap
 
 About sixty years ago the world bought one sentence: sex can cost nothing. It promised that if everybody believed it, everybody would eat. A few men ate. Plenty of women lost at that table too. They gave their best years to a man who was never going to stay.
 
-And the line in this book does cost you something. If you never marry, it means no sex for the rest of your life. This book won't pretend otherwise. It won't tell you that what a husband and wife have is nothing, either. It's a good thing, and you may miss it.
+The line in this book does cost you something. If you never marry, it means no sex for the rest of your life. This book won't pretend otherwise. It won't tell you that what a husband and wife have is nothing, either. What they have is a good thing, and you may miss it.
 
 ## What's on your table {-}
 
@@ -46,11 +46,11 @@ The screen didn't comfort the man who was shut out. It kept him busy while the d
 
 ## Two roads {-}
 
-So the choice in front of you was never sex or no sex. It's this road or that one.
+So the choice in front of you was never sex or no sex. It's between two roads.
 
-Follow this road to sixty-five. You're still at the screen, on whatever the phone has become. Nobody has a key to your door.
+Follow the first road to sixty-five. You're still at the screen, on whatever the phone has become. Nobody has a key to your door.
 
-The other road carries no promise. It's open at fifty as well as at thirty, and it's open to the man whose marriage ended. Nobody can tell you a wife is at the end of it. But it's the only road she could be on. The table that matters was never run by the apps. It goes to the man who shows up and keeps his word.
+The other road carries no promise. It's open at fifty as well as at thirty, and it's open to the man whose marriage ended. Nobody can tell you a wife is at the end of it. But it's the only road she could be on. The table that matters was never run by the apps. A seat at it goes to the man who shows up and keeps his word.
 
 ![](images/illustrations/never-marry-two-roads.png){.illustration width=80%}
 
@@ -66,7 +66,7 @@ And the thirty years? Nobody lives thirty years. You only ever live today.
 
 So what does today cost you? The good thing was never on your table. The photographs were. What you go without today is the itch for them.
 
-The man who never does it doesn't lie awake counting decades. He isn't starving. He's spared the itch you quiet for ten minutes.
+The man who's free of it doesn't lie awake counting decades. He isn't starving. He's spared the itch you quiet for ten minutes.
 
 He may still want a wife. That wanting is good, and it's not the itch. It sends a man across a room. The itch only ever sent him up the stairs with a plate.
 
@@ -74,7 +74,7 @@ If the loneliness ever turns dark, and you think of ending your life, that's big
 
 Nobody's forcing you off the couch. The screen will still be there. You'll just know what it is: a picture of food, sold by the world that promised you a meal.
 
-Every chapter so far has shut a door. This one opens.
+Every chapter so far has shut a door. The next one opens one.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'The women all went to a few men. I'll never marry. The screen is my share.' Merges If You Never Marry and The World It Made. Written with respect for the lonely man; says what is true first; carries the plain line for the man whose thoughts turn dark. Parked: the pill and the Peterson quotation, the OkCupid and Tinder figures (the text says only that the apps' own numbers show it), the 2010 waiting study, the coats-on-a-rack line. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

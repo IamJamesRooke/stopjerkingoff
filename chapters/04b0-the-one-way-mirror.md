@@ -4,7 +4,7 @@
 
 Here's a picture from your grandfather's day: the peep show. It was a row of small booths in a back-street shop. A man dropped coins in a slot, and a window opened onto a woman on the other side of one-way glass. He could see her. She couldn't see him. When the coins ran out, the window closed. Men paid, stepped in, and did their business in the dark.
 
-Now find out she wasn't there by choice. Somebody forced her. Every man in those booths was getting off on a crime.
+Now suppose you find out she wasn't there by choice. Somebody forced her. Every man in those booths was getting off on a crime.
 
 What should happen to those men? Your gut answers before you can stop it. Men like that deserve to die.
 
@@ -46,7 +46,7 @@ There's no version where she's fine and you're off the hook.
 
 *I'm only watching,* you'd say. So was every man in those booths.
 
-The good news hasn't changed. The door is open, and walking through it costs you nothing but a habit that was never harmless. Nobody's pushing you through it.
+The way out is still open. Walking through it costs you nothing but a habit that was never harmless. Nobody's pushing you.
 
 There's another man on that screen, and you've looked straight past him for years.
 

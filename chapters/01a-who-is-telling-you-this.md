@@ -12,7 +12,7 @@ Then I went the other way. I chased woman after woman, just to raise my number. 
 
 ![](images/illustrations/who-thirteen-ways-to-be-anxious.png){.illustration width=80%}
 
-Then I started paying for it. I wasn't lonely. I wanted one thing, and once I got it, I lost interest in the woman. Men like me have a saying. You don't pay her for the sex. You pay her to leave.
+Then I started paying for sex. I wasn't lonely. I wanted one thing, and once I got it, I lost interest in the woman. Men like me have a saying. You don't pay her for the sex. You pay her to leave.
 
 I used to think that was clever. Now I hear a man talking about a human being like a rental car. The habit taught me to talk like that.
 

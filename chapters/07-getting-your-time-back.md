@@ -53,7 +53,7 @@ Paul, the apostle, had a phrase for this. He told his readers to be "redeeming t
 
 ![](images/illustrations/time-buying-back-the-watch.png){.illustration width=80%}
 
-So do one small thing before the next chapter. Pick what you'd do with the month. One thing. The engine in the garage, the book, the kid who wants you at his games.
+So do one small thing before the next chapter. Pick what you'd do with that extra month. One thing. The engine in the garage, the book, the kid who wants you at his games.
 
 Don't start it. Just pick it, and keep it where you can see it.
 

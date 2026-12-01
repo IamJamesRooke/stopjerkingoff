@@ -37,7 +37,7 @@ A man with one room left is nowhere near free. He's fed in full, through one doo
 
 ## The line that leaves no room {-}
 
-Only one line leaves him no room, and it's very old. Sex belongs with the woman you've promised to keep.
+Only one line leaves the Little Monster no room, and it's very old. Sex belongs with the woman you've promised to keep.
 
 Here's the test you've carried from room to room, in full. Is this a gift, given inside a promise I've already made? Or is it a hit I'm taking?
 
@@ -47,15 +47,15 @@ A gift has a person at the other end and a promise underneath it. A hit has only
 
 Look at what sex is. It ties two people together. It can make a child. It's the most one body can say to another: all of me, to you. With no promise under it, his body says that and he doesn't mean it. No wonder it so often leaves a flat feeling, even when both were willing.
 
-The Bible drew the line in the same place three thousand years ago. The book of Proverbs has a father teaching his son to be faithful to one woman. "Drink water out of your own cistern, and running water out of your own well."
+The Bible drew the line in the same place three thousand years ago. The book of Proverbs has a father teaching his son to be faithful to one woman. "Drink water out of your own cistern, and running water out of your own well." A cistern was the tank a family kept for its own water.
 
 ![](images/illustrations/line-your-own-well.png){.illustration width=80%}
 
-If you don't pray, you don't need the verse. Count the rooms. Then test the lines the way you'd test a bridge. Put weight on them.
+If you don't pray, you don't need the verse. Test the lines the way you'd test a bridge. Put weight on them.
 
 ![](images/illustrations/line-bridge-test.png){.illustration width=80%}
 
-- **Who gets used?** Behind every easier line, somebody is. It's a woman on a screen, or a woman in your head who never agreed, or a woman in a bed, or you. Inside the promise nobody has to be. Both gave everything first, and both promised to stay.
+- **Who gets used?** Behind every easier line, somebody is. It's a woman on a screen, or a woman in your head who never agreed, or a woman in a bed, or you. Inside the promise nobody has to be. Two people gave their word first, and both promised to stay.
 - **What has to be hidden?** Every easier line needs a locked door, a wiped history, or a "Quiet" when she asks about your night.
 - **Would you hand it on?** Would you teach your easier line to your son? Would you accept it from the man who dates your daughter? For her you want the man who waits and then stays.
 - **Where does the desire go?** On every easier line it's spent, on a screen or a tissue or a stranger. Inside the promise the same force builds a bond, a home and perhaps children.
@@ -68,9 +68,9 @@ Marriage isn't one more room with a license on the door, either. Inside the prom
 
 This book won't pretend the line is free.
 
-You may be single, past forty, and unsure you'll ever marry. Then the line looks like an empty plate. That's a fair worry, and it gets a straight answer two chapters from now, in full.
+You may be single, past forty, and unsure you'll ever marry. Then the line looks like an empty plate. That's a fair worry, and this book will answer it straight.
 
-You may think marriage is a bad bet for a man. That charge gets its answer too.
+You may think marriage is a bad bet for a man. That gets a straight answer too.
 
 And if you've spent years on the wrong side of the line, so has nearly every man who ever lived. The line isn't a verdict on your past. It's a map. You can't leave a place until you know where its edge is.
 

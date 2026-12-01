@@ -23,7 +23,7 @@ Wednesday he wakes up hard, and the old thought arrives with the alarm. He gets 
 
 Thursday is a bad day at work, the kind he used to carry home and settle behind a locked door. He carries it home. At eleven it's still a bad day, and no worse than it would've been. He goes to bed annoyed and wakes up fine, with nothing to delete.
 
-Friday his wife takes the children to her mother's, and the place goes quiet at eight. For fifteen years that quiet was a starting gun. He puts on a film. He notices it at ten, when the film ends and he gets up to lock the door.
+Friday his wife takes the children to her mother's, and the place goes quiet at eight. For fifteen years that quiet was a starting gun. He puts on a film. At ten the film ends, and he gets up to lock the front door. Only then does he notice the gun never went off.
 
 Saturday the bell rings in the shower for a minute or two, fainter, like a caller who already expects no answer. On Sunday he can't remember whether it rang.
 
@@ -39,7 +39,7 @@ Men on the Willpower Method get through this part too. The itch isn't what bring
 
 ## The turn signal and the wipers {-}
 
-For years you've answered the itch at set times and in set places, so the places themselves now ring the bell. The world will keep ringing it too. It doesn't stop selling because you stopped buying.
+For years you've answered the itch at set times and in set places, so the places themselves now ring the bell. The world will keep ringing it too. It doesn't stop selling because you stopped buying. The bell sounds like this.
 
 - "I'm in bed, so it's time."
 - "I've woken up hard, so I must."
@@ -51,7 +51,7 @@ You know this from changing cars. In the old one the turn signal was on the left
 
 Nothing's wrong with you or the car. It's an old groove, and it wears out fast if you don't treat each misfire as a crisis. When the bell rings in the first days, you'll think, "This is when I'd normally do it." That's all it is. A cue is a reminder, and it can't give you orders.
 
-A recovery coach found out how little a cue can do when it's left alone. An urge hit him as he walked home from the gym. He didn't argue with it and he didn't obey it, and by the time he got home it had passed. His whole method is to do nothing, and he reports that the urge "fades after maybe a minute or two". Dr. Kanojia gives his patients the same instruction: "The main thing that you have to do is nothing".
+A recovery coach found out how little a cue can do when it's left alone. An urge hit him as he walked home from the gym. He didn't argue with it and he didn't obey it, and by the time he got home it had passed. His whole method is to do nothing, and he reports that the urge "fades after maybe a minute or two". Dr. Kanojia, the psychiatrist, gives his patients the same instruction: "The main thing that you have to do is nothing".
 
 Now compare two men. The willpower man believes he's made a sacrifice, so every ring of the bell reminds him of his loss. He sits moping and waiting for the urges to stop, which is the surest way to keep them coming. The man who stopped to gain superpowers is worse off. He's been checking daily for his transformation. He tells himself a real man wouldn't be having these thoughts at all, so every stray thought becomes proof he's failing. Both men are making the bell louder.
 
@@ -63,7 +63,7 @@ So don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" 
 
 ![](images/illustrations/questions-is-it-gone-yet.png){.illustration width=80%}
 
-If a twinge comes and you pray, pray. If you don't, say "I'm free" and get on with your day. Each bell is fainter than the last, like a caller who's stopped expecting an answer.
+If a twinge comes and you pray, pray. If you don't, say "I'm free" and get on with your day. Each bell is fainter than the last.
 
 One bell is louder than the rest, and it may ring years from now.
 

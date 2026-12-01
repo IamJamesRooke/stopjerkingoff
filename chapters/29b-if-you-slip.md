@@ -22,7 +22,7 @@ Picture a runner on a track with a row of hurdles. He clears ten and clips the e
 
 Don't shrug it off, though. You fed the Little Monster, and your conscience knows it. Porn, the hand, a message to a woman you'd sworn off, a bed. They all feed him. If a woman was involved, you owe her the truth as well. Do three things, in this order.
 
-**Tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise wasn't only for the first time. A proverb in the Bible says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you don't pray, say it plainly to the friend you told. And if you're married, don't start a new secret. Ask your wife how much she wants to be told. Then tell her that much, every time.
+**Tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you don't pray, say it plainly to the friend you told. And if you're married, don't start a new secret. Ask your wife how much she wants to be told. Then tell her that much, every time.
 
 ![](images/illustrations/falls-seven-rises.png){.illustration width=80%}
 

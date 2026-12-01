@@ -6,7 +6,7 @@ What keeps a man in the trap is fear of life outside it. The fear comes in two s
 
 ## Tonight {-}
 
-The small size is panic. It comes when the evening stretches ahead with nobody in it. It's strongest just before you stop, when your body is asking for nothing at all.
+The small size is panic. It comes when the evening stretches ahead with nobody in it. It's strongest just before you stop, when nothing is even banging yet.
 
 It's what a boy feels on his first diving board. The board is two feet above the water. From up there it looks like ten. Every instinct tells him he's about to crack his skull.
 
@@ -34,13 +34,13 @@ They think the hatch makes them braver. It does the reverse. A hatch is a door l
 
 A man with no hatch has nothing to bargain with, and the urge passes.
 
-So ask what the hatch is for. If you still want one, some lie is still standing. Go back and find it.
+So ask what the hatch is for. If you still want one, some lie is still standing. Ask what you think you'd be losing.
 
 ## No substitute {-}
 
 When a man stops, he looks around for something to put in the gap. He finds two kinds of thing.
 
-The first is another version of what he left. The scroll. The dating app kept "just to look". The film in his head. None of these is a substitute. Each is the same drink in another glass.
+The first is another version of what he left. The scroll. The dating app kept "just to look". The film in his head. None of these is anything new. Each is the same drink in another glass.
 
 The second is food. The restless feeling is a lot like hunger, so some men feed it. But a stuffed man lies bloated and bored on the couch, and that's exactly where the old thought finds him.
 
@@ -50,7 +50,7 @@ The second is food. The restless feeling is a lot like hunger, so some men feed 
 
 A substitute doesn't make stopping easier. It makes it harder. It tells you something fatal: "There's a hole here, and I need to stuff it."
 
-Once the flu clears up, you don't go looking for something to replace it. A hole that isn't there needs no filling. The habit made the gap. It never filled it.
+Once the flu clears up, you don't go looking for another flu. A hole that isn't there needs no filling. The habit made the gap. It never filled it.
 
 ## The phone in the kitchen {-}
 
@@ -62,7 +62,7 @@ The first is the fortress. This man bans the internet, avoids the beach, and liv
 
 The second is the dare. This man props the phone on his chest in bed to prove how strong he is. Nobody proves he's quit drinking by sleeping in a bar.
 
-Between the two sits plain sense. Charge the phone in the kitchen. A man on a diet doesn't keep cake on the nightstand. He isn't afraid of cake. The nightstand is just a stupid place for it.
+Between the two sits plain sense, and it starts after your No. Charge the phone in the kitchen. A man on a diet doesn't keep cake on the nightstand. He isn't afraid of cake. The nightstand is just a stupid place for it.
 
 ![](images/illustrations/temptation-phone-in-the-kitchen.png){.illustration width=80%}
 
@@ -78,7 +78,7 @@ Don't hide at home for the first weeks. What sent you back to your room in the p
 
 Enjoy one thing while you're out. You don't need anything from any woman in the room. You can talk to her, like her, and go home with a clear head.
 
-Paul, the apostle, gave a young pastor two commands in one breath: flee youthful lusts, and pursue what's good, in company. If you don't pray, keep the two verbs. Leave the one thing, and go after the rest.
+Paul, the apostle, gave a young pastor two commands in one breath: flee youthful lusts, and pursue what's good, in company. If you don't pray, keep the two verbs. Run from the one thing, and run after the rest.
 
 So go after it. A trail. A workbench. A long supper with friends. You're not filling a gap. The evenings are yours again.
 

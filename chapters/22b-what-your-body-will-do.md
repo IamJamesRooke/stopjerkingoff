@@ -22,11 +22,11 @@ Nobody warned him, so he draws the obvious conclusion. Stopping has broken him.
 
 ![](images/illustrations/body-he-thinks-it-broke-him.png){.illustration width=80%}
 
-He gets scared. One night he decides to check, just to be sure everything still works. It works. And that ends his freedom for a long time, because he comes away sure that stopping is dangerous.
+He gets scared. One night he decides to check, just to be sure everything still works. It works. And that ends his freedom for a long time. The Little Monster has been fed, and the man comes away sure that stopping is dangerous.
 
 Look at what the old voice just did. For years it told him he wanted it too much to stop. Now it says he doesn't want it enough, and he'd better do something about it. The complaint has made a full U-turn. The cure hasn't changed at all.
 
-The check can't even tell him anything. If his body answers, the voice says, "Good. And now that you've started." If it doesn't, he panics and goes hunting for something stronger. The Little Monster gets fed either way.
+The check can't even tell him anything. If his body answers, the voice says, "Good. And now that you've started, why stop?" If it doesn't, he panics and goes hunting for something stronger. The Little Monster gets fed either way.
 
 That isn't a check. It's the habit in a lab coat.
 
@@ -52,7 +52,7 @@ If low desire or erection trouble lasts more than a few weeks, or just worries y
 
 And if you feel low most of the day for more than two weeks, that's not the Little Monster. See a doctor about that too. It's very treatable.
 
-If you're married, and your body doesn't answer with your wife after years of the habit, be patient with it. Nobody can give you a date. Tell her what's going on, because the worst part for her is thinking it's her fault. And none of this means holding back from her. She isn't the habit.
+If you're married, and your body doesn't answer with your wife after years of the habit, be patient with it. Nobody can give you a date. Tell her what's going on, because the worst part for her is thinking it's her fault. And none of this means pulling away from her. She isn't the habit.
 
 One more thing. The internet promises that holding it in will let you bench-press a truck. Your body doesn't soak anything back up as fuel. If you feel better for stopping, as many men say they do, enjoy it as a bonus. You stopped to be free.
 

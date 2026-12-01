@@ -4,7 +4,7 @@
 
 This room has no porn in it. It has a phone.
 
-Take a man who's quit porn, and means it. He's drawn a red line, and he stays on the right side of it. Trouble is, the right side of that line holds every feed a phone can show. Not one picture in it trips a filter.
+Take a man who's quit porn, and means it. He's drawn a red line, and he stays on the safe side of it. Trouble is, the safe side of that line holds every feed a phone can show. Not one picture in it trips a filter.
 
 You know how the evening goes. "I won't look at porn. I'll just scroll for a bit."
 
@@ -12,7 +12,7 @@ Your cousin's dog. A meme. A guy selling knives.
 
 Then her. A girl you sort of knew in high school, posing in a bathroom mirror.
 
-You know what used to happen next. The second look. The zoom. A tap to see the other nine pictures. Forty minutes later you're in the bathroom. Or you go to bed proud of yourself and wide awake.
+You know what happens next. The second look. The zoom. A tap to see the other nine pictures. Forty minutes later you're in the bathroom. Or you go to bed proud of yourself and wide awake.
 
 ## Crumbs are still a meal {-}
 
@@ -30,7 +30,7 @@ So looking was never free. Every second look was a meal for him.
 
 ## One question {-}
 
-Here's a different reaction. Try it next time, before the second look. Ask one question in your head, and ask it kindly.
+Here's a different reaction. Try it next time, before the second look. Ask the woman in the picture one question, in your head, and ask it kindly.
 
 **Why are you doing that?**
 
@@ -38,7 +38,7 @@ Look at the picture again. This time look at her, not at the body. What is she d
 
 She's standing in a bathroom, alone, holding a pose for a phone. The caption says she's living her best life. The picture took her an hour. She's somebody's daughter. Maybe she's hoping strangers will tell her she's worth something. You can't know that. You do know she's a person.
 
-Don't blame her for the picture. She grew up in the same world you did, and the same stages taught her what gets attention.
+Don't blame her for the picture. She grew up in the same world you did, and it taught her what gets attention.
 
 Notice what just happened. A minute ago she was material. Now she's a person. The Big Monster can't survive that switch, because its whole pitch needs her to be a picture.
 
@@ -50,7 +50,7 @@ Picture him in front of the mirror. Lips pushed out. Belly sucked in, then poppi
 
 ![](images/illustrations/why-monster-duck-face-selfie.png){.illustration width=80%}
 
-That's the hunger with the filter off. The pout was never the point. He was.
+That's the hunger with the filter off. The pout was never the point. Feeding him was.
 
 Pity can't feed him. A second look can. Ask the question, and he gets pity for dinner.
 
@@ -58,7 +58,7 @@ Pity can't feed him. A second look can. Ask the question, and he gets pity for d
 
 ## The first look and the second {-}
 
-Jesus drew the line in the same place. "Everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." He doesn't draw it at the hand, or at some kind of website. He draws it at the gaze.
+Jesus drew the line right there, at the second look. "Everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." He doesn't draw it at the hand, or at any website. He draws it at the gaze.
 
 He doesn't say that seeing a beautiful woman is a sin. One man on a quit-porn forum put it well: "Admiration of beauty is not lust, know the difference." The difference is in three small words, "to lust after". That's a look with a purpose. It's the second look, the one you go back for.
 
@@ -70,7 +70,7 @@ For everyone else, be honest about the scroll. It's a purposeful gaze pretending
 
 ## Nothing in the room {-}
 
-Ask the question from the last room. Is this a gift, with a person at the other end? Or is it a hit you're taking? She isn't in the room. She's light on a piece of glass. Nothing is given, and nobody is kept.
+Ask one question. Is this a gift, with a person at the other end? Or is it a hit you're taking? She isn't in the room. She's light on a piece of glass. Nothing is given, and nobody is kept.
 
 Has the feed ever given you anything but the itch for the next swipe?
 

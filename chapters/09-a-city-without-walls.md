@@ -64,7 +64,7 @@ That's the deepest cost on the bill. Your word, in your own ears, is a bounced c
 
 It comes down to one hard sentence. **A man who can't control his lust can't be trusted.** His wife can't fully trust him. Worst of all, he can't trust himself.
 
-That's no life sentence. It's the state of the wall today, and walls get rebuilt.
+That's no life sentence. It's where he stands today, and a man can change where he stands.
 
 And look who did this to you. Not a dragon. A grown man, trusted with a job and a family, can't keep his word against a Little Monster the size of a house cat. If that annoys you, good. Be annoyed at the right party.
 

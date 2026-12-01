@@ -50,9 +50,9 @@ A canceled evening doesn't do that to a man. The habit put it there.
 
 It doesn't steady your nerves. It keeps them on edge. And all the while it tells you it's the only thing holding you together.
 
-A man who isn't hiding anything walks into a room differently. That's the edge you've been looking for, and it was yours before any of this started.
+A man who isn't hiding anything walks into a room differently. That's the calm you've been looking for, and it was yours before any of this started.
 
-If he bangs after tomorrow's bad day, you can go up. Nobody's stopping you. Just ask the question on the way back down the stairs.
+If he bangs after tomorrow's bad day, you can go up. Nobody's stopping you. Just ask one question on the way back down the stairs. Did the edge come off?
 
 Those are the big days. Most of the habit happens on the small ones, in the last hour before sleep.
 

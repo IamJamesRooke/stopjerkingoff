@@ -10,7 +10,7 @@ Picture a soldier who shows up drunk for duty. Maybe he's on the right side. May
 
 ![](images/illustrations/trusted-soldier-on-duty-drunk.png){.illustration width=80%}
 
-That's why it was never only your own business. A man ruled by lust is that soldier. He's loved, he's enlisted, and he's unfit. He can't serve at full strength, and the people leaning on him get a fraction of him.
+So it was never only your own business. A man ruled by lust is that soldier. He's loved, he's enlisted, and he's unfit. He can't serve at full strength, and the people leaning on him get a fraction of him.
 
 You know who they are. Your wife got the husband who was half elsewhere. Your kids got the hurried bedtime story. Your friends got the calls you never returned. Your work got what was left of your head.
 
@@ -18,7 +18,7 @@ None of them filed a complaint. They just got less.
 
 ## Worth taking out {-}
 
-Think how cheaply it was done. Take a man with people to love and work to do. Maybe he has a house to frame, or a school to start, or a song to finish. How do you stop him? Show him a little skin on a screen, and he walks himself off the field. Twenty minutes later he's spent, and no use to anybody until morning.
+Think how cheaply you were taken out. Take a man with people to love and work to do. Maybe he has a house to frame, or a school to start, or a song to finish. How do you stop him? Show him a little skin on a screen, and he walks himself off the field. Twenty minutes later he's spent, and no use to anybody until morning.
 
 ![](images/illustrations/fit-the-house-and-the-bait.png){.illustration width=80%}
 
@@ -40,9 +40,9 @@ And for this one thing, the daily sacrifice costs less than you'd think. Nothing
 
 Men who've quit drinking have a saying. Whatever you put ahead of staying sober, you'll lose.
 
-Putting it first doesn't mean building your life around it. It means settling it, so you can get on with everything else. A sober soldier doesn't spend the day thinking about drink. He does his job.
+Putting sobriety first doesn't mean building your life around it. It means settling the question, so you can get on with everything else. A sober soldier doesn't spend the day thinking about drink. He does his job.
 
-Here's the good news. This is not hard to settle. Nobody's sending you on a ten-year campaign. You've read this far, and you know what lust is: an itch that feeds itself, and a lie about comfort. Putting down a thing you've seen through takes no courage.
+Here's the good news. This question isn't hard to settle. Nobody's sending you on a ten-year campaign. You've read this far, and you know what lust is: an itch that feeds itself, and a lie about comfort. Putting down a thing you've seen through takes no courage.
 
 Save your grit for something that deserves it. You'll need it out there.
 

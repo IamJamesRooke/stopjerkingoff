@@ -17,7 +17,7 @@ Now ask why. Would you press a button to have never tasted steak? To have never 
 
 So part of you already knows. The pest doesn't belong up there.
 
-There's no button. But what it does can be done, and it takes one decision. You make it at the end of this book.
+There's no button. But what it does can be done, and it takes one decision. You make it near the end of this book.
 
 ## You never signed up {-}
 
@@ -72,13 +72,13 @@ Fear is what keeps you here, so this book won't add any. No horror stories about
 
 Nobody's selling superpowers either. No deeper voice, no glowing skin, no women turning their heads. You get something plainer. You get your evenings back, and your attention, and your word.
 
-One caution, and it's not a scare. A book isn't a doctor, and nobody has tested this method in a clinic. If you have thoughts of harming yourself, see a doctor or a counselor now. Do the same if this began with something done to you as a child. Do the same if your urges frighten you, or pull you toward anything illegal. Read this book with their help. You're not beyond help, and the Appendix says more.
+One caution, and it's not a scare. A book isn't a doctor, and nobody has tested this method in a clinic. If you have thoughts of harming yourself, see a doctor or a counselor now. Do the same if this began with something done to you as a child. Do the same if your urges frighten you, or pull you toward anything illegal. Read this book with their help. You're not beyond help.
 
 ## Nothing to lose {-}
 
 So read on, and question everything, this book included. Start with one question. If you enjoy it so much, why does your stomach tighten at the words "never again"?
 
-Here's the worst that can happen. You reach the last page, shrug, and pick up the phone. You're out five hours.
+Here's the worst that can happen. You finish the book, shrug, and pick up the phone. You're out five hours.
 
 The fear may grow for a chapter or two. Some men put the book down halfway, because they sense that if they keep reading, they'll have to stop. Don't be one of them. That flutter is only the old lies. A liar starts sweating when somebody checks his story.
 

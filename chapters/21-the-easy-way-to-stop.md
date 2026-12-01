@@ -4,14 +4,14 @@
 
 It is. The whole method is two instructions.
 
-1. **Decide that you are finished with lust in all five ways: look, think, touch, chase, take. Never again.**
+1. **Decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. Never again.**
 2. **Don't mope about it. Be glad.**
 
 The Bible has older names for both. The first is repentance. The word doesn't mean feeling terrible. It means a change of mind. You turn around and walk the other way. The second is receiving grace. A forgiven man acts like a forgiven man.
 
 "Then why all these chapters? Why not say so on page one?"
 
-Because you've done the first half before.
+Because you've done the first one before.
 
 ## The old loop {-}
 
@@ -55,7 +55,7 @@ So don't wait for the itch to fade before you let yourself be happy. Go outside.
 
 ## Why glad {-}
 
-Guilt loads the gun. The man who decides and then spends three weeks feeling filthy is moping in religious clothes, and he ends up in the same place.
+Guilt loads the gun. The man who decides and then spends three weeks feeling filthy is moping in religious clothes, and he ends up back in the trap.
 
 The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote, "If we confess our sins, he is faithful and righteous to forgive us the sins". Confess, and he is faithful to forgive. It doesn't say he might.
 
@@ -63,17 +63,17 @@ One man spent years repenting and falling. Then he saw what was wrong with his r
 
 ![](images/illustrations/easy-way-get-up.png){.illustration width=80%}
 
-If you don't pray, the plain half holds. Drop the self-hatred. It never helped you once. The years are spent either way, and hating yourself buys none of them back. What's still yours is the next ten.
+If you don't pray, the plain half holds. Drop the self-hatred. It never helped you once. The years are spent either way, and hating yourself buys none of them back. What's still yours is the years ahead.
 
 And you can't order yourself to feel glad about losing something you value. You don't have to. You aren't losing anything. Once you know that, the gladness comes by itself.
 
 ## Two warnings {-}
 
-**Don't make the decision tonight.** It has its own day, a few chapters from here. A decision made on the strength of one good chapter is how the old vows were made. If you've already stopped, stay stopped, and keep reading.
+**Don't make the decision tonight.** It has its own day, near the end of the book. A decision made on the strength of one good chapter is how the old vows were made. If you've already stopped, stay stopped, and keep reading.
 
 **Don't brace for the first weeks.** The Little Monster takes a few weeks to starve. That doesn't mean a few weeks of suffering. A man who mopes for three weeks will be moping in the fourth.
 
-So here's what makes this one hold. It's not that you're bad. It's that you've seen it.
+So here's what makes this one hold. It isn't guilt, and it isn't grit. It's that you've seen the trap for what it is.
 
 What will the first weeks actually feel like?
 

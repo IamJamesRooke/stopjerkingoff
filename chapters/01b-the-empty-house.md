@@ -110,7 +110,7 @@ The itch is small. The reasons are what make it look big. Stop feeding him, and 
 
 When the last one's gone, there's no room kept ready. There's nothing for him to come back to.
 
-A Christian will say more. Jesus didn't stop at the word "slave". He went on, "If therefore the Son makes you free, you will be free indeed." And a house isn't meant to stand empty. It has an owner, and he means to live in it. A believer asks him back in.
+A Christian will say more. Jesus didn't stop at the word "slave". He went on, "If therefore the Son makes you free, you will be free indeed." And a house isn't meant to stand empty. It has an owner, the God who built it, and he means to live in it. A believer asks him back in.
 
 ## He moves down the hall {-}
 

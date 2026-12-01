@@ -1,6 +1,6 @@
 # The Lonely Room {#the-lonely-room}
 
-Under the stress, the boredom and the sleep sits a quieter reason. *It feels like somebody's there.*
+The quieter reason is company. *It feels like somebody's there.*
 
 It comes in a small size and a large one.
 
@@ -10,7 +10,7 @@ The date went badly, or nowhere. Or you had a fight with your wife and she's gon
 
 What the habit offers is company that can't say no, because nobody is there. And each night you take that offer makes a real woman a little harder to look in the eye.
 
-These are the nights you think you'd miss it most. The trick is the same. The habit quieted the Little Monster on a night when he was loud, which guaranteed he'd be loud on the next one.
+These are the nights you think you'd miss it most. The habit plays its usual trick. It quieted the Little Monster on a night when he was loud, which guaranteed he'd be loud on the next one.
 
 ## Loneliness {-}
 
