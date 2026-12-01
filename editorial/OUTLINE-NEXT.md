@@ -1,4 +1,4 @@
-# The outline (draft 2, 2026-12-01)
+# The outline (draft 3, 2026-12-01)
 
 Read this top to bottom like a story. Each card is one chapter. Each chapter kills one lie.
 
@@ -52,13 +52,13 @@ A man who gave the habit every chance. The screen. The count. The women he paid.
 
 ### 4. The Empty House
 *"I've quit before. I just don't have the willpower."*
-A man goes three weeks clean. He deletes the apps, confesses, means every word. One tired Tuesday he's back, and worse. The best account of that Tuesday is two thousand years old. A spirit leaves a house, finds it swept and empty, and moves back in with seven friends. You swept the room and kept the bed made, because part of you still thought he paid rent.
+A man goes three weeks clean. He deletes the apps, confesses, means every word. One tired Tuesday he's back, and worse. The best account of that Tuesday is a story Jesus told two thousand years ago. A spirit leaves a house, finds it swept and empty, and moves back in with seven friends. You swept the room and kept the bed made, because part of you still thought he paid rent.
 **He leaves with:** It was never your willpower. Two things hold you. The flesh supplies the itch. The world supplies the reasons to scratch it.
 **Next:** "Fine. But I'm not like those men. I could stop any time."
 `Status: rebuild. Merges The Empty House, Why Is It Difficult to Stop? and A Master, Not a Habit. Opens on the man, then the parable. About 1,200 words.`
 
 ### 5. I Could Stop Any Time
-*"I'm fine. It's not a real problem. I could stop if I wanted to."*
+*"I'm fine. I just like it. I could stop if I wanted to."*
 He has a good job and a girlfriend and it's a few times a week. Ask him to skip a month. "Sure. Just not this month." The man who could stop any time never picks a time. If it's nothing, drop it like you'd drop a TV show. If you can't, it isn't nothing.
 **He leaves with:** No vow. Just notice how fast you found a reason not to.
 **Next:** So what is it, this thing you can't quite put down?
@@ -137,10 +137,10 @@ Count the people in the video. A woman. A man. So where are you? Outside the win
 
 ### 15. It Isn't Cheating
 *"It isn't cheating."*
-Swap places. She's in the next room with other men on a screen, door locked. What do you call that? And notice when the lie works. Only while your blood is up. Ten minutes later, calm, you know exactly what you did behind her back.
+Swap places. She's in the next room with other men on a screen, door locked. What do you call that? And notice when the lie works. Only while your blood is up. Ten minutes later, calm, you know exactly what you did behind her back. "She's never in the mood" doesn't change it. The screen never brought a wife one inch closer. It only makes it easier for both of you to live without each other.
 **He leaves with:** Single? Then ask what you're rehearsing for the woman you haven't met.
 **Next:** Some men say theirs is different. She talks to me.
-`Status: new chapter, from material in The Lies About Porn and You Would If You Could. James's own lie from the proof loop. About 600 words.`
+`Status: new chapter, from material in The Lies About Porn and You Would If You Could. James's own lie from the proof loop. "She's never in the mood" is new material: no chapter answers it today, and a cold reader asked for it. About 700 words.`
 
 ### 16. The Woman Who Says Your Name
 *"She's different. She actually knows me."*
@@ -164,7 +164,7 @@ A woman with a house full of cats can't smell it. Her guests can, from the porch
 `Status: rebuild. Merges The Dirty House, My Doctor Says It's Okay and the "normal" half of The Lies About the Hand. Mud on Purpose and the medical-history run go to the parking lot. About 1,300 words.`
 
 ### 19. After a Bad Day
-*"It takes the edge off."*
+*"It takes the edge off. I need it to function."*
 The boss's email at ten to five. The bill you forgot. One man looked hard at the urge and found he wasn't aroused at all. He was sad, and nobody had taught him what to do with sad. The pest only taps. Fear turns the tap into thunder.
 **He leaves with:** Ask it next time. Did the edge come off, or did a tantrum stop for an hour?
 **Next:** Those are the big days. Most of it happens on the small ones, in the last hour before sleep.
@@ -204,8 +204,8 @@ Is it? Count the hunt. The slump after. The late night. The hours she spends in 
 
 ### 24. A City Without Walls
 *"It's my private side. It touches nothing else."*
-A man coaches his kid's team on Saturday and has the phone out by midnight. He says he keeps it in a box. Three thousand years ago a king thought his roof was private too. One long look, and a loyal soldier was dead. Every "never again" you broke taught you not to believe your own word.
-**He leaves with:** Walls go back up. One city did it in fifty-two days.
+A man coaches his kid's team on Saturday and has the phone out by midnight. He says he keeps it in a box. Three thousand years ago King David of Israel thought his palace roof was private too. One long look at another man's wife, and a loyal soldier was dead. Every "never again" you broke taught you not to believe your own word.
+**He leaves with:** Walls go back up. Jerusalem lay in rubble for a hundred years. Its wall went back up in fifty-two days.
 **Next:** You've seen the bill. So why has no bill ever made you stop?
 `Status: rebuild. Takes "Can you be trusted?" from Both Sides of the Rope and the box lie from Can I Compartmentalize? Opens on the modern man, then David. About 1,100 words.`
 
@@ -218,7 +218,7 @@ You picture a tug-of-war. Fear pulls one end and pleasure pulls the other. Look 
 
 ### 26. What Am I Giving Up?
 *"I'd be giving up the one thing that's mine. I'll miss it."*
-A man has an itchy patch. A cream stops the itch for an hour, and the cream causes the rash. Soon there's a tube in every coat. Is he giving something up when he bins the tube? Listen to who's asking. It's the part of you that guards the pest's plate. Now, to be fair, the advantages of the habit, in full. Then a blank page.
+A man has an itchy patch. A cream stops the itch for an hour, and the cream causes the rash. Soon there's a tube in every coat. Is he giving something up when he bins the tube? Listen to who's asking. It's the part of you that guards the pest's plate. Now, to be fair, the advantages of the habit, in full. Then a blank page. In the audiobook, ten seconds of silence.
 **He leaves with:** A few good seconds, paid for before and after. Nothing else is in the tube.
 **Next:** So you'll quit. Most men reach for the calendar.
 `Status: rebuild. Takes "giving up" from The Best Liar of All, "Will I miss it?" from Timing, and the blank page as its last beat. About 1,200 words.`
@@ -261,14 +261,14 @@ Morning. Nobody's home. His hand drifts down, only to adjust. By the third touch
 
 ### 31. Every Man in the Trap
 *"At least I'm not him."*
-The man who only does it weekly looks down on the nightly man. The nightly man looks down on the one who pays. It's an old prayer. "God, I thank you that I am not like the rest of men." One pit, and men standing at different depths in it. Every "at least" is a room you haven't opened.
+The man who only does it weekly looks down on the nightly man. The nightly man looks down on the one who pays. Jesus told of a proud man who stood in the temple and prayed, "God, I thank you that I am not like the rest of men." One pit, and men standing at different depths in it. Every "at least" is a room you haven't opened.
 **He leaves with:** Stop envying the man who does it less. Stop sneering at the man who does it more.
 **Next:** You shut the screen. The pest picks up his blanket and moves down the hall.
 `Status: trim, 1,490 to about 1,000. The twelve-man line-up shrinks. The four brakes go.`
 
 ### 32. A Scroll Isn't Porn
 *"I'm only looking. Looking is free."*
-His cousin's dog. A meme. Then a girl from high school, posing in a bathroom mirror. Before the second look, ask one question in your head. Why are you doing that? She's somebody begging strangers to say she's worth something. Now picture the pest trying her pose. Pity can't feed him. A second look can.
+His cousin's dog. A meme. Then a girl from high school, posing in a bathroom mirror. Before the second look, ask one question in your head. Why are you doing that? She's somebody's daughter, hoping strangers will tell her she's worth something. Now picture the pest trying her pose. Pity can't feed him. A second look can.
 **He leaves with:** Noticing a pretty woman is no sin. The second look is a choice.
 **Next:** Take the phone away, and the film moves indoors.
 `Status: rebuild. Merges A Scroll Isn't Porn and Why Are You Doing That? The joke lands on the pest, never on her. About 1,100 words.`
@@ -282,7 +282,7 @@ A woman at a party touches his arm. He walks home with his chest out, proud he d
 
 ### 34. The Chase
 *"I'm talking to real women now."*
-He texts one all day and keeps twelve more talking as backups. That's not a man with options. That's thirteen ways to be anxious. A man ruled by what he wants ends up ruled by whoever can give it to him. Samson was the strongest man in his country. He ended up blind, pushing a millstone, because he couldn't say no.
+He texts one all day and keeps twelve more talking as backups. That's not a man with options. That's thirteen ways to be anxious. A man ruled by what he wants ends up ruled by whoever can give it to him. In the Bible, Samson was the strongest man in his country. He ended up blind, pushing a millstone, because he couldn't say no to a woman named Delilah.
 **He leaves with:** A man who knows he's worth having doesn't need a vote every weekend.
 **Next:** The chase was only ever going to one place.
 `Status: rebuild. Merges The Chase, The Man Led by a Woman and the collector. One Bible story. Herod and Ahab go to the parking lot. About 1,300 words.`
@@ -315,9 +315,9 @@ She sends him a photograph meant for his eyes alone. He does with it what he's d
 ### 38. The Screen Is My Share
 *"The women all went to a few men. I'll never marry. The screen is my share."*
 Some of that is true, and this chapter says so first. But look at what's on your table. It isn't another man's dinner. It's a photograph of his dinner. A man can chew photographs for thirty years and starve. The people who sell them would like you in the stands for life, never in the game.
-**He leaves with:** A table on Thursdays. A team. Kids who call you uncle. Nobody lives thirty years. You live today.
+**He leaves with:** A table on Thursdays. A team. Kids who call you uncle. Nobody has to face thirty years tonight. You only ever live today.
 **Next:** Every chapter so far has shut a door. This one opens.
-`Status: rebuild. Merges If You Never Marry and The World It Made. About 1,000 words.`
+`Status: rebuild. Merges If You Never Marry and The World It Made. Written with respect for the lonely man, and one plain line: if the dark thoughts ever turn to ending your life, tell a doctor or a friend today. About 1,000 words.`
 
 ### 39. All In
 *"So all you've left me is a list of things I can't have."*
@@ -351,12 +351,12 @@ The pastor thinks so. So does the man who started at twelve, and the man with a 
 **Next:** You know the trap and every wrong way out. Here is the right one.
 `Status: trim. About 900 words.`
 
-### 43. The Easy Way to Stop
+### 43. Decide, and Be Glad
 *"It can't be that simple."*
 Two instructions. Decide you're finished, and be glad. Every Sunday you confessed and every Monday you resolved, and it never held, because you still thought you were giving up a treasure. Now you don't. One man set his phone face down. Like it or not, that had been the last time.
 **He leaves with:** It's not that you're bad. It's that you've seen it. That's why this one holds.
 **Next:** What will the first weeks actually feel like?
-`Status: trim, 1,362 to about 1,100. Names the confess, resolve, fail loop.`
+`Status: trim, 1,362 to about 1,100. Names the confess, resolve, fail loop. Retitled from The Easy Way to Stop, which sounded like chapter 2 by ear.`
 
 ### 44. The First Weeks
 *"What if the banging never stops?"*
@@ -428,13 +428,13 @@ You're in an armchair and the telephone rings. All your life you've jumped up. T
 ### 53. If You Slip
 *"I've ruined it now, so I may as well."*
 A runner clips the eleventh hurdle. He doesn't walk back to the start. There's no counter in this book, so there's no zero to go back to. A fall doesn't prove you're the one broken man. It proves one lie crept back.
-**He leaves with:** Confess it today. Refuse the second one. Find the lie.
+**He leaves with:** Tell the truth about it today. Refuse the second one. Find the lie.
 **Next:** That's everything you need for yourself. The last job is for somebody else.
-`Status: keep and absorb. Takes the fear of failing from Questions Men Ask. About 900 words.`
+`Status: keep and absorb. Takes the fear of failing from Questions Men Ask. One line for the anxious man: a stray thought, a dream or a glance is not a slip. About 900 words.`
 
 ### 54. The Men Still on the Ship
 *"If that's freedom, pass me my phone."*
-That's what a man on the ship thinks when he meets a grim quitter gritting his teeth. You're on the shore now. Your brother's still aboard, and so, maybe, is your son. Shouting from the beach only adds to his fear. Tell him what the shore is like.
+Picture a ship going down slowly, and every man aboard sure it's fine. One of them meets a grim quitter gritting his teeth, and that's what he thinks. You're on the shore now. Your brother's still aboard, and so, maybe, is your son. Shouting from the beach only adds to his fear. Tell him what the shore is like.
 **He leaves with:** Go back for one man. And take the ten rules with you, on one page.
 **Next:** One idea before you go.
 `Status: trim. The Rules in One Place follows as an unnumbered page. About 800 words.`
