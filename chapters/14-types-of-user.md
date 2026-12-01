@@ -24,6 +24,8 @@ He's usually no stronger than you, either. Something is holding him back, and it
 
 Line the men up, shallow end to deep. You may find yourself in it more than once. Notice that nearly every man has a reason he's not as bad as the next one.
 
+![](images/illustrations/trap-shallow-to-deep.png){.illustration width=80%}
+
 - **The nightly man.** Once a day, in bed, lights off. He calls it his sleeping pill.
 - **The single man who'll stop when he's married.** "When I'm married" is the most comfortable way there is of saying "not yet".
 - **The married man.** He thought the wedding would end it. At least, he says, he's never cheated.

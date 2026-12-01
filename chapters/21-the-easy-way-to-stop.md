@@ -19,6 +19,8 @@ You know the loop. You fell on Saturday. On Sunday you confessed, or you swore a
 
 Confess, resolve, fail. Confess, resolve, fail.
 
+![](images/illustrations/decide-the-old-loop.png){.illustration width=80%}
+
 It never held, and now you know why. Each time you promised to go without something you still treasured. A man can't stay glad about losing a treasure. He mopes, the moping turns to craving, and the craving wins.
 
 That belief in the treasure is the Big Monster. It had to come down lie by lie before these two lines could work. Now it has. You're not giving up a treasure. You're refusing to go back for nothing.
@@ -28,6 +30,8 @@ That's why this book asked no vow of you until the end. The old vow was a promis
 ## One man's last time {-}
 
 Take the man on the couch, the one with his phone face down on the cushion. Here's how it ends for him.
+
+![](images/illustrations/easy-way-face-down.png){.illustration width=80%}
 
 He's spent years in the loop. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old flatness.
 

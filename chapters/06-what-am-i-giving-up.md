@@ -42,6 +42,8 @@ Some part of you knows the Little Monster expects feeding. It dreads the fidgety
 
 No. If you're married, you're about to get it back. The habit has been spending, alone, what belongs to the two of you. One man who stopped wrote that he'd gained a "stronger real sex drive without wanting an easy release like porn".
 
+![](images/illustrations/giving-up-get-it-back.png){.illustration width=80%}
+
 "But I'm single. It's all I've got." Then all you've got is a rehearsal for being alone. Every night it takes the edge off the loneliness that might have sent you looking for a wife.
 
 ## "I'll miss it" {-}

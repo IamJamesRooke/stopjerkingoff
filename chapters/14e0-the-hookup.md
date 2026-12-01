@@ -64,6 +64,8 @@ One more man belongs here. He has a wife, and he took a woman who wasn't her. Hi
 
 Once isn't small here. His wife was promised all of him, so once is the whole promise broken.
 
+![](images/illustrations/hookup-the-whole-promise.png){.illustration width=80%}
+
 If that's you, and it's still going on, end it today. That can't wait for the last page, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth.
 
 ## She was lied to, too {-}

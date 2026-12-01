@@ -72,6 +72,8 @@ Be clear what this is to her. To you it felt like a private habit. To her it may
 
 Tell her once, and tell her whole. What it was, for how long, and whether there was porn or another woman. Don't make her pull it out of you like a splinter, a piece at a time, for six months. Spare her the details unless she asks, and answer what she asks.
 
+![](images/illustrations/secret-tell-her-whole.png){.illustration width=80%}
+
 Never bring it as good news. Say something like this. "I've hidden this from you for years. I've stopped, and I'll tell you if that ever changes."
 
 Then she sets the pace. She may be angry, or cold, or want to see your phone, or need time. None of that is failing to forgive. Trust comes back an inch at a time, and you don't get to say when. She doesn't owe you praise for stopping.

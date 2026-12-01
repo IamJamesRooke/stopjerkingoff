@@ -20,6 +20,8 @@ Remember what kept you aboard. It wasn't love of the ship. It was fear. Fear of 
 
 So don't shout. Tell him what the shore is like.
 
+![](images/illustrations/sinking-ship-the-shore.png){.illustration width=80%}
+
 Tell him how good it is to wake up with a clear head and no dread in your stomach. Tell him you sleep. Tell him you can look a woman in the face with nothing to hide. Tell him the fog has lifted, and you miss nothing.
 
 Then tell him the one thing he's sure is false. He's not alone. Every man on the ship thinks he's the only one aboard. It helps to hear otherwise from a man he respects.

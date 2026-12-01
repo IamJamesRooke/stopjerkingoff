@@ -42,6 +42,8 @@ A man who's quit drinking doesn't pour one glass to see whether he's cured. The 
 
 Men say afterward that the habit "came back". Nothing came back. He picked up.
 
+![](images/illustrations/just-once-he-picked-up.png){.illustration width=80%}
+
 If that's your story, it's no verdict on you. It's how the caller works on every man. Now you know the trick.
 
 ## What answering buys {-}

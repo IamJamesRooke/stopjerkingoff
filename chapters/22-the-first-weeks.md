@@ -29,6 +29,8 @@ Saturday the bell rings in the shower for a minute or two, fainter, like a calle
 
 Nothing in that week took courage. A bell rang a few times and nobody got up. Your week won't match his day for day, but it'll be made of the same two things. Take them one at a time.
 
+![](images/illustrations/first-weeks-nobody-got-up.png){.illustration width=80%}
+
 ## The leftover itch {-}
 
 The leftover itch doesn't hurt at all. Think of skipping lunch. Your stomach growls and you snap at the guy in the next cubicle, but nothing hurts. The itch is milder, and your body needs lunch but doesn't need this. In a man who isn't moping, the itch fades fast and soon grows too faint to notice. The Little Monster has the staying power of a toddler at bedtime. He's loud, then quiet, then asleep.
