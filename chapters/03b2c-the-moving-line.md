@@ -14,6 +14,8 @@ He says it at twenty, and he means it. At twenty-five he's watching it. He never
 
 The memory that worked last month doesn't work this month. The video that shocked you last year bores you now. The same meal keeps the Little Monster quiet for less time. Upstairs he shoves last year's dinner off the plate and bangs for something stronger.
 
+![](images/illustrations/moving-line-shoves-the-plate.png){.illustration width=80%}
+
 Porn is built on this. It never runs out of new. A man can chase "a bit more" for hours, tab after tab, and finish emptier than he started.
 
 Screwtape, the senior devil in C.S. Lewis's book of letters, hands the recipe to his pupil: "An ever increasing craving for an ever diminishing pleasure is the formula."
@@ -31,6 +33,8 @@ Look at when, too. We do it when we're sick. We do it when we're so tired we can
 Does that sound like a man enjoying himself? It sounds like a man feeding something.
 
 A real pleasure holds still. A man who loves fishing doesn't need a bigger lake every year. The same quiet morning on the same water does him fine at seventy.
+
+![](images/illustrations/moving-line-same-quiet-water.png){.illustration width=80%}
 
 ## What it says about you {-}
 
