@@ -94,7 +94,7 @@ The doors shut in order, because each excuse leans on the one before it. And a d
 
 So there's no pressure on this walk. Nobody asks you to give up a room before you've looked inside it. At each door, ask one thing. What has this ever given me?
 
-Start with the strong dose.
+You've already looked inside the first two rooms, the screen and the hand. Start with the next one down the hall.
 
 <!-- SOURCES (Chapter 14): every quote below is from the research files; check each against its page before publishing.
 - "Their masturbation isn't a calculated moral decision; it's a compulsion." — Johnathan Arnold, "Is Masturbation a Sin?", Holy Joys, 11 Apr 2026, https://holyjoys.org/is-masturbation-sin/ (the book says "the men who come to him"; check that Arnold is describing people he counsels)

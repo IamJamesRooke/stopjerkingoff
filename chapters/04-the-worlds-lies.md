@@ -1,36 +1,89 @@
-# (PART\*) The Lies {-}
+# (PART\*) Who Lied to You {-}
 
-# The World's Lies
-
-> "Be careful that you don't let anyone rob you through his philosophy and vain deceit, after the tradition of men"
->
-> — Paul, in Colossians 2:8
+# The File on You {#the-file-on-you}
 
 The flesh supplies the itch. The world supplies the reasons to scratch it.
 
-Picture a man with a rash. He goes to the doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!" You'd walk out and find another doctor. That's the world's whole medical advice for this itch, and you've been taking it for years.
+Most men would swear nobody's selling them anything. *It's my own choice. I choose what I look at.*
 
-![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
+Your choice, yes. But every reason you ever had for making it came from somewhere. A song. A site. A joke in the locker room. A voice that said every man does it. You didn't invent one of them. They were handed to you.
 
-Most men would swear nobody's selling them anything. *It's my own choice. I just like it.* That's the first lie, and it hides all the rest. Your choice, yes. But every reason you've ever had for making it came from somewhere: a song, a site, a joke in the locker room, a voice that said every man does it. You didn't invent one of them. They were handed to you.
+So who's doing the handing?
 
-The itch is small. The lies are far bigger, and once you believe them they move into your head and do all the talking. That's the Big Monster: every lie you were told about the habit, and every lie you told yourself.
+## The clerk {-}
+
+Picture the devil at work. Forget the horns and the pitchfork. Picture a clerk in a back office, with a file on every man alive.
+
+He pulls yours. He reads what you looked at last Tuesday at one in the morning. He knows your weak hour: Sunday night, when the week ahead sits on your chest. He knows which faces stop your thumb and which ones you scroll right past.
+
+So he builds your bait. Not bait for men in general. Bait for you. He sets it where you'll walk past it, at the hour you'll be weakest, and he waits.
+
+Now picture him doing that for every man on earth. Billions of files, every night, each one cut to fit. Even the devil would need help.
+
+![](images/illustrations/data-scientists-devil-clerk.png){.illustration width=80%}
+
+He's got it. He has a whole industry of helpers.
+
+## Somebody has that job {-}
+
+The picture that stops your thumb on the feed isn't there by luck. Neither is the video that starts playing on its own at midnight. Putting it in front of you is a job. Somebody has that job, with a desk and a salary.
+
+The porn site, the dating app and the feed all earn the same way. They get paid by the minute you stay. So every extra minute of yours is somebody's target for the quarter.
+
+In 2017 the head of Netflix told his investors who the real competition was. Sleep.
+
+He wasn't joking. Your sleep is the last piece of your day nobody's sold yet.
+
+So they keep the file the clerk would have kept. What you click. What you skip. Where your thumb slows down. What hour you show up, and how long you stay.
+
+In 2019 researchers checked thousands of porn sites. More than nine in ten were passing data about their visitors to some other company. A private window made almost no difference.
+
+Then a machine reads the file, tries one thing after another on millions of men, and keeps whatever held them longest.
+
+You think you're choosing. Mostly, you're being served.
+
+Back in the house, it comes to this. You know the Little Monster's menu. They know it better. They run a whole kitchen across town, cooking for him, and delivery is free.
+
+![](images/illustrations/data-scientists-the-kitchen.png){.illustration width=80%}
 
 ## Who's behind it {-}
 
-The Bible says plainly who runs the world's sales pitch. John, one of Jesus's closest friends, wrote that "the whole world lies in the power of the evil one." Jesus called Satan "the prince of this world." Paul called him "the god of this world," who "has blinded the minds of the unbelieving."
+The Bible says plainly who runs the sales pitch. John, one of Jesus's closest friends, wrote that "the whole world lies in the power of the evil one." Paul, the apostle, called him "the god of this world", who "has blinded the minds of the unbelieving."
 
-Blinded is the word. He doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying up there.
+Blinded is the word. He doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying.
 
-If you don't believe in a devil, look at who profits. Every site, app and ad that keeps you scratching gets paid when you do. You don't need horns to explain that.
+Some preachers have a line about him. He doesn't need to destroy a man if he can distract him. A sedated man builds nothing, leads nobody and threatens nothing.
 
-If you lived alone on an island with the Little Monster, starving him would be simple. You don't. You live in the devil's world, and he wants you sedated, weak and small. A man like that is no trouble to anybody.
+If you don't believe in a devil, follow the money. The engineers don't have to believe in him either. They only have to hit their numbers, and their numbers go up every time you feed the Little Monster.
 
-And the world doesn't work alone. It sells the lies. Your own mind repeats them, in your voice, at the worst moment. Your fear finishes the job: fear of a long evening with nothing to do, fear of a bad day without him, fear that you'll try and fail again. The world, your mind and your fear all push the same way. Up the stairs, with his plate.
+## Dr. Scratchmore {-}
 
-Here's the good news. A lie only works while you believe it. Once you see it, it's finished, and you don't have to fight anything. Nobody's asking you to stop yet, either. Just listen to what the world's been selling you.
+All their advice comes down to one line. Picture a man with a rash. He goes to the doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!"
 
-<!-- SOURCES (Chapter 4): every quote below is from the research files; check each against its page before publishing.
+You'd walk out and find another doctor. That's the world's whole medical advice for this itch, and you've been taking it for years.
+
+![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
+
+## What it means {-}
+
+Two things.
+
+First, go easy on yourself. You weren't weak. You were outnumbered. On one side, a tired man on his couch. On the other, a building full of clever people paid to beat him.
+
+![](images/illustrations/data-scientists-outnumbered.png){.illustration width=80%}
+
+Second, their whole machine runs on one thing they can't make. They can cook the dinner and bring it to the door. They can't carry it up the stairs. Somebody in the house still has to believe the Little Monster deserves it.
+
+A lie only works while you believe it. Once you see it, it's finished, and there's nothing left to fight.
+
+So listen to what you were sold. Start with the sentence under everything the screen says.
+
+*Nobody gets hurt.*
+
+<!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). This chapter now merges The World's Lies and The Devil's Data Scientists under a new title, The File on You, and opens the part. ONE LIE, in the reader's words: 'It's my own choice. I choose what I look at.' Dr. Scratchmore gets one beat here (picture diet: this is his home). Kept from James's 11-28 theme: the devil's world wants you sedated; he needn't destroy a man he can distract; follow the money for the non-believer. Previous text of both files is saved whole in editorial/PARKING.md. Not carried over: Colossians 2:8 epigraph; 'the prince of this world' (John 12:31); the Netflix engineers' four-in-five figure; 'bait cut to fit' (the bottle, the bet); the island paragraph; the name 'Big Monster' is not re-explained here (The Empty House holds the map).
+SOURCES: 1 John 5:19 and 2 Corinthians 4:4 (WEB, the quoted words verbatim). The source notes for the Netflix, porn-site and YouTube figures are carried over below from the two old files; check each against its page before print. -->
+
+<!-- CARRIED OVER from chapters/04-the-worlds-lies.md (some items below are no longer quoted in the body):  SOURCES (Chapter 4): every quote below is from the research files; check each against its page before publishing.
 - NO LONGER QUOTED in the body (cut 2026-11-18): "Virtually every man and almost as many women have tried it." — John Piper, "Missions and Masturbation", https://www.desiringgod.org/articles/missions-and-masturbation. Confirmed word for word on desiringgod.org, 2026-11-14 (research/quote-verification.md), and restored as a quote.
 - "Abstaining from masturbation is not a reasonable or, in my opinion, ethical treatment goal" — Joshua Grubbs (researcher and therapist, University of New Mexico), on NPR, "Consider This", Jan 2026, https://www.npr.org/2026/01/01/1198916105/mens-health-masturbation-abstinence (read through a fetch tool: verify the wording before print; research/round2/testimonies-wives-critics.md)
 - "I don't think there is a problem with masturbation" / "the first thing you have to do is stop masturbating" — Dr Rena Malik (urologist), "Everything You Need To Know About Death Grip, Explained by a Urologist", https://www.youtube.com/watch?v=SexciPjCC0s (auto-captions; first line in full: "this is not to shame masturbation I don't think there is a problem with masturbation"; research/round2/death-grip.md)
@@ -56,66 +109,16 @@ Here's the good news. A lie only works while you believe it. Once you see it, it
 - ADDED 2026-11-19: "It isn't a real woman, so nobody is hurt." Security Hero, "2023 State of Deepfakes": 95,820 deepfake videos found online, about 98% pornographic, 99% of those targeted were women (https://www.securityhero.io/state-of-deepfakes/). See research/round8/findings.md.
 -->
 
-<!-- 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
-
-<!-- ADDED 2026-11-19 (James: prostitution): two sentences stating plainly that the man at the screen and the man at the brothel door are the same customer. -->
-
-<!-- ADDED 2026-11-19 (James): 'A third man stands at the same counter' (drinks and gifts as payment for sex). Aimed at the man's motive only; the woman is never called anything. Author's own argument. -->
-
-<!-- ADDED 2026-11-19 (James): three paragraphs under "It's only a little fun" (she has been lied to as well). Checked 2026-11-19:
+<!-- CARRIED OVER from chapters/04-the-worlds-lies.md (some items below are no longer quoted in the body):  ADDED 2026-11-19 (James): three paragraphs under "It's only a little fun" (she has been lied to as well). Checked 2026-11-19:
 - Louise Perry, *The Case Against the Sexual Revolution* (Polity, 2022): British journalist, New Statesman columnist, worked at a rape crisis centre; argues the sexual revolution mainly benefited men who want casual sex; chapter titles "Consent Is Not Enough" and "Loveless Sex Is Not Empowering" (https://en.wikipedia.org/wiki/The_Case_Against_the_Sexual_Revolution). Paraphrased, only the chapter title is quoted.
 - Regret figure: Fisher, Worth, Garcia and Meredith (2012), 200 Canadian undergraduates, 78 percent of women and 72 percent of men who had uncommitted sex reported a history of regret; as summarised in Garcia et al., "Sexual hook-up culture", APA Monitor, Feb 2013 (https://www.apa.org/monitor/2013/02/ce-corner). Written as "about three in four".
 - Birth control is not condemned (earlier decision); the abortion line treats the child's life as a life, per James.
 -->
 
-<!-- 2026-11-19 psych review fixes applied (editorial/PSYCH-REVIEW.md): see that file for the reasoning and sources. -->
-
-<!-- 2026-11-19: the 'three in four' figure (a psychiatrist's talk) is replaced by its underlying study: Vaillancourt-Morel et al., 'Profiles of Cyberpornography Use and Sexual Well-Being in Adults', Journal of Sexual Medicine, 2017: 830 adults (71.8 percent women), 75.5 percent recreational, 12.7 percent highly distressed but not compulsive, 11.8 percent compulsive. Written as 'nearly nine in ten were not compulsive' and 'about one in eight ... great distress'. The sample is adults, not men only, so the text says 'adults'. Hookup paragraph: fairness clause added because the same APA review reports many respondents felt positive. -->
-
-<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
-
-<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
-
-<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
-
-<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). Closed the reading 'my habit is fine, only my guilt is the problem'. -->
-
-<!-- 2026-11-22 SKEPTIC READ (James: read 'as an atheist who reads despite the god talk and still thinks that marriage is a joke, it's a scam which is against men... Women have a legal incentive to divorce. The family courts are against men. This IS true. But try and get it so, by the end, he agrees'). Stage 1 fixes: a plain reason set beside each claim that stood on God alone; the divorce courts conceded early. -->
-
-<!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
-
-<!-- 2026-11-23 FLOW PASS (book-wide): 'So this book doesn't call...' is now 'It doesn't call...'; the 'So' claimed a link the two sentences before it had broken. -->
-
-<!-- 2026-11-23 PROOF LOOP: added the lie 'I'm not doing anything wrong' (James's words), answered with a plain test: a thing that's fine can be said out loud. -->
-
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
-
-<!-- 2026-11-27 PROOF LOOP (James, tempted: 'I CAN watch it, but do I really need to feed that little monster?'; wants light reminders sprinkled through the book: you can, nobody is stopping you, the urge is the Little Monster asking, no pressure, no force). One short reminder added here, worded differently in each chapter. Never a vow, never willpower. -->
-
-<!-- 2026-11-27 CHAPTER 13 PASS (James: prepare ahead, generous with drawings): the sermon has six points, not five; epigraph credited to Paul; three drawings (the crowded trap, pigs eat trash, armor for a pipsqueak). -->
-
-<!-- 2026-11-27 reader panel: the tent line and 'kept the hand' made plain. The 2017 figures checked against the source note (Vaillancourt-Morel et al.; the distressed group used little). -->
-
-<!-- 2026-11-28 (James: the world belongs to the devil in Christian belief; the world tells you to keep feeding the monster; 'the world, your own mind, your fear, will conspire against you'). Opening reworded now that chapter 6 introduces the Big Monster; new section 'Who's behind it' with WEB 1 John 5:19, John 12:31, 2 Corinthians 4:4 (verified verbatim), a plain profit reason for non-believers, and the world/mind/fear paragraph. New heading 'The lies about the hand' before the six lies. -->
-
-<!-- 2026-11-28 (James: make it a common theme: alone with the monster would be one thing, but you live in the devil's world, he wants you sedated, weak and pathetic, distracted not destroyed; the world, the devil and your own mind keep telling you to feed him). Light callback added here; others in The World's Lies, The World It Made, The Best Liar of All, Whose Voice Is That?, If You Slip (Fit for Service and The Devil's Data Scientists already carry it). -->
-
-<!-- 2026-11-28 (James: 'Could you imagine having a rash and the doctor says keep scratching!!!!! More. MORE!'). Added after the opening line, with drawing worlds-lies-keep-scratching (batch39). Not a repeat of the cream-and-rash picture in What Am I Giving Up?, which is about the cure, not the advice. -->
-
-<!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the house is the reader's head (the world carries dirt into it), the Big Monster is believed lies in your voice, 'Lust' no longer acts as a character, the devil caveat for non-believers kept once (The World's Lies) instead of in every chapter. -->
-
-<!-- 2026-11-28 (James: the quack doctor image sticks; name him and give light reminders; DSM-5 vs ICD-11; a counselor who said it wasn't that bad and cheered a threesome idea, told as an anonymous archetype). Dr. Scratchmore named in The World's Lies and called back here. ICD-11 6C72 Compulsive sexual behaviour disorder (WHO, adopted 2019); DSM-5 (2013) has no porn or sex addiction diagnosis. -->
-
-<!-- 2026-11-28 (James: doctors, nurses and psychologists have notorious cheating rates? 'My doctor says it's okay' as a chapter?). Research: the 'doctors and nurses cheat most' lists come from Ashley Madison marketing surveys (no method, not peer-reviewed); the one peer-reviewed study found (Guerrero et al. 2021, IJERPH 18:5575, mostly Dominican volunteers, non-random) makes no comparison with the general population. So no claim about doctors' cheating rates is made. Used instead: Pope, Levenson and Schover 1979, American Psychologist 34(8):682-689, 12% of male and 3% of female psychotherapists reported sexual contact with clients. Kept as part of the counselor section rather than a new chapter, which would have been thin. -->
-
-<!-- 2026-11-28 (James: experts have monsters too; Christianity isn't 'holier than thou' like Globo Gym in Dodgeball (2004); all are sinners and need forgiveness, which starts with admitting it; doctors too). Three short paragraphs after the counselor section. WEB: Romans 3:23 'all have sinned', Romans 6:23 'the wages of sin is death', 1 John 1:8 'If we say that we have no sin, we deceive ourselves'. Narrator says what Christianity teaches, never claims to be Christian; plain recovery reason for non-believers. -->
-
-<!-- 2026-11-28: the expert material (DSM/ICD, the counselor, white coat, not holier than thou, forgiveness) moved to the new chapter My Doctor Says It's Okay (04a-my-doctor-says-its-okay.md), James's title, to keep this chapter under 1,500 words and keep the six lies flowing. -->
-
-<!-- 2026-11-29 PROOF LOOP (g) (James, reading this section: 'still not convinced that masturbation is bad'; make it MORE clear that masturbation is porn, a film in your mind; porn is the same but more vivid; porn is cheating and simping). First fair point now carries the chain with plain reasons beside the verse: the hand needs the film; the film is porn you direct; the woman isn't yours (best-friend test); single men: simping alone. Not quoted back to James. -->
-
-<!-- 2026-11-29 SPLIT (James: 'chapter 15 is too long and needs to be split'). The World's Lies split into three bite-sized chapters at its seams: The World's Lies (opening, Who's behind it), The Lies About the Hand (six lies, the opposite lie, the quiet pulpit) and The Film in Your Head (the two fair points and the chain). Source notes for all three stay in 04-the-worlds-lies.md. -->
-
-<!-- 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Part opener. Lie added: "It's my own choice. I just like it." Hope and no-pressure close. -->
-
-<!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). The opening lie is now actually taken apart (readers: named but not answered). -->
+<!-- CARRIED OVER from chapters/04b2d-the-devils-data-scientists.md (some items below are no longer quoted in the body):  2026-11-27 NEW CHAPTER (James's idea and title: the makers of dating apps, porn sites and social media earn by keeping you hooked, track everything and tailor the bait; 'the devil doesn't need to destroy you if he can distract you'; 'the PERFECT trap TAILORED to you').
+SOURCES:
+- Porn-site tracking: Elena Maris, Timothy Libert and Jennifer R. Henrichsen, 'Tracking sex: The implications of widespread sexual data leakage and tracking on porn websites' (preprint July 2019, arXiv 1907.06520). Figures as reported by the Annenberg School for Communication, University of Pennsylvania, 'When You Watch Online Porn, Who Is Watching You?', 24 July 2019: over 22,000 sites analyzed; 93% sent user data to at least one third party; about half had URLs revealing a specific preference or interest; private browsing modes 'offer little to no protection against tracking'.
+- Netflix and sleep: NPR Morning Edition, 20 April 2017, reporting that on an earnings call that week Reed Hastings 'said the real competition is sleep'. Reported speech, so the book does not put it in quotation marks.
+- The devil line is James's, given as a line preachers use; no named source.
+- 'It tries one thing after another on millions of men' describes ordinary testing of recommendation systems in general terms; no specific company claim is made. The book does not say any company sets out to harm a man, only that it is paid by his time.
+No drawing yet. -->

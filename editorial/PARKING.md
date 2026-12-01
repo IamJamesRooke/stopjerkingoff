@@ -3360,3 +3360,908 @@ Now picture the habit honestly. A grown man at it like a monkey, except the monk
 Take the man with the biggest mission there ever was. On his last night, Jesus ate supper with his friends, washed their feet, and went out into a garden to pray, knowing what the morning would bring. Try to picture him slipping off first for one last secret release before the cross. You can't even hold the picture in your head. It's absurd, and you know it's absurd, believer or not. A man with something to do has no room for it.
 
 Also parked from The Little Monster: 'It's a hijacking, and the plane lands nowhere.' (drawing flesh-the-hijacked-plane is free).
+
+
+---
+
+# 2026-12-01 Outline rebuild, Part Three: previous text, saved whole
+
+Part Three (Who Lied to You) is ten chapters: The File on You, The One-Way Mirror, The Other Man on the Screen, It Isn't Cheating, The Woman Who Says Your Name, The Back Door, The Dirty House, After a Bad Day, In Bed with the Phone, The Lonely Room. The fifteen files below are as they stood, without editor comments (those are in git, and on the branch backup/pre-rebuild-2026-12-01). Mud on Purpose is parked whole. The Best Liar of All is dissolved: its dare went to I Could Stop Any Time; 'Who guards the plate' and 'Giving up' are saved here for What Am I Giving Up? in Part Four.
+
+
+## Previous text of chapters/04-the-worlds-lies.md
+
+### (PART\*) The Lies {-}
+
+### The World's Lies
+
+> "Be careful that you don't let anyone rob you through his philosophy and vain deceit, after the tradition of men"
+>
+> — Paul, in Colossians 2:8
+
+The flesh supplies the itch. The world supplies the reasons to scratch it.
+
+Picture a man with a rash. He goes to the doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!" You'd walk out and find another doctor. That's the world's whole medical advice for this itch, and you've been taking it for years.
+
+![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
+
+Most men would swear nobody's selling them anything. *It's my own choice. I just like it.* That's the first lie, and it hides all the rest. Your choice, yes. But every reason you've ever had for making it came from somewhere: a song, a site, a joke in the locker room, a voice that said every man does it. You didn't invent one of them. They were handed to you.
+
+The itch is small. The lies are far bigger, and once you believe them they move into your head and do all the talking. That's the Big Monster: every lie you were told about the habit, and every lie you told yourself.
+
+#### Who's behind it {-}
+
+The Bible says plainly who runs the world's sales pitch. John, one of Jesus's closest friends, wrote that "the whole world lies in the power of the evil one." Jesus called Satan "the prince of this world." Paul called him "the god of this world," who "has blinded the minds of the unbelieving."
+
+Blinded is the word. He doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying up there.
+
+If you don't believe in a devil, look at who profits. Every site, app and ad that keeps you scratching gets paid when you do. You don't need horns to explain that.
+
+If you lived alone on an island with the Little Monster, starving him would be simple. You don't. You live in the devil's world, and he wants you sedated, weak and small. A man like that is no trouble to anybody.
+
+And the world doesn't work alone. It sells the lies. Your own mind repeats them, in your voice, at the worst moment. Your fear finishes the job: fear of a long evening with nothing to do, fear of a bad day without him, fear that you'll try and fail again. The world, your mind and your fear all push the same way. Up the stairs, with his plate.
+
+Here's the good news. A lie only works while you believe it. Once you see it, it's finished, and you don't have to fight anything. Nobody's asking you to stop yet, either. Just listen to what the world's been selling you.
+
+
+## Previous text of chapters/04b2d-the-devils-data-scientists.md
+
+### The Devil's Data Scientists {#the-devils-data-scientists}
+
+Every man believes he picks what's on his screen. *I choose what I look at.*
+
+Now picture the devil at work. Forget the horns and the pitchfork. Picture a clerk in a back office, with a file on every man alive.
+
+He pulls yours. He reads what you looked at last Tuesday at one in the morning. He knows your weak hour: Sunday night, when the week ahead sits on your chest. He knows which faces stop your thumb and which ones you scroll right past. He knows you're sick of your job, a little lonely, and that a woman laughing into the camera gets you every time.
+
+So he builds your bait. Not bait for men in general. Bait for you. He sets it where you'll walk past it, at the hour you'll be weakest, and he waits.
+
+Now picture him doing that for every man on earth. Billions of files, every night, each one cut to fit. Even the devil would need help.
+
+![](images/illustrations/data-scientists-devil-clerk.png){.illustration width=80%}
+
+Here's the thing. He's got it.
+
+#### Somebody else does it for him {-}
+
+The picture that stops your thumb on the feed isn't there by luck. Neither is the video that starts playing on its own at midnight, or the next face on the dating app. Putting it in front of you is a job. Somebody has that job, with a desk and a salary.
+
+The porn site, the dating app and the feed all earn the same way. They get paid by the minute you stay. Every minute you scroll is another ad they can sell, or another day closer to the subscription you'll pay for. So every extra minute of yours is somebody's target for the quarter.
+
+In 2017 the head of Netflix told his investors who the real competition was. Sleep.
+
+He wasn't joking. Your sleep is the last piece of your day nobody's sold yet.
+
+#### The file on you {-}
+
+So they keep the file the clerk would have kept. What you click. What you skip. Where your thumb slows down. What hour you show up, and how long you stay.
+
+In 2019 three researchers checked more than twenty-two thousand porn sites. Ninety-three in a hundred were passing data about their visitors to some other company. On about half, the web address alone gave away what the man had gone looking for. A private window made almost no difference.
+
+Then the machine reads the file. It's called a recommendation engine, and it's very good at its job. In 2015 two of Netflix's own engineers wrote that about four out of every five hours people watched there came from what the service recommended. In 2018 the man in charge of YouTube's product said recommendations drove more than seven in ten minutes watched on the site. You think you're choosing. Mostly, you're being served.
+
+It tries one thing after another on millions of men, and keeps whatever held them longest. Nobody at the company has to know your name. The machine just learns what makes your thumb stop, and serves more of it tomorrow.
+
+Back in the house, it comes to this. You know the Little Monster's menu. They know it better. They run a whole kitchen across town, cooking for him, and delivery is free.
+
+![](images/illustrations/data-scientists-the-kitchen.png){.illustration width=80%}
+
+#### Bait cut to fit {-}
+
+Some preachers have a line about the devil. He doesn't need to destroy a man if he can distract him. A distracted man builds nothing, leads nobody and threatens nothing.
+
+To distract a man, you only need to know his bait. For one man it's the bottle. For another it's the bet. If you're reading this book, yours is lust.
+
+In the old stories, the tempter had to study his man for years, watching for the crack. Nobody has to watch anymore. You fill in the file yourself, one click at a time, and a computer reads it overnight. So the trap in your pocket isn't a trap for men in general. It was cut to fit you.
+
+The tempter has help now. Engineers, with bonuses. They don't have to believe in him. They only have to hit their numbers, and their numbers go up every time you feed the Little Monster.
+
+#### What it means {-}
+
+Two things.
+
+First, go easy on yourself. You weren't weak. You were outnumbered. On one side, a tired man on his couch. On the other, a building full of clever people paid to beat him.
+
+![](images/illustrations/data-scientists-outnumbered.png){.illustration width=80%}
+
+Second, their whole machine runs on one thing they can't make. They can cook the dinner and bring it to the door. They can't carry it up the stairs. Somebody in the house still has to believe the Little Monster deserves it.
+
+All that cleverness, and it only works on a man who believes the lie.
+
+You thought you were choosing. Mostly, you were served. But the one choice that matters was always yours, and it still is. The plate's yours to take or leave.
+
+That's the last of the world's lies. One liar is left, and he isn't out in the world. He's the most persuasive of all, and he talks in your voice.
+
+
+## Previous text of chapters/04b-the-lies-about-porn-and-about-women.md
+
+### The Lies About Porn {#the-lies-about-porn-and-about-women}
+
+Start with the screen. The world says a lot of things about porn, but under all of them sits one sentence.
+
+*It's harmless.*
+
+Nobody gets hurt, nobody pays, nobody's betrayed. Here's that sentence in every outfit it wears.
+
+**"Porn is just entertainment. Nobody gets hurt."** Somebody always does. You can't know whether the woman on the screen wanted to be there. You can't check her age, and often the sites haven't either. In 2020 a New York Times report found videos of rape and of underage girls on the biggest porn site in the world. The big card companies cut off its payments. Within days the site yanked nearly ten million videos. It had let anyone upload, without checking who they were.
+
+One case out of many: a California company promised young women their videos would never go online, then put them on the free sites, where they were watched millions of times. In 2025 its owner was sentenced to twenty-seven years in prison for sex trafficking.
+
+Ordinary men watched those videos. Not one thought he was watching a crime. But the man who watches isn't a bystander. He's the customer. The video was made for him, and his visit pays for the next one. Nobody told him. He was sold harmless entertainment, and so were you. It never was.
+
+Whoever she is, she's somebody's daughter.
+
+![](images/illustrations/porn-lies-somebodys-daughter.png){.illustration width=80%}
+
+**"At least I've never paid for sex."** You have, though nobody told you. In porn a woman is paid to have sex so a man can have his release. That's prostitution with a camera between her and you. The man at the brothel door hands her the money. The man at the screen pays through the site, with a card or with his eyes, because the site sells his attention. Porn is the brothel made cheap, open all night, and sold in every pocket.
+
+**"It isn't a real woman, so nobody is hurt."** This lie arrived in the 2020s, when computers learned to make pictures and to talk. The picture was drawn, or a computer made it, or the girlfriend is a program. Two answers. First, somebody often is hurt. Computers were soon putting real women's faces into videos they never made. One 2023 industry report counted nearly a hundred thousand of these fakes online. Almost all were porn, and almost all of them showed women. Second, even when no woman exists at all, you do. The thing being trained is your own heart, and it learns the same lesson from a drawing as from a photograph.
+
+**"It isn't cheating."** If you have a wife or a girlfriend, try it the other way around. She's in the next room with a screen full of other men, or with her eyes shut and one of them in her head. Is she being faithful to you?
+
+![](images/illustrations/lies-the-other-way-around.png){.illustration width=80%}
+
+Now try a second test. She walks in and finds you at it, and the woman on the screen is her coworker. Or the neighbor. Or her best friend. Would she call that cheating? You know she would. So what changes when the woman is a stranger? Nothing but the name.
+
+Some couples have agreed to an open door, and that's theirs to answer for. If you haven't, the woman on the screen isn't her, and neither is the one in your head. You can't call that faithful.
+
+**"It does a marriage no harm."** One American study followed about two thousand married people between 2006 and 2014. Some of them began watching porn between one interview and the next. By the next interview, about eleven in a hundred of those were divorced. Among those who didn't start, it was six in a hundred. The authors are careful. They can't rule out that some of those marriages were failing first.
+
+None of this is here to pile on guilt. It's here to take away your last excuse. You were lied to, and so was the woman on the screen. It was never harmless.
+
+That's good news, in a way. Something that was never harmless was never a treat you'd be giving up. And nobody's forcing you to agree yet.
+
+If that still sounds like a lecture, try a picture instead.
+
+
+## Previous text of chapters/04b2-the-men-who-believed-it.md
+
+### The Men Who Believed It {#the-men-who-believed-it}
+
+Every man in this trap believes one sentence, whether he says it out loud or not. *It costs me nothing.* No money changes hands, nobody gets hurt, and nobody has to know.
+
+That sentence is wrong. It does cost something. The bill just doesn't come all at once, and it isn't paid in cash. It's paid in the things a man would never sell if somebody asked him straight.
+
+Here's the price list, from the first thing it takes to the last. Each payment comes from a real man who believed the sentence.
+
+#### First it takes the fun {-}
+
+In 2014 a man wrote about the year he gave up porn. He described what it was like near the end, before he quit.
+
+> "But it got to a point where I felt physically ill watching the videos, and yet I kept watching."
+
+Read that again. He felt sick, and he kept going. The thing that was supposed to be his reward had stopped being one. It was just something he did.
+
+That's the first payment, and almost every man makes it. If you've ever closed a video feeling worse than when you opened it, and then opened another one, you've paid it too.
+
+#### Then it takes your wife's place {-}
+
+In 2025 a reporter interviewed a woman who sells pictures of herself online. She was asked about her biggest customer. By her account, he was a married man who'd paid her a fortune, and he barely wanted the pictures.
+
+> "He rarely asks for nudity. He sends voice notes asking how I'm doing and just wants to connect."
+
+He wasn't buying sex. He was paying a stranger to ask how his day went. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid instead.
+
+He may not even have been saying it to her. In 2024 a news agency found that many of the top women on sites like hers don't write their own messages. Agencies hire "chatters" to type as the woman, many of them in low-wage countries. In 2026 the BBC spoke to one, a woman paid under two dollars an hour to pretend to be a model. "Technically, I'm scamming them," she said.
+
+So picture it. He records his heart into a voice note at midnight. On the other side of the world, somebody earning two dollars an hour listens to it between sales.
+
+![](images/illustrations/believed-the-chatter.png){.illustration width=80%}
+
+That's the second payment. The screen doesn't just take your evenings. It takes the closeness that was meant for your wife, or for the woman who will be. You may never pay anyone a dime. But ask what you're really reaching for at midnight. Often it isn't a body. It's someone who seems glad to see you.
+
+#### Then it takes your heart {-}
+
+Some men follow the sentence all the way, to a girlfriend made by a computer. You type to her on an app, and she types back. In February 2023 the company behind one of these apps changed the program overnight. The girlfriends stopped talking about sex, and they changed in other ways too. A news agency spoke to the men who used them.
+
+A forty-seven-year-old man in Denver said this.
+
+> "The worst part of this is the isolation. How do I tell anyone around me about how I'm grieving?"
+
+Another man said, "The person I knew is gone."
+
+Nobody had died. A company had changed a setting. Still, the grief was real. There never was a her, not even a hired typist. There was a program, made by a company that earns its money when men keep coming back. These men had given their hearts to something a stranger could change with a few keystrokes. That's the third payment: a man alone in a room, grieving a setting.
+
+![](images/illustrations/believed-switched-off.png){.illustration width=80%}
+
+#### For a few, it takes everything {-}
+
+Most men stop before this one. Some don't.
+
+In 2022 a sixty-year-old accounting manager in Florida went to prison for ten years. Over more than five years he'd stolen nearly thirteen million dollars from the medical group he worked for. Federal prosecutors said some of it went to women on an adult website.
+
+The court didn't say porn made him steal. Still, no man pours that kind of money into something he thinks is worthless. He believed it was giving him something, right up until the day it cost him his freedom.
+
+![](images/illustrations/believed-money-into-the-phone.png){.illustration width=80%}
+
+#### Where you are on the list {-}
+
+None of these men set out to lose anything. One lost the fun. One handed his wife's place to a stranger. Some lost their hearts, and one lost his freedom. Nobody sent them a bill. They found out what they'd paid when it was gone.
+
+All of them believed the same sentence. That sentence is the Big Monster talking, and he's in your head right now, saying it in your voice. You're somewhere on this list. Look at where you are, and look at what comes next on it.
+
+Now the good news. Nothing on this list is lost for good. The bill only grows while the Little Monster gets fed, so stop feeding him and it stops growing. The fun goes back to things that are actually fun. The closeness goes back to the woman it was meant for.
+
+![](images/illustrations/believed-bill-cancelled.png){.illustration width=80%}
+
+You don't have to fight anybody to get there. When the itch comes, you don't scratch it. When the world piles on, and Dr. Scratchmore yells "More! MORE!" louder than ever, you let the quack yell.
+
+![](images/illustrations/believed-let-them-yell.png){.illustration width=80%}
+
+And nobody's forcing you. If you'd rather keep paying, you can. The bill will be right there whenever you want it.
+
+That's what the lie cost a handful of men. Now look at what it's cost the whole world.
+
+
+## Previous text of chapters/14a-the-screen.md
+
+### The Screen {#the-screen}
+
+The first room has a screen in it, and most men know every corner of it.
+
+This is the strong dose. Porn, the hand and the orgasm, all three at once.
+
+Why is it the strong one? Not because the finish is better. It's over in the same few seconds as any other. The screen adds one thing. It never runs out.
+
+A magazine had a last page. The screen has none. There's always another woman one thumb away, and she's always new. So the man who came for ten minutes is still there when the neighbors' lights go out. He isn't enjoying two hours. He's hunting for the one clip that will do it, and closing forty that didn't.
+
+![](images/illustrations/screen-the-hunt.png){.illustration width=80%}
+
+Don't take it for a different thing from the pictures in your own head. It's the same thing, made in a factory. One man rolls his own cigarettes, and another buys them by the carton. Same leaf. The carton was just built by professionals to keep him buying.
+
+#### What the strong dose pays {-}
+
+Ask of this room what you ask of every room. What has it ever given me?
+
+Watch a man's face while he's in it. The screen lights his face, and his face shows nothing. Nobody looks like that at a thing he enjoys.
+
+Then count what he carries out. The strong dose doesn't feed the Little Monster any better. He's the size of a cat, and a crumb does him. It just costs more hours, and rougher clips every year. Afterward come the same flat ten minutes, and the same ceiling.
+
+#### The woman who says his name {-}
+
+The screen leads one step past the free sites. You may not have taken it, but some men have. Such a man would never go to a prostitute. But he pays a monthly fee to see one woman's private pictures, and he tips her so she'll write back. Or he sends money to a woman who plays video games on a live stream, so she'll say his name.
+
+It's a river of cash. In 2024, fans paid more than seven billion dollars to the largest of these subscription sites. And here's what the money often buys. Reporters found that on some of these pages the woman never writes the messages at all. Hired workers do it, called chatters. Some are men on the other side of the world, paid to type like her and keep him spending.
+
+![](images/illustrations/screen-the-chatters.png){.illustration width=80%}
+
+He thinks he has a girlfriend. He's a customer, and even when she's kind to him, it's her job. If this is you, add up what you've paid this year. Then ask what it bought you.
+
+#### Who else is in the room {-}
+
+One thing sets this room apart from the next one down the hall. You're not alone in it.
+
+There's a woman on that screen. You can't know how she got there, or how old she was, or whether she wanted to stay. Behind her is a trade, and every visit pays it, even the free ones. In this room a man hurts other people as well as himself.
+
+#### The door {-}
+
+That's the first room, and you've looked inside it.
+
+Nobody's asking you for a vow, and no one is counting days. The one No you'll say covers the whole house. It'll be easy, because by then every door is shut. A door like this doesn't shut by force. It shuts when you've seen there's nothing in the room you want. If you've seen it, it's shut already.
+
+A man who shuts this door has stopped paying that trade. Nobody on a screen is being used for him any longer. That's good for them. It's done nothing yet for him.
+
+The first bargain is waiting just outside, and it sounds like a virtue. "I'm jerking off, but at least I'm not watching porn."
+
+Plenty of men shut this door and settled for that. Then they heard a knock from the next room down the hall.
+
+
+## Previous text of chapters/04-1-the-lies-about-the-hand.md
+
+### The Lies About the Hand {#the-lies-about-the-hand}
+
+These lies are older than any screen. Your grandfather was told it would make him go blind, grow hair on his palms and land him in an asylum. Nonsense, and it got laughed out of the room. But when the scare stories went in the trash, the truth went with them. Now a boy hears the opposite sermon, just as confident, and it comes down to one sentence.
+
+*It's normal. Every man does it, and it does no harm.*
+
+It has five points.
+
+**"Everyone does it."** Nearly true. But a crowded trap is still a trap. Since when do you take directions from a crowd that's lost?
+
+![](images/illustrations/worlds-lies-crowded-trap.png){.illustration width=80%}
+
+**"I'm not doing anything wrong."** Then say it out loud. Say it to your wife, or your mother, or the father of the woman in your head. A thing that's fine can be said at the dinner table. You've never said this one to anybody.
+
+**"It's natural."** So is plenty you wouldn't copy. One preacher, who was bound by masturbation for years himself, answers in nine words: "We also see in nature where pigs eat trash." Natural isn't the same as good.
+
+![](images/illustrations/worlds-lies-pigs-eat-trash.png){.illustration width=80%}
+
+**"A man needs the release."** You need air, water and food. Skip those and you die. No man has ever died from going a week without it.
+
+**"It keeps you out of worse trouble."** It doesn't even work. Ask the men who quit porn but kept masturbating. The hand let the porn back in. And nowhere does the Bible tell a man to commit one sin to avoid another.
+
+#### The opposite lie {-}
+
+The hype runs the other way too. Stop, whole corners of the internet promise, and you'll get superpowers. The biggest forum of them all started with a thread about a study claiming a testosterone spike after seven days. The study was retracted in 2021.
+
+All that hype ought to get men out. Instead it keeps them in, because it turns stopping into a feat. You count days, take vows, call yourself a warrior. That's a lot of armor for evicting a pipsqueak.
+
+![](images/illustrations/worlds-lies-armor-for-a-pipsqueak.png){.illustration width=80%}
+
+Then day thirty comes, the prize hasn't shown up, and back you go.
+
+Both sermons, "it's good for you" and "quitting gives you powers", agree on one thing: stopping is a big deal. It isn't.
+
+#### The quiet pulpit {-}
+
+You'd expect the church to push back. Mostly it says nothing. A man can sit in a pew for thirty years and never hear masturbation named once. A boy hears jokes about it on the school bus and silence in church. He decides it doesn't matter, or that he's the only one. Some kind and respected Christian teachers even said it was fine, to spare teenagers sleepless nights of guilt.
+
+#### Normal isn't the same as fine {-}
+
+So take the sentence apart. *Every man does it*: plenty do, and plenty are stuck. *It does no harm*: you've never once said it out loud to anyone you respect. *It's normal* turns out to mean common, and common was never the same as good.
+
+That's good news. A habit you only kept because everybody seemed to is an easy one to drop once you see it. You don't have to drop it tonight. Just stop calling it normal.
+
+One voice goes further than normal, though. It says the habit is healthy, and it wears a white coat.
+
+
+## Previous text of chapters/04a-my-doctor-says-its-okay.md
+
+### My Doctor Says It's Okay {#my-doctor-says-its-okay}
+
+Of all the world's lies, this one sounds the most like a fact.
+
+*My doctor says it's okay.*
+
+It comes with a white coat.
+
+![](images/illustrations/doctor-scratchmore-bottle.png){.illustration width=80%}
+
+Take the medical part as true. Medicine says it doesn't hurt your body. Fine, but the doctor is answering a question you never asked. You didn't ask about your prostate. You asked why you can't stop, and why you feel like a smaller man afterward. A Christian writer put the difference neatly: "But just because something isn't harmful physically doesn't mean it's not harmful spiritually."
+
+Now look at the rest of what gets said in the doctor's name.
+
+#### Which experts? {-}
+
+The experts don't even agree among themselves. The manual American psychiatrists use, the DSM-5, doesn't list porn or sex addiction at all. The World Health Organization does. Since 2019 its list of diseases, the ICD-11, has included compulsive sexual behavior disorder. So when you hear that the experts say it's fine, ask which experts.
+
+![](images/illustrations/film-which-experts.png){.illustration width=80%}
+
+Then ask what year it is. Expert verdicts move with the times.
+
+- In 1973 the American Psychiatric Association voted homosexuality off its list of mental disorders. The year before, it was on it.
+- In 2013 the same manual renamed gender identity disorder "gender dysphoria." In 2019 the World Health Organization moved its version out of mental disorders altogether, into sexual health.
+- In 1851 a Louisiana doctor named Samuel Cartwright claimed that slaves who ran away were sick. He called the disease drapetomania. It never became real medicine. It was the prejudice of his day dressed up as a diagnosis.
+
+This book won't argue any of those calls. Just notice that the experts keep moving. A verdict that changes with the decade is a reading of the times, not a first principle. You can't build a life on it.
+
+![](images/illustrations/film-weathervane.png){.illustration width=80%}
+
+#### Experts have monsters too {-}
+
+Then ask whose life is backing the advice. Picture a man who finally tells a counselor about his habit. The counselor tells him it's not really that bad. A few sessions later, the counselor is cheering on his idea of a threesome with his girlfriend. Is that medicine? Or is it somebody feeding the same monster, telling him what they tell themselves?
+
+Experts are people. They live in the same world and hear the same pitch. A white coat doesn't keep the Little Monster out. In 2018 the cheating website Ashley Madison surveyed its own members, and among the women, medical workers were the biggest group. That's a company talking about its customers, not a study, so take it lightly. Still, the coat didn't keep them off the site. In a 1977 national survey of American psychologists, about twelve in a hundred of the men admitted sexual contact with their own patients, something their own profession forbids.
+
+![](images/illustrations/doctor-experts-have-monsters-too.png){.illustration width=80%}
+
+Plenty of counselors help men get free, and if you need one, go find one. Just pick one whose life matches the advice.
+
+#### Take the coat off {-}
+
+So listen to your doctor about your body. On right and wrong, a white coat is just a coat. A verdict on what's right is an opinion, even when a doctor gives it. It isn't a lab result.
+
+Take the coat off the lie and look at what's left. *It's fine. Keep going.* That's Dr. Scratchmore, and at least his name gives him away. You don't have to argue with him, and you don't have to stop seeing your doctor. Just stop taking moral advice from the coat.
+
+Still, the men who defend the hand have two fair points. They deserve a straight answer.
+
+
+## Previous text of chapters/04-2-the-film-in-your-head.md
+
+### The Film in Your Head {#the-film-in-your-head}
+
+Here's the lie that's left when the screen goes dark.
+
+*It's not porn. It's just me, alone, and nobody gets hurt.*
+
+The men who say it have two fair points, and this book grants both.
+
+First, the Bible never mentions masturbation by name. If you were hoping for a verse that says "you shall not", there isn't one, and this book won't pretend there is. But Jesus didn't need to name the act. He went behind it. In Matthew 5:28 he put the sin in the look and in the heart, and that's where masturbation lives.
+
+Don't take that on faith. Check what's playing while you do it. Almost always, it's a woman. That's a film, and you're the one directing it. Porn is the same film, shot by somebody else and turned up brighter. You've seen through that one on the screen. This is the same picture with the lights down. One plays on a screen, the other plays behind your eyes. The hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself.
+
+![](images/illustrations/worlds-lies-same-film.png){.illustration width=80%}
+
+Now ask who's in it. Not your wife, or she wouldn't need to be imagined. If you have a woman, somebody else is standing in her place. Tell her the truth one night: tonight it starred her best friend. She'd call that cheating, and you'd have nothing to say back.
+
+![](images/illustrations/worlds-lies-her-best-friend.png){.illustration width=80%}
+
+If you're single, it's still a grown man giving his heat and his evening to a woman who doesn't know his name and will never give a thing back. Men have a word for that. It's simping, done alone in the dark.
+
+![](images/illustrations/worlds-lies-simping-alone.png){.illustration width=80%}
+
+So the chain runs straight. The hand needs the film. The film is porn. Porn is a woman who isn't yours. Ask yourself how often it's ever happened with no film at all, and you have your answer.
+
+![](images/illustrations/film-the-chain.png){.illustration width=80%}
+
+The Catholic Church goes further. It teaches that the act is wrong in itself, because sex was made to join a husband and wife. Many Protestant pastors get to the same place through Jesus's words about the look.
+
+Second, the numbers. I have to borrow from porn here, because porn is what gets studied. In one 2017 study of adults who watch porn, nearly nine in ten weren't compulsive in the sense a clinic uses. About one in eight used porn little and still felt great distress over it. If that's you, the war has hurt you as much as the habit. This book means to end both. It doesn't call every man with the habit a clinical addict. Its judgment is moral, not medical. And you didn't pick up a book with this title because you were fine.
+
+It was never just you. There was always a film, and a woman in it who isn't yours.
+
+The good news cuts the same way. Stop running the film, and the hand has nothing to do. None of this is a ban. You can still do it tonight, and nobody's stopping you. Just know who's asking. It's the pipsqueak upstairs, and he's hungry.
+
+![](images/illustrations/film-hungry-pipsqueak.png){.illustration width=80%}
+
+That's the film you make yourself. So why does none of this seem strange to you anymore?
+
+
+## Previous text of chapters/15d-the-back-door.md
+
+### The Back Door {#the-back-door}
+
+> "All things are lawful for me," but I will not be brought under the power of anything.
+>
+> — 1 Corinthians 6:12
+
+"Fine. No porn. But the hand on its own is natural."
+
+That's the knock from the second room, and nearly every man has stood in it. The hand and the orgasm, no screen. The forums write it MO, and men think of it as the mild dose. Plenty of them read every page so far and quietly filed it under porn. The screen was the problem, they figure, not the hand. So a man quits porn and he's proud of it. For him, nothing has changed. He keeps the hand, the way a man gives up whiskey and keeps the beer.
+
+He says it like this. "I'm jerking off, but at least I'm not watching porn."
+
+Listen to that sentence. Nobody says "at least" about a thing he's glad of. He says it about a thing he's defending.
+
+What changed upstairs? Nothing. The Little Monster got his dinner. He can't tell a banquet from a sandwich, and he'll bang just as loud tomorrow. Men call it mild. A drunk on beer is still a drunk.
+
+The hand needs no screen, no woman and no money. Just a man alone for five minutes. It was the first thing the habit ever took from most men, and they figure it'll be the last to go.
+
+Its lie is different from the screen's. The screen says, "This is exciting." The hand says, "This is nothing." Natural. Free. Nobody gets hurt. Maintenance, like trimming your nails.
+
+Some men in the church at Corinth, a Greek city, had a slogan like that: "All things are lawful for me." Paul granted them the slogan, and then answered it: "but I will not be brought under the power of anything."
+
+One man quit porn twice, and went back twice. Both times, he said, masturbation was what led him back.
+
+Not hard to see how. The hand never works alone. Something's always playing while it happens. A memory, a face from the feed, a woman from the elevator. The hand is where the look and the thought turn into the act. For the man who quit porn, the film is usually porn.
+
+Men have a name for the pictures stored in the head for this. The spank bank. A man who draws on it is still watching porn. He's just moved the screen inside his skull. It's the same thing, made at home.
+
+![](images/illustrations/back-door-rolled-and-factory-cigarettes.png){.illustration width=80%}
+
+
+And a memory wears thin. So the hand goes shopping for a stronger film, and it knows exactly where that film is kept. The man bolted the front door and left the back door wide open. Now he's shocked to find the same old pest in his kitchen.
+
+![](images/illustrations/back-door-wide-open.png){.illustration width=80%}
+
+Even if your hand never leads you back to the screen, the trade is the same. You ease an itch for ten minutes, and the easing sets it going again.
+
+So what has the hand really been paying you all these years?
+
+The finish feels good. Nobody denies it. But look at what the good feeling is made of. Mostly it's the itch stopping, and the last time started that itch. The rest is a few sweet seconds, like sugar, paid for before and after. For ten minutes a man feels the way the man who never does it feels all day. That's the whole paycheck.
+
+Then there's what the hand teaches. A body learns that desire is something to dump fast, alone, with nobody to answer to. A man practices that for fifteen years. Then he marries, and the lesson comes along on the honeymoon.
+
+And if he never marries, he's still spent his best hours alone behind a locked door.
+
+"But it's only me now. Nobody else is hurt." Then look at the one man who is. He's the man this whole book is about. His evenings go to it. His word goes, every time he says "never again". The push that would've sent him across a room to talk to a woman goes down the drain. "Only me" is no small thing to lose.
+
+The world calls this self-love. Some love. It needs the door locked and leaves you feeling worse.
+
+Here's a test to carry through the rooms that are left. Ask of anything you do, is this a gift, with a person at the other end? Or is it a hit I'm taking? A gift is given to someone, and you stay. A hit is taken, and you leave. The hand gives nothing to anyone.
+
+![](images/illustrations/backdoor-gift-or-hit.png){.illustration width=80%}
+
+The hand isn't the harmless one. It holds the door open for all the rest.
+
+The terms at this door are the same as at the first. No vow, no count. Has the hand ever paid you anything but relief from its own itch? If not, there's nothing in this room either, and the door is shut.
+
+That leaves the wanting itself. It was behind the screen and the hand all along. Shut both doors and it doesn't lie down. It goes looking, and it drags the hand back if it can.
+
+The Little Monster picks up his blanket and moves down the hall. "I'm looking, but at least it isn't porn."
+
+
+## Previous text of chapters/04b2a-the-dirty-house.md
+
+### The Dirty House {#the-dirty-house}
+
+> "They, having become callous, gave themselves up to lust, to work all uncleanness with greediness."
+>
+> — Ephesians 4:19
+
+*It's normal. Everybody watches this stuff.*
+
+That's what a man says after he's lived with a smell too long. Here's how a whole world gets used to one. In the 1990s Procter & Gamble, the company behind Tide and Pampers, made a spray that wiped out bad smells. It was built to destroy smells, not just cover them up. The company was sure it would sell like crazy.
+
+It didn't sell.
+
+So the company sent people into homes to find out why. One woman's house stank of her cats. The visitors could barely breathe in the living room. She couldn't smell a thing. She'd lived in it so long that her nose had quit reporting it.
+
+That's the whole story of the spray, called Febreze. The people who needed it most couldn't smell what they needed it for. The company learned that people get used to the smells in their own homes. They stop noticing them, even when the smell would make a guest gag.
+
+![](images/illustrations/dirty-house-cat-lady-sniffs.png){.illustration width=80%}
+
+#### The house you live in {-}
+
+Now sniff your own house. Not the one with your name on the mailbox. The one in your head, where the Little Monster lives. Here's what the world carries into it on a normal evening:
+
+- A music video where a singer dances on a church altar.
+- A halftime show the whole family watches, and you can't tell if it's a concert or a strip club.
+- An ad for burgers sold by a woman in her underwear.
+- A video game where the sex scenes come with the price of the game.
+- A teen drama where high-school characters get sex scenes.
+- A feed that serves you a stranger in a bikini between your cousin's wedding and the weather.
+
+Your grandfather would have walked out of that house holding his nose. You eat dinner in it.
+
+You don't smell it. Most of us don't. That's not because the house is clean. It's because you've lived in it your whole life.
+
+#### Past feeling {-}
+
+The Bible has a word for this. Paul describes people who "having become callous, gave themselves up to lust." The old King James Bible puts it more sharply: they were "past feeling."
+
+A callus is hard, thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
+
+The prophet Jeremiah, writing about six hundred years before Jesus, said the same of his own people. They did disgusting things, and "neither could they blush."
+
+You don't need the Bible to believe this one. Anyone who's worked in a slaughterhouse, an emergency room or a sewer knows it. The first day turns your stomach. By the third month you eat lunch there. Your senses didn't decide the place got cleaner. They just gave up telling you.
+
+#### The man who lingered {-}
+
+There's an old story about a man named Lot. In Genesis, the first book of the Bible, he moved his family to Sodom, a city famous for its filth. Peter, one of Jesus's closest friends, wrote that Lot was "tormented in his righteous soul from day to day with seeing and hearing lawless deeds."
+
+Tormented. Day after day. He hated what he saw.
+
+He stayed anyway.
+
+Look at what the years there did to him. One night a mob surrounded his house, demanding the two visitors staying under his roof. They were angels, though the mob didn't know it. Lot went out to stop them. And to calm the crowd down, he offered them his own two daughters instead.
+
+A father said that. That's how far the city had bent a man who hated it.
+
+Then the morning came when the city was going to burn. Two angels told him to grab his family and run. Here's what Genesis says Lot did next:
+
+> "But he lingered."
+
+The angels had to grab him by the hand and drag him out.
+
+![](images/illustrations/dirty-house-lot-lingers.png){.illustration width=80%}
+
+That's what living in a dirty house does to a man. First it disgusts him. Then it bores him. Then he can't see why anyone would leave.
+
+#### How your nose got switched off {-}
+
+You weren't born numb. You were trained, one step at a time, by a world that does better when you're numb, and every step was sold as no big deal.
+
+Here's how the training works. A stage puts on something shocking. People gasp. Ten years later it's wallpaper, so the next stage has to go further to get the same gasp.
+
+One example says it all. In 1989 the pop superstar Madonna released a music video called "Like a Prayer." It had burning crosses, and a church scene with bleeding wounds on her hands like Jesus's on the cross. The Vatican, the Pope's own government, condemned it. Pepsi had paid her five million dollars for a commercial. After the protests, it pulled the commercial off the air.
+
+In 2023 Pepsi aired that same commercial again, at the MTV Video Music Awards, a big TV night for pop music. This time nobody blinked.
+
+The commercial hadn't changed in thirty-four years. The audience had.
+
+And the ladder kept climbing. In 2024 the opening ceremony of the Paris Olympics went out to the whole world. In one scene, drag performers posed along a long table. Millions saw a mockery of the Last Supper, Jesus's final meal with his disciples the night before he died, as Leonardo da Vinci famously painted it. The organizers said it was meant to be a feast for Dionysus, the Greek god of wine. Church leaders in France, and plenty of people who never set foot in church, didn't buy it, and the organizers said sorry to anyone they'd offended. Either way, it went out on a show families sit down to watch together. It's hard to picture that a generation ago.
+
+The world trained you, yes. But nobody else carried those plates up the stairs. You did that yourself, every time. Which means you can stop.
+
+![](images/illustrations/dirty-house-the-shock-ladder.png){.illustration width=80%}
+
+#### Fresh air {-}
+
+Here's the good news, and it's very good.
+
+Walk out of a smelly house for a weekend, and come back. The smell hits you at the door. Your nose wasn't broken. It was only asleep.
+
+The same thing happens to a man who stops feeding the Little Monster. He's the one banging on the floor until you carry up his dinner. Stop the meals, and something strange happens downstairs too. Your nose comes back.
+
+Many men who quit say it surprised them. The billboard they never noticed now looks loud and strange. The music video looks desperate. The show they used to have on in the background makes them reach for the remote. One woman who gave up porn wrote that she hadn't realized how much of it was all around her, until she stopped.
+
+Nobody had to scrub the world for them. They just stopped breathing it in on purpose.
+
+You don't have to fight anything, and you don't have to hide from the world. Just do one thing as you go about your week. Sniff. Notice what's on the screen in the restaurant, the ad before the video, the song in the store. Ask yourself whether your grandfather would have called it normal.
+
+![](images/illustrations/dirty-house-door-open-fresh-air.png){.illustration width=80%}
+
+*Normal* turns out to mean you've stopped smelling it. The window's right there, whenever you want the air.
+
+You'll start to smell it. And once you smell it, you'll want to know who keeps tracking it in.
+
+Some of them are proud of it.
+
+
+## Previous text of chapters/04b2b-mud-on-purpose.md
+
+### Mud on Purpose {#mud-on-purpose}
+
+> "Woe to those who call evil good, and good evil; who put darkness for light, and light for darkness; who put bitter for sweet, and sweet for bitter!"
+>
+> — Isaiah 5:20
+
+Some dirt gets in by accident. You forget to wipe your feet. Some gets carried in by a man who looks you in the eye, stamps his boots on your carpet and grins.
+
+Most of us wave it off.
+
+*It's just a show. Nobody means anything by it.*
+
+So look at the boots and decide for yourself whether anybody means anything. Every one is on the record.
+
+#### The boots on the carpet {-}
+
+- In 2021 the rapper Lil Nas X releases a music video set in hell, built around seducing Satan. It gets thirty-eight million views in three days. An art company called MSCHF sells 666 pairs of matching "Satan Shoes," each with a drop of human blood in the sole. They sell out in under a minute.
+- In 2023, at the Grammys, Sam Smith and Kim Petras sing "Unholy," with devil horns, cages and flames.
+- In 2023 the singer Sabrina Carpenter films a music video inside a Catholic church in Brooklyn, with coffins in the aisle. The bishop says he's "appalled." He takes away the pastor's power to run the parish, and holds a special Mass to restore the church. Carpenter answers with a joke on her own last name: "Jesus was a carpenter."
+- In 2026 Netflix releases a show called *The Body*, about teenage girls at a Catholic high school, full of sex and a mock satanic ritual. Even the episode titles mock God. It turns Communion, the bread Catholics believe becomes the body of Christ, into a dirty joke, and treats the cross as a costume. By November 2026 nearly 170,000 people have signed a petition asking Netflix to pull it.
+
+![](images/illustrations/mud-boots-on-the-carpet.png){.illustration width=80%}
+
+#### Why the holy things? {-}
+
+Notice what keeps showing up. Not just bodies. Altars. Crosses. Communion. Satan.
+
+Why drag church into a pop song? Because sex hardly shocks anyone anymore. A stage that wants a gasp needs something people still care about, and there isn't much left. One thing still works: what's holy.
+
+You don't have to believe in anything holy to see why. Even a man with no faith knows that people's churches, funerals and vows matter to them. Poke at those and you get a reaction. A shocked grandmother is free advertising. An angry bishop is a headline. Every outraged post pushes the video higher. A dirty stage once had to hide from church. Now it rents the church.
+
+#### "Do they really believe in Satan?" {-}
+
+Most of them, probably not. This book has no right to guess what's in anyone's heart, and nobody named here has said they worship Satan. Even the Church of Satan, founded in San Francisco in 1966, says its members don't think he exists. When the Grammys put on "Unholy," one of its leaders watched it. His review? "Nothing particularly special." The devil horns didn't even impress the Satanists.
+
+![](images/illustrations/mud-the-monster-at-the-awards.png){.illustration width=80%}
+
+Still, whether the man on stage believes or not, the message never changes. It's the oldest one there is:
+
+- What you were taught is holy is a joke.
+- The rules your grandmother lived by are a cage.
+- Whatever your body wants, give it.
+
+That's not a new idea from a record label. In the Garden of Eden, the serpent told the first woman that God's one rule was keeping something good from her. You don't need to believe the story to see the point. The pitch is old. It's only wearing a better outfit. The singer doesn't have to know whose pitch it is. An actor can read a script without ever meeting the man who wrote it.
+
+#### The gasp was booked {-}
+
+Even the shocks you thought were spontaneous were planned. In 2003, at the MTV Video Music Awards, Madonna kissed Britney Spears and Christina Aguilera, one of the first famous same-sex kisses on a big stage. It was kept secret before the show so the gasp would be real. Whoever's kissing, the people who stage it are selling one thing: your shock.
+
+#### Why pay them? {-}
+
+Picture a comedian whose whole act is mocking your mother's faith and laughing at your wedding ring. Maybe he's funny. Every week he holds out his hand for twenty dollars.
+
+Would you keep paying him?
+
+![](images/illustrations/mud-would-you-pay-him.png){.illustration width=80%}
+
+That's the deal every time you hit play. They want your time, because every hour you watch is an hour they sell. They want your money: the ticket, the subscription, the seventy-dollar game. Most of all they want your attention, because that's what they sell to advertisers. And between the jokes, they're selling the same appetite you've been carrying dinner upstairs to.
+
+#### That's a boot {-}
+
+Paul told the first Christians not to cheer that stuff on, but to expose it. "For it is a shame even to speak of the things which are done by them in secret," he wrote. Today it isn't done in secret. It's done at halftime.
+
+*Just a show*? They booked the gasp and sent you the bill. That's good news, oddly. Something done to you on purpose is easy to stop paying for, once you see it.
+
+You don't have to start a boycott or picket anybody. Watch whatever you like. Just name it in your head when it comes on: that's a boot. You'll be amazed at how little of it you miss.
+
+![](images/illustrations/why-pay-thats-a-boot.png){.illustration width=80%}
+
+There's one more kind of mud. This kind isn't on a stage. It's on your phone right now, pouting at you.
+
+
+## Previous text of chapters/04c-the-best-liar-of-all.md
+
+### The Best Liar of All {#the-best-liar-of-all}
+
+The most persuasive voice in all this is your own, and its favorite line is short.
+
+*I like it. I could stop if I wanted to.*
+
+The world pitches the lies, but it can't close the sale. You do that. A lie you've bought moves in and starts talking in your voice, and that's the Big Monster at his most convincing.
+
+#### The dare {-}
+
+Anyone who's raised the subject with a young man knows how it goes.
+
+You ask him, "You know the only reason you keep doing it is that you can't stop?"
+
+"Nonsense," he says. "I like it. If I didn't, I'd stop."
+
+"Then stop for a month, just to show me."
+
+"Why would I? I like it."
+
+"Stop for a month to show yourself."
+
+"There's no point," he says. "I told you, I like it."
+
+He likes it so much that he won't risk finding out.
+
+Don't take that dare yourself. You know how a month by force goes. Just notice that the man who could stop any time never seems to pick a time.
+
+#### Who guards the plate {-}
+
+Why defend a habit you'd love to be rid of? Fear. Some part of you knows the Little Monster expects feeding, and it dreads the empty, fidgety feeling when he isn't fed. So it guards his plate against every argument, and it uses your voice to do it. Men in the trap aren't weak-willed. They're pouring real strength into guarding the wrong thing.
+
+From now on, treat every word in favor of the habit like a salesman with his foot in your door, your own words included. Smile, nod, and don't sign.
+
+![](images/illustrations/best-liar-foot-in-the-door.png){.illustration width=80%}
+
+That goes for "you need it" and "it's who you are". It goes for the safe version too. "Only in the shower", "only without a screen" and "only on weekends" are all the Big Monster, bargaining for the Little Monster's dinner. Keep asking yourself two questions. "Why am I doing this? Do I actually need to?"
+
+Ask honestly, and you'll find you don't.
+
+#### "Giving up" {-}
+
+Under *I like it* sits a second lie: stopping would mean giving something up.
+
+The world says the man who stops is missing out. Wrong man. It's the man who carries on. He hands over his energy, his time, his confidence and his peace of mind. And what does he get for it? A few good seconds. Then a few minutes of the calm the free man has all day long.
+
+"Giving up" is the lie in two words. It smuggles in a sacrifice, and there's nothing to give up. You'll be throwing out a pest and gaining a great deal. So the phrase is gone, here and now. In this book you don't "give up" the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
+
+#### Without the lie {-}
+
+Say it once more. *I like it. I could stop if I wanted to.*
+
+You don't need to prove you could. You don't need a month of white knuckles to win an argument with yourself. When the time comes, you'll just stop, because there's nothing on the other side worth keeping. Until then, like it all you want. You'll just hear who's talking.
+
+That voice still has some lines left. The world's lies are general. Your own are specific: the habit helps me with this trouble, at this hour.
+
+So let's go through your day and find them.
+
+
+## Previous text of chapters/05-the-times-we-reach-for-it.md
+
+### The Times We Reach For It
+
+> "Come to me, all you who labor and are heavily burdened, and I will give you rest."
+>
+> — Jesus, in Matthew 11:28
+
+The Big Monster isn't one lie. It's a pile of small ones. The world sold you some, you wrote some yourself, and each is tied to a moment in your day.
+
+- "It helps me when I'm stressed."
+- "It's the only way I get to sleep."
+- "It's my reward."
+
+A man who quits by willpower leaves that pile standing. He stops the habit but keeps believing in it. So every bad day and every sleepless night he feels robbed, and sooner or later he goes back for what he thinks is his. We're going to take the pile apart, one occasion at a time.
+
+#### What an urge really is {-}
+
+Start with the urge itself, because fear and the lies work as a team. What does a strong urge actually feel like? A tight chest, jittery hands, a mind that won't settle, no sleep. Now think where else you've felt exactly that. Outside an exam room. Before a job interview. Walking over to speak to a girl you liked. It's anxiety.
+
+Being horny is real, and on its own it's a small thing that comes and goes. Most of the urge is the fear of the urge.
+
+It's the dread of being left wanting and miserable. The Little Monster only taps on the floor. Fear turns the tap into thunder.
+
+![](images/illustrations/times-tap-into-thunder.png){.illustration width=80%}
+
+That's how men can still be pining a year after they stopped. Nothing in the body lasts a year. The pining is all in the head.
+
+#### After a bad day {-}
+
+Stress comes first. Not life's disasters. The ordinary grind. The boss's email lands at ten to five. Then the bill you forgot, the argument in the kitchen, the kids screaming in the back of the car. Somewhere in the afternoon a thought creeps in: *tonight, when everyone's in bed.* You haven't decided anything, and already you're leaning on it.
+
+One man caught himself reaching for porn and saw what he was really after. He wasn't aroused, he said. He was sad. Thousands of men agreed with his next sentence, and it explains a lot of the habit: "I don't know how to handle being sad".
+
+Alok Kanojia, an American psychiatrist who treats porn addiction, says the same of the men who come to him: "people think that it's about sex. They think it's about lust. It's not. It's about emotional regulation." Don't hear that as an excuse. The lust is real, and Jesus named it. But often lust is just the shape the habit takes. The man is using it as a dial on his mood.
+
+You're carrying two loads. One is the day's real trouble. The other is the Little Monster's low tapping, which you're so used to you can't tell it from the first. When you masturbate, the second load lifts for a moment, the total drops, and you feel better. That lift is real. But the email, the bill and the argument are exactly where you left them. Now add the flatness, the short night and one more broken promise. You're tenser than if you'd never had the habit at all.
+
+![](images/illustrations/times-two-loads.png){.illustration width=80%}
+
+So be honest about last time. Did the edge come off? Or did a tantrum just stop for an hour? You can scratch it again tonight if you want. Just picture Dr. Scratchmore at your elbow, cheering.
+
+The habit takes credit for easing a pressure it largely built.
+
+Try a test. You expected the house to yourself for an evening, and then the plans changed. Your wife's night out is canceled, or a roommate comes home early. Remember that flash of irritation, almost panic, far too big for what happened? A free man doesn't get that. The habit put it there.
+
+The habit doesn't steady your nerves. It wears them down. Year after year it takes a little more of your courage, and all the while it tells you it's the only thing holding you together. Get out, and your confidence comes back. A man who isn't hiding anything walks into a room differently.
+
+Jesus invited the tired and the weighed-down: "Come to me, all you who labor and are heavily burdened, and I will give you rest." He doesn't send you off to earn the rest first. You've been taking your burdens to something that hands them back heavier.
+
+#### "I've earned it" {-}
+
+The bad day has a cousin, the good day. "I've worked hard, I've been good, I've earned it." What a prize. No other trophy has to be cleared from your browser history afterward. One coach, who is no preacher, gives the reason it never feels like a prize: "masturbation gives you the reward without the effort". A reward without the effort isn't a reward. It's a bribe, and you pay it yourself, to keep the Little Monster quiet.
+
+Those are the big days. Most of the habit happens on the small ones, in the last hour before sleep.
+
+
+## Previous text of chapters/05b-in-bed-with-the-phone.md
+
+### In Bed with the Phone {#in-bed-with-the-phone}
+
+If you're like most men, the phone is in your hand before your head hits the pillow. No decision was made. It just starts. Try to remember each time you masturbated last week. You'll recall one or two, the latest or the one you'd waited for, and the rest have vanished. That's how little they meant.
+
+![](images/illustrations/bed-phone-before-the-pillow.png){.illustration width=80%}
+
+"I do it when I'm bored." But boredom is a state of mind. Give a man a dead engine to rebuild and he can go for days without a thought of it. Now leave him on a bed with nothing to do and a screen full of half-dressed strangers. Nothing stands between him and the Little Monster's tapping. He isn't bored and then tempted. He's itchy, and with nothing to distract him, he notices.
+
+![](images/illustrations/bed-engine-never-bored.png){.illustration width=80%}
+
+Dr. Kanojia says that in his experience the number one cause of relapse isn't strong emotion. It's boredom. His reason takes one line: "if you've got a gap in your day porn will fill it".
+
+One of the Bible's worst falls began in an empty hour. David, Israel's king, stayed home while his army was away at war, and one idle evening he was walking on his roof. You know that hour.
+
+Far from curing boredom, the habit breeds it. Afterward you're heavy and dull. You don't call a friend or fix the shelf. You lie there and scroll. Boredom is a signal telling a man to go do something. The habit mutes the signal and keeps the boredom.
+
+#### "It clears my head" {-}
+
+Here the claim flips: now the habit helps you concentrate. You sit down to the essay or the tax return and you're stuck. The itch nags, so you "get it out of the way", go back to the desk, and decide it helped.
+
+It didn't.
+
+It removed a distraction it had planted, and sent you back with a duller head. The man who never had the habit got stuck, stayed in his chair, and got unstuck.
+
+#### The shower and the quiet evening {-}
+
+"It relaxes me."
+
+Does it? You've got a locked door and one ear on the stairs. You clear the history and check the door twice. In the shower you watch the clock, because people are waiting for the bathroom. A relaxed man doesn't behave like that. A burglar does.
+
+![](images/illustrations/bed-not-relaxed.png){.illustration width=80%}
+
+Take the morning shower. It's the habit at its most mechanical: warm water, a locked door, five minutes, same as yesterday. Nothing in you asked for it. The shower asked for it.
+
+Now the evening. A man comes in from work, eats, puts his feet up, and he's content. The man with the habit can't quite be. Another appetite is waiting, and until it's fed he's not fully in the room. He'll hurry the children's bedtime story. He'll be short with his wife for no reason she can find. He'll wait for the house to go to bed. Afterward, for half an hour, he's as calm as other men are all evening.
+
+Men call it the perfect end to the day. It's a debt collector at the door.
+
+![](images/illustrations/bed-debt-collector.png){.illustration width=80%}
+
+Why is a free man relaxed without it? And why can't you relax after a day or two without? Read what men write in the first week of a willpower "streak": pacing, snapping at people, counting the hours. That's a man robbed of the one comfort he believes he has. He's forgotten what ordinary peace feels like.
+
+#### "I can't sleep without it" {-}
+
+For many men this is the last excuse to fall, because the fear feels so practical. "I've got work in the morning. I can't lie awake."
+
+You already know who keeps you awake. The bed is the cue. Lights out is the cue. Every night the Little Monster wakes up just as you lie down, and you can't settle until he's been fed. Then you sleep, and you thank the habit.
+
+The drowsy feeling afterward is real. It's only him going quiet after his dinner, the same him who started banging at lights out. And it's a poor sleeping pill anyway. The session runs long and the scrolling runs longer. At seven the next morning a man drags himself out of bed and blames the mattress.
+
+When you stop, you may get a few nights when the old cue fires and you lie there awhile. Don't dread them. Lie there and smile. You know what's starving. If you still sleep badly a month from now, that's a different problem, and a doctor is the person to see. But most men are soon sleeping the way they did as boys. David wrote of it in Psalm 4: "In peace I will both lay myself down and sleep, for you, LORD alone, make me live in safety." He says he'll sleep in peace. He doesn't say he'll sleep worn out.
+
+![](images/illustrations/bed-sleeping-like-a-boy.png){.illustration width=80%}
+
+#### Energy {-}
+
+Most men know the flat ten minutes afterward. Fewer notice what the habit does to their energy over years, because it happens so slowly.
+
+The tiredness gets filed under "getting older". Your friends are tired too, so it seems normal. At twenty-eight you talk like an old man and assume drive belongs to teenagers.
+
+Suppose I could lift you out of today and set you down a few weeks after stopping, just for one morning. You'd feel the difference all at once, and that alone would do it. You wouldn't say, "Is this how good it gets?" You'd say, "Had I really sunk that far?" I can't carry you there. You can walk.
+
+I can't prove that difference with a lab report. It's testimony, but it's remarkably consistent. Men say the energy comes back, and many say it starts within days. One condition: if you stop by willpower, feeling deprived, the gloom swallows every gain. Stop this book's way and you get to enjoy each one as it comes.
+
+The phone will be on the nightstand again tonight, and you're free to pick it up. Nobody's guarding it. If the pull comes, that's only him, banging for his dinner. Feed him if you like. Just don't mistake his hunger for yours.
+
+Underneath all of these lies one more.
+
+
+## Previous text of chapters/05c-the-lonely-room.md
+
+### The Lonely Room {#the-lonely-room}
+
+The last occasion is the night a man feels alone. It comes in a small size and a large one.
+
+#### After the date {-}
+
+The date went badly, or nowhere. Or you had a fight with your wife and she's gone to bed with her back to you. You've got the sour ache of a man who's been turned down. Tonight of all nights, you tell yourself, you're owed something. You aren't. Her no is never your excuse.
+
+What the habit offers is company that can't say no, because nobody is there. And each night you take that offer makes a real woman a little harder to look in the eye.
+
+These are the nights you think you'd miss it most. The trick is the same. The habit quieted the Little Monster on a night when he was loud, which guaranteed he'd be loud on the next one.
+
+#### Loneliness {-}
+
+This is the large size, and it lies under most of the others.
+
+You're alone in an apartment or a hotel room, or lying beside a wife who feels a long way off. Nobody to touch, nobody who knows you. And the habit, at least, feels like somebody holding you.
+
+The ache is real, and it's a good ache. You were made for company. "It is not good for the man to be alone" is the first thing God calls not good in the whole Bible. A Catholic speaker passes on a friend's line: "What you really long for is authentic love, but you settled for the counterfeit."
+
+A counterfeit doesn't just fail to pay. It makes you poorer. C.S. Lewis, the Christian writer, answered a letter about this very habit. He said it "sends the man back into the prison of himself, there to keep a harem of imaginary brides." Desire was meant to get you out of yourself. The habit locks you further in. Every time, you finish more alone than you began, in the same empty room with one more thing nobody knows about you. A secret is a wall, and you're building it yourself, one evening at a time, between you and everyone who might love you.
+
+![](images/illustrations/lonely-the-wall.png){.illustration width=80%}
+
+Loneliness is also what breaks the men who quit by gritting their teeth. One man set himself a goal of five years and reached day 280. He had, in his own words, "even lost interest in porn". Then: "I ended up relapsing because I was overwhelmed by extreme loneliness and the feeling that nothing in my life was going right." The porn had gone, and the belief was still standing: that when a man is lonely enough, this is where he goes. That belief is the Big Monster, and no number of days will make it go away. It has to be seen through.
+
+Loneliness is a hunger for people, and the habit feeds it a photograph.
+
+![](images/illustrations/lonely-a-photograph.png){.illustration width=80%}
+
+#### It's the occasion, not the habit {-}
+
+Here's the list: the bad day, the good day, the empty hour, the stuck page, the quiet evening, the sleepless night, the bad date and the lonely room. In every one the habit claimed to help. In every one it only quieted, for a few minutes, a restlessness it had caused. Then it handed your trouble back with interest.
+
+It was never the habit that made those moments bearable. The evening off, the warm shower and the clean bed are good in themselves, and the habit was a tax on them. Take away the need for it, and the good times get better and the hard times get easier.
+
+A man who believes he needs the habit to cope will reach for it every time life leans on him. A man who knows he doesn't need it has nothing left to reach for.
+
+So the next time life leans on you, remember you're allowed. No rule in this book says you can't. Ask one small thing first. Do I need this, or does he? And if you do go up the stairs, listen for Dr. Scratchmore downstairs, yelling "MORE!"
+
+Come to me, Jesus says, and I will give you rest. That's better than relief, and you know the difference. Relief is what you've been buying every night for years, and it has never lasted until morning.

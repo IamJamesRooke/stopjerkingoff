@@ -1,6 +1,6 @@
 # The World It Made {#the-world-it-made}
 
-About sixty years ago, the whole world bought that same sentence: sex can cost nothing. It promised that if everybody believed it, everybody would eat.
+About sixty years ago, the whole world bought one sentence: sex can cost nothing. It promised that if everybody believed it, everybody would eat.
 
 Look at what it actually served, and you can end up believing a new lie. It goes like this.
 
@@ -57,8 +57,6 @@ Say it again and listen to how it sounds now. *The women all went to a few men, 
 The first half is partly true. The second half is the world talking. You don't need a share of the feast it promised. You need one woman, one table, and to be a man worth sitting at it. None of that is on a screen.
 
 And nobody's forcing you. The screen will still be there if you want it. You'll just know what it is: a picture of food, sold by the world that promised you a meal.
-
-Those are the lies about the screen. Say you're convinced, and you never open another video. The world has one more set of lies waiting, about what a man does on his own.
 
 <!-- 2026-11-22 NEW CHAPTER (James: 'Men need to see how the lie of lust has destroyed other men and society as a whole'). Research dossier: research/society-dossier-2026-11-22.md. The chapter states plainly that the researchers do not blame porn; it argues only that lust's promise was not kept. CHECK EACH QUOTATION AND FIGURE AGAINST ITS PAGE BEFORE PRINT.
 

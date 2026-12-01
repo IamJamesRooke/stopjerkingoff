@@ -69,7 +69,7 @@ It works on the woman in the video too. Someone got paid to point a camera at he
 
 ![](images/illustrations/why-scroll-on.png){.illustration width=80%}
 
-One question is left. Who keeps putting it in front of you?
+Take the phone away and the excuse only changes. There's a film in a man's own head. "Fine. No scroll. But what goes on in my own head is nobody's business. A thought isn't cheating."
 
 <!-- 2026-11-26 NEW CHAPTER (James: 'When you see a girl sexualizing herself on Instagram, your reaction should be, why are you doing that, with that stupid duck face and generic Carpe Diem message. Just be nice. Just be normall. Just put some clothes on. Find a nice guy. Have a family. Stop doing weird stuff like that for attention.' And: 'make it funny by having the monster try to look sexy but be gross at the same time'). James's list is kept nearly word for word, in bullet points. Tone: pity, not contempt (book rule: say once that women can manipulate, then return to what the man can change). The Little Monster does not speak; he only poses in the picture. No outside sources. -->
 

@@ -1,58 +1,64 @@
-# The Times We Reach For It
+# After a Bad Day {#after-a-bad-day}
 
-> "Come to me, all you who labor and are heavily burdened, and I will give you rest."
->
-> — Jesus, in Matthew 11:28
+The world sold you its lies. You wrote some yourself, and each one is tied to an hour of your day. Start with the hour after a bad one.
 
-The Big Monster isn't one lie. It's a pile of small ones. The world sold you some, you wrote some yourself, and each is tied to a moment in your day.
+*It takes the edge off. I need it to function.*
 
-- "It helps me when I'm stressed."
-- "It's the only way I get to sleep."
-- "It's my reward."
+## What the edge is {-}
 
-A man who quits by willpower leaves that pile standing. He stops the habit but keeps believing in it. So every bad day and every sleepless night he feels robbed, and sooner or later he goes back for what he thinks is his. We're going to take the pile apart, one occasion at a time.
+It's not life's disasters that send you upstairs. It's the ordinary grind. The boss's email lands at ten to five. Then the bill you forgot, the argument in the kitchen, the kids screaming in the back of the car.
 
-## What an urge really is {-}
+Somewhere in the afternoon a thought creeps in. *Tonight, when everyone's in bed.* You haven't decided anything, and already you're leaning on it.
 
-Start with the urge itself, because fear and the lies work as a team. What does a strong urge actually feel like? A tight chest, jittery hands, a mind that won't settle, no sleep. Now think where else you've felt exactly that. Outside an exam room. Before a job interview. Walking over to speak to a girl you liked. It's anxiety.
+One man caught himself reaching for porn and saw what he was really after. He wasn't aroused, he said. He was sad. He wrote it down online, and thousands of men agreed with his next sentence: "I don't know how to handle being sad".
 
-Being horny is real, and on its own it's a small thing that comes and goes. Most of the urge is the fear of the urge.
+Alok Kanojia, an American psychiatrist who treats porn addiction, says the same of the men who come to him: "people think that it's about sex. They think it's about lust. It's not. It's about emotional regulation."
 
-It's the dread of being left wanting and miserable. The Little Monster only taps on the floor. Fear turns the tap into thunder.
+Don't hear that as an excuse. The lust is real. But often lust is only the shape the habit takes. The man is using it as a dial on his mood.
+
+## Tap into thunder {-}
+
+What does a strong urge feel like at the end of that day? A tight chest. Jittery hands. A mind that won't settle.
+
+Now think where else you've felt exactly that. Outside an exam room. Before a job interview. It's anxiety.
+
+Being horny is real, and on its own it's a small thing that comes and goes. A good part of the urge is the fear of the urge. It's the dread of being left wanting and miserable. The Little Monster only taps on the floor. Fear turns the tap into thunder.
 
 ![](images/illustrations/times-tap-into-thunder.png){.illustration width=80%}
 
-That's how men can still be pining a year after they stopped. Nothing in the body lasts a year. The pining is all in the head.
+## Did the edge come off? {-}
 
-## After a bad day {-}
+So you go up, and for a moment you feel better. That lift is real.
 
-Stress comes first. Not life's disasters. The ordinary grind. The boss's email lands at ten to five. Then the bill you forgot, the argument in the kitchen, the kids screaming in the back of the car. Somewhere in the afternoon a thought creeps in: *tonight, when everyone's in bed.* You haven't decided anything, and already you're leaning on it.
-
-One man caught himself reaching for porn and saw what he was really after. He wasn't aroused, he said. He was sad. Thousands of men agreed with his next sentence, and it explains a lot of the habit: "I don't know how to handle being sad".
-
-Alok Kanojia, an American psychiatrist who treats porn addiction, says the same of the men who come to him: "people think that it's about sex. They think it's about lust. It's not. It's about emotional regulation." Don't hear that as an excuse. The lust is real, and Jesus named it. But often lust is just the shape the habit takes. The man is using it as a dial on his mood.
-
-You're carrying two loads. One is the day's real trouble. The other is the Little Monster's low tapping, which you're so used to you can't tell it from the first. When you masturbate, the second load lifts for a moment, the total drops, and you feel better. That lift is real. But the email, the bill and the argument are exactly where you left them. Now add the flatness, the short night and one more broken promise. You're tenser than if you'd never had the habit at all.
+But look at what lifted. You were carrying two loads all day. One was the day's real trouble. The other was his tapping, which you're so used to that you can't tell it from the first. The tapping stopped. The email, the bill and the argument are exactly where you left them.
 
 ![](images/illustrations/times-two-loads.png){.illustration width=80%}
 
-So be honest about last time. Did the edge come off? Or did a tantrum just stop for an hour? You can scratch it again tonight if you want. Just picture Dr. Scratchmore at your elbow, cheering.
+Now add the flat ten minutes, the short night and one more broken promise. You end the night with more to carry than you started with.
 
-The habit takes credit for easing a pressure it largely built.
+Be honest about last time. Did the edge come off? Or did a tantrum just stop for an hour?
 
-Try a test. You expected the house to yourself for an evening, and then the plans changed. Your wife's night out is canceled, or a roommate comes home early. Remember that flash of irritation, almost panic, far too big for what happened? A free man doesn't get that. The habit put it there.
+## "I need it to function" {-}
 
-The habit doesn't steady your nerves. It wears them down. Year after year it takes a little more of your courage, and all the while it tells you it's the only thing holding you together. Get out, and your confidence comes back. A man who isn't hiding anything walks into a room differently.
+Some men say they need it to think straight. You sit down to the tax return, and you're stuck. The itch nags, so you "get it out of the way", go back to the desk, and decide it helped.
 
-Jesus invited the tired and the weighed-down: "Come to me, all you who labor and are heavily burdened, and I will give you rest." He doesn't send you off to earn the rest first. You've been taking your burdens to something that hands them back heavier.
+It removed a distraction it had planted, and sent you back with a duller head. The man who never had the habit got stuck, stayed in his chair, and got unstuck.
 
-## "I've earned it" {-}
+Try a test. You expected the house to yourself for an evening, and then the plans changed. Your wife's night out is canceled, or a roommate comes home early. Remember that flash of irritation, almost panic, far too big for what happened?
 
-The bad day has a cousin, the good day. "I've worked hard, I've been good, I've earned it." What a prize. No other trophy has to be cleared from your browser history afterward. One coach, who is no preacher, gives the reason it never feels like a prize: "masturbation gives you the reward without the effort". A reward without the effort isn't a reward. It's a bribe, and you pay it yourself, to keep the Little Monster quiet.
+A canceled evening doesn't do that to a man. The habit put it there.
+
+It doesn't steady your nerves. It keeps them on edge. And all the while it tells you it's the only thing holding you together.
+
+A man who isn't hiding anything walks into a room differently. That's the edge you've been looking for, and it was yours before any of this started.
+
+If he bangs after tomorrow's bad day, you can go up. Nobody's stopping you. Just ask the question on the way back down the stairs.
 
 Those are the big days. Most of the habit happens on the small ones, in the last hour before sleep.
 
-<!-- SOURCES (Chapter 5): every quote below is from the research files; check each against its page before publishing.
+<!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). This file was The Times We Reach For It. It is now After a Bad Day. ONE LIE, in the reader's words: 'It takes the edge off. I need it to function.' This is James's own two-in-the-morning lie from the proof loop (11-24: 'trying to get the edge off, I know it's a lie'); his question 'did you take the edge off, or give in to a tantrum?' has its home here. 'It clears my head' moved in from In Bed with the Phone as 'I need it to function' (a cold reader of the outline asked for that lie). Previous text is saved whole in editorial/PARKING.md. Parked: the Matthew 11:28 epigraph and paragraph (The Lonely Room keeps 'Come to me' at the end of the part); the opening pile-of-lies paragraph; 'I've earned it' with the coach's line (The Easy Method owns that lie); 'pining a year later'. The source notes of the old file are carried over below; check every quotation against its page before print. -->
+
+<!-- CARRIED OVER from chapters/05-the-times-we-reach-for-it.md (some items below are no longer quoted in the body):  SOURCES (Chapter 5): every quote below is from the research files; check each against its page before publishing.
 - "I am fed up of constantly doing it under pressure and stress." — Michael, Covenant Eyes comments, 2 Jan 2015, https://covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-4
 - "it's not that I'm horny I'm just depressed sad and I need dopamine" / "I don't know how to handle being sad" — YouTube commenter under Nick Jones, "How I Defeated Lust After 19 Years Of Struggling", https://www.youtube.com/watch?v=vKgjvAP-zrQ (research/round2/sources-log.md) (5K likes on 2026-11-14; full comment: "I almost relapsed what I've realised that it's not that I'm horny I'm just depressed sad and I need dopamine I usually look at porn when something bad happens I don't know how to handle being sad"). This replaces the r/NoFap thread title "I fap because my life is f***ed up", which was unverifiable.
 - "You can stop tomorrow, but not today. Today you feel you deserve it." — NoFap forum, "A Message to the World (8 months clean)", 11 Feb 2019, https://forum.nofap.com/index.php?threads/a-message-to-the-world-8-months-clean.215415/ (research/round2/sources-log.md)
@@ -80,21 +86,3 @@ Those are the big days. Most of the habit happens on the small ones, in the last
 - "At evening, David arose from his bed and walked on the roof of the king's house." — 2 Samuel 11:2 (WEB), first sentence; checked against the WEB text in research/round4/findings.md. The chapter "Fit for Service" quotes verses 1-2 at length.
 - Scripture (World English Bible): Matthew 11:28; Psalm 4:8; Genesis 2:18 (the clause "It is not good for the man to be alone"). Psalm 4:8 is word for word from the World English Bible text used for every verse check in this book ("for you, Yahweh alone"; set 2026-11-17).
 -->
-
-<!-- 2026-11-19 quote clean-up (James): attributions that added nothing were cut and the point is now made in the book's own voice. The sources listed above still stand behind those points. -->
-
-<!-- 2026-11-20 whole-book pass (James: humor that shows how ridiculous the thing is; trim about 5%, cutting redundancy and keeping intended repetition). Exact changes are in the report sent to James. -->
-
-<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Some sections of this chapter moved to the chapters that follow it; their source notes stay listed here. -->
-
-<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
-
-<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
-
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
-
-<!-- 2026-11-24 PROOF LOOP (James, 2 a.m., high stress: 'trying to get the edge off, I know it's a lie'; wants a reminder beside the no-cutting-down rule: did you really get the edge off, or give in to the monster's tantrum?). Same question closes the stress answer here. -->
-
-<!-- 2026-11-28 MAP PASS (James at ch15: confused by the metaphors; 'make 15 onward as good as you can'). Terms made consistent with chapter 6's map: the Big Monster is believed lies in your voice; the world sells some lies and you write some. -->
-
-<!-- 2026-11-28 (James: the quack doctor image sticks; name him and give light reminders; DSM-5 vs ICD-11; a counselor who said it wasn't that bad and cheered a threesome idea, told as an anonymous archetype). Dr. Scratchmore named in The World's Lies and called back here. ICD-11 6C72 Compulsive sexual behaviour disorder (WHO, adopted 2019); DSM-5 (2013) has no porn or sex addiction diagnosis. -->

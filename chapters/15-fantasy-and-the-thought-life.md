@@ -44,7 +44,7 @@ AND HE CALLS IT BEING FREE!
 
 Same question again. Has the feed ever given you anything but the itch for the next swipe? If not, there's nothing in this room, and the door is shut.
 
-Take the phone away and the excuse only changes. There's a film in a man's own head. "Fine. No scroll. But what goes on in my own head is nobody's business. A thought isn't cheating."
+Before the second look, there's one question worth asking.
 
 <!-- SOURCES (Chapter 15): every quote below is from the research files; check each against its page before publishing.
 - "sends the man back into the prison of himself, there to keep a harem of imaginary brides." / "this harem, once admitted, works against his ever getting out and really uniting with a real woman." / "The danger is that of coming to love the prison." — C.S. Lewis, letter to Keith Masson, 1956 (Collected Letters, vol. 3), fragments as quoted at https://www.pintswithjack.com/?p=341 and https://www.catholiceducation.org/en/marriage-and-family/sexuality/c-s-lewis-on-lust-women-and-masturbation.html (in copyright: three short fragments, do not extend; the first was also used in Chapter 5; the sentences between them are paraphrase from research/more-sources.md; the full letter was not read)

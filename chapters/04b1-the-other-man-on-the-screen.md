@@ -12,11 +12,11 @@ You're not in that room. You're outside it, alone, pants around your ankles, wat
 
 Say out loud what the habit has trained you to do. It's trained you to get excited watching another man with a woman. Night after night, his body is in the middle of your screen. Had you ever put it that way?
 
-Look at how the camera works. It isn't filming her for you. It keeps cutting back to him, and to the one part of him it was hired to film. That's what you're staring at when you get going. Another man's equipment, from every angle, and you on the couch standing at attention for it.
+Look at how the camera works. It isn't filming her for you. It keeps cutting back to him, and to the one part of him it was hired to film. That's what you're staring at when you get going. Another man's equipment, from every angle, and you on the couch getting fired up over it.
 
 Try telling your buddies. "What'd you do last night?" "Watched some guy's privates for twenty minutes. Really got me fired up." You'd never live it down. And yet that's the evening, said plainly.
 
-Your buddies would have a word for it, too, and it wouldn't be kind. This book won't use it, because the point isn't who anybody loves. The point is you. If you're a man who likes women, ask yourself the plain question. Is this what you want? Night after night, the habit has had you getting fired up at the sight of another man. You never chose that. It crept in one video at a time, while you thought you were looking at her.
+If you're a man who likes women, ask yourself the plain question. Is this what you want? You never chose it. It crept in one video at a time, while you thought you were looking at her. It says nothing about who you are. It says what the habit trained.
 
 One man said that single thought helped him quit porn. No sermon did it, and no scare. He just couldn't stop seeing it.
 
@@ -24,7 +24,7 @@ Try that in any other part of life. A hungry man goes to a restaurant to watch a
 
 ![](images/illustrations/other-man-watching-a-stranger-eat.png){.illustration width=80%}
 
-A fisherman drives to the lake to watch another man's line. You'd say something was wrong with him.
+You'd say something was wrong with him.
 
 Everything in a man says he should be the one in the story. Porn sits him in the cheap seats and tells him the seat is the prize.
 
@@ -34,7 +34,7 @@ Notice what just happened. You saw the thing clearly for one second, and your fi
 
 It was never you in the scene. And here's the good part: the seat outside the window was never the prize, so leaving it costs you nothing. Sit there as long as you like. You'll just know where you're sitting.
 
-Still, the men who sat there longest will tell you the seat isn't free.
+You've told yourself one more thing about that seat. *It isn't cheating.* Try telling her.
 
 <!-- 2026-11-25 PROOF LOOP, new bite-sized chapter (James: a friend got off porn when he realized he was getting off on watching other men with women; 'seems chapter worthy'). The friend appears as an anonymous 'one man'; no quote is given because none was verified. James's phrase 'beta male' rendered as 'the cheap seats' (evergreen rule, no trendy slang). No outside testimony found and verified for this point; if one turns up, add it with its source. -->
 
@@ -51,3 +51,5 @@ Still, the men who sat there longest will tell you the seat isn't free.
 <!-- 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Varied the close. -->
 
 <!-- 2026-11-30 (James, from a friend: getting hard watching another man is 'borderline gay'; 'so if you're heterosexual, is this what you want?'; 'without making jabs at gay people, it's not the purpose of the book'). One paragraph: the buddies' unkind word is named as unused; the question is put to the reader as what he wants. No label, no jab. -->
+
+<!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). Kept. ONE LIE: 'When I watch, I'm the one in the scene.' Only the closing hook changed, to lead into It Isn't Cheating. -->
