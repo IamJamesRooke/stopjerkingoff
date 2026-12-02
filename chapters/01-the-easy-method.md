@@ -47,7 +47,7 @@ That's why the scare videos and the sermons that rattled the windows never freed
 
 ![](images/illustrations/easy-method-the-cookie.png){.illustration width=80%}
 
-Your reasons work the same way. They say you *ought* to give something up. So part of you goes on believing there's something to give up. A comfort. A treat. An old buddy. You feel like a kid dragged out of the candy store by his ear.
+Your reasons work the same way. They say you *ought* to give something up. So you go on believing there's something to give up. A comfort. A treat. An old buddy. You feel like a kid dragged out of the candy store by his ear.
 
 ## Three questions {-}
 
@@ -89,7 +89,7 @@ Tonight, do three things. None of them is "try harder".
 
 Whatever happens while you read, keep reading.
 
-The stopping comes once, at the end. This book builds to a plain No, and you'll be glad to say it. It's not the old vow. The old vow was a promise made on your own strength, before you understood the trap. This one you'll say with your eyes open. If you pray, you'll say it leaning on God.
+The stopping comes once, near the end. This book builds to a plain No, said out loud to the old liar under the window, and you'll be glad to say it. It's not the old vow. The old vow was a promise made on your own strength, before you understood the trap. This one you'll say with your eyes open. If you pray, you'll say it leaning on God.
 
 Before any of that, a fair question. "No benefits at all" is a big claim from a stranger. You have every right to ask who he is, and how he knows.
 
@@ -155,3 +155,5 @@ Before any of that, a fair question. "No benefits at all" is a big claim from a 
 <!-- 2026-11-23: cold readers: 'bargains' recalled in place; cookie tied to the reasons. -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 3: 'That's real. It's the bait, and you'll see the hook under it.' became 'Bait always does. You'll see the hook under it.' Decision 4: 'and nobody has to know' cut (read as a promise of secrecy, against The Locked Door); pace line added: 'but a chapter or two a day is plenty.' Nothing else touched. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-02 ONE GESTALT (James lifted the lock): 'part of you goes on believing' became 'you go on believing' (no second liar inside); the No is now said to the old liar under the window, matching the Introduction and The Final Step; 'at the end' became 'near the end'. -->

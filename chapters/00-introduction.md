@@ -63,7 +63,7 @@ You know the solution. Stop carrying his dinner up. Starve the little pest, then
 ![](images/illustrations/intro-carry-him-out.png){.illustration width=80%}
 
 
-But you don't. You don't because you think he's bigger and more dangerous than he is. You think he's the dragon. And you don't because part of you believes a lie. The lie says he belongs there. That he's earned his room. That it's his right.
+But you don't. You don't because you think he's bigger and more dangerous than he is. You think he's the dragon. And you don't because you believe a lie. The lie says he belongs there. That he's earned his room. That it's his right.
 
 He hasn't. It isn't.
 
@@ -92,9 +92,33 @@ Every one of them says the same thing: he earns his keep. Even a bargain says it
 
 He hasn't earned a crumb.
 
-Take one. "It helps me sleep." At ten years old you were out cold before your mother shut the door. Nobody helped. Who's been keeping you awake since? He bangs, you feed him, he quits banging, and you drop off. He didn't give you sleep. He stole your sleep, and every night he sells you back a sliver.
+Take one. "It helps me sleep." At ten years old you were out cold before your mother shut the door. Nobody helped. Who's been keeping you awake since? He bangs, you feed him, he quits banging, and you drop off. He didn't give you sleep. He stole your sleep, and every night you buy a sliver of it back with a plate.
 
 The house was quiet before he moved in.
+
+## Who's doing the talking {-}
+
+Here's the strange part. The pest can't talk. He bangs. That's all he's got. So where did all those sentences come from?
+
+The world sells them, and you repeat them. But somebody wrote them first, and he doesn't live upstairs.
+
+He's out in the yard, under your window. The Bible calls him the devil. Jesus called him a liar and the father of lies. He has no key to your house and no hands. All he's got is a voice.
+
+So he throws it. You've seen a ventriloquist, the man on stage who talks without moving his lips, so the dummy on his knee seems to speak. The devil does that trick with your window. Up through it comes his voice, and it lands in your head sounding just like you.
+
+*Go on. You've earned it. Just tonight.*
+
+Don't believe in a devil? Call him the Liar. The lies are real either way, and somebody gets paid every time you believe one.
+
+Don't be scared of him, either. He's a cheap act. Look out the window, and you can see his lips move.
+
+And the pipsqueak upstairs? He's the devil's pet. The devil can't even feed his own pet. He has to talk you into it.
+
+The pet bangs. The devil talks. You carry the plate.
+
+![](images/illustrations/intro-voice-under-the-window.png){.illustration width=80%}
+
+That last part is on you, and it's the best news in this book. He writes the first draft. You sign it. The plate has only ever moved in your hands, so your hands can put it down.
 
 A pipsqueak can't pin a grown man to that bed. The lies pin him there.
 
@@ -102,17 +126,23 @@ A pipsqueak can't pin a grown man to that bed. The lies pin him there.
 
 That's why trying harder never worked. Most methods take him for a dragon. They hand you a sword and shove you up the stairs. The filter, the cold shower, the streak counter: all swords. So there you stand in the doorway, blade shaking, facing a thing you still half believe you need. No man swings hard at that.
 
-This book hands you no sword. It pries the lies loose, one at a time, until you see the Little Monster has nothing you want. A man who sees that doesn't need willpower. It takes no willpower to walk past a bowl of dog food. That man just stops carrying dinner up the stairs.
+Even when you do force him out, he doesn't go far. You still believe he pays rent, so you leave his room made up. He waits on the front step, and by some bone-tired Tuesday he's back upstairs, hungrier than before.
+
+This book hands you no sword. It catches the old liar's lips moving, one lie at a time, until you see the Little Monster has nothing you want. A man who sees that doesn't need willpower. It takes no willpower to walk past a bowl of dog food. That man just stops carrying dinner up the stairs.
 
 Save your grit for something that deserves it. There are mountains to climb and children to raise. This is a pest in a back room. Throw him out, and go climb something.
 
 ## While you read {-}
 
-Throw him out, but not yet. He goes out near the end of the book, and not before. Until then, two rules.
+Throw him out, but not yet. He goes out near the end of the book, and not before.
+
+Here's how it'll go. You'll say one plain No, out loud, to that voice under the window. Then you'll put the plate down, pick up the pest, and carry him out the front door. He can bang and rattle out there all he likes. He can ring your phone. Nobody's answering. With no room to come back to and no dinner coming, he starves.
+
+Until then, two rules.
 
 **First, don't try to quit.** Make no vows. Start no streaks. Delete no apps. Don't cut down. You've done all that before, and here you are. You'll quit once, for good, when the book tells you to. So call off the war.
 
-Feed him as much as you like. Give in to every tantrum. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it. You're waiting on a dirty, sulking little freeloader, and he's treating you like his slave.
+Feed him as much as you like. Give in to every tantrum. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it. You're waiting on a dirty, sulking little freeloader, and he's treating you like his slave. And listen for the sentence that sent you up the stairs. Whose voice was that?
 
 That's not an order. Nobody's telling you to sin. If you've already stopped, stay stopped. If you pray, keep praying. And if your lust is hurting someone else, that part stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law. If you're married, any other woman you flirt with, text or meet. Those can't wait.
 
@@ -120,7 +150,9 @@ That's not an order. Nobody's telling you to sin. If you've already stopped, sta
 
 ## Two in the morning {-}
 
-Now go back to the man in the bed. It's still two in the morning. The phone is face down, and he's staring at the ceiling. Put one thing on the nightstand, right beside the phone.
+Now go back to the man in the bed. It's still two in the morning. The phone is face down, and he's staring at the ceiling. Out under the window, somebody's already working on tomorrow night's line.
+
+Put one thing on the nightstand, right beside the phone.
 
 A button.
 
@@ -215,3 +247,5 @@ SOURCES (Introduction): every quote below is from the research files; check each
 <!-- 2026-11-28 small flow change (James allowed small changes in locked chapters): 'The world sold you some, and it never stops selling.' seeds the world's role that chapter 6 maps. -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 1: 'a girl from high school' became 'a woman you went to high school with'. Decision 2: 'If you pray, keep praying.' added after 'stay stopped'; the married man added to the stops-today list ('If you're married, any other woman you flirt with, text or meet.'). Nothing else touched. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-02 ONE GESTALT (James lifted the lock: 'Everything from start to end must be one gestalt'). The Introduction now sets up what the book delivers. Added 'Who's doing the talking': the devil as father of lies and ventriloquist under the window, with no key and no hands; the skeptic's line; the pet; 'The pet bangs. The devil talks. You carry the plate.'; he writes, you sign. Added to 'Put down the sword': the swept, empty house in one paragraph (force him out while you still believe he pays rent, and he waits on the front step). 'While you read' now previews the final No: one No out loud to the voice, plate down, carry him out the front door, he bangs and rings the phone outside and starves. 'Part of you believes a lie' became 'you believe a lie' (no second liar). The rules gained 'listen for the sentence that sent you up the stairs'. The closing scene gained the devil writing tomorrow night's line. Everything else, including James's lines and the menu, is untouched. -->

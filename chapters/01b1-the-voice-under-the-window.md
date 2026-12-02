@@ -23,13 +23,13 @@ The third is harder to spot. Somebody wrote those reasons.
 
 **The devil.** Jesus called him a liar and the father of lies. The reasons the world sells you, he wrote first.
 
-Picture him out in your yard at night, under your window. He has no key to your house and no hands in it. All he's got is a voice. So he does what a ventriloquist does. That's the man on stage who talks without moving his lips, so his voice seems to come from somewhere else. The devil throws his voice up through your window, and it lands in your head sounding like you.
+He's out in your yard at night, under your window. He has no key to your house and no hands in it. All he's got is a voice, and he throws it like a ventriloquist making a dummy talk. It comes up through your window and lands in your head sounding like you.
 
 That was the sentence on Tuesday.
 
-Don't believe in a devil? Call him the Liar. The lies are real either way. Each one came from somewhere, and somebody gets paid when you believe it. And a line you've heard a thousand times ends up sounding like your own, the way a song from an ad gets stuck in your head.
+Don't believe in a devil? Fine. The lies are real either way. Each one came from somewhere, and somebody gets paid when you believe it. And a line you've heard a thousand times ends up sounding like your own, the way a song from an ad gets stuck in your head.
 
-Don't be scared of him, either. He's a cheap act. Look out the window, and you can see his lips move. Catch him at it, and that lie is finished. He has to start another.
+Don't be scared of him, either. Catch his lips moving, and that lie is finished. He has to start another.
 
 ## His pet, your plate {-}
 
@@ -37,7 +37,7 @@ Don't be scared of him, either. He's a cheap act. Look out the window, and you c
 
 The pet bangs. The devil talks. You carry the plate.
 
-The pet can't talk, and the devil can't carry. Without you, nobody gets fed. The devil can't even feed his own pet. He has to talk you into it. Look who you've been serving. Somebody's pet.
+The pet can't talk, and the devil can't carry. Without you, nobody gets fed. Look who you've been serving all these years. Somebody's pet.
 
 ![](images/illustrations/devil-walks-his-pet.png){.illustration width=80%}
 
@@ -70,3 +70,5 @@ GUARDS, each answering a cold reader: (1) Possession: 'He has no key to your hou
 SOURCES: John 8:44 is given as sense only ('a liar and the father of lies'); the direct quotation 'he is a liar, and its father' was taken out here because the WEB wording could not be checked (no network) and the line stumbled read aloud. The File on You still quotes it in full; CHECK there before print. The prayer-book line (Book of Common Prayer 1662, the Litany) was cut and parked: the one line in the map that was not a picture. The capitals line is James's (11-28). Drawings moved with their text: devil-walks-his-pet, map-pet-devil-plate, empty-house-look-first. The ventriloquist under the window has no drawing of his own yet and deserves the chapter's first. -->
 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only, line fixes from the round 2 cold reviews (log in editorial/devil-merge/review/r2/p1-EDIT.md). THE MOVE IS NOW AT THE WINDOW: 'Look out the window, and you can see his lips move. Catch him at it, and that lie is finished' (the listener had just been told a ventriloquist does not move his lips; a cheap act is one whose lips show), and 'He needs you to take his voice for yours every time, and you can look out the window first' (was 'your signature... read before you sign', a third picture; 'He writes the first draft. You sign it' stays as the blame guard). CAN'T, NOT WON'T: 'The devil is too cheap to feed his own pet, so he talks you into it' became 'The devil can't even feed his own pet. He has to talk you into it' (it contradicted 'the devil can't carry' in the paragraph that states the map; the old line is parked in the log). WHOSE PET: 'He only found a use for it' added after 'That's your own flesh', so 'his pet' can't be heard as 'his, not mine'. SKEPTIC: one sentence added on how a sold line comes to sound like your own (a song from an ad). BLAME: 'it wasn't the itch that walked you back upstairs' became 'you didn't climb the stairs for the itch. You climbed for the reasons' (nothing walks the man). Smaller: 'Those are two old words. Here they are in plain English' cut and the flesh bullet shortened (the answer to 'So who said it?' was delayed by definitions); 'reads them to you' became 'throws them up to you' (he throws his voice, he does not read aloud); 'Keep that straight' cut; 'waiting on' became 'serving' (read as 'waiting for'); 'But surely this is all right' became 'But this one's okay' (nobody's inner voice says 'surely'). No structure changed. -->
+
+<!-- 2026-12-02 ONE GESTALT: the Introduction now introduces the devil and explains the ventriloquist, so this chapter draws the full map without re-explaining the trick; the skeptic's line is varied ('call him the Liar' is said in the Introduction). -->

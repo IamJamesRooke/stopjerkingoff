@@ -271,5 +271,22 @@ def draw_spots(OUT):
     s+=f'<path d="M570,206 L600,206 L604,300 L566,300 Z" fill="#FF5A5F"/><circle cx="586" cy="230" r="10" fill="{YEL}"/>'
     save("slip-devil-changes-costume",s)
 
+
+def draw_intro(OUT):
+    def save(name,s): open(OUT+name+".svg","w").write(s.replace('<g filter="url(#r)"',PAPER+'<g filter="url(#r)"',1)+TAIL)
+    W,H=680,440
+    # Introduction: two in the morning. The pet bangs upstairs, the devil talks from the yard, the man in bed hears it in his own voice.
+    s=floor(head(W,H,"#1F2A5A"),"#fff")+moon(80,64,20)+stars([(170,40),(240,90),(130,150),(330,46)])
+    s+='<path d="M380,410 L380,150 L530,60 L680,150 L680,410 Z" fill="#FFF6E5"/><line x1="380" y1="270" x2="680" y2="270"/>'
+    s+='<defs><clipPath id="up"><rect x="560" y="160" width="90" height="90"/></clipPath><clipPath id="dn"><rect x="410" y="300" width="130" height="90"/></clipPath></defs>'
+    s+='<rect x="560" y="160" width="90" height="90" fill="#FFD23F"/><g clip-path="url(#up)">'+monster(605,252,"bang",0.7,stink=False)+'</g><rect x="560" y="160" width="90" height="90" fill="none"/>'
+    s+='<path d="M570,150 l-10,-12 M605,146 l0,-16 M640,150 l10,-12" stroke-width="4"/>'
+    s+='<rect x="410" y="300" width="130" height="90" fill="#BFE3FF"/><g clip-path="url(#dn)">'
+    s+='<rect x="420" y="352" width="120" height="40" rx="8" fill="#5C7AEA"/><circle cx="452" cy="346" r="18" fill="#fff"/>'+dot(446,344,2.6)+dot(456,344,2.6)+'<line x1="446" y1="354" x2="458" y2="354" stroke-width="3"/>'
+    s+='</g><rect x="410" y="300" width="130" height="90" fill="none"/>'
+    s+=devil(170,410,1.35,"talk","cup")
+    s+=squiggle(222,300,404,330,6,9,"#FFD23F")
+    save("intro-voice-under-the-window",s)
+
 if __name__=="__main__":
-    draw(sys.argv[1]); draw_spots(sys.argv[1])
+    draw(sys.argv[1]); draw_spots(sys.argv[1]); draw_intro(sys.argv[1])

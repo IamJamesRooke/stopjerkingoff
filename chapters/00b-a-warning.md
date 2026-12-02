@@ -37,7 +37,7 @@ You stop every time you finish. For the next sixty seconds you're the most commi
 
 If stopping were the hard part, you'd be done. You've stopped a thousand times.
 
-The trouble comes later. Day three. Day thirty. Day three hundred. You're dead on your feet, or the house is empty for the weekend, and upstairs the banging starts. Then a lie speaks up in your own voice. "Just this once." Once becomes twice, and you're staring at the ceiling again.
+The trouble comes later. Day three. Day thirty. Day three hundred. You're dead on your feet, or the house is empty for the weekend, and upstairs the banging starts. Then a voice from out under the window speaks up, sounding just like you. "Just this once." Once becomes twice, and you're staring at the ceiling again.
 
 Some men don't make it to day three. A nineteen-year-old from a strict Christian home wrote about his first time: "I vowed never to do that again, only to find myself searching for a secret place after a couple of hours."
 
@@ -58,7 +58,7 @@ That picture was painted for you, one lie at a time.
 
 Each of those lies sends you up the stairs with a plate.
 
-And the picture's wrong. He eats only what you carry up. Stop carrying, and the banging dies down. He can't bang forever.
+And the picture's wrong. The pest eats only what you carry up. Stop carrying, and the banging dies down. He can't bang forever.
 
 If you've tried and failed a hundred times, the picture looks proven. One man wrote that he had failed so often he sometimes wondered whether God's grace for him had run out.
 
@@ -111,3 +111,5 @@ It will be easy.
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-11-23: cold readers: 'fishing / Sunday dinner' tripped three; replaced with two questions. -->
+
+<!-- 2026-12-02 ONE GESTALT (James lifted the lock): the day-three lie now comes from the voice under the window, the devil the Introduction just introduced (the chapter's one touch). 'He eats only' named as 'the pest' so the pronoun has one owner. -->
