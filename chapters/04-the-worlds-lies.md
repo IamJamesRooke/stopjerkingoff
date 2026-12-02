@@ -12,7 +12,7 @@ So who's doing the handing?
 
 ## The clerk {-}
 
-Picture the devil at work. Forget the horns and the pitchfork. Picture a clerk in a back office, with a file on every man alive.
+Picture the devil at work. Forget the pitchfork and the flames. Picture a clerk in a back office, with a file on every man alive.
 
 He pulls yours. He reads what you looked at last Tuesday at one in the morning. He knows your weak hour: Sunday night, when the week ahead sits on your chest. He knows which faces stop your thumb and which ones you scroll right past.
 
