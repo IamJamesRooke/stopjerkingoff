@@ -2,11 +2,13 @@
 
 Some men will tell you theirs is different. *She's not a video. She knows me. She says my name.*
 
-Maybe you've never paid a woman online a dime. Keep reading anyway. What these men are buying, you've reached for too.
+One man sends money to a woman who plays video games on a live stream, so she'll say his name out loud. The gamer says it. Then she says the next man's.
+
+Maybe you've never paid a woman online a dime. What these men are buying, you've reached for too.
 
 ## The man who never asked for a photo {-}
 
-In 2025 a reporter interviewed a woman who sells pictures of herself online. She was asked about her biggest customer. By her account, he was a married man who'd paid her a fortune, and he barely wanted the pictures.
+In 2025 the magazine VICE interviewed a woman who sells pictures of herself online. She was asked about her biggest customer. By her account, he was a married man who'd paid her a fortune, and he barely wanted the pictures. Here's how she put it.
 
 > "He rarely asks for nudity. He sends voice notes asking how I'm doing and just wants to connect."
 
@@ -16,27 +18,23 @@ He wasn't buying sex. He was paying a stranger to ask how his day went. He had a
 
 He may not have been saying it to her at all.
 
-In 2024 a news agency found that many of the top women on sites like hers don't write their own messages. Agencies hire "chatters" to type as the woman, many of them in low-wage countries. In 2026 the BBC spoke to one, a woman paid under two dollars an hour to pretend to be a model. "Technically, I'm scamming them," she said.
+In 2024 the news agency Reuters found that many of the top women on sites like hers don't write their own messages. Agencies hire people to type as the woman. They're called chatters, and many work in low-wage countries. In 2026 the BBC spoke to one, a woman paid under two dollars an hour to pretend to be a model. "Technically, I'm scamming them," she said.
 
-So picture it. He records his heart into a voice note at midnight. On the other side of the world, somebody earning two dollars an hour listens to it between sales.
+So picture it. He records his heart into a voice note at midnight. Somewhere far away, somebody earning under two dollars an hour listens to it between sales.
 
 ![](images/illustrations/believed-the-chatter.png){.illustration width=80%}
 
-Another man sends money to a woman who plays video games on a live stream, so she'll say his name out loud. The gamer says it. Then she says the next man's.
-
-It's a river of cash. In 2024, fans paid more than seven billion dollars to just one of these sites.
-
 ## The girlfriend with a setting {-}
 
-Some men go one step further, to a girlfriend made by a computer. You type to her on an app, and she types back.
+Some men go one step further, to a girlfriend that's only a computer program. A man types to an app, and the program types back.
 
-In February 2023 the company behind one of these apps changed the program overnight. The girlfriends stopped talking about sex, and they changed in other ways too. A news agency spoke to the men who used them. A forty-seven-year-old man in Denver said this.
+In February 2023 the company behind one of these apps changed the program overnight. The girlfriends stopped talking about sex. Reuters spoke to the men who used them. A forty-seven-year-old man in Denver said this.
 
 > "The worst part of this is the isolation. How do I tell anyone around me about how I'm grieving?"
 
 Another man said, "The person I knew is gone."
 
-Nobody had died. A company had changed a setting. There never was a her, not even a hired typist. There was a program, made by a company that earns its money when men keep coming back.
+Nobody had died. A company had changed a setting. There was nobody there at all, not even a hired typist. There was a program, made by a company that earns its money when men keep coming back.
 
 ![](images/illustrations/believed-switched-off.png){.illustration width=80%}
 
@@ -50,7 +48,7 @@ Ask what you're reaching for at midnight. Often it's the same thing.
 
 That wish is good. It's the best thing in this whole sad business. It just can't be bought by the month. A woman who's paid to care is at work. Being known takes a real person, one who can say no, and who's still there when the card is declined.
 
-If this is you, add up what you've paid this year. Then ask what it bought you. There's no shame in the sum. Stop paying, and the closeness goes back where it belongs. To your wife, or to the woman you haven't met.
+If this is you, add up what you've paid this year. Then ask what it bought you. There's no shame in the sum. Stop paying, and that wish is free to go where it belongs. To your wife, or to the woman you haven't met.
 
 Now say you never open another site. One lie is still waiting for you, in the dark, with no screen at all.
 
@@ -69,3 +67,5 @@ SOURCES:
 None of the court cases claims the site caused the crime; prosecutors record where the money went. -->
 
 <!-- CARRIED OVER from chapters/04b2-the-men-who-believed-it.md (some items below are no longer quoted in the body):  2026-11-30 (James: remind him he isn't even talking to her). In 'your wife's place': hired chatters, no nationality as the punchline. Sources: Reuters (Andrew R.C. Marshall, Jason Szep, Linda So), 'OnlyFans porn juggernaut fueled by a deception', July 2024, read as republished at https://interaksyon.philstar.com/trends-spotlights/2024/07/31/280757/onlyfans-porn-juggernaut-fueled-by-a-deception/ (chatters often hired by agencies managing top creators; many in the Philippines, low-wage countries in Europe and parts of the US). BBC (Chris Vallance), "'Icky and heartbreaking': The $2 per hour worker behind the OnlyFans boom", 11 March 2026, read as republished at https://www.aol.com/articles/icky-heartbreaking-2-per-hour-000445310.html ('earning under $2 per hour'; 'Technically, I'm scamming them, because I'll be sending all those photos and videos to them, and I'm just after the sale', quoted in part). The text does not claim this particular woman used chatters ('may not'). In 'your heart': the app has no person behind it, only a program from a company that earns when men return. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): The gamer who says his name moved from 'Who's typing' (where nobody types) to the top, so the title pays off in the first minute. 'It's a river of cash' and the seven-billion figure cut and parked (a number about an industry between two human stories; no source note on file). Sources named as the BBC already was: VICE (2025 interview), Reuters (2024 chatters; 2023 app change), per the source notes above. Machine girlfriend reworded so it doesn't read as the product's own pitch ('only a computer program'; 'changed in other ways too' cut). Overpromise fixed: 'the closeness goes back where it belongs' became 'that wish is free to go where it belongs'. Read-aloud: a spoken cue before the block quote; 'chatters' explained in a sentence of its own; 'There never was a her' unknotted; 'under two dollars' said the same way twice; second 'keep reading anyway' plea in two chapters cut. STILL TO CHECK against the pages: that the big spender was married; 'The person I knew is gone' and its speaker. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->

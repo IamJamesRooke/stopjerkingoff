@@ -1,20 +1,22 @@
 # After a Bad Day {#after-a-bad-day}
 
-The world sold you its lies. You wrote some yourself, and each one is tied to an hour of your day. Start with the hour after a bad one.
+The world sold you its lies. Some of them you now say in your own voice, and each one is tied to an hour of your day. Start with the hour after a bad one.
 
 *It takes the edge off. I need it to function.*
 
 ## What the edge is {-}
 
+The edge is the tight, scratchy feeling a hard day leaves in you.
+
 It's not life's disasters that send you upstairs. It's the ordinary grind. The boss's email lands at ten to five. Then the bill you forgot, the argument in the kitchen, the kids screaming in the back of the car.
 
 Somewhere in the afternoon a thought creeps in. *Tonight, when everyone's in bed.* You haven't decided anything, and already you're leaning on it.
 
-One man caught himself reaching for porn and saw what he was really after. He wasn't aroused, he said. He was sad. He wrote it down online, and thousands of men agreed with his next sentence: "I don't know how to handle being sad".
+One man caught himself reaching for porn and saw what he was really after. He wasn't aroused, he said. He was sad. He wrote it down online, and thousands of people agreed with his next sentence: "I don't know how to handle being sad".
 
-Alok Kanojia, an American psychiatrist who treats porn addiction, says the same of the men who come to him: "people think that it's about sex. They think it's about lust. It's not. It's about emotional regulation."
+Alok Kanojia, an American psychiatrist who treats porn addiction, says the same of the men who come to him: "people think that it's about sex. They think it's about lust. It's not." He says it's about handling how they feel.
 
-Don't hear that as an excuse. The lust is real. But often lust is only the shape the habit takes. The man is using it as a dial on his mood.
+Don't hear that as an excuse. The lust is real. But often the man is using it as a dial on his mood.
 
 ## Tap into thunder {-}
 
@@ -22,7 +24,7 @@ What does a strong urge feel like at the end of that day? A tight chest. Jittery
 
 Now think where else you've felt exactly that. Outside an exam room. Before a job interview. It's anxiety.
 
-Being horny is real, and on its own it's a small thing that comes and goes. A good part of the urge is the fear of the urge. It's the dread of being left wanting and miserable. The Little Monster only taps on the floor. Fear turns the tap into thunder.
+Being horny is real, and on its own it's a small thing that comes and goes. What makes it loud is fear. You're afraid of lying there wanting and miserable. The Little Monster bangs with a fist the size of a cat's paw. Up close, it's a tap. Fear turns the tap into thunder.
 
 ![](images/illustrations/times-tap-into-thunder.png){.illustration width=80%}
 
@@ -30,11 +32,11 @@ Being horny is real, and on its own it's a small thing that comes and goes. A go
 
 So you go up, and for a moment you feel better. That lift is real.
 
-But look at what lifted. You were carrying two loads all day. One was the day's real trouble. The other was his tapping, which you're so used to that you can't tell it from the first. The tapping stopped. The email, the bill and the argument are exactly where you left them.
+But look at what lifted. You were carrying two loads all day. One was the day's real trouble. The other was the Little Monster's banging, which you're so used to that you can't tell it from the first. The banging stopped. The email, the bill and the argument are exactly where you left them.
 
 ![](images/illustrations/times-two-loads.png){.illustration width=80%}
 
-Now add the flat ten minutes, the short night and one more broken promise. You end the night with more to carry than you started with.
+Now add the flat, empty ten minutes afterward, the short night and one more broken promise. You end the night with more to carry than you started with.
 
 Be honest about last time. Did the edge come off? Or did a tantrum just stop for an hour?
 
@@ -48,13 +50,13 @@ Try a test. You expected the house to yourself for an evening, and then the plan
 
 A canceled evening doesn't do that to a man. The habit put it there.
 
-It doesn't steady your nerves. It keeps them on edge. And all the while it tells you it's the only thing holding you together.
+It doesn't steady your nerves. It keeps them on edge. And all the while a voice that sounds like yours says it's the only thing holding you together.
 
-A man who isn't hiding anything walks into a room differently. That's the calm you've been looking for, and it was yours before any of this started.
+The calm you've been looking for was yours before any of this started.
 
-If he bangs after tomorrow's bad day, you can go up. Nobody's stopping you. Just ask one question on the way back down the stairs. Did the edge come off?
+If he bangs after tomorrow's bad day, nobody will be standing on the stairs. Nobody's stopping you. Just ask one question before the first step. Last time, did the edge come off?
 
-Those are the big days. Most of the habit happens on the small ones, in the last hour before sleep.
+Those are the bad days. Most of the habit happens on the ordinary ones, in the last hour before sleep.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). This file was The Times We Reach For It. It is now After a Bad Day. ONE LIE, in the reader's words: 'It takes the edge off. I need it to function.' This is James's own two-in-the-morning lie from the proof loop (11-24: 'trying to get the edge off, I know it's a lie'); his question 'did you take the edge off, or give in to a tantrum?' has its home here. 'It clears my head' moved in from In Bed with the Phone as 'I need it to function' (a cold reader of the outline asked for that lie). Previous text is saved whole in editorial/PARKING.md. Parked: the Matthew 11:28 epigraph and paragraph (The Lonely Room keeps 'Come to me' at the end of the part); the opening pile-of-lies paragraph; 'I've earned it' with the coach's line (The Easy Method owns that lie); 'pining a year later'. The source notes of the old file are carried over below; check every quotation against its page before print. -->
 
@@ -86,3 +88,5 @@ Those are the big days. Most of the habit happens on the small ones, in the last
 - "At evening, David arose from his bed and walked on the roof of the king's house." — 2 Samuel 11:2 (WEB), first sentence; checked against the WEB text in research/round4/findings.md. The chapter "Fit for Service" quotes verses 1-2 at length.
 - Scripture (World English Bible): Matthew 11:28; Psalm 4:8; Genesis 2:18 (the clause "It is not good for the man to be alone"). Psalm 4:8 is word for word from the World English Bible text used for every verse check in this book ("for you, Yahweh alone"; set 2026-11-17).
 -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): The part's hinge sentence contradicted the map ('You wrote some yourself' against the devil writes them); now 'Some of them you now say in your own voice'. The habit no longer talks: 'it tells you it's the only thing holding you together' became 'a voice that sounds like yours says' (the one light touch here; no ventriloquist retold). Tap and bang reconciled inside the picture: 'The Little Monster bangs with a fist the size of a cat's paw. Up close, it's a tap. Fear turns the tap into thunder'; the two-loads paragraph now says banging. Permission line: 'you can go up... ask on the way back down' built one more feeding into the instruction, two chapters after It Isn't Cheating; now 'nobody will be standing on the stairs. Nobody's stopping you. Just ask one question before the first step.' 'The edge' defined in a line for the reader who doesn't know the idiom. Kanojia's quote now ends at 'It's not.' and the jargon ('emotional regulation') is given as plain sense; 'lust is only the shape the habit takes' cut. 'Thousands of men agreed' became 'people' (likes, sex unknown). 'A man who isn't hiding anything walks into a room differently' cut and parked (the chapter is about stress, not hiding). Close: 'the big days' contradicted the opening ('not life's disasters'); now 'the bad days... the ordinary ones'. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->

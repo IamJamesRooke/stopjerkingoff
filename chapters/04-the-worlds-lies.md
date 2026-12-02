@@ -6,7 +6,7 @@ The flesh supplies the itch. The world supplies the reasons to scratch it.
 
 Most men would swear nobody's selling them anything. *It's my own choice. I choose what I look at.*
 
-Your choice, yes. But every reason you ever had for making it came from somewhere. A song. A site. A joke in the locker room. A voice that said every man does it. You didn't invent one of them. They were handed to you.
+Your choice, yes. But every reason you ever had for making it came from somewhere. A song. A site. A joke in the locker room. A voice that said every man does it. You didn't invent them. They were handed to you, and you kept them.
 
 So who's doing the handing?
 
@@ -28,59 +28,53 @@ He's got it. He has a whole industry of helpers.
 
 The picture that stops your thumb on the feed isn't there by luck. Neither is the video that starts playing on its own at midnight. Putting it in front of you is a job. Somebody has that job, with a desk and a salary.
 
-The porn site, the dating app and the feed all earn the same way. They get paid by the minute you stay. So every extra minute of yours is somebody's target for the quarter.
+The porn site, the dating app and the feed all earn the same way. They earn more the longer you stay. So every extra minute of yours is somebody's target for the quarter.
 
 In 2017 the head of Netflix told his investors who the real competition was. Sleep.
 
-He wasn't joking. Your sleep is the last piece of your day nobody's sold yet.
+He meant it. Your sleep is the last piece of your day nobody's sold yet.
 
 So they keep the file the clerk would have kept. What you click. What you skip. Where your thumb slows down. What hour you show up, and how long you stay.
 
-In 2019 researchers checked thousands of porn sites. More than nine in ten were passing data about their visitors to some other company. A private window made almost no difference.
+In 2019 researchers checked more than twenty thousand porn sites. More than nine in ten were passing data about their visitors to some other company. A private window gave almost no protection.
 
 Then a machine reads the file, tries one thing after another on millions of men, and keeps whatever held them longest.
 
 You think you're choosing. Mostly, you're being served.
 
-Back in the house, it comes to this. You know the Little Monster's menu. They know it better. They run a whole kitchen across town, cooking for him, and delivery is free.
+Back in the house, it comes to this. You know the Little Monster's menu. They know it better. They run a whole kitchen across town, cooking for him, and they deliver to your door all night.
 
 ![](images/illustrations/data-scientists-the-kitchen.png){.illustration width=80%}
 
 ## Who's behind it {-}
 
-The Bible says plainly who runs the sales pitch. John, one of Jesus's closest friends, wrote that "the whole world lies in the power of the evil one." Paul, the apostle, called him "the god of this world", who "has blinded the minds of the unbelieving."
+The Bible says plainly who runs the sales pitch. Paul, the apostle, called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says the devil's work is to blind minds.
 
-Blinded is the word. He doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying.
-
-John's Gospel is his account of Jesus's life, and it records what Jesus called him. Jesus was facing men who wanted him dead, and he told them whose work that was. The devil's. Then he said, "When he speaks a lie, he speaks on his own; for he is a liar, and its father." The lie is the one thing he ever made.
-
-That explains the clerk's last trick. He can't get into your house, and he can't climb your stairs. So he stands under your window with the file and throws his voice, like a ventriloquist. The pitch lands in your head sounding like you. *It's my own choice.*
-
-![](images/illustrations/file-reads-under-your-window.png){.illustration width=80%}
-
-The Little Monster is his pet, and look how he keeps it. He runs a whole kitchen and won't carry one plate. He charges you for the dinner, by the minute, and still makes you carry it up. Some owner.
+Blind is the word. The devil doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying.
 
 Some preachers have a line about him. He doesn't need to destroy a man if he can distract him. A sedated man builds nothing, leads nobody and threatens nothing.
 
+Jesus had a name for the devil too, and his friend John wrote it down. Some men wanted Jesus dead, and Jesus told them whose work that was. The devil's. Then Jesus said, "When he speaks a lie, he speaks on his own; for he is a liar, and its father." The lie is the one thing the devil ever made.
+
+That explains the clerk's last trick. He has no key to your house, and he can't climb your stairs. So he stands in your yard, under your window, with your file open, and throws his voice like a ventriloquist.
+
+He isn't guessing what to say. He's reading from the file. So the line shows up at your weak hour, about the thing you'd pick, in the words you'd use. That's why it fits so well, and that's why you took it for your own. *It's my own choice.*
+
+![](images/illustrations/file-reads-under-your-window.png){.illustration width=80%}
+
+The Little Monster is his pet, and look how he keeps it. He's got a whole kitchen cooking for that pet, and he won't carry one plate. He makes money off the dinner and still talks you into carrying it up. Some owner.
+
 If you don't believe in a devil, call him the Liar and follow the money. The engineers don't have to believe in him either. They only have to hit their numbers, and their numbers go up every time you feed the Little Monster.
-
-## Dr. Scratchmore {-}
-
-The world's advice comes down to one line. Picture a man with a rash. He goes to the doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!"
-
-You'd walk out and find another doctor. That's the world's whole medical advice for this itch, and you've been taking it for years.
-
-![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
 
 ## What it means {-}
 
-Two things.
+So what does all of this mean for you? Two things.
 
-First, go easy on yourself. You weren't weak. You were outnumbered. On one side, a tired man on his couch. On the other, a building full of clever people paid to beat him.
+First, go easy on yourself. You weren't weak. You were outnumbered. You carried the plate, but look who you were up against. On one side, a tired man on his couch. On the other, a building full of clever people paid to beat him.
 
 ![](images/illustrations/data-scientists-outnumbered.png){.illustration width=80%}
 
-Second, their whole machine runs on one thing they can't make. They can cook the dinner and bring it to the door. They can't carry it up the stairs. Somebody in the house still has to believe the Little Monster deserves it.
+Second, their whole machine runs on one thing they can't make. They can cook the dinner and bring it to the door. They can't carry it up the stairs. Somebody in the house still has to believe the pitch and pick up the plate. That's you.
 
 A lie only works while you believe it. Once you see it, it's finished, and there's nothing left to fight.
 
@@ -132,3 +126,5 @@ SOURCES:
 No drawing yet. -->
 
 <!-- 2026-12-02 DEVIL MERGE (James approved): three short paragraphs added under "Who's behind it": John 8:44, the clerk as ventriloquist under the window, the Little Monster as the pet he won't feed. The clerk stays. "Call him the Liar" added to the follow-the-money line. SOURCES: John 8:44 (WEB), quoted: "When he speaks a lie, he speaks on his own; for he is a liar, and its father." Said by Jesus to men who were seeking to kill him (John 8:37, 40). CHECK the wording against the WEB text before print. Before and after: editorial/devil-merge/CHANGES.md. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): The full ventriloquist picture is retold here with what this chapter adds to it: the voice under the window reads from YOUR FILE, which is why the line fits and why the man took it for his own (the opening lie 'It's my own choice' is paid off there). Map fixes: 'You didn't invent one of them' became 'You didn't invent them. They were handed to you, and you kept them' (the man signs and adds lines; no clash with After a Bad Day); 'makes you carry it' became 'talks you into carrying it' (the devil never forces); the plate is handed back at 'outnumbered' and at 'That's you'. Contradiction fixed: 'delivery is free' against 'charges you by the minute'. Facts tightened to the source note: 'earn more the longer you stay'; 'more than twenty thousand porn sites'; 'a private window gave almost no protection'; 'He meant it'. Scripture: 1 John 5:19 cut (three quotes stacked) and parked; 2 Cor 4:4 now quotes only 'the god of this world' and gives the blinding as sense (by ear 'god' was heard as God, and 'the unbelieving' filed the reader as blind before his bridge); pronouns in the John 8:44 lead-in named. John 8:44 WEB wording STILL TO CHECK before print. Preachers' line moved up beside 'never sees what he's carrying'. Dr. Scratchmore's section and drawing MOVED to The Dirty House (the doctor lie), flagged for James since an earlier note called this chapter his home. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->

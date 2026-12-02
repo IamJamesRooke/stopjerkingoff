@@ -10,18 +10,16 @@ It didn't sell.
 
 So the company sent people into homes to find out why. One woman's house stank of her cats. The visitors could barely breathe in the living room. She couldn't smell a thing. She'd lived in it so long that her nose had quit reporting it.
 
-That's the whole story of the spray, called Febreze. The people who needed it most couldn't smell what they needed it for.
+That's why the spray, called Febreze, didn't sell. The people who needed it most couldn't smell what they needed it for.
 
 ![](images/illustrations/dirty-house-cat-lady-sniffs.png){.illustration width=80%}
 
 ## The house you live in {-}
 
-Now sniff your own house. Not the one with your name on the mailbox. The one in your head, where the Little Monster lives. Here's what the world carries into it on a normal evening.
+Now sniff your own house. Not the one with your name on the mailbox. The one in your head, where the Little Monster lives. Here's what drifts into it on a normal evening.
 
-- A music video where a singer dances on a church altar.
-- A halftime show the whole family watches, and you can't tell if it's a concert or a strip club.
+- A football halftime show for the whole family that looks like a strip club.
 - An ad for burgers sold by a woman in her underwear.
-- A teen drama where high-school characters get sex scenes.
 - A feed that serves you a stranger in a bikini between your cousin's wedding and the weather.
 
 Your grandfather would have walked out of that house holding his nose. You eat dinner in it.
@@ -34,37 +32,41 @@ You weren't born numb. You were trained, one step at a time, and every step was 
 
 Somebody puts something shocking on a stage. People gasp. Ten years later it's wallpaper, so the next act has to go further to get the same gasp.
 
-One example says it all. In 1989 the pop star Madonna released a music video with burning crosses in it. She had wounds on her hands like the wounds of Jesus on the cross. The Vatican condemned it. Pepsi had paid her five million dollars for a commercial, and after the protests it pulled the commercial off the air.
+One example. In 1989 the pop star Madonna released a music video with burning crosses in it. She had wounds on her hands like the wounds of Jesus on the cross. The Vatican condemned it. Pepsi had paid her five million dollars for a commercial, and after the protests it pulled the commercial off the air.
 
-In 2023 Pepsi aired that same commercial again. This time nobody blinked.
+In 2023 Pepsi aired that same commercial again, and nobody blinked. The company that ran from her in 1989 now wanted to be seen with her.
 
-Nothing on the tape had changed in thirty-four years. The audience had.
+The song hadn't changed in thirty-four years. The audience had. You don't have to care about crosses. Just notice the size of the gasp.
 
 ![](images/illustrations/dirty-house-the-shock-ladder.png){.illustration width=80%}
-
-Anyone who's worked in a slaughterhouse or a sewer knows how it goes. The first day turns your stomach. By the third month you eat lunch there. The place didn't get cleaner. Your senses just gave up telling you.
 
 Paul, the apostle, had a word for people this happens to. He wrote that they had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
 
 ## "Everybody does it" {-}
 
-So take the sentence apart.
+So take the sentence apart. It's normal. Everybody does it. Even my doctor says it's healthy.
 
 *Everybody does it.* Nearly true. A crowded trap is still a trap. Since when do you take directions from a crowd that's lost?
 
 ![](images/illustrations/worlds-lies-crowded-trap.png){.illustration width=80%}
 
-*It's normal.* Normal turns out to mean common. And common turns out to mean your nose gave up.
+*It's normal.* Normal only means common. And common is exactly what a nose stops noticing.
 
 ## "My doctor says it's healthy" {-}
 
-This one comes with a white coat, so it sounds the most like a fact.
+Now the doctor. That part comes with a white coat, so it sounds the most like a fact.
 
 Take the medical part as true. Medicine says it doesn't hurt your body, and this book won't argue.
 
 But the doctor answered a question you never asked. You didn't ask, "Will this damage me?" You asked, "Why can't I stop? And why do I feel like a smaller man afterward?"
 
 A blood test can't answer that. So keep your doctor, and listen to him about your body. Just don't take "it won't harm your prostate" for "it's doing you good".
+
+The world goes a lot further than your doctor ever did. Picture a man with a rash. He goes to a doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!"
+
+You'd walk out and find another doctor. That's the world's whole medical advice for this itch, and you've been taking it for years.
+
+![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
 
 ![](images/illustrations/doctor-scratchmore-bottle.png){.illustration width=80%}
 
@@ -78,7 +80,7 @@ The same thing happens to a man who stops feeding the Little Monster. Many men w
 
 Nobody had to scrub the world for them. They just stopped breathing it in on purpose.
 
-You don't have to hide from the world, and you don't have to fight it. Just do one thing as you go about your week. Sniff. Notice what's on the screen in the restaurant, and the ad before the video. Ask whether your grandfather would have called it normal.
+You don't have to hide from the world, and you don't have to fight it. Just do one thing as you go about your week. Sniff. Notice what's on the screen in the restaurant, and the ad before the video. One sniff is enough. You don't lean in. Ask whether your grandfather would have called it normal.
 
 ![](images/illustrations/dirty-house-door-open-fresh-air.png){.illustration width=80%}
 
@@ -95,3 +97,5 @@ SOURCES:
 - The woman who gave up porn: The Debrief, reprinted in Grazia, https://graziadaily.co.uk/life/real-life/tried-give-porn-realised-much ('It turns out that my world is littered with porn'). Paraphrased, as its date is unconfirmed.
 - 'Men who quit say' is the common testimony on recovery forums; no single quote is claimed.
 - The list in 'The house you live in' describes kinds of content, not specific named works. The video game line refers to GTA VI (2026), named in the next chapter. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): FACT FIX: the burning crosses were in the music video, not in the Pepsi commercial, so 'Nothing on the tape had changed' proved nothing. Now: Pepsi ran from her in 1989 and wanted to be seen with her in 2023; 'The song hadn't changed in thirty-four years. The audience had.' A plain reason added for the reader who doesn't care about crosses ('Just notice the size of the gasp'). Slaughterhouse paragraph cut and parked (the cat house, the gasp ladder and the callus already show it). The list is three items: the altar video (offends only a believer, and the Madonna story covers it) and the teen drama (a search prompt) cut and parked; the halftime item shortened and given 'football'. Dr. Scratchmore's beat and drawing MOVED HERE from The File on You, under the doctor lie, with a line that keeps the real doctor apart from him; flagged for James. 'the world carries into it' became 'drifts into it' (nothing but the man carries in this book's house). By ear: the sentence is restated before it's taken apart; 'Now the doctor' replaces a line that leaned on the unheard heading. 'common turns out to mean your nose gave up' (didn't follow) fixed. 'That's the whole story of the spray' (it isn't) fixed. 'One sniff is enough. You don't lean in' guards the sniff exercise. The grandfather stays here; the peep show no longer belongs to his day. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->

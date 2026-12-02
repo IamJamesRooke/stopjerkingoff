@@ -10,11 +10,11 @@ You're not in that room. You're outside it, alone, pants around your ankles, wat
 
 ![](images/illustrations/other-man-outside-the-window.png){.illustration width=80%}
 
-Say out loud what the habit has trained you to do. It's trained you to get excited watching another man with a woman. Night after night, his body is in the middle of your screen. Had you ever put it that way?
+Say out loud what the habit has trained you to do. It's trained you to get excited watching another man with a woman. Had you ever put it that way?
 
-Look at how the camera works. It isn't filming her for you. It keeps cutting back to him, and to the one part of him it was hired to film. That's what you're staring at when you get going. Another man's equipment, from every angle, and you on the couch getting fired up over it.
+Look at how the camera works. It isn't filming her for you. It keeps cutting back to him, and to the one part of him it was hired to film. That's what's filling your screen. Another man's equipment, from every angle, and you on the couch, staring.
 
-Try telling your buddies. "What'd you do last night?" "Watched some guy's privates for twenty minutes. Really got me fired up." You'd never live it down. And yet that's the evening, said plainly.
+Try telling your buddies. "What'd you do last night?" "Watched some guy's privates for twenty minutes. Really got me fired up." Nobody at that table would call it a great night. And yet that's the evening, said plainly.
 
 If you're a man who likes women, ask yourself the plain question. Is this what you want? You never chose it. It crept in one video at a time, while you thought you were looking at her. It says nothing about who you are. It only shows what the habit trained into you.
 
@@ -30,9 +30,9 @@ Everything in a man says he should be the one in the story. Porn sits him in the
 
 "Fine," says the devil, throwing his voice so it sounds like yours. "Then I'll watch the kind with no man in it."
 
-Notice what just happened. You saw the thing clearly for one second, and your first move was to find a way to keep it. The seat hasn't changed. You're still outside the window, and you're still alone.
+Notice what just happened. You saw the thing clearly for one second, and the first thing you heard was a way to keep it. He offered. You reached. But the seat hasn't changed. Nobody in that room knows you exist. You're still outside the window, and you're still alone.
 
-It was never you in the scene. And here's the good part: the seat outside the window was never the prize, so leaving it costs you nothing. Sit there as long as you like. You'll just know where you're sitting.
+It was never you in the scene. And here's the good part: the seat outside the window was never the prize, so leaving it costs you nothing. Nobody's going to drag you out of it. You'll just know where you're sitting.
 
 You've told yourself one more thing about that seat. *It isn't cheating.* Try telling a woman who loves you.
 
@@ -55,3 +55,5 @@ You've told yourself one more thing about that seat. *It isn't cheating.* Try te
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). Kept. ONE LIE: 'When I watch, I'm the one in the scene.' Only the closing hook changed, to lead into It Isn't Cheating. -->
 
 <!-- 2026-12-02 DEVIL MERGE (James approved): "the Big Monster, in your own voice" is now the devil throwing his voice. Before and after: editorial/devil-merge/CHANGES.md. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Map seam closed: the devil spoke the line and the next sentence called it 'your first move'; now 'the first thing you heard was a way to keep it. He offered. You reached.' (he talks, the man signs). The reply now answers the loophole ('Nobody in that room knows you exist'). 'Sit there as long as you like' (an offer, one chapter after 'he's the customer') became 'Nobody's going to drag you out of it' (the same freedom, as a fact). 'You'd never live it down' became 'Nobody at that table would call it a great night' (the laugh rests on the absurd evening, not on the buddies' scorn). 'fired up' said twice in four lines, now once; one repeated sentence cut. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
