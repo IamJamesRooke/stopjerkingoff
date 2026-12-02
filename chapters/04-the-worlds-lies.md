@@ -52,9 +52,15 @@ The Bible says plainly who runs the sales pitch. John, one of Jesus's closest fr
 
 Blinded is the word. He doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying.
 
+John's Gospel is his account of Jesus's life, and it records what Jesus called him. Jesus was facing men who wanted him dead, and he told them whose work that was. The devil's. Then he said, "When he speaks a lie, he speaks on his own; for he is a liar, and its father." The lie is the one thing he ever made.
+
+That explains the clerk's last trick. He can't get into your house, and he can't climb your stairs. So he stands under your window with the file and throws his voice, like a ventriloquist. The pitch lands in your head sounding like you. *It's my own choice.*
+
+The Little Monster is his pet, and look how he keeps it. He runs a whole kitchen and won't carry one plate. He charges you for the dinner, by the minute, and still makes you carry it up. Some owner.
+
 Some preachers have a line about him. He doesn't need to destroy a man if he can distract him. A sedated man builds nothing, leads nobody and threatens nothing.
 
-If you don't believe in a devil, follow the money. The engineers don't have to believe in him either. They only have to hit their numbers, and their numbers go up every time you feed the Little Monster.
+If you don't believe in a devil, call him the Liar and follow the money. The engineers don't have to believe in him either. They only have to hit their numbers, and their numbers go up every time you feed the Little Monster.
 
 ## Dr. Scratchmore {-}
 
@@ -122,3 +128,5 @@ SOURCES:
 - The devil line is James's, given as a line preachers use; no named source.
 - 'It tries one thing after another on millions of men' describes ordinary testing of recommendation systems in general terms; no specific company claim is made. The book does not say any company sets out to harm a man, only that it is paid by his time.
 No drawing yet. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): three short paragraphs added under "Who's behind it": John 8:44, the clerk as ventriloquist under the window, the Little Monster as the pet he won't feed. The clerk stays. "Call him the Liar" added to the follow-the-money line. SOURCES: John 8:44 (WEB), quoted: "When he speaks a lie, he speaks on his own; for he is a liar, and its father." Said by Jesus to men who were seeking to kill him (John 8:37, 40). CHECK the wording against the WEB text before print. Before and after: editorial/devil-merge/CHANGES.md. -->

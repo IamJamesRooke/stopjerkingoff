@@ -16,7 +16,7 @@ The first touch is the needle going in. After it he can still stop, but now he's
 
 ## The free sample {-}
 
-Picture the lie at that moment. It's a dealer on a street corner, and this morning he isn't selling. He's giving.
+Picture the devil at that moment. He's a dealer on a street corner, and this morning he isn't selling. He's giving.
 
 "First one's free. Just a taste. You don't have to buy anything."
 
@@ -57,3 +57,5 @@ The lie has one more move. It points at another man and says, "Look at him. At l
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-01 SPLIT back out of Just Once (split rule: Just Once had reached about 1,800 words). Text unchanged. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): the dealer on the corner is now the devil ("Picture the devil at that moment"). Before and after: editorial/devil-merge/CHANGES.md. -->

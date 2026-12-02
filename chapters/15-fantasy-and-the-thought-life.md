@@ -40,7 +40,7 @@ She's standing in a bathroom, alone, holding a pose for a phone. The caption say
 
 Don't blame her for the picture. She grew up in the same world you did, and it taught her what gets attention.
 
-Notice what just happened. A minute ago she was material. Now she's a person. The Big Monster can't survive that switch, because its whole pitch needs her to be a picture.
+Notice what just happened. A minute ago she was material. Now she's a person. The devil's pitch can't survive that switch. The whole pitch needs her to be a picture.
 
 ## Picture him trying it {-}
 
@@ -139,3 +139,5 @@ Take the phone away, and the film moves indoors.
 <!-- CARRIED OVER from chapters/04b2c-why-are-you-doing-that.md (some items below are no longer quoted in the body): 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). Lie stated: "It's just a picture. Looking is free." Released at the close. -->
 
 <!-- CARRIED OVER from chapters/04b2c-why-are-you-doing-that.md (some items below are no longer quoted in the body): 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Varied the close. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): "The Big Monster can't survive that switch" is now "The devil's pitch". Before and after: editorial/devil-merge/CHANGES.md. -->

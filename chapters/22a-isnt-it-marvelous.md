@@ -32,21 +32,21 @@ You know that voice very well. It sounds like your own.
 
 ## Whose voice is that? {-}
 
-The voice that talks a man back into the habit sounds like his own. Here's a tool for telling that voice from your own. It's for the man who has seen through every lie in this book and still gets tripped up. It's a technique from addiction recovery.
+The voice that talks a man back into the habit sounds like his own. Here's a tool for telling the two apart. It's for the man who has seen through every lie in this book and still gets tripped up. It's a technique from addiction recovery.
 
-**The old lie speaks in your voice and says "I".** The Little Monster is only an itch, and an itch can't talk. The voice belongs to the Big Monster. It never says, "This is your old habit speaking." It says, "I could do with it tonight," or "I've had a rough week," or "I deserve something." It sounds exactly like your own thinking, so you take it for your own.
+**The devil is a ventriloquist.** The Little Monster is only an itch, and an itch can't talk. Somebody does his talking for him. Jesus called the devil a liar and the father of lies. He can't get into your house, so he stands under the window and throws his voice. He never says, "This is the father of lies speaking." He says, "I could do with it tonight," or "I've had a rough week," or "I deserve something." It sounds exactly like your own thinking, so you take it for your own. If you don't believe in a devil, call him the Liar. You've heard the voice either way.
 
-Here's the test. Don't argue and don't agree. Let the thought sit there, and listen to what comes next. The grammar changes. "I could do with it" turns into "Oh, come on, *you* know you want to." Something that has to switch to "you" to keep arguing with you isn't you.
+Here's the test. Don't argue and don't agree. Let the thought sit there, and listen to what comes next. The grammar changes. "I could do with it" turns into "Oh, come on, *you* know you want to." A voice that has to switch to "you" to keep arguing with you isn't you. His lips just moved.
 
-You've caught it.
+You've caught him.
 
-Now treat that voice as a telemarketer's recording. Don't argue with it, and don't answer it.
+Once you've seen the lips move, the act is over. Now he's only a little man in your yard, talking to himself. Don't argue with him, and don't answer him. Laugh at him. Thomas More, an English statesman of five hundred years ago, wrote that the devil is a proud spirit who "cannot endure to be mocked." The plain reason is as good. A lie you're laughing at has quit working.
 
-Here's a second test. Hold up your hand and wiggle your fingers. Now ask the urge to do it. He can't. He has no hands, and he's never once done the deed himself. All he can do is pound on the floor until you lend him yours.
+Here's a second test. Hold up your hand and wiggle your fingers. Now ask those two to do it. They can't. The pet can only pound on the floor. The devil can only talk. Neither one has a hand in your house, and neither has ever once done the deed. They need yours. He can talk all night, and he can't carry the plate.
 
 ![](images/illustrations/voice-wiggle-your-fingers.png){.illustration width=80%}
 
-Hearing the voice doesn't mean you believe the lies again. A man hears "I want it" in his own head and his stomach drops: "The book hasn't worked." Ask one question: *do I actually believe what that voice just said?* If the honest answer is no, your understanding is fine. You've only heard a recording. In Romans 7, Paul drew the same line: "So now it is no more I that do it, but sin which dwells in me." That doesn't make it someone else's fault. It means you don't have to obey it.
+Hearing the voice doesn't mean you believe the lies again. A man hears "I want it" in his own head and his stomach drops: "The book hasn't worked." Ask one question: *do I actually believe what that voice just said?* If the honest answer is no, your understanding is fine. You've only heard the old act. In Romans 7, Paul drew the same line: "So now it is no more I that do it, but sin which dwells in me." That doesn't make it someone else's fault. It means you don't have to obey it.
 
 ### Lines for a hard moment {-}
 
@@ -78,3 +78,5 @@ Your body, meanwhile, will do a few things nobody warned you about.
 <!-- CARRIED OVER from chapters/22a-isnt-it-marvelous.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- CARRIED OVER from chapters/22a-isnt-it-marvelous.md (some items below are no longer quoted in the body): 2026-11-28 (James: make it a common theme: alone with the monster would be one thing, but you live in the devil's world, he wants you sedated, weak and pathetic, distracted not destroyed; the world, the devil and your own mind keep telling you to feed him). Light callback added here; others in The World's Lies, The World It Made, The Best Liar of All, Whose Voice Is That?, If You Slip (Fit for Service and The Devil's Data Scientists already carry it). -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): "Whose voice is that?" rewritten around the ventriloquist. Kept: the I-to-you grammar test (now "His lips just moved"), the wiggle-your-fingers test (pet and devil both have no hands in the house), Romans 7 and "That doesn't make it someone else's fault". Cut: the telemarketer's recording. SOURCES: John 8:44 is paraphrased, not quoted. Thomas More: the four words "cannot endure to be mocked" are from the epigraph C.S. Lewis put at the front of The Screwtape Letters ("The devill . . the prowde spirite . . cannot endure to be mocked"); the book quotes only the last four words and paraphrases "proud spirit"; check against a printed Screwtape before print. Before and after: editorial/devil-merge/CHANGES.md. -->

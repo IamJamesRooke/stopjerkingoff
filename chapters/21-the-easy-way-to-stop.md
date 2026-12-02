@@ -23,7 +23,7 @@ Confess, resolve, fail. Confess, resolve, fail.
 
 It never held, and now you know why. Each time you promised to go without something you still treasured. A man can't stay glad about losing a treasure. He mopes, the moping turns to craving, and the craving wins.
 
-That belief in the treasure is the Big Monster. It had to come down lie by lie before these two lines could work. Now it has. You're not giving up a treasure. You're refusing to go back for nothing.
+That belief in the treasure was the devil's whole act. Call him the Liar if you'd rather. It had to come down lie by lie before these two lines could work. Now it has. You're not giving up a treasure. You're refusing to go back for nothing.
 
 That's why this book asked no vow of you until the end. The old vow was a promise to go without. This decision comes when you no longer want what you're leaving.
 
@@ -113,3 +113,5 @@ What will the first weeks actually feel like?
 <!-- CARRIED OVER from chapters/21-the-easy-way-to-stop.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
 
 <!-- CARRIED OVER from chapters/21-the-easy-way-to-stop.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): "That belief in the treasure is the Big Monster" is now "the devil's whole act". Before and after: editorial/devil-merge/CHANGES.md. -->

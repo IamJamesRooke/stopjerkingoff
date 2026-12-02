@@ -97,12 +97,19 @@ That's the whole trap in two lines. Here are those two words in plain English.
 - **The flesh** is the Bible's word for appetite with nobody steering. It wants what it wants, now. In this habit, its hunger has a face: the Little Monster, banging in the back room.
 - **The world** is everything outside you that sells you reasons to feed him. The ads, the feed, the sites, the buddy who swears everybody does it.
 
-Two more names finish the map.
+One more name finishes the map. Somebody wrote those reasons.
 
-- **The Big Monster** is what the world's reasons turn into once you believe them. They move into your head and talk in your voice.
-- **The devil**, in Christian teaching, stands behind the world's lies. If you don't believe in him, follow the money. Somebody gets paid every time you feed the Little Monster.
+**The devil.** Jesus said of him, "he is a liar, and its father." The father of the lie. Every reason the world sells you, he wrote first. He can't get into your house, and he can't climb your stairs. So he stands under your window and throws his voice, like a ventriloquist. That's why his lies sound like you.
 
-Say it once more, short. The flesh is the itch. The world sells the reasons. The Big Monster is those reasons, living in your head. And somebody profits.
+**The Little Monster is his pet.** The pet bangs. The devil talks. You carry the plate. The pet can't talk, and the devil has no hands in your house. Without you, nobody gets fed. He's too cheap to feed his own pet, so he talks you into it.
+
+That makes three names, and the list is old. An old English prayer book asks God for rescue "from all the deceits of the world, the flesh, and the devil."
+
+Don't believe in a devil? Call him the Liar. The lies are real either way. Each one came from somewhere, and somebody gets paid when you believe it.
+
+Don't be scared of him, either. He's a cheap act. Catch his lips moving once, and the show's over.
+
+Say it once more, short. The flesh is the itch. The world sells the reasons. The devil writes them, and reads them to you in your own voice.
 
 ![](images/illustrations/master-the-map.png){.illustration width=80%}
 
@@ -130,3 +137,5 @@ Maybe none of this is your story. You never swore off anything, because you neve
 Not carried over (in PARKING.md): Augustine's 'only not yet'; the two forum quotations ('14 years... I'm only 23', 'I wasted 20 years'); the stone in his pocket; the three usual explanations (the unbearable urge is fear, with the dentist's waiting room; 'a man's body needs it' is answered in Good News, Twice; 'I simply enjoy it' is the next chapter and But It Feels Good); the quiet trap; 'Why he never gets out' (the bad-week cycle is The Week That Never Comes); the proof-loop question 'Did you take the edge off, or give in to a tantrum?' (its home is After a Bad Day); John 8:32. Drawings no longer used here: difficult-thumb-unlocks-the-phone, difficult-stone-in-his-pocket, difficult-dentist-waiting-room, master-the-quiet-trap, master-two-boxes-in-the-rain, master-calendar-pages-fly, master-wind-up-key, master-walked-out-puzzled. They are free for later chapters.
 Cold readers of Part One (Boss, Listener, Skeptic, Pastor), 12-01: the map now gives the two things first, then 'two more names', then one short restatement for the ear; 'he never made you do it' no longer contradicts the banging; 'Confessing was never the mistake' and 'A slave can be freed' protect the scrupulous and the ashamed man; John 8:36 added in the believer's paragraph.
 SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quoted verbatim: "I will return into my house from which I came out", "empty, swept, and put in order", "The last state of that man becomes worse than the first." The rest is retold; Jesus applied it to "this evil generation", and the book says plainly it is not telling the reader he has a spirit. John 8:34 (WEB, Jesus's words only), said to men who claimed they had never been anyone's slaves (John 8:33). Earlier history of this file is in git. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): the map under "Two things hold you" rewritten. The name "Big Monster" is gone. The devil writes the reasons and throws his voice from under the window (ventriloquist); the Little Monster is his pet; "You carry the plate" guards against blame shift; "call him the Liar" for the skeptic; "a cheap act" keeps him mocked, not feared. SOURCES: John 8:44 (WEB), only the words "he is a liar, and its father" quoted; CHECK against the WEB text before print (no network at time of writing). Book of Common Prayer (1662), the Litany: "from all the deceits of the world, the flesh, and the devil"; check before print. The drawing master-the-map will need redrawing for the new map. Before and after: editorial/devil-merge/CHANGES.md. -->

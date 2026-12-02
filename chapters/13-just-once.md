@@ -56,7 +56,7 @@ It already has. Within a day or two the pull for another one arrives. The caller
 
 ## The only size it sells {-}
 
-If answering buys so little, why does anyone answer? Because of the message. The caller can't speak. He's only an itch. The old lie does his talking, in your voice.
+If answering buys so little, why does anyone answer? Because of the message. The caller can't speak. He's only an itch. The devil does his talking, in your voice. Call him the Liar if you'd rather. The message doesn't change.
 
 The message is always about one special time. The one after a week away on business. The one after the fight. The one you've "earned".
 
@@ -210,3 +210,5 @@ The smallest "once" of all takes two seconds, and it's the one that gets most me
 <!-- CARRIED OVER from chapters/13-just-once.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- CARRIED OVER from chapters/13-just-once.md (some items below are no longer quoted in the body): 2026-12-01 SPLIT (split rule; about 1,800 words): The First Touch is its own chapter again (13b-the-first-touch.md), right after this one. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): "The old lie does his talking" is now the devil, with the plain name beside him. The James 4:7 passage is unchanged. Before and after: editorial/devil-merge/CHANGES.md. -->

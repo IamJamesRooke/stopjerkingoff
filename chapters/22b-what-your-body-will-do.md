@@ -24,9 +24,9 @@ Nobody warned him, so he draws the obvious conclusion. Stopping has broken him.
 
 He gets scared. One night he decides to check, just to be sure everything still works. It works. And that ends his freedom for a long time. The Little Monster has been fed, and the man comes away sure that stopping is dangerous.
 
-Look at what the old voice just did. For years it told him he wanted it too much to stop. Now it says he doesn't want it enough, and he'd better do something about it. The complaint has made a full U-turn. The cure hasn't changed at all.
+Look at what the old liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. The complaint has made a full U-turn. The cure hasn't changed at all. A liar doesn't need his story to stay straight. He only needs his pet fed.
 
-The check can't even tell him anything. If his body answers, the voice says, "Good. And now that you've started, why stop?" If it doesn't, he panics and goes hunting for something stronger. The Little Monster gets fed either way.
+The check can't even tell him anything. If his body answers, the liar says, "Good. And now that you've started, why stop?" If it doesn't, he panics and goes hunting for something stronger. The Little Monster gets fed either way.
 
 That isn't a check. It's the habit in a lab coat.
 
@@ -71,3 +71,5 @@ And the rest of your life?
 <!-- CARRIED OVER from chapters/22b-what-your-body-will-do.md (some items below are no longer quoted in the body): 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
 
 <!-- CARRIED OVER from chapters/22b-what-your-body-will-do.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): "the old voice" is now "the old liar", who only needs his pet fed. The word "devil" is not used here on purpose. Before and after: editorial/devil-merge/CHANGES.md. -->

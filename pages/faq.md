@@ -16,7 +16,7 @@ Yes, that's the aim of the whole method. Willpower means you still want it and y
 
 ## Why is it so hard to stop masturbating? {-}
 
-Because of what you believe about it, not because of any weakness in you. The habit feeds a small, real itch. The book calls it the Little Monster. Behind it sits a much bigger set of lies about what the habit does for you. That is the Big Monster. The lies make it feel like a comfort and a reward, so giving it up feels like a sacrifice. See [The Empty House](the-empty-house.html) and [The Little Monster](the-little-monster.html).
+Because of what you believe about it, not because of any weakness in you. The habit feeds a small, real itch. The book calls it the Little Monster. Behind it sits a much bigger set of lies about what the habit does for you. The book says the devil wrote them. If you don't believe in a devil, it says, call him the Liar. The lies make it feel like a comfort and a reward, so giving it up feels like a sacrifice. See [The Empty House](the-empty-house.html) and [The Little Monster](the-little-monster.html).
 
 ## Is masturbation harmful? {-}
 
@@ -105,3 +105,5 @@ If you're in crisis or thinking about harming yourself, please reach out now. Th
 <!-- 2026-11-19 listener's pass: the FAQ no longer says the appendix lists crisis lines, and matches Chapter 8's new body sections. -->
 
 <!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): "That is the Big Monster" replaced. Before and after: editorial/devil-merge/CHANGES.md. -->

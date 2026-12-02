@@ -28,7 +28,7 @@ You'd say something was wrong with him.
 
 Everything in a man says he should be the one in the story. Porn sits him in the cheap seats and tells him the seat is the prize.
 
-"Fine," says the Big Monster, in your own voice. "Then I'll watch the kind with no man in it."
+"Fine," says the devil, throwing his voice so it sounds like yours. "Then I'll watch the kind with no man in it."
 
 Notice what just happened. You saw the thing clearly for one second, and your first move was to find a way to keep it. The seat hasn't changed. You're still outside the window, and you're still alone.
 
@@ -53,3 +53,5 @@ You've told yourself one more thing about that seat. *It isn't cheating.* Try te
 <!-- 2026-11-30 (James, from a friend: getting hard watching another man is 'borderline gay'; 'so if you're heterosexual, is this what you want?'; 'without making jabs at gay people, it's not the purpose of the book'). One paragraph: the buddies' unkind word is named as unused; the question is put to the reader as what he wants. No label, no jab. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). Kept. ONE LIE: 'When I watch, I'm the one in the scene.' Only the closing hook changed, to lead into It Isn't Cheating. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): "the Big Monster, in your own voice" is now the devil throwing his voice. Before and after: editorial/devil-merge/CHANGES.md. -->

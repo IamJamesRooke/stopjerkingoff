@@ -46,7 +46,7 @@ While you wait, notice three things.
 
 - How loud is it, really? Give it a number from one to ten.
 - Does it hold still, or does it come and go in waves?
-- What are the lies saying, in your own voice, while you sit there?
+- What are the lies saying, in your own voice, while you sit there? See if you can catch the ventriloquist's lips moving.
 
 You may find the number drops before the timer does. The banging comes in waves, and every wave passes. The loudest thing in the room isn't him. It's the voice saying you can't stand this.
 
@@ -99,3 +99,5 @@ Who told you?
 <!-- 2026-11-27 MISSING-PIECE CHECK (James: 'can't help but feel something is missing' after chapter 10). Three cold readers (a young daily user, a skeptic who quit smoking with Carr, a married Christian who relapsed after confessing) all said the book shows pictures but never lets a man FEEL the monster is small, and that the feared Friday night is never repainted. Added 'Try it tonight' (a ten-minute watch with a timer, explicitly not quitting or a streak; then do whatever you like; rate before and after) and 'A Friday night, later' (the feared evening shown from the far side), with two drawings; the Paul passage now sits under its own heading, 'Fruit, not fists'. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART TWO (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE: 'So I'm hooked. A man needs the release.' Added the answer to 'a man needs the release' (the body's own release in sleep; moved here from the old Why Is It Difficult to Stop?). 'Fruit, not fists' no longer points back to an epigraph in The Flesh (that chapter is parked): Paul is introduced in place, Galatians 5:16 quoted in part (WEB), Romans 8:13 parked. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): one sentence added to the third thing to notice: catch the ventriloquist's lips moving. Before and after: editorial/devil-merge/CHANGES.md. -->

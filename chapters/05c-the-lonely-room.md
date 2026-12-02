@@ -24,7 +24,7 @@ A counterfeit doesn't just fail to pay. It makes you poorer. C.S. Lewis, the Chr
 
 ![](images/illustrations/lonely-the-wall.png){.illustration width=80%}
 
-Loneliness is also what breaks the men who quit by gritting their teeth. One man set himself a goal of five years and reached day 280. He had, in his own words, "even lost interest in porn". Then: "I ended up relapsing because I was overwhelmed by extreme loneliness and the feeling that nothing in my life was going right." The porn had gone, and the belief was still standing: that when a man is lonely enough, this is where he goes. That belief is the Big Monster, and no number of days will make it go away. It has to be seen through.
+Loneliness is also what breaks the men who quit by gritting their teeth. One man set himself a goal of five years and reached day 280. He had, in his own words, "even lost interest in porn". Then: "I ended up relapsing because I was overwhelmed by extreme loneliness and the feeling that nothing in my life was going right." The porn had gone, and the belief was still standing: that when a man is lonely enough, this is where he goes. That belief is a lie, the devil's or the Liar's, whichever name you use for him. No number of days will make it go away. It has to be seen through.
 
 Loneliness is a hunger for people, and the habit feeds it a photograph.
 
@@ -59,3 +59,5 @@ You've heard everything it claims to give. Now look at what it charges.
 <!-- 2026-11-28 (James: the quack doctor image sticks; name him and give light reminders; DSM-5 vs ICD-11; a counselor who said it wasn't that bad and cheered a threesome idea, told as an anonymous archetype). Dr. Scratchmore named in The World's Lies and called back here. ICD-11 6C72 Compulsive sexual behaviour disorder (WHO, adopted 2019); DSM-5 (2013) has no porn or sex addiction diagnosis. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). Kept. ONE LIE: 'It feels like somebody's there.' The closing section is shorter and ends the part; Matthew 11:28 (WEB) is quoted here once (it was the epigraph of the old Times We Reach For It). New safety line for the man whose loneliness has turned dark (the Accuser reader asked for it; no helpline numbers, by the evergreen rule). The last line hooks into What Am I Giving Up? until Part Four is rebuilt; the outline's hook is 'What does it charge?'. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): "That belief is the Big Monster" is now a lie with the devil (or the Liar) behind it. Before and after: editorial/devil-merge/CHANGES.md. -->

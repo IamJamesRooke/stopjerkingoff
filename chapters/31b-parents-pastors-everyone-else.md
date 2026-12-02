@@ -48,10 +48,12 @@ This book is no replacement for you. It clears away the lies so a man can hear w
 
 This book is addressed to men, but the trap doesn't check who walks in. Read the comment threads on any Christian article about the habit and you'll find women's names all through them.
 
-If you're a woman reading for yourself, everything here applies. The Little Monster is the same itch and the Big Monster tells the same lies, with one or two of its own added: "it's empowering", "it's self-care". Change the pronouns and read on. You aren't strange, and the door out is the one men use.
+If you're a woman reading for yourself, everything here applies. The Little Monster is the same itch and the devil tells the same lies, with one or two written for women: "it's empowering", "it's self-care". Change the pronouns and read on. You aren't strange, and the door out is the one men use.
 
 ## Help end the silence {-}
 
 Most men got here through silence. The world told them it was healthy, the church told them nothing, and their fathers were too ashamed to speak. So break it for one man. You don't have to become a campaigner. When a friend makes the usual joke, just say, "I gave that up, actually. Best thing I've done."
 
 Now and then you'll get a blank look or a laugh. More often than you'd think, you'll get a message a week later that begins, "Can I ask you something?"
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): note to women: "the Big Monster tells the same lies" is now the devil. Before and after: editorial/devil-merge/CHANGES.md. -->

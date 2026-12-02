@@ -18,7 +18,7 @@ If you want to write to me, with a correction, a question or your own story, the
 
 I did not invent the method in this book.
 
-- It grew out of [***EasyPeasy***](https://easypeasymethod.org/) by **Hackauthor²** (CC BY-SA 4.0), the free online book on quitting pornography. The method, the Little Monster, the Big Monster and the core of the chapter plan are inherited from it. The wording here is new, and so are the chapters that go past porn.
+- It grew out of [***EasyPeasy***](https://easypeasymethod.org/) by **Hackauthor²** (CC BY-SA 4.0), the free online book on quitting pornography. The method, the Little Monster and the core of the chapter plan are inherited from it. So is its Big Monster, the lies a man believes about the habit, which this book reworks as the devil, the father of lies. The wording here is new, and so are the chapters that go past porn.
 - The bleach forum in "The Hard Journey of Not Drinking Bleach" is by **Guillaco**, from *Meditations of a Porn Addict*, as quoted in EasyPeasy (CC BY-SA 4.0). It is lightly edited here.
 - EasyPeasy is in turn based on **Allen Carr's Easyway** method, first set out in *The Easy Way to Stop Smoking*.
 
@@ -48,3 +48,5 @@ If you are quoted here and would like your words removed or corrected, please sa
 <!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
 
 <!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): credit line now says EasyPeasy's Big Monster is reworked here as the devil. Before and after: editorial/devil-merge/CHANGES.md. -->

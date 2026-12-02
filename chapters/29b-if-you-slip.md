@@ -34,7 +34,7 @@ Don't shrug it off, though. You fed the Little Monster, and your conscience know
 
 ## The lies that follow a slip {-}
 
-The forums call it a "relapse" and reset the counter. The word sticks like a brand. It turns one stupid act into an identity. What happened is smaller. You slipped, and now the Big Monster is lying to you. Learn to spot the lies.
+The forums call it a "relapse" and reset the counter. The word sticks like a brand. It turns one stupid act into an identity. What happened is smaller. You slipped, and now the devil changes his act. Yesterday the old liar said once wouldn't hurt. Today he says you're finished, and he says it in your voice. Learn to spot the lies.
 
 - **"I'll never be free."** One slip has become a life sentence. Would you say that to a friend?
 - **"From now on I must be perfect. Up at five, a ten-mile run, an hour of prayer, no sugar."** That's guilt posing as discipline. You'll keep it up for four days, collapse, and reach for the phone.
@@ -154,3 +154,5 @@ That's everything you need for yourself. The last job is for somebody else.
 <!-- CARRIED OVER from chapters/29-feedback.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
 
 <!-- CARRIED OVER from chapters/29-feedback.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 DEVIL MERGE (James approved): "the Big Monster is lying to you" is now the devil changing his act, in your voice. Before and after: editorial/devil-merge/CHANGES.md. -->
