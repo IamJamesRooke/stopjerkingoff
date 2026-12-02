@@ -1,6 +1,6 @@
 # Who Is Telling You This {#who-is-telling-you-this}
 
-This book is about you. But "no benefits at all" is easy to say, so here's how I know.
+This book is about you. But "no benefits at all" is a big claim, so here's how I know.
 
 I was the awkward boy who couldn't talk to girls. At sixteen I found masturbation, and it became my drug. At twenty-one I got fast internet, and the porn came with it.
 

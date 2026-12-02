@@ -20,7 +20,7 @@ It goes back and finds the house "empty, swept, and put in order". Nobody has mo
 
 ![](images/illustrations/empty-house-seven-tough-spirits.png){.illustration width=80%}
 
-You don't have to believe in spirits to know that house. Nobody's telling you that you have a spirit. You know the house because you've lived in it. Swept clean, left empty, and worse off at the end.
+You don't have to believe in spirits to know that house. Nobody's telling you an evil spirit lives in you. You know the house because you've lived in it. Swept clean, left empty, and worse off at the end.
 
 ## Why he got back in {-}
 
@@ -36,7 +36,7 @@ The Little Monster can tell. Throw him out by force, and he doesn't go far. He s
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-On the first tired Tuesday he slips back in, and he comes back starving. In the story the spirit brings seven worse than itself. Your pest is no spirit. He's only a craving, and he comes back with a bigger appetite. You get a stack of new plates to carry.
+On the first tired Tuesday he slips back in, and he comes back hungrier. In the story the spirit brings seven worse than itself. Your pest is no spirit. He's only a craving, and he comes back with a bigger appetite. You get a stack of new plates to carry.
 
 - The feed, where every third square is a woman on a beach towel.
 - The old scenes, rerun in your head.
@@ -98,7 +98,7 @@ A Christian will say more. Jesus didn't stop at the word "slave". He went on, "I
 
 One question is left. You believed he paid rent. Where did you get that idea?
 
-Not from the pest. He can't talk. He can only bang. Somebody's been doing his talking for him, from out under the window.
+Not from the pest. He can't talk. He can only bang. The devil's been doing his talking for him, from out under the window.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART ONE (James approved editorial/OUTLINE-NEXT.md and said 'nothing is sacred'). This chapter now merges three: The Empty House, Why Is It Difficult to Stop? and A Master, Not a Habit. ONE LIE, in the reader's words: 'I've quit before. It never lasts. I just don't have the willpower.' It opens on the man and his tired Tuesday, then tells the parable (cold readers asked for a man first, the Bible story second). It names the confess, resolve, fail loop. It ends on the terms map James asked for on 11-28 ('The flesh supplies the itch. The world supplies the reasons to scratch it.'), the hall warning, and the hook into I Could Stop Any Time. About 2,900 words across the three old files became about 1,150. The previous text of all three files is saved whole in editorial/PARKING.md. Kept by rule: the pipsqueak and the punt joke; the Little Monster never speaks; 'tenant' is not used; the Big Monster is named here in the map.
 Not carried over (in PARKING.md): Augustine's 'only not yet'; the two forum quotations ('14 years... I'm only 23', 'I wasted 20 years'); the stone in his pocket; the three usual explanations (the unbearable urge is fear, with the dentist's waiting room; 'a man's body needs it' is answered in Good News, Twice; 'I simply enjoy it' is the next chapter and But It Feels Good); the quiet trap; 'Why he never gets out' (the bad-week cycle is The Week That Never Comes); the proof-loop question 'Did you take the edge off, or give in to a tantrum?' (its home is After a Bad Day); John 8:32. Drawings no longer used here: difficult-thumb-unlocks-the-phone, difficult-stone-in-his-pocket, difficult-dentist-waiting-room, master-the-quiet-trap, master-two-boxes-in-the-rain, master-calendar-pages-fly, master-wind-up-key, master-walked-out-puzzled. They are free for later chapters.

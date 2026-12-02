@@ -88,7 +88,7 @@ And some are bargains, deals you cut with yourself.
 - "At least it's not porn."
 - "At least she's real."
 
-Every one of them says the same thing: he earns his keep. Even a bargain says it. It just serves him a smaller plate.
+Every one of them says the same thing: he pays his rent. Even a bargain says it. It just serves him a smaller plate.
 
 He hasn't earned a crumb.
 
@@ -100,17 +100,19 @@ The house was quiet before he moved in.
 
 Here's the strange part. The pest can't talk. He bangs. That's all he's got. So where did all those sentences come from?
 
-The world sells them, and you repeat them. But somebody wrote them first, and he doesn't live upstairs.
+The world sells them. You repeat them, and you add a few of your own. But somebody wrote the first draft, and he doesn't live upstairs.
 
-He's out in the yard, under your window. The Bible calls him the devil. Jesus called him a liar and the father of lies. He has no key to your house and no hands. All he's got is a voice.
+He's out in the yard, under your window. The Bible calls him the devil. Jesus called him a liar and the father of lies. He has no key to your house and no hands in it. All he's got is a voice.
 
-So he throws it. You've seen a ventriloquist, the man on stage who talks without moving his lips, so the dummy on his knee seems to speak. The devil does that trick with your window. Up through it comes his voice, and it lands in your head sounding just like you.
+So he throws it. You've seen a ventriloquist. He's the man on stage with a dummy on his knee. He talks, and the dummy seems to speak. The devil does that trick on you. His voice comes up through your window and lands in your head, sounding just like you.
 
 *Go on. You've earned it. Just tonight.*
 
+The devil writes the first draft. You sign it.
+
 Don't believe in a devil? Call him the Liar. The lies are real either way, and somebody gets paid every time you believe one.
 
-Don't be scared of him, either. He's a cheap act. Look out the window, and you can see his lips move.
+Don't be scared of him, either. He's a cheap act. Look out the window, and you'll catch his lips moving.
 
 And the pipsqueak upstairs? He's the devil's pet. The devil can't even feed his own pet. He has to talk you into it.
 
@@ -118,25 +120,25 @@ The pet bangs. The devil talks. You carry the plate.
 
 ![](images/illustrations/intro-voice-under-the-window.png){.illustration width=80%}
 
-That last part is on you, and it's the best news in this book. He writes the first draft. You sign it. The plate has only ever moved in your hands, so your hands can put it down.
+That last part is on you, and it's the best news in this book. The plate has only ever moved in your hands. Your hands can put it down.
 
 A pipsqueak can't pin a grown man to that bed. The lies pin him there.
 
 ## Put down the sword {-}
 
-That's why trying harder never worked. Most methods take him for a dragon. They hand you a sword and shove you up the stairs. The filter, the cold shower, the streak counter: all swords. So there you stand in the doorway, blade shaking, facing a thing you still half believe you need. No man swings hard at that.
+That's why trying harder never worked. Most methods take the pest for a dragon. They hand you a sword and shove you up the stairs. The filter, the cold shower, the streak counter: all swords. So there you stand in the doorway, blade shaking, facing a thing you still half believe you need. No man swings hard at that.
 
 Even when you do force him out, he doesn't go far. You still believe he pays rent, so you leave his room made up. He waits on the front step, and by some bone-tired Tuesday he's back upstairs, hungrier than before.
 
 This book hands you no sword. It catches the old liar's lips moving, one lie at a time, until you see the Little Monster has nothing you want. A man who sees that doesn't need willpower. It takes no willpower to walk past a bowl of dog food. That man just stops carrying dinner up the stairs.
 
-Save your grit for something that deserves it. There are mountains to climb and children to raise. This is a pest in a back room. Throw him out, and go climb something.
+Save your grit for something that deserves it. There are things to build and children to raise. This is a pest in a back room. Throw him out, and go build something.
 
 ## While you read {-}
 
 Throw him out, but not yet. He goes out near the end of the book, and not before.
 
-Here's how it'll go. You'll say one plain No, out loud, to that voice under the window. Then you'll put the plate down, pick up the pest, and carry him out the front door. He can bang and rattle out there all he likes. He can ring your phone. Nobody's answering. With no room to come back to and no dinner coming, he starves.
+Here's how it'll go. You'll say one plain No, out loud, to that voice under the window. Then you'll put the plate down, pick up the pest, and carry him out the front door. He can bang on the door and rattle the windows. He can ring the old telephone in the hall. Nobody's answering. With no room to come back to and no dinner coming, he starves.
 
 Until then, two rules.
 
@@ -144,9 +146,9 @@ Until then, two rules.
 
 Feed him as much as you like. Give in to every tantrum. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it. You're waiting on a dirty, sulking little freeloader, and he's treating you like his slave. And listen for the sentence that sent you up the stairs. Whose voice was that?
 
-That's not an order. Nobody's telling you to sin. If you've already stopped, stay stopped. If you pray, keep praying. And if your lust is hurting someone else, that part stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law. If you're married, any other woman you flirt with, text or meet. Those can't wait.
+That's not an order. Nobody's telling you to sin. If you've already stopped, stay stopped. If you pray, keep praying. And if your lust is hurting someone else, that part stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law. If you're married, it covers every woman who isn't your wife: the flirting, the texts, the meeting up. Those can't wait.
 
-**Second, don't skip chapters.** Read them in order. The lies are stacked like bricks, and each chapter pulls one out. Skip ahead, and the wall's still standing when you reach the end.
+**Second, don't skip chapters.** Read them in order. Each chapter catches one lie. Skip one, and that lie is still talking when you reach the end.
 
 ## Two in the morning {-}
 

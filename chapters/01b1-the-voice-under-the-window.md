@@ -8,7 +8,7 @@ The Little Monster is banging. But banging is only noise, and noise never moved 
 
 It comes in your own voice, so you take it for your own thought. *That's just me. It's what I want.*
 
-Is it? The Little Monster can't talk. So who said it?
+Is it? The Little Monster can't talk. You know who can.
 
 ## Three names {-}
 
@@ -27,9 +27,9 @@ He's out in your yard at night, under your window. He has no key to your house a
 
 That was the sentence on Tuesday.
 
-Don't believe in a devil? Fine. The lies are real either way. Each one came from somewhere, and somebody gets paid when you believe it. And a line you've heard a thousand times ends up sounding like your own, the way a song from an ad gets stuck in your head.
+A line you've heard a thousand times ends up sounding like your own, the way a song from an ad gets stuck in your head.
 
-Don't be scared of him, either. Catch his lips moving, and that lie is finished. He has to start another.
+Catch his lips moving, and that lie is finished. He has to start another.
 
 ## His pet, your plate {-}
 

@@ -34,7 +34,7 @@ Jesus told men not to swear oaths at all. He asked for plain speech instead: "Bu
 
 You say it once. It's your answer to the devil's voice, the one that's sounded like your own all these years. Call him the Liar if you'd rather. He's had your signature long enough. Today he gets a plain No, and no argument.
 
-Then the plate stays down, and you carry the pet out the front door in one hand. No dinner, no room kept ready, nothing to come back for. For a few days the pet may bang and rattle from outside, and ring your telephone the way he always has. Nobody answers. You already know he has nothing you want. He starves out there, and in a few weeks he's gone quiet.
+Then the plate stays down, and you carry the pet out the front door in one hand. No dinner, no room kept ready, nothing to come back for. For a few days the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. You already know he has nothing you want. He starves out there, and in a few weeks he's gone quiet.
 
 ## One thing first {-}
 

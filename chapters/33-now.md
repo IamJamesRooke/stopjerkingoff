@@ -60,7 +60,7 @@ Send one man the book with one line: "This worked for me." The men who need it w
 
 Look back at the house for a moment.
 
-The Little Monster never paid a day's rent. He banged, the devil stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the old liar's lips moving, one lie at a time, and you put the plate down. Then you showed the pet the door.
+The Little Monster never paid a day's rent. He banged, the devil stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the old liar's lips moving, one lie at a time, and you put the plate down. Then you showed the pet the door. There never was a dragon.
 
 Open the windows. The smell won't last.
 

@@ -1,6 +1,6 @@
 # The Easy Method
 
-Easy? You've quit before. You remember how it went. You clenched your jaw and crossed days off the calendar, and one bone-tired Tuesday the count went back to zero.
+Easy? You've quit before. You remember how it went. You clenched your jaw and crossed days off the calendar, and one night the count went back to zero.
 
 That's the normal way. It drops you at the foot of a mountain and drags you up by the collar, craving the whole climb and sure you've been robbed.
 
@@ -59,7 +59,7 @@ In their place, look straight at what you do and ask three questions.
 2. **Do I actually enjoy it?**
 3. **Why am I doing this to myself?**
 
-Start with the first, because it settles the other two. What's the habit doing for you? Nothing. The porn does nothing. The hand does nothing. The rest of this book proves it. And once the first answer is nothing, the other two answer themselves.
+Start with the first, because it settles the other two. What's the habit doing for you? Nothing. The porn does nothing. The hand does nothing. The rest of this book proves it.
 
 Get that exactly right. This isn't the old line that the costs are bigger than the benefits. Every man knows that already, and it has never helped him. There are no benefits.
 
@@ -89,9 +89,9 @@ Tonight, do three things. None of them is "try harder".
 
 Whatever happens while you read, keep reading.
 
-The stopping comes once, near the end. This book builds to a plain No, said out loud to the old liar under the window, and you'll be glad to say it. It's not the old vow. The old vow was a promise made on your own strength, before you understood the trap. This one you'll say with your eyes open. If you pray, you'll say it leaning on God.
+The stopping comes once, near the end, with a plain No you'll be glad to say. It's not the old vow. The old vow was a promise made on your own strength, before you understood the trap. This one you'll say with your eyes open. If you pray, you'll say it leaning on God.
 
-Before any of that, a fair question. "No benefits at all" is a big claim from a stranger. You have every right to ask who he is, and how he knows.
+Before any of that, a fair question. Who's telling you this?
 
 <!-- SOURCES (Chapter 1): every quote below is from the research files; check each against its page before publishing.
 - PARAPHRASED, not quoted (2026-11-17): the two lines from the man on a Christian forum (his own effort failed him; trying not to think about porn made it the centre of his thoughts). The post could not be opened to check the wording, so the body gives the sense only. Source: u/Red-Curious, r/TrueChristian, "How I overcame porn permanently" (original post), https://www.reddit.com/r/TrueChristian/comments/larhm7/

@@ -17,11 +17,11 @@ Now ask why. Would you press a button to have never tasted steak? To have never 
 
 So part of you already knows. The pest doesn't belong up there.
 
-There's no button. But what it does can be done, and it takes one decision. You make it near the end of this book.
+There's no button. You don't need one. One decision does the same job, and you make it near the end of this book.
 
-## You never signed up {-}
+## A trap, not a choice {-}
 
-So how did the pest get in? Nobody invited him. No boy sits down and signs up for fifteen years of this. Curiosity started it. Puberty helped. For most of us, porn did the rest.
+So how did the pest get in? Nobody invited him. No boy sits down and chooses fifteen years of this. Curiosity started it. Puberty helped. For most of us, porn did the rest.
 
 Sure, you choose each time. You lock the door. You pick up the phone. But you never chose the habit. It's a trap. You walked into it as a boy, and the bait was your own body.
 
@@ -64,7 +64,7 @@ If you've tried and failed a hundred times, the picture looks proven. One man wr
 
 It hasn't. Jesus told a story about a man who failed that badly. It's the one people call the prodigal son, and you don't have to believe to follow it. A son blew his whole inheritance and ended up feeding pigs, so hungry he eyed their slop. In that pigsty he came to himself. He got up and walked home, and his father ran down the road to meet him.
 
-You're not a hopeless case. You were handed a method that can't work, and that method was the sword. A ninety-day streak proves you're strong. Losing it proves strength was never the problem. The lies were.
+You're not a hopeless case. You were handed a method that almost never works, and that method was the sword. A ninety-day streak proves you're strong. Losing it proves strength was never the problem. The lies were.
 
 ## No scares, no superpowers {-}
 
@@ -82,7 +82,7 @@ Here's the worst that can happen. You finish the book, shrug, and pick up the ph
 
 The fear may grow for a chapter or two. Some men put the book down halfway, because they sense that if they keep reading, they'll have to stop. Don't be one of them. That flutter is only the old lies. A liar starts sweating when somebody checks his story.
 
-So how do you throw him out? It starts with the strangest promise anyone has made you about this.
+So how do you throw the pest out? It starts with the strangest promise anyone has made you about this.
 
 It will be easy.
 
