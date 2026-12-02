@@ -12,7 +12,7 @@ Three weeks went by. Then came one bone-tired Tuesday, and by midnight you were 
 
 So you drew the obvious conclusion. *I've quit before. It never lasts. I just don't have the willpower.*
 
-The conclusion is wrong. And the best account of that Tuesday is two thousand years old.
+The conclusion is wrong. And a good picture of that Tuesday is two thousand years old.
 
 ## Swept, and empty {-}
 
@@ -30,19 +30,17 @@ You don't have to believe in spirits to know that house. Nobody's telling you an
 
 ## Why he got back in {-}
 
-One detail in the story explains your Tuesday. The house was empty.
-
-The spirit left, the house got swept, and nobody moved in. Jesus stops there. Your version has a little more: the bed still made, the door still open.
+One detail in the story explains your Tuesday. The house was clean, but nothing new moved in. It was still set up for the old tenant.
 
 ![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
 
-You did the same, every time. You stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed it, and you kept the room.
+You did the same, every time. You stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed it, and you kept his room made up, bed and all, door open.
 
 Throw him out by force, and he doesn't go far. He sits down on the front step and waits.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-On the first tired Tuesday he slips back in, hungrier. In Jesus's story the spirit brings seven worse ones. Your pest brings no friends. He's only a craving, with a bigger appetite, and that means more plates to carry.
+On the first tired Tuesday he slips back in, hungrier than before, and now there are more plates to carry.
 
 - The feed, where every third square is a woman on a beach towel.
 - The old scenes, rerun in your head.
@@ -68,39 +66,11 @@ He bangs until you bring his dinner up, and then he stops. That quiet is the onl
 
 You never ran short of will. You spent it holding yourself back from a thing you still believed was good. Confess, resolve, fail, and around again. Confessing was never the mistake. The loop kept turning because the belief never changed.
 
-## A master, not a habit {-}
-
-"It's only a habit," men say. "And habits are hard to break."
-
-Are they? You move to a new house, and for two days your hand slaps the wrong wall for the light switch. By the weekend it doesn't.
-
-![](images/illustrations/master-the-light-switch.png){.illustration width=80%}
-
-This one you've sworn off, and you still can't drop it. So it's more than a habit.
-
-Who's in charge of it? You said "never again", and you were back by Tuesday.
-
-Jesus had the word for it. He was arguing with men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave.
-
-You've never been owned, so spell it out. A slave doesn't decide when he goes to bed. Somebody else decides where he goes and what he does with his night. When the master calls, he drops whatever's in his hands and comes.
-
-Now look at your own week. A bang from upstairs at eleven, and the movie's paused. A bang while you're in the shower, and you're up the stairs with a plate. You meant to be asleep by midnight, and it's two. Who decided that?
-
-Men call it the habit, and so will this book. Just don't forget it's a master.
-
-And here's the master's whole grip. The slave thinks his master is his comforter.
-
-Some master. Take away the lie that he comforts you, and all that's left is a pest in a back room, banging.
-
-A slave can be freed. Slavery is where you start. It isn't where you stay.
-
-![](images/illustrations/master-the-pipsqueak-king.png){.illustration width=80%}
-
 ## Nothing to come back to {-}
 
 Force never freed you. What empties his room is losing the belief. When you no longer believe he pays rent, there's no room kept ready. There's nothing for him to come back to.
 
-A Christian will say more. Jesus didn't stop at the word "slave". He went on, "If therefore the Son makes you free, you will be free indeed." And a house isn't meant to stand empty. The God who built it means to live in it. A believer asks God to move in.
+A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it. A believer asks God to move in.
 
 One question is left. You believed he paid rent. Where did you get that idea?
 
@@ -122,3 +92,5 @@ SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quote
 <!-- 2026-12-02 ONE GESTALT: the closing hook points to the voice under the window, which the Introduction set up. -->
 
 <!-- 2026-12-02 (James showed this chapter alone to a friend, who didn't know who the Little Monster was): three plain sentences after the first line say who he is, so the chapter stands on its own. -->
+
+<!-- 2026-12-02 UNTANGLED (James: 'something off... confusing with all the analogies'; approved plan 'Fix it'). One move: you threw him out and he came back because you kept his room ready, still believing he paid rent. Cut: 'your pest brings no friends' and the seven-spirits comparison; the 'Jesus stops there' flag (the made-up room is now plainly yours, not the story's). MOVED: 'A master, not a habit' (light switch, bondservant, the slave's week, comforter, pipsqueak king) and 'the Son makes you free' to the end of I Could Stop Any Time, where it answers 'this thing you can take or leave, and never leave'. -->

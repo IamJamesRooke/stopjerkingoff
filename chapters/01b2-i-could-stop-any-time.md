@@ -62,6 +62,34 @@ Just keep what you noticed. Somebody offered you a month off from a thing you ca
 
 So what is it, this thing you can take or leave, and never leave?
 
+## A master, not a habit {-}
+
+"It's only a habit," men say. "And habits are hard to break."
+
+Are they? You move to a new house, and for two days your hand slaps the wrong wall for the light switch. By the weekend it doesn't.
+
+![](images/illustrations/master-the-light-switch.png){.illustration width=80%}
+
+This one you can take or leave, and somehow you never leave it. So it's more than a habit. Who's in charge of it?
+
+Jesus had the word for it. He was arguing with men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave.
+
+You've never been owned, so spell it out. A slave doesn't decide when he goes to bed. Somebody else decides where he goes and what he does with his night. When the master calls, he drops whatever's in his hands and comes.
+
+Now look at your own week. A bang from upstairs at eleven, and the movie's paused. A bang while you're in the shower, and you're up the stairs with a plate. You meant to be asleep by midnight, and it's two. Who decided that?
+
+Men call it the habit, and so will this book. Just don't forget it's a master.
+
+And here's the master's whole grip. The slave thinks his master is his comforter.
+
+Some master. Take away the lie that he comforts you, and all that's left is a pest in a back room, banging.
+
+A slave can be freed. Slavery is where you start. It isn't where you stay. Jesus didn't stop at the word "slave", either. He went on, "If therefore the Son makes you free, you will be free indeed."
+
+![](images/illustrations/master-the-pipsqueak-king.png){.illustration width=80%}
+
 <!-- 2026-12-01 NEW CHAPTER, OUTLINE REBUILD, PART ONE (James approved editorial/OUTLINE-NEXT.md). ONE LIE, in the reader's words: 'I'm fine. I just like it. I could stop if I wanted to.' Four cold readers of the outline said no chapter killed this lie, and that the functional, moderate man would put the book down without it. Built from the dare in The Best Liar of All ('the man who could stop any time never seems to pick a time') and the two-week man and his toast in Every Man in the Trap. Until Parts Three and Six are rebuilt, those two passages still stand in their old chapters as well; they come out there when those parts are rebuilt. The chapter does not ask the reader to stop for a month (the Introduction's rule: no vows, no streaks, no cutting down while you read). It concedes that he may be a happy man (skeptic rule: concede the true fact with no 'but' in the same sentence). No drawings yet: the drawings thread may add them (ideas: the calendar with no date circled; the man and his toast). -->
 
 <!-- 2026-12-02 EDITORIAL REVIEW AFTER THE DEVIL MERGE, round 1 (log in editorial/devil-merge/review/r1/p1-EDIT.md). Four small changes. The first line no longer says 'You've just read' (never send the reader back; the map chapter now sits between). 'A month without' became 'a month off' for the ear. Two light touches of the new map, with no devil named: the quick voice 'sounds like their own', and the reason 'showed up, in your own voice' (was 'something in you found a reason', which blurred who talks). 'A reason isn't always a lie' stays right behind the voice: it is the guard that not every thought is the devil's. -->
+
+<!-- 2026-12-02: 'A master, not a habit' moved here from The Empty House (James approved the untangling plan). It answers the closing question. Edited for this reader: 'you've sworn off' became 'you can take or leave, and somehow you never leave it'; 'the Son makes you free' came with it. -->
