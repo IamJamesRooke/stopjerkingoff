@@ -31,8 +31,6 @@ That's why this book has asked no vow of you. The old vow was a promise to go wi
 
 Take the man on the couch, the one with his phone face down on the cushion. Here's how it ends for him.
 
-![](images/illustrations/easy-way-face-down.png){.illustration width=80%}
-
 He's spent years in the loop. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old flatness.
 
 One night he sets the phone face down on the nightstand and says to himself, out loud, "Like it or not, that was the last time." It isn't a vow. He's saying what he's seen.
