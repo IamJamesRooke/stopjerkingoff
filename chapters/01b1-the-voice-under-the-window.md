@@ -1,67 +1,69 @@
 # The Voice Under the Window {#the-voice-under-the-window}
 
-Go back to the last tired Tuesday you gave in. It's around midnight.
+You believed the Little Monster paid rent. Here's where that idea came from.
 
-The Little Monster is banging. But banging is only noise, and noise never moved your feet. What gets you up the stairs is a sentence.
+Go back to the last tired Tuesday you gave in. It's around midnight. The Little Monster is banging. But banging is only noise, and noise never moved your feet. What got you up the stairs was a sentence.
 
 *Go on. You've earned it. Just tonight.*
 
+Listen to what it promises. *You've earned it* says this is a reward. *Just tonight* says it costs you nothing. That sentence is the rent. Every time you believed he pays his way, it came in a sentence like that one.
+
 It comes in your own voice, so you take it for your own thought. *That's just me. It's what I want.*
 
-Is it? The Little Monster can't talk. Somebody out in the yard can.
+But the pest can't talk. He only bangs. So who wrote the sentence?
 
 ## Three names {-}
 
-Three things keep you in the trap. Two of them are easy to spot.
+Three things keep you climbing those stairs. Two of them are easy to spot.
 
 **THE FLESH SUPPLIES THE ITCH. THE WORLD SUPPLIES THE REASONS TO SCRATCH IT.**
 
 - **The flesh** is an old Bible word for your own appetite, wanting what it wants, now. You've met it. It's the Little Monster, banging in the back room.
-- **The world** is everything outside you that sells you reasons to feed him. The ads, the feed, the sites, the buddy who swears everybody does it.
+- **The world** is everything outside you that sells you reasons to feed him: the ads, the endless scroll on your phone, the buddy who says everybody does it.
 
-The third wrote those reasons.
+The third one wrote those reasons.
 
-**The devil.** Jesus called him a liar and the father of lies. The reasons the world sells you, he wrote first. You've added plenty of your own since.
+## The man in the yard {-}
 
-He's still out in the yard, throwing his voice up through your window so it lands in your head sounding like you. Don't believe in a devil? Check each line against your own nights anyway.
+**The devil.** Jesus called him a liar and the father of lies. He said it to religious men who wanted Jesus dead and thought they were doing right. The reasons the world sells you, the devil wrote first. You've added plenty of your own since.
 
-That was the sentence on Tuesday.
+Think of a ventriloquist, the stage act with a puppet on his knee. He talks without moving his lips, and the voice seems to come out of the puppet. The devil works the same trick. He stands out in the yard and throws his voice up through your window, so it lands in your head sounding like you.
 
-A line you've heard a thousand times ends up sounding like your own, the way a song from an ad gets stuck in your head.
+His whole act depends on one thing: you never look out the window. Catch his lips moving, and that lie is finished. He has to start another.
 
-Catch his lips moving, and that lie is finished. He has to start another.
+Don't believe in a devil? Then just call the voice a liar. The lines are false either way. Test one against your own nights. Did *just tonight* ever stay just tonight?
 
 ## His pet, your plate {-}
 
-**The Little Monster is his pet.** The pet is just your own craving, and the devil is out in the yard. Nobody's telling you something lives in you.
+**The Little Monster is his pet.** The pet is still your own craving. The devil didn't make him, and nobody's telling you something lives in you. The devil only found a use for your itch.
 
 The pet bangs. The devil talks. You carry the plate.
 
-The pet can't talk, and the devil can't carry. Without you, nobody gets fed. You've been waiting on somebody else's pet.
+The pet can't talk, and the devil can't carry. Without you, nobody gets fed.
 
 ![](images/illustrations/devil-walks-his-pet.png){.illustration width=80%}
 
-None of this lets you off. The devil never made the itch. That's your own flesh. He only found a use for it. He writes the first draft. You sign it. And the plate has only ever moved in your hands.
+None of this lets you off. He writes the first draft. You sign it. And the plate has only ever moved in your hands.
 
-That's good news. He needs you to take his voice for yours every time, and you can look out the window first.
+That's good news. If the plate moves only in your hands, it stops when your hands stop. The devil has to talk you into it every single time, and every time, you can look out the window first.
 
 ![](images/illustrations/map-pet-devil-plate.png){.illustration width=80%}
 
-The itch is small. The reasons are what make it look big. Stop feeding the Little Monster, and he goes quiet in time. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. They've held you for years, and this book takes them down one at a time.
+The itch is small. Stop feeding the Little Monster, and he goes quiet in time. The reasons are what make the itch feel urgent. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. They've held you for years, and this book takes them down one at a time.
 
 ## He moves down the hall {-}
 
 One warning. Porn and the hand are only where the Little Monster starts. Shut that room, and he doesn't leave the house. He shuffles down the hall to the next one. Then you'll hear a sentence in your own voice: "Fine, not that. But this one's okay."
 
-When you hear that sentence, smile. That's the pet changing rooms, and the devil covering for him.
+When you hear that sentence, smile. That's the pet changing rooms, and the devil covering for the pet.
 
-This book follows the pet room by room. You don't have to agree to anything in advance. Judge each room when we get there.
-
-Until then, just look.
+This book follows the pet room by room. You don't have to agree to anything in advance. Judge each room when we get there. For now, just look.
 
 ![](images/illustrations/empty-house-look-first.png){.illustration width=80%}
 
 Maybe that Tuesday isn't your story. You never swore off anything, because you never had to. You could stop any time, you say. Let's see.
+
+<!-- 2026-12-02 PANEL REWRITE (James: 'something feels off', full reader review). Diagnosis: the chapter re-staged the reveal the Empty House had just made, never paid off its question about rent, never explained the ventriloquist in place, and left dangling lines ('That was the sentence on Tuesday', the song from an ad) and a contradiction ('somebody else's pet'). Now: opens by answering the rent question (the sentence is the rent); the ventriloquist is explained in place; the devil gets his own section; John 8:44 given its context (said to religious men who wanted Jesus dead); the skeptic gets a plain test ('Did just tonight ever stay just tonight?'). Cut: the song from an ad, 'That was the sentence on Tuesday', 'somebody else's pet', 'make it look big'. -->
 
 <!-- 2026-12-02 NEW CHAPTER, EDITORIAL REVIEW AFTER THE DEVIL MERGE, round 1 (log in editorial/devil-merge/review/r1/p1-EDIT.md; rules for later parts in editorial/devil-merge/MAP-RULES.md). Split out of The Empty House, where the map sat under 'Two things hold you' and then named three. ONE LIE, in the reader's words: 'That's just me. It's what I want.' ONE PICTURE: the devil in the yard under the window, throwing his voice. It opens on the man and the sentence he heard on his tired Tuesday (The Button, locked, already says 'a lie speaks up in your own voice'), then gives the map as three names counted up front, then the pet, the blame guard, the hall warning and the hook into I Could Stop Any Time. THE MAP, settled here: the flesh supplies the itch (the Little Monster, the man's own craving); the world sells the reasons; the devil wrote them and throws his voice; the Little Monster is his pet; the man signs the lie and carries the plate.
 GUARDS, each answering a cold reader: (1) Possession: 'He has no key to your house and no hands in it' is said inside the picture ('Picture him out in your yard'), not as a flat claim about what the devil can do; 'The pet is only a picture of your own craving... Nobody's telling you something lives in you.' (2) Blame: 'He writes the first draft. You sign it... you add lines of your own' keeps the locked Introduction's 'You wrote some yourself' true; 'The devil never made the itch. That's your own flesh' keeps the flesh real, so not every thought is his. (3) Fear and overpromise: 'Catch his lips moving, and that lie is finished. He has to start another' (was 'once, and the show's over'). (4) Skeptic: 'Call him the Liar' now sits straight after the devil's picture. (5) Pronouns: after the devil arrives, the pest is named ('the Little Monster', 'the pet') whenever both are on stage; 'That's him, changing rooms' became 'That's the pet changing rooms, and the devil covering for him.' 'He goes quiet in days' became 'goes quiet fast' (The Easy Way to Stop says he takes a few weeks to starve).
