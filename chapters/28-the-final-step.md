@@ -72,6 +72,8 @@ Here is how.
 >
 > I can't keep this by my own strength, and I'm not going to try. Keep me. Make me a man who can be trusted, and make me fit for whatever you made me for. Then show me the man I am to go back for.
 >
+> Come and live in this house.
+>
 > Thank you that I am forgiven. Thank you that I am free.
 >
 > In Jesus's name. Amen.
@@ -92,7 +94,7 @@ If you're Catholic, take this to Confession as well, and soon. The Church asks C
 >
 > I won't do this by gritting my teeth. I'll do it by remembering what I now know: a few good seconds, and no benefit at all.
 >
-> I will be a man who can be trusted, and fit for the people and the work that are mine. And I will go back for one man who is still where I was.
+> I will be a man who can be trusted, and fit for the people and the work that are mine. I'll fill this house with them. And I will go back for one man who is still where I was.
 >
 > I am free.
 
@@ -100,7 +102,9 @@ Add what it cost you, in your own words. Don't cut anything from the No.
 
 That's the decision, and it counts in full. A decision you've only thought is easy to un-think. One you've spoken has been heard, if only by you. If one day you want to pray the other version, it will still be here.
 
-**4. Then, on your feet, say:**
+**4. Then answer the voice.** Whichever version you said, turn toward the window. Say one word, out loud, to the voice out there: "No." Give it no reason. Don't soften it. Then put the plate down. Pick up the Little Monster by the scruff, carry him out the front door, and shut it behind him.
+
+**5. Then, on your feet, say:**
 
 **"YES! I'M FREE!"**
 

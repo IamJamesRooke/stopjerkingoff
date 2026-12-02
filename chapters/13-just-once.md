@@ -56,7 +56,7 @@ It already has. Soon enough the pull for another one arrives. The man woke the c
 
 ## The only size it sells {-}
 
-If answering buys so little, why does anyone answer? Because of what you hear while it rings. The caller himself can't say a word. He's only an itch, and all he can do is ring. The talking is the devil's. Call him the Liar if you'd rather. He talks in your own voice. "Go on, pick up. Just this once." The pitch doesn't change.
+If answering buys so little, why does anyone answer? Because of what you hear while it rings. The caller himself can't say a word. He's only an itch, and all he can do is ring. The talking is the devil's. He talks in your own voice. "Go on, pick up. Just this once." The pitch doesn't change.
 
 The pitch is always about one special time. The one after a week away on business. The one after the fight. The one you've "earned".
 
@@ -80,6 +80,8 @@ De Becker's advice to the woman comes to four things. They're yours too, and the
 - **Give no reason.** A reason is something he can argue with. Say you're busy tonight, and he'll call tomorrow.
 - **Don't let him down gently.** "Not right now" is a door left open an inch, and he hears it as hope.
 - **Then never answer again.** Arguing with him is contact. Bargaining with him is contact. Even telling him to go away is contact. "The way to stop contact," de Becker wrote, "is to stop contact."
+
+The reasons go to God, or to the friend you tell. The No goes to the voice, and it carries none.
 
 Now put your own caller in her pursuer's place. The pet rings. The Liar does the arguing, in your voice. "Only this week" is your door left open an inch. You don't have to win the argument, because there isn't one. A man debating whether tonight is an exception has already picked up the phone.
 

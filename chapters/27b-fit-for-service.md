@@ -58,7 +58,7 @@ If you pray, that's your line. "Here I am. Send me."
 
 If you don't, the plain version is just as true. Somebody needs you sober.
 
-The first job will be small. One man you know is still where you were.
+The first job will be small. You'll go back for one man you know, someone still where you were.
 
 You're about to say your No. But laugh first.
 

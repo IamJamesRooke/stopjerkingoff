@@ -2,7 +2,7 @@
 
 *What if the banging never stops?*
 
-The banging stops. Here's one man's first week.
+The banging stops. You haven't said your No yet, so take this as a look ahead. Here's one man's first week after his.
 
 ## The man on the couch, week one {-}
 

@@ -45,7 +45,7 @@ So when your turn comes, make the decision certain and final. Don't hope you've 
 
 ## Free from the first day {-}
 
-The moment you decide, you're already a man who doesn't do it. You don't become him later, once the Little Monster has starved quiet. You're him in that moment.
+The moment you say your No, you're already a man who doesn't do it. You don't become him later, once the Little Monster has starved quiet. You're him in that moment.
 
 So don't wait for the itch to fade before you let yourself be happy. Go outside. Eat a real dinner. Laugh at something.
 

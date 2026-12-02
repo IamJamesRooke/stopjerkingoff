@@ -50,7 +50,7 @@ Or he finds the fridge. The restless feeling is a lot like hunger, so some men t
 
 A substitute doesn't make stopping easier. It makes it harder. Reach for one, and you've agreed to something fatal: "There's a hole here, and I need to stuff it."
 
-A hole that isn't there needs no filling. The habit made the gap. It never filled it.
+This isn't the empty house from Jesus's story. That house stood empty because the man kept the room made up. Yours won't stand empty. It fills with people, work and long evenings, and none of them is another plate. The habit made the gap. It never filled it.
 
 ## The phone in the kitchen {-}
 

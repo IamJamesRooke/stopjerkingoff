@@ -40,7 +40,7 @@ Whatever it was, do three things, in this order.
 
 The forums call it a "relapse". The word burns in like a cattle brand. It turns one stupid act into an identity. What happened is smaller. You slipped.
 
-And now the devil changes his act. Picture him where he's always been, out in the yard under your window. He has no key and no hands. The slip was yours. All he's got is a voice, and he throws it up through the window so it lands in your head sounding like you. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old liar, new costume.
+And now the devil changes his act. He's where he's always been, out in the yard under your window. The slip was yours, not his. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old liar, new costume.
 
 ![](images/illustrations/slip-devil-changes-costume.png){.illustration width=80%}
 

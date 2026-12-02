@@ -16,7 +16,7 @@ He stands at the edge of his field every morning, looking at the sky. There's al
 
 ![](images/illustrations/timing-watching-the-clouds.png){.illustration width=80%}
 
-## Three questions {-}
+## Three questions about when {-}
 
 1. The first time you did it, as a boy, did you decide to keep going for life? Of course not.
 2. Are you going to keep it up until you die? At sixty? At seventy-five, a grandfather waiting for the grandkids to go home? Of course not.

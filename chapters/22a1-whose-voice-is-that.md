@@ -6,7 +6,7 @@ It sounded like you. Here's how to tell that voice from your own. This is for th
 
 **The devil is a ventriloquist.** The Little Monster is only an itch, and an itch can't talk. The wanting is yours. The speeches for feeding the pet aren't. Somebody writes them.
 
-Jesus called the devil a liar and the father of lies. Picture the devil out in your yard at night, under your window. He has no key to your house, so he stands in the dark and throws his voice. He never says, "This is the father of lies speaking." He says, "I could use it tonight," or "I've had a rough week," or "I deserve something." It lands in your head sounding exactly like you. So you take it for your own thought, and for years you've put your name to it.
+Jesus called the devil a liar and the father of lies. You know where he stands: out in the yard at night, under your window, throwing his voice. He never says, "This is the father of lies speaking." He says, "I could use it tonight," or "I've had a rough week," or "I deserve something." It lands in your head sounding exactly like you. So you take it for your own thought, and for years you've put your name to it.
 
 If you don't believe in a devil, call him the Liar. You've heard the voice either way.
 
