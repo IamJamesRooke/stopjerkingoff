@@ -16,11 +16,13 @@ The conclusion is wrong. And the best account of that Tuesday is two thousand ye
 
 ## Swept, and empty {-}
 
-Jesus once told a short story about an evil spirit and the man it lived in. It's in Matthew, one of the Bible's four accounts of his life, and it takes a few lines.
+Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life.
 
-One day the spirit goes out of the man. It wanders through dry, empty country looking for a place to rest, and finds none. So it says, "I will return into my house from which I came out". The house is the man it left.
+The spirit leaves a man and wanders through dry, empty country, looking for somewhere to rest. It finds nothing. So it heads back to the man it left, its old house.
 
-It goes back and finds the house "empty, swept, and put in order". Nobody has moved in. So it fetches seven other spirits, each one worse than itself, and they all move in together. Jesus sums up the man in one line: "The last state of that man becomes worse than the first."
+The house is empty. Somebody has swept it clean and put everything in order, but nobody has moved in. So the spirit goes and gets seven others, each one worse than itself, and they all move in together.
+
+Jesus sums it up in one line: "The last state of that man becomes worse than the first."
 
 ![](images/illustrations/empty-house-seven-tough-spirits.png){.illustration width=80%}
 
@@ -30,7 +32,7 @@ You don't have to believe in spirits to know that house. Nobody's telling you an
 
 One detail in the story explains your Tuesday. The house was empty.
 
-The thing went out, and the house got swept. Nobody moved in. Jesus says no more than that. Fill in the rest yourself: the bed still made, the door still open.
+The spirit left, the house got swept, and nobody moved in. Jesus stops there. Your version has a little more: the bed still made, the door still open.
 
 ![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
 
