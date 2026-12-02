@@ -30,7 +30,7 @@ It stayed hidden until a prophet named Nathan came to the king with a story. A r
 
 ![](images/illustrations/city-the-pet-lamb.png){.illustration width=80%}
 
-David didn't argue. He said, "I have sinned against the LORD." And Nathan told him, "The LORD also has put away your sin."
+David didn't argue. He admitted he'd sinned against God, and Nathan told him God had put his sin away.
 
 He was forgiven. But the harm was already loose, and it ran on. The Bible says the child died as part of the LORD's judgment on what David did. His family never knew peace again. Forgiveness didn't put Uriah back. Whatever you make of the judgment, the plain part holds. A man's secret lands on people who never chose it.
 

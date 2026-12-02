@@ -48,9 +48,9 @@ And this question isn't hard to settle. Nobody's sending you on a ten-year campa
 
 Being fit isn't the price of being loved. It's what a loved man is for.
 
-The Bible tells of Isaiah, a prophet, a man who spoke for God. He saw a vision of God on his throne. His first words were, "Woe is me!" He thought he was done for, because he knew what he was. Then an angel touched his lips with a coal from the altar and told him his sin was forgiven.
+The Bible tells of Isaiah, a prophet, a man who spoke for God. He saw a vision of God on his throne. He cried out in despair. He thought he was done for, because he knew what he was. Then an angel touched his lips with a coal from the altar and told him his sin was forgiven.
 
-Then God asked, "Whom shall I send, and who will go for us?" The forgiven man didn't hesitate. He said, "Here I am. Send me!"
+Then God asked who would go for him. The forgiven man didn't hesitate. He said, "Here I am. Send me!"
 
 ![](images/illustrations/fit-here-am-i.png){.illustration width=80%}
 
