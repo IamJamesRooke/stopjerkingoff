@@ -36,29 +36,29 @@ Men on the Willpower Method get through this part too. The itch isn't what bring
 
 ## The turn signal and the wipers {-}
 
-For years you've answered the itch at set times and in set places, so the places themselves now ring the bell: the bed, the shower, the empty home, the phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep ringing it too. It doesn't stop selling because you stopped buying. The bell sounds like this.
+For years you've answered the itch at set times and in set places, so the places themselves now ring the bell: the bed, the shower, the empty home, the phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep ringing it too. It doesn't stop selling because you stopped buying. The bell rings like this.
 
-- "I'm in bed, so it's time."
-- "I've woken up hard, so I must."
+- "I'm in bed."
+- "I've woken up hard."
 - "Everyone's out."
 
-Rent a car in a country that drives on the other side of the road. The turn signal sits where the wipers should be. You know that perfectly well, and for two weeks you still switch on the wipers at every intersection.
+Rent a car in Japan. They drive on the other side of the road, and the turn signal sits where the wipers should be. You know that perfectly well, and for two weeks you still switch on the wipers at every intersection.
 
 ![](images/illustrations/first-weeks-wipers.png){.illustration width=80%}
 
 Nothing's wrong with you or the car. It's an old groove, and it wears out fast if you don't treat each misfire as a crisis. When the bell rings in the first days, you'll think, "This is when I'd normally do it." That's all it is. A cue is a reminder, and it can't give you orders.
 
-A recovery coach found out how little a cue can do when it's left alone. An urge hit him as he walked home from the gym. He didn't argue with it and he didn't obey it, and by the time he got home it had passed. His whole method is to do nothing. The urge, he says, "fades after maybe a minute or two".
+A recovery coach found out how little a cue can do when it's left alone. An urge hit him as he walked home from the gym. He didn't argue with it and he didn't obey it, and by the time he got home it had passed. His whole method is to do nothing. The urge, he says, "fades after maybe a minute or two."
 
 Two men make the bell louder. The willpower man thinks he's lost something, so every ring reminds him of it. The man who quit because the internet promised him superpowers checks himself every morning, so every stray thought looks like failure. Leave the bell alone, and it wears out.
 
 ## "When does it go for good?" {-}
 
-Nobody can give you a date, and you don't need one. So don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone.
+It takes a few weeks. Nobody can give you the day, and you don't need it. Don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone.
 
 ![](images/illustrations/questions-is-it-gone-yet.png){.illustration width=80%}
 
-If a twinge comes and you're a praying man, pray. If you don't, say "I'm free" and get on with your day. Each bell is fainter than the last.
+If a twinge comes and you're a praying man, pray. If you're not, say "I'm free" and get on with your day. Each bell is fainter than the last.
 
 All but one. That one can ring years from now, and it rings loud.
 
@@ -120,3 +120,5 @@ All but one. That one can ring years from now, and it rings loud.
 <!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-28 (James's proof loop: tempted, 'the idea of the itch stuck. Just waited a few seconds'; and the devil's-world theme). Light callback added. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. No devil here on purpose: this chapter is flesh and world. The opening list of two kinds of urge cut; the chapter now goes straight to the man's week, and the two kinds are named after it. Its one unrepeated line (the app, the message from a woman) moved to the cue section. A floor added under the painless promises: 'If one of your days is rougher than his, nothing has gone wrong.' The banging and the itch tied together in one sentence. The turn signal is now a rental car abroad (American cars all have it on the left). Kanojia cut ('gives his patients' was not supported by the source, a public video) and parked; the coach's walk home stays. 'Now compare two men' cut to four sentences, superpowers explained in place. 'asleep' (he can wake) is now 'quiet'. 'Each bell is fainter' no longer contradicts the last line. British 'kettle' and 'film' changed. -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. The bell no longer argues: 'so it's time' and 'so I must' were reasons for feeding the pet in a bell's mouth; the three bullets are now bare cues, and the chapter stays without a devil. The rental car is in Japan (the swapped stalk is not true of every left-driving country). 'It takes a few weeks. Nobody can give you the day' (was 'Nobody can give you a date... So'). 'If you're not' for 'If you don't'. -->

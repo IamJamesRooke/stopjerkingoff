@@ -25,7 +25,7 @@ It never held, and now you know why. The confessing wasn't the fault. The resolv
 
 That belief in the treasure was the devil's whole act, or the Liar's, if you'd rather. The act had to come down, lie by lie, before a decision like this could hold. You're not giving up a treasure. You're refusing to go back for nothing.
 
-That's why this book asked no vow of you until the end. The old vow was a promise to go without. This decision comes when you no longer want what you're leaving.
+That's why this book has asked no vow of you. The old vow was a promise to go without. This decision comes when you no longer want what you're leaving.
 
 ## One man's last time {-}
 
@@ -35,7 +35,7 @@ Take the man on the couch, the one with his phone face down on the cushion. Here
 
 He's spent years in the loop. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old flatness.
 
-One night he sets the phone face down on the nightstand and says to himself, out loud, "Like it or not, that was the last time."
+One night he sets the phone face down on the nightstand and says to himself, out loud, "Like it or not, that was the last time." It isn't a vow. He's saying what he's seen.
 
 ![](images/illustrations/easy-way-face-down.png){.illustration width=80%}
 
@@ -55,7 +55,7 @@ So don't wait for the itch to fade before you let yourself be happy. Go outside.
 
 ## Why glad {-}
 
-The Bible has older names for the two instructions. Deciding is repentance. The word doesn't mean feeling terrible. It means a change of mind. You turn around and walk the other way. Being glad is receiving grace. A forgiven man acts like a forgiven man.
+The Bible has older names for the two instructions. Deciding is repentance. The Greek word behind it doesn't mean feeling terrible. It means a change of mind. You turn around and walk the other way, back toward God. Being glad is receiving grace. A forgiven man acts like a forgiven man.
 
 Guilt sets up the next fall. The man who decides and then spends three weeks feeling filthy is moping in religious clothes, and he ends up back in the trap.
 
@@ -77,7 +77,7 @@ That isn't a night off. You can turn around tonight. If you pray, confess tonigh
 
 **Don't brace for the first weeks.** The Little Monster takes a few weeks to starve. That doesn't mean a few weeks of suffering.
 
-So here's what makes this one hold. It isn't guilt, and it isn't grit. It's that you've seen the trap for what it is.
+Here's what makes this decision hold. It isn't guilt, and it isn't grit. It's that you've seen the trap for what it is.
 
 What will the first weeks actually feel like?
 
@@ -121,3 +121,5 @@ What will the first weeks actually feel like?
 <!-- 2026-12-02 DEVIL MERGE (James approved): "That belief in the treasure is the Big Monster" is now "the devil's whole act". Before and after: editorial/devil-merge/CHANGES.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. THE DOCTRINE FIX: 'Don't make the decision tonight' read as 'don't repent tonight', because the chapter names the decision repentance. It is now 'Don't say your No tonight', followed by what is open tonight: turning, confession and forgiveness, staying stopped, and an end to anything that harms another person. Only the spoken No waits (FLAG for James). The repentance and grace paragraph moved from line four to open 'Why glad', so the top runs from the two instructions straight to the loop. 1 John 1:9 now quoted to the end of the verse (WEB; check before print), with a guard against 'do it tonight, confess tomorrow'. 'Confess, resolve, fail': the chapter now says which part broke (the resolve). The devil seam closed: 'It had to come down' was heard as the Liar; now 'The act had to come down'; 'before these two lines could work' (the book taking credit for repentance) is now 'before a decision like this could hold'. 'like many men who stop this way' (unsourced) cut; the promise stays inside the man's story. 'Guilt loads the gun' is now 'Guilt sets up the next fall'. One sentence says an uninvited thought is not on the list. NOT changed, flagged: 'Like it or not, that was the last time'; 'taking'; the image easy-way-face-down.png appears twice. -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. 'asked no vow of you until the end' said the end is a vow (The Final Step says a plain No, no oath); now 'has asked no vow of you'. The man's spoken 'last time' gets one sentence saying it is a report, not a vow ('Like it or not' kept, still flagged). 'The Greek word behind it'; repentance turns 'back toward God' (inside the paragraph labeled as the Bible's names). 'this one' is now 'this decision'. -->

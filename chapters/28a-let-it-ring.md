@@ -28,7 +28,7 @@ You know your hour. The shower, the parked car, a Sunday afternoon with nothing 
 
 Men who've walked out and lived happily for years do go back in. People assume such a man was still hooked. Usually he wasn't. Stopping was so easy that he lost his respect for the trap. He thought, "I could allow myself one now and then. If it goes badly, I know the way out."
 
-It doesn't work like that. An easy door swings both ways.
+It doesn't work like that.
 
 The door was easy because you saw there was nothing in the room. Go back in for one, and you've told yourself there's something in there after all. Now you're a man who wants it again, and that man never found the door easy.
 
@@ -44,17 +44,13 @@ Years from now, on some quiet evening, drying a dish, an old thought may drift p
 
 Say you catch yourself halfway in. You're at the screen, hand already busy.
 
-You don't need a fight. Take your hand away, and give it a minute. An itch you don't scratch starts to fade on its own.
+You don't need a fight. Hang up first. Shut the screen, take your hand away, and walk out of the room. Give it a minute. An itch you don't scratch starts to fade on its own.
 
-Now hang up. Don't call it nothing, either. Halfway in, you'd already picked up. Tell the truth about it today.
+Don't call it nothing, either. Halfway in, you'd already picked up. Tell the truth about it today, to God if you pray, or to one man you trust. Then get on with your day.
 
 ## Already free {-}
 
-Only two things can make this hard. Doubting and waiting.
-
-Don't doubt the decision. Start questioning it, and you can't win. You'll be miserable if you hold out and worse if you give in.
-
-And don't wait to become a free man. Think about the man who never had the habit. He isn't different because he resists. He doesn't want it. You started being him when you saw there was nothing to want, and said your No.
+Don't wait to become a free man. Think about the man who never had the habit. He isn't different because he resists. He doesn't want it. You started being him when you saw there was nothing to want, and said your No.
 
 ![](images/illustrations/ring-already-free.png){.illustration width=80%}
 
@@ -62,11 +58,13 @@ Don't make stopping your whole story, either. The habit was a pest in the back r
 
 ## Now tell them {-}
 
+One more thing a free man does. He stops hiding.
+
 Sometime in the first week or so, tell one person you trust. Tell him like a man giving news. "This had me for years. It's over. I wanted one person to know." You're not hiring a guard.
 
-If you have a wife, tell her too, and don't wait years. Tell her once, and tell her all of it. What it was, and for how long. Spare her the details unless she asks, and answer what she asks. Don't bring it to her as a victory. To her it may be a betrayal. Then let her set the pace.
+If you have a wife, tell her too, and don't wait years. Tell her once, and tell her the whole of it: what it was, and for how long. Spare her the details unless she asks, and answer what she asks. Don't bring it to her as a victory. To her it may be a betrayal. Then let her set the pace. If there was another woman, or anything that touches her health, see a pastor or a counselor this week about how to tell her. How, not whether.
 
-If you share a bed with a woman you haven't married, tell her soon. Your No covers that bed too. Nobody handed you that as a rule. You checked it against your own years before you said it. It changes her life as well as yours, so tell her plainly. The No is to the bed, not to her.
+If you share a bed with a woman you haven't married, tell her today, before tonight. Your No covers that bed too. It changes her life as well as yours, so tell her plainly. The No is to the bed, not to her.
 
 Nobody else needs to know.
 
@@ -105,3 +103,5 @@ One question is left. What if you fall?
 <!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-30 PROOF LOOP (h) (James: watching porn this morning, stopped by thinking of the peep-show chapter and how those men deserve to die; 'all I had to do was stop touching myself for a minute and it would go away. It did.'). Added the mid-act case (take your hand away, give it a minute) and a light peep-show callback. Not quoted back to James. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. 'The easy door' moved up to stand right after the armchair, so the chapter's lie is answered early; 'If the phone is already at your ear' became 'If you've already picked up' and now follows 'don't pick up' (the picture is always 'the telephone', the device is 'the screen'). The caller is named once (the pet bangs, the old liar says answer): the chapter's one map touch. The easy door now shows the cost of going back (you'd be telling yourself there's something in the room). Halfway in is no free zone ('Tell the truth about it today'). The peep-show booths (a third picture inside the telephone, and shame at the weakest second) parked. Wife paragraph restates The Locked Door in place and no longer collides with 'giving news' or with If You Slip. The unmarried man's paragraph gets the plain reason from The Final Step and 'The No is to the bed, not to her' (FLAG for James). 'The rule is strict, and the grace is real' cut here; If You Slip opens on it. -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. Tightened toward one point (a free man lets it ring), not split. 'An easy door swings both ways' cut: it agreed with the lie it answered (easy both ways), and the next paragraph says the opposite. Halfway in: hang up FIRST, then the minute (the old order let a man sit at the lit screen 'giving it a minute'); 'Tell the truth about it today' now says to whom and what next. 'Already free': the third telling of doubt-and-wait cut (Isn't It Marvelous? owns doubt); the man who never had the habit and 'Don't make stopping your whole story' kept. 'Now tell them' opens with one line marking the turn; 'all of it' against 'spare her the details' is now 'the whole of it: what it was, and for how long'; the man whose secret includes another woman is sent to a pastor or counselor first, as in The Locked Door and If You Slip; 'tell her soon' is 'today, before tonight' (the bed is tonight). The 'checked it against your own years' restatement cut here: The Final Step now says it in the same words a chapter earlier. -->

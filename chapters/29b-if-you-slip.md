@@ -20,21 +20,21 @@ Picture a runner on a track with a row of hurdles. He clears ten and clips the e
 
 ![](images/illustrations/slip-hurdles-clipped-the-eleventh.png){.illustration width=80%}
 
-Don't shrug it off, though. You fed the Little Monster, and your conscience knows it. Porn, the hand, a message to a woman you'd sworn off. They all feed him.
+Don't shrug it off, though. You fed the Little Monster, and your conscience knows it. Porn, the hand, a message to a woman you shouldn't be writing to. They all feed the pet. So expect him to bang again for a few days. That's hunger, and nothing more. He starves the same way he did before.
 
-A bed is heavier, because now another person is hurt. It ends today. You owe that woman the truth. If you're married, you owe your wife the truth as well, and that's too heavy to carry alone. Bring in a pastor or a counselor.
+A bed is heavier, because now another person is hurt. It ends today. You owe that woman the truth. If you're married, you owe your wife the whole truth as well, and that's too heavy to carry alone. Bring in a pastor or a counselor.
 
 Whatever it was, do three things, in this order.
 
-**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you don't pray, say it plainly to the friend you told. And if you're married, don't start a new secret. Ask your wife how much she wants to be told. Then tell her that much, and keep to it.
+**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you don't pray, say it plainly to the friend you told. And if you're married, don't start a new secret. Ask your wife how much she wants to be told. Then tell her that much, every time.
 
 ![](images/illustrations/falls-seven-rises.png){.illustration width=80%}
 
-**Then refuse the second one.** The real danger was never the fall. It's the thought that shows up an hour later. "Well, I've ruined it now, so I may as well." That's not you talking. It's the old liar, doing your voice. One fall is a fall. A week of "may as well" is the trap.
+**Then refuse the second one.** The fall is bad enough. What turns it into a month is the thought that shows up an hour later. "Well, I've ruined it now, so I may as well." That's a lie. One fall is a fall. A week of "may as well" is the trap.
 
 ![](images/illustrations/may-as-well.png){.illustration width=80%}
 
-**Last, find the lie that crept back.** A fall doesn't prove you're the one broken man this book can't reach. It proves one lie got back in. Maybe you doubted, or you waited. Maybe you kept a substitute, tested yourself, or left a way back. Nothing you learned has been unlearned. Find the gap and close it. Your No still stands. You broke it. You didn't cancel it. Stand on it again, and be glad again.
+**Last, find the lie that crept back.** The lesson of a slip is never "try harder". A fall doesn't prove you're the one broken man this book can't reach. It proves one lie got back in. Somewhere you started believing again that the habit had something in it for you. It's a glass of bleach, and nobody mourns a glass of bleach. Maybe you doubted, or you waited. Maybe you kept a substitute, tested yourself, or left a way back. Nothing you learned has been unlearned. Find the gap and close it. Your No still stands. You broke it. You didn't cancel it. Stand on it again, and be glad again.
 
 ## The lies that follow a slip {-}
 
@@ -44,7 +44,7 @@ And now the devil changes his act. Picture him where he's always been, out in th
 
 ![](images/illustrations/slip-devil-changes-costume.png){.illustration width=80%}
 
-Don't believe in a devil? Call him the Liar. The lines are real either way. Here are three more he'll try, each one in your voice.
+Don't believe in a devil? Call him the Liar. The lines are real either way. Here are three more he'll try.
 
 - **"I'll never be free."** One slip has become a life sentence. Would you say that to a friend?
 - **"From now on I must be perfect. Up at five, a ten-mile run, an hour of prayer, no sugar."** That's guilt posing as discipline. You'll keep it up for four days, collapse, and reach for the phone.
@@ -54,19 +54,13 @@ Every one of those thoughts feels like repentance, and none of them is. Repentan
 
 ![](images/illustrations/slip-face-forward.png){.illustration width=80%}
 
-## Remember the bleach {-}
-
-If a slip has you shuffling around like a mourner at a funeral, think of the joke forum where grown men count the days since they last drank bleach, and grieve over every glass. Nobody mourns a glass of bleach. A man only has to look at what's in it.
-
-The lesson of a slip is never "try harder". Somewhere you started believing again that the glass had something in it. The world repeats its lies daily. Hearing the truth twice does no harm.
-
 ## Wanting it to hurt {-}
 
 Religious men get one snare all to themselves.
 
 A man follows this method and finds stopping easy. Then he feels guilty that it was easy. After all those years, surely it ought to cost something. So he sets about making it hard. He sulks. He punishes himself. He even half welcomes a fall, so he can feel truly wretched afterward.
 
-That's the old lie in a holy costume. Brooding isn't humility. If you're a Christian, you believe Jesus paid for your sins on the cross. You don't owe misery on top.
+That's the same lie, dressed for church. Brooding isn't humility. If you're a Christian, you believe Jesus paid for your sins on the cross. You don't owe misery on top.
 
 The plain version holds for any man. Hating yourself never bought back one hour. Get up.
 
@@ -167,3 +161,5 @@ That's everything you need for yourself. The last job is for somebody else.
 <!-- 2026-12-02 DEVIL MERGE (James approved): "the Big Monster is lying to you" is now the devil changing his act, in your voice. Before and after: editorial/devil-merge/CHANGES.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. This is one of the three chapters that retells the full ventriloquist picture, and it now does: the yard, the window, no key and no hands, the thrown voice, 'Same old liar, new costume', beside the costume drawing, with the blame guard ('The slip was yours') and the skeptic's line inside it. The chapter's own lie ('may as well') is the devil's, not 'the old streak counter'. A bed is no longer filed with a look at a screen: it is heavier, it ends today, and a married man brings in a pastor or counselor (FLAG for James). 'Failing is no disgrace. Ask what the fear is protecting. Nothing.' and 'say your No again' were read by the tempter as permission and a renewable ticket; now 'A fall is a fall. It isn't the end of you' and 'Your No still stands. You broke it. You didn't cancel it' (FLAG). The three steps are counted for the ear (First, Then, Last). The bleach forum is restated in place and moved above 'Wanting it to hurt', so the self-harm paragraph no longer runs into a bleach joke; that paragraph gains a crisis line and one sentence of hope. The 'other men manage this' bullet (the weakest answer of the four) and the soldier on the march cut (the runner does the job and has the drawing); parked in the log. -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. What the pet does after a slip is now said (he bangs again for a few days; that's hunger, and he starves the same way), so the returning itch can't be read as 'back in the trap'. 'The real danger was never the fall' (clipped, it says a fall isn't dangerous) is now 'The fall is bad enough. What turns it into a month...'. The ventriloquist was touched five times; now the yard paragraph carries it once ('That's a lie' in step two, 'each one in your voice' cut, 'dressed for church' for a second costume). 'Remember the bleach' folded into step three, which it repeated; the joke forum (a reference to another chapter) parked. 'sworn off' (no oaths in this book) and 'keep to it' (no owner aloud) reworded. -->
