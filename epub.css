@@ -6,9 +6,11 @@ body {
   line-height: 1.45;
   margin: 0;
   padding: 0;
-  text-align: justify;
-  -webkit-hyphens: auto;
-  hyphens: auto;
+  /* Left-aligned, not justified: short spoken-style sentences on a narrow screen
+     left wide gaps between words when justified (James, 2026-12-02). */
+  text-align: left;
+  -webkit-hyphens: manual;
+  hyphens: manual;
   widows: 2;
   orphans: 2;
 }
@@ -141,3 +143,4 @@ nav#toc ol { list-style: none; }
 /* The drawings in the opening chapters */
 img.illustration { display: block; max-width: 100%; height: auto; margin: 1.2em auto; }
 p:has(> img.illustration) { text-indent: 0; text-align: center; }
+p:has(> img.illustration) + p { text-indent: 0; }

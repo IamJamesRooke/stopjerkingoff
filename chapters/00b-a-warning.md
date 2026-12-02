@@ -6,7 +6,6 @@ It sits on the nightstand, an arm's length from the man with the phone.
 
 ![](images/illustrations/button-on-the-nightstand.png){.illustration width=80%}
 
-
 Press it, and the man wakes up tomorrow as someone who never started. No porn. No hand. No pipsqueak upstairs banging on the floor. The pest is gone, like he was never there.
 
 Would the man press it? He'd break the nightstand. So would you.

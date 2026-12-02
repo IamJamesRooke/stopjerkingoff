@@ -38,8 +38,6 @@ The second comes in the middle of an attempt. A man is a few days in and it's go
 
 The third is the cruelest. A man has been free for months, or years. The calls stopped long ago. This time nobody rings. He dials the number himself, once, to prove he doesn't need the habit anymore. He wants to test himself.
 
-
-
 A man says afterward that the habit "came back." Nothing came back. He picked up the phone.
 
 ![](images/illustrations/just-once-he-picked-up.png){.illustration width=80%}

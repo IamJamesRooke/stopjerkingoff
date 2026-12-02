@@ -26,7 +26,6 @@ Picture a man who wears shoes two sizes too small, all day, for the joy of yanki
 
 ![](images/illustrations/easy-method-tight-shoes.png){.illustration width=80%}
 
-
 That's one lie, seen as it is. Did seeing it take any willpower?
 
 ## Why the normal way is so hard {-}

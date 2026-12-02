@@ -22,7 +22,6 @@ There is no dragon.
 
 ![](images/illustrations/intro-the-dragon-in-his-head.png){.illustration width=80%}
 
-
 ## What you're really fighting {-}
 
 That overwhelming urge when temptation hits? That faint, fidgety itch, that craving? It's no dragon. It's a little monster. He isn't real. He's a picture of that craving, and this book calls him the Little Monster.
@@ -53,7 +52,6 @@ That's his dinner. All of it.
 
 Then he belches, curls up, and leaves you alone for a while.
 
-
 The "pleasure" you get is the silence. It's him shutting up. It's a car alarm down the street, finally cutting off.
 
 But the silence never lasts. He got fed, so he got a little fatter, and now he wants MORE. He's up there stomping on the floor again.
@@ -61,7 +59,6 @@ But the silence never lasts. He got fed, so he got a little fatter, and now he w
 You know the solution. Stop carrying his dinner up. Starve the little pest, then throw his ass out!
 
 ![](images/illustrations/intro-carry-him-out.png){.illustration width=80%}
-
 
 But you don't. You don't because you think he's bigger and more dangerous than he is. You think he's the dragon. And you don't because you believe a lie. The lie says he belongs there. That he's earned his room. That it's his right.
 
