@@ -40,17 +40,17 @@ The trouble comes later. Day three. Day thirty. Day three hundred. You're dead o
 
 Some men don't make it to day three. A nineteen-year-old from a strict Christian home wrote about his first time: "I vowed never to do that again, only to find myself searching for a secret place after a couple of hours."
 
-So "How do I stop?" was the wrong question. You're a champion at stopping. The real question is why you start again.
+"How do I stop?" was the wrong question. You're a champion at stopping. The real question is why that voice wins, every time.
 
 ## What brings you back {-}
 
-It isn't desire. It's fear. You're afraid of what life would be like without it.
+It isn't desire. It's fear. The voice has you afraid of what life would be like without it.
 
 Picture that life. What do you see?
 
 Most men see the same thing. They see themselves awake at one, at two, at three, with the banging going on and on overhead. They see a brutal day with nothing waiting at the end of it. They see a Friday night alone on the couch, with nothing to reach for. And they see that going on until they're eighty.
 
-That picture was painted for you, one lie at a time.
+That picture was painted for you, one lie at a time, by the same voice.
 
 - "I'll go crazy if I don't."
 - "That's just how men are."
@@ -112,3 +112,5 @@ It will be easy.
 <!-- 2026-11-23: cold readers: 'fishing / Sunday dinner' tripped three; replaced with two questions. -->
 
 <!-- 2026-12-02 ONE GESTALT (James lifted the lock): the day-three lie now comes from the voice under the window, the devil the Introduction just introduced (the chapter's one touch). 'He eats only' named as 'the pest' so the pronoun has one owner. -->
+
+<!-- 2026-12-02 (James: 'Something off about that first chapter'). After the new Introduction the chapter answered 'why do you start again?' twice: first with the voice under the window (day three), then with 'It isn't desire. It's fear.' Now one answer: the voice wins because it has you afraid, and it painted the picture of life without the habit. -->
