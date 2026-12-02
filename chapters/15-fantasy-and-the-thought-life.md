@@ -24,7 +24,7 @@ A furnace has a pilot light. It's a tiny flame that burns all day on almost no g
 
 And the feed learns. Pause on one photo for two seconds, and it brings you ten more tomorrow. It's a machine for finding your red line and parking you next to it.
 
-So looking was never free. Every second look was a meal for him.
+So looking was never free. Every second look was a meal for the pet.
 
 ![](images/illustrations/scroll-crumbs-at-the-line.png){.illustration width=80%}
 
@@ -40,19 +40,19 @@ She's standing in a bathroom, alone, holding a pose for a phone. The caption say
 
 Don't blame her for the picture. She grew up in the same world you did, and it taught her what gets attention.
 
-Notice what just happened. A minute ago she was a picture. Now she's a person. "Looking is free" was the devil's line, said in your voice. It can't survive that switch. It only works while she's a picture.
+Notice what just happened. A minute ago she was a picture. Now she's a person. "Looking is free" was the devil's line, said in your voice, and you signed it. It can't survive that switch. It only works while she's a picture.
 
 ## Picture him trying it {-}
 
 Now take the pose itself, and give it to the Little Monster.
 
-Picture him in front of the mirror. Lips pushed out. Belly sucked in, then popping right back out. One hip stuck out. Hair slicked flat with bacon grease. He still reeks like cheese left to rot in a car in midsummer.
+Picture him in front of the mirror. Lips pushed out. Belly sucked in, then popping right back out. One hip stuck out. Hair slicked flat with bacon grease. He reeks like cheese left to rot in a car in midsummer.
 
 ![](images/illustrations/why-monster-duck-face-selfie.png){.illustration width=80%}
 
 That's the hunger with the filter off.
 
-A second look feeds him. Pity doesn't. Ask the question, and he goes to bed hungry.
+A second look feeds him. Seeing a person doesn't. Ask the question, and he goes to bed hungry.
 
 ![](images/illustrations/why-scroll-on.png){.illustration width=80%}
 
@@ -64,13 +64,13 @@ He doesn't say that seeing a beautiful woman is a sin. One man on a quit-porn fo
 
 If you don't pray, the plain version is this. Noticing a pretty woman costs nothing. The second look is a choice, and it's the one that feeds him.
 
-So be honest about the scroll. It's a purposeful gaze pretending to be an accident.
+So be honest about the scroll. It's the second look, pretending to be an accident.
 
 One word for the man who can't tell which look he gave. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. When you can't tell, call it noticing and move on. Don't confess the same thing twice. This checking has a name, scrupulosity, and a doctor or a counselor can treat it.
 
 ## The women who are there {-}
 
-The same eye works on the women in front of you. Paul, the apostle, gave a young pastor a rule that's hard to improve on. Treat "the elder women as mothers; the younger as sisters, in all purity."
+That question was for a woman on a screen. For the women in front of you, there's an older rule. Paul, the apostle, gave it to a young pastor, and it's hard to improve on. Treat "the elder women as mothers; the younger as sisters, in all purity."
 
 Stretch it a little, and it covers every woman you'll ever meet. The older ones are mothers. The ones your age are sisters. The young ones are daughters. A man doesn't size up his sister. He's just glad she's there.
 
@@ -80,7 +80,7 @@ Try it for a week, and notice how quiet your head gets.
 
 ## Nothing in the room {-}
 
-She isn't in the room. She's light on a piece of glass.
+The woman on your phone isn't in the room. She's light on a piece of glass.
 
 Has the feed ever given you anything but the itch for the next swipe?
 
@@ -153,3 +153,5 @@ Take the phone away, and the pictures move inside your head.
 <!-- 2026-12-02 DEVIL MERGE (James approved): "The Big Monster can't survive that switch" is now "The devil's pitch". Before and after: editorial/devil-merge/CHANGES.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. ONE QUESTION ONLY: 'Why are you doing that?' The second 'one question' (gift or hit) and 'Nothing is given, and nobody is kept' are cut and parked; the close now names the question and adds 'ask once, and scroll on'. The exercise is done on the book's own woman in the bathroom mirror, not on a live picture ('Look at the picture again' read as an order to take the second look). The devil's one line now has its pitch named: 'Looking is free' was his line, said in your voice (pitch/switch/pitch/picture was a tongue-twister). 'At the second look' is no longer put in Jesus's mouth: he drew his line at the look; 'for most men it's the second look' is the book's gloss. Scrupulosity paragraph kept whole and moved to the end of its section so it no longer splits the verse from 'a purposeful gaze'. 'Girl' is 'woman' twice (she is an adult). 'The picture took her an hour' is 'may have taken'. Innuendo in the pest's hair replaced. 'Pity can't feed him... pity for dinner' contradicted itself; now 'he goes to bed hungry'. Hook now 'the pictures move inside your head' (no film had been named). -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. 'The women who are there' kept (James's idea, restored after round 1) and tied in by ear: its opening now marks the turn from the woman on a screen to the women in front of you, and the close names 'the woman on your phone'. 'A meal for the pet'; 'Seeing a person doesn't' for 'Pity doesn't' (pity looked down on her, and was heard as pity for the pest); 'and you signed it' beside the devil's line; 'the second look, pretending to be an accident'; 'still' dropped from 'still reeks' (pointed at another chapter). -->

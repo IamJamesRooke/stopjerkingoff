@@ -18,7 +18,7 @@ She is real, and that's the trouble. The screen used a picture. The hand used a 
 
 "But she wanted it too." Maybe she did. Then where were the two of you going? If nowhere, each of you gave one night and kept the rest back. Two people each took a hit off the other, and nobody got a gift.
 
-A girlfriend of two years he has no plan to marry can be one long night. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used.
+A girlfriend of two years, with no plan to marry her, can be one long night. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used.
 
 ![](images/illustrations/hookup-one-long-night.png){.illustration width=80%}
 
@@ -46,13 +46,13 @@ Add it up. For one night you had her body and nothing else of her, and she had y
 
 Maybe one of those nights was different. You liked her. A minute later you were glad, and you stayed till morning.
 
-Say all of that is true. What made that night good? Not the few seconds. It was that she knew you, and for a while you both acted as if you were staying. The good part was the part that looked like a promise.
+Say all of that is true. What made that night good? Not the few seconds. It was that she knew you, and for a while you both acted as if you were staying. The good part was the part that looked like a promise. And nobody had made one.
 
 So that night is no exception. It shows what you were after the whole time.
 
 ## Would you have kept her? {-}
 
-Try something. Suppose every night like that came with what sex was built to carry. If you sleep with her, you stay with her. You'll spend far more years talking with her, eating with her and sitting through her bad days than in bed with her. And one part is no supposing. If a child comes, that child is yours to raise.
+Try something. Suppose every one of those nights came with what sex was built to carry. If you sleep with her, you stay with her. You'll spend far more years talking with her, eating with her and sitting through her bad days than in bed with her. And one part is no supposing. If a child comes, that child is yours to raise.
 
 Would you still have gone home with her?
 
@@ -62,9 +62,9 @@ Listen for how fast your answer comes. If the answer was no, you knew what the n
 
 ## She was lied to as well {-}
 
-"It's only a little fun. She knew what it was." Then why did you have to tell yourself so?
+"It's only a little fun. She knew what it was." Did she? Did anybody ask her?
 
-She may have been lied to as well, and by the same old liar. Many women are told that sleeping with a man and expecting nothing from him is freedom. Often nobody told her what it would cost her, and nobody treated her as worth staying for.
+She may have been lied to as well, and by the same old liar who told you it was only a little fun. Many women are told that sleeping with a man and expecting nothing from him is freedom. Often nobody told her how the morning would feel, and nobody treated her as worth staying for.
 
 Men like to complain about women who've been with too many men. They never ask who those men were. If you slept with her and left, you were one of them.
 
@@ -78,7 +78,7 @@ He buys the same ten minutes and the same hollow thud afterward, at a higher pri
 
 He can't know whether she chose this. Police keep finding women in this trade who are held there by a debt, a threat, or a passport in someone else's drawer. It happens in country after country. He can't know her age.
 
-So this one doesn't wait for the end of the book. If you're paying for it, stop today.
+So this one doesn't wait for the end of the book. If you're paying for it, stop today. If you find you can't, tell a doctor or a counselor today.
 
 The man who watches porn is already a customer. This one just walked up to the counter.
 
@@ -145,3 +145,5 @@ One room is left, and you've been circling it for a long time. Where exactly is 
 <!-- CARRIED OVER from chapters/14e-the-collector-and-the-customer.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. REORDERED so the argument runs unbroken: That's the trouble / Take the night apart / The one who was different / Would you have kept her? / She was lied to as well / The man who pays / The man with a wife / Another person in the room (new heading for the close). THE MAN WHO PAYS: her possible bondage was the set-up and his bad bargain the punch line; now the bargain comes first ('the least of it'), then her, then 'stop today' (the clearest harm in the part had no stop on it). CUT AND PARKED: the unsourced saying 'You don't pay her for the sex. You pay her to leave' (usually pinned on an actor; contempt for her in the book's own voice). Close: 'the terms at this door' and 'nobody's counting' cut ('nobody's counting' is a line a man uses on Friday); now 'You can make a different one tonight.' THE MAP: 'lust borrows' is now 'the wanting borrows', one name with the chapter before; 'a banging on the floor' (heard as slang beside 'a woman in your bed') is 'feeding a pest upstairs'; 'by the same old liar' says who lied to her. The two-year girlfriend 'can be' one long night, since the test in the next sentence decides it. 'If a child comes' taken out of the supposing. 'The plain half' is 'start here'. LEFT FOR JAMES: 'it goes through the truth' (does the adulterer tell his wife?). -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. 'And nobody had made one' shuts 'then I'll only sleep with women I like'; 'Did she? Did anybody ask her?' for the weak comeback; 'the same old liar who told you it was only a little fun' gives 'same' something to point at and keeps the man signed; 'how the morning would feel' for an unnamed cost; the man who pays gets the same help line as the man told to stop contact (FLAG: new line); two pronoun fixes ('with no plan to marry her', 'every one of those nights'). 'It goes through the truth' left as written for James. -->

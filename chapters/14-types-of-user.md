@@ -18,9 +18,9 @@ What the two-week man is really saying is, "I survived two weeks." And if two we
 
 So the man who does it rarely is, in one way, caught more firmly. The relief looks bigger to him, the way water does after a long dry hike. He has less reason to get out, too. It eats less of his week, and the damage hides better. When the gray mood comes, he blames his job, his sleep or his age.
 
-None of that makes the nightly man safer. He's only deeper in.
+The two-week man is usually no stronger than you, either. Something is holding him back, and it isn't strength. It's a wife in the bed, or thin walls, or a fourteen-hour workday, or a tired body. Give him a week alone in a hotel, and he's where you are.
 
-He's usually no stronger than you, either. Something is holding him back, and it isn't strength. It's a wife in the bed, or thin walls, or a fourteen-hour workday, or a tired body. Give him a week alone in a hotel, and he's where you are.
+None of that makes the nightly man safer. He's only deeper in.
 
 ## The line-up {-}
 
@@ -34,7 +34,7 @@ Line the men up by how deep they're in. You may find yourself in it more than on
 - **The man who quit porn and kept the hand.** At least, he says, he doesn't watch anything.
 - **The man who keeps it all in his head.** At least, he says, nothing's on a screen.
 - **The man who chases.** He swipes, flatters, pays for dinner and waits. At least, he says, his are real women.
-- **The man who pays.** A monthly fee for one woman's pictures, or a rented room in a city where nobody knows him. At least, he says, it's honest.
+- **The man who pays.** A monthly fee for one woman's pictures, or an hour with a woman in a city where nobody knows him. At least, he says, it's honest.
 
 ![](images/illustrations/every-man-one-pit.png){.illustration width=80%}
 
@@ -54,7 +54,7 @@ So stop envying the man who does it less. Stop sneering at the man who does it m
 
 ## Down the hall {-}
 
-Every "at least" is a room you haven't opened yet.
+Every "at least" is a room you haven't looked into yet.
 
 Shut one room on the Little Monster, and he doesn't leave the house. He picks up his blanket and moves down the hall. So the rest of this walk follows him, one door at a time. The feed. The daydream. The chase. A woman's bed.
 
@@ -64,7 +64,7 @@ So there's no pressure on this walk. You look inside each room from right here, 
 
 At each door, ask one thing. What has this ever given me?
 
-You've already looked inside the first two rooms, the screen and the hand. Say you shut the screen tonight. The next door down is the phone in your pocket.
+You've already looked inside the first two rooms, the screen and the hand. Say you shut out porn tonight. The next door down is the phone in your pocket.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'At least I'm not him.' Trimmed. Holds the part header, now 'Down the Hall'. Parked: the epigraph (the prayer is quoted in place), the three things to keep in view, the toast speech (I Could Stop Any Time owns it), the four brakes (kept as two sentences), five men of the twelve-man line-up, 'One hit, three strengths' and the forum letters PMO and MO. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -121,3 +121,5 @@ You've already looked inside the first two rooms, the screen and the hand. Say y
 <!-- CARRIED OVER from chapters/14-types-of-user.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. Cut the second 'at least' bullet list (it repeated the line-up; all four lenses). The blanket-down-the-hall picture is KEPT on purpose (MAP-RULES lets the pet change rooms; The Voice Under the Window has him shuffle down the hall) but is now said once; the closing repeat became the hook to the phone. 'Shallow end to deep' became 'by how deep they're in' so the line-up and the pit are one picture (the drawing trap-shallow-to-deep shows water; see flags). Guards added: more is not safer; look inside each room from the page; if you've left a room, stay out; harm to another person stops today. 'The plain half holds' became 'the story still holds'. Tax collector explained in place. Hotel line no longer sneers at the two-week man. 'Back room' (the pet's address) became 'rented room'. No devil line added here: the part gets its touches in A Scroll Isn't Porn, Only in My Head and She's Real. -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. the guard 'None of that makes the nightly man safer' moved to the end of its section and 'the two-week man' named (the ear gave the nightly man a wife in the bed); 'a room you haven't looked into yet' (opened, then shut, tripped); 'Say you shut out porn tonight' (the phone is also a screen); 'an hour with a woman in a city' for 'a rented room' (heard as a hotel booking). -->

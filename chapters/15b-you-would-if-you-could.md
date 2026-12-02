@@ -14,7 +14,7 @@ That night he lies down in the dark and thinks of the woman from the bar. In his
 
 ## Why he walked home {-}
 
-He knows why he left the bar, and it wasn't his girlfriend. It was the effort. The drinks to buy, the talk to keep going for another hour. Then the morning, and the messages, and the lies to keep straight.
+He knows why he left the bar, and it wasn't for his girlfriend's sake. It was the effort. The drinks to buy, the talk to keep going for another hour. Then the morning, and the messages, and the lies to keep straight.
 
 He wanted to use the woman at the bar, and using her was too much trouble. So he took the cheap way.
 
@@ -66,15 +66,13 @@ The bird is the first thought. It comes by itself. It's no sin and no failure, a
 
 Watch a nest go up. A man is stopped at a red light, and a woman crosses in front of his car. He thinks, "She's attractive." That's the bird. So far nothing has happened.
 
-Then he plays it forward in his head. Then a line comes, in his own voice. "It's only a thought." The bird came by itself. That line didn't. The old liar wrote it, and the man signs it.
+Then he plays it forward in his head. Then a line comes, in his own voice. "It's only in my head." The bird came by itself. That line didn't. The old liar wrote it, and the man signs it.
 
-Tonight, alone, the choice will feel sudden. It isn't. He made most of it in the minute after the red light, when he started on the nest.
+Tonight, alone, the choice will feel sudden. It isn't. He made most of it in the minute after the red light, when he started on the nest. It's still his to make tonight. It was only cheaper at the light.
 
-So the cheap place to act is the start. One man who broke the habit wrote, "The easiest thought for me to say, 'No' to, is the first one. And if I don't entertain the thought, I'm not going to do it."
+So the cheap place to act is the start. Not the bird. The first twig. He isn't fighting the thought. He just doesn't build.
 
-He doesn't mean the bird. He means the first twig. He isn't fighting the thought. He just doesn't invite it in.
-
-Paul, the apostle, wrote about pulling down arguments, and he used a soldier's words. He spoke of "bringing every thought into captivity to the obedience of Christ". The argument to capture here is "It's only a thought."
+Paul, the apostle, wrote about throwing down arguments, and he used a soldier's words. He spoke of "bringing every thought into captivity to the obedience of Christ". The argument to capture here is "It's only in my head."
 
 If you don't pray, the bird will do. Let it fly over. Don't build it a nest.
 
@@ -139,3 +137,5 @@ So far the wanting has only watched. Now it borrows your feet.
 <!-- CARRIED OVER from chapters/15c-mothers-sisters-daughters.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. CUT AND PARKED (text in the log): the section 'The women who are there' (mothers, sisters, daughters; James's idea, flagged for a new home) with its drawing line mothers-holding-the-door, and the private-theater paragraph with its drawing line would-private-theater; 'she never agreed to be in it' now sits in the lunch test. The chapter is now the bar story, then the bird. THE MAP: the bird (first thought) is the man's own flesh and comes by itself; the excuse 'It's only a thought' is the old liar's line, and the man signs it. 2 Corinthians 10:5 is now aimed at the argument, which is what Paul was writing about; the gate picture is cut. Rehearsal now joins the bar story ('a night when it's no bother'); guard added that the film is not as bad as the bed. Lunch test no longer asks him to describe it to her. Two women no longer share one pronoun. Red-light line no longer makes the bird the sin. Chris Rock: 'basically as faithful as his options' (CHECK). Heading 'Nothing in the room' (also used in the chapter before) is now 'Nowhere to land'. -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. the line the old liar writes is now the chapter's own lie, 'It's only in my head', in both places; 'It's still his to make tonight. It was only cheaper at the light' closes 'it was decided at noon'; the reader quote about the first thought CUT (it said refuse the first thought, straight after the bird was called nobody's fault; parked in the report) and replaced by 'Not the bird. The first twig.'; 'it wasn't for his girlfriend's sake'; 'throwing down arguments' to match the WEB verb. -->

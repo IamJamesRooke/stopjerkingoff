@@ -44,13 +44,15 @@ So the test is simple. Are you looking for a wife, or looking for a hit?
 
 ## The man who wins {-}
 
-One man gets what he's after. He matches, he meets her, and he takes her home. He counts them. He wouldn't tell his mother the number, but he knows it exactly.
+One man gets what he's after. He matches, he meets her, and he takes her home. He keeps a count of the women. He wouldn't tell his mother the number, but he knows it exactly.
 
 Take his thrill apart. Before each woman, a question hangs over him. Does she want me? Then she says yes, and the question goes quiet. The joy is an alarm shutting off. It lasts about as long as the walk to her door.
 
 ![](images/illustrations/chase-waiting-for-a-result.png){.illustration width=80%}
 
-Then the question comes back, because her yes settled nothing about him. So he needs another woman to ask. What did the fortieth yes tell him that the fourth didn't?
+Then the question comes back, because her yes settled nothing about him. So he needs another woman to ask. What did the fortieth yes tell him that the first didn't?
+
+The women were real. What he wanted from them was a yes.
 
 ## Who's leading {-}
 
@@ -64,9 +66,9 @@ Think of his wanting as a lever sticking out of him. Anyone who grabs it can ste
 
 One of the oldest accounts of that lever is in the Bible, and it's about a man named Samson. He was the strongest man in his country. No army could hold him. His weakness was women, and his enemies knew it.
 
-He fell in love with a woman named Delilah. His enemies offered her silver to find the secret of his strength. Three times she asked him. Three times he lied. Each time she did to him exactly what he'd said, and the story has armed men hiding in the next room.
+He fell in love with a woman named Delilah. His enemies offered her silver to find the secret of his strength. Three times she asked him. Three times he lied, and named something that would make him weak. Each time she did exactly that to him, then shouted that his enemies had come. Twice, armed men were hiding in the next room.
 
-Stop and look at him. Three times this woman has tried to hand him over to men who want him dead. He can't have missed it, and he stays. He isn't fooled. He just can't leave.
+Stop and look at him. Three times this woman has tried to hand him over to men who want him in chains. He can't have missed it, and he stays. He isn't fooled. He just can't leave.
 
 Then she used the oldest line there is. "How can you say, 'I love you,' when your heart is not with me?" She pressed him every day until he was worn out, and he told her. His strength was tied to a vow to God, and its sign was his uncut hair. She had it shaved off while he slept.
 
@@ -90,7 +92,7 @@ Where does a man learn he's worth having? Not from a yes. A yes wears off by Mon
 
 A man who knows he's worth having doesn't need a vote every weekend.
 
-No vow is asked at this door either. One thing doesn't wait, though. If you're keeping women on a string, they're people. Let them go today.
+No vow is asked at this door either. One thing doesn't wait, though. If you're keeping women waiting as backups, they're people. Let them go today.
 
 If you've seen the lever, you may find there's nothing left for anyone to grab.
 
@@ -154,3 +156,5 @@ The chase was only ever going to one place.
 <!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-23 (James: Herod, seduced, killed John the Baptist; 'men are willing to destroy half their empire or do evil to innocent men'). Added as 'Half a kingdom for a dance' (Mark 6:17-28, WEB phrases only). The girl is Herodias's daughter, Herod's stepdaughter. James's Xerxes/Esther idea not used: in Esther the 'half the kingdom' offer is a king's formula to his queen and she uses it to save her people, so it doesn't show lust wrecking a man. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. MOVED: 'If she has said no' now follows 'Shopping' (the three-year friend is the man it fits), so Samson's lever runs straight into the free man with no lever. Not softened; one line added ('the one kind thing left to do for her'). CUT AND PARKED (text in the log): the buffet paragraph with its drawing line collector-the-buffet (the alarm shutting off already explains the collector), and the repeated drinks test. Close: 'who was holding the lever... let go' broke the picture (the lever sticks out of him; others grab it) and could be heard as 'women hold it'; now 'nothing left for anyone to grab'. Guard added at the no-vow line: women kept on a string are people, let them go today (FLAG: a new instruction, from the rule that harm to another person stops today). Opening no longer invites 'at least I'm not him'. Samson held to Judges 16: 'one of the oldest accounts'; armed men 'in the story', not 'each time'; 'he can't have missed it' gives the ground for 'he isn't fooled'; 'grinding grain in a prison' (16:21), not pushing a millstone. No devil line added: the lever is the flesh, and the part has its touches elsewhere. -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. Samson: the listener now hears what he lied about ('named something that would make him weak'), 'the story has' is gone, the ambush is 'Twice' (Judges 16:9, 16:12), and 'men who want him in chains' replaces 'dead' (Judges 16:5). 'He keeps a count of the women'; 'the fortieth yes ... the first' (fortieth and fourth blurred); the named lie is answered in one line, 'The women were real. What he wanted from them was a yes.'; 'waiting as backups' for 'on a string'. -->
