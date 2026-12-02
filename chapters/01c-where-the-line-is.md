@@ -8,7 +8,7 @@ Fair enough. When did you last redraw yours?
 
 Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging. The old liar read you the line in your own voice, and you signed it.
 
-Nobody should write his grocery list while he's starving.
+Nobody should write his grocery list while he's hungry.
 
 ![](images/illustrations/line-grocery-list-starving.png){.illustration width=80%}
 
@@ -116,3 +116,5 @@ SOURCES: Epigraph and body quotation: Proverbs 5:15 (WEB, checked 2026-11-20). "
 <!-- CARRIED OVER from chapters/01c-where-the-line-is.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p7-EDIT.md. The part's one map touch is here: 'has an author, and it isn't you' (which named nobody and half excused the reader) became 'The Little Monster was banging. The old liar read you the line in your own voice, and you signed it'; the second 'in your own voice' cut. 'his body' given an owner ('a man's body'). Proverbs: 'The Bible drew the line three thousand years ago' became 'The Bible draws the line... close to three thousand years old'; the 'and' inside the quotation removed to match the WEB as the Hydra draft's epigraph printed it (CHECK Proverbs 5:15 WEB against ebible.org before print). 'Quiet' moved to the end of its sentence for the ear (it calls back the girlfriend's question in You Would If You Could). The daughter test now asks instead of telling. One line for the married man after 'A ring doesn't change which'. The two forward IOUs in What it costs cut ('this book will answer it straight'). The last paragraph rewritten: 'crosses the line' ran the wrong way for the ear, 'sweeping the house again' was a back-pointer (now restated with The Empty House's own words), and 'you can stop today' became 'That stops today'. -->
+
+<!-- 2026-12-02 PICTURE PASS: grocery list 'while he's starving' became 'hungry' (starving is what happens to the pest, painlessly; the book's trapped man is 'hungry'). -->

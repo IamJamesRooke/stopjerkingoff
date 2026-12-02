@@ -6,7 +6,7 @@ This part is for the rest of the people beside him: parents, pastors and priests
 
 Most men in the trap fell in as boys, alone, with nobody explaining anything. Many men start at twelve, and some start younger. That's the age to think about, earlier than you'd like.
 
-Don't condemn your son. Shame a boy and you teach him two things: that he's disgusting, and that he must hide better. Secrecy and self-loathing are what the habit feeds on. The apostle Paul wrote to fathers: "You fathers, don't provoke your children to wrath, but nurture them in the discipline and instruction of the Lord." Both halves count. Don't provoke him. Do teach him.
+Don't condemn your son. Shame a boy and you teach him two things: that he's disgusting, and that he must hide better. Secrecy and self-loathing are what keep the habit alive. The apostle Paul wrote to fathers: "You fathers, don't provoke your children to wrath, but nurture them in the discipline and instruction of the Lord." Both halves count. Don't provoke him. Do teach him.
 
 The alternative to condemning isn't silence. Silence is how most men got here. The alternative is an explanation, given calmly, by someone who isn't shocked.
 
@@ -61,3 +61,5 @@ Now and then you'll get a blank look or a laugh. More often than you'd think, yo
 <!-- 2026-12-02 DEVIL MERGE (James approved): note to women: "the Big Monster tells the same lies" is now the devil. Before and after: editorial/devil-merge/CHANGES.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): three-lens review. Pastors' section: guilt became shame, 'up the stairs' and 'the grille' said plainly, fellowship separated from score-keeping, 'alongside absolution', 'a way out' for 'the door'. Parents: Paul named and both halves of the verse used, 'caught at ten' corrected to 'started at ten', one sentence for daughters. Women: the two lies given to the devil as spoken lines. SOURCES: "be the first presenter of truth to your children" is Ezekiel ("Brother Zeke"), We Need to Talk, https://www.youtube.com/watch?v=mppw_mrhlIY (he started at ten; see the note in chapter 31). Ephesians 6:4 (WEB). The FBI sextortion figures have NO source note in this file: verify against the FBI's public notice before print. Before and after: editorial/devil-merge/review/r1/p10-EDIT.md. -->
+
+<!-- 2026-12-02 PICTURE PASS: 'what the habit feeds on' became 'what keep the habit alive' (feeding means only the act; The Locked Door already says privacy 'keeps it alive'). -->

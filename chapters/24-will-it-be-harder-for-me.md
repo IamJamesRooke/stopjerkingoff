@@ -52,7 +52,7 @@ You'll have good days and bad days whether you keep the habit or not. They come 
 
 The willpower man spends his bad day pacing the kitchen, pining for his comfort. The free man just has a bad day.
 
-So when a rotten day lands on you, say it plainly. "Today is rotten. Feeding him won't fix it. Days like this pass. And today I've got one problem, not two."
+So when a rotten day lands on you, say it plainly. "Today is rotten. Feeding the pet won't fix it. Days like this pass. And today I've got one problem, not two."
 
 ## So, will it be harder? {-}
 
@@ -127,3 +127,5 @@ You know the trap now, and every wrong way out. Here is the right one.
 <!-- CARRIED OVER from chapters/24-will-it-be-harder-for-me.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. The answer now comes at the top ('It isn't') and again at the end. The flat No no longer erases the man who carries more: 'That's more help. It isn't a harder door.' Unsourced counts cut ('fails for nearly everybody', 'Most men find it easier than they feared'); 'Tomorrow will be better' is now 'Days like this pass'. The one map touch in this chapter: 'the trap is clever enough to make him blame his character' became 'the Liar hands him a line... in his own voice', because 'I'm just built this way' is a lie spoken in the first person. Thorn glossed. 'One problem, not two' now said once, in the line the reader says aloud. -->
+
+<!-- 2026-12-02 PICTURE PASS: 'Feeding him won't fix it' became 'Feeding the pet won't fix it' (pronoun rule: name the pet). -->

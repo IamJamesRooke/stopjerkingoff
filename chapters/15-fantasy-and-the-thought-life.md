@@ -16,7 +16,7 @@ You know what happens next. The second look. The zoom. A tap to see the other ni
 
 ## Crumbs are still a meal {-}
 
-The Little Monster doesn't care where his food comes from. Scraps keep him alive as well as a banquet.
+The Little Monster doesn't care where his food comes from. Scraps feed him as well as a banquet.
 
 A furnace has a pilot light. It's a tiny flame that burns all day on almost no gas, so the main burner can fire the instant it's asked. That's the scroll. The urge at midnight never comes out of nowhere. The pilot light has been on since breakfast.
 
@@ -155,3 +155,5 @@ Take the phone away, and the pictures move inside your head.
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. ONE QUESTION ONLY: 'Why are you doing that?' The second 'one question' (gift or hit) and 'Nothing is given, and nobody is kept' are cut and parked; the close now names the question and adds 'ask once, and scroll on'. The exercise is done on the book's own woman in the bathroom mirror, not on a live picture ('Look at the picture again' read as an order to take the second look). The devil's one line now has its pitch named: 'Looking is free' was his line, said in your voice (pitch/switch/pitch/picture was a tongue-twister). 'At the second look' is no longer put in Jesus's mouth: he drew his line at the look; 'for most men it's the second look' is the book's gloss. Scrupulosity paragraph kept whole and moved to the end of its section so it no longer splits the verse from 'a purposeful gaze'. 'Girl' is 'woman' twice (she is an adult). 'The picture took her an hour' is 'may have taken'. Innuendo in the pest's hair replaced. 'Pity can't feed him... pity for dinner' contradicted itself; now 'he goes to bed hungry'. Hook now 'the pictures move inside your head' (no film had been named). -->
 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. 'The women who are there' kept (James's idea, restored after round 1) and tied in by ear: its opening now marks the turn from the woman on a screen to the women in front of you, and the close names 'the woman on your phone'. 'A meal for the pet'; 'Seeing a person doesn't' for 'Pity doesn't' (pity looked down on her, and was heard as pity for the pest); 'and you signed it' beside the devil's line; 'the second look, pretending to be an accident'; 'still' dropped from 'still reeks' (pointed at another chapter). -->
+
+<!-- 2026-12-02 PICTURE PASS: 'Scraps keep him alive' became 'Scraps feed him' (he is starved, never killed). -->

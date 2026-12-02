@@ -36,7 +36,7 @@ The Little Monster can tell. Throw him out by force, and he doesn't go far. He s
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-On the first tired Tuesday he slips back in, and he comes back starving. In the story the spirit brings seven worse than itself. Your pest is no spirit. He's only a craving, and he brings a bigger appetite and a stack of new plates.
+On the first tired Tuesday he slips back in, and he comes back starving. In the story the spirit brings seven worse than itself. Your pest is no spirit. He's only a craving, and he comes back with a bigger appetite. You get a stack of new plates to carry.
 
 - The feed, where every third square is a woman on a beach towel.
 - The old scenes, rerun in your head.
@@ -94,7 +94,7 @@ Force never freed you. Force puts the pest on the front step and leaves his room
 
 What frees you is losing the belief. When you no longer believe he pays rent, there's no room kept ready. There's nothing for him to come back to.
 
-A Christian will say more. Jesus didn't stop at the word "slave". He went on, "If therefore the Son makes you free, you will be free indeed." And a house isn't meant to stand empty. It has an owner, the God who built it, and he means to live in it. A believer asks God to move in.
+A Christian will say more. Jesus didn't stop at the word "slave". He went on, "If therefore the Son makes you free, you will be free indeed." And a house isn't meant to stand empty. The God who built it means to live in it. A believer asks God to move in.
 
 One question is left. You believed he paid rent. Where did you get that idea?
 
@@ -110,3 +110,5 @@ SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quote
 <!-- 2026-12-02 EDITORIAL REVIEW AFTER THE DEVIL MERGE, round 1 (four cold lenses; log in editorial/devil-merge/review/r1/p1-EDIT.md). SPLIT: all four lenses said the map was buried as the fifth move of the longest chapter in the part. The map, the hall warning and the hook into I Could Stop Any Time moved to a new chapter, chapters/01b1-the-voice-under-the-window.md. This chapter is again one lie ('I just don't have the willpower') and one picture (the room kept ready). It now closes its own picture ('Nothing to come back to'), keeps the believer's paragraph beside the slave verse it answers, and ends on a hook into the new chapter (who has been doing the pest's talking). The devil is not named here. Smaller changes: 'The man put the thing out' became 'The thing went out' (in Matthew the spirit leaves by itself); 'Your pest is no spirit. He's only a craving' (possession guard beside the parable); the beach-towel line lost 'girl arching her back' (tempting specific, and 'girl'); the 'Look closer' rent paragraph cut to two sentences (fourth telling of the quiet); 'So it isn't a habit' became 'So it's more than a habit' and 'A man with a habit is in charge of it' was cut (false of smoking and nail-biting) and 'Who's in charge' moved ahead of the verse, so the skeptic gets the plain reason first; 'the belief that he comforts you' became 'the lie that he comforts you'. Body about 1,440 words before, about 1,000 after. -->
 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only, seven line fixes from the round 2 cold reviews (log in editorial/devil-merge/review/r2/p1-EDIT.md). 'A believer asks him back in' became 'asks God to move in' (heard aloud, 'him' was the pest, and 'back' claimed more than the chapter says); 'Nobody's telling you that you have one' became 'that you have a spirit' ('one' was heard as the house); 'It wasn't him' now names the Little Monster, and the next paragraph opens 'He has never once'; 'He takes the edge off a bad day' joined to 'You'll say' so the lie is not heard in the author's voice; 'This one you don't even like' became 'This one you've sworn off, and you still can't drop it' (not yet earned; the next chapter but one opens on a man who says he likes it); Matthew glossed in place ('one of the Bible's four accounts of his life'). No structure changed. -->
+
+<!-- 2026-12-02 PICTURE PASS: the pest no longer 'brings' plates (he can't carry; you carry them): 'he comes back with a bigger appetite. You get a stack of new plates to carry.' 'It has an owner, the God who built it' became 'The God who built it means to live in it' (canon: it is YOUR house, the pest owes you rent). -->

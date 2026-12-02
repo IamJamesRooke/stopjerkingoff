@@ -30,7 +30,7 @@ Grass grows back.
 
 ![](images/illustrations/good-news-grass-grows-back.png){.illustration width=80%}
 
-Once you stop walking the path, nothing feeds the Little Monster, and he shrivels fast.
+Once you stop carrying the plate, nothing feeds the Little Monster, and he shrivels fast.
 
 It's never too late. One man wrote that he finally got free in the forty-third year of his life. If you've been at this for decades, or several times a day, don't lose heart. It's no harder for you than for the man who does it once a month, and in one way it's better. The further down it's taken you, the bigger the relief.
 
@@ -107,3 +107,5 @@ Who told you?
 <!-- 2026-12-02 DEVIL MERGE (James approved): one sentence added to the third thing to notice: catch the ventriloquist's lips moving. Before and after: editorial/devil-merge/CHANGES.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): 'the flesh' (undefined in this part, and smaller here than Paul's flesh) became 'the itch' in the book's own voice; Paul's word is glossed once, beside his quote. Paul no longer 'saw the same thing' or 'never said' (he says near it elsewhere); he 'agrees on one thing. Fists don't do it.' 'Grows by itself once the lies stop feeding the itch' fixed for doctrine and map (lies send you up with the plate; the plate feeds the pet). The one ventriloquist line now stands on its own feet ('the old liar under your window, throwing his voice') and the pet is named around it. 'Try it tonight / do whatever you like' became 'Time him tonight / the choice is yours, same as it always was' (still no vow, no longer a grant). Unsourced counts softened ('most men', 'many men', 'for a month'); 'long before your hand got involved' cut. Opening leads with the lie; 'a man needs the release' enters once, at the tent. 'Never too late doesn't mean no hurry' added against 'so it can wait'. The fortnightly-man 'that's why' no longer claimed. Full log: editorial/devil-merge/review/r1/p2-EDIT.md. -->
+
+<!-- 2026-12-02 PICTURE PASS: 'Once you stop walking the path, nothing feeds the Little Monster' mixed the lawn path with feeding; now 'Once you stop carrying the plate'. -->

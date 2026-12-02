@@ -54,7 +54,7 @@ It doesn't steady your nerves. It keeps them on edge. And all the while a voice 
 
 The calm you've been looking for was yours before any of this started.
 
-If he bangs after tomorrow's bad day, nobody will be standing on the stairs. Nobody's stopping you. Just ask one question before the first step. Last time, did the edge come off?
+If the Little Monster bangs after tomorrow's bad day, nobody will be standing on the stairs. Nobody's stopping you. Just ask one question before the first step. Last time, did the edge come off?
 
 Those are the bad days. Most of the habit happens on the ordinary ones, in the last hour before sleep.
 
@@ -90,3 +90,5 @@ Those are the bad days. Most of the habit happens on the ordinary ones, in the l
 -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): The part's hinge sentence contradicted the map ('You wrote some yourself' against the devil writes them); now 'Some of them you now say in your own voice'. The habit no longer talks: 'it tells you it's the only thing holding you together' became 'a voice that sounds like yours says' (the one light touch here; no ventriloquist retold). Tap and bang reconciled inside the picture: 'The Little Monster bangs with a fist the size of a cat's paw. Up close, it's a tap. Fear turns the tap into thunder'; the two-loads paragraph now says banging. Permission line: 'you can go up... ask on the way back down' built one more feeding into the instruction, two chapters after It Isn't Cheating; now 'nobody will be standing on the stairs. Nobody's stopping you. Just ask one question before the first step.' 'The edge' defined in a line for the reader who doesn't know the idiom. Kanojia's quote now ends at 'It's not.' and the jargon ('emotional regulation') is given as plain sense; 'lust is only the shape the habit takes' cut. 'Thousands of men agreed' became 'people' (likes, sex unknown). 'A man who isn't hiding anything walks into a room differently' cut and parked (the chapter is about stress, not hiding). Close: 'the big days' contradicted the opening ('not life's disasters'); now 'the bad days... the ordinary ones'. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
+
+<!-- 2026-12-02 PICTURE PASS: 'If he bangs' named as 'If the Little Monster bangs' (the last 'he' before it was the man who never had the habit). -->

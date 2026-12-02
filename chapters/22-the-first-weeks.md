@@ -8,7 +8,7 @@ The banging stops. Here's one man's first week.
 
 Take the man on the couch, the week after his last time.
 
-Monday he gets into bed and the old cue goes off on schedule, like a bell. He lies there. It's a little like wanting to sneeze. He doesn't argue with it and he doesn't feed it. Twenty minutes later he's asleep.
+Monday he gets into bed and the old cue goes off on schedule, like a bell. He lies there. It's a little like wanting to sneeze. He doesn't argue with it and he doesn't answer it. Twenty minutes later he's asleep.
 
 ![](images/illustrations/first-weeks-the-bell.png){.illustration width=80%}
 
@@ -28,7 +28,7 @@ Nothing in that week took courage. A bell rang a few times and nobody got up. Yo
 
 ## The leftover itch {-}
 
-The leftover itch is the Little Monster going hungry. It's what the banging shrinks to once nobody's coming: a faint, empty, restless feeling, a sense that there's something you ought to be doing.
+The leftover itch is the Little Monster going hungry. It's what the banging shrinks to once he's out of the house and nobody's coming with a plate: a faint, empty, restless feeling, a sense that there's something you ought to be doing.
 
 It doesn't hurt. It's milder than a skipped lunch, and your body needs lunch. It doesn't need this. In a man who isn't moping, the itch fades fast and soon grows too faint to notice. The Little Monster has the staying power of a toddler at bedtime. He's loud, then whiny, then quiet.
 
@@ -36,7 +36,7 @@ Men on the Willpower Method get through this part too. The itch isn't what bring
 
 ## The turn signal and the wipers {-}
 
-For years you've answered the itch at set times and in set places, so the places themselves now ring the bell: the bed, the shower, the empty home, the phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep ringing it too. It doesn't stop selling because you stopped buying. The bell rings like this.
+For years you've answered the itch at set times and in set places, so the places themselves now set the pet ringing: the bed, the shower, the empty home, the phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep setting him off too. It doesn't stop selling because you stopped buying. The bell rings like this.
 
 - "I'm in bed."
 - "I've woken up hard."
@@ -122,3 +122,5 @@ All but one. That one can ring years from now, and it rings loud.
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. No devil here on purpose: this chapter is flesh and world. The opening list of two kinds of urge cut; the chapter now goes straight to the man's week, and the two kinds are named after it. Its one unrepeated line (the app, the message from a woman) moved to the cue section. A floor added under the painless promises: 'If one of your days is rougher than his, nothing has gone wrong.' The banging and the itch tied together in one sentence. The turn signal is now a rental car abroad (American cars all have it on the left). Kanojia cut ('gives his patients' was not supported by the source, a public video) and parked; the coach's walk home stays. 'Now compare two men' cut to four sentences, superpowers explained in place. 'asleep' (he can wake) is now 'quiet'. 'Each bell is fainter' no longer contradicts the last line. British 'kettle' and 'film' changed. -->
 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. The bell no longer argues: 'so it's time' and 'so I must' were reasons for feeding the pet in a bell's mouth; the three bullets are now bare cues, and the chapter stays without a devil. The rental car is in Japan (the swapped stalk is not true of every left-driving country). 'It takes a few weeks. Nobody can give you the day' (was 'Nobody can give you a date... So'). 'If you're not' for 'If you don't'. -->
+
+<!-- 2026-12-02 PICTURE PASS: The bell is the pet's telephone (Just Once, Let It Ring: the pet rings). 'the places themselves now ring the bell' became 'set the pet ringing'; 'The world will keep ringing it' became 'setting him off'. 'doesn't feed it' (a bell) became 'doesn't answer it'. The leftover itch is now the banging once 'he's out of the house and nobody's coming with a plate', matching the timeline in The Final Step. -->

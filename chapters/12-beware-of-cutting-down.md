@@ -14,7 +14,7 @@ It sounds like the grown-up option. The devil's best lines always sound like goo
 
 Three things happen to the man who sets one.
 
-- **He still feeds the Little Monster.** The pest eats every Saturday, so the itch never dies.
+- **He still feeds the Little Monster.** The pest eats every Saturday, so the itch never dies down.
 - **He waits all week.** Before the limit, he gave in when the urge came. Now Sunday to Friday is a corridor he has to walk down. The itch is small. The waiting is what wears on him. He snaps at his wife and kids and can't think why. He's a grown man counting the days until Saturday.
 - **Every time becomes special.** Before, most times were automatic. He barely noticed them. Now he's waited six days, and Saturday night feels like Christmas.
 
@@ -62,13 +62,13 @@ He starts with a person to put on, like a coat. Then comes the half any man can 
 
 Paul doesn't say to make a smaller provision. He says to make none.
 
-Leave the verse out, and it still holds. You can't kill something you keep feeding.
+Leave the verse out, and it still holds. You can't starve something you keep feeding.
 
 ## The relief {-}
 
 **DON'T CUT IT DOWN. CUT IT OUT.**
 
-That sounds harder than a limit. It's far easier. The man with a limit has to decide every single day. Is it Saturday yet? Does tonight count? Did the shower count? He's doing math with a pest breathing down his neck.
+That sounds harder than a limit. It's far easier. The man with a limit has to decide every single day. Is it Saturday yet? Does tonight count? Did the shower count? He's doing math with a pest banging over his head.
 
 There's no moderating this. That's a relief. You never have to do the math again.
 
@@ -118,3 +118,5 @@ That leaves the last bargain. Just once.
 <!-- CARRIED OVER from chapters/12-beware-of-cutting-down.md (some items below are no longer quoted in the body): 2026-11-27 PROOF LOOP (James, tempted: 'I CAN watch it, but do I really need to feed that little monster?'; wants light reminders sprinkled through the book: you can, nobody is stopping you, the urge is the Little Monster asking, no pressure, no force). One short reminder added here, worded differently in each chapter. Never a vow, never willpower. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Part Five editor; log in editorial/devil-merge/review/r1/p5-EDIT.md. MAP: one touch ('The devil's best lines always sound like good sense'), so 'the whole trick' has a trickster. LIST: four numbered points became three bullets with no call-back by number ('He pays twice' never named its two payments; 'Monday to Friday' fought 'six days'); 'The itch is small. The waiting is what wears on him' squares the week of itch with Just Once ('Nobody ever went back because the itch was unbearable'). CUT AND PARKED: the mashed potatoes (a second helping is in fact worse, so the line argued against itself) and 'Just checking' (never said what was checked). LOGIC: 'The reverse is true' now holds only while he keeps feeding; 'An appetite that's fed' narrowed to 'A habit like this one'. 'Fireworks.' became 'It felt like fireworks', with the itch named in the next line. SCRIPTURE: Romans 13:14 (WEB) now quoted from 'Put on the Lord Jesus Christ' (wording matches the copy held in the repo; the WEB verse opens 'But put on'; check before print), and 'the flesh' is explained in place. The no-verse line is now the book's own sentence: the YouTube commenter wrote 'GOD TOLD ME I COULDN'T KILL SOMETHING I CONTINUE TO FEED!', so she could not honestly be offered as the version without God. GUARD on the permission line: 'don't add back anything you've already dropped. If the screen is gone, leave it gone.' 'Not on a diet' removed (The First Touch uses diet for the half-measure). Hook changed so two chapters running don't end on 'the smallest ... of all'. -->
+
+<!-- 2026-12-02 PICTURE PASS: 'the itch never dies' became 'never dies down' and 'You can't kill something you keep feeding' became 'starve' (the pest is starved, never killed); 'a pest breathing down his neck' became 'banging over his head' (he lives upstairs and bangs on the floor). -->

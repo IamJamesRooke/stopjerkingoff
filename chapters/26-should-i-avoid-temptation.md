@@ -40,9 +40,9 @@ So ask what the hatch is for. If you still want one, some lie is still standing.
 
 When a man stops, he looks around for something to put in the gap.
 
-Mostly he finds another version of what he left. The scroll. The dating app kept "just to look". The film in his head. None of these is anything new. Each is the same drink in another glass.
+Mostly he finds another version of what he left. The scroll. The dating app kept "just to look". The film in his head. None of these is anything new. Each is the same dinner on another plate.
 
-Or he finds the fridge. The restless feeling is a lot like hunger, so some men feed it. But a stuffed man lies bloated and bored, and that's exactly where the old liar finds him.
+Or he finds the fridge. The restless feeling is a lot like hunger, so some men try to eat it away. But a stuffed man lies bloated and bored, and that's exactly where the old liar finds him.
 
 **USE NONE OF THEM.**
 
@@ -117,3 +117,5 @@ And one day, with or without warning, you notice you're free.
 <!-- CARRIED OVER from chapters/26-should-i-avoid-temptation.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 log in editorial/devil-merge/review/r1/p8b-EDIT.md. MAP: the Little Monster no longer shoves at the hatch door (he only bangs); 'the old thought' is now 'the old liar', the only touch in the chapter; the substitute no longer 'tells you' a lie, the man agrees to it. THE FEAR THE CHAPTER IS NAMED FOR now gets a picture (the worst night: same trouble, less sleep, a secret on top), built only from what the book already says. FOR THE EAR: two of the four 'two kinds of' lists are gone; 'for one reason' no longer said twice in a breath. SEAMS: the second flu is cut (the chapter before uses the flu for rest); the bar line is cut so the next chapter's heroin line lands fresh; the hook no longer promises every man a moment the next chapter says plenty never get. HALF-STEP GUARD: the phone, the folder and the accounts all come with the No, and none of it is the cure. Paul's 'in company' restored to its weight ('alongside others who want the same'; 2 Timothy 2:22, paraphrased). The diving board comes back for the last line. 'Like her' became 'enjoy the talk' (the married reader). One plain reason added beside the cake: a man half asleep decides badly.
+
+<!-- 2026-12-02 PICTURE PASS: 'the same drink in another glass' became 'the same dinner on another plate' (the plate is the book's picture for each feeding; the glass belongs to the bleach chapter). 'some men feed it' (eating to quiet the restless feeling) became 'try to eat it away', so feeding means only the act. -->

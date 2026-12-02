@@ -70,7 +70,7 @@ There'll be hard Tuesdays too, when she's angry and you're wrong. Now picture an
 
 That's what the line leaves room for.
 
-One thing has kept the Little Monster alive in every room, and it was never desire.
+One thing has kept the Little Monster fed in every room, and it was never desire.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'So all you've left me is a list of things I can't have.' Keeps All In and takes one paragraph each from The Rigged Game and The Safe Road, which are parked whole (James's call of 12-01: the divorce-law chapters stay parked; the anonymous 'man who lost the bet' is in PARKING.md with them). Parked from All In: Hugh Grant, the 2022 survey and the Harvard study. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -121,3 +121,5 @@ One thing has kept the Little Monster alive in every room, and it was never desi
 <!-- CARRIED OVER from chapters/14h3-the-safe-road.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p7-EDIT.md. No devil added. 'What the bet buys' became 'What the promise holds': the part teaches gift or hit, and the good of marriage was being sold as four things a man buys; it now says what he can find, and that it asks the same of him. The bet is announced once, under 'The bet is real'. One line added so nobody hears a wedding as the cure ('a wedding doesn't sober a man up'). The checklist lost the two questions already asked in But I'm Going to Marry Her. 'A bad marriage is worse than none' became 'Better no wedding than the wrong one' (a husband could hear a reason to leave). Ice became chips; 'the paper' made plain; 'a new woman is a new tab' is now the habit's view, not the book's; 'the pest' became 'the Little Monster' on the last line. CHECK before print: the Bridges quotation, 'wives do most of the leaving', 'the children mostly go with them'. -->
+
+<!-- 2026-12-02 PICTURE PASS: 'kept the Little Monster alive' became 'fed' (he is starved, never killed). -->
