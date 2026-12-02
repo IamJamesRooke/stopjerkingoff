@@ -12,11 +12,11 @@ The conclusion is wrong. And the best account of that Tuesday is two thousand ye
 
 ## Swept, and empty {-}
 
-Jesus once told a short story about an evil spirit and the man it lived in. It's in Matthew, one of the Bible's four accounts of his life, and it takes four sentences.
+Jesus once told a short story about an evil spirit and the man it lived in. It's in Matthew, one of the Bible's four accounts of his life, and it takes a few lines.
 
 One day the spirit goes out of the man. It wanders through dry, empty country looking for a place to rest, and finds none. So it says, "I will return into my house from which I came out". The house is the man it left.
 
-It goes back and finds the house "empty, swept, and put in order". Nobody has moved in. So it fetches seven other spirits, each one worse than itself, and they all move in together. Jesus ends the story in one line: "The last state of that man becomes worse than the first."
+It goes back and finds the house "empty, swept, and put in order". Nobody has moved in. So it fetches seven other spirits, each one worse than itself, and they all move in together. Jesus sums up the man in one line: "The last state of that man becomes worse than the first."
 
 ![](images/illustrations/empty-house-seven-tough-spirits.png){.illustration width=80%}
 
@@ -26,17 +26,17 @@ You don't have to believe in spirits to know that house. Nobody's telling you an
 
 One detail in the story explains your Tuesday. The house was empty.
 
-The thing went out, and the man swept up. Then he left its room standing ready, with the bed made and the door open.
+The thing went out, and the house got swept. Nobody moved in. Picture it your way: the bed still made, the door still open.
 
 ![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
 
 You did the same, every time. You stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed it, and you kept the room.
 
-Throw him out by force, and he doesn't go far. He sits down on the front step and waits. You never even took his name off the door.
+Throw him out by force, and he doesn't go far. He sits down on the front step and waits.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-On the first tired Tuesday he slips back in, and he comes back hungrier. In the story the spirit brings seven worse than itself. Your pest is no spirit. He's only a craving, and he comes back with a bigger appetite. You get a stack of new plates to carry.
+On the first tired Tuesday he slips back in, hungrier. In Jesus's story the spirit brings seven worse ones. Your pest brings no friends. He's only a craving, with a bigger appetite, and that means more plates to carry.
 
 - The feed, where every third square is a woman on a beach towel.
 - The old scenes, rerun in your head.
@@ -60,8 +60,6 @@ He bangs until you bring his dinner up, and then he stops. That quiet is the onl
 
 ![](images/illustrations/empty-house-dinner-upstairs.png){.illustration width=80%}
 
-Willpower can drag a man away from something he wants. It can't do it forever. The man gets tired, and then it's Tuesday.
-
 You never ran short of will. You spent it holding yourself back from a thing you still believed was good. Confess, resolve, fail, and around again. Confessing was never the mistake. The loop kept turning because the belief never changed.
 
 ## A master, not a habit {-}
@@ -78,7 +76,7 @@ Who's in charge of it? You said "never again", and you were back by Tuesday.
 
 Jesus had the word for it. He was arguing with men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave.
 
-Men call it the habit, and so will this book. Just don't forget what it is.
+Men call it the habit, and so will this book. Just don't forget it's a master.
 
 And here's the master's whole grip. The slave thinks his master is his comforter.
 
@@ -90,15 +88,13 @@ A slave can be freed. Slavery is where you start. It isn't where you stay.
 
 ## Nothing to come back to {-}
 
-Force never freed you. Force puts the pest on the front step and leaves his room made up.
-
-What frees you is losing the belief. When you no longer believe he pays rent, there's no room kept ready. There's nothing for him to come back to.
+Force never freed you. What empties his room is losing the belief. When you no longer believe he pays rent, there's no room kept ready. There's nothing for him to come back to.
 
 A Christian will say more. Jesus didn't stop at the word "slave". He went on, "If therefore the Son makes you free, you will be free indeed." And a house isn't meant to stand empty. The God who built it means to live in it. A believer asks God to move in.
 
 One question is left. You believed he paid rent. Where did you get that idea?
 
-Not from the pest. He can't talk. He can only bang. The devil's been doing his talking for him, from out under the window.
+Not from the pest. He can't talk. He only bangs. The one who talks is out in the yard, under your window.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART ONE (James approved editorial/OUTLINE-NEXT.md and said 'nothing is sacred'). This chapter now merges three: The Empty House, Why Is It Difficult to Stop? and A Master, Not a Habit. ONE LIE, in the reader's words: 'I've quit before. It never lasts. I just don't have the willpower.' It opens on the man and his tired Tuesday, then tells the parable (cold readers asked for a man first, the Bible story second). It names the confess, resolve, fail loop. It ends on the terms map James asked for on 11-28 ('The flesh supplies the itch. The world supplies the reasons to scratch it.'), the hall warning, and the hook into I Could Stop Any Time. About 2,900 words across the three old files became about 1,150. The previous text of all three files is saved whole in editorial/PARKING.md. Kept by rule: the pipsqueak and the punt joke; the Little Monster never speaks; 'tenant' is not used; the Big Monster is named here in the map.
 Not carried over (in PARKING.md): Augustine's 'only not yet'; the two forum quotations ('14 years... I'm only 23', 'I wasted 20 years'); the stone in his pocket; the three usual explanations (the unbearable urge is fear, with the dentist's waiting room; 'a man's body needs it' is answered in Good News, Twice; 'I simply enjoy it' is the next chapter and But It Feels Good); the quiet trap; 'Why he never gets out' (the bad-week cycle is The Week That Never Comes); the proof-loop question 'Did you take the edge off, or give in to a tantrum?' (its home is After a Bad Day); John 8:32. Drawings no longer used here: difficult-thumb-unlocks-the-phone, difficult-stone-in-his-pocket, difficult-dentist-waiting-room, master-the-quiet-trap, master-two-boxes-in-the-rain, master-calendar-pages-fly, master-wind-up-key, master-walked-out-puzzled. They are free for later chapters.

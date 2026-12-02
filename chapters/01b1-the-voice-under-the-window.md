@@ -8,22 +8,22 @@ The Little Monster is banging. But banging is only noise, and noise never moved 
 
 It comes in your own voice, so you take it for your own thought. *That's just me. It's what I want.*
 
-Is it? The Little Monster can't talk. You know who can.
+Is it? The Little Monster can't talk. Somebody out in the yard can.
 
 ## Three names {-}
 
-Three things keep the trap shut. Two of them are easy to spot.
+Three things keep you in the trap. Two of them are easy to spot.
 
 **THE FLESH SUPPLIES THE ITCH. THE WORLD SUPPLIES THE REASONS TO SCRATCH IT.**
 
 - **The flesh** is an old Bible word for your own appetite, wanting what it wants, now. You've met it. It's the Little Monster, banging in the back room.
 - **The world** is everything outside you that sells you reasons to feed him. The ads, the feed, the sites, the buddy who swears everybody does it.
 
-The third is harder to spot. Somebody wrote those reasons.
+The third wrote those reasons.
 
-**The devil.** Jesus called him a liar and the father of lies. The reasons the world sells you, he wrote first.
+**The devil.** Jesus called him a liar and the father of lies. The reasons the world sells you, he wrote first. You've added plenty of your own since.
 
-He's out in your yard at night, under your window. He has no key to your house and no hands in it. All he's got is a voice, and he throws it like a ventriloquist making a dummy talk. It comes up through your window and lands in your head sounding like you.
+He's still out in the yard, throwing his voice up through your window so it lands in your head sounding like you. Don't believe in a devil? Check each line against your own nights anyway.
 
 That was the sentence on Tuesday.
 
@@ -37,19 +37,17 @@ Catch his lips moving, and that lie is finished. He has to start another.
 
 The pet bangs. The devil talks. You carry the plate.
 
-The pet can't talk, and the devil can't carry. Without you, nobody gets fed. Look who you've been serving all these years. Somebody's pet.
+The pet can't talk, and the devil can't carry. Without you, nobody gets fed. You've been waiting on somebody else's pet.
 
 ![](images/illustrations/devil-walks-his-pet.png){.illustration width=80%}
 
-None of this lets you off. The devil never made the itch. That's your own flesh. He only found a use for it. He writes the first draft. You sign it. Repeat a lie for enough years, and you add lines of your own. And the plate has only ever moved in your hands.
+None of this lets you off. The devil never made the itch. That's your own flesh. He only found a use for it. He writes the first draft. You sign it. And the plate has only ever moved in your hands.
 
 That's good news. He needs you to take his voice for yours every time, and you can look out the window first.
 
-Say it once more, short. The flesh is the itch. The world sells the reasons. The devil writes them, and throws them up to you in your own voice. You carry the plate.
-
 ![](images/illustrations/map-pet-devil-plate.png){.illustration width=80%}
 
-The itch is small. The reasons are what make it look big. Stop feeding the Little Monster, and he goes quiet fast. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. They've held you for years, and this book takes them down one at a time.
+The itch is small. The reasons are what make it look big. Stop feeding the Little Monster, and he goes quiet in time. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. They've held you for years, and this book takes them down one at a time.
 
 ## He moves down the hall {-}
 
@@ -59,11 +57,11 @@ When you hear that sentence, smile. That's the pet changing rooms, and the devil
 
 This book follows the pet room by room. You don't have to agree to anything in advance. Judge each room when we get there.
 
-Until then, don't sweep anything. Just look.
+Until then, just look.
 
 ![](images/illustrations/empty-house-look-first.png){.illustration width=80%}
 
-Maybe that Tuesday isn't your story. You never swore off anything, because you never had to. You could stop any time.
+Maybe that Tuesday isn't your story. You never swore off anything, because you never had to. You could stop any time, you say. Let's see.
 
 <!-- 2026-12-02 NEW CHAPTER, EDITORIAL REVIEW AFTER THE DEVIL MERGE, round 1 (log in editorial/devil-merge/review/r1/p1-EDIT.md; rules for later parts in editorial/devil-merge/MAP-RULES.md). Split out of The Empty House, where the map sat under 'Two things hold you' and then named three. ONE LIE, in the reader's words: 'That's just me. It's what I want.' ONE PICTURE: the devil in the yard under the window, throwing his voice. It opens on the man and the sentence he heard on his tired Tuesday (The Button, locked, already says 'a lie speaks up in your own voice'), then gives the map as three names counted up front, then the pet, the blame guard, the hall warning and the hook into I Could Stop Any Time. THE MAP, settled here: the flesh supplies the itch (the Little Monster, the man's own craving); the world sells the reasons; the devil wrote them and throws his voice; the Little Monster is his pet; the man signs the lie and carries the plate.
 GUARDS, each answering a cold reader: (1) Possession: 'He has no key to your house and no hands in it' is said inside the picture ('Picture him out in your yard'), not as a flat claim about what the devil can do; 'The pet is only a picture of your own craving... Nobody's telling you something lives in you.' (2) Blame: 'He writes the first draft. You sign it... you add lines of your own' keeps the locked Introduction's 'You wrote some yourself' true; 'The devil never made the itch. That's your own flesh' keeps the flesh real, so not every thought is his. (3) Fear and overpromise: 'Catch his lips moving, and that lie is finished. He has to start another' (was 'once, and the show's over'). (4) Skeptic: 'Call him the Liar' now sits straight after the devil's picture. (5) Pronouns: after the devil arrives, the pest is named ('the Little Monster', 'the pet') whenever both are on stage; 'That's him, changing rooms' became 'That's the pet changing rooms, and the devil covering for him.' 'He goes quiet in days' became 'goes quiet fast' (The Easy Way to Stop says he takes a few weeks to starve).
