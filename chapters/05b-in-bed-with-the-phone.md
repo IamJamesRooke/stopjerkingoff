@@ -36,7 +36,7 @@ He'll hurry the children's bedtime story. He'll snap at his wife for no reason s
 
 *I can't sleep without it.* For many men this is the last excuse to fall, because the fear feels so practical. "I've got work in the morning. I can't lie awake."
 
-At ten years old you were asleep before your mother shut the door. Nobody helped. So who's been keeping you awake since?
+You slept fine as a boy, with no help at all. So who's been keeping you awake since?
 
 The bed became the Little Monster's dinner bell. Lights out is the cue. Every night the Little Monster wakes up just as you lie down, and you can't settle until he's been fed. Then you sleep, and you thank the habit.
 

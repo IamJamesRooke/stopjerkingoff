@@ -31,7 +31,7 @@ You could draw the line somewhere easy. Most men do. Every easier line has a nam
 - "At least she's a real woman."
 - "At least I love her."
 
-You've just walked the hall behind those lines. The feed, the film in your head, the chase, the stranger's bed. Each line shut some rooms and kept one ready. And you saw what happens to a room that's kept ready. The Little Monster moves in. He only needs one.
+You've just walked the hall behind those lines. The feed, the film in your head, the chase, the stranger's bed. Each line shut some rooms and kept one ready. And a room that's kept ready gets used. The Little Monster moves in. He only needs one.
 
 A man with one room left is nowhere near free. He's fed in full, through one door.
 
@@ -39,7 +39,7 @@ A man with one room left is nowhere near free. He's fed in full, through one doo
 
 Only one line leaves the Little Monster no room, and it's very old. Sex belongs with the woman you've promised to keep.
 
-Here's the test you've carried from room to room, in full. Is this a gift, given inside a promise I've already made? Or is it a hit I'm taking?
+Here's the test, in full. Is this a gift, given inside a promise I've already made? Or is it a hit I'm taking?
 
 A gift has a person at the other end and a promise underneath it. A hit has only you.
 

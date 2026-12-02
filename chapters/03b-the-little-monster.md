@@ -24,7 +24,7 @@ That isn't just a strong drive. It's a strong drive with a bend in it.
 
 ## Bent, not broken {-}
 
-C.S. Lewis, who wrote the Narnia stories, also wrote a book of letters from an old devil named Screwtape. He's coaching a young devil on how to tempt a man. In one letter Screwtape grumbles about God: "He made the pleasures: all our research so far has not enabled us to produce one."
+C.S. Lewis, who wrote the Narnia stories, also wrote a book of letters from a senior devil named Screwtape. He's coaching a young devil on how to tempt a man. In one letter Screwtape grumbles about God: "He made the pleasures: all our research so far has not enabled us to produce one."
 
 Hell can't make a pleasure. It can only bend one. Leave hell out of it, and the point still stands. The habit invented nothing. Every feeling in it was in your body first.
 

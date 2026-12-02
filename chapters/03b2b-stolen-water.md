@@ -4,7 +4,7 @@ The locked door. The ear listening for footsteps. The getting away with it. That
 
 *I'm doing nothing wrong.* That's the old line. Then where does the kick come from? A man locks the bathroom door too, and gets no thrill from it. Privacy has no kick. Getting away with something does.
 
-Nobody gets a thrill from sneaking a glass of orange juice. You only sneak a thing when part of you has already judged it. This book isn't ruling on you here. It's pointing out that you already have.
+Nobody gets a thrill from sneaking a glass of orange juice. You only sneak a thing when you've already judged it. This book isn't ruling on you here. It's pointing out that you already have.
 
 ![](images/illustrations/feels-good-sneaking-orange-juice.png){.illustration width=80%}
 

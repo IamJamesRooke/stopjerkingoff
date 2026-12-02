@@ -32,7 +32,7 @@ The thing went out, and the man swept up. Then he left its room standing ready, 
 
 You did the same, every time. You stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed it, and you kept the room.
 
-The Little Monster can tell. Throw him out by force, and he doesn't go far. He sits down on the front step and waits. You never even took his name off the door.
+Throw him out by force, and he doesn't go far. He sits down on the front step and waits. You never even took his name off the door.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 

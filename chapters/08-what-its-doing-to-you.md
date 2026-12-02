@@ -34,7 +34,7 @@ That's the flat feeling. You've got your coffee, your list and your good intenti
 
 ## Your head {-}
 
-C.S. Lewis, the Christian writer, put it in three words: "indulgence brings fog". He meant a man stops seeing himself straight. There's a plainer fog too. Part of it is tiredness. The bigger part is that the habit rents a corner of your mind. Some part of you is always planning the next time or regretting the last one.
+C.S. Lewis, the Christian writer, put it in three words: "indulgence brings fog". He meant a man stops seeing himself straight. There's a plainer fog too. Part of it is tiredness. The bigger part is that the habit rents a corner of your mind. You're always planning the next time or regretting the last one.
 
 One man who stopped wrote, "I feel like coming out from a fog that has been around me all this time." He hadn't known he was in it. Nobody does until it lifts.
 

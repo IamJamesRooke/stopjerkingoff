@@ -46,7 +46,7 @@ If you don't believe, drop the verse and keep the chain. The hand needs the film
 
 A memory wears thin. So you go shopping for a stronger film, and you know exactly where it's kept.
 
-That's how the man who quit the screen ends up back at it. He bolted the front door and left the back door wide open. Now he's shocked to find himself carrying the same old dinner up the stairs.
+That's how the man who quit the screen ends up back at it. He locked up one room and left the next one wide open. Now he's shocked to find himself carrying the same old dinner up the stairs.
 
 ![](images/illustrations/back-door-wide-open.png){.illustration width=80%}
 

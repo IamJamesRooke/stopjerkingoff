@@ -22,7 +22,7 @@ Look hard at that last one. The whole trick is in it.
 
 Most of the relief was never in the act. It's the itch ending. The longer the itch nags, the bigger the relief, and the surer he is that he's enjoying something. He's turned a dull routine into a treat by making himself suffer for it first.
 
-Meanwhile the Little Monster never hears that the kitchen has closed. He only learns the opening hours. He sits by the door all week, watching the clock.
+Meanwhile the banging learns the schedule. All week the itch builds toward Saturday, and the Little Monster bangs louder the closer it gets.
 
 ![](images/illustrations/cutting-down-opening-hours.png){.illustration width=80%}
 

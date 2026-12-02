@@ -57,7 +57,8 @@ A short list.
 - **Heath Lambert, *Finally Free*.** It's about pornography, and grace is its subject from start to finish.
 - **Thomas Chalmers, "The Expulsive Power of a New Affection".** One sermon by a Scottish preacher, about two hundred years ago, on how a greater love pushes out a lesser one.
 - **The Catechism of the Catholic Church, paragraphs 2331 to 2400.** The Catholic Church's teaching on sex and chastity. It's short, and you can read it online.
-- **Maxwell Maltz, *Psycho-Cybernetics*.** The ringing telephone in this book is his.
+- **Maxwell Maltz, *Psycho-Cybernetics*.** The armchair and the telephone you don't answer are his.
+- **Gavin de Becker, *The Gift of Fear*.** The rule never to negotiate with a pursuer is his.
 
 The Attribution page names the other writers and speakers quoted in this book. A caution about forums: you'll find real honesty there, and you'll also find day counters, miracle claims and men starting their count over for the fortieth time. Read the testimonies if they help you. Leave the counters where they are.
 

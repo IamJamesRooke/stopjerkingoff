@@ -13,7 +13,7 @@ The act is the smallest part of it. Count the rest.
 - **The hunt.** Tab after tab after tab, searching for the one video that will do. If the screen is gone, the hunt has only moved. Now it's a slow dig through your memory for a scene that still works.
 - **The slump.** The half hour afterward, when you lie there like a dropped coat. Sometimes it's the whole gray evening.
 - **The night and the morning.** Eleven o'clock turns into one. The next morning is gone before it starts.
-- **The hours in your head.** No clock catches these. They're the minutes at your desk, at dinner and on the train when part of you is already planning tonight.
+- **The hours in your head.** No clock catches these. They're the minutes at your desk, at dinner and on the train when you're already planning tonight.
 
 ![](images/illustrations/time-the-dropped-coat.png){.illustration width=80%}
 

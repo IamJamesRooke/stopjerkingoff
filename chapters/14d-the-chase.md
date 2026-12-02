@@ -2,9 +2,9 @@
 
 *I'm talking to real women now.*
 
-He texts one woman all day. He keeps twelve more talking, as backups. He checks his phone every ten minutes.
+He texts one woman all day. He keeps a few more on the line, as backups. He checks his phone every ten minutes.
 
-He'd tell you he's a man with options. He isn't. He's found thirteen ways to be anxious.
+He'd tell you he's a man with options. He isn't. Any one of them can ruin his afternoon.
 
 If that's never been you, read on anyway. What leads him around can lead any man. His excuse is that the women are real. Ask what he's talking to them for.
 

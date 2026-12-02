@@ -24,7 +24,7 @@ What you've been given is today.
 
 ![](images/illustrations/now-today.png){.illustration width=80%}
 
-So practice one thing. Maybe this week a thought will come up: "I could, just now." A second later you'll catch it and think, "That's not me. That's the old liar, still trying my voice." Then comes a small burst of gladness. The thought doesn't give orders anymore.
+So practice one thing. Maybe this week a thought will come up: "I could, just now." A second later you'll catch it and think, "That's not me." Then comes a small burst of gladness. The thought doesn't give orders anymore.
 
 Right now, nothing's wrong. You're free, and you're breathing. Start from there, and start again from there tomorrow.
 
@@ -60,7 +60,7 @@ Send one man the book with one line: "This worked for me." The men who need it w
 
 Look back at the house for a moment.
 
-The Little Monster never paid a day's rent. He banged, the devil stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the old liar's lips moving, one lie at a time, and you put the plate down. Then you showed the pet the door. There never was a dragon.
+The Little Monster never paid a day's rent. He banged, the devil stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the old liar's lips moving, one lie at a time, and you put the plate down. Then you carried the pet out the front door. There never was a dragon.
 
 Open the windows. The smell won't last.
 

@@ -16,7 +16,7 @@ The first touch is the needle going in. After it, stopping means arguing with th
 
 ## The free sample {-}
 
-Your body woke up on its own. The offer comes from somebody else. Picture the devil as a dealer on a street corner. Same old liar, new coat. This morning he isn't selling. He's giving.
+Your body woke up on its own. The offer comes from somebody else. Hear the devil like a dealer on a street corner. Same old liar, new coat. He has no hands, so he can't give you a thing. He can only talk, and this morning his line is "First one's free."
 
 "First one's free. Just a taste. You don't have to buy anything."
 

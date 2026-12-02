@@ -30,7 +30,7 @@ A woman in your bed feels like far more than feeding a pest upstairs. So take th
 
 **During.** Be honest about where your head was. Half the time you were watching yourself. Was it going well? Was she comparing? You were with a stranger, and you were performing for her.
 
-**The minute after.** That's the test of any pleasure. A husband who's made love to a wife he loves is glad a minute later. He stays where he is. And you? Most nights you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
+**The minute after.** That's the test of any pleasure. And you? Where were you a minute after? Most nights you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
 
 **The morning.** One of you is hunting for a missing sock. Nobody mentions next week. Then comes the gray drive home with the radio off. The phone is out again before lunch.
 
@@ -80,7 +80,7 @@ He can't know whether she chose this. Police keep finding women in this trade wh
 
 So this one doesn't wait for the end of the book. If you're paying for it, stop today. If you find you can't, tell a doctor or a counselor today.
 
-The man who watches porn is already a customer. This one just walked up to the counter.
+The man who watches porn is already a customer. This one just walked up to the register.
 
 ## The man with a wife {-}
 

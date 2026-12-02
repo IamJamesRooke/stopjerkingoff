@@ -24,7 +24,7 @@ Paul, the apostle, says two things about these moments. "No temptation has taken
 
 If you're a Christian, take one more thing to heart. It's not a sin to be tempted. Look at Jesus. The letter to the Hebrews says he was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is weather. It's no verdict on you.
 
-**Don't try not to think about it.** Willpower men spend their days trying to forget. That works about as well as trying to fall asleep by staring at the clock. You can't forget in the first few days anyway. The Little Monster will remind you, and so will every bus-stop ad. And you don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, say it a hundred times, and enjoy saying it: *I'm free.* You'll be surprised how soon you stop thinking of it at all.
+**Don't try not to think about it.** Willpower men spend their days trying to forget. That works about as well as trying to fall asleep by staring at the clock. You can't forget in the first few days anyway. The banging will remind you, and so will every bus-stop ad. And you don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, say it a hundred times, and enjoy saying it: *I'm free.* You'll be surprised how soon you stop thinking of it at all.
 
 ![](images/illustrations/marvelous-staring-at-the-clock.png){.illustration width=80%}
 

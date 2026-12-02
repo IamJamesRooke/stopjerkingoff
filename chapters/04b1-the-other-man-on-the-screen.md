@@ -6,7 +6,7 @@ There's a woman. And in most of what men watch, there's a man. He's the one with
 
 So where are you?
 
-You're not in that room. You're outside it, alone, pants around your ankles, watching another man get what you want. It isn't you in there. He got the woman, and he got paid. You got the view.
+You're not in that room. You're in the cheap seats, alone, pants around your ankles, watching another man get what you want. It isn't you in there. He got the woman, and he got paid. You got the view.
 
 ![](images/illustrations/other-man-outside-the-window.png){.illustration width=80%}
 

@@ -8,7 +8,7 @@ No two men come to this book from the same place. One's nineteen and one's sixty
 
 He's sure thirty years in the rut can't be the same as three.
 
-It's the same. The Little Monster is no bigger at fifty than he was at fifteen, and the lies are the same lies. More years inside don't change how the door opens.
+It's the same. The Little Monster is still the size of a house cat at fifty, and the lies are the same lies. More years inside don't change how the door opens.
 
 ![](images/illustrations/harder-no-bigger.png){.illustration width=80%}
 

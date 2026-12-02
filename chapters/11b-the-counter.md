@@ -52,7 +52,7 @@ Three days ago he was listing every reason to stop. Now the reasons to start arr
 
 He gives in. Then he draws the obvious conclusion. He's weak.
 
-He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made perfect sense. He was running on false information. The devil wrote it, the same old liar who writes it for every man. The man only signed.
+He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made perfect sense. He was running on false information. The old liar wrote it, the way he does for every man. The man signed it and carried the plate.
 
 ## The prize {-}
 
@@ -76,9 +76,9 @@ One man on a quit-porn forum got past all of it. "I realize I do not need a why 
 
 ## Arm-wrestling yourself {-}
 
-There are two wills in that man. One wants to be free. The other wants one more night. The Willpower Method sends the first to beat the second, every day, for life.
+It feels like two wills in that man. One wants to be free. The other wants one more night. The Willpower Method sends the first to beat the second, every day, for life.
 
-But it's all one man. He's arm-wrestling himself, and whichever arm wins, he's the one who's tired.
+But it's all one man and one lie. He's arm-wrestling himself, and whichever arm wins, he's the one who's tired.
 
 ![](images/illustrations/two-wills-arm-wrestling.png){.illustration width=80%}
 
@@ -86,9 +86,9 @@ The most honest account of that match is two thousand years old. Paul, the apost
 
 Look at how he ends. "Who will deliver me?" He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
 
-If you don't pray, the plain point still stands. Grit didn't end that war, even for Paul. The war between two wills doesn't end when one finally wins. **IT ENDS WHEN ONE OF THEM IS GONE.**
+If you don't pray, the plain point still stands. Grit didn't end that war, even for Paul. The war doesn't end when one arm finally wins. **IT ENDS WHEN THE LIE IS GONE.**
 
-The will that wants one more night lives on a single belief, that the night has something to offer. Take the belief away, and there's no second will left to fight. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
+The wish for one more night lives on a single belief, that the night has something to offer. That belief is the old liar's line, signed in your hand. Take it away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
 
 That's this book's one job, a chapter at a time: to show you the night has nothing in it.
 

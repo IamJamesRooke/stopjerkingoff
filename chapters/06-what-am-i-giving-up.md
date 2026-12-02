@@ -34,7 +34,7 @@ You've got the proof in your own years. Every year you get less out of it and wa
 
 Listen to who asks, "What am I giving up?" It can't be the Little Monster. He can't talk. He only bangs.
 
-The dread is yours. You know the fidgety feeling when he isn't fed, and you'd sooner not have it. The words aren't yours. The devil wrote them, and he throws his voice so they land in your head sounding like you. Call him the Liar if you'd rather. The Little Monster is his pet, and the Liar wants his pet fed. You've repeated his line so often it feels like your own.
+The dread is yours. You know the fidgety feeling when he isn't fed, and you'd sooner not have it. The words started with the old liar, in your voice. Call him the Liar if you'd rather. You've signed his line so often it feels like your own.
 
 "Giving up" is his lie in two words. It smuggles in a sacrifice, and there's no sacrifice here. So this book drops the phrase. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
 

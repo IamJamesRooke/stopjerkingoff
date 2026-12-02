@@ -26,7 +26,7 @@ In the morning David wrote to his general. "Send Uriah to the forefront of the h
 
 Uriah died under a city wall, and other soldiers died with him. David married the widow.
 
-It stayed hidden until a prophet named Nathan came to the king with a story. A rich man with many flocks had taken a poor man's one pet lamb and cooked it for a guest. David was furious. He said the man deserved to die. Nathan answered, "You are the man."
+It stayed hidden until a prophet named Nathan came to the king with a story. A rich man with many flocks had taken a poor man's one little lamb and cooked it for a guest. David was furious. He said the man deserved to die. Nathan answered, "You are the man."
 
 ![](images/illustrations/city-the-pet-lamb.png){.illustration width=80%}
 

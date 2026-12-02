@@ -1,6 +1,6 @@
 # The Plaster Egg {#the-plaster-egg}
 
-*This is better than a real woman.* That's the line you hear right at the peak, in your own voice. Don't argue with the feeling under it. The feeling is honest. The line is the lie.
+*This beats the real thing.* That's the line you hear right at the peak, in your own voice. Don't argue with the feeling under it. The feeling is honest. The line is the lie.
 
 Now look at what the feeling is reporting on.
 
@@ -26,7 +26,7 @@ The old Greeks told of Helen of Troy, a woman so beautiful that a thousand warsh
 
 ![](images/illustrations/plaster-egg-helen-is-mid.png){.illustration width=80%}
 
-Nothing in your wiring was built for that, so the needle swings off the chart. That's the plaster egg: bigger, brighter and bolder than anything real. The Little Monster doesn't care whether it's real. He only cares that it's loud.
+Nothing in your wiring was built for that, so the needle swings off the chart. That's the plaster egg: bigger, brighter and bolder than anything real. The Little Monster can't tell real from fake. Feed him something loud, and he bangs for louder.
 
 ![](images/illustrations/egg-you-are-that-bird.png){.illustration width=80%}
 

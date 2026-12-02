@@ -6,7 +6,7 @@
 
 **Second:** you're not badly hooked. You never were. The Little Monster is tiny. The urge, by itself, is so faint you've mistaken it for boredom for half your life.
 
-Then why do so many men find stopping so hard, suffer for months, and still long for it years later? Because two things hold a man here. One is the itch, the Little Monster banging. The other is the lies about it. The itch on its own is easy to handle, and your own life proves it.
+Then why do so many men find stopping so hard, suffer for months, and still long for it years later? Because the itch isn't the only thing holding a man here. There's the itch, the Little Monster banging. The other is the lies about it. The itch on its own is easy to handle, and your own life proves it.
 
 ## The week away {-}
 

@@ -2,7 +2,7 @@
 
 *Stopping takes courage.*
 
-Before the last step, one laugh.
+Before the final step, one laugh.
 
 It comes from a writer who goes by Guillaco, in a short work called *Meditations of a Porn Addict*. His reasoning: the habit gives you nothing and only hurts you, so wanting it makes about as much sense as wanting to drink bleach. Then he pictured the support forum for it, the kind where men quitting this habit count their days and sign up for monthly challenges. Here it is, lightly edited.
 
@@ -46,7 +46,7 @@ The joke isn't on the men. Every one of them is trying. It's on the idea that th
 
 You're smiling because you can see what the Bleachstronauts can't. Nobody needs courage, a counter or a monthly challenge to keep from drinking bleach. He only has to look at what's in the glass. After that, not drinking it isn't an achievement. It's a Tuesday.
 
-That's all the last step is.
+That's all the final step is.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Stopping takes courage.' Kept. One line makes clear who the joke is on. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -56,4 +56,4 @@ That's all the last step is.
 
 <!-- CARRIED OVER from chapters/27c-not-drinking-bleach.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
-log in editorial/devil-merge/review/r1/p8b-EDIT.md. The four forum posts and 'It's a Tuesday' are untouched. A cold listener who has never seen such a forum now gets one clause saying what is being parodied. The 'not mocking' disclaimer is said once, in the book's own voice ('The joke isn't on the men'). 'At least I'm sharing the glass with a real woman' became 'At least I'm not drinking alone': heard alone, the old line put the woman, and a married man's own bed, in the bleach. The fourth bargain ('the good wine') is cut and parked: the phrase is explained nowhere in the book now, and three bargains land better than four. No devil here on purpose.
+<!-- 2026-12-02 DEVIL MERGE round 1 (log in editorial/devil-merge/review/r1/p8b-EDIT.md). The four forum posts and 'It's a Tuesday' are untouched. A cold listener who has never seen such a forum now gets one clause saying what is being parodied. The 'not mocking' disclaimer is said once, in the book's own voice ('The joke isn't on the men'). 'At least I'm sharing the glass with a real woman' became 'At least I'm not drinking alone': heard alone, the old line put the woman, and a married man's own bed, in the bleach. The fourth bargain ('the good wine') is cut and parked: the phrase is explained nowhere in the book now, and three bargains land better than four. No devil here on purpose. -->

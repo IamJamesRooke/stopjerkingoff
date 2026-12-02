@@ -46,8 +46,6 @@ Say you catch yourself halfway in. You're at the screen, hand already busy.
 
 You don't need a fight. Hang up first. Shut the screen, take your hand away, and walk out of the room. Give it a minute. An itch you don't scratch starts to fade on its own.
 
-Don't call it nothing, either. Halfway in, you'd already picked up. Tell the truth about it today, to God if you pray, or to one man you trust. Then get on with your day.
-
 ## Already free {-}
 
 Don't wait to become a free man. Think about the man who never had the habit. He isn't different because he resists. He doesn't want it. You started being him when you saw there was nothing to want, and said your No.

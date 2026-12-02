@@ -1,6 +1,6 @@
 # The Rules in One Place {- #the-instructions}
 
-Here's the whole method, to carry in your pocket. Two things: decide, and be glad. These ten rules spell it out. They're for the man who's taken the final step. If you haven't yet, you have one instruction. Read the book in order.
+Here's the whole method, to carry in your pocket. Two things: decide, and be glad. These ten rules spell it out. They're for the man who's taken the final step. If you haven't yet, the two rules from the start still stand. Don't try to quit yet, and read the book in order.
 
 ![](images/illustrations/pocket-card.png){.illustration width=80%}
 

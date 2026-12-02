@@ -22,7 +22,7 @@ You don't have to feel brave, and you don't need a clean record. A man who's fai
 
 Of course you have, and you broke it every time. Maybe you're afraid of breaking another.
 
-What were you promising then? You promised to go without something you still wanted. That was a vow against yourself, and half of you never agreed to it. This time is different. There's nothing left you want from lust. You're only putting into words what's already happened in your head.
+What were you promising then? You promised to go without something you still wanted. That was a vow to go without something you still thought was good, and you never truly agreed to it. This time is different. There's nothing left you want from lust. You're only putting into words what's already happened in your head.
 
 So don't think about failing. You're not gritting your teeth this time. You're carrying a pest who weighs nothing to a door that's already open, and you can enjoy the walk.
 
@@ -80,7 +80,7 @@ Here is how.
 
 If you're Catholic, take this to Confession as well, and soon. The Church asks Catholics to bring sins like this to a priest. Your priest has heard it all before, and he's bound never to repeat a word of it.
 
-**3. If you don't pray, say this instead.** Say it out loud, on your feet, to the man you intend to be. If you hold another faith, say it to God in the words your own faith gives you.
+**3. If you don't pray, say this instead.** Say it out loud, on your feet. The No is for the voice that's been talking in your head, sounding like you. If you hold another faith, say it to God in the words your own faith gives you.
 
 > I admit it.
 >

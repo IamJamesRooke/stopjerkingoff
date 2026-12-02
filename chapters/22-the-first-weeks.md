@@ -20,7 +20,7 @@ Thursday is a bad day at work, the kind he used to carry home and settle behind 
 
 Friday his wife takes the children to her mother's, and the place goes quiet at eight. For fifteen years that quiet was a starting gun. He puts on a movie. At ten the movie ends, and he gets up to lock the front door. Only then does he notice the gun never went off.
 
-Saturday the bell rings in the shower for a minute or two, fainter, like a caller who already expects no answer. On Sunday he can't remember whether it rang.
+Saturday the bell rings in the shower for a minute or two, fainter, like a bell with a dying battery. On Sunday he can't remember whether it rang.
 
 Nothing in that week took courage. A bell rang a few times and nobody got up. Your week won't match his day for day, but it'll be made of the same two things, the leftover itch and the bell. If one of your days is rougher than his, nothing has gone wrong. It's the same bell, and it wears out the same way.
 
@@ -36,13 +36,13 @@ Men on the Willpower Method get through this part too. The itch isn't what bring
 
 ## The turn signal and the wipers {-}
 
-For years you've answered the itch at set times and in set places, so the places themselves now set the pet ringing: the bed, the shower, the empty home, the phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep setting him off too. It doesn't stop selling because you stopped buying. The bell rings like this.
+For years you've answered the itch at set times and in set places, so the places themselves now set the banging off: the bed, the shower, the empty home, the phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep setting him off too. It doesn't stop selling because you stopped buying. The bell rings like this.
 
 - "I'm in bed."
 - "I've woken up hard."
 - "Everyone's out."
 
-Rent a car in Japan. They drive on the other side of the road, and the turn signal sits where the wipers should be. You know that perfectly well, and for two weeks you still switch on the wipers at every intersection.
+Borrow your brother's truck, where the turn signal sits where your wipers are. You know that perfectly well, and for two weeks you still switch on the wipers at every corner.
 
 ![](images/illustrations/first-weeks-wipers.png){.illustration width=80%}
 

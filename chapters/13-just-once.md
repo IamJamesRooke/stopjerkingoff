@@ -38,7 +38,7 @@ The second comes in the middle of an attempt. A man is a few days in and it's go
 
 The third is the cruelest. A man has been free for months, or years. The calls stopped long ago. This time nobody rings. He dials the number himself, once, to prove he doesn't need the habit anymore. He wants to test himself.
 
-A man who's quit drinking doesn't pour one glass to see whether he's cured. The test is the relapse.
+
 
 A man says afterward that the habit "came back." Nothing came back. He picked up the phone.
 
@@ -72,9 +72,9 @@ A man who got out called porn "just a poisoned cookie." Just once is the same co
 
 ![](images/illustrations/just-once-poisoned-cookie.png){.illustration width=80%}
 
-## Let it ring {-}
+## Four rules for a pursuer {-}
 
-De Becker's advice to the woman comes to four things. They're yours too.
+De Becker's advice to the woman comes to four things. They're yours too, and they go to the voice, not the telephone.
 
 - **Say it once, and say it outright.** One plain No, with no hope left in it.
 - **Give no reason.** A reason is something he can argue with. Say you're busy tonight, and he'll call tomorrow.

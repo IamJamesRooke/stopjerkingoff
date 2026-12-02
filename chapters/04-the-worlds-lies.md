@@ -76,7 +76,7 @@ First, go easy on yourself. You weren't weak. You were outnumbered. You carried 
 
 Second, their whole machine runs on one thing they can't make. They can cook the dinner and bring it to the door. They can't carry it up the stairs. Somebody in the house still has to believe the pitch and pick up the plate. That's you.
 
-A lie only works while you believe it. Once you see it, it's finished, and there's nothing left to fight.
+A lie only works while you believe it. Once you see it, that lie is finished. The old liar will write another, and you'll see through that one too.
 
 So listen to what you were sold. Start with the sentence under everything the screen says.
 

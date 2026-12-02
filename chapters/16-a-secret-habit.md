@@ -8,7 +8,7 @@ The first week you did it, as a boy, you locked the door. Nobody taught you to h
 
 You knew.
 
-Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do, and that privacy is what keeps it alive.
+Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do, and that secret is what kept the Little Monster fed in every room.
 
 ## The work of hiding {-}
 
@@ -44,7 +44,7 @@ In the dark this habit looks huge, and it looks like yours alone. In the light i
 
 Paul, the apostle, wrote a line about that to the Christians in the city of Ephesus. "All things, when they are reproved, are revealed by the light." To reprove a thing is to show it up for what it is. That works with or without a prayer.
 
-You've been carrying it into the light one piece at a time, a chapter at a time. That's why it's been shrinking.
+Carry it into the light one piece at a time, and it shrinks.
 
 Doug Weiss is an American therapist who was stuck in this habit as a young man. His rule fits in one sentence: "Masturbation is a secret and as long as it stays a secret, you will probably not get better." His own freedom began the day he told his roommate at school. In his words, "from that moment on, it started to break off my life."
 
