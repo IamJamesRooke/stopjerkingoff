@@ -8,7 +8,7 @@ She thinks she's ended it. Now listen to what he hears.
 
 He doesn't hear her words. He doesn't think, "She isn't interested in me." He thinks, "She called. Twenty-nine messages got me nothing, and the thirtieth got me her voice. So the price of her voice is thirty messages."
 
-It makes no difference what she said, or how angrily. She answered, and to him an answer is a prize. She meant to shut the door. She showed him how many times he has to knock. None of that is her fault. It's how his mind works.
+It makes no difference what she said, or how angrily. She answered, and to him an answer is a prize. She did nothing wrong. She meant to shut the door. But to him, her answer meant thirty calls would do it next time. That's how his mind works.
 
 ![](images/illustrations/negotiate-knocking-on-the-door.png){.illustration width=80%}
 
@@ -72,7 +72,7 @@ A man who got out called porn "just a poisoned cookie." Just once is the same co
 
 ## Four rules for a pursuer {-}
 
-De Becker's advice to the woman comes to four things. They're yours too, and they go to the voice, not the telephone.
+De Becker's advice to the woman comes to four things. They're yours too, and you use them on the voice that says pick up.
 
 - **Say it once, and say it outright.** One plain No, with no hope left in it.
 - **Give no reason.** A reason is something he can argue with. Say you're busy tonight, and he'll call tomorrow.
@@ -87,13 +87,13 @@ There's one difference between you and that woman, and it's all in your favor. H
 
 ![](images/illustrations/negotiate-on-a-chair.png){.illustration width=80%}
 
-Nobody ever went back because the itch was unbearable. It isn't. Men go back because they believe "just once" will buy some peace. It buys another round of calls.
+Men don't go back because the itch is unbearable. The itch is bearable. Men go back because they believe "just once" will buy some peace. It buys another round of calls.
 
-The Bible puts it as a promise. James, one of the first leaders of the church, wrote: "Be subject therefore to God. Resist the devil, and he will flee from you." Notice the order. First a man puts himself in God's hands. Then he resists, and to resist here is to stand, not to argue. The devil is the voice telling him to pick up. Leave that voice talking to nobody, and it goes.
+The Bible puts it as a promise. James, a leader of the first Christians, wrote: "Be subject therefore to God. But resist the devil, and he will flee from you." Notice the order. First a man puts himself in God's hands. Then he resists, and to resist here is to stand, not to argue. The devil is the voice telling him to pick up. Leave that voice talking to nobody, and it goes.
 
 The plain version needs no verse. A caller who's never answered has nothing to learn. He rings less and less, and then he stops.
 
-The four instructions aren't for tonight. They're for the day you give your answer, at the final step of this book. Until then there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. Nobody here is stopping you. Two things don't wait for the final step. If the pet has already gone quiet in your house, don't ring him up on this book's account. And anything that hurts another person stops today.
+The four instructions aren't for tonight. They're for the day you give your answer, at the final step of this book. Until then there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. Nobody here is stopping you, and nobody's telling you to sin. Two things don't wait for the final step. If your craving has already gone quiet, don't start again because of this book. And anything that hurts another person stops today.
 
 On the day of your answer, the No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once.
 

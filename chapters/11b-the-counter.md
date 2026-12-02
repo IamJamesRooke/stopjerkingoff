@@ -14,11 +14,11 @@ How long is long enough?
 
 Pass a driving test, and you know the moment you've passed. The examiner tells you. On the Willpower Method nobody tells you. So the man counts.
 
-Since the 2010s the count has been built into the phone. There are day counters and badges and ninety-day targets. A climbing number feels like proof.
+Now there are phone apps that count the days for you. There are day counters and badges and ninety-day targets. A climbing number feels like proof.
 
 Look at what it measures. A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak can't forget the habit. He's keeping score.
 
-And who counts days? A man scratching lines on a cell wall. Prisoners count days. Free men lose count.
+And who counts days? A man scratching lines on a cell wall. The counter keeps you staring at that wall. Prisoners count days. Free men lose count.
 
 ![](images/illustrations/counter-cell-wall.png){.illustration width=80%}
 
@@ -78,15 +78,15 @@ One man on a quit-porn forum got past all of it. "I realize I do not need a why 
 
 It feels like two wills in that man. One wants to be free. The other wants one more night. The Willpower Method sends the first to beat the second, every day, for life.
 
-But it's all one man and one lie. He's arm-wrestling himself, and whichever arm wins, he's the one who's tired.
+But it's all one man. He's arm-wrestling himself, and whichever arm wins, he's the one who's tired.
 
 ![](images/illustrations/two-wills-arm-wrestling.png){.illustration width=80%}
 
-The most honest account of that match is two thousand years old. Paul, the apostle, was beaten, shipwrecked and pelted with stones, and he kept going. If grit were the cure, he had plenty. Yet he wrote this about himself. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In plain words: I keep doing the thing I hate.
+The most honest account of that match is two thousand years old. Paul, one of the first men sent out to spread the news about Jesus, was beaten, shipwrecked and pelted with stones, and he kept going. If grit were the cure, he had plenty. Yet he wrote this about himself. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In plain words: I keep doing the thing I hate.
 
 Look at how he ends. "Who will deliver me?" He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
 
-If you don't pray, the plain point still stands. Grit didn't end that war, even for Paul. The war doesn't end when one arm finally wins. **IT ENDS WHEN THE LIE IS GONE.**
+If you don't pray, the plain point still stands. Grit didn't end that war, even for Paul. A stronger arm never ends it. **WHAT ENDS IT IS NO LONGER WANTING THE NIGHT.**
 
 The wish for one more night lives on a single belief, that the night has something to offer. That belief is the old liar's line, signed in your hand. Take it away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
 
@@ -94,7 +94,7 @@ That's this book's one job, a chapter at a time: to show you the night has nothi
 
 ## Lose count {-}
 
-So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can carry the plate up. The only question worth asking is whether you need to.
+So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can carry the plate up. Nobody's telling you to sin, and anything that hurts someone else stops today. The only question worth asking is whether you need to.
 
 Ask a man who quit biting his nails how many days it's been. He has no idea. That's what free looks like.
 
