@@ -16,13 +16,13 @@ Would you use the cream again?
 
 Would you need willpower to leave the tube in the drawer? Would you count the days, or call yourself a warrior? You might be nervous the first week, in case the article was wrong. Then you'd see the patch shrinking. You'd check your arms every morning and grin at the mirror.
 
-Now ask the question. When that man throws the tube away, what is he giving up?
+Now ask the question. When you throw that tube away, what are you giving up?
 
 ## What the rash is {-}
 
 The rash isn't the guilt, the bleary mornings or the distance from your wife. Those are extras. The rash is that edgy, hollow, slightly panicky feeling of *I need it*.
 
-Men without the habit don't get that feeling. You didn't have it at nine years old. It arrived with the first time, and every time since has fed it.
+Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the panic on top. Men without the habit don't get that. It arrived with the habit, and every time since has fed it.
 
 **THE HABIT DOESN'T FILL A HOLE. IT DIGS ONE.**
 
@@ -32,15 +32,15 @@ You've got the proof in your own years. Every year you get less out of it and wa
 
 ## Who's asking {-}
 
-Listen to who asks, "What am I giving up?" It isn't you. It's the part of you that guards the pest's plate.
+Listen to who asks, "What am I giving up?" It can't be the Little Monster. He can't talk. He only bangs.
 
-Some part of you knows the Little Monster expects feeding. It dreads the fidgety feeling when he isn't fed. So it guards his plate against every argument, and it uses your voice to do it.
+The dread is yours. You know the fidgety feeling when he isn't fed, and you'd sooner not have it. The words aren't yours. The devil wrote them, and he throws his voice so they land in your head sounding like you. Call him the Liar if you'd rather. The Little Monster is his pet, and the Liar wants his pet fed. You've repeated his line so often it feels like your own.
 
-"Giving up" is the lie in two words. It smuggles in a sacrifice, and there's no sacrifice here. So this book drops the phrase. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
+"Giving up" is his lie in two words. It smuggles in a sacrifice, and there's no sacrifice here. So this book drops the phrase. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
 
 ## "But I'd be giving up sex" {-}
 
-No. If you're married, you're about to get it back. The habit has been spending, alone, what belongs to the two of you. One man who stopped wrote that he'd gained a "stronger real sex drive without wanting an easy release like porn".
+No. If you're married, the habit has been spending, alone, what was meant for the two of you. Stop, and it comes home. One man who stopped wrote that he'd gained a "stronger real sex drive without wanting an easy release like porn".
 
 ![](images/illustrations/giving-up-get-it-back.png){.illustration width=80%}
 
@@ -50,9 +50,9 @@ No. If you're married, you're about to get it back. The habit has been spending,
 
 Be straight about the one thing you might miss. The orgasm feels good. For a few seconds it's real pleasure.
 
-Much of that good feeling is the banging stopping, and the habit made the banging. The rest is sugar. It's sweet for a moment, and you pay before and after. A man who quits sugar doesn't miss the crash.
+Much of that good feeling is the banging going quiet, and the habit made the banging. That's the cream going on. What's left is a few seconds, and you pay for them before and after.
 
-A skeptic might say that if you lost nothing, you'd notice nothing. Fair. The man with the rash does lose his cream, and he notices. He also loses the itch, the scratching, the tube in every coat and the dread of running out. You give up nothing good. You lose a problem and its false cure, both at once.
+You'll notice a difference. The man with the rash loses his cream, and he notices. He also loses the itch, the scratching, the tube in every coat and the dread of running out. You lose nothing good. You lose a problem and its false cure, both at once.
 
 Picture yourself at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy, he can't sit through dinner."
 
@@ -78,11 +78,11 @@ A fair book gives both sides. You've heard what the habit costs. So here's the o
 
 That was all of them. The space was left empty on purpose. Take as long as you like to think of one.
 
-If you said "it feels good", you're right. A few good seconds, paid for before and after. Nothing else is in the tube.
+If you said "it feels good", you're right. A few good seconds, paid for before and after. If you said it calms you down, or helps you sleep, that's the banging going quiet, and the habit made the banging. Nothing else is in the tube.
 
 ![](images/illustrations/giving-up-cream-in-the-bin.png){.illustration width=80%}
 
-So one day you'll quit. Most men reach for the calendar.
+So when do you quit? Most men reach for the calendar.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'd be giving up the one thing that's mine. I'll miss it.' Now closes the part. Takes 'Who guards the plate' and 'Giving up' from The Best Liar of All, 'Will I miss it?' from Timing (Timing keeps its copy until its own part is rebuilt), and the blank page from Advantages of the Habit as the last beat (advantages-of-lust.html redirects here). Parked: the opening fear list, the Lewis apparatus line, the three biggest gains list, most of the Philippians paragraph. AUDIOBOOK: ten seconds of silence at the marked place. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -119,3 +119,5 @@ So one day you'll quit. Most men reach for the calendar.
 <!-- CARRIED OVER from chapters/10-advantages-of-jerking-off.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'). The empty chapter now answers the one advantage the reader will name. -->
 
 <!-- CARRIED OVER from chapters/10-advantages-of-jerking-off.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): MAP, the part's biggest fix: 'Who's asking' gave the lying voice to 'the part of you that guards the pest's plate... it uses your voice', a fourth party the map doesn't have, and 'It isn't you. It's the part of you' contradicted itself. Now: the Little Monster can't ask (he only bangs); the dread is the man's own flesh; the words are the devil's, thrown to sound like him; 'Call him the Liar if you'd rather' for the skeptic; 'You've repeated his line so often it feels like your own' keeps the blame guard. 'Giving up' is now 'his lie in two words'. One retelling of the thrown voice, the only one in the chapter. THE DISTINCTION: 'You didn't have it at nine years old' proved nothing (a boy of nine lacks it because he's nine); the rash is now set apart from ordinary desire. PROMISE the book can't keep: 'you're about to get it back' (his wife has a say) is now 'Stop, and it comes home'; 'belongs to' is now 'was meant for'. The sugar picture cut (a fourth picture in 110 words, and men who quit sugar do miss it); the cream carries the point. The third-party skeptic cut; his answer stays. 'You give up nothing good' broke the chapter's own rule ('this book drops the phrase'); now 'lose'. The blank page now answers the two advantages every man names in the silence (calm, sleep). HOOK: 'So one day you'll quit' sounded like leave to wait; now 'So when do you quit?' LEFT FOR JAMES: 'you're right' (his 11-22 direction), the capitals line 'FILL A HOLE' read aloud, and the length of the audiobook silence. Log in editorial/devil-merge/review/r1/p4-EDIT.md. -->

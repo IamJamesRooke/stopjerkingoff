@@ -19,9 +19,9 @@ The act is the smallest part of it. Count the rest.
 
 ## Do the math {-}
 
-Call it thirty minutes a day, all in. You know that's low.
+Call it thirty minutes a day for everything on that list. You know that's low.
 
-That's a full working day every two weeks. It's about a hundred and eighty hours a year, which is a month of working days. Keep it up for forty years, and you've spent three and a half working years on it.
+That's a full working day every two weeks. Over a year it's a month of working days. Keep it up for forty years, and you've spent three and a half working years on it.
 
 What did you make in that time? Who did you get to know? The woman in your head doesn't know you exist.
 
@@ -37,7 +37,7 @@ You'd sign before he finished the sentence. Your only problem would be where to 
 
 A man in the trap turns that offer down every year. Why?
 
-He weighs every other choice in his life. He looks at what he'd gain and what it costs, and he chooses. He doesn't weigh this one. If he did, the scale would crash down on one side, and he knows it. So he keeps his eyes off the scale. He hasn't decided to carry on. He carries on because he believes he can't stop.
+He weighs every other choice in his life. Not this one. If he did, the scale would crash down on one side, and he knows it. So he keeps his eyes off the scale. He never decided to carry on. He carries on because he believes he can't stop.
 
 ![](images/illustrations/time-eyes-off-the-scales.png){.illustration width=80%}
 
@@ -49,15 +49,15 @@ Nobody can hand back the years already spent. The years ahead are still yours.
 
 Men who've stopped report one surprise. It's how much room there suddenly is. One says, "I'm actually reading books again for the first time in a decade". Another took up the piano in the space the habit left.
 
-Paul, the apostle, had a phrase for this. He told his readers to be "redeeming the time". To redeem a thing is to buy it back, the way a man buys back the watch he pawned. Those hours were always yours. You're about to walk in and take them back, and it won't cost you a dime.
+Paul, the apostle, had a phrase for this. He told his readers to be "redeeming the time". To redeem a thing is to buy it back, the way a man buys back the watch he left at a pawnshop. Here's the difference. Those hours were always yours, and nobody's charging you to take them back.
 
 ![](images/illustrations/time-buying-back-the-watch.png){.illustration width=80%}
 
 So do one small thing before the next chapter. Pick what you'd do with that extra month. One thing. The engine in the garage, the book, the kid who wants you at his games.
 
-Don't start it. Just pick it, and keep it where you can see it.
+Don't start it. Just pick it, and tell yourself what it is.
 
-Time is the cost you can count. The deepest cost shows on no clock. It's your word.
+Time is the cost you can count. The next cost doesn't show on a clock. It hides in the part of your life you call private.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'It's ten minutes.' Trimmed from Getting Your Time Back. Parked: the Ephesians epigraph (the phrase 'redeeming the time' is kept and explained in place); the slavery opening; the nineteen-years quote; the 'just this once' paragraph. New last beat from the outline: pick one thing you'd do with the month. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -94,3 +94,5 @@ Time is the cost you can count. The deepest cost shows on no clock. It's your wo
 <!-- CARRIED OVER from chapters/07-getting-your-time-back.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): the note on why the costs are counted moved ahead of the clock line, so the clock leads straight into 'Do the math'; 'It is here' moved next to the sentence it answers. -->
 
 <!-- CARRIED OVER from chapters/07-getting-your-time-back.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Light pass; the cleanest chapter in the part. One figure too many for the ear: 'about a hundred and eighty hours a year' cut (only the month is used again; the sums still hold). The scale paragraph cut from seven sentences to five. The pawned watch: a man who redeems a watch pays, so 'it won't cost you a dime' fought the picture; now 'Here's the difference... nobody's charging you'. 'Keep it where you can see it' (you can't see a pick, and a listener can't write) is now 'tell yourself what it is'. HOOK changed: it promised 'your word', but A City Without Walls opens on the private box; it now points at the box, and 'the deepest cost' is said once, in that chapter. 'all in' (idiom) spelled out. Log in editorial/devil-merge/review/r1/p4-EDIT.md. -->

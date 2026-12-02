@@ -12,13 +12,13 @@ The king was David of Israel. He'd been a soldier long before he wore a crown. O
 
 The answer should have ended it. She was the wife of Uriah.
 
-David knew that name. Uriah was one of his own best fighters, a man who'd stood beside him for years. That night Uriah was at the front, fighting David's war.
+David knew that name. Uriah was one of David's own picked fighters, on the short list of his best. That night Uriah was at the front, fighting David's war.
 
 David sent for her anyway and slept with her. Nobody asked what she wanted. He was the king. Some weeks later she sent him a message: "I am with child."
 
-So David called Uriah home. He wanted him to spend a night with his wife, so the child would pass as his. Uriah wouldn't go. He slept at the palace door with the servants. The whole army was living in tents, he said. "Shall I then go into my house to eat and to drink, and to lie with my wife? As you live, and as your soul lives, I will not do this thing!"
+So David called Uriah home. He wanted Uriah to spend a night with his own wife, so the child would pass as Uriah's. Uriah wouldn't go. He slept at the palace door with the servants. The whole army was living in tents, he said. "Shall I then go into my house to eat and to drink, and to lie with my wife? As you live, and as your soul lives, I will not do this thing!"
 
-The next night David got him drunk. Even drunk, Uriah had more honor than the king had sober. He slept at the door again.
+Then David got him drunk. Even drunk, Uriah had more honor than the king had sober. He bedded down with the servants again.
 
 ![](images/illustrations/city-uriah-at-the-door.png){.illustration width=80%}
 
@@ -32,13 +32,13 @@ It stayed hidden until a prophet named Nathan came to the king with a story. A r
 
 David didn't argue. He said, "I have sinned against the LORD." And Nathan told him, "The LORD also has put away your sin."
 
-He was forgiven. But the child died, and David's family never knew peace again.
+He was forgiven. But the harm was already loose, and it ran on. The child died, and David's family never knew peace again. Forgiveness didn't put Uriah back.
 
 ## The box leaks {-}
 
 Look at what was in David's box. One long look from a roof. He'd have told you it touched nothing else.
 
-It touched a marriage, then a friendship, then a letter. A soldier is supposed to die before he lets down the man beside him. David had that man killed to keep a secret.
+It touched a marriage, then a soldier's loyalty, then a letter. A soldier is supposed to die before he lets down the man beside him. David had that man killed to keep a secret.
 
 Yours leaks too. Every session is a rehearsal, and a man turns into what he rehearses. He practices getting his own way, at his own speed, with a cast he can swap when his interest dips. Then he sits across the table from one real woman, who can't be swapped. She's already been graded against the cast.
 
@@ -56,9 +56,9 @@ Count your promises.
 
 You meant every one, and you broke every one.
 
-Break your word to yourself often enough, and you stop believing it. Then you say, "I'll start the business." Or "I'll get fit." Or "I'll be a better husband." Something inside quietly answers, "No, you won't. I know you."
+Break your word to yourself often enough, and you stop believing it. Then you say, "I'll start the business." Or "I'll get fit." Or "I'll be a better husband." And you don't believe a word of it. You know the man who's talking.
 
-That's the deepest cost on the bill. Your word, in your own ears, is a bounced check.
+That's the deepest cost on the bill. Your word, in your own ears, is a bounced check, the kind the bank sends back unpaid.
 
 ![](images/illustrations/city-bounced-check.png){.illustration width=80%}
 
@@ -66,27 +66,25 @@ It comes down to one hard sentence. **A man who can't control his lust can't be 
 
 That's no life sentence. It's where he stands today, and a man can change where he stands.
 
-And look who did this to you. Not a dragon. A grown man, trusted with a job and a family, can't keep his word against a Little Monster the size of a house cat. If that annoys you, good. Be annoyed at the right party.
+And look what you've been losing to. Not a dragon. A grown man, trusted with a job and a family, can't keep his word against a Little Monster the size of a house cat. And the little pest can't even talk. All he does is bang. Every "just this once" was the old liar's line, thrown up from under your window to sound like you. He wrote it. You signed it. If that annoys you, good.
 
 ![](images/illustrations/trusted-cat-sized-monster.png){.illustration width=80%}
 
 ## Walls go back up {-}
 
-David's son, King Solomon, wrote a proverb his father could have posed for. "Like a city that is broken down and without walls is a man whose spirit is without restraint."
+David's son, King Solomon, wrote a proverb that could be a portrait of his father. "Like a city that is broken down and without walls is a man whose spirit is without restraint." Turn it around and it's simple. A man with no restraint is a city with no walls.
 
-In Solomon's day a city's wall was the city. Knock it down, and the homes and markets are still there, until the first raiding party shows up. Then the city belongs to whoever arrives.
-
-Solomon doesn't call that man wicked. He calls him defenseless. A mood walks in. A bad day walks in. A pretty face on a screen walks in and puts its feet on the table.
+A city like that belongs to whoever shows up. A mood walks in. A bad day walks in. A pretty stranger on a screen walks in and puts her feet on the table.
 
 ![](images/illustrations/city-without-walls.png){.illustration width=80%}
 
 Don't take that as a verdict. Walls go back up.
 
-Centuries after Solomon, an army leveled Jerusalem's wall. It lay in rubble for well over a hundred years. Then a governor named Nehemiah came to rebuild it. The wall was back up in fifty-two days.
+Jerusalem's wall once lay in rubble for well over a hundred years. Then a governor named Nehemiah came to rebuild it, and it was back up in fifty-two days.
 
 ![](images/illustrations/city-walls-rebuilt.png){.illustration width=80%}
 
-Yours won't go up by straining. It goes up as the lies come down. A man who wants nothing on the other side keeps his word without trying, and his yes is worth something again. His wife can rest her weight on it. So can he.
+His men hauled stone. You won't have to. Your wall was talked down, one lie at a time, and it goes back up as the lies come down. A man who wants nothing on the other side keeps his word without trying, and his yes is worth something again. His wife can rest her weight on it. So can he.
 
 You've seen the bill now. So why has no bill ever made you stop?
 
@@ -109,3 +107,5 @@ You've seen the bill now. So why has no bill ever made you stop?
 <!-- CARRIED OVER from chapters/09-a-city-without-walls.md (some items below are no longer quoted in the body): 2026-11-21 five-star pass (editor H2): structural cuts, moves and repairs from the outside review and the cold-listener report. Cut text is kept in the pass's parked-H2 file; source notes above still stand for anything cut. -->
 
 <!-- CARRIED OVER from chapters/09-a-city-without-walls.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): MAP: 'look who did this to you... Be annoyed at the right party' blamed the pet (who only bangs) and, four lines after 'you broke every one', handed the reader an excuse. Now 'look what you've been losing to': the cat-sized pest who can't talk, and the old liar under the window who wrote every 'just this once'; 'He wrote it. You signed it.' keeps the blame guard. This is the chapter's one touch of the ventriloquist, and 'the old liar' serves the skeptic. 'Something inside quietly answers' (a second inner voice the map doesn't have) is now the man's own knowledge: 'You know the man who's talking.' SCRIPTURE FACTS: 'stood beside him for years' is not in the text (2 Samuel 23:39 lists Uriah among David's picked men); 'the next night' and 'slept at the door again' loosened to match 11:12-13; 'a friendship' is now 'a soldier's loyalty'. Pronouns in the Uriah plan named. The child: forgiveness and the harm that ran on are now said apart, so the line serves the leak and not a threat. WALLS trimmed: 'In Solomon's day a city's wall was the city...' and 'Solomon doesn't call that man wicked. He calls him defenseless' parked (the second handed a man 'I can't help it'); the proverb is turned around once for the ear; 'Yours won't go up by straining' sat under Nehemiah's men, who strained, so the contrast is now said ('His men hauled stone. You won't have to... talked down, one lie at a time'). 'Bounced check' explained in place. LEFT FOR JAMES: 'the LORD' against the WEB's 'Yahweh' in 2 Samuel 12:13. Log in editorial/devil-merge/review/r1/p4-EDIT.md. -->

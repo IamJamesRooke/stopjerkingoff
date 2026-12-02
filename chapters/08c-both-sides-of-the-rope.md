@@ -2,15 +2,15 @@
 
 *Half of me wants out. Half of me loves it.*
 
-You've read the bill. You've read bills like it before, and none of them made you stop. Here's why. You're picturing the wrong fight.
+You've seen the bill. You've seen bills like it before, and none of them made you stop. Here's why. You're picturing the wrong fight.
 
-You picture a tug-of-war. One team is fear. "It's draining me. I hate the secrecy. It's wrong." The other team, you think, is pleasure. "It's my comfort and my release, the one thing that's mine."
+You picture a tug-of-war, two teams hauling on one rope. One team is fear. "It's draining me. I hate the secrecy. It's wrong." The other team, you've been told, is pleasure. "It's my comfort and my release, the one thing that's mine."
 
 Look at that second team again.
 
 A few seconds of it is pleasure. The rest is fear too. It's the fear of the evening without it, the bad day without it, the life without it. You don't enjoy the habit so much as feel uneasy without it.
 
-The man who never started feels no such unease. The habit doesn't soothe that unease. It makes it.
+The man who never started has empty evenings and bad days too. He doesn't have this unease on top of them. The habit doesn't soothe that unease. It makes it.
 
 ![](images/illustrations/rope-fear-on-both-teams.png){.illustration width=80%}
 
@@ -20,11 +20,11 @@ Now you can see what a scary list does. It adds fear to a man who's already afra
 
 So the sermon, the statistics and the horror story all end the same way. He goes upstairs.
 
-That's why the bill came with no threats. Nothing on it was a warning about someday. It was a statement of account. It showed what you've been paying for those few seconds.
+So why did this book hand you a bill? Not to scare you. Some lines stung, but none was a threat about someday. It was a statement of account. It showed what you're already paying for those few seconds.
 
 ## The shadow {-}
 
-One cost was left off the bill. It's the one you'll be gladdest to lose.
+There's one more thing you'll lose, and you'll be glad to see it go.
 
 Every man with this habit carries a shadow at the back of his mind. Most days he doesn't look at it. He jokes and works and plays with his kids. The shadow goes wherever he goes.
 
@@ -34,11 +34,13 @@ It's the jolt when the talk turns to porn. It's the half second of dread when so
 
 The day didn't cause it. A man without the habit has bad days too, and no shadow like this.
 
-King David knew it well. He kept a secret of his own once, and a psalm credited to him, one of the Bible's songs, says: "When I kept silence, my bones wasted away through my groaning all day long."
+King David knew it well. He once took a soldier's wife, had the soldier killed, and hid it all. A psalm credited to him, one of the Bible's songs, says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long."
 
-Then the psalm says what lifted it. "I acknowledged my sin to you. I didn't hide my iniquity." And God, he wrote, "forgave the iniquity of my sin." The shadow goes the same way for you. You tell God the truth, and he forgives.
+Then the psalm says what lifted it. "I acknowledged my sin to you. I didn't hide my iniquity." And God, he wrote, "forgave the iniquity of my sin." Iniquity is an old word for wrongdoing.
 
-If you don't pray, half of that still holds. A shadow needs something hidden. With nothing left to hide, it has nowhere to stand.
+The guilt goes that way for you. You tell God the truth, and he forgives. The hiding goes when you stop.
+
+If you don't pray, that second half still holds. A shadow needs something hidden. Stop, and there's nothing left to hide. It has nowhere to stand.
 
 ## One afternoon {-}
 
@@ -99,3 +101,5 @@ One question is still standing. Then what, exactly, would you be giving up?
 <!-- CARRIED OVER from chapters/08c-both-sides-of-the-rope.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
 
 <!-- CARRIED OVER from chapters/08c-both-sides-of-the-rope.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): FACT ABOUT THE BOOK ITSELF: 'the bill came with no threats. Nothing on it was a warning about someday' was not true as heard after death grip, Uriah and 'can't be trusted'; the chapter now owns it ('So why did this book hand you a bill? Not to scare you. Some lines stung, but none was a threat about someday'), and the one real someday line (the young man's bill, in It Costs Me Nothing) is gone. THE CORE CLAIM gets its distinction: the man who never started has bad days too; what he lacks is this unease on top. LOOPHOLE shut: 'With nothing left to hide' could be heard as 'stop hiding it and carry on'; now 'Stop, and there's nothing left to hide.' TWO CURES for one shadow are named once: guilt goes by forgiveness, hiding goes by stopping, and the non-praying reader keeps the second half. David's secret is named in place (he took a soldier's wife, had him killed and hid it; not 'an affair', since A City Without Walls says nobody asked what she wanted) so the chapter stands alone; 'iniquity' glossed. Third 'one more cost' hinge in a row replaced. 'you've been told' leaves room for the liar without naming him (the part's two named touches are in A City Without Walls and What Am I Giving Up?). Tug-of-war explained in six words. Log in editorial/devil-merge/review/r1/p4-EDIT.md. -->

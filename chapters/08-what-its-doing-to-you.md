@@ -6,7 +6,7 @@
 
 Most men think they've counted the cost and found it small. Nothing has blown up. The wife doesn't know. The job is fine. The body works.
 
-Listen to the picture inside that thought. It's a landmine, buried somewhere ahead. One day a man might step on it. His wife finds the history, or his boss finds the laptop. Or he might cross the whole field and never touch it. Plenty seem to. So each morning he checks himself over, finds both legs attached, and says, "So far, so good."
+Look at the picture inside that thought. It's a landmine, buried somewhere ahead. One day a man might step on it. His wife finds the history, or his boss finds the laptop. Or he might cross the whole field and never touch it. Plenty seem to. So each morning he checks himself over, finds both legs attached, and says, "So far, so good."
 
 That picture is wrong, and it's the one that keeps you walking.
 
@@ -20,13 +20,13 @@ That's how the habit charges you. The cost isn't buried up ahead. **IT'S ALREADY
 
 None of it is big enough to call a disaster. That's why you never see the total.
 
-A young man sees it least. At twenty he has energy to burn and nobody leaning on him. He pays out of the surplus. The bill shows later, when life asks for everything he's got.
+A young man sees it least. At twenty he has energy to burn and nobody leaning on him. He pays the same as everybody. He just has enough left over not to feel it.
 
-So here's the statement. Nothing on it will be news, and almost none of it is a medical finding. Check each line against your own life. Drop any line that doesn't fit.
+So here's the statement. It isn't a medical report. Check each line against your own life. Drop any line that doesn't fit.
 
 ## Your drive {-}
 
-Think what a man's hunger is for. It gets him up and sends him out. It makes him build something, win someone, become someone. Every night the habit tells that hunger it's been fed. After enough years it stops asking.
+Think what a man's hunger is for. It gets him up and sends him out. It makes him build something, win someone, become someone. Every night the habit hands that hunger its prize for doing nothing. After enough years it stops asking.
 
 That's the flat feeling. You've got your coffee, your list and your good intentions, and nothing behind them. One man who stopped remembered where he'd been: "My drive for life was almost at zero."
 
@@ -34,7 +34,7 @@ That's the flat feeling. You've got your coffee, your list and your good intenti
 
 ## Your head {-}
 
-C.S. Lewis, the Christian writer, put it in three words: "indulgence brings fog". Part of the fog is plain tiredness. The bigger part is that the habit rents a corner of your mind. Some part of you is always planning the next time or regretting the last one.
+C.S. Lewis, the Christian writer, put it in three words: "indulgence brings fog". He meant a man stops seeing himself straight. There's a plainer fog too. Part of it is tiredness. The bigger part is that the habit rents a corner of your mind. Some part of you is always planning the next time or regretting the last one.
 
 One man who stopped wrote, "I feel like coming out from a fog that has been around me all this time." He hadn't known he was in it. Nobody does until it lifts.
 
@@ -52,7 +52,7 @@ And the eye gets trained. Watch enough, and you sort every woman you meet in hal
 
 ## Your wife {-}
 
-This means the wife you have, or the one you hope for.
+This line is about the wife you have, or the one you hope for.
 
 Desire is meant to drive a man out of himself, toward one woman with her own mind and her own bad days. The habit turns him around. It hands him women who never need listening to. A man can come to prefer that.
 
@@ -66,7 +66,7 @@ A single man shouldn't count on a wedding ring to fix it. Ask any married man in
 
 ## Your body {-}
 
-Doctors say masturbation itself does the body no harm, and this book won't argue. The habit still collects from the body in two places.
+Doctors say masturbation itself does the body no harm, and this book won't argue, but the habit still collects from the body in two places.
 
 The first is sleep. The habit lives after dark. It eats the hour, then the hour after that. A man who rolls out of bed like a sack of wet sand is paying with his body, whatever the textbook says.
 
@@ -76,15 +76,17 @@ The second is the grip. A hand squeezes harder than a woman's body ever will, an
 
 Then a real woman arrives, warm and soft. To a body trained on a fist, she feels like almost nothing. Some men can't finish with her. Some can't stay ready.
 
-A medical student told his story on a forum for men who are quitting. With his first girlfriend, "even after months, still no orgasm for me." Then comes the line every man should hear: "She started to think it was her fault, but deep inside, I knew what the problem was."
-
-Be fair to the evidence. Death grip isn't an official diagnosis, and nobody has proved how common it is. Worry, drink, medicine and illness can cause the same trouble. If it's gone on for weeks, see a doctor.
-
-When the hand is the cause, some doctors call it training. Picture a man who salts his food a little heavier every year. His tongue isn't ruined, but plain food tastes of nothing. A tongue that learned salt can unlearn it.
+Picture a man who salts his food a little heavier every year. His tongue isn't ruined, but plain food tastes of nothing. A tongue that learned salt can unlearn it.
 
 ![](images/illustrations/body-salting-the-food.png){.illustration width=80%}
 
-The medical student stopped. A little over a month later he wrote: "I had an orgasm during sex, for the first time in my life." For other men it takes many months, and nobody can promise you a date. But men who stop often report that the body mends.
+A medical student told his story on a forum for men who are quitting. With his first girlfriend, "even after months, still no orgasm for me." Then comes the line every man should hear: "She started to think it was her fault, but deep inside, I knew what the problem was."
+
+He stopped. A little over a month later he wrote: "I had an orgasm during sex, for the first time in my life."
+
+Be fair to the evidence. Death grip isn't an official diagnosis, and nobody has proved how common it is. Worry, drink, medicine and illness can cause the same trouble. If it's gone on for weeks, see a doctor.
+
+For some men it takes many months, and nobody can promise you a date. But men who stop often report that the body mends.
 
 ![](images/illustrations/body-it-mends.png){.illustration width=80%}
 
@@ -92,19 +94,19 @@ The medical student stopped. A little over a month later he wrote: "I had an org
 
 You skip the prayer because of what you did an hour ago. You sit in the back row. You feel like a fraud with a Bible in your hand.
 
-One of the Bible's first stories shows how that works. Adam, the first man, ate the fruit God had forbidden. Then he hid among the trees. Nobody told him to hide. Shame did it unasked.
+One of the Bible's first stories shows how that works. Adam, the first man, ate the fruit God had forbidden. Then he hid among the trees. Nobody told him to hide. Fear and shame did it unasked.
 
 ![](images/illustrations/doing-adam-hiding.png){.illustration width=80%}
 
-God didn't leave. Adam hid. The way back is still open, and you can walk it.
+God didn't leave. Adam hid. And God came through the garden calling for him, "Where are you?" The way back is still open. All you do is step out of the trees.
 
-If you don't pray, read that story as your conscience. It works the same way.
+If you don't pray, the story still fits. Nobody sends a man into hiding. His own shame does it, and it's his own conscience he's hiding from.
 
 ## The skimming stops {-}
 
 That's the statement. Your drive, your clear head, your nerve, your wife, your body. None of it went in one blow. All of it went a few coins at a time.
 
-Now the good part. No lump sum is due. The skimming stops the day you stop, and most of what went comes back. Men say the fog is the first thing to lift.
+Now the good part. No lump sum is due. The skimming stops the day you stop. Men who've stopped say a good deal of it comes back.
 
 One cost wasn't on the statement, because you can count it yourself. All you need is a clock.
 
@@ -199,3 +201,5 @@ One cost wasn't on the statement, because you can count it yourself. All you nee
 <!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): in 'Death grip' the medical student's story now follows the woman's line, and the 'keep this honest' caution sits with the doctors, so explanation, cure and recovery run unbroken; nothing cut. -->
 
 <!-- CARRIED OVER from chapters/08b-what-it-does-to-your-body.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): CONTRADICTION fixed: 'The bill shows later' was a warning about someday, which Both Sides of the Rope says the bill never gave; the young man now 'pays the same as everybody' and just doesn't feel it (this also shuts the tempter's 'I can afford it for now'). MAP: 'the habit tells that hunger it's been fed' (the habit as a speaker) is now 'hands that hunger its prize for doing nothing', which also gives the skeptic a reason. BODY section reordered so the picture comes before the evidence and the student's story is told whole: grip, real woman, salt, student's trouble, student's recovery, fair-to-the-evidence, then the hope line last; 'some doctors call it training' cut (the doctors' words are conditioning and habituation; 'trained on a fist' already carries it in the book's own voice). LEWIS: one sentence gives his own meaning (a man stops seeing himself straight) before the plainer fog. ADAM: 'Fear and shame' (his own word in Genesis 3:10 is afraid); God comes calling 'Where are you?' (Genesis 3:9, WEB, two words: CHECK), so the way back no longer starts with the man's effort; the plain leg now says what fits. CLOSE: 'most of what went comes back' and 'the fog is the first thing to lift' were uncheckable; now 'Men who've stopped say a good deal of it comes back.' Opening 'Nothing on it will be news' cut (it told the reader to stop listening). 'This line is about the wife' so the sentence stands without the heading for a listener. The no-harm sentence is joined to its 'but' so it can't be clipped alone. Log in editorial/devil-merge/review/r1/p4-EDIT.md. -->
