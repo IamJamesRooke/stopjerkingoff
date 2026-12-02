@@ -8,17 +8,19 @@
 
 This comes first, ahead of the book list, because it matters most.
 
-Are you thinking about ending your life or harming yourself? Is the darkness you're in deeper than a bad week? Then please stop reading and get help now.
+Are you thinking about ending your life or harming yourself? Is the darkness you're in deeper than a bad week? Then please stop here and get help now.
 
 - **If you're in immediate danger, call your local emergency number.**
 - **Contact a crisis line in your country.** They're free, and the people who answer are trained for exactly this. A search will find one in a minute, and so will any doctor.
 - **Talk to someone today.** It could be a friend, a family member, a pastor or a doctor. Do it today, and say the true thing out loud to a human being.
 
-**If your own urges frighten you,** or what you look at has moved toward children, get help now. See a doctor or a counselor. There are also confidential services for exactly this, where trained people will help you without asking your name. You're not beyond help.
+What you're feeling isn't the Little Monster, and it isn't something to mock or wait out. It isn't a verdict on you either. This habit loads a man with shame, and shame lies about how things will turn out. You're worth more than the worst thing you've done.
 
-Suppose thoughts like that horrify you, arrive uninvited, and you'd never act on them. That's often a treatable anxiety problem, not a sign that you're dangerous. Tell a doctor exactly that.
+**If your own urges frighten you,** or what you look at has moved toward children, get help now, and the looking stops today. See a doctor or a counselor. There are also confidential services for exactly this, where trained people will help you without asking your name. You're not beyond help.
 
-What you're feeling isn't the Little Monster, and it isn't a verdict on you. This habit loads a man with shame, and shame lies about how things will turn out. You're worth more than the worst thing you've done. No book can do the job of a person, though, so please go and find one.
+Suppose thoughts like that horrify you, arrive uninvited, and you'd never act on them. That's often a treatable anxiety problem, not a sign that you're dangerous. It isn't the voice this book talks about, either. That voice sells the habit. A thought that horrifies you is selling nothing. Tell a doctor exactly that.
+
+No book can do the job of a person, so please go and find one.
 
 ## If it began with something done to you {-}
 
@@ -34,11 +36,11 @@ You don't have to tell the whole story on the first day. Saying one sentence to 
 
 ## Getting ordinary help {-}
 
-Most readers will never need more than this book and a friend. If you do, there's no shame in it.
+Many readers will need no more than this book and a friend. If you do, there's no shame in it.
 
 - **Your pastor, priest or an elder.** Tell him plainly, once, as a man giving news.
 - **A Christian counselor.** See one if the habit is tangled up with something older and heavier, such as grief, abuse or a marriage in trouble. If you're not a believer, any good counselor who takes the problem seriously will do.
-- **Your doctor.** See a doctor about sleep that doesn't improve, or a low mood that lasts more than two weeks. Do the same for low desire or erection trouble that lasts more than a few weeks. Erection trouble can be an early warning about the heart or the blood sugar. A doctor's instructions come before anything in this book. This isn't a medical book. A doctor is the person to ask.
+- **Your doctor.** See a doctor about sleep that doesn't improve, or a low mood that lasts more than two weeks. Do the same for low desire or erection trouble that lasts more than a few weeks. Erection trouble can be an early warning about your heart or your blood sugar. A doctor's instructions come before anything in this book. This isn't a medical book. A doctor is the person to ask.
 - **One honest friend.** He's the cheapest help on this list and often the best.
 - **For wives.** You need someone of your own to talk to. That might be a wise older woman, a pastor or a counselor. Some counselors specialize in helping wives after a discovery like this. Ask for one who works with betrayal trauma.
 
@@ -46,18 +48,18 @@ I haven't listed organizations, phone numbers or programs by name. I don't know 
 
 ## Further reading {-}
 
-A short list. Everything on it helped in writing this book.
+A short list.
 
 - **[*EasyPeasy*](https://easypeasymethod.org/).** The online book that inspired this one. It deals with porn alone.
 - **Allen Carr, *The Easy Way to Stop Smoking*.** The method comes from here.
-- **Augustine, *Confessions*, Book 8.** The best account of a divided will I know.
-- **C.S. Lewis, *Mere Christianity*,** the chapter on sexual morality, and ***The Screwtape Letters*.**
+- **Augustine, *Confessions*, Book 8.** A bishop in North Africa, about sixteen hundred years ago, on wanting to stop and not wanting to.
+- **C.S. Lewis, *Mere Christianity*,** the chapter on sexual morality, and ***The Screwtape Letters*.** The second is a short book of letters from a senior devil, teaching a junior one how to tempt a man.
 - **Heath Lambert, *Finally Free*.** It's about pornography, and grace is its subject from start to finish.
-- **Thomas Chalmers, "The Expulsive Power of a New Affection".** One sermon on how a greater love pushes out a lesser one.
-- **The Catechism of the Catholic Church, paragraphs 2331 to 2400.** The Catholic Church's teaching on chastity. It's short, and you can read it online.
+- **Thomas Chalmers, "The Expulsive Power of a New Affection".** One sermon by a Scottish preacher, about two hundred years ago, on how a greater love pushes out a lesser one.
+- **The Catechism of the Catholic Church, paragraphs 2331 to 2400.** The Catholic Church's teaching on sex and chastity. It's short, and you can read it online.
 - **Maxwell Maltz, *Psycho-Cybernetics*.** The ringing telephone in this book is his.
 
-The Attribution page names the other writers and speakers quoted in this book. A caution about forums: you'll find real honesty there, and you'll also find day counters, miracle claims and men on their fortieth reset. Read the testimonies if they help you. Leave the counters where they are.
+The Attribution page names the other writers and speakers quoted in this book. A caution about forums: you'll find real honesty there, and you'll also find day counters, miracle claims and men starting their count over for the fortieth time. Read the testimonies if they help you. Leave the counters where they are.
 
 <!-- SOURCES (Appendix): no testimony quotes are used in this chapter. Every work listed is named in the research files or in earlier chapters; every URL is one given in the research files. Check each link before publishing.
 - Abuse section (added in revision): follows research/round2/chapter-map.md (gap 1) and the SENSITIVE note in sources-log.md. RAINN's number (1-800-656-HOPE, 4673) and address are from general knowledge; confirm before publishing. No testimony is quoted.
@@ -82,3 +84,5 @@ The Attribution page names the other writers and speakers quoted in this book. A
 <!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
 
 <!-- 2026-11-22 last book-wide pass: sentences over 25 words split. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): three-lens review. Crisis section: the comfort paragraph moved up to sit beside the suicide lines it was written for; 'that stops today' added where children are harmed; intrusive thoughts ruled out as 'the voice' without naming the devil here. Reading list: two first-hand claims the notes can't support removed; Screwtape, Chalmers and Augustine glossed. NOTE: the SOURCES block above describes an older page (helpline numbers, Groeschel, coping lines, 'Whose voice is that?'); none of that is in the text now. Before and after: editorial/devil-merge/review/r1/p10-EDIT.md. -->

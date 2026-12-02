@@ -18,7 +18,7 @@ If you want to write to me, with a correction, a question or your own story, the
 
 I did not invent the method in this book.
 
-- It grew out of [***EasyPeasy***](https://easypeasymethod.org/) by **Hackauthor²** (CC BY-SA 4.0), the free online book on quitting pornography. The method, the Little Monster and the core of the chapter plan are inherited from it. So is its Big Monster, the lies a man believes about the habit, which this book reworks as the devil, the father of lies. The wording here is new, and so are the chapters that go past porn.
+- It grew out of [***EasyPeasy***](https://easypeasymethod.org/) by **Hackauthor²** (CC BY-SA 4.0), the free online book on quitting pornography. The method, the Little Monster and the core of the chapter plan are inherited from it. So is its Big Monster, its name for the lies a man believes about the habit. This book keeps the lies and names who tells them: the devil, the father of lies. The wording here is new, and so are the chapters that go past porn.
 - The bleach forum in "The Hard Journey of Not Drinking Bleach" is by **Guillaco**, from *Meditations of a Porn Addict*, as quoted in EasyPeasy (CC BY-SA 4.0). It is lightly edited here.
 - EasyPeasy is in turn based on **Allen Carr's Easyway** method, first set out in *The Easy Way to Stop Smoking*.
 
@@ -32,9 +32,9 @@ Bible quotations are from the **World English Bible (WEB)**, which is in the pub
 
 ## Quotations {-}
 
-Short quotations from other writers, speakers and forum users remain the property of their authors and are not covered by this book's license. They are quoted briefly, for comment, with the source noted in each chapter's file. Forum users have been left anonymous in the text.
+Short quotations from other writers, speakers and forum users remain the property of their authors and are not covered by this book's license. They are quoted briefly, for comment, with each source noted in the book's public source files. Forum users have been left anonymous in the text.
 
-The text mostly says "one coach" or "one pastor" so that the reader isn't sent chasing names. The credit belongs here. Among those quoted or drawn on most: Augustine, John Owen, Thomas Chalmers, C.S. Lewis, John Piper, Tim Challies, Jason Evert, Craig Groeschel, Mike Novotny, Mark Driscoll, Ezekiel of We Need to Talk, Dr. Doug Weiss, Dr. Alok Kanojia (Dr. K), Dr. Rena Malik, Michael Perelman, Heath Lambert, Louise Perry, Maxwell Maltz, Bismarck Ebiweh (FitXFearless), Captain Sinbad, QuitByHealing, Nick Jones, Phineas 808, and many unnamed men and women on the NoFap forum, Reddit, YouTube and the Covenant Eyes blog. Being quoted here doesn't mean any of them endorses this book.
+The text mostly says "one coach" or "one pastor" so that the reader isn't sent chasing names. The credit belongs here. Among those quoted or drawn on most: Augustine, John Owen, Thomas Chalmers, C.S. Lewis, John Piper, Tim Challies, Jason Evert, Craig Groeschel, Mike Novotny, Mark Driscoll, Ezekiel of We Need to Talk, Dr. Doug Weiss, Dr. Alok Kanojia (Dr. K), Dr. Rena Malik, Michael Perelman, Heath Lambert, Louise Perry, Maxwell Maltz, Bismarck Ebiweh (FitXFearless), Captain Sinbad, QuitByHealing, Nick Jones, Phineas 808, and many unnamed men and women on the NoFap forum, Reddit, YouTube and the Covenant Eyes blog. Being quoted here doesn't mean any of them endorses this book, and it doesn't mean this book stands behind everything they've said or done.
 
 If you are quoted here and would like your words removed or corrected, please say so through [stopjerkingoff.com](https://stopjerkingoff.com/) and it will be done.
 
@@ -50,3 +50,5 @@ If you are quoted here and would like your words removed or corrected, please sa
 <!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
 
 <!-- 2026-12-02 DEVIL MERGE (James approved): credit line now says EasyPeasy's Big Monster is reworked here as the devil. Before and after: editorial/devil-merge/CHANGES.md. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): credit line no longer says the devil is a 'rework' of another book's term; 'chapter's file' said for print and audio; the endorsement guard runs both ways. URLs untouched. NOTE: the 'no contact route yet' line in the notes above is stale (an email address and the site are both given). Before and after: editorial/devil-merge/review/r1/p10-EDIT.md. -->
