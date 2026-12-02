@@ -6,9 +6,9 @@ That one doesn't feel like an excuse. It feels like plain honesty. So take it ap
 
 ## The part that's true {-}
 
-A few men get most of the attention, and most men get very little. The dating apps' own published numbers point that way. If you're in the second group, you're not imagining it, and it isn't all your fault.
+On the dating apps, a few men get most of the attention, and most men get very little. One big dating site published its own numbers, and they point that way. If you're in the second group, you're not imagining it, and it isn't all your fault.
 
-About sixty years ago the world bought one sentence: sex can cost nothing. It promised that if everybody believed it, everybody would eat. A few men ate. Plenty of women lost at that table too. They gave their best years to a man who was never going to stay.
+About sixty years ago the world bought one sentence: sex can cost nothing. The promise was that everybody would eat. A few men ate. Plenty of women lost at that table too. They gave years to a man who was never going to stay.
 
 The line in this book does cost you something. If you never marry, it means no sex for the rest of your life. This book won't pretend otherwise. It won't tell you that what a husband and wife have is nothing, either. What they have is a good thing, and you may miss it.
 
@@ -24,23 +24,21 @@ They're not a smaller helping of what the husband has. They're a photograph of h
 
 ![](images/illustrations/data-the-empty-feast.png){.illustration width=80%}
 
-Worse, he goes to bed a little less hungry for the real thing. That's the whole point of the photograph.
+Worse, the photograph dulls his hunger for the real thing. That's the whole point of it.
 
 ## Who's handing it out {-}
 
-Look at who gives you your share. It's the same world that took the price off sex and promised you a feast. When the feast went to somebody else, the world didn't apologize. It sold you a picture of the feast, by the month.
+Look at who gives you your share. It's the same world that took the price off sex and promised you a feast. When the feast went to somebody else, the world didn't apologize. It sold you a picture of the feast.
 
-That's not your share. That's the world keeping you in the stands, buying snacks, never in the game.
+That's not your share. The world doesn't need you to win a woman. It's happy to sell you a picture of one, as long as you stay on the couch.
 
 ![](images/illustrations/world-the-feast.png){.illustration width=80%}
-
-It doesn't need you to win a woman. It's happy to sell you a picture of one, as long as you stay on the couch.
 
 ## What the habit took out {-}
 
 A harder question, and no blaming yourself. Why are you single?
 
-Nobody can answer that for you, and a hundred things go into it. Some of them were never in your hands. But count what the habit took out. Every night it used up the shove that sends a man across a room. It taught you to lose interest in a woman the day after you had her, even in your head. It let the evenings pass without your noticing you'd stopped looking.
+Nobody can answer that for you, and a hundred things go into it. Some of them were never in your hands. But count what the habit took out. Every night it used up the shove that sends a man across a room. It taught you to lose interest in a woman the day after you got what you wanted, even if only in your head. It let the evenings pass without your noticing you'd stopped looking.
 
 The screen didn't comfort the man who was shut out. It kept him busy while the door he could have walked through stayed shut.
 
@@ -50,7 +48,7 @@ So the choice in front of you was never sex or no sex. It's between two roads.
 
 Follow the first road to sixty-five. You're still at the screen, on whatever the phone has become. Nobody has a key to your door.
 
-The other road carries no promise. It's open at fifty as well as at thirty, and it's open to the man whose marriage ended. Nobody can tell you a wife is at the end of it. But it's the only road she could be on. The table that matters was never run by the apps. A seat at it goes to the man who shows up and keeps his word.
+The other road carries no promise. It's open at fifty as well as at thirty, and it's open to the man whose marriage ended. Nobody can tell you a wife is at the end of it. But it's the only road she could be on.
 
 ![](images/illustrations/never-marry-two-roads.png){.illustration width=80%}
 
@@ -58,19 +56,17 @@ And it's not an empty road, wife or no wife.
 
 **Company.** You'll miss being touched. Say so plainly. It's no small thing, and it's not the itch. But the old nights never cured it. What you were short of is people who know you, and those are made in daylight. A brother. Two old friends. A table where you eat every Thursday. A softball team, a church or a club. Kids who call you uncle. The habit ate the evenings those take.
 
-**Use.** A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul, the apostle, never married. He wrote that an unmarried man is free to give his whole mind to his work for God. He called that life a gift, and said not every man is given it. Believer or not, the point holds. That strength was built to be spent on something, and a tissue isn't something.
+If the loneliness ever turns dark, and you think of ending your life, that's bigger than this book. Tell a doctor, a friend or a crisis line today. You are not a burden to them.
 
-## Thirty years {-}
+**Being of use.** A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul wrote a large part of the New Testament, and he had no wife when he wrote it. He said an unmarried man is free to give his whole mind to his work for God. He called that life a gift, and said not every man is given it. Believer or not, the point holds. That strength was built to be spent on something, and a tissue isn't something.
 
-And the thirty years? Nobody lives thirty years. You only ever live today.
+## The rest of your life {-}
 
-So what does today cost you? The good thing was never on your table. The photographs were. What you go without today is the itch for them.
+And the rest of your life with no sex? Count what one day of it costs you. The good thing was never on your table. The photographs were. All you go without, today or any day, is a photograph.
 
-The man who's free of it doesn't lie awake counting decades. He isn't starving. He's spared the itch you quiet for ten minutes.
+The man who's free of the habit doesn't lie awake counting decades. He isn't starving. He just doesn't have the itch you quiet for ten minutes.
 
 He may still want a wife. That wanting is good, and it's not the itch. It sends a man across a room. The itch only ever sent him up the stairs with a plate.
-
-If the loneliness ever turns dark, and you think of ending your life, that's bigger than this book. Tell a doctor or a friend today. You are not a burden to them.
 
 Nobody's forcing you off the couch. The screen will still be there. You'll just know what it is: a picture of food, sold by the world that promised you a meal.
 
@@ -136,3 +132,5 @@ Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second vic
 <!-- CARRIED OVER from chapters/04b3-the-world-it-made.md (some items below are no longer quoted in the body): 2026-11-30 LIES PART REBUILD (James approved the new order and a full fix: one lie per chapter in the reader's words, stripped, ending free with hope and no pressure). New order: now hands off to The Lies About the Hand. -->
 
 <!-- CARRIED OVER from chapters/04b3-the-world-it-made.md (some items below are no longer quoted in the body): 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Smoother opening, tied to the previous chapter's sentence. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p7-EDIT.md. No devil added: the liar here is the world, which fits the map. The dark-thoughts paragraph moved up under Company (it sat right before 'Nobody's forcing you off the couch') and now names a crisis line, as the Appendix does. Pictures cut so the photograph of dinner stands: the stands and snacks, 'by the month', the second table with its seat (which also promised what the line before said nobody can promise). The apps claim narrowed to the apps and to one site's numbers (OkCupid 2009 per the notes above). 'Thirty years' had no antecedent and 'Nobody lives thirty years. You only ever live today' sounded like one day at a time: the section is now 'The rest of your life' and counts what one day costs. 'Paul, the apostle, never married' became 'had no wife when he wrote it' (1 Corinthians 7:8 says no more) and says who Paul was. 'Use.' became 'Being of use.' 'Their best years' became 'years'. -->

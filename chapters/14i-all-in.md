@@ -8,25 +8,27 @@ You may have read the last few chapters that way. Look at what's on offer.
 
 A man who's slept with forty women thinks he knows a great deal about women. He's read the first chapter of forty books.
 
-First chapters are all alike. The nerves, the pressed shirt, the performance. He's never read a chapter ten. He doesn't know what a woman is like when she trusts him, because none of them had a reason to.
+First chapters are all alike. The nerves, the pressed shirt, the performance. He's never reached chapter ten. He doesn't know what a woman is like when she trusts him, because none of them had a reason to.
 
 A man who's been married to one woman for thirty years has read the whole book. He's in it.
 
 ![](images/illustrations/all-in-thirty-years.png){.illustration width=80%}
 
-New is the cheapest thing in the world. The screen taught you that. The forty-first tab was no better than the first, and a new woman is a new tab.
+New is the cheapest thing in the world. The screen taught you that. The forty-first tab was no better than the first. To the habit, a new woman is one more tab.
 
 Being known is the one thing you can't get new. It takes years. You can't buy it, match it or download it.
 
-## What the bet buys {-}
+## What the promise holds {-}
 
-Marriage is a bet, and here's what it buys. Someone who knows the worst of you and stays.
+Here's what a man can find on the far side of the promise. Someone who knows the worst of you and stays.
 
-It buys a bed with no performance in it, no clock running, and nobody creeping out before morning.
+A bed with no performance in it, no clock running, and nobody creeping out before morning.
 
-It buys a witness to your whole life, and a reason to climb out of bed that isn't you.
+A witness to your whole life, and a reason to climb out of bed that isn't you.
 
-And it gives your desire somewhere to go. Everywhere else it went, it was spent. Here it lays another brick each time.
+And somewhere for your desire to go. Everywhere else it went, it was spent. Here it lays another brick each time.
+
+It asks the same of you. You're the one who knows her worst and stays.
 
 Jeff Bridges, the American actor, has been married to the same woman since 1977. "What they don't tell you about marriage is that it just keeps getting better on all levels," he told an interviewer. He named three of them: "emotion, sex, intimacy."
 
@@ -36,11 +38,11 @@ Marriage is an all-in bet, and nobody should tell you otherwise. You shove every
 
 ![](images/illustrations/all-in-the-bet.png){.illustration width=80%}
 
-Men lose it. In America, wives do most of the leaving, and the children mostly go with them. A man who's watched it happen to a friend is right to check the ice before he steps on it. The table is tilted less than men tell each other over beers, but it's tilted.
+Men lose that bet. In America, wives do most of the leaving, and the children mostly go with them. A man who's watched it happen to a friend is right to count his chips before he pushes them in. The table is tilted less than men tell each other over beers, but it's tilted.
 
-Skipping the wedding doesn't make it safe. Most of the risk follows the child, not the paper. And a man with one hand on the door is never fully known, because nobody shows everything to someone who may be leaving.
+Skipping the wedding doesn't make it safe. Have a child with her, and much of the risk comes with the child, wedding or no wedding. And a man with one hand on the door is never fully known, because nobody shows everything to someone who may be leaving.
 
-So that's no argument against the bet. It's an argument for choosing with clear eyes. A careful man does what he does with any large bet. He learns the odds, he picks his table, and he doesn't play drunk.
+None of that is an argument against the bet. It's an argument for choosing with clear eyes. A careful man does what he does with any large bet. He learns the odds, he picks his table, and he doesn't play drunk.
 
 Lust is the drink.
 
@@ -48,20 +50,17 @@ Lust is the drink.
 
 The habit never let you choose sober. A man ruled by lust picks a wife with the one part of him that can't read character.
 
+And a wedding doesn't sober a man up. A husband who brings the habit with him still carries the plate upstairs.
+
 ## How a free man chooses {-}
 
 A free man has two advantages. He isn't hungry, so he can walk away from the wrong woman. And he isn't in a hurry, so he can watch.
 
-Watch for these.
+Does she want the same life you want, in children, in faith, in money? Can she say sorry? Can you?
 
-- Does she tell the truth when it costs her?
-- How does she speak about people who can do nothing for her?
-- Does she want the same life you want, in children, in faith, in money?
-- Can she say sorry? Can you?
+She's choosing too. Her risks aren't the same as yours, and they're real. So be the kind of man a woman like that would bet on.
 
-She's choosing too. Her risks aren't the same as yours, and they're real. So be a man that such a woman would bet on.
-
-Some men shouldn't marry, and nobody here will push you. A bad marriage is worse than none. The line never said "marry or else". It says no bed without the promise.
+Some men shouldn't marry, and nobody here will push you. Better no wedding than the wrong one. The line never said "marry or else". It says no bed without the promise.
 
 ## What's on offer {-}
 
@@ -71,7 +70,7 @@ There'll be hard Tuesdays too, when she's angry and you're wrong. Now picture an
 
 That's what the line leaves room for.
 
-One thing has kept the pest alive in every room, and it was never desire.
+One thing has kept the Little Monster alive in every room, and it was never desire.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'So all you've left me is a list of things I can't have.' Keeps All In and takes one paragraph each from The Rigged Game and The Safe Road, which are parked whole (James's call of 12-01: the divorce-law chapters stay parked; the anonymous 'man who lost the bet' is in PARKING.md with them). Parked from All In: Hugh Grant, the 2022 survey and the Harvard study. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -120,3 +119,5 @@ One thing has kept the pest alive in every room, and it was never desire.
 <!-- CARRIED OVER from chapters/14h3-the-safe-road.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): in 'The paper and the promise', 'It also says so' moved up next to 'Signing it', which it refers to; nothing cut. -->
 
 <!-- CARRIED OVER from chapters/14h3-the-safe-road.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p7-EDIT.md. No devil added. 'What the bet buys' became 'What the promise holds': the part teaches gift or hit, and the good of marriage was being sold as four things a man buys; it now says what he can find, and that it asks the same of him. The bet is announced once, under 'The bet is real'. One line added so nobody hears a wedding as the cure ('a wedding doesn't sober a man up'). The checklist lost the two questions already asked in But I'm Going to Marry Her. 'A bad marriage is worse than none' became 'Better no wedding than the wrong one' (a husband could hear a reason to leave). Ice became chips; 'the paper' made plain; 'a new woman is a new tab' is now the habit's view, not the book's; 'the pest' became 'the Little Monster' on the last line. CHECK before print: the Bridges quotation, 'wives do most of the leaving', 'the children mostly go with them'. -->

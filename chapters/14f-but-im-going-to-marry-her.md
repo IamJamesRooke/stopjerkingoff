@@ -2,7 +2,7 @@
 
 *This is different. I love her. And nobody buys a car without a test drive.*
 
-There's a man you may recognize. He's no collector, and he's never paid for anything. He's found the right woman, and he's thinking about a ring.
+There's a man you may recognize. He doesn't chase women, and he's never paid for one. He's found the right woman, and he's thinking about a ring.
 
 One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks himself an honest question. Was that lust? She's the woman I'm going to spend my life with.
 
@@ -18,9 +18,9 @@ Lust doesn't care who she is. It'll chew up a stranger or your future wife, and 
 
 The photograph is half of it. The other half is the bed.
 
-"We're as good as married," he says. Listen to the words. Everything that makes a marriage is in the part he hasn't done yet. It's the promise, said aloud in front of witnesses, with no door left open behind him.
+"We're as good as married," he says. You may have said it yourself. Listen to the words. Everything that makes a marriage is in the part you haven't done yet. It's the promise, said aloud in front of witnesses, so that breaking it costs you.
 
-Maybe you say the promise is already made in private. Then ask what the private promise leaves open. A way out that costs nothing. She knows that door is there, and so do you.
+Maybe you say the promise is already made in private. Then ask what the private promise leaves open. A way out that's cheap and quiet. She knows that door is there, and so do you.
 
 If you really are as good as married, the wedding is good news. It can be small and soon. If there's a reason you can't marry her yet, then you aren't as good as married, and you know it.
 
@@ -28,7 +28,7 @@ If you really are as good as married, the wedding is good news. It can be small 
 
 "But how can I marry a woman I've never slept with? Nobody buys a car without a test drive."
 
-It's the most reasonable excuse in the house. Start with the picture. A car is a thing. You kick the tires, and if it disappoints, you toss the keys back on the salesman's desk. The car feels nothing.
+It sounds like plain good sense. Start with the picture. A car is a thing. You kick the tires, and if it disappoints, you toss the keys back on the salesman's desk. The car feels nothing.
 
 Now notice who never gets tested in that picture. You. Turn it around. She drove you for a few months, then traded you in for a newer model. Want to be the car?
 
@@ -36,43 +36,41 @@ Now notice who never gets tested in that picture. You. Turn it around. She drove
 
 A car is the same on the first day as on the thousandth. That's why a test drive works. Sex isn't like that. Two people learn it together, over years. Ask a couple married twenty years whether their first night was the sample. They'll laugh, and then they'll tell you what year it finally got good.
 
-And the test spoils the result. Sex ties two people together. That's its job. Sleep with her, and you've fogged the windshield before you've read the map.
+And the test spoils the result. Sex ties two people together. That's its job. Sleep with her, and you've fogged the windshield before you've seen the road.
 
 ![](images/illustrations/test-drive-fogged-windshield.png){.illustration width=80%}
 
 That's how a man stays two years with the wrong woman, because the bed was good. It's how he leaves the right one, because the first night was awkward.
 
-If testing worked, the people who tested most would have the marriages that last. Researchers have counted. In large surveys, people with more partners before marriage divorce more often. Nobody has proved why, and faith may be part of it. But nobody has found that testing first makes a marriage last.
-
 ## What you need to know {-}
 
-A man has to find out some things before he bets his life on a woman. Can he talk to her for three hours? Does she tell the truth when it costs her? How does she treat a waiter, her mother and his money? What does she do when he says no?
+A man has to find out some things before he bets his life on a woman. Can you talk to her for three hours? Does she tell the truth when it costs her? How does she treat a waiter, her mother and your money? What does she do when you say no?
 
 Not one of those is learned in bed. Every one is learned with your clothes on, over a cold dinner and a long drive.
 
 ![](images/illustrations/test-drive-the-long-drive.png){.illustration width=80%}
 
-Even the bed can be learned about with your clothes on. Talk about it before the wedding, plainly. How often, what each of you hopes for, whether you want children. A couple who can say those things out loud will learn the rest together.
+You can even learn about the bed with your clothes on. Talk about it before the wedding, plainly. How often, what each of you hopes for, whether you want children. A couple who can say those things out loud will learn the rest together.
 
 ## What the months are for {-}
 
 You may think this is a lot of fuss over a few months of waiting. Look at what the waiting shows her.
 
-She's about to trust one man with the rest of her life. There'll be a year when she's sick in bed, or eight months pregnant, or three thousand miles away. That year she'll need a man whose desire for her doesn't turn into a demand. He can show her now that she's getting one. No ring says it half as well.
+She's about to trust one man with the rest of her life. There'll be a year when she's sick in bed, or eight months pregnant, or three thousand miles away. That year she'll need a man whose desire for her doesn't turn into a demand. You can show her now that she's getting one. No ring says it half as well.
 
 ![](images/illustrations/marry-her-the-sick-year.png){.illustration width=80%}
 
-So he tells her. He doesn't make a speech about sin. He says something closer to this: "I want you more than I can say, and I'm glad to keep it for our wedding."
+So tell her. Don't make a speech about sin. Say something closer to this: "I want you more than I can say, and I'm glad to keep it for our wedding."
 
-She may laugh. She may be hurt, and hear it as a no to her. So he says the other half plainly. He doesn't want her less. Waiting is something the two of them give each other, and she should have a say in how they keep it.
+She may laugh. She may be hurt, and hear it as a no to her. So say the other half plainly. You don't want her less. Waiting is something the two of you give each other, and you work out together how to keep it.
 
 ## If you already share a bed {-}
 
-Maybe you're long past this line with the woman you love. You haven't ruined anything. You start from the same place as every other man in these pages.
+Maybe you and the woman you love already share a bed. You haven't ruined anything. You start from the same place as every other man in these pages.
 
 Still, you can't settle this alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her what you've seen about yourself. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
 
-After that, the two of you have real choices. You can bring the wedding forward. Plenty of couples have married within a month, with ten guests and a sheet cake. Or you can keep the bed for the wedding from here on. If she doesn't share your conviction, listen to her. A no, or a not yet, is hers to give. Don't preach, and don't make her the problem.
+After that, the two of you have real choices. You can bring the wedding forward. Plenty of couples have married within a month, with ten guests and a sheet cake. Or you can keep the bed for the wedding from here on. She may not want a wedding, or not yet. That's hers to say. Listen to her. Don't preach, and don't make her the problem. But her answer about the wedding doesn't settle the bed. What you do with your own body is still yours to say.
 
 ![](images/illustrations/marry-her-small-wedding.png){.illustration width=80%}
 
@@ -135,3 +133,5 @@ One man has shaken his head through all of this. He doesn't expect a wife at all
 <!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
 
 <!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p7-EDIT.md. No devil added here. The story man keeps 'he' for the photograph; from 'as good as married' on the chapter speaks to 'you' (whose money, whose no, who tells her). 'No door left open behind him' and 'a way out that costs nothing' overclaimed and contradicted All In; now the witnesses make breaking it cost, and the private way out is 'cheap and quiet'. The survey paragraph is cut and parked in the log (it counted partners, which answers a different man, and held a universal negative). 'Read the map' became 'seen the road'. 'The most reasonable excuse in the house' became 'It sounds like plain good sense' (four superlatives in reach). 'A no, or a not yet, is hers to give' could be heard as her veto on the waiting: it now says the wedding is hers to say and his own body is his. FOR JAMES: that last rewrite sharpens meaning; check it. -->

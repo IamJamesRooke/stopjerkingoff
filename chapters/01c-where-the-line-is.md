@@ -6,7 +6,7 @@
 
 Fair enough. When did you last redraw yours?
 
-Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. A line drawn at that hour has an author, and it isn't you.
+Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging. The old liar read you the line in your own voice, and you signed it.
 
 Nobody should write his grocery list while he's starving.
 
@@ -24,7 +24,7 @@ Lust is desire with the promise taken out. It wants the woman without the vow, a
 
 ## Every easier line {-}
 
-You could draw the line somewhere easy. Most men do. Every easier line has a name, and you've said each one in your own voice.
+You could draw the line somewhere easy. Most men do. Every easier line has a name, and you've said each one.
 
 - "At least I'm not watching porn."
 - "At least it's only in my head."
@@ -45,9 +45,9 @@ A gift has a person at the other end and a promise underneath it. A hit has only
 
 ![](images/illustrations/line-gift-or-hit.png){.illustration width=80%}
 
-Look at what sex is. It ties two people together. It can make a child. It's the most one body can say to another: all of me, to you. With no promise under it, his body says that and he doesn't mean it. No wonder it so often leaves a flat feeling, even when both were willing.
+Look at what sex is. It ties two people together. It can make a child. It's the most one body can say to another: all of me, to you. With no promise under it, a man's body says all of that, and he doesn't mean it. No wonder it so often leaves a flat feeling, even when both were willing.
 
-The Bible drew the line in the same place three thousand years ago. The book of Proverbs has a father teaching his son to be faithful to one woman. "Drink water out of your own cistern, and running water out of your own well." A cistern was the tank a family kept for its own water.
+The Bible draws the line in the same place. Its book of Proverbs, close to three thousand years old, has a father teaching his son to be faithful to one woman. "Drink water out of your own cistern, running water out of your own well." A cistern was the tank a family kept for its own water.
 
 ![](images/illustrations/line-your-own-well.png){.illustration width=80%}
 
@@ -56,27 +56,27 @@ If you don't pray, you don't need the verse. Test the lines the way you'd test a
 ![](images/illustrations/line-bridge-test.png){.illustration width=80%}
 
 - **Who gets used?** Behind every easier line, somebody is. It's a woman on a screen, or a woman in your head who never agreed, or a woman in a bed, or you. Inside the promise nobody has to be. Two people gave their word first, and both promised to stay.
-- **What has to be hidden?** Every easier line needs a locked door, a wiped history, or a "Quiet" when she asks about your night.
-- **Would you hand it on?** Would you teach your easier line to your son? Would you accept it from the man who dates your daughter? For her you want the man who waits and then stays.
+- **What has to be hidden?** Every easier line needs a locked door, a wiped history, or one word when she asks about your night: "Quiet."
+- **Would you hand it on?** Would you teach your easier line to your son? Would you accept it from the man who dates your daughter? Which man do you want for her, the one who takes first and may stay, or the one who gives his word first?
 - **Where does the desire go?** On every easier line it's spent, on a screen or a tissue or a stranger. Inside the promise the same force builds a bond, a home and perhaps children.
 
 One question for any man, believer or not. Suppose you'd lived by that rule, sex only with the woman you've promised to keep. Would you have made better decisions, or worse? Go through your own record, one woman at a time, and answer for each.
 
-Marriage isn't one more room with a license on the door, either. Inside the promise the same test still runs. Sex there is a gift, or it's the old using. A ring doesn't change which.
+Marriage isn't one more room with a license on the door, either. Inside the promise the same test still runs. Sex there is a gift, or it's the old using. A ring doesn't change which. A gift still has her at the other end. A hit still has only you.
 
 ## What it costs {-}
 
 This book won't pretend the line is free.
 
-You may be single, past forty, and unsure you'll ever marry. Then the line looks like an empty plate. That's a fair worry, and this book will answer it straight.
+You may be single, past forty, and unsure you'll ever marry. Then the line looks like an empty plate. That's a fair worry.
 
-You may think marriage is a bad bet for a man. That gets a straight answer too.
+You may think marriage is a bad bet for a man. It's a real bet, and some men lose.
 
 And if you've spent years on the wrong side of the line, so has nearly every man who ever lived. The line isn't a verdict on your past. It's a map. You can't leave a place until you know where its edge is.
 
 ![](images/illustrations/line-every-man-who-ever-lived.png){.illustration width=80%}
 
-Don't drag yourself across it tonight by force. That's sweeping the house again. A man crosses the line when nothing on the wrong side is worth having. The one exception is another person. If someone else is in it, you're making a choice about her, and you can stop today.
+Don't drag yourself over to the right side tonight by force. Force only puts the Little Monster on the front step and leaves his room made up. A man walks away from the wrong side when he sees nothing there worth having. One thing can't wait for that. If another person is in it with you, you're making a choice about her. That stops today.
 
 You drew every easier line to keep something. What did the thing you kept ever give you?
 
@@ -114,3 +114,5 @@ SOURCES: Epigraph and body quotation: Proverbs 5:15 (WEB, checked 2026-11-20). "
 <!-- CARRIED OVER from chapters/01c-where-the-line-is.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): the two deferred objections (single past forty; marriage is rigged) moved out of the five tests to where the line is first stated; 'Marriage is not one more room' moved up beside 'Count the rooms'. -->
 
 <!-- CARRIED OVER from chapters/01c-where-the-line-is.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p7-EDIT.md. The part's one map touch is here: 'has an author, and it isn't you' (which named nobody and half excused the reader) became 'The Little Monster was banging. The old liar read you the line in your own voice, and you signed it'; the second 'in your own voice' cut. 'his body' given an owner ('a man's body'). Proverbs: 'The Bible drew the line three thousand years ago' became 'The Bible draws the line... close to three thousand years old'; the 'and' inside the quotation removed to match the WEB as the Hydra draft's epigraph printed it (CHECK Proverbs 5:15 WEB against ebible.org before print). 'Quiet' moved to the end of its sentence for the ear (it calls back the girlfriend's question in You Would If You Could). The daughter test now asks instead of telling. One line for the married man after 'A ring doesn't change which'. The two forward IOUs in What it costs cut ('this book will answer it straight'). The last paragraph rewritten: 'crosses the line' ran the wrong way for the ear, 'sweeping the house again' was a back-pointer (now restated with The Empty House's own words), and 'you can stop today' became 'That stops today'. -->
