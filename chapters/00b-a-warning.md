@@ -50,20 +50,13 @@ Picture that life. What do you see?
 
 Most men see the same thing. They see themselves awake at one, at two, at three, with the banging going on and on overhead. They see a brutal day with nothing waiting at the end of it. They see a Friday night alone on the couch, with nothing to reach for. And they see that going on until they're eighty.
 
-That picture was painted for you, one lie at a time, by the same voice.
-
-- "I'll go crazy if I don't."
-- "That's just how men are."
-
-Each of those lies sends you up the stairs with a plate.
-
-And the picture's wrong. The pest eats only what you carry up. Stop carrying, and the banging dies down. He can't bang forever.
+The same voice painted that picture for you. And the picture's wrong. Banging that never gets an answer dies down. A starved pest can't bang forever.
 
 If you've tried and failed a hundred times, the picture looks proven. One man wrote that he had failed so often he sometimes wondered whether God's grace for him had run out.
 
 It hasn't. Jesus told a story about a man who failed that badly. It's the one people call the prodigal son, and you don't have to believe to follow it. A son blew his whole inheritance and ended up feeding pigs, so hungry he eyed their slop. In that pigsty he came to himself. He got up and walked home, and his father ran down the road to meet him.
 
-You're not a hopeless case. You were handed a method that almost never works, and that method was the sword. A ninety-day streak proves you're strong. Losing it proves strength was never the problem. The lies were.
+You're not a hopeless case. A ninety-day streak proves you're strong. Losing it proves strength was never the problem. Fear was.
 
 ## No scares, no superpowers {-}
 
@@ -114,3 +107,5 @@ It will be easy.
 <!-- 2026-12-02 ONE GESTALT (James lifted the lock): the day-three lie now comes from the voice under the window, the devil the Introduction just introduced (the chapter's one touch). 'He eats only' named as 'the pest' so the pronoun has one owner. -->
 
 <!-- 2026-12-02 (James: 'Something off about that first chapter'). After the new Introduction the chapter answered 'why do you start again?' twice: first with the voice under the window (day three), then with 'It isn't desire. It's fear.' Now one answer: the voice wins because it has you afraid, and it painted the picture of life without the habit. -->
+
+<!-- 2026-12-02 (James: everything is your call): the middle no longer re-covers the Introduction. Cut: the two-lie list ('I'll go crazy if I don't', 'That's just how men are'), 'Each of those lies sends you up the stairs with a plate', 'The pest eats only what you carry up. Stop carrying', and 'You were handed a method that almost never works, and that method was the sword'. What's left moves forward: fear is what brings you back, and unanswered banging dies down. -->
