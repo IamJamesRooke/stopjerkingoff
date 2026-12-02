@@ -8,7 +8,7 @@ You've said your No. Now you live as a free man. The telephone will still ring n
 
 ## The armchair {-}
 
-Maxwell Maltz, a surgeon turned writer, left a picture with an armchair in it.
+Maxwell Maltz, a surgeon turned writer, had a picture for this: a ringing telephone you don't have to answer. Add an armchair.
 
 You're sitting in it, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate, and the old liar says you'd better answer. All your life you've jumped up and answered it. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
 

@@ -19,7 +19,7 @@ Here's the whole method, to carry in your pocket. Two things: decide, and be gla
 
 Here are four old lines from the Bible. Learn one or two by heart. They're not for arguing with the old lie. It gets no answer. They're for you, on any ordinary day, at a red light or the sink, to remember who you belong to. If you're not a believer, borrow them anyway. They'll serve you better than a slogan on a coffee mug.
 
-> "For sin will not have dominion over you, for you are not under law, but under grace."
+> "For sin will not have dominion over you. For you are not under law, but under grace."
 >
 > — Paul, writing to the Christians in Rome (Romans 6:14)
 

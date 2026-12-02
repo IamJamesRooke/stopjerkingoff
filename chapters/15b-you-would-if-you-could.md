@@ -38,7 +38,7 @@ In all those runs, he has never once rehearsed saying no.
 
 None of that makes the film as bad as the bed. The bed is worse. The film is the road there.
 
-Chris Rock, the American comedian, has a blunt joke about this. A man, he says, is basically as faithful as his options. It gets a big laugh, because every man in the audience knows what he means.
+Chris Rock, the American comedian, has a blunt joke about this. A man, he says, is only as faithful as his options. It gets a big laugh, because every man in the audience knows what he means.
 
 Is that the man you want to be? There's another kind. He wouldn't, even if he could, and he isn't gritting his teeth. He's stopped wanting it, so there's nothing left to offer him. A woman deserves that man.
 

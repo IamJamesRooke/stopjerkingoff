@@ -32,9 +32,9 @@ You weren't born numb. You were trained, one step at a time, and every step was 
 
 Somebody puts something shocking on a stage. People gasp. Ten years later it's wallpaper, so the next act has to go further to get the same gasp.
 
-One example. In 1989 the pop star Madonna put burning crosses in the music video for a new song. The Vatican condemned it. Pepsi had paid her five million dollars to sing that song in a commercial, and after the protests it pulled the commercial off the air.
+One example. In 1989 the pop star Madonna put burning crosses in the music video for a new song. The Vatican condemned it. Pepsi had signed her for five million dollars, and its new commercial was built on that same song. After the outcry, Pepsi pulled the commercial off the air.
 
-In 2023 Pepsi aired the same commercial again, and nobody blinked.
+In 2023 Pepsi aired it again, at a music awards show on television, and nobody blinked.
 
 Nothing in it had changed in thirty-four years. The audience had. You don't have to care about crosses. Just notice the size of the gasp.
 

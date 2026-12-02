@@ -4,7 +4,7 @@ This part is for the rest of the people beside him: parents, pastors and priests
 
 ## To parents {-}
 
-Most men in the trap fell in as boys, alone, with nobody explaining anything. Many men start at twelve, and some start younger. That's the age to think about, earlier than you'd like.
+Most men in the trap fell in as boys, alone, with nobody explaining anything. In a 2022 survey of American teenagers, the average age when they first saw porn was twelve, and some were ten or younger. That's the age to think about, earlier than you'd like.
 
 Don't condemn your son. Shame a boy and you teach him two things: that he's disgusting, and that he must hide better. Secrecy and self-loathing are what keep the habit alive. The apostle Paul wrote to fathers: "You fathers, don't provoke your children to wrath, but nurture them in the discipline and instruction of the Lord." Both halves count. Don't provoke him. Do teach him.
 
@@ -14,14 +14,14 @@ The alternative to condemning isn't silence. Silence is how most men got here. T
 
 Fathers, a few suggestions.
 
-- **Speak before the world does.** One man who started at ten, and now talks about it publicly, tells parents to "be the first presenter of truth to your children." If you wait until you've caught him, you're already late. The conversation starts as a trial.
+- **Speak before the world does.** Be the first voice your son hears on sex and on porn, before a screen gets to him. If you wait until you've caught him, you're already late. The conversation starts as a trial.
 - **Tell him the truth about the trap.** Tell him desire is good and God-made. Tell him this habit hijacks it, promises relief and delivers an itch, and that nearly every man who starts wishes he hadn't. This book is the long version. Give him the ten-minute one.
 - **Tell him your own story,** as much of it as is fitting. Nothing takes the shame out of a boy faster than finding out his father's been there and gotten out.
 
 ![](images/illustrations/parents-his-fathers-story.png){.illustration width=80%}
 - **Never spy and then explode.** If you find something, wait a day. Then talk to him the way you wish someone had talked to you.
 - **Use ordinary sense about screens.** Fences don't free a man. But a twelve-year-old alone with a screen behind a shut bedroom door isn't being trusted. He's been abandoned to it. Phones out of bedrooms at night is plain parenting, and a good rule for the adults too.
-- **Warn him about the stranger who asks for a picture.** A stranger pretending to be a pretty girl may write to your son and ask for a picture. If the boy sends one, the "girl" turns out to be a criminal who demands money and threatens to show the picture to everyone he knows. In the early 2020s the FBI counted more than twelve thousand victims of this in under two years. Most were boys of fourteen to seventeen, and at least twenty of them took their own lives. Tell your son before it happens. Tell him that if it ever does, he can come straight to you and he won't be shamed.
+- **Warn him about the stranger who asks for a picture.** A stranger pretending to be a pretty girl may write to your son and ask for a picture. If the boy sends one, the "girl" turns out to be a criminal who demands money and threatens to show the picture to everyone he knows. Between October 2021 and March 2023, the FBI counted at least twelve thousand six hundred young victims of this. Most were boys of fourteen to seventeen, and at least twenty of them took their own lives. Tell your son before it happens. Tell him that if it ever does, he can come straight to you and he won't be shamed.
 - **When he's old enough, give him this book.** You're the judge of when.
 
 If you're a mother raising a son without his father, you can say most of this yourself, and he'll survive the embarrassment. If you can't, find a man you trust, a grandfather or uncle or youth leader, and ask him to.

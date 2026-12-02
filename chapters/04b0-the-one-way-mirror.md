@@ -38,7 +38,7 @@ Ordinary men watched those videos. Not one thought he was watching a crime. But 
 
 Say you know she's willing. She smiles, she signed the papers, she says she loves it. Fine. Walk it through.
 
-Start with how she got there. Porn is prostitution with a camera. Plenty of the women in it came by a hard road. In one study of people in prostitution, nearly nine in ten said they wanted out and had no way. Not every woman on camera carries that. You can't tell which one she is from your couch.
+Start with how she got there. Porn is prostitution with a camera. Plenty of the women in it came by a hard road. In a 2003 study of more than eight hundred people in prostitution, across nine countries, nearly nine in ten said they wanted out but had no other way to survive. Not every woman on camera carries that. You can't tell which one she is from your couch.
 
 And say she's one of the others. Healthy, clear-headed, glad to do it. Your click still tells her that the best thing about her is her body. Her laugh, her mind, the work she might do, the kids she might raise, the woman she could be at sixty. None of that sells. Every click tells her to keep selling the one thing that won't last.
 

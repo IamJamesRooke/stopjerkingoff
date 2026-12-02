@@ -66,7 +66,7 @@ Then day twelve arrives. He squints into the bathroom mirror, checking for his s
 
 ![](images/illustrations/wrong-reasons-cape-in-mirror.png){.illustration width=80%}
 
-One man who got free saw through it. The so-called superpowers, he wrote, are just the qualities a man would have if he weren't hooked.
+One man on a quitting forum saw through it. The so-called superpowers, he wrote, are just the qualities a man would have if he weren't hooked.
 
 "I'll quit to get women" is the same bribe in a nicer shirt. It doesn't evict the Little Monster. It moves him down the hall, from the screen to the chase.
 
