@@ -2,6 +2,8 @@
 
 You've thrown him out before.
 
+The Little Monster, I mean. He's your own craving, pictured as a scrawny pest in the back room upstairs. He can't talk. All he does is bang on the floor until you carry his dinner up, and every time you give in, that's the plate.
+
 Maybe it went like this. You got scared, or sick of yourself, and this time you meant it. You deleted the apps. You blocked the sites. If you pray, you confessed it, and felt clean for the first time in months.
 
 ![](images/illustrations/empty-house-deleting-the-apps.png){.illustration width=80%}
@@ -112,3 +114,5 @@ SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quote
 <!-- 2026-12-02 PICTURE PASS: the pest no longer 'brings' plates (he can't carry; you carry them): 'he comes back with a bigger appetite. You get a stack of new plates to carry.' 'It has an owner, the God who built it' became 'The God who built it means to live in it' (canon: it is YOUR house, the pest owes you rent). -->
 
 <!-- 2026-12-02 ONE GESTALT: the closing hook points to the voice under the window, which the Introduction set up. -->
+
+<!-- 2026-12-02 (James showed this chapter alone to a friend, who didn't know who the Little Monster was): three plain sentences after the first line say who he is, so the chapter stands on its own. -->
