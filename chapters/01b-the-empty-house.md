@@ -103,6 +103,8 @@ One more name finishes the map. Somebody wrote those reasons.
 
 **The Little Monster is his pet.** The pet bangs. The devil talks. You carry the plate. The pet can't talk, and the devil has no hands in your house. Without you, nobody gets fed. He's too cheap to feed his own pet, so he talks you into it.
 
+![](images/illustrations/devil-walks-his-pet.png){.illustration width=80%}
+
 That makes three names, and the list is old. An old English prayer book asks God for rescue "from all the deceits of the world, the flesh, and the devil."
 
 Don't believe in a devil? Call him the Liar. The lies are real either way. Each one came from somewhere, and somebody gets paid when you believe it.
@@ -111,7 +113,7 @@ Don't be scared of him, either. He's a cheap act. Catch his lips moving once, an
 
 Say it once more, short. The flesh is the itch. The world sells the reasons. The devil writes them, and reads them to you in your own voice.
 
-![](images/illustrations/master-the-map.png){.illustration width=80%}
+![](images/illustrations/map-pet-devil-plate.png){.illustration width=80%}
 
 The itch is small. The reasons are what make it look big. Stop feeding him, and he goes quiet in days. That Tuesday, three weeks in, it wasn't the itch that walked you back upstairs. It was the reasons. They've held you for years, and this book takes them down one at a time.
 

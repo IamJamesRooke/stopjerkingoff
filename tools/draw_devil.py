@@ -140,7 +140,7 @@ def devil_face(expr):
     elif expr=="sulk":
         o+='<path d="M-12,-112 Q0,-122 12,-112" stroke-width="3.5"/><path d="M-2,-112 q-4,6 0,10" stroke-width="0"/>'+f'<path d="M-20,-134 q-4,8 0,12 q4,-4 0,-12 Z" fill="#4FB3FF" stroke-width="2.5"/>'
     return o
-def devil(x,y,sc=1.0,expr="smug",arms="down"):
+def devil(x,y,sc=1.0,expr="smug",arms="down",extra="",hat=""):
     """Feet at (x,y). About 190 tall at sc=1, smaller than a man."""
     o=f'<g transform="translate({x},{y}) scale({sc})" filter="url(#p)">'
     o+=f'<path d="M-30,-112 Q-70,-150 -62,-184 Q0,-150 62,-184 Q70,-150 30,-112 L88,0 Q0,14 -88,0 Z" fill="{CAPE}"/>'
@@ -154,7 +154,10 @@ def devil(x,y,sc=1.0,expr="smug",arms="down"):
     elif arms=="hips": o+=f'<path d="M-36,-84 L-54,-64 L-34,-52 M36,-84 L54,-64 L34,-52"/>'
     elif arms=="up": o+=f'<path d="M-36,-84 L-58,-120 M36,-84 L58,-120"/><circle cx="-58" cy="-122" r="7" fill="{DRED}" stroke-width="3"/><circle cx="58" cy="-122" r="7" fill="{DRED}" stroke-width="3"/>'
     elif arms=="mirror": o+=f'<path d="M-36,-84 L-50,-44 M36,-84 L56,-120"/><circle cx="-50" cy="-42" r="7" fill="{DRED}" stroke-width="3"/><line x1="58" y1="-124" x2="62" y2="-150" stroke-width="4"/><ellipse cx="64" cy="-168" rx="14" ry="18" fill="#BFE3FF"/>'
-    o+=devil_face(expr)+'</g>'
+    elif arms=="cup": o+=f'<path d="M-36,-84 L-50,-44 M36,-84 L44,-104 L30,-114"/><circle cx="-50" cy="-42" r="7" fill="{DRED}" stroke-width="3"/><path d="M22,-124 q14,4 14,14 q-4,8 -14,6" fill="{DRED}" stroke-width="3"/>'
+    elif arms=="pockets": o+=f'<path d="M-24,-40 l-14,22 l16,-4 Z M24,-40 l14,22 l-16,-4 Z" fill="#fff" stroke-width="3"/><path d="M-36,-84 L-70,-70 M36,-84 L70,-70"/><circle cx="-72" cy="-70" r="7" fill="{DRED}" stroke-width="3"/><circle cx="72" cy="-70" r="7" fill="{DRED}" stroke-width="3"/>'
+    elif arms=="file": o+=f'<path d="M-36,-84 L-30,-60 M36,-84 L30,-60"/><g transform="rotate(-8 0 -66)"><rect x="-34" y="-86" width="68" height="44" rx="3" fill="{RED}" stroke-width="4"/><rect x="-34" y="-92" width="24" height="8" rx="2" fill="{RED}" stroke-width="3"/></g><circle cx="-30" cy="-58" r="7" fill="{DRED}" stroke-width="3"/><circle cx="30" cy="-58" r="7" fill="{DRED}" stroke-width="3"/>'
+    o+=extra+devil_face(expr)+hat+'</g>'
     return o
 def devil_side(x,y,sc=1.0):
     o=f'<g transform="translate({x},{y}) scale({sc})" filter="url(#p)">'
@@ -170,6 +173,15 @@ def devil_side(x,y,sc=1.0):
     o+='<path d="M18,-120 Q26,-116 32,-122" stroke-width="3.5"/>'
     o+=f'<path d="M12,-100 L4,-108 L4,-92 Z M12,-100 L20,-108 L20,-92 Z" fill="{YEL}" stroke-width="3"/>'
     return o+'</g>'
+
+def squiggle(x1,y1,x2,y2,n=6,amp=10,col="#141414"):
+    import math
+    dx,dy=(x2-x1)/n,(y2-y1)/n; L=math.hypot(dx,dy); nx,ny=-dy/L*amp,dx/L*amp
+    d=f"M{x1},{y1}"
+    for i in range(n):
+        sgn=1 if i%2 else -1
+        d+=f" Q{x1+dx*(i+0.5)+nx*sgn},{y1+dy*(i+0.5)+ny*sgn} {x1+dx*(i+1)},{y1+dy*(i+1)}"
+    return f'<path d="{d}" stroke="{col}" stroke-width="5" stroke-dasharray="2 0"/>'
 
 def draw(OUT):
     def save(name,s): open(OUT+name+".svg","w").write(s.replace('<g filter="url(#r)"',PAPER+'<g filter="url(#r)"',1)+TAIL)
@@ -200,5 +212,67 @@ def draw(OUT):
     for (x,y,r) in [(170,120,-20),(520,100,24),(440,60,-8)]: s+=f'<rect x="{x}" y="{y}" width="56" height="18" rx="3" fill="#F2C14E" stroke-width="4" transform="rotate({r} {x+28} {y+9})"/>'
     save("data-scientists-devil-clerk",s)
 
+def draw_spots(OUT):
+    def save(name,s): open(OUT+name+".svg","w").write(s.replace('<g filter="url(#r)"',PAPER+'<g filter="url(#r)"',1)+TAIL)
+    W,H=680,440
+
+    # 1. The map: the pet bangs, the devil talks, you carry the plate
+    s=floor(head(W,H,"#9AD0FF"))+sun(80,70,26)
+    s+='<path d="M260,410 L260,130 L450,50 L640,130 L640,410 Z" fill="#FFF6E5"/><line x1="260" y1="250" x2="640" y2="250"/>'
+    s+='<line x1="520" y1="130" x2="520" y2="250"/><rect x="510" y="180" width="20" height="70" fill="#9C6B3C" stroke-width="3"/>'
+    s+='<rect x="250" y="160" width="20" height="60" fill="#BFE3FF"/>'
+    st=""
+    for k in range(8): st+=f'<rect x="{300+k*22}" y="{390-k*20}" width="{(8-k)*22+30}" height="20" fill="#E8D6B0" stroke-width="3"/>'
+    s+=st
+    s+=monster(585,248,"bang",0.75)
+    s+=scaled(man(0,0,"blank","#FF8C42")+legs(0,152,10),390,322-238*0.55,0.55)+plate(418,276,"#E2A24E")+'<path d="M396,262 L410,274"/>'
+    s+=devil(130,410,0.9,"talk","cup")
+    s+=squiggle(160,300,246,196,5,9)
+    save("map-pet-devil-plate",s)
+
+    # 2. The devil walks his pet, and turns out his empty pockets
+    s=floor(head(W,H,"#FFB347"))
+    s+=devil(240,410,1.2,"sulk","pockets")
+    s+=f'<path d="M326,326 C380,400 420,330 470,350" stroke="{RED}" stroke-width="4"/>'
+    s+=monster(500,404,"tantrum",0.85)+f'<circle cx="474" cy="352" r="8" fill="none" stroke="{RED}" stroke-width="5"/>'
+    s+=f'<ellipse cx="610" cy="398" rx="36" ry="12" fill="#5C7AEA"/><path d="M574,398 L580,380 L640,380 L646,398" fill="#5C7AEA"/>'
+    s+=f'<path d="M260,330 q10,-14 20,0 q10,-14 20,0" stroke-width="3"/><ellipse cx="290" cy="320" rx="8" ry="5" fill="#B0B0B0" stroke-width="3"/>'
+    save("devil-walks-his-pet",s)
+
+    # 3. The File on You: reading the file under your window
+    s=floor(head(W,H,"#7FD8BE"))
+    s+='<path d="M430,410 L430,110 L680,110 L680,410 Z" fill="#FFF6E5" stroke="none"/><line x1="430" y1="110" x2="430" y2="410"/><line x1="430" y1="110" x2="680" y2="110"/>'
+    s+=window(500,150,110,90,"#FFD23F")
+    s+=devil(230,410,1.2,"talk","file")
+    s+=squiggle(268,268,496,200,7,10)
+    save("file-reads-under-your-window",s)
+
+    # 4. Caught in the beam with his lips moving
+    s=floor(head(W,H,"#1F2A5A"),"#fff")+moon(600,70,20)+stars([(80,60),(200,40),(520,50),(640,130)])
+    s+=scaled(man(0,0,"happy","#2F6BFF")+legs(0,152,10),110,180,0.8)+'<path d="M122,232 L180,240"/><rect x="176" y="230" width="40" height="18" rx="4" fill="#B0B0B0"/>'
+    s+='<path d="M216,232 L620,140 L620,420 L216,248 Z" fill="#FFF3B0" fill-opacity="0.75" stroke="none"/>'
+    s+=devil(470,404,1.3,"caught","up")
+    save("devil-caught-in-the-beam",s)
+
+    # 5. Wiggle your fingers: the pet pounds, the devil talks, neither has a hand
+    s=floor(head(W,H,"#FF8FB1"))
+    s+='<defs><clipPath id="win"><rect x="470" y="70" width="170" height="170"/></clipPath></defs>'
+    s+=f'<rect x="470" y="70" width="170" height="170" fill="#9AD0FF"/><g clip-path="url(#win)">{devil(555,330,1.0,"talk","down")}</g><rect x="470" y="70" width="170" height="170" fill="none"/><line x1="460" y1="240" x2="650" y2="240" stroke-width="8"/>'
+    s+=standing(200,"happy","#6BCB77")+'<path d="M186,222 L170,290 M214,222 L250,170"/>'
+    s+=''.join(f'<line x1="250" y1="170" x2="{250+dx}" y2="{148+dy}" stroke-width="5"/>' for dx,dy in [(-14,4),(-6,-6),(4,-8),(14,-4),(20,8)])
+    s+='<path d="M230,140 l-10,-10 M272,138 l10,-10 M282,160 l14,0" stroke="#fff" stroke-width="4"/>'
+    s+=monster(420,404,"bang",0.75)
+    save("wiggle-pet-and-devil",s)
+
+    # 6. If You Slip: the same cheap act in new costumes
+    s=floor(head(W,H,"#C3A6FF"))
+    s+=devil(340,372,1.2,"smug","hips",hat='<g transform="translate(0,-14)"><path d="M-40,-164 Q0,-180 40,-164 L30,-168 L24,-190 L-24,-190 L-30,-168 Z" fill="#6B8E23"/><path d="M-50,-162 Q0,-152 50,-162" stroke-width="5"/></g>')
+    s+='<path d="M200,260 L290,250 L290,410 L200,410 Z M290,250 L390,260 L390,410 L290,410 Z M390,260 L480,250 L480,410 L390,410 Z" fill="#FFF6E5"/>'
+    s+='<rect x="210" y="200" width="44" height="60" fill="#141414"/><rect x="196" y="252" width="72" height="12" rx="4" fill="#141414"/><rect x="210" y="236" width="44" height="8" fill="#6B6B6B" stroke="none"/>'
+    s+='<path d="M440,250 C450,280 470,300 500,330 L520,320 C496,296 476,270 470,246 Z" fill="#141414"/>'
+    s+='<line x1="560" y1="200" x2="560" y2="410"/><line x1="530" y1="410" x2="590" y2="410"/><path d="M560,200 l24,0"/>'
+    s+=f'<path d="M570,206 L600,206 L604,300 L566,300 Z" fill="#FF5A5F"/><circle cx="586" cy="230" r="10" fill="{YEL}"/>'
+    save("slip-devil-changes-costume",s)
+
 if __name__=="__main__":
-    draw(sys.argv[1])
+    draw(sys.argv[1]); draw_spots(sys.argv[1])
