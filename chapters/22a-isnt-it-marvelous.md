@@ -40,11 +40,13 @@ Here's the test. Don't argue and don't agree. Let the thought sit there, and lis
 
 You've caught him.
 
+![](images/illustrations/devil-caught-in-the-beam.png){.illustration width=80%}
+
 Once you've seen the lips move, the act is over. Now he's only a little man in your yard, talking to himself. Don't argue with him, and don't answer him. Laugh at him. Thomas More, an English statesman of five hundred years ago, wrote that the devil is a proud spirit who "cannot endure to be mocked." The plain reason is as good. A lie you're laughing at has quit working.
 
 Here's a second test. Hold up your hand and wiggle your fingers. Now ask those two to do it. They can't. The pet can only pound on the floor. The devil can only talk. Neither one has a hand in your house, and neither has ever once done the deed. They need yours. He can talk all night, and he can't carry the plate.
 
-![](images/illustrations/voice-wiggle-your-fingers.png){.illustration width=80%}
+![](images/illustrations/wiggle-pet-and-devil.png){.illustration width=80%}
 
 Hearing the voice doesn't mean you believe the lies again. A man hears "I want it" in his own head and his stomach drops: "The book hasn't worked." Ask one question: *do I actually believe what that voice just said?* If the honest answer is no, your understanding is fine. You've only heard the old act. In Romans 7, Paul drew the same line: "So now it is no more I that do it, but sin which dwells in me." That doesn't make it someone else's fault. It means you don't have to obey it.
 

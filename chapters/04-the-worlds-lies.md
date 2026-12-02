@@ -56,6 +56,8 @@ John's Gospel is his account of Jesus's life, and it records what Jesus called h
 
 That explains the clerk's last trick. He can't get into your house, and he can't climb your stairs. So he stands under your window with the file and throws his voice, like a ventriloquist. The pitch lands in your head sounding like you. *It's my own choice.*
 
+![](images/illustrations/file-reads-under-your-window.png){.illustration width=80%}
+
 The Little Monster is his pet, and look how he keeps it. He runs a whole kitchen and won't carry one plate. He charges you for the dinner, by the minute, and still makes you carry it up. Some owner.
 
 Some preachers have a line about him. He doesn't need to destroy a man if he can distract him. A sedated man builds nothing, leads nobody and threatens nothing.

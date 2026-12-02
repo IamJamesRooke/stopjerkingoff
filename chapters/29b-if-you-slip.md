@@ -36,6 +36,8 @@ Don't shrug it off, though. You fed the Little Monster, and your conscience know
 
 The forums call it a "relapse" and reset the counter. The word sticks like a brand. It turns one stupid act into an identity. What happened is smaller. You slipped, and now the devil changes his act. Yesterday the old liar said once wouldn't hurt. Today he says you're finished, and he says it in your voice. Learn to spot the lies.
 
+![](images/illustrations/slip-devil-changes-costume.png){.illustration width=80%}
+
 - **"I'll never be free."** One slip has become a life sentence. Would you say that to a friend?
 - **"From now on I must be perfect. Up at five, a ten-mile run, an hour of prayer, no sugar."** That's guilt posing as discipline. You'll keep it up for four days, collapse, and reach for the phone.
 - **"Other men manage this, and I can't. I must be a hopeless case."** You don't know how those other men are doing, and it doesn't matter.
