@@ -2,7 +2,7 @@
 
 You've thrown out your Little Monster before, that urge you can't seem to shake.
 
-He's your own craving, pictured as a scrawny pest in the back room upstairs. He can't talk. All he does is bang on the floor until you carry his dinner up, and every time you give in, that's the plate.
+He's your own craving, that scrawny pest in the back room upstairs. He can't talk. All he does is bang on the floor until you carry his dinner up, and every time you give in, that's the plate.
 
 Maybe it went like this. You got scared, or sick of yourself, and this time you meant it. You deleted the apps. You blocked the sites. If you pray, you confessed it, and felt clean for the first time in months.
 
@@ -30,7 +30,7 @@ You don't have to believe in spirits to know that house. Nobody's telling you an
 
 One detail in the story explains your Tuesday. The house was empty.
 
-The thing went out, and the house got swept. Nobody moved in. Picture it your way: the bed still made, the door still open.
+The thing went out, and the house got swept. Nobody moved in. Jesus says no more than that. Fill in the rest yourself: the bed still made, the door still open.
 
 ![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
 

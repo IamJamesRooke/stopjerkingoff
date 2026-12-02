@@ -33,7 +33,7 @@ Catch his lips moving, and that lie is finished. He has to start another.
 
 ## His pet, your plate {-}
 
-**The Little Monster is his pet.** The pet is only a picture of your own craving, and the devil is out in the yard. Nobody's telling you something lives in you.
+**The Little Monster is his pet.** The pet is just your own craving, and the devil is out in the yard. Nobody's telling you something lives in you.
 
 The pet bangs. The devil talks. You carry the plate.
 

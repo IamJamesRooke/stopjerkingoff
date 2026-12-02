@@ -8,7 +8,8 @@ James sent his own draft of part of the Introduction and said: "I'm not the best
 4. **Hyperbole and heat.** Exaggerate for effect and let him be angry at the habit ("Starve the little pest, then throw his ass out!"). Mock the habit and the Little Monster, never the reader and never women. Swearing stops at "ass" unless James says otherwise.
 5. **Economy.** Take the shortest way to say it. No throat-clearing, no "this book will", no explaining a picture after showing it. "This isn't an academic piece."
 6. **Lists get bullet points** (James: "Lists should have bullet points"). A run of three or more quoted lies, excuses or items goes in a bullet list, one per line, grouped under a short lead-in line if there are kinds. Don't leave them run together in a paragraph.
-7. **Flow** (his earlier note). Every paragraph follows from the one before. Each section makes one move. Notes about the book never interrupt an argument. No "So", "And" or "But" opener unless the link is real.
+7. **Don't narrate the picture** (James, 2026-12-02: "you don't need to say 'pictured as', writers don't write like that"). Say the picture as if it's so: "He's your own craving, that scrawny pest in the back room upstairs", not "pictured as a pest" or "think of it as" or "this is a picture of". The one exception is doctrine: where the book adds detail to a Bible story, say plainly that the Bible doesn't (e.g. "Jesus says no more than that").
+8. **Flow** (his earlier note). Every paragraph follows from the one before. Each section makes one move. Notes about the book never interrupt an argument. No "So", "And" or "But" opener unless the link is real.
 
 ## What a voice pass may and may not change
 
