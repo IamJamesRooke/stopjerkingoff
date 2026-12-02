@@ -60,17 +60,25 @@ He has never once carried you up those stairs. All he can do is bang on the floo
 
 So check the books. What rent has he ever paid? You'll say he settles you, that he takes the edge off a bad day.
 
-He bangs until you bring his dinner up, and then he stops. That quiet is the only rent he's ever paid, and it was your quiet to begin with.
+He bangs until you bring his dinner up, and then he stops. That quiet isn't rent. It's only his banging stopping, and the quiet was yours before he ever started.
 
 ![](images/illustrations/empty-house-dinner-upstairs.png){.illustration width=80%}
 
-You never ran short of will. You spent it holding yourself back from a thing you still believed was good. Confess, resolve, fail, and around again. Confessing was never the mistake. The loop kept turning because the belief never changed.
+You don't need willpower to stay away from something you don't want.
+
+Open the fridge and smell milk that went sour three weeks ago. You don't stand there gritting your teeth. You don't count the days since your last glass. You pour it down the sink and forget it. No struggle at all, because you don't want it.
+
+Willpower is what you reach for when part of you still wants the thing. And part of you did. Every time you quit, you believed you were giving something up: a comfort, a reward. So every day without it felt like a day of going without. Nobody can live like that forever.
+
+Believe that quitting is a sacrifice, and your willpower is bound to break. That isn't weakness. It's the lie at work. You confess, resolve, fail, and go around again. Confessing was never the mistake. You never ran short of will. You spent it all holding yourself back from a thing you still believed was good.
 
 ## Nothing to come back to {-}
 
-Force never freed you. Losing the belief does. The lie moves out, and the truth moves in: he never paid a dime of rent. Then there's no room kept ready, and nothing for him to come back to.
+Now turn it around. If there's nothing good on the plate, there's nothing to give up. No benefits at all means no sacrifice at all. And with no sacrifice, you don't need willpower. You need the truth, the way you only needed one sniff of that milk.
 
-A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and a believer asks him in. If you asked him in long ago and still fell on that Tuesday, a Christian will tell you he didn't move out.
+Force never freed you. The truth does. The lie goes out, and the truth takes its place: he never paid a dime of rent. Then there's no room kept ready, and nothing for him to come back to.
+
+A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and a believer asks God in. If you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out.
 
 One question is left. You believed he paid rent. Where did you get that idea?
 
