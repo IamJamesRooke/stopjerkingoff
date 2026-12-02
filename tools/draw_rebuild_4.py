@@ -133,5 +133,44 @@ def draw(OUT):
     s+=monster(520,404,"tantrum",0.85)
     s+='<path d="M460,380 q-14,-10 -24,4 M440,360 q-10,-6 -18,0" stroke-width="3"/>'
     save("empty-house-thrown-out",s)
+def draw_phone(OUT):
+    W,H=680,440
+    def save(name,s): open(OUT+name+".svg","w").write(s+TAIL)
+    # The Empty House: a close-up of the phone, the bad apps shaking with their X badges
+    s=head(W,H,"#FFB347")
+    s+='<defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset="0.45" stop-color="#FA7E1E"/><stop offset="0.7" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs>'
+    s+='<rect x="200" y="24" width="280" height="440" rx="34" fill="#141414"/><rect x="214" y="44" width="252" height="420" rx="20" fill="#5C7AEA"/>'
+    s+='<rect x="300" y="32" width="80" height="8" rx="4" fill="#3b3b3b" stroke="none"/>'
+    xs=[226,286,346,406]; ys=[64,134,204,274]
+    plain=[("#6BCB77",'<circle cx="{c}" cy="{m}" r="12" fill="#fff" stroke="none"/>'),("#FFD23F",'<path d="M{a},{m} l12,-12 l12,12 l-12,12 Z" fill="#fff" stroke="none"/>'),
+           ("#33C3D6",'<rect x="{a}" y="{b}" width="26" height="18" rx="3" fill="#fff" stroke="none"/>'),("#FF8FB1",'<circle cx="{c}" cy="{m}" r="6" fill="#fff" stroke="none"/>'),
+           ("#9B5DE5",'<path d="M{a},{b} l26,9 l-26,9 Z" fill="#fff" stroke="none"/>'),("#2FB3A8",'<rect x="{a}" y="{b}" width="26" height="18" rx="9" fill="#fff" stroke="none"/>')]
+    bad={(1,1):"tube",(2,1):"lock",(1,2):"flame",(3,0):"camera",(0,2):"note",(2,3):"alien",(3,2):"ghost"}
+    k=0
+    for r,y in enumerate(ys):
+        for c,x in enumerate(xs):
+            cx,cy=x+24,y+24
+            if (c,r) in bad:
+                kind=bad[(c,r)]; rot=-7 if (c+r)%2 else 7
+                g=f'<g transform="rotate({rot} {cx} {cy})">'
+                if kind=="tube": g+=f'<rect x="{x}" y="{y}" width="48" height="48" rx="11" fill="#141414" stroke="#fff" stroke-width="3"/><rect x="{x+20}" y="{y+14}" width="22" height="20" rx="5" fill="#FF9900" stroke="none"/><rect x="{x+6}" y="{y+20}" width="11" height="8" rx="2" fill="#fff" stroke="none"/>'
+                if kind=="lock": g+=f'<rect x="{x}" y="{y}" width="48" height="48" rx="11" fill="#00AFF0"/><path d="M{cx-8},{cy-2} v-6 a8,8 0 0,1 16,0 v6" stroke="#fff" stroke-width="4"/><rect x="{cx-12}" y="{cy-3}" width="24" height="18" rx="3" fill="#fff" stroke="none"/>'
+                if kind=="camera": g+=f'<rect x="{x}" y="{y}" width="48" height="48" rx="11" fill="url(#ig)"/><rect x="{cx-14}" y="{cy-14}" width="28" height="28" rx="8" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="{cx}" cy="{cy}" r="7" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="{cx+8}" cy="{cy-8}" r="2" fill="#fff" stroke="none"/>'
+                if kind=="note":
+                    g+=f'<rect x="{x}" y="{y}" width="48" height="48" rx="11" fill="#141414"/>'
+                    for dx,col in ((-2,"#25F4EE"),(2,"#FE2C55"),(0,"#fff")): g+=f'<path d="M{cx+2+dx},{cy-14} v20 a6,6 0 1,1 -4,-5 M{cx+2+dx},{cy-14} q4,8 12,8" stroke="{col}" stroke-width="4" fill="none"/>'
+                if kind=="alien": g+=f'<rect x="{x}" y="{y}" width="48" height="48" rx="11" fill="#FF4500"/><ellipse cx="{cx}" cy="{cy+4}" rx="15" ry="11" fill="#fff" stroke="none"/><circle cx="{cx+10}" cy="{cy-14}" r="3.5" fill="#fff" stroke="none"/><path d="M{cx},{cy-6} L{cx+3},{cy-15} L{cx+10},{cy-14}" stroke="#fff" stroke-width="2.5"/><circle cx="{cx-5}" cy="{cy+3}" r="2.6" fill="#FF4500" stroke="none"/><circle cx="{cx+5}" cy="{cy+3}" r="2.6" fill="#FF4500" stroke="none"/>'
+                if kind=="ghost": g+=f'<rect x="{x}" y="{y}" width="48" height="48" rx="11" fill="#FFFC00"/><path d="M{cx-13},{cy+12} L{cx-13},{cy-2} a13,13 0 0,1 26,0 L{cx+13},{cy+12} l-5,-3 l-4,4 l-4,-4 l-4,4 l-4,-4 Z" fill="#fff" stroke-width="2.5"/>'
+                if kind=="flame": g+=f'<rect x="{x}" y="{y}" width="48" height="48" rx="11" fill="#FD5068"/><path d="M{cx},{cy-16} C{cx+16},{cy-2} {cx+14},{cy+16} {cx},{cy+16} C{cx-14},{cy+16} {cx-14},{cy} {cx-6},{cy-6} C{cx-4},{cy} {cx},{cy} {cx},{cy-16} Z" fill="#fff" stroke="none"/>'
+                g+=f'<circle cx="{x+2}" cy="{y+2}" r="11" fill="{RED}" stroke-width="3"/><path d="M{x-3},{y-3} l10,10 M{x+7},{y-3} l-10,10" stroke="#fff" stroke-width="3.5"/></g>'
+                g+=f'<path d="M{x-6},{y+30} q-6,-6 0,-12 M{x+54},{y+18} q6,6 0,12" stroke="#fff" stroke-width="3"/>'
+                s+=g
+            else:
+                col,glyph=plain[k%len(plain)]; k+=1
+                s+=f'<rect x="{x}" y="{y}" width="48" height="48" rx="11" fill="{col}"/>'+glyph.format(a=cx-13,b=cy-9,c=cx,m=cy)
+    s+='<path d="M200,440 Q150,400 170,330 L200,320" fill="#fff"/><path d="M480,440 Q540,410 520,330 L480,320" fill="#fff"/>'
+    s+='<path d="M580,440 C560,370 470,290 430,240 Q418,226 408,234 Q400,246 412,258 L466,330 C470,380 486,420 500,440 Z" fill="#fff"/>'
+    save("empty-house-deleting-the-apps",s)
+
 if __name__=="__main__":
-    draw(sys.argv[1])
+    draw_phone(sys.argv[1])
