@@ -4,48 +4,61 @@
 
 Nobody should plan on needing this chapter. It gives no permission. The rule stands: not once, for any reason.
 
-The grace is real too. A soldier who trips on the march doesn't desert. He gets up and gets back in line.
+The grace is real too.
 
 ## What isn't a slip {-}
 
 First, a line for the anxious man. A stray thought is not a slip. Neither is a dream, or a glance, or noticing that a woman is beautiful. A slip is something you chose and did.
 
-And don't let the fear of slipping become a new master. Failing is no disgrace. Ask what the fear is protecting. Nothing. A man who falls has fed the Little Monster once more, and he gets up the same day.
+And don't let the fear of slipping become a new master. A fall is a fall. It isn't the end of you. A man who falls has carried up one more plate, and he gets up the same day.
 
 ## Am I back to zero? {-}
 
-No. There's no counter in this book, so there's no zero to go back to. Your freedom was never a number.
+No, you're not back to zero. There's no counter in this book, so there's no zero to go back to. Your freedom was never a number.
 
 Picture a runner on a track with a row of hurdles. He clears ten and clips the eleventh. He doesn't walk back to the start. He keeps running.
 
 ![](images/illustrations/slip-hurdles-clipped-the-eleventh.png){.illustration width=80%}
 
-Don't shrug it off, though. You fed the Little Monster, and your conscience knows it. Porn, the hand, a message to a woman you'd sworn off, a bed. They all feed him. If a woman was involved, you owe her the truth as well. Do three things, in this order.
+Don't shrug it off, though. You fed the Little Monster, and your conscience knows it. Porn, the hand, a message to a woman you'd sworn off. They all feed him.
 
-**Tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you don't pray, say it plainly to the friend you told. And if you're married, don't start a new secret. Ask your wife how much she wants to be told. Then tell her that much, every time.
+A bed is heavier, because now another person is hurt. It ends today. You owe that woman the truth. If you're married, you owe your wife the truth as well, and that's too heavy to carry alone. Bring in a pastor or a counselor.
+
+Whatever it was, do three things, in this order.
+
+**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you don't pray, say it plainly to the friend you told. And if you're married, don't start a new secret. Ask your wife how much she wants to be told. Then tell her that much, and keep to it.
 
 ![](images/illustrations/falls-seven-rises.png){.illustration width=80%}
 
-**Refuse the second one.** The real danger was never the fall. It's the thought that shows up an hour later. "Well, I've ruined it now, so I may as well." That's the old streak counter talking. One fall is a fall. A week of "may as well" is the trap.
+**Then refuse the second one.** The real danger was never the fall. It's the thought that shows up an hour later. "Well, I've ruined it now, so I may as well." That's not you talking. It's the old liar, doing your voice. One fall is a fall. A week of "may as well" is the trap.
 
 ![](images/illustrations/may-as-well.png){.illustration width=80%}
 
-**Find the lie that crept back.** A fall doesn't prove you're the one broken man this book can't reach. It proves one lie got back in. You doubted, or you waited, or you kept a substitute, or you tested yourself, or you kept a way back. Nothing you learned has been unlearned. Find the gap and close it. Then say your No again, and be glad again.
+**Last, find the lie that crept back.** A fall doesn't prove you're the one broken man this book can't reach. It proves one lie got back in. Maybe you doubted, or you waited. Maybe you kept a substitute, tested yourself, or left a way back. Nothing you learned has been unlearned. Find the gap and close it. Your No still stands. You broke it. You didn't cancel it. Stand on it again, and be glad again.
 
 ## The lies that follow a slip {-}
 
-The forums call it a "relapse" and reset the counter. The word sticks like a brand. It turns one stupid act into an identity. What happened is smaller. You slipped, and now the devil changes his act. Yesterday the old liar said once wouldn't hurt. Today he says you're finished, and he says it in your voice. Learn to spot the lies.
+The forums call it a "relapse". The word burns in like a cattle brand. It turns one stupid act into an identity. What happened is smaller. You slipped.
+
+And now the devil changes his act. Picture him where he's always been, out in the yard under your window. He has no key and no hands. The slip was yours. All he's got is a voice, and he throws it up through the window so it lands in your head sounding like you. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old liar, new costume.
 
 ![](images/illustrations/slip-devil-changes-costume.png){.illustration width=80%}
 
+Don't believe in a devil? Call him the Liar. The lines are real either way. Here are three more he'll try, each one in your voice.
+
 - **"I'll never be free."** One slip has become a life sentence. Would you say that to a friend?
 - **"From now on I must be perfect. Up at five, a ten-mile run, an hour of prayer, no sugar."** That's guilt posing as discipline. You'll keep it up for four days, collapse, and reach for the phone.
-- **"Other men manage this, and I can't. I must be a hopeless case."** You don't know how those other men are doing, and it doesn't matter.
 - **"I shouldn't even feel desire."** Yes, you should. You're a man, not a statue. The trouble was never the noticing. It was the second look, the one you take on purpose.
 
 Every one of those thoughts feels like repentance, and none of them is. Repentance is quick, and it faces forward.
 
 ![](images/illustrations/slip-face-forward.png){.illustration width=80%}
+
+## Remember the bleach {-}
+
+If a slip has you shuffling around like a mourner at a funeral, think of the joke forum where grown men count the days since they last drank bleach, and grieve over every glass. Nobody mourns a glass of bleach. A man only has to look at what's in it.
+
+The lesson of a slip is never "try harder". Somewhere you started believing again that the glass had something in it. The world repeats its lies daily. Hearing the truth twice does no harm.
 
 ## Wanting it to hurt {-}
 
@@ -61,13 +74,7 @@ The plain version holds for any man. Hating yourself never bought back one hour.
 
 Say you've followed all of it, and you're still struggling months later. That doesn't mean you misread the book. Some men need a counselor as well as a book. That's the next step, and no defeat.
 
-If what you feel is darker than a bad day, and you think of harming yourself, put this book down and tell a doctor or a friend today. That isn't the Little Monster, and no book is the right tool for it.
-
-## Remember the bleach {-}
-
-If a slip has you shuffling around like a mourner at a funeral, remember the men on the forum who were trying not to drink bleach.
-
-The lesson of a slip is never "try harder". Somewhere you started believing again that the glass had something in it. The world repeats its lies daily. Hearing the truth twice does no harm.
+If what you feel is darker than a bad day, and you think of harming yourself, put this book down and tell a doctor or a friend today. If you can't reach either one, call a crisis line or your local emergency number. That isn't the Little Monster, and no book is the right tool for it. People get through this, with help.
 
 That's everything you need for yourself. The last job is for somebody else.
 
@@ -158,3 +165,5 @@ That's everything you need for yourself. The last job is for somebody else.
 <!-- CARRIED OVER from chapters/29-feedback.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 DEVIL MERGE (James approved): "the Big Monster is lying to you" is now the devil changing his act, in your voice. Before and after: editorial/devil-merge/CHANGES.md. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. This is one of the three chapters that retells the full ventriloquist picture, and it now does: the yard, the window, no key and no hands, the thrown voice, 'Same old liar, new costume', beside the costume drawing, with the blame guard ('The slip was yours') and the skeptic's line inside it. The chapter's own lie ('may as well') is the devil's, not 'the old streak counter'. A bed is no longer filed with a look at a screen: it is heavier, it ends today, and a married man brings in a pastor or counselor (FLAG for James). 'Failing is no disgrace. Ask what the fear is protecting. Nothing.' and 'say your No again' were read by the tempter as permission and a renewable ticket; now 'A fall is a fall. It isn't the end of you' and 'Your No still stands. You broke it. You didn't cancel it' (FLAG). The three steps are counted for the ear (First, Then, Last). The bleach forum is restated in place and moved above 'Wanting it to hurt', so the self-harm paragraph no longer runs into a bleach joke; that paragraph gains a crisis line and one sentence of hope. The 'other men manage this' bullet (the weakest answer of the four) and the soldier on the march cut (the runner does the job and has the drawing); parked in the log. -->

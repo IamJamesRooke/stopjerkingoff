@@ -12,6 +12,8 @@ The habit lived in two places, and neither was real. It lived in the past: the s
 
 A lifetime never arrives in one piece. It comes one ordinary day at a time. No man has ever had to stay free on any day but this one.
 
+This isn't counting days. Your No was said once, for good. Only the living comes a day at a time.
+
 Jesus told his friends the same thing. "Don't be anxious for tomorrow, for tomorrow will be anxious for itself."
 
 Yesterday is confessed and finished.
@@ -22,7 +24,7 @@ What you've been given is today.
 
 ![](images/illustrations/now-today.png){.illustration width=80%}
 
-So practice one thing. Maybe this week a thought will bob up: "I could, just now." A second later you'll catch it and think, "That's not me. That's leftover noise from a thing I'm done with." Then comes a small burst of gladness. The thought doesn't give orders anymore.
+So practice one thing. Maybe this week a thought will come up: "I could, just now." A second later you'll catch it and think, "That's not me. That's the old liar, still trying my voice." Then comes a small burst of gladness. The thought doesn't give orders anymore.
 
 Right now, nothing's wrong. You're free, and you're breathing. Start from there, and start again from there tomorrow.
 
@@ -34,23 +36,23 @@ For any man that means the people in front of you. Your wife, who's owed the who
 
 ![](images/illustrations/now-the-people-in-front-of-you.png){.illustration width=80%}
 
-For a Christian it also means God first. Not as a guard posted at the door. As the one you were made to enjoy. Pray like a man with nothing to hide, because you've got nothing to hide.
+For a Christian, God comes before all of them. Not as a guard posted at the door. As the one you were made to enjoy. Pray like a man who's done hiding.
 
-If you're not a believer, here's one honest suggestion, and then it's dropped. This book has leaned on an old book from start to finish. That book has been describing men like you for three thousand years. Read the Gospel of Mark. It's the shortest of the four accounts of Jesus's life, and you can read it in an evening. Or pray once, even if you aren't sure anyone's listening. "God, if you're there, show me." You've got nothing to lose. You found that out when you put lust down.
+If you're not a believer, here's one honest suggestion, and then it's dropped. This book has leaned on an old book from start to finish. That book has been describing men like you for close to three thousand years. Read the Gospel of Mark. It's the shortest of the four accounts of the life of Jesus, and you can read it in an evening. Or pray once, even if you aren't sure anyone's listening. "God, if you're there, show me." You've got nothing to lose. You found that out when you put lust down.
 
 ## What it was for {-}
 
 Stopping was never the whole point. A man can stop and still be small.
 
-The point was to become a man who wants the right things in the right order. A man who can love a woman without using her, and look at any woman without taking. A man with his strength back, spending it on something greater than himself. That's what your grit was for.
+The point was to become a man who wants the right things in the right order. A man who can love a woman without using her, and look at any woman without taking. A man with his strength back, spending it on something greater than himself. This is what you saved your grit for.
 
 You'll be growing into that for the rest of your life.
 
 ## Pass it on {-}
 
-This book is open. You may copy it, print it, translate it and hand it around without asking anyone. It came the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
+This book is free to share. You may copy it, print it, translate it and hand it around without asking anyone. The book it grew out of was given away the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
 
-So tell one man. You already have his name. Send him the book with one line: "This worked for me." Don't preach it, and don't argue it. The men who need it will read it in the dark, alone, the way you probably did.
+Send one man the book with one line: "This worked for me." The men who need it will read it in the dark, alone, the way you probably did.
 
 ![](images/illustrations/now-tell-one-man.png){.illustration width=80%}
 
@@ -58,9 +60,9 @@ So tell one man. You already have his name. Send him the book with one line: "Th
 
 Look back at the house for a moment.
 
-The Little Monster had no body of his own. He lived on what you lent him. You didn't get rid of him by sweeping harder. You saw that he'd never paid a day's rent, and you showed him the door. The lies came down one at a time.
+The Little Monster never paid a day's rent. He banged, the devil stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the old liar's lips moving, one lie at a time, and you put the plate down. Then you showed the pet the door.
 
-Open the windows. The smell will be gone in a day or two.
+Open the windows. The smell won't last.
 
 ![](images/illustrations/open-windows.png){.illustration width=80%}
 
@@ -70,11 +72,13 @@ And the man on the couch? His phone is lying face up on the cushion tonight, and
 
 And the man in the bed at two in the morning? He's asleep. His phone is charging in the kitchen.
 
-And the button you'd have broken the nightstand to press? You never needed it.
+And the button on the nightstand, the one that would have made you a man who never started? The one you'd have broken the nightstand to press? You never needed it.
+
+And the old liar? He's still out in the yard, throwing his voice up at an open window. He'll have a new line tomorrow. Let him. Nobody in this house carries a plate anymore, and you know whose voice that is.
 
 ## A blessing {-}
 
-Here are the oldest words of blessing in the Bible. If you don't believe, take them as a stranger wishing you well with his whole heart.
+Here is an old blessing from the Bible, the one the priests of Israel spoke over the people. If you don't believe, take them as a stranger wishing you well with his whole heart.
 
 > "The LORD bless you, and keep you.
 >
@@ -122,3 +126,5 @@ You're free, and you're fit for service. Go in peace.
 <!-- CARRIED OVER from chapters/33-now.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): in "Pass it on", the Attribution pointer moved behind the sentence it cut off ("It came the same way" now points at the book again). -->
 
 <!-- CARRIED OVER from chapters/33-now.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. 'One last look' now closes on the new map: the pet banged, the devil talked from the yard, you carried the plate; you caught his lips moving one lie at a time and put the plate down; and the section's last beat is the ventriloquist still throwing his voice at an open window, with a new line tomorrow and nobody carrying (no promise that he is gone, no fear, 'you carried the plate' stays). 'No body of his own. He lived on what you lent him' and 'sweeping harder' read as an evicted spirit beside a pointer nobody restated; cut. The practice line is the method's own: 'That's the old liar, still trying my voice' (was 'leftover noise'). 'Today only' is fenced off from day-counting in one line. 'Your grit' restates the Introduction's 'Save your grit for something that deserves it' in place. 'Nothing to hide' as the ground of prayer became 'done hiding'. 'The oldest words of blessing in the Bible' was not true as stated. The button is restated in place. The fourth ask to 'tell one man, you already have his name' thinned to the one-line send. 'Gone in a day or two' became 'won't last'. CHECK before print: Matthew 6:34 ('for' or 'because'); Numbers 6:24-26 ('The LORD' is the WEB British edition; the standard WEB prints 'Yahweh'). -->

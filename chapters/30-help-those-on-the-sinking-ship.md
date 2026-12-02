@@ -2,41 +2,41 @@
 
 *If that's freedom, pass me my phone.*
 
-One last picture. The trap is a ship, sitting low in the water, and you're off it. Before you walk up the beach, turn around and look at who's still aboard.
+Here's one more picture. The trap is a ship, sitting low in the water, and you're off it. Before you walk up the beach, turn around and look at who's still aboard.
 
 ![](images/illustrations/ship-men-still-aboard.png){.illustration width=80%}
 
-Your brother's on it. So are half the men you work with, most of the guys at your gym, and quite possibly your son. Every man aboard is sure it's fine. From the shore you can see what none of them can. It's going down slowly.
+Your brother's on it. So are half the men you work with, most of the guys at your gym, and quite possibly your son. Every man aboard tells himself it's fine. From the shore you can see what none of them can. It's going down slowly.
 
 Nothing keeps men aboard like the willpower quitter. He's gray in the face, counting his days, snapping at his wife, telling anyone who'll listen how hard it is. The men on the ship take one look at him and think, "If that's freedom, pass me my phone."
 
-His misery is the best advertising the habit ever had.
+His misery is the best advertising the habit ever had. Don't blame him. He was handed the wrong method.
 
 You can be better advertising for the shore.
 
 ## Take away the fear {-}
 
-Remember what kept you aboard. It wasn't love of the ship. It was fear. Fear of the long nights, of failing yet again. Fear keeps a man on a sinking ship, and shouting from the beach only adds to it.
+Remember what kept you aboard. It wasn't love of the ship. It was fear. Fear of the long nights. Fear of failing one more time. Fear keeps a man on a sinking ship, and shouting from the beach only adds to it.
 
 So don't shout. Tell him what the shore is like.
 
 ![](images/illustrations/sinking-ship-the-shore.png){.illustration width=80%}
 
-Tell him how good it is to wake up with a clear head and no dread in your stomach. Tell him you sleep. Tell him you can look a woman in the face with nothing to hide. Tell him the fog has lifted, and you miss nothing.
+Tell him only what's true for you. Maybe it's waking up with a clear head and no dread in your stomach. Maybe it's that you sleep. Maybe it's looking a woman in the face with nothing to hide. Maybe it's only that the fog has lifted, and you miss nothing.
 
 Then tell him the one thing he won't believe. He's not alone. Every man on the ship thinks he's the only one aboard. It helps to hear otherwise from a man he respects.
 
-Best of all, hand him this book. Think of his name now. He may be the man you're meant to go back for.
+Then hand him this book. Think of his name now. He may be the man you're meant to go back for.
 
 ## Don't kick a drowning man {-}
 
 Whatever you do, don't look down on him.
 
-They say nobody's harder on a sinner than a reformed one. Nearly always, the Willpower Method is to blame. The man who quit by gritting his teeth still half believes he gave up a treasure. That makes him shaky, and a shaky man defends himself by attacking. He lectures and sighs. His friends feel worse than before, and head for the one comfort they know.
+They say nobody's harder on a sinner than a reformed one. The man who quit by gritting his teeth still half believes he gave up a treasure. That makes him shaky, and a shaky man defends himself by attacking.
 
 You don't need that. You gave up nothing, and you know it.
 
-Paul, the apostle, told one of his churches what to do with a man caught in some fault. They were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
+Paul, the apostle, wrote to some young churches about what to do with a man caught in some fault. They were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
 
 ![](images/illustrations/reach-hand.png){.illustration width=80%}
 
@@ -46,19 +46,19 @@ So don't lead with the verdict. Don't call a married man a cheat. Don't tell a t
 
 Some well-meant help drills another hole in the hull.
 
-A father finds out and takes his son's phone away for a month. A youth leader gets thirty boys to sign a pledge card. Both stop the hand. Both leave the wanting right where it was.
+A father finds out and takes his son's phone away for a month. A youth leader gets thirty boys to sign a card pledging to stay pure. Both stop the hand. Both leave the wanting right where it was.
 
 A fence teaches a boy two things. The habit must be precious, since everyone works so hard to keep it from him. And he must be helpless, since he can't be trusted alone.
 
-By all means, keep a young boy's screen in the living room. A fence alone won't free him, though. He needs what you've got now, an explanation. He needs a father who can say, "I was caught in that for years. Here's how it works. Here's the way out."
+Keep the fence. A child needs one, and a young boy's screen belongs in the living room. But a fence alone won't free him. He needs what you've got now, an explanation. He needs a father who can say, "I was caught in that for years. Here's how it works. Here's the way out."
 
 ## Go back for one {-}
 
-On the night Jesus was arrested, his friend Peter said three times that he didn't know him. Jesus saw it coming, and told Peter beforehand what to do afterward. "You, when once you have turned again, establish your brothers."
+On the night Jesus was arrested, his friend Peter said three times that he didn't know him. Jesus saw it coming. He told Peter he had prayed for him, and told him ahead of time what to do afterward. "You, when once you have turned again, establish your brothers." Establish means steady them, and put them back on their feet.
 
 Believer or not, nobody's found a better use for a rescued man.
 
-You've turned again. Go back for one man.
+You're off the ship. Go back for one man.
 
 Take the method with you when you go. It fits on one page, in ten rules.
 
@@ -90,3 +90,5 @@ Take the method with you when you go. It fits on one page, in ten rules.
 <!-- CARRIED OVER from chapters/30-help-those-on-the-sinking-ship.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
 
 <!-- CARRIED OVER from chapters/30-help-those-on-the-sinking-ship.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. No devil here and none needed. The men aboard no longer hold three states at once ('tells himself it's fine'). The willpower quitter is drawn once, not twice, and 'Don't blame him. He was handed the wrong method' keeps the chapter from looking down on the man it says not to look down on. The reader is told to say only what is true for him, not handed a testimony. 'Keep the fence' is said outright before 'a fence alone won't free him'. Galatians went to several churches. Luke 22:32: the half where Jesus says he prayed for Peter is given as sense (CHECK), 'establish' is glossed in place, and 'You've turned again' (which told every reader he had done what Peter did) became 'You're off the ship'. 'Best of all, hand him this book' became 'Then'. -->

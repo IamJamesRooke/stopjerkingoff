@@ -10,7 +10,7 @@ You've said your No. Now you live as a free man. The telephone will still ring n
 
 Maxwell Maltz, a surgeon turned writer, left a picture with an armchair in it.
 
-You're sitting in it, and the telephone rings. It's the same telephone the caller always uses. All your life you've jumped up and answered it. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
+You're sitting in it, and the telephone rings. It's the same call as always. The pet is banging for his plate, and the old liar says you'd better answer. All your life you've jumped up and answered it. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
 
 ![](images/illustrations/let-it-ring-armchair.png){.illustration width=80%}
 
@@ -18,57 +18,59 @@ Notice two things.
 
 First, the ringing has no power. A bell is a noise in the air, and a noise can't lift a man out of a chair. It only moved you because you'd gotten in the habit of obeying it.
 
-Second, not answering takes no effort. You're not wrestling the phone. You're doing nothing, and doing it comfortably.
+Second, not answering takes no effort. You're not wrestling the telephone. You're doing nothing, and doing it comfortably.
 
 Every cue you'll meet is that telephone. The empty apartment. The photo in the feed. The hotel room on a work trip. The bad day. Let it ring. It will stop, usually sooner than you'd think.
 
 You know your hour. The shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A bell you saw coming is only a bell.
 
-## If the phone is already at your ear {-}
+## The easy door {-}
+
+Men who've walked out and lived happily for years do go back in. People assume such a man was still hooked. Usually he wasn't. Stopping was so easy that he lost his respect for the trap. He thought, "I could allow myself one now and then. If it goes badly, I know the way out."
+
+It doesn't work like that. An easy door swings both ways.
+
+The door was easy because you saw there was nothing in the room. Go back in for one, and you've told yourself there's something in there after all. Now you're a man who wants it again, and that man never found the door easy.
+
+You know him. You were him for years, with rules and Saturdays and "only this once". How long did it ever hold?
+
+So keep one rule for life, however long you've been free. Not once, for any reason. Not on a lonely anniversary, not "to help me sleep", not "just to see".
+
+Years from now, on some quiet evening, drying a dish, an old thought may drift past. It's like your hand reaching for the light switch where it was in your old apartment. Nothing's there. It's only the memory of a call. Notice it, smile, and don't pick up.
+
+![](images/illustrations/ring-drying-dish.png){.illustration width=80%}
+
+## If you've already picked up {-}
 
 Say you catch yourself halfway in. You're at the screen, hand already busy.
 
-You don't need a fight. Take your hand away, and give it one minute. An itch you don't scratch starts to fade on its own.
+You don't need a fight. Take your hand away, and give it a minute. An itch you don't scratch starts to fade on its own.
 
-If you need a picture to help, think of the men in the old peep-show booths, each one alone in the dark behind his one-way glass. You passed a verdict on those men once. Then you saw you were one of them. Now hang up.
+Now hang up. Don't call it nothing, either. Halfway in, you'd already picked up. Tell the truth about it today.
 
 ## Already free {-}
 
 Only two things can make this hard. Doubting and waiting.
 
-So don't doubt the decision. You know it's right. Start questioning it, and you can't win. You'll be miserable if you hold out and worse if you give in.
+Don't doubt the decision. Start questioning it, and you can't win. You'll be miserable if you hold out and worse if you give in.
 
-And don't wait to become a free man. Think about the man who never had the habit. He isn't different because he resists. He doesn't want it. You started being him when you said your No.
+And don't wait to become a free man. Think about the man who never had the habit. He isn't different because he resists. He doesn't want it. You started being him when you saw there was nothing to want, and said your No.
 
 ![](images/illustrations/ring-already-free.png){.illustration width=80%}
 
 Don't make stopping your whole story, either. The habit was a pest in the back room. It was never the story of your life. Whenever the thought of it crosses your mind, tomorrow or in forty years, be glad. You're free.
 
-## The easy door {-}
-
-Men who've walked out and lived happily for years do go back in. People assume such a man was still hooked. Rarely. Stopping was so easy that he lost his respect for the trap. He thought, "I could allow myself one now and then. If it goes badly, I know the way out."
-
-It doesn't work like that. An easy door swings both ways.
-
-Stopping is easy. "One now and then" is what was impossible. You tried it for years, with rules and Saturdays and "only this once". It never held for a month.
-
-So keep one rule for life, however long you've been free. Not once, for any reason. Not on a lonely anniversary, not "to help me sleep", not "just to see".
-
-Years from now, on some quiet evening, drying a dish, an old thought may drift past. It's like reaching for the light switch in an apartment you moved out of long ago. Nothing's behind it. It's only the memory of a call. Notice it, smile, and don't pick up.
-
-![](images/illustrations/ring-drying-dish.png){.illustration width=80%}
-
 ## Now tell them {-}
-
-The time has come for the telling.
 
 Sometime in the first week or so, tell one person you trust. Tell him like a man giving news. "This had me for years. It's over. I wanted one person to know." You're not hiring a guard.
 
-If you have a wife, tell her too, and don't wait years. Tell her once, and tell her whole. Never bring it as good news. Then let her set the pace. If you share a bed with a woman you haven't married, tell her soon. Your No changes her life as well as yours. Tell her it isn't a No to her.
+If you have a wife, tell her too, and don't wait years. Tell her once, and tell her all of it. What it was, and for how long. Spare her the details unless she asks, and answer what she asks. Don't bring it to her as a victory. To her it may be a betrayal. Then let her set the pace.
+
+If you share a bed with a woman you haven't married, tell her soon. Your No covers that bed too. Nobody handed you that as a rule. You checked it against your own years before you said it. It changes her life as well as yours, so tell her plainly. The No is to the bed, not to her.
 
 Nobody else needs to know.
 
-The rule is strict, and the grace is real. One question is left. What if you fall?
+One question is left. What if you fall?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART NINE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'One now and then won't hurt. I know the way out.' The first half of the old chapter. Holds the part header 'A Free Man'. 'Who needs to know' moved to The Locked Door and is restated here in a few lines for the day after the No. Parked: the four answers recap, the long wife section (its substance is in The Locked Door), the testing advice after paid sex. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -101,3 +103,5 @@ The rule is strict, and the grace is real. One question is left. What if you fal
 <!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-30 PROOF LOOP (h) (James: watching porn this morning, stopped by thinking of the peep-show chapter and how those men deserve to die; 'all I had to do was stop touching myself for a minute and it would go away. It did.'). Added the mid-act case (take your hand away, give it a minute) and a light peep-show callback. Not quoted back to James. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. 'The easy door' moved up to stand right after the armchair, so the chapter's lie is answered early; 'If the phone is already at your ear' became 'If you've already picked up' and now follows 'don't pick up' (the picture is always 'the telephone', the device is 'the screen'). The caller is named once (the pet bangs, the old liar says answer): the chapter's one map touch. The easy door now shows the cost of going back (you'd be telling yourself there's something in the room). Halfway in is no free zone ('Tell the truth about it today'). The peep-show booths (a third picture inside the telephone, and shame at the weakest second) parked. Wife paragraph restates The Locked Door in place and no longer collides with 'giving news' or with If You Slip. The unmarried man's paragraph gets the plain reason from The Final Step and 'The No is to the bed, not to her' (FLAG for James). 'The rule is strict, and the grace is real' cut here; If You Slip opens on it. -->
