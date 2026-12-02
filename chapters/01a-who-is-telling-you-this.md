@@ -12,9 +12,11 @@ Then I went the other way. I chased woman after woman, just to raise my number. 
 
 ![](images/illustrations/who-thirteen-ways-to-be-anxious.png){.illustration width=80%}
 
-Then I started paying for sex. I wasn't lonely. I wanted one thing, and once I got it, I lost interest in the woman. Men like me have a saying. You don't pay her for the sex. You pay her to leave.
+Then I started paying for sex. I wasn't lonely. I wanted one thing, and once I got it, I lost interest in the woman.
 
-I used to think that was clever. Now I hear a man talking about a human being like a rental car. The habit taught me to talk like that.
+Men who pay have a saying. You don't pay her for the sex. You pay her to leave. I used to think that was clever.
+
+Now I hear a man talking about a human being like a rental car. The habit taught me to talk like that.
 
 And none of it was ever enough.
 
@@ -26,7 +28,7 @@ A man comes home tired and pours a drink to take the edge off. Dinner's a burger
 
 ![](images/illustrations/who-the-ordinary-evening.png){.illustration width=80%}
 
-Every one of those is sold as taking the edge off. What it takes off is *his* edge, the part of a man that gets things done. None of it's a crime. All of it's a sedative, and a sedated man fixes nothing.
+Every one of those is sold as taking the edge off. The edge it takes off is his own, the part of a man that gets things done. Nothing on that list is against the law. All of it's a sedative, and a sedated man fixes nothing.
 
 ## One drug {-}
 
@@ -38,16 +40,18 @@ I wanted a book like it that went past porn to lust itself. I couldn't find one.
 
 I've been most of the men you'll meet in this book. I gave the habit every chance to pay me back, and it never did.
 
-That proves nothing about you. The chapters ahead have to do that. But with my record, I'm the last man who could sell you a benefit.
+That proves nothing about you. The chapters ahead have to do that. But if the habit paid anything, a man with my record would've been paid by now.
 
 That's enough about me.
 
 ## If you believe, and if you don't {-}
 
-The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you. When you hear God or sin mentioned, take it as your conscience talking.
+The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you. When you hear God or sin mentioned, take it as your conscience talking. When the devil turns up, call him the Liar.
 
-If you're a Christian, hear one verse early. Romans is a letter in the New Testament, and Romans 8:1 says, "There is therefore now no condemnation to those who are in Christ Jesus". When this book says "sin", it's telling you the truth. It isn't beating you.
+If you're a Christian, hear one verse early. Romans is a letter in the New Testament, and Romans 8:1 begins, "There is therefore now no condemnation to those who are in Christ Jesus". When this book says "sin", it's telling you the truth. It isn't beating you.
 
 Now back to the Little Monster. If he does nothing for you, why has every attempt to throw him out failed?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART ONE (James: outline first, 'nothing is sacred', 'If we can cut stuff about me, BETTER'; he approved the outline in editorial/OUTLINE-NEXT.md and trusted the calls). Trimmed from about 900 words to about 520. Kept: the short record that earns 'no benefits at all', 'You pay her to leave' (She's Real calls back to it), 'Men are sedated' as the engine, why the book was made, the Carr credit in one line, the note for believers and non-believers. Cut to editorial/PARKING.md with the whole previous text: the school dance, 'several times a day', the swiping and sexting, 'paying seemed more honest' and 'cheaper, too, and faster' (never confirmed by James), the weed pen and the betting app, the 'rigged against him' line, the long method-credit section, Romans 12:2. STILL UNCONFIRMED by James: whether 'three relationships, an engagement and a marriage' is five things or three. The book must not say or imply the narrator is already free, or a Christian. Scripture (World English Bible): Romans 8:1 (first half). Earlier history of this file is in git. -->
+
+<!-- 2026-12-02 EDITORIAL REVIEW AFTER THE DEVIL MERGE, round 1 (four cold lenses; log in editorial/devil-merge/review/r1/p1-EDIT.md). 'Men like me have a saying' became 'Men who pay have a saying', and 'I used to think that was clever' now sits in the same paragraph, so the saying can't be clipped without its answer. The edge joke no longer needs italics. 'None of it's a crime' became 'Nothing on that list is against the law' (it followed paid sex by one section). 'The last man who could sell you a benefit' (an idiom that reads backward) became the plain claim. One line for the skeptic seeds 'call him the Liar'. 'Romans 8:1 begins' because the WEB verse runs on. STILL OPEN FOR JAMES: 'three relationships, an engagement and a marriage' (three or five); what exactly he 'didn't do'; the EasyPeasy title. -->

@@ -1,6 +1,6 @@
 # I Could Stop Any Time {#i-could-stop-any-time}
 
-You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's over in ten minutes, and nobody's the worse for it. You've just read about a slave and his master, and you're thinking one thing.
+You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's over in ten minutes, and nobody's the worse for it. Somebody calls this habit your master, and you think one thing.
 
 *That's not me. I'm fine. I just like it. I could stop if I wanted to.*
 
@@ -10,7 +10,7 @@ You may be right. Let's find out. It won't cost you a thing.
 
 Don't do anything. Only picture it.
 
-Starting tonight, a month without. No porn and no hand for thirty days. Then you carry on as before.
+Starting tonight, a month off. No porn and no hand for thirty days. Then you carry on as before.
 
 What did you just feel?
 
@@ -20,7 +20,7 @@ You'll say this is a bigger pleasure than a show. All right. Make it steak, or y
 
 ![](images/illustrations/stop-any-time-the-shrug.png){.illustration width=80%}
 
-Most men don't shrug at this one. Most men hear a quick, reasonable voice.
+Most men don't shrug at this one. Most men hear a quick, reasonable voice. It sounds like their own.
 
 - "Sure. Just not this month. Work's brutal."
 - "What would that prove?"
@@ -58,8 +58,10 @@ You can still be a happy man. Nobody said you weren't. Plenty of men in this tra
 
 Don't take the dare. Don't grit your teeth through a month to win an argument with yourself. You know the rule. No vows, no streaks and no cutting down while you read. A month by force proves only that you can hold your breath.
 
-Just keep what you noticed. Somebody offered you a month off from a thing you can take or leave. And something in you found a reason not to, before the sentence was finished.
+Just keep what you noticed. Somebody offered you a month off from a thing you can take or leave. And a reason not to showed up, in your own voice, before the sentence was finished.
 
 So what is it, this thing you can take or leave, and never leave?
 
 <!-- 2026-12-01 NEW CHAPTER, OUTLINE REBUILD, PART ONE (James approved editorial/OUTLINE-NEXT.md). ONE LIE, in the reader's words: 'I'm fine. I just like it. I could stop if I wanted to.' Four cold readers of the outline said no chapter killed this lie, and that the functional, moderate man would put the book down without it. Built from the dare in The Best Liar of All ('the man who could stop any time never seems to pick a time') and the two-week man and his toast in Every Man in the Trap. Until Parts Three and Six are rebuilt, those two passages still stand in their old chapters as well; they come out there when those parts are rebuilt. The chapter does not ask the reader to stop for a month (the Introduction's rule: no vows, no streaks, no cutting down while you read). It concedes that he may be a happy man (skeptic rule: concede the true fact with no 'but' in the same sentence). No drawings yet: the drawings thread may add them (ideas: the calendar with no date circled; the man and his toast). -->
+
+<!-- 2026-12-02 EDITORIAL REVIEW AFTER THE DEVIL MERGE, round 1 (log in editorial/devil-merge/review/r1/p1-EDIT.md). Four small changes. The first line no longer says 'You've just read' (never send the reader back; the map chapter now sits between). 'A month without' became 'a month off' for the ear. Two light touches of the new map, with no devil named: the quick voice 'sounds like their own', and the reason 'showed up, in your own voice' (was 'something in you found a reason', which blurred who talks). 'A reason isn't always a lie' stays right behind the voice: it is the guard that not every thought is the devil's. -->
