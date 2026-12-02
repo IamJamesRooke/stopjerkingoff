@@ -6,7 +6,7 @@ I was the awkward boy who couldn't talk to girls. At sixteen I found masturbatio
 
 When I got my first girlfriend, I couldn't finish with her. My body had been trained on a screen. A real woman was in my bed, and I kept watching porn.
 
-It cost me three relationships, an engagement and a marriage.
+It cost me five relationships. Three girlfriends, a fiancée and a wife.
 
 Then I went the other way. I chased woman after woman, just to raise my number. When I liked one, I checked for her texts all day. To calm my nerves, I kept twelve others talking as backups. That's not a man with options. That's a man with thirteen ways to be anxious.
 
