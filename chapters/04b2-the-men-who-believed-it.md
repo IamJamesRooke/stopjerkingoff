@@ -1,10 +1,10 @@
 # The Woman Who Says Your Name {#the-woman-who-says-your-name}
 
-Some men will tell you theirs is different. *She's not a video. She knows me. She says my name.*
+Some men will tell you the woman on their screen is different. *She's not a video. She knows me. She says my name.*
 
-One man sends money to a woman who plays video games on a live stream, so she'll say his name out loud. The gamer says it. Then she says the next man's.
+One man sends money to a woman who plays video games on a live stream, so she'll say his name out loud. She says it. Then she says the next man's.
 
-Maybe you've never paid a woman online a dime. What these men are buying, you've reached for too.
+Maybe you've never paid a woman online a cent. What these men are buying, you've reached for too.
 
 ## The man who never asked for a photo {-}
 
@@ -12,7 +12,7 @@ In 2025 the magazine VICE interviewed a woman who sells pictures of herself onli
 
 > "He rarely asks for nudity. He sends voice notes asking how I'm doing and just wants to connect."
 
-He wasn't buying sex. He was paying a stranger to ask how his day went. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid.
+He wasn't buying sex. He was paying for somebody to talk to. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid.
 
 ## Who's typing {-}
 
@@ -20,7 +20,7 @@ He may not have been saying it to her at all.
 
 In 2024 the news agency Reuters found that many of the top women on sites like hers don't write their own messages. Agencies hire people to type as the woman. They're called chatters, and many work in low-wage countries. In 2026 the BBC spoke to one, a woman paid under two dollars an hour to pretend to be a model. "Technically, I'm scamming them," she said.
 
-So picture it. He records his heart into a voice note at midnight. Somewhere far away, somebody earning under two dollars an hour listens to it between sales.
+So picture a man like him. He records his heart into a voice note at midnight. Somewhere far away, somebody earning under two dollars an hour listens to it between sales.
 
 ![](images/illustrations/believed-the-chatter.png){.illustration width=80%}
 
@@ -50,7 +50,7 @@ That wish is good. It's the best thing in this whole sad business. It just can't
 
 If this is you, add up what you've paid this year. Then ask what it bought you. There's no shame in the sum. Stop paying, and that wish is free to go where it belongs. To your wife, or to the woman you haven't met.
 
-Now say you never open another site. One lie is still waiting for you, in the dark, with no screen at all.
+Now suppose you never open another site. One lie is still waiting for you, in the dark, with no screen at all.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). This file was The Men Who Believed It (James called that chapter the weakest twice). It is now The Woman Who Says Your Name. ONE LIE, in the reader's words: 'She's different. She knows me.' Built from the married man and the chatters here, 'The woman who says his name' in The Screen, and the machine girlfriend. Cold readers asked that lonely men not be mocked: 'They aren't fools. They're lonely, and somebody found a way to bill them for it.' Parked (previous text saved whole in editorial/PARKING.md): the price-list frame; 'First it takes the fun'; the Florida embezzler ('for a few' is not the reader); the bill-cancelled close with Dr. Scratchmore. 'It costs me nothing' is now the lie of a Part Four chapter. Drawings no longer used here: believed-money-into-the-phone, believed-bill-cancelled, believed-let-them-yell, screen-the-chatters. The source notes of the old file are carried over below; check every figure and quotation against its page before print. -->
 
@@ -69,3 +69,5 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- CARRIED OVER from chapters/04b2-the-men-who-believed-it.md (some items below are no longer quoted in the body):  2026-11-30 (James: remind him he isn't even talking to her). In 'your wife's place': hired chatters, no nationality as the punchline. Sources: Reuters (Andrew R.C. Marshall, Jason Szep, Linda So), 'OnlyFans porn juggernaut fueled by a deception', July 2024, read as republished at https://interaksyon.philstar.com/trends-spotlights/2024/07/31/280757/onlyfans-porn-juggernaut-fueled-by-a-deception/ (chatters often hired by agencies managing top creators; many in the Philippines, low-wage countries in Europe and parts of the US). BBC (Chris Vallance), "'Icky and heartbreaking': The $2 per hour worker behind the OnlyFans boom", 11 March 2026, read as republished at https://www.aol.com/articles/icky-heartbreaking-2-per-hour-000445310.html ('earning under $2 per hour'; 'Technically, I'm scamming them, because I'll be sending all those photos and videos to them, and I'm just after the sale', quoted in part). The text does not claim this particular woman used chatters ('may not'). In 'your heart': the app has no person behind it, only a program from a company that earns when men return. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): The gamer who says his name moved from 'Who's typing' (where nobody types) to the top, so the title pays off in the first minute. 'It's a river of cash' and the seven-billion figure cut and parked (a number about an industry between two human stories; no source note on file). Sources named as the BBC already was: VICE (2025 interview), Reuters (2024 chatters; 2023 app change), per the source notes above. Machine girlfriend reworded so it doesn't read as the product's own pitch ('only a computer program'; 'changed in other ways too' cut). Overpromise fixed: 'the closeness goes back where it belongs' became 'that wish is free to go where it belongs'. Read-aloud: a spoken cue before the block quote; 'chatters' explained in a sentence of its own; 'There never was a her' unknotted; 'under two dollars' said the same way twice; second 'keep reading anyway' plea in two chapters cut. STILL TO CHECK against the pages: that the big spender was married; 'The person I knew is gone' and its speaker. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only. FACT FIX: 'paying a stranger to ask how his day went' contradicted the quote above it (he asks how she is doing); now 'paying for somebody to talk to'. 'theirs' and 'The gamer' named by ear. 'So picture a man like him' (midnight is our picture, not the source's). 'say' became 'suppose'; 'a dime' became 'a cent'. STILL TO CHECK against the pages, as in round 1: that the big spender was married; who said 'The person I knew is gone'; the BBC 2026 quote and wage. Log: editorial/devil-merge/review/r2/a-EDIT.md. -->

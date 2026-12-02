@@ -32,15 +32,15 @@ You weren't born numb. You were trained, one step at a time, and every step was 
 
 Somebody puts something shocking on a stage. People gasp. Ten years later it's wallpaper, so the next act has to go further to get the same gasp.
 
-One example. In 1989 the pop star Madonna released a music video with burning crosses in it. She had wounds on her hands like the wounds of Jesus on the cross. The Vatican condemned it. Pepsi had paid her five million dollars for a commercial, and after the protests it pulled the commercial off the air.
+One example. In 1989 the pop star Madonna put burning crosses in the music video for a new song. The Vatican condemned it. Pepsi had paid her five million dollars to sing that song in a commercial, and after the protests it pulled the commercial off the air.
 
-In 2023 Pepsi aired that same commercial again, and nobody blinked. The company that ran from her in 1989 now wanted to be seen with her.
+In 2023 Pepsi aired the same commercial again, and nobody blinked.
 
-The song hadn't changed in thirty-four years. The audience had. You don't have to care about crosses. Just notice the size of the gasp.
+Nothing in it had changed in thirty-four years. The audience had. You don't have to care about crosses. Just notice the size of the gasp.
 
 ![](images/illustrations/dirty-house-the-shock-ladder.png){.illustration width=80%}
 
-Paul, the apostle, had a word for people this happens to. He wrote that they had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
+Paul, who wrote a good part of the New Testament, had a word for people this happens to. He wrote that they had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
 
 ## "Everybody does it" {-}
 
@@ -56,11 +56,11 @@ So take the sentence apart. It's normal. Everybody does it. Even my doctor says 
 
 Now the doctor. That part comes with a white coat, so it sounds the most like a fact.
 
-Take the medical part as true. Medicine says it doesn't hurt your body, and this book won't argue.
+Say your doctor is right about your body. This book won't argue with him.
 
 But the doctor answered a question you never asked. You didn't ask, "Will this damage me?" You asked, "Why can't I stop? And why do I feel like a smaller man afterward?"
 
-A blood test can't answer that. So keep your doctor, and listen to him about your body. Just don't take "it won't harm your prostate" for "it's doing you good".
+A blood test can't answer that. So keep your doctor, and listen to him about your body. Just don't take "it won't harm you" for "it's doing you good".
 
 The world goes a lot further than your doctor ever did. Picture a man with a rash. He goes to a doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!"
 
@@ -80,11 +80,11 @@ The same thing happens to a man who stops feeding the Little Monster. Many men w
 
 Nobody had to scrub the world for them. They just stopped breathing it in on purpose.
 
-You don't have to hide from the world, and you don't have to fight it. Just do one thing as you go about your week. Sniff. Notice what's on the screen in the restaurant, and the ad before the video. One sniff is enough. You don't lean in. Ask whether your grandfather would have called it normal.
+You don't have to hide from the world, and you don't have to fight it. Just do one thing as you go about your week. Sniff. Notice what's on the screen in the restaurant, and the ad that plays before the weather. One sniff is enough. You don't lean in. Ask whether your grandfather would have called it normal.
 
 ![](images/illustrations/dirty-house-door-open-fresh-air.png){.illustration width=80%}
 
-That's what the world told you. Now catch yourself saying it, in your own voice, at the end of a bad day.
+That's the world's line. The next one you say yourself, in your own voice, at the end of a bad day.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). This chapter now merges The Dirty House, My Doctor Says It's Okay and the 'normal' half of The Lies About the Hand. ONE LIE, in the reader's words: 'It's normal. Everybody does it. Even my doctor says it's healthy.' Previous text of all three files is saved whole in editorial/PARKING.md. Parked: Lot in Sodom (a hard story to tell briefly and cleanly) and its drawing; Jeremiah; the Ephesians 4:19 epigraph (the word 'callous' is kept in place); the video-game item; the Paris Olympics paragraph (dated, and disputed); the medical-history run (1851, 1973, 2013), 'Which experts?', 'Experts have monsters too' and both surveys (one clean turn does the work: he answered a question you never asked; the run attacked experts as people); 'I'm not doing anything wrong' (Stolen Water owns it); 'It's natural' and the pigs; 'It keeps you out of worse trouble'; the quiet pulpit. 'The opposite lie' (superpowers, the retracted study) is saved for The Counter in Part Five. Mud on Purpose is parked whole (James asked for it on 11-26; its lie keeps no man in the habit, and its named acts will date). Drawings no longer used: dirty-house-lot-lingers, film-which-experts, film-weathervane, doctor-experts-have-monsters-too, worlds-lies-pigs-eat-trash, worlds-lies-armor-for-a-pipsqueak (free for The Counter). The source notes of the old Dirty House file are carried over below; check each against its page before print. -->
 
@@ -99,3 +99,5 @@ SOURCES:
 - The list in 'The house you live in' describes kinds of content, not specific named works. The video game line refers to GTA VI (2026), named in the next chapter. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): FACT FIX: the burning crosses were in the music video, not in the Pepsi commercial, so 'Nothing on the tape had changed' proved nothing. Now: Pepsi ran from her in 1989 and wanted to be seen with her in 2023; 'The song hadn't changed in thirty-four years. The audience had.' A plain reason added for the reader who doesn't care about crosses ('Just notice the size of the gasp'). Slaughterhouse paragraph cut and parked (the cat house, the gasp ladder and the callus already show it). The list is three items: the altar video (offends only a believer, and the Madonna story covers it) and the teen drama (a search prompt) cut and parked; the halftime item shortened and given 'football'. Dr. Scratchmore's beat and drawing MOVED HERE from The File on You, under the doctor lie, with a line that keeps the real doctor apart from him; flagged for James. 'the world carries into it' became 'drifts into it' (nothing but the man carries in this book's house). By ear: the sentence is restated before it's taken apart; 'Now the doctor' replaces a line that leaned on the unheard heading. 'common turns out to mean your nose gave up' (didn't follow) fixed. 'That's the whole story of the spray' (it isn't) fixed. 'One sniff is enough. You don't lean in' guards the sniff exercise. The grandfather stays here; the peep show no longer belongs to his day. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only. The book no longer states 'Medicine says it doesn't hurt your body' in its own voice; it grants the doctor his point and moves on. Madonna run tied to one song and one commercial and cut by a third (the wounds and 'the company that ran from her' parked). 'the ad before the video' became 'before the weather'. 'the apostle' explained in place. Closing hook no longer an order with an unclear 'it'. Log: editorial/devil-merge/review/r2/a-EDIT.md. -->

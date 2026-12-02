@@ -44,7 +44,7 @@ A man says afterward that the habit "came back." Nothing came back. He picked up
 
 ![](images/illustrations/just-once-he-picked-up.png){.illustration width=80%}
 
-If that's your story, it's no verdict on you. It's how the caller works on every man. Now you know the trick.
+If that's your story, it's no verdict on you. It's how the lie works on every man. Now you know the trick.
 
 ## What answering buys {-}
 
@@ -52,11 +52,11 @@ If the Little Monster is still hungry, answering buys a few minutes of quiet. It
 
 If he's long since starved quiet, there's no itch to relieve. The man gets a few seconds, then ten flat minutes, and feels like a fool. The flatness is so grim that he's sure nothing this miserable could hook him again.
 
-It already has. Within a day or two the pull for another one arrives. The caller got through, and now he's ringing again.
+It already has. Soon enough the pull for another one arrives. The man woke the caller, and now the phone is ringing again.
 
 ## The only size it sells {-}
 
-If answering buys so little, why does anyone answer? Because of what you hear while it rings. The caller himself can't say a word. He's only an itch, and all he can do is ring. The talking is the devil's, in your own voice. "Go on, pick up. Just this once." Call him the Liar if you'd rather. The pitch doesn't change.
+If answering buys so little, why does anyone answer? Because of what you hear while it rings. The caller himself can't say a word. He's only an itch, and all he can do is ring. The talking is the devil's. Call him the Liar if you'd rather. He talks in your own voice. "Go on, pick up. Just this once." The pitch doesn't change.
 
 The pitch is always about one special time. The one after a week away on business. The one after the fight. The one you've "earned".
 
@@ -67,6 +67,10 @@ Get this fixed in your mind. **JUST ONCE DOES NOT EXIST.** It's a chain, and eac
 ![](images/illustrations/just-once-the-chain.png){.illustration width=80%}
 
 So never picture the single, harmless time. See the whole chain. Thousands of secret nights, and the flat ten minutes after every one. A secret carried into every room you walk into.
+
+A man who got out called porn "just a poisoned cookie." Just once is the same cookie. You've seen it's poisoned. There's nothing to fight. You just don't eat it.
+
+![](images/illustrations/just-once-poisoned-cookie.png){.illustration width=80%}
 
 ## Let it ring {-}
 
@@ -85,19 +89,13 @@ There's one difference between you and that woman, and it's all in your favor. H
 
 Nobody ever went back because the itch was unbearable. It isn't. Men go back because they believe "just once" will buy some peace. It buys another round of calls.
 
-A man who got out called porn "just a poisoned cookie." Just once is the same cookie. The willpower man stands in front of it, telling himself not to take it. You've seen it's poisoned. There's nothing to fight. You just don't eat it.
-
-![](images/illustrations/just-once-poisoned-cookie.png){.illustration width=80%}
-
 The Bible puts it as a promise. James, one of the first leaders of the church, wrote: "Be subject therefore to God. Resist the devil, and he will flee from you." Notice the order. First a man puts himself in God's hands. Then he resists, and to resist here is to stand, not to argue. The devil is the voice telling him to pick up. Leave that voice talking to nobody, and it goes.
 
 The plain version needs no verse. A caller who's never answered has nothing to learn. He rings less and less, and then he stops.
 
-None of this starts tonight. Until the final step of this book there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. Nobody here is stopping you. Two things don't wait for the final step. If the pet has already gone quiet in your house, don't ring him up on this book's account. And anything that hurts another person stops today.
+The four instructions aren't for tonight. They're for the day you give your answer, at the final step of this book. Until then there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. Nobody here is stopping you. Two things don't wait for the final step. If the pet has already gone quiet in your house, don't ring him up on this book's account. And anything that hurts another person stops today.
 
-The four instructions are for the day you give your answer.
-
-That No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once.
+On the day of your answer, the No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once.
 
 The smallest "once" of all takes two seconds, and it's the one that gets most men.
 
@@ -216,3 +214,5 @@ The smallest "once" of all takes two seconds, and it's the one that gets most me
 <!-- 2026-12-02 DEVIL MERGE (James approved): "The old lie does his talking" is now the devil, with the plain name beside him. The James 4:7 passage is unchanged. Before and after: editorial/devil-merge/CHANGES.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Part Five editor; log in editorial/devil-merge/review/r1/p5-EDIT.md. THE CALLER SQUARED WITH THE MAP (the pet can't talk): the pet rings, the devil talks, you pick up. The Little Monster is handed a telephone he 'can't say a word into'; all he can do is make yours ring. 'Nagging' became 'ringing'; 'his only weapon is a whine' became 'the ring'. The talking ('Go on, pick up. Just this once') is the devil's, in the man's own voice, with 'Call him the Liar if you'd rather' kept beside it; 'it offers one night' became 'the Liar... he offers'. The four bullets now speak only of the woman's pursuer (who can argue), and one turn after them puts the reader's caller in his place: 'The pet rings. The Liar does the arguing, in your voice.' JAMES 4:7 now lands on the devil (the voice), not on the pipsqueak: 'to resist here is to stand, not to argue' replaces 'That's no call to wrestle' (which a churchgoer hears against Ephesians 6:12), and the cookie's 'You don't have to resist it' became 'There's nothing to fight' so the book and the verse don't disagree ten seconds apart. THIRD PICK-UP: the calls stopped long ago, so 'this time nobody rings. He dials the number himself.' POLICE line moved out of the list (it read as de Becker's and as an instruction to the reader) to the paragraph on how she and the reader differ; it stays glued to her. 'None of that is her fault' untouched. COOKIE attribution made honest: he said it of porn. GUARDS on the permission line: no vow, no counter, no test (was 'nobody's keeping score', heard as 'God isn't looking'); if the pet has gone quiet, don't ring him up on this book's account; anything that hurts another person stops today. 'He rings a little less each day' became 'less and less' and is no longer credited to de Becker. -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only. 'None of this starts tonight' landed straight after 'Resist the devil'; the guard paragraph now opens 'The four instructions aren't for tonight' and the later repeat is cut. The poisoned cookie and its drawing MOVED out of the tail to the end of 'The only size it sells', and 'the willpower man' (a new, unexplained character) cut from it; both reviewers would cut the whole paragraph, flagged for James because the drawing would go with it. 'The caller got through' (he had dialed himself) became 'The man woke the caller'. 'Call him the Liar' moved beside 'the devil' so 'him' can't be the pet. The pet no longer has a 'trick'. 'Within a day or two' became 'Soon enough'. Log: editorial/devil-merge/review/r2/a-EDIT.md. -->
