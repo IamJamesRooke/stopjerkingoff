@@ -82,6 +82,10 @@ Who's in charge of it? You said "never again", and you were back by Tuesday.
 
 Jesus had the word for it. He was arguing with men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave.
 
+You've never been owned, so spell it out. A slave doesn't decide when he goes to bed. Somebody else decides where he goes and what he does with his night. When the master calls, he drops whatever's in his hands and comes.
+
+Now look at your own week. A bang from upstairs at eleven, and the movie's paused. A bang while you're in the shower, and you're up the stairs with a plate. You meant to be asleep by midnight, and it's two. Who decided that?
+
 Men call it the habit, and so will this book. Just don't forget it's a master.
 
 And here's the master's whole grip. The slave thinks his master is his comforter.
