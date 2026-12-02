@@ -52,7 +52,7 @@ No wonder it feels unbeatable. No wonder you decided the fault was in you.
 
 ## It was never your willpower {-}
 
-Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room, with no reach at all. You could punt him halfway down a football field.
+Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room, with no reach at all. You could punt him like a football, all the way down the field.
 
 ![](images/illustrations/empty-house-punt.png){.illustration width=80%}
 
