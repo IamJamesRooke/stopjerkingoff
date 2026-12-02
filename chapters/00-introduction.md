@@ -37,15 +37,11 @@ You know his menu.
 - Every time you masturbate to pixelated women.
 - Every "last one" in a private window, with eleven tabs still open.
 - Every sex scene you rewind in a show you swear you watch for the plot.
-- Every yoga instructor you follow online, and you've never touched a mat.
-- Every pinch-zoom on a beach photo of a woman you went to high school with.
 - Every wandering eye toward the girl at the gym, while you pretend to check your form in the mirror.
 - Every rerun of that night with your ex, screened in the shower.
 - Every "you up?" to the woman you know damn well is no good for you.
-- Every right swipe from the toilet seat, on women you'll never message.
-- Every ten bucks a month to a woman online who calls three thousand subscribers "babe".
-- Every fire emoji under her selfie, handing your power to somebody who just wants the attention.
-- Every vodka soda you buy a stranger, just to see how far it gets you.
+- Every right swipe on a dating app, from the toilet seat, on women you'll never message.
+- Every ten bucks a month to a stranger online who calls three thousand subscribers "babe".
 - Every woman you bring home, then lie there faking sleep until she finds her shoes.
 
 That's his dinner. All of it.
@@ -56,7 +52,7 @@ The "pleasure" you get is the silence. It's him shutting up. It's a car alarm do
 
 But the silence never lasts. He got fed, so he got a little fatter, and now he wants MORE. He's up there stomping on the floor again.
 
-You know the solution. Stop carrying his dinner up. Starve the little pest, then throw his ass out!
+You know the solution. Stop carrying his dinner up. Throw his ass out the front door, and let the little pest starve outside!
 
 ![](images/illustrations/intro-carry-him-out.png){.illustration width=80%}
 
@@ -101,17 +97,15 @@ The world sells them. You repeat them, and you add a few of your own. But somebo
 
 He's out in the yard, under your window. The Bible calls him the devil. Jesus called him a liar and the father of lies. He has no key to your house and no hands in it. All he's got is a voice.
 
-So he throws it. You've seen a ventriloquist. He's the man on stage with a dummy on his knee. He talks, and the dummy seems to speak. The devil does that trick on you. His voice comes up through your window and lands in your head, sounding just like you.
-
-*Go on. You've earned it. Just tonight.*
+So he throws it. You've seen a ventriloquist. He's the man on stage with a puppet on his knee. He talks without moving his lips, and the puppet seems to speak. The devil does that trick on you. His voice comes up through your window and lands in your head, sounding just like you. It says, *Go on. You've earned it. Just tonight.*
 
 The devil writes the first draft. You sign it.
 
 Don't believe in a devil? Call him the Liar. The lies are real either way, and somebody gets paid every time you believe one.
 
-Don't be scared of him, either. He's a cheap act. Look out the window, and you'll catch his lips moving.
+Don't be scared of him, either. He's a cheap act. All he can do is talk. Look out the window, and you'll catch his lips moving.
 
-And the pipsqueak upstairs? He's the devil's pet. The devil can't even feed his own pet. He has to talk you into it.
+And the pipsqueak upstairs? He's your own itch. The devil didn't make him. He just keeps him as a pet. The devil can't even feed his own pet. He has to talk you into it.
 
 The pet bangs. The devil talks. You carry the plate.
 
@@ -133,7 +127,7 @@ Save your grit for something that deserves it. There are things to build and chi
 
 ## While you read {-}
 
-Throw him out, but not yet. He goes out near the end of the book, and not before.
+Not yet, though. He goes out near the end of the book, and not before.
 
 Here's how it'll go. You'll say one plain No, out loud, to that voice under the window. Then you'll put the plate down, pick up the pest, and carry him out the front door. He can bang on the door and rattle the windows. He can ring the old telephone in the hall. Nobody's answering. With no room to come back to and no dinner coming, he starves.
 
@@ -143,7 +137,7 @@ Until then, two rules.
 
 Feed him as much as you like. Give in to every tantrum. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it. You're waiting on a dirty, sulking little freeloader, and he's treating you like his slave. And listen for the sentence that sent you up the stairs. Whose voice was that?
 
-That's not an order. Nobody's telling you to sin. If you've already stopped, stay stopped. If you pray, keep praying. And if your lust is hurting someone else, that part stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law. If you're married, it covers every woman who isn't your wife: the flirting, the texts, the meeting up. Those can't wait.
+That's not an order. Nobody's telling you to sin. If you've already stopped, stay stopped. If you pray, keep praying. And if your lust is hurting someone else, that part stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law. If you're married, it covers every woman who isn't your wife: the flirting, the texts, the meeting up. Those can't wait. And if you're married, don't tell yourself the rest is harmless to her. It isn't. You'll deal with it near the end of this book, and you'll tell her.
 
 **Second, don't skip chapters.** Read them in order. Each chapter catches one lie. Skip one, and that lie is still talking when you reach the end.
 
@@ -248,3 +242,4 @@ SOURCES (Introduction): every quote below is from the research files; check each
 <!-- 2026-12-02 JAMES'S CALLS: Decision 1: 'a girl from high school' became 'a woman you went to high school with'. Decision 2: 'If you pray, keep praying.' added after 'stay stopped'; the married man added to the stops-today list ('If you're married, any other woman you flirt with, text or meet.'). Nothing else touched. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-02 ONE GESTALT (James lifted the lock: 'Everything from start to end must be one gestalt'). The Introduction now sets up what the book delivers. Added 'Who's doing the talking': the devil as father of lies and ventriloquist under the window, with no key and no hands; the skeptic's line; the pet; 'The pet bangs. The devil talks. You carry the plate.'; he writes, you sign. Added to 'Put down the sword': the swept, empty house in one paragraph (force him out while you still believe he pays rent, and he waits on the front step). 'While you read' now previews the final No: one No out loud to the voice, plate down, carry him out the front door, he bangs and rings the phone outside and starves. 'Part of you believes a lie' became 'you believe a lie' (no second liar). The rules gained 'listen for the sentence that sent you up the stairs'. The closing scene gained the devil writing tomorrow night's line. Everything else, including James's lines and the menu, is untouched. -->
+<!-- 2026-12-02 SERMON-NOTES PANEL (four cold lenses: Boss/Performer, Steady One/Pastor/Children, Analyst/Skeptic/Second-Language, Listener/Accuser; reports in /mnt/project-files/editorial/gestalt/review/). Fixes applied where two or more lenses agreed or the Pastor or Accuser flagged; see CHANGES in that folder. -->

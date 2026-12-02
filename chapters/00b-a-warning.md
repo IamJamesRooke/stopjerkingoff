@@ -50,17 +50,17 @@ Picture that life. What do you see?
 
 Most men see the same thing. They see themselves awake at one, at two, at three, with the banging going on and on overhead. They see a brutal day with nothing waiting at the end of it. They see a Friday night alone on the couch, with nothing to reach for. And they see that going on until they're eighty.
 
-The same voice painted that picture for you. And the picture's wrong. Banging that never gets an answer dies down. A starved pest can't bang forever.
+The same voice painted that picture for you. And the picture's wrong. Banging that never gets an answer dies down. It takes a while, but a starved pest can't bang forever.
 
-If you've tried and failed a hundred times, the picture looks proven. One man wrote that he had failed so often he sometimes wondered whether God's grace for him had run out.
+If you've tried and failed a hundred times, the picture looks proven. One man wrote that he had failed so often he sometimes wondered whether God's grace for him had run out. Grace means kindness you haven't earned.
 
-It hasn't. Jesus told a story about a man who failed that badly. It's the one people call the prodigal son, and you don't have to believe to follow it. A son blew his whole inheritance and ended up feeding pigs, so hungry he eyed their slop. In that pigsty he came to himself. He got up and walked home, and his father ran down the road to meet him.
+It hasn't. Jesus told a story about a man who failed that badly. It's the one people call the prodigal son, and you don't have to believe to follow it. A son blew his whole inheritance and ended up feeding pigs, so hungry he eyed their slop. In that pigsty he came to himself. He got up and started home. While he was still a long way off, his father ran down the road to meet him.
 
-You're not a hopeless case. A ninety-day streak proves you're strong. Losing it proves strength was never the problem. Fear was.
+You're not a hopeless case. Every streak you ever held, three days or ninety, proves you're strong enough. Losing it proves strength was never the problem. Fear was.
 
 ## No scares, no superpowers {-}
 
-Fear is what keeps you here, so this book won't add any. No horror stories about your hormones or your hairline. Doctors say masturbation doesn't damage your body, and I won't argue with them. If fear worked, you'd have stopped years ago.
+Fear is what keeps you here, so this book won't add any. No horror stories about your hormones or your hairline. Doctors say masturbation doesn't damage your body, and I won't argue with them. This book isn't about your body. If fear worked, you'd have stopped years ago.
 
 Nobody's selling superpowers either. No deeper voice, no glowing skin, no women turning their heads. You get something plainer. You get your evenings back, and your attention, and your word.
 
@@ -109,3 +109,4 @@ It will be easy.
 <!-- 2026-12-02 (James: 'Something off about that first chapter'). After the new Introduction the chapter answered 'why do you start again?' twice: first with the voice under the window (day three), then with 'It isn't desire. It's fear.' Now one answer: the voice wins because it has you afraid, and it painted the picture of life without the habit. -->
 
 <!-- 2026-12-02 (James: everything is your call): the middle no longer re-covers the Introduction. Cut: the two-lie list ('I'll go crazy if I don't', 'That's just how men are'), 'Each of those lies sends you up the stairs with a plate', 'The pest eats only what you carry up. Stop carrying', and 'You were handed a method that almost never works, and that method was the sword'. What's left moves forward: fear is what brings you back, and unanswered banging dies down. -->
+<!-- 2026-12-02 SERMON-NOTES PANEL (four cold lenses: Boss/Performer, Steady One/Pastor/Children, Analyst/Skeptic/Second-Language, Listener/Accuser; reports in /mnt/project-files/editorial/gestalt/review/). Fixes applied where two or more lenses agreed or the Pastor or Accuser flagged; see CHANGES in that folder. -->

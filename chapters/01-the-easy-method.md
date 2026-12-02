@@ -20,8 +20,6 @@ Ask what that knot was. Part of it was the day. Part of it was the Little Monste
 
 You fed him, and the banging stopped. That was the whole reward. The day is still there, and so is the email you didn't answer.
 
-The man who never started has hard days too. He walks in the door with one sack of rocks on his back. You walk in with two, and you call it a treat when you drop one.
-
 Picture a man who wears shoes two sizes too small, all day, for the joy of yanking them off at night. Would you call that a benefit of the shoes?
 
 ![](images/illustrations/easy-method-tight-shoes.png){.illustration width=80%}
@@ -50,7 +48,7 @@ Your reasons work the same way. They say you *ought* to give something up. So yo
 
 ## Three questions {-}
 
-Put your reasons for stopping on a shelf. All of them, the good ones and the godly ones too. You'll take them down again later, when nobody can beat you over the head with them.
+Put your reasons for stopping on a shelf. All of them, the good ones and the godly ones too. They're true. They just never got you out. You'll take them down again later, when nobody can beat you over the head with them.
 
 In their place, look straight at what you do and ask three questions.
 
@@ -58,7 +56,7 @@ In their place, look straight at what you do and ask three questions.
 2. **Do I actually enjoy it?**
 3. **Why am I doing this to myself?**
 
-Start with the first, because it settles the other two. What's the habit doing for you? Nothing. The porn does nothing. The hand does nothing. The rest of this book proves it.
+Start with the first. What's the habit doing for you? Nothing. The porn does nothing. The hand does nothing. Don't take my word for it. Judge it by your own nights. Once the answer is nothing, the other two answer fast. Do you enjoy it? Ask yourself ten minutes after. Why do it? Because you believed a lie.
 
 Get that exactly right. This isn't the old line that the costs are bigger than the benefits. Every man knows that already, and it has never helped him. There are no benefits.
 
@@ -76,17 +74,17 @@ Then there's everything else it's supposed to give you.
 - The thrill of something new.
 - The feeling of being wanted.
 
-Each one is a tight shoe. The relief is only the pinch stopping. Each one gets its turn. The bargains get their turn too, the "at least it's not porn" kind. So does lust, the wider appetite behind the habit, the one that has you thinking with the wrong head.
+Each one is a tight shoe. The relief is only the pinch stopping. Each one gets a chapter of its own, and so do the bargains, the "at least it's not porn" kind. So does lust, the bigger appetite behind the habit.
 
 ## What to do tonight {-}
 
 Tonight, do three things. None of them is "try harder".
 
-1. **Call off the war.** You have the rule already. No quitting while you read, no vows, no streaks, no cutting down. Add one thing tonight. Stop hating yourself. It never helped once.
-2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, go up with your eyes open. Notice who's giving the orders.
+1. **Call off the war.** No quitting while you read: no vows, no streaks, no cutting down. Add one thing tonight. Stop hating yourself. It never helped once.
+2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, go up with your eyes open. Notice who's giving the orders. Anything that hurts another person still stops today.
 3. **Keep reading, in order.** The length costs you nothing, because nobody asks you to stop before the end. An hour a night finishes it in under a week, but a chapter or two a day is plenty.
 
-Whatever happens while you read, keep reading.
+However often he bangs, keep reading.
 
 The stopping comes once, near the end, with a plain No you'll be glad to say. It's not the old vow. The old vow was a promise made on your own strength, before you understood the trap. This one you'll say with your eyes open. If you pray, you'll say it leaning on God.
 
@@ -156,3 +154,4 @@ Before any of that, a fair question. Who's telling you this?
 <!-- 2026-12-02 JAMES'S CALLS: Decision 3: 'That's real. It's the bait, and you'll see the hook under it.' became 'Bait always does. You'll see the hook under it.' Decision 4: 'and nobody has to know' cut (read as a promise of secrecy, against The Locked Door); pace line added: 'but a chapter or two a day is plenty.' Nothing else touched. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-02 ONE GESTALT (James lifted the lock): 'part of you goes on believing' became 'you go on believing' (no second liar inside); the No is now said to the old liar under the window, matching the Introduction and The Final Step; 'at the end' became 'near the end'. -->
+<!-- 2026-12-02 SERMON-NOTES PANEL (four cold lenses: Boss/Performer, Steady One/Pastor/Children, Analyst/Skeptic/Second-Language, Listener/Accuser; reports in /mnt/project-files/editorial/gestalt/review/). Fixes applied where two or more lenses agreed or the Pastor or Accuser flagged; see CHANGES in that folder. -->
