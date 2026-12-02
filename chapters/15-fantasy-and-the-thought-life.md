@@ -4,13 +4,13 @@
 
 This room has no porn in it. It has a phone.
 
-Take a man who's quit porn, and means it. He's drawn a red line, and he stays on the safe side of it. Trouble is, the safe side of that line holds every feed a phone can show. Not one picture in it trips a filter.
+Take a man who's quit porn, and means it. He's drawn a red line, and he stays on the safe side of it. Trouble is, the safe side of that line holds every feed a phone can show. Not one picture in it sets off a filter.
 
 You know how the evening goes. "I won't look at porn. I'll just scroll for a bit."
 
 Your cousin's dog. A meme. A guy selling knives.
 
-Then her. A girl you sort of knew in high school, posing in a bathroom mirror.
+Then her. A woman you sort of knew back in high school, posing in a bathroom mirror.
 
 You know what happens next. The second look. The zoom. A tap to see the other nine pictures. Forty minutes later you're in the bathroom. Or you go to bed proud of yourself and wide awake.
 
@@ -34,49 +34,59 @@ Here's a different reaction. Try it next time, before the second look. Ask the w
 
 **Why are you doing that?**
 
-Look at the picture again. This time look at her, not at the body. What is she doing?
+Go back to the woman in the bathroom mirror. This time look at her, not at the body. What is she doing?
 
-She's standing in a bathroom, alone, holding a pose for a phone. The caption says she's living her best life. The picture took her an hour. She's somebody's daughter. Maybe she's hoping strangers will tell her she's worth something. You can't know that. You do know she's a person.
+She's standing in a bathroom, alone, holding a pose for a phone. The caption says she's living her best life. The picture may have taken her an hour. She's somebody's daughter. Maybe she's hoping strangers will tell her she's worth something. You can't know that. You do know she's a person.
 
 Don't blame her for the picture. She grew up in the same world you did, and it taught her what gets attention.
 
-Notice what just happened. A minute ago she was material. Now she's a person. The devil's pitch can't survive that switch. The whole pitch needs her to be a picture.
+Notice what just happened. A minute ago she was a picture. Now she's a person. "Looking is free" was the devil's line, said in your voice. It can't survive that switch. It only works while she's a picture.
 
 ## Picture him trying it {-}
 
 Now take the pose itself, and give it to the Little Monster.
 
-Picture him in front of the mirror. Lips pushed out. Belly sucked in, then popping right back out. One hip cocked. Hair slicked down with something you don't want to ask about. He still reeks like cheese left to rot in a car in midsummer.
+Picture him in front of the mirror. Lips pushed out. Belly sucked in, then popping right back out. One hip stuck out. Hair slicked flat with bacon grease. He still reeks like cheese left to rot in a car in midsummer.
 
 ![](images/illustrations/why-monster-duck-face-selfie.png){.illustration width=80%}
 
-That's the hunger with the filter off. The pout was never the point. Feeding him was.
+That's the hunger with the filter off.
 
-Pity can't feed him. A second look can. Ask the question, and he gets pity for dinner.
+A second look feeds him. Pity doesn't. Ask the question, and he goes to bed hungry.
 
 ![](images/illustrations/why-scroll-on.png){.illustration width=80%}
 
 ## The first look and the second {-}
 
-Jesus drew the line right there, at the second look. "Everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." He doesn't draw it at the hand, or at any website. He draws it at the gaze.
+Jesus drew his line at the look. "Everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." He doesn't draw it at the hand, or at any website. He draws it at the gaze.
 
-He doesn't say that seeing a beautiful woman is a sin. One man on a quit-porn forum put it well: "Admiration of beauty is not lust, know the difference." The difference is in three small words, "to lust after". That's a look with a purpose. It's the second look, the one you go back for.
+He doesn't say that seeing a beautiful woman is a sin. One man on a quit-porn forum put it well: "Admiration of beauty is not lust, know the difference." The difference is in three small words, "to lust after". That's a look with a purpose. For most men it's the second look, the one you go back for.
 
-If you don't pray, the plain version holds. Noticing a pretty woman costs nothing. The second look is a choice, and it's the one that feeds him.
+If you don't pray, the plain version is this. Noticing a pretty woman costs nothing. The second look is a choice, and it's the one that feeds him.
 
-A word for the man who can't tell which look he gave. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. When you can't tell, call it noticing and move on. Don't confess the same thing twice. This checking has a name, scrupulosity, and a doctor or a counselor can treat it.
+So be honest about the scroll. It's a purposeful gaze pretending to be an accident.
 
-For everyone else, be honest about the scroll. It's a purposeful gaze pretending to be an accident.
+One word for the man who can't tell which look he gave. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. When you can't tell, call it noticing and move on. Don't confess the same thing twice. This checking has a name, scrupulosity, and a doctor or a counselor can treat it.
+
+## The women who are there {-}
+
+The same eye works on the women in front of you. Paul, the apostle, gave a young pastor a rule that's hard to improve on. Treat "the elder women as mothers; the younger as sisters, in all purity."
+
+Stretch it a little, and it covers every woman you'll ever meet. The older ones are mothers. The ones your age are sisters. The young ones are daughters. A man doesn't size up his sister. He's just glad she's there.
+
+![](images/illustrations/mothers-holding-the-door.png){.illustration width=80%}
+
+Try it for a week, and notice how quiet your head gets.
 
 ## Nothing in the room {-}
 
-Ask one question. Is this a gift, with a person at the other end? Or is it a hit you're taking? She isn't in the room. She's light on a piece of glass. Nothing is given, and nobody is kept.
+She isn't in the room. She's light on a piece of glass.
 
 Has the feed ever given you anything but the itch for the next swipe?
 
-You don't have to throw out the phone. Just ask the question before the second look. You'll see a girl in a bathroom, and a pest in the mirror behind her.
+You don't have to throw out the phone. Before the second look, ask her why she's doing that. Ask once, and scroll on. You'll see a woman in a bathroom, and a pest in the mirror behind her.
 
-Take the phone away, and the film moves indoors.
+Take the phone away, and the pictures move inside your head.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'm only looking. Looking is free.' Merges A Scroll Isn't Porn and Why Are You Doing That? The joke lands on the pest, never on her: the fish-kiss and pulled-muscle lines, the captions and the list of things to tell her ('put some clothes on') are parked, with the shirtless man, 'some women do this on purpose' and the pin-up drawing. The scrupulosity paragraph is kept. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -141,3 +151,5 @@ Take the phone away, and the film moves indoors.
 <!-- CARRIED OVER from chapters/04b2c-why-are-you-doing-that.md (some items below are no longer quoted in the body): 2026-11-30 two-reader pass on the Lies part (a 24-year-old believer of the lies; a 38-year-old married atheist). Varied the close. -->
 
 <!-- 2026-12-02 DEVIL MERGE (James approved): "The Big Monster can't survive that switch" is now "The devil's pitch". Before and after: editorial/devil-merge/CHANGES.md. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. ONE QUESTION ONLY: 'Why are you doing that?' The second 'one question' (gift or hit) and 'Nothing is given, and nobody is kept' are cut and parked; the close now names the question and adds 'ask once, and scroll on'. The exercise is done on the book's own woman in the bathroom mirror, not on a live picture ('Look at the picture again' read as an order to take the second look). The devil's one line now has its pitch named: 'Looking is free' was his line, said in your voice (pitch/switch/pitch/picture was a tongue-twister). 'At the second look' is no longer put in Jesus's mouth: he drew his line at the look; 'for most men it's the second look' is the book's gloss. Scrupulosity paragraph kept whole and moved to the end of its section so it no longer splits the verse from 'a purposeful gaze'. 'Girl' is 'woman' twice (she is an adult). 'The picture took her an hour' is 'may have taken'. Innuendo in the pest's hair replaced. 'Pity can't feed him... pity for dinner' contradicted itself; now 'he goes to bed hungry'. Hook now 'the pictures move inside your head' (no film had been named). -->

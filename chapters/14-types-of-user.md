@@ -18,11 +18,13 @@ What the two-week man is really saying is, "I survived two weeks." And if two we
 
 So the man who does it rarely is, in one way, caught more firmly. The relief looks bigger to him, the way water does after a long dry hike. He has less reason to get out, too. It eats less of his week, and the damage hides better. When the gray mood comes, he blames his job, his sleep or his age.
 
-He's usually no stronger than you, either. Something is holding him back, and it isn't strength. It's a wife in the bed, or thin walls, or a fourteen-hour workday, or a tired body. Give him a week alone in a hotel, and watch what he does.
+None of that makes the nightly man safer. He's only deeper in.
+
+He's usually no stronger than you, either. Something is holding him back, and it isn't strength. It's a wife in the bed, or thin walls, or a fourteen-hour workday, or a tired body. Give him a week alone in a hotel, and he's where you are.
 
 ## The line-up {-}
 
-Line the men up, shallow end to deep. You may find yourself in it more than once. Notice that nearly every man has a reason he's not as bad as the next one.
+Line the men up by how deep they're in. You may find yourself in it more than once. Notice that nearly every man has a reason he's not as bad as the next one.
 
 ![](images/illustrations/trap-shallow-to-deep.png){.illustration width=80%}
 
@@ -32,27 +34,21 @@ Line the men up, shallow end to deep. You may find yourself in it more than once
 - **The man who quit porn and kept the hand.** At least, he says, he doesn't watch anything.
 - **The man who keeps it all in his head.** At least, he says, nothing's on a screen.
 - **The man who chases.** He swipes, flatters, pays for dinner and waits. At least, he says, his are real women.
-- **The man who pays.** A monthly fee for one woman's pictures, or a back room in a city where nobody knows him. At least, he says, it's honest.
+- **The man who pays.** A monthly fee for one woman's pictures, or a rented room in a city where nobody knows him. At least, he says, it's honest.
 
 ![](images/illustrations/every-man-one-pit.png){.illustration width=80%}
 
 ## One pit {-}
 
-Jesus told a story about two men who went up to the temple to pray. The first was a Pharisee. The Pharisees were the strictest religious men of that day. He stood and prayed, "God, I thank you that I am not like the rest of men".
+Jesus told a story about two men who went up to the temple to pray. The first was a Pharisee, one of the strictest religious men of that day. He stood and prayed, "God, I thank you that I am not like the rest of men".
 
 Every man in the trap says a version of that prayer.
 
-- "At least I don't look at porn."
-- "At least it's only once a week."
-- "At least it's only in my head."
-- "At least I've never cheated."
-- "At least I've never paid for it."
-
-The second man in the story was a tax collector, a man everyone despised. He compared himself with nobody. He only said, "God, be merciful to me, a sinner!" Jesus said he was the one who went home right with God that day.
+The second man in the story was a tax collector. He took his own people's money for the Roman rulers, and everyone despised him. He compared himself with nobody. He only said, "God, be merciful to me, a sinner!" Jesus said he was the one who went home right with God that day.
 
 ![](images/illustrations/every-man-pharisee-and-tax-collector.png){.illustration width=80%}
 
-If you don't pray, the plain half holds. There aren't really any types. There's one pit, and men are standing at different depths in it. Every one of them is feeding the same Little Monster, and the way out is the same from every depth.
+If you don't pray, the story still holds. There aren't really any types. There's one pit, and men are standing at different depths in it. Every one of them is feeding the same Little Monster, and the way out is the same from every depth.
 
 So stop envying the man who does it less. Stop sneering at the man who does it more. Neither one is the measure of you.
 
@@ -62,11 +58,13 @@ Every "at least" is a room you haven't opened yet.
 
 Shut one room on the Little Monster, and he doesn't leave the house. He picks up his blanket and moves down the hall. So the rest of this walk follows him, one door at a time. The feed. The daydream. The chase. A woman's bed.
 
-A door shuts only one way. You look inside, and you see there's nothing in the room you want.
+There's only one way to shut a door. You look inside, and you see there's nothing in the room you want.
 
-So there's no pressure on this walk. Nobody asks you to leave a room before you've looked inside it. At each door, ask one thing. What has this ever given me?
+So there's no pressure on this walk. You look inside each room from right here, on the page. Two things don't wait, though. If you've already left a room, stay out of it. And anything that hurts another person stops today.
 
-You've already looked inside the first two rooms, the screen and the hand. Say you shut the screen tonight. He picks up his blanket and moves to the next room down.
+At each door, ask one thing. What has this ever given me?
+
+You've already looked inside the first two rooms, the screen and the hand. Say you shut the screen tonight. The next door down is the phone in your pocket.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'At least I'm not him.' Trimmed. Holds the part header, now 'Down the Hall'. Parked: the epigraph (the prayer is quoted in place), the three things to keep in view, the toast speech (I Could Stop Any Time owns it), the four brakes (kept as two sentences), five men of the twelve-man line-up, 'One hit, three strengths' and the forum letters PMO and MO. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -121,3 +119,5 @@ You've already looked inside the first two rooms, the screen and the hand. Say y
 <!-- CARRIED OVER from chapters/14-types-of-user.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): empty 'So' dropped from 'A man in the trap makes two mistakes'. Nothing cut. -->
 
 <!-- CARRIED OVER from chapters/14-types-of-user.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. Cut the second 'at least' bullet list (it repeated the line-up; all four lenses). The blanket-down-the-hall picture is KEPT on purpose (MAP-RULES lets the pet change rooms; The Voice Under the Window has him shuffle down the hall) but is now said once; the closing repeat became the hook to the phone. 'Shallow end to deep' became 'by how deep they're in' so the line-up and the pit are one picture (the drawing trap-shallow-to-deep shows water; see flags). Guards added: more is not safer; look inside each room from the page; if you've left a room, stay out; harm to another person stops today. 'The plain half holds' became 'the story still holds'. Tax collector explained in place. Hotel line no longer sneers at the two-week man. 'Back room' (the pet's address) became 'rented room'. No devil line added here: the part gets its touches in A Scroll Isn't Porn, Only in My Head and She's Real. -->

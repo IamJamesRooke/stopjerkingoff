@@ -6,11 +6,11 @@ He texts one woman all day. He keeps twelve more talking, as backups. He checks 
 
 He'd tell you he's a man with options. He isn't. He's found thirteen ways to be anxious.
 
-If that's never been you, read this for the man you know who's living it. His excuse is that the women are real. Ask what he's talking to them for.
+If that's never been you, read on anyway. What leads him around can lead any man. His excuse is that the women are real. Ask what he's talking to them for.
 
 ## Shopping {-}
 
-You've seen him at the party. He walks in and goes straight to the women. He buys a round, and every glass goes to a girl. Ask him why, and he says, "I'm only being friendly."
+You've seen him at the party. He walks in and goes straight to the women. He buys a round, and every glass goes to a woman. Ask him why, and he says, "I'm only being friendly."
 
 Try a test. Does he buy the men a drink? A generous man is generous with everybody. This man isn't giving. He's shopping, and he knows what's on the list. It's a hit dressed up as a gift.
 
@@ -20,35 +20,37 @@ He calls it friendship. But a friend wants nothing back, and this man is keeping
 
 ![](images/illustrations/chase-favors-in-the-bank.png){.illustration width=80%}
 
-Put the same test to him. Would he do all this for a man? If not, it was never a gift.
+## If she has said no {-}
+
+One of these men needs a plain word. A woman has told him no, and he's still writing to her.
+
+Her no may have come as a slow reply, then "I'm busy this week", then silence. That's a no. Her silence is the answer. If you have to wonder, she's answered.
+
+Stop all contact today. No last message, no apology, no explanation, and no friend sent to ask. Every message since her no has frightened her a little more. Stopping is the one kind thing left to do for her. If you find you can't stop, tell a doctor or a counselor today.
 
 ## The swipe {-}
 
 The chase has a pocket version, and it looks respectable. The dating app.
 
-Wanting a wife is good, and plenty of good marriages began on a phone. But be honest about why you open it. A man looking for a wife reads slowly and writes to one woman. A hungry man swipes. Fifty faces in five minutes, each sorted in half a second, all for the little jolt when one matches.
+Wanting a wife is good, and plenty of good marriages began on a phone. But be honest about why you open it. A man looking for a wife reads slowly and writes to one woman. A hungry man swipes. Fifty faces in five minutes, each one judged at a glance, all for the little jolt when one matches.
 
 A slot machine pays a little, now and then, on no schedule you can learn. That's what keeps a man in the chair. A match is the same jolt.
 
 ![](images/illustrations/chase-slot-machine.png){.illustration width=80%}
 
-And look at who earns. A man who finds his wife cancels. A man who almost finds her pays again. The app's best customer is the man who never quite gets there.
+And look at who earns. A man who finds his wife cancels the app. A man who almost finds her pays again. The app's best customer is the man who never quite gets there.
 
 So the test is simple. Are you looking for a wife, or looking for a hit?
 
 ## The man who wins {-}
 
-One man doesn't lose. He matches, he meets her, and he takes her home. He keeps a number. He wouldn't tell his mother what it is, but he knows it exactly.
+One man gets what he's after. He matches, he meets her, and he takes her home. He counts them. He wouldn't tell his mother the number, but he knows it exactly.
 
 Take his thrill apart. Before each woman, a question hangs over him. Does she want me? Then she says yes, and the question goes quiet. The joy is an alarm shutting off. It lasts about as long as the walk to her door.
 
 ![](images/illustrations/chase-waiting-for-a-result.png){.illustration width=80%}
 
 Then the question comes back, because her yes settled nothing about him. So he needs another woman to ask. What did the fortieth yes tell him that the fourth didn't?
-
-Picture a man at a buffet who stacks plate after plate, because he's afraid he'll never be back. The man who takes every woman who offers isn't the rich man in the room. He's the hungry one.
-
-![](images/illustrations/collector-the-buffet.png){.illustration width=80%}
 
 ## Who's leading {-}
 
@@ -60,29 +62,21 @@ Think of his wanting as a lever sticking out of him. Anyone who grabs it can ste
 
 ![](images/illustrations/led-by-woman-the-lever.png){.illustration width=80%}
 
-The oldest account of that lever is in the Bible, and it's about a man named Samson. He was the strongest man in his country. No army could hold him. His weakness was women, and his enemies knew it.
+One of the oldest accounts of that lever is in the Bible, and it's about a man named Samson. He was the strongest man in his country. No army could hold him. His weakness was women, and his enemies knew it.
 
-He fell in love with a woman named Delilah. His enemies offered her silver to find the secret of his strength. Three times she asked him. Three times he lied, and each time she tried the answer on him, with armed men hiding in the next room.
+He fell in love with a woman named Delilah. His enemies offered her silver to find the secret of his strength. Three times she asked him. Three times he lied. Each time she did to him exactly what he'd said, and the story has armed men hiding in the next room.
 
-Stop and look at him. Three times this woman has tried to hand him over to men who want him dead. He knows it, and he stays. He isn't fooled. He just can't leave.
+Stop and look at him. Three times this woman has tried to hand him over to men who want him dead. He can't have missed it, and he stays. He isn't fooled. He just can't leave.
 
-Then she used the oldest line there is. "How can you say, 'I love you,' when your heart is not with me?" She pressed him daily until he was worn out, and he told her. His strength was tied to a vow to God, and the sign of it was his uncut hair. She put him to sleep on her knees and called a man to shave his head.
+Then she used the oldest line there is. "How can you say, 'I love you,' when your heart is not with me?" She pressed him every day until he was worn out, and he told her. His strength was tied to a vow to God, and its sign was his uncut hair. She had it shaved off while he slept.
 
-His enemies put out his eyes. The strongest man in the country ended up blind, pushing a millstone in a prison.
+His enemies put out his eyes. The strongest man in the country ended up blind, grinding grain in a prison.
 
 ![](images/illustrations/led-samson-at-the-mill.png){.illustration width=80%}
 
 Delilah sold him, and that was treachery. But nobody took his secret. He gave it away.
 
 That's not quite the end of him. On his last day, blind and brought out to be laughed at, he prayed, and God heard him. A ruined man can still be heard.
-
-## If she has said no {-}
-
-One man in the chase needs a plain word. A woman has told him no, and he's still writing to her.
-
-Her no may have come as a slow reply, then "I'm busy this week", then silence. That's a no. Her silence is the answer. If you have to wonder, she's answered.
-
-Stop all contact today. No last message, no apology, no explanation, and no friend sent to ask. Every message since her no has frightened her a little more. If you find you can't stop, tell a doctor or a counselor today.
 
 ## The free man in the room {-}
 
@@ -96,7 +90,9 @@ Where does a man learn he's worth having? Not from a yes. A yes wears off by Mon
 
 A man who knows he's worth having doesn't need a vote every weekend.
 
-No vow is asked at this door either. If you've seen who was holding the lever, you may find you've already let go.
+No vow is asked at this door either. One thing doesn't wait, though. If you're keeping women on a string, they're people. Let them go today.
+
+If you've seen the lever, you may find there's nothing left for anyone to grab.
 
 The chase was only ever going to one place.
 
@@ -156,3 +152,5 @@ The chase was only ever going to one place.
 <!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- CARRIED OVER from chapters/14b-the-man-led-by-a-woman.md (some items below are no longer quoted in the body): 2026-11-23 (James: Herod, seduced, killed John the Baptist; 'men are willing to destroy half their empire or do evil to innocent men'). Added as 'Half a kingdom for a dance' (Mark 6:17-28, WEB phrases only). The girl is Herodias's daughter, Herod's stepdaughter. James's Xerxes/Esther idea not used: in Esther the 'half the kingdom' offer is a king's formula to his queen and she uses it to save her people, so it doesn't show lust wrecking a man. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. MOVED: 'If she has said no' now follows 'Shopping' (the three-year friend is the man it fits), so Samson's lever runs straight into the free man with no lever. Not softened; one line added ('the one kind thing left to do for her'). CUT AND PARKED (text in the log): the buffet paragraph with its drawing line collector-the-buffet (the alarm shutting off already explains the collector), and the repeated drinks test. Close: 'who was holding the lever... let go' broke the picture (the lever sticks out of him; others grab it) and could be heard as 'women hold it'; now 'nothing left for anyone to grab'. Guard added at the no-vow line: women kept on a string are people, let them go today (FLAG: a new instruction, from the rule that harm to another person stops today). Opening no longer invites 'at least I'm not him'. Samson held to Judges 16: 'one of the oldest accounts'; armed men 'in the story', not 'each time'; 'he can't have missed it' gives the ground for 'he isn't fooled'; 'grinding grain in a prison' (16:21), not pushing a millstone. No devil line added: the lever is the flesh, and the part has its touches elsewhere. -->

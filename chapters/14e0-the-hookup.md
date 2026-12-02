@@ -2,13 +2,13 @@
 
 *She's real, so it's not the same thing.*
 
-The last thing lust borrows is a man's bed. The chase was heading there, and so was everything before it.
+The last thing the wanting borrows is a man's bed. The chase was heading there, and so was everything before it.
 
-Most men who've done it are no great seducers. They went home with someone when the chance came. Ask one the next morning. He doesn't look like a conqueror. He's hunting for his car keys.
+Most men who've gone home with a woman for a night are no great seducers. The chance came, and they took it. Ask one the next morning. He doesn't look like a conqueror. He's hunting for his car keys.
 
 ![](images/illustrations/hookup-hunting-for-keys.png){.illustration width=80%}
 
-Maybe that's never been you. Read on anyway. You know a man it fits.
+Maybe that's never been you. Read on anyway. The night comes apart the same way the screen did.
 
 ## That's the trouble {-}
 
@@ -18,19 +18,19 @@ She is real, and that's the trouble. The screen used a picture. The hand used a 
 
 "But she wanted it too." Maybe she did. Then where were the two of you going? If nowhere, each of you gave one night and kept the rest back. Two people each took a hit off the other, and nobody got a gift.
 
-The same goes for a girlfriend of two years he has no plan to marry. It's one long night. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used.
+A girlfriend of two years he has no plan to marry can be one long night. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used.
 
 ![](images/illustrations/hookup-one-long-night.png){.illustration width=80%}
 
 ## Take the night apart {-}
 
-A woman in your bed feels like far more than a banging on the floor. So take the night apart, hour by hour.
+A woman in your bed feels like far more than feeding a pest upstairs. So take the night apart, hour by hour.
 
 **Before.** The match, the messages, the drinks. The high point of the evening is her yes, and it comes before anyone has touched anyone.
 
 **During.** Be honest about where your head was. Half the time you were watching yourself. Was it going well? Was she comparing? You were with a stranger, and you were performing for her.
 
-**The minute after.** That's the test of any pleasure. A husband who's made love to a wife he loves is glad a minute later. He stays put. Most nights you wanted her gone, or you wanted to be gone. Men who pay for it have a saying, and it fits here too. You don't pay her for the sex. You pay her to leave.
+**The minute after.** That's the test of any pleasure. A husband who's made love to a wife he loves is glad a minute later. He stays where he is. And you? Most nights you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
 
 **The morning.** One of you is hunting for a missing sock. Nobody mentions next week. Then comes the gray drive home with the radio off. The phone is out again before lunch.
 
@@ -46,17 +46,41 @@ Add it up. For one night you had her body and nothing else of her, and she had y
 
 Maybe one of those nights was different. You liked her. A minute later you were glad, and you stayed till morning.
 
-Grant all of it. What made that night good? Not the few seconds. It was that she knew you, and for a while you both acted as if you were staying. The good part was the part that looked like a promise.
+Say all of that is true. What made that night good? Not the few seconds. It was that she knew you, and for a while you both acted as if you were staying. The good part was the part that looked like a promise.
 
 So that night is no exception. It shows what you were after the whole time.
+
+## Would you have kept her? {-}
+
+Try something. Suppose every night like that came with what sex was built to carry. If you sleep with her, you stay with her. You'll spend far more years talking with her, eating with her and sitting through her bad days than in bed with her. And one part is no supposing. If a child comes, that child is yours to raise.
+
+Would you still have gone home with her?
+
+![](images/illustrations/hookup-would-you-keep-her.png){.illustration width=80%}
+
+Listen for how fast your answer comes. If the answer was no, you knew what the night was. She was never someone you wanted. You wanted the hit.
+
+## She was lied to as well {-}
+
+"It's only a little fun. She knew what it was." Then why did you have to tell yourself so?
+
+She may have been lied to as well, and by the same old liar. Many women are told that sleeping with a man and expecting nothing from him is freedom. Often nobody told her what it would cost her, and nobody treated her as worth staying for.
+
+Men like to complain about women who've been with too many men. They never ask who those men were. If you slept with her and left, you were one of them.
+
+There's forgiveness for that, the same as for everything else in this book. If you pray, ask for it. If you don't, start here. Tell yourself the truth about those nights, and stop adding to them.
 
 ## The man who pays {-}
 
 One man buys it outright, and his "at least" is that it's honest. A fair price, he says, between two adults.
 
+He buys the same ten minutes and the same hollow thud afterward, at a higher price. That's the least of it.
+
 He can't know whether she chose this. Police keep finding women in this trade who are held there by a debt, a threat, or a passport in someone else's drawer. It happens in country after country. He can't know her age.
 
-For all that, he buys the same ten minutes and the same hollow thud afterward, at a higher price. The man who watches porn is already a customer. This one just walked up to the counter.
+So this one doesn't wait for the end of the book. If you're paying for it, stop today.
+
+The man who watches porn is already a customer. This one just walked up to the counter.
 
 ## The man with a wife {-}
 
@@ -68,27 +92,9 @@ Once isn't small here. His wife was promised all of him, so once is the whole pr
 
 If that's you, and it's still going on, end it today. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth.
 
-## She was lied to, too {-}
+## Another person in the room {-}
 
-"It's only a little fun. She knew what it was." Then why did you have to tell yourself so?
-
-She may have been lied to as well. Many women are told that sleeping with a man and expecting nothing from him is freedom. Often nobody told her the price, and nobody asked what she was worth.
-
-Men like to complain about women who've been with too many men. They never ask who those men were. If you slept with her and left, you were one of them.
-
-There's forgiveness for that, the same as for everything else in this book. If you pray, ask for it. If you don't, start with the plain half. Tell yourself the truth about those nights, and stop adding to them.
-
-## Would you have kept her? {-}
-
-Try something. Suppose every night like that came with what sex was built to carry. If you sleep with her, you stay with her. If a child comes, that child is yours to raise. You'll spend far more years talking with her, eating with her and sitting through her bad days than in bed with her.
-
-Would you still have gone home with her?
-
-![](images/illustrations/hookup-would-you-keep-her.png){.illustration width=80%}
-
-Listen for how fast your answer comes. If the answer was no, you knew what the night was. She was never someone you wanted. You wanted the hit.
-
-The terms at this door are the usual ones, with one difference. Nobody's asking for a vow, and nobody's counting. But this room has another person in it. You make a choice about her each time, and you can stop making it tonight.
+Nobody's asking for a vow at this door either. But this room has another person in it. You make a choice about her each time. You can make a different one tonight.
 
 One room is left, and you've been circling it for a long time. Where exactly is the line?
 
@@ -137,3 +143,5 @@ One room is left, and you've been circling it for a long time. Where exactly is 
 <!-- CARRIED OVER from chapters/14e-the-collector-and-the-customer.md (some items below are no longer quoted in the body): 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). The next-minute test for the man who pays. -->
 
 <!-- CARRIED OVER from chapters/14e-the-collector-and-the-customer.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. REORDERED so the argument runs unbroken: That's the trouble / Take the night apart / The one who was different / Would you have kept her? / She was lied to as well / The man who pays / The man with a wife / Another person in the room (new heading for the close). THE MAN WHO PAYS: her possible bondage was the set-up and his bad bargain the punch line; now the bargain comes first ('the least of it'), then her, then 'stop today' (the clearest harm in the part had no stop on it). CUT AND PARKED: the unsourced saying 'You don't pay her for the sex. You pay her to leave' (usually pinned on an actor; contempt for her in the book's own voice). Close: 'the terms at this door' and 'nobody's counting' cut ('nobody's counting' is a line a man uses on Friday); now 'You can make a different one tonight.' THE MAP: 'lust borrows' is now 'the wanting borrows', one name with the chapter before; 'a banging on the floor' (heard as slang beside 'a woman in your bed') is 'feeding a pest upstairs'; 'by the same old liar' says who lied to her. The two-year girlfriend 'can be' one long night, since the test in the next sentence decides it. 'If a child comes' taken out of the supposing. 'The plain half' is 'start here'. LEFT FOR JAMES: 'it goes through the truth' (does the adulterer tell his wife?). -->

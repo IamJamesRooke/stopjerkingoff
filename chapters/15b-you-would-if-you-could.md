@@ -10,13 +10,13 @@ He doesn't make one. He walks home with his chest out. "See? I'm a faithful man.
 
 ![](images/illustrations/would-faithful-man.png){.illustration width=80%}
 
-That night he lies down in the dark and thinks of her face. In his head, he does everything. "Nobody's hurt," he tells himself. "She'll never know."
+That night he lies down in the dark and thinks of the woman from the bar. In his head, he does everything. "Nobody's hurt," he tells himself. "My girlfriend will never know."
 
 ## Why he walked home {-}
 
-He knows why he left the bar, and it wasn't his girlfriend. It was the work. The drinks to buy, the talk to keep going for another hour. Then the morning, and her messages, and the lies to keep straight.
+He knows why he left the bar, and it wasn't his girlfriend. It was the effort. The drinks to buy, the talk to keep going for another hour. Then the morning, and the messages, and the lies to keep straight.
 
-He wanted to use her, and using her was too much trouble. So he took the cheap way.
+He wanted to use the woman at the bar, and using her was too much trouble. So he took the cheap way.
 
 The next evening his girlfriend is cooking dinner. She looks up, smiles, and asks how his night was. "Quiet," he says.
 
@@ -32,25 +32,23 @@ Most nights there's no woman at the bar at all. On those nights he's only one th
 
 ## A rehearsal {-}
 
-What is a fantasy? It's a rehearsal. In his head he's already said yes. Let her walk into the room and make the offer for real, and he's had a hundred practice runs.
+What is a fantasy? It's a rehearsal. In his head he's already said yes. All that's missing is a night when it's no bother. When that night comes, he's had a hundred practice runs.
 
 In all those runs, he has never once rehearsed saying no.
 
-Chris Rock, the American comedian, has a blunt joke about this. A man, he says, is only as faithful as his options. It gets a big laugh, because every man in the audience knows what he means.
+None of that makes the film as bad as the bed. The bed is worse. The film is the road there.
 
-Is that the man you want to be? A woman deserves a man who wouldn't, even if he could. That man isn't gritting his teeth. He's stopped wanting it, so there's nothing left to offer him.
+Chris Rock, the American comedian, has a blunt joke about this. A man, he says, is basically as faithful as his options. It gets a big laugh, because every man in the audience knows what he means.
+
+Is that the man you want to be? There's another kind. He wouldn't, even if he could, and he isn't gritting his teeth. He's stopped wanting it, so there's nothing left to offer him. A woman deserves that man.
 
 ## "I have nobody to betray" {-}
 
 The single man thinks none of this touches him. Look at what he's practicing.
 
-Every night he takes a woman who has no say, no needs and no name tomorrow. A woman made of memory never says no, so real ones start to feel like work. The film is part of why he has nobody.
+Every night he takes a woman who has no say, no needs and no name tomorrow. A woman made of memory never says no. Next to her, real ones start to feel like work. The film may be part of why he has nobody.
 
-And look at the cast. He's the director, the casting agent and the whole audience of his own private theater. The women in it never agreed to appear.
-
-![](images/illustrations/would-private-theater.png){.illustration width=80%}
-
-Try one test. Say a woman from work is in his film tonight. Could he describe it to her at lunch tomorrow? If the film were harmless, he could.
+Try one test. Say a woman from work is in his film tonight. She never agreed to be in it. Could he look her in the eye at lunch tomorrow, if she knew?
 
 ![](images/illustrations/would-lunch-test.png){.illustration width=80%}
 
@@ -58,41 +56,33 @@ Try one test. Say a woman from work is in his film tonight. Could he describe it
 
 So what does a man do with a head like that?
 
-Not "try not to think about it". You've tried that. It turns the thought into the biggest thing in the room.
+The answer isn't to try not to think about it. You've tried that. It turns the thought into the biggest thing in the room.
 
 An old saying does better. You can't stop a bird flying over your head. You can stop it building a nest in your hair.
 
 ![](images/illustrations/would-bird-not-nest.png){.illustration width=80%}
 
-The bird is the first thought. It comes by itself. It's no sin and no failure, and it isn't yours to answer for. If you're a man who checks every thought for guilt, hear that twice. The nest is what a man builds out of it afterward.
+The bird is the first thought. It comes by itself. It's no sin and no failure, and it isn't yours to answer for. If you're a man who checks every thought for guilt, that's for you most of all. The nest is what a man builds out of it afterward.
 
 Watch a nest go up. A man is stopped at a red light, and a woman crosses in front of his car. He thinks, "She's attractive." That's the bird. So far nothing has happened.
 
-Then he plays it forward in his head. Then he tells himself, "It's only a thought." Tonight, alone, the choice will feel sudden. It isn't. He made most of it at the red light, when he let the bird stay.
+Then he plays it forward in his head. Then a line comes, in his own voice. "It's only a thought." The bird came by itself. That line didn't. The old liar wrote it, and the man signs it.
+
+Tonight, alone, the choice will feel sudden. It isn't. He made most of it in the minute after the red light, when he started on the nest.
 
 So the cheap place to act is the start. One man who broke the habit wrote, "The easiest thought for me to say, 'No' to, is the first one. And if I don't entertain the thought, I'm not going to do it."
 
-He isn't fighting the thought. He just doesn't invite it in.
+He doesn't mean the bird. He means the first twig. He isn't fighting the thought. He just doesn't invite it in.
 
-Paul, the apostle, used a soldier's picture for the same thing. He wrote of "bringing every thought into captivity to the obedience of Christ". A thought turns up at the gate. It's seen for what it is, and it goes no further.
+Paul, the apostle, wrote about pulling down arguments, and he used a soldier's words. He spoke of "bringing every thought into captivity to the obedience of Christ". The argument to capture here is "It's only a thought."
 
 If you don't pray, the bird will do. Let it fly over. Don't build it a nest.
 
-## The women who are there {-}
-
-The same eye works on the women in front of you. Paul gave a young pastor a rule that's hard to improve on. Treat "the elder women as mothers; the younger as sisters, in all purity."
-
-Stretch it a little, and it covers every woman you'll ever meet. The older ones are mothers. The ones your age are sisters. The young ones are daughters. A man doesn't size up his sister. He's just glad she's there.
-
-![](images/illustrations/mothers-holding-the-door.png){.illustration width=80%}
-
-Try it for a week, and notice how quiet your head gets.
-
-## Nothing in the room {-}
+## Nowhere to land {-}
 
 Leaving the nest unbuilt is easier than you fear. A man builds it because he believes there's something in it for him. Once he sees there isn't, the bird finds nowhere to land and flies on.
 
-So ask one question. What has the film ever given you, except the itch for the next showing?
+So ask the film one thing. What has it ever given you, except the itch for the next showing?
 
 Nobody can vow his way out of a thought, and nobody's asking you to. Let the bird fly over, and see how the day goes.
 
@@ -147,3 +137,5 @@ So far the wanting has only watched. Now it borrows your feet.
 <!-- CARRIED OVER from chapters/15c-mothers-sisters-daughters.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The Little Monster can't leave his room; the wanting borrows the feet. The excuse is in 'at least' form. -->
 
 <!-- CARRIED OVER from chapters/15c-mothers-sisters-daughters.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. CUT AND PARKED (text in the log): the section 'The women who are there' (mothers, sisters, daughters; James's idea, flagged for a new home) with its drawing line mothers-holding-the-door, and the private-theater paragraph with its drawing line would-private-theater; 'she never agreed to be in it' now sits in the lunch test. The chapter is now the bar story, then the bird. THE MAP: the bird (first thought) is the man's own flesh and comes by itself; the excuse 'It's only a thought' is the old liar's line, and the man signs it. 2 Corinthians 10:5 is now aimed at the argument, which is what Paul was writing about; the gate picture is cut. Rehearsal now joins the bar story ('a night when it's no bother'); guard added that the film is not as bad as the bed. Lunch test no longer asks him to describe it to her. Two women no longer share one pronoun. Red-light line no longer makes the bird the sin. Chris Rock: 'basically as faithful as his options' (CHECK). Heading 'Nothing in the room' (also used in the chapter before) is now 'Nowhere to land'. -->
