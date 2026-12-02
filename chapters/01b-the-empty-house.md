@@ -4,7 +4,7 @@ You've thrown him out before.
 
 Maybe it went like this. You got scared, or sick of yourself, and this time you meant it. You deleted the apps. You blocked the sites. If you pray, you confessed it, and felt clean for the first time in months.
 
-![](images/illustrations/empty-house-thrown-out.png){.illustration width=80%}
+![](images/illustrations/empty-house-deleting-the-apps.png){.illustration width=80%}
 
 Three weeks went by. Then came one bone-tired Tuesday, and by midnight you were back. Worse than before, like a man making up for missed meals.
 
