@@ -1,8 +1,8 @@
 # The Empty House {#the-empty-house}
 
-You've thrown him out before.
+You've thrown out your Little Monster before, that urge you can't seem to shake.
 
-The Little Monster, I mean. He's your own craving, pictured as a scrawny pest in the back room upstairs. He can't talk. All he does is bang on the floor until you carry his dinner up, and every time you give in, that's the plate.
+He's your own craving, pictured as a scrawny pest in the back room upstairs. He can't talk. All he does is bang on the floor until you carry his dinner up, and every time you give in, that's the plate.
 
 Maybe it went like this. You got scared, or sick of yourself, and this time you meant it. You deleted the apps. You blocked the sites. If you pray, you confessed it, and felt clean for the first time in months.
 
