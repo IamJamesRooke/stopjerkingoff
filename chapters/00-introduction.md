@@ -39,7 +39,7 @@ You know his menu.
 - Every "last one" in a private window, with eleven tabs still open.
 - Every sex scene you rewind in a show you swear you watch for the plot.
 - Every yoga instructor you follow online, and you've never touched a mat.
-- Every pinch-zoom on a beach photo of a girl from high school.
+- Every pinch-zoom on a beach photo of a woman you went to high school with.
 - Every wandering eye toward the girl at the gym, while you pretend to check your form in the mirror.
 - Every rerun of that night with your ex, screened in the shower.
 - Every "you up?" to the woman you know damn well is no good for you.
@@ -114,7 +114,7 @@ Throw him out, but not yet. He goes out near the end of the book, and not before
 
 Feed him as much as you like. Give in to every tantrum. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it. You're waiting on a dirty, sulking little freeloader, and he's treating you like his slave.
 
-That's not an order. Nobody's telling you to sin. If you've already stopped, stay stopped. And if your lust is hurting someone else, that part stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law. Those can't wait.
+That's not an order. Nobody's telling you to sin. If you've already stopped, stay stopped. If you pray, keep praying. And if your lust is hurting someone else, that part stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law. If you're married, any other woman you flirt with, text or meet. Those can't wait.
 
 **Second, don't skip chapters.** Read them in order. The lies are stacked like bricks, and each chapter pulls one out. Skip ahead, and the wall's still standing when you reach the end.
 
@@ -213,3 +213,5 @@ SOURCES (Introduction): every quote below is from the research files; check each
 <!-- 2026-11-23: three readers all said too many images stacked: cut tire-slasher, nails, waiter (kept car alarm, dog food, bricks). 'But not tonight' confused all three; reworded. 'Up in the back room lurks' restored. -->
 
 <!-- 2026-11-28 small flow change (James allowed small changes in locked chapters): 'The world sold you some, and it never stops selling.' seeds the world's role that chapter 6 maps. -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Decision 1: 'a girl from high school' became 'a woman you went to high school with'. Decision 2: 'If you pray, keep praying.' added after 'stay stopped'; the married man added to the stops-today list ('If you're married, any other woman you flirt with, text or meet.'). Nothing else touched. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

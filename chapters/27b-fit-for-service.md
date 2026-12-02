@@ -22,7 +22,7 @@ Think how cheaply you were put out of action. Take a man with people to love and
 
 ![](images/illustrations/fit-the-house-and-the-bait.png){.illustration width=80%}
 
-Think what that says about you. The old liar doesn't waste a line on a man who doesn't matter. You were worth taking off the field.
+Think what that cost. A house, a school, a song. Traded for a little skin on a screen.
 
 ## One ordinary Tuesday {-}
 
@@ -101,3 +101,5 @@ SOURCES (Fit for Service, unnumbered chapter before Chapter 28; added 2026-11-15
 <!-- CARRIED OVER from chapters/27b-fit-for-service.md (some items below are no longer quoted in the body): 2026-11-28 (James: living sacrifice, not only martyrdom; Jesus on the cross ~6 hours with no tapping out; 40 days in the desert; he came as a man with our limits; tempted at his weakest with all the kingdoms, he said no but never said 'the world isn't yours to give'; the world's lies come from those who took the deal). Two sections added before 'Drunk on duty'. WEB verified: Romans 12:1; Luke 4:1-2, 4:7, 4:8 (quotes); Luke 4:5-6 paraphrased; Philippians 2:6-8 paraphrased; Mark 15:25, 34 (third to ninth hour). Martyrs honored, not disparaged; 'God mode' worded as setting aside his rights and taking our limits while staying who he was; the not-disputing point offered as a noticing; 'took the deal' is a picture of the world's system, naming no one. -->
 
 log in editorial/devil-merge/review/r1/p8b-EDIT.md. THE ENEMY IS NAMED ONCE: 'Nobody bothers to distract a man who doesn't matter' had a plan and no doer; it is now 'The old liar doesn't waste a line on a man who doesn't matter.' 'He walks himself off the field' is untouched, so nobody is let off. 'How do you stop him?' (the reader suddenly the enemy) is now 'How would an enemy stop him?' Heading 'Worth taking out' became 'Off the field' ('take out' also means a date or a meal). CONTRADICTION CLOSED: the daily sacrifice was 'harder' than dying, then 'costs less than you'd think', then 'takes no courage'; it now 'lasts longer'. Romans 12:1 gets its mercy back ('Because of God's mercy, he wrote'), and the altar line no longer makes the habit the offering: the man is the offering, the habit is a pest's dinner order. 'Plenty of faiths' became 'Everybody' (it read as a dig). 'Sober first' trimmed: its last lines were the next chapter's whole point, a page early. Isaiah: 'prophet' and 'Woe is me' explained in place. One check for the skeptic: add up last week's hours.
+
+<!-- 2026-12-02 JAMES'S CALLS: Decision 20: 'Think what that says about you. The old liar doesn't waste a line on a man who doesn't matter. You were worth taking off the field.' cut (two reviewers found it confusing); replaced with the round 1 editor's cut version: 'Think what that cost. A house, a school, a song. Traded for a little skin on a screen.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

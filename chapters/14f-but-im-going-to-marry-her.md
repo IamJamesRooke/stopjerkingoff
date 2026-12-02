@@ -70,7 +70,7 @@ Maybe you and the woman you love already share a bed. You haven't ruined anythin
 
 Still, you can't settle this alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her what you've seen about yourself. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
 
-After that, the two of you have real choices. You can bring the wedding forward. Plenty of couples have married within a month, with ten guests and a sheet cake. Or you can keep the bed for the wedding from here on. She may not want a wedding, or not yet. That's hers to say. Listen to her. Don't preach, and don't make her the problem. But her answer about the wedding doesn't settle the bed. What you do with your own body is still yours to say.
+After that, the two of you have real choices. You can bring the wedding forward. Plenty of couples have married within a month, with ten guests and a sheet cake. Or you can keep the bed for the wedding from here on. She may not want a wedding, or not yet. That's hers to say. Listen to her. Don't preach, and don't make her the problem. But even if she says no to a wedding, you can still say no to the bed. What you do with your own body is still yours to say.
 
 ![](images/illustrations/marry-her-small-wedding.png){.illustration width=80%}
 
@@ -135,3 +135,5 @@ One man has shaken his head through all of this. He doesn't expect a wife at all
 <!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p7-EDIT.md. No devil added here. The story man keeps 'he' for the photograph; from 'as good as married' on the chapter speaks to 'you' (whose money, whose no, who tells her). 'No door left open behind him' and 'a way out that costs nothing' overclaimed and contradicted All In; now the witnesses make breaking it cost, and the private way out is 'cheap and quiet'. The survey paragraph is cut and parked in the log (it counted partners, which answers a different man, and held a universal negative). 'Read the map' became 'seen the road'. 'The most reasonable excuse in the house' became 'It sounds like plain good sense' (four superlatives in reach). 'A no, or a not yet, is hers to give' could be heard as her veto on the waiting: it now says the wedding is hers to say and his own body is his. FOR JAMES: that last rewrite sharpens meaning; check it. -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Decision 18: 'her answer about the wedding doesn't settle the bed' became 'even if she says no to a wedding, you can still say no to the bed.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

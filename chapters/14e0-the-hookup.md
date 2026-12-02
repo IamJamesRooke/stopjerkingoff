@@ -18,7 +18,7 @@ She is real, and that's the trouble. The screen used a picture. The hand used a 
 
 "But she wanted it too." Maybe she did. Then where were the two of you going? If nowhere, each of you gave one night and kept the rest back. Two people each took a hit off the other, and nobody got a gift.
 
-A girlfriend of two years, with no plan to marry her, can be one long night. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used.
+A girlfriend of two years, with no plan to marry her, can be one long night. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used. If it is yours, love that's real can wait for the wedding, so marry her or wait.
 
 ![](images/illustrations/hookup-one-long-night.png){.illustration width=80%}
 
@@ -92,6 +92,12 @@ Once isn't small here. His wife was promised all of him, so once is the whole pr
 
 If that's you, and it's still going on, end it today. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth.
 
+That means you tell your wife. Tell her plainly, and spare her the graphic details. Do it with a counselor or a pastor in the room if you can. Don't put it off.
+
+You tell her because she's owed the truth about her own marriage and her own health. You don't tell her to unload your guilt. Answer what she asks. If there was any physical contact, get tested. Then let her set the pace.
+
+If you think it could turn dangerous for either of you, see the counselor first, and plan it together.
+
 ## Another person in the room {-}
 
 Nobody's asking for a vow at this door either. But this room has another person in it. You make a choice about her each time. You can make a different one tonight.
@@ -149,3 +155,5 @@ One room is left, and you've been circling it for a long time. Where exactly is 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. 'And nobody had made one' shuts 'then I'll only sleep with women I like'; 'Did she? Did anybody ask her?' for the weak comeback; 'the same old liar who told you it was only a little fun' gives 'same' something to point at and keeps the man signed; 'how the morning would feel' for an unnamed cost; the man who pays gets the same help line as the man told to stop contact (FLAG: new line); two pronoun fixes ('with no plan to marry her', 'every one of those nights'). 'It goes through the truth' left as written for James. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'That's no meal' became 'That's no feast' (in this book every act is a meal for the pet; the night is an ordinary feeding, not a feast). -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Decision 16: the two-year couple whose answers match: 'If it is yours, love that's real can wait for the wedding, so marry her or wait.' Decision 17: 'it goes through the truth' now says what it means: he tells his wife, plainly, without graphic detail, with a counselor or pastor in the room if he can; for her sake (her marriage, her health), not to unload guilt; he answers what she asks, gets tested if there was physical contact, lets her set the pace; if it could turn dangerous, the counselor comes first. Matches The Locked Door and If You Slip. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

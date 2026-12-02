@@ -1,6 +1,6 @@
 # Attribution {-}
 
-**Stop Jerking Off: The Easy Peasy Way to Conquer Lust**, published anonymously.
+**Stop Jerking Off: The Easy Peasy Way to Conquer Lust**. The book carries no author name.
 
 ## License {-}
 
@@ -28,7 +28,7 @@ The credit for the method belongs to them. The mistakes in applying it to this h
 
 ## Scripture {-}
 
-Bible quotations are from the **World English Bible (WEB)**, which is in the public domain. The divine name is given as "the LORD", as in most English Bibles.
+Bible quotations are from the **World English Bible (WEB)**, which is in the public domain, with "the LORD" for God's name, as most English Bibles have it.
 
 ## Quotations {-}
 
@@ -52,3 +52,5 @@ If you are quoted here and would like your words removed or corrected, please sa
 <!-- 2026-12-02 DEVIL MERGE (James approved): credit line now says EasyPeasy's Big Monster is reworked here as the devil. Before and after: editorial/devil-merge/CHANGES.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): credit line no longer says the devil is a 'rework' of another book's term; 'chapter's file' said for print and audio; the endorsement guard runs both ways. URLs untouched. NOTE: the 'no contact route yet' line in the notes above is stale (an email address and the site are both given). Before and after: editorial/devil-merge/review/r1/p10-EDIT.md. -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Decision 22: 'published anonymously' became 'The book carries no author name.' Decision 27: the Scripture line now says the quotes follow the World English Bible with 'the LORD' for God's name. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

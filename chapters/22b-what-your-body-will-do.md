@@ -22,7 +22,7 @@ Nobody warned him, so he draws the obvious conclusion. Stopping has broken him.
 
 ![](images/illustrations/body-he-thinks-it-broke-him.png){.illustration width=80%}
 
-He gets scared. One night he decides to check, just to be sure everything still works. It works. And he's back where he started. The Little Monster has been fed, and the man comes away sure that stopping is dangerous.
+He gets scared. One night he decides to check, just to be sure everything still works. It works. And that ends his freedom for a long time. The Little Monster has been fed, and the man comes away sure that stopping is dangerous.
 
 Look at what the old liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. The complaint has made a full U-turn. His advice hasn't changed at all. A liar doesn't need his story to stay straight. He only needs his pet fed.
 
@@ -75,3 +75,5 @@ That covers your body. What about the rest of your life?
 <!-- 2026-12-02 DEVIL MERGE (James approved): "the old voice" is now "the old liar", who only needs his pet fed. The word "devil" is not used here on purpose. Before and after: editorial/devil-merge/CHANGES.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): small fixes only, log in editorial/devil-merge/review/r1/p8b-EDIT.md. Contradiction closed ('Most mornings you'll wake up hard' vs the flat-spell man who stops). Pronouns in the check paragraph now name the man, so the liar no longer seems to panic. 'The cure hasn't changed' became 'His advice hasn't changed' (it read as the book's cure). Claims sized to the evidence the chapter admits: 'looks like repair', 'often say a week or two', 'men who've been through it say it passes'. 'The caller' is restated in place as the phone that rang every night (the drawing is a quiet phone). 'That ends his freedom for a long time' became 'he's back where he started' (it read as a scare beside 'he gets up the same day'). 'Soak anything back up as fuel' became 'Nothing you hold in turns into muscle' (the old line was loosely false). One sentence of hope for the married man, using only the chapter's own claim. Closing hook made audible. -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Decision 20: restored 'And that ends his freedom for a long time.' (was 'And he's back where he started.'). Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

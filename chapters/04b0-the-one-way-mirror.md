@@ -18,9 +18,9 @@ Then they never should have walked in.
 
 You just passed sentence. Now look at your own booth. You can't check either. The only difference is a screen instead of a mirror.
 
-That's what the Bible means when Paul, the apostle, writes that "the wages of sin is death." It isn't a call to round anybody up. It's a verdict, and you just reached it yourself, about men doing what you do.
+That's what the Bible means when Paul, the apostle, writes that "the wages of sin is death." It's a verdict, and you just reached it yourself, about men doing what you do. It isn't a call to round anybody up. "Deserve to die" was your gut talking, not this book. Nobody should hurt those men, and you shouldn't hurt yourself.
 
-Paul doesn't stop at the verdict. His sentence goes on: "but the free gift of God is eternal life in Christ Jesus our Lord." The verdict is real, and so is the pardon. But nobody asks for a pardon for something he calls harmless. A man who's still telling himself nobody gets hurt never gets as far as asking.
+Paul doesn't stop at the verdict. His sentence goes on: "but the free gift of God is eternal life in Christ Jesus our Lord." The verdict is real, and so is the pardon. The pardon has one door. You ask, and it's free. You don't clean up first. But nobody asks for a pardon for something he calls harmless. A man who's still telling himself nobody gets hurt never gets as far as asking.
 
 If you don't believe, the plain version holds. No man stops doing what he won't admit is wrong.
 
@@ -42,6 +42,8 @@ Start with how she got there. Porn is prostitution with a camera. Plenty of the 
 
 And say she's one of the others. Healthy, clear-headed, glad to do it. Your click still tells her that the best thing about her is her body. Her laugh, her mind, the work she might do, the kids she might raise, the woman she could be at sixty. None of that sells. Every click tells her to keep selling the one thing that won't last.
 
+Say she isn't even real. She's drawn, or a machine made her. Then nobody's behind the glass at all, and you're still alone in the booth, paying for nothing.
+
 There's no version where she's fine and you're off the hook.
 
 *I'm only watching,* you'd say. So was every man in those booths.
@@ -59,3 +61,5 @@ There's another man on that screen, and you've looked straight past him for year
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). ONE LIE: 'I'm only watching. Nobody gets hurt.' The lie is now named at the top. New section 'You can't check' takes 'you are the customer' and the two strongest facts from The Lies About Porn (that chapter is dissolved; its text is in editorial/PARKING.md): the 2020 New York Times report and the ten million videos pulled; the California company whose owner got twenty-seven years in 2025. Check both against their pages before print (source notes for them are in the git history of chapters/04-the-worlds-lies.md). James's proof loop (h), 11-30: this chapter's verdict stopped him midway; nothing in it was softened. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): 'your grandfather's day' became 'before the internet' (The Dirty House makes the grandfather the clean nose). The verdict is now heard as the gut's words ('It says men like that deserve to die'); the verdict itself is not softened; flagged for James. Romans 6:23 is now quoted to its end ('in Christ Jesus our Lord'); it was closed early inside quote marks, and 'The pardon has one door: admitting it was wrong' put the book's door in place of Paul's. The plain point is kept: nobody asks pardon for what he calls harmless. DOCTRINE FLAG for James. 'the biggest porn site' became 'one of the biggest'. 'the work she might do' added to the list and the silent colon removed. Close: 'Nobody's pushing you' cut here (it sat two paragraphs under 'You're the customer'); the freedom is now a fact about the door. SOURCES brought back into this file from the notes of The File on You: Kristof, 'The Children of Pornhub', New York Times, 4 Dec 2020; Mastercard and Visa, 10 Dec 2020; 'nearly 10 million videos' removed (The Logic, 14 Dec 2020); US Attorney SDCA press release, 8 Sept 2025 (GirlsDoPorn owner, 27 years). NO SOURCE NOTE is on file for 'nearly nine in ten said they wanted out' (a study of prostitution, as the text says): find and check before print. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Decision 9: the pardon is back, one door: 'The pardon has one door. You ask, and it's free. You don't clean up first.' Romans 6:23 kept in full; the skeptic's line beside it unchanged. Decision 10: 'Men like that deserve to die' is the reader's gut, not the book; added '"Deserve to die" was your gut talking, not this book. Nobody should hurt those men, and you shouldn't hurt yourself.' Part Three loophole closed: 'Say she isn't even real. She's drawn, or a machine made her. Then nobody's behind the glass at all, and you're still alone in the booth, paying for nothing.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

@@ -68,8 +68,6 @@ You'd walk out and find another doctor. That's the world's whole medical advice 
 
 ![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
 
-![](images/illustrations/doctor-scratchmore-bottle.png){.illustration width=80%}
-
 ## Fresh air {-}
 
 Here's the good news, and it's very good.
@@ -101,3 +99,5 @@ SOURCES:
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): FACT FIX: the burning crosses were in the music video, not in the Pepsi commercial, so 'Nothing on the tape had changed' proved nothing. Now: Pepsi ran from her in 1989 and wanted to be seen with her in 2023; 'The song hadn't changed in thirty-four years. The audience had.' A plain reason added for the reader who doesn't care about crosses ('Just notice the size of the gasp'). Slaughterhouse paragraph cut and parked (the cat house, the gasp ladder and the callus already show it). The list is three items: the altar video (offends only a believer, and the Madonna story covers it) and the teen drama (a search prompt) cut and parked; the halftime item shortened and given 'football'. Dr. Scratchmore's beat and drawing MOVED HERE from The File on You, under the doctor lie, with a line that keeps the real doctor apart from him; flagged for James. 'the world carries into it' became 'drifts into it' (nothing but the man carries in this book's house). By ear: the sentence is restated before it's taken apart; 'Now the doctor' replaces a line that leaned on the unheard heading. 'common turns out to mean your nose gave up' (didn't follow) fixed. 'That's the whole story of the spray' (it isn't) fixed. 'One sniff is enough. You don't lean in' guards the sniff exercise. The grandfather stays here; the peep show no longer belongs to his day. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only. The book no longer states 'Medicine says it doesn't hurt your body' in its own voice; it grants the doctor his point and moves on. Madonna run tied to one song and one commercial and cut by a third (the wounds and 'the company that ran from her' parked). 'the ad before the video' became 'before the weather'. 'the apostle' explained in place. Closing hook no longer an order with an unclear 'it'. Log: editorial/devil-merge/review/r2/a-EDIT.md. -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Drawings: the two stacked doctor drawings are now one. Kept worlds-lies-keep-scratching (Dr. Scratchmore and the man with the rash, as the text tells it); removed doctor-scratchmore-bottle (it gives the Little Monster a speech bubble, 'MORE!', and the pet can't talk). Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

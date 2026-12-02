@@ -26,8 +26,6 @@ That last man is borrowing from Paul, the apostle, who wrote of a "thorn in the 
 
 Nobody is born needing this to get to sleep. You weren't lying in your crib plotting it. The trap catches a man. Then the Liar hands him a line to explain it, in his own voice. "I'm just built this way."
 
-![](images/illustrations/harder-the-crib.png){.illustration width=80%}
-
 Drop that belief. A man who thinks he's got a life sentence acts like a prisoner, long after the Little Monster has starved and gone quiet.
 
 ## The man who leads the church {-}
@@ -129,3 +127,5 @@ You know the trap now, and every wrong way out. Here is the right one.
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. The answer now comes at the top ('It isn't') and again at the end. The flat No no longer erases the man who carries more: 'That's more help. It isn't a harder door.' Unsourced counts cut ('fails for nearly everybody', 'Most men find it easier than they feared'); 'Tomorrow will be better' is now 'Days like this pass'. The one map touch in this chapter: 'the trap is clever enough to make him blame his character' became 'the Liar hands him a line... in his own voice', because 'I'm just built this way' is a lie spoken in the first person. Thorn glossed. 'One problem, not two' now said once, in the line the reader says aloud. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'Feeding him won't fix it' became 'Feeding the pet won't fix it' (pronoun rule: name the pet). -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Drawings: harder-the-crib removed (a drawn baby is a clip risk). Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

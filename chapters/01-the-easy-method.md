@@ -65,7 +65,7 @@ Get that exactly right. This isn't the old line that the costs are bigger than t
 
 Not one.
 
-Yes, the finish feels good. That's real. It's the bait, and you'll see the hook under it.
+Yes, the finish feels good. Bait always does. You'll see the hook under it.
 
 ![](images/illustrations/easy-method-bait-and-hook.png){.illustration width=80%}
 
@@ -85,7 +85,7 @@ Tonight, do three things. None of them is "try harder".
 
 1. **Call off the war.** You have the rule already. No quitting while you read, no vows, no streaks, no cutting down. Add one thing tonight. Stop hating yourself. It never helped once.
 2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, go up with your eyes open. Notice who's giving the orders.
-3. **Keep reading, in order.** The length costs you nothing, because nobody asks you to stop before the end. An hour a night finishes it in under a week, and nobody has to know.
+3. **Keep reading, in order.** The length costs you nothing, because nobody asks you to stop before the end. An hour a night finishes it in under a week, but a chapter or two a day is plenty.
 
 Whatever happens while you read, keep reading.
 
@@ -153,3 +153,5 @@ Before any of that, a fair question. "No benefits at all" is a big claim from a 
 <!-- 2026-11-23: Author's pass: 'starving' kept for the monster only; list given a lead-in; bait/hook straightened; 'slip' cut (nobody is quitting yet). -->
 
 <!-- 2026-11-23: cold readers: 'bargains' recalled in place; cookie tied to the reasons. -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Decision 3: 'That's real. It's the bait, and you'll see the hook under it.' became 'Bait always does. You'll see the hook under it.' Decision 4: 'and nobody has to know' cut (read as a promise of secrecy, against The Locked Door); pace line added: 'but a chapter or two a day is plenty.' Nothing else touched. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

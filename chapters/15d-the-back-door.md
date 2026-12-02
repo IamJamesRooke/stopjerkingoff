@@ -66,7 +66,7 @@ The world calls this self-love. It's an odd kind of love that needs the door loc
 
 Here's one test to keep. Ask of anything you do: is this a gift, with a person at the other end? Or is it a hit I'm taking?
 
-A gift is given to someone, and you stay. A hit is taken, and you leave. The hand gives nothing to anyone.
+A gift is given to someone, and you stay. A hit is taken, and you leave. The hand gives nothing to anyone. A woman on a live cam is a person at the other end, but you pay her and then you log off. That's a hit with a price tag.
 
 ![](images/illustrations/backdoor-gift-or-hit.png){.illustration width=80%}
 
@@ -79,3 +79,5 @@ That's the hand and the film. So why did none of this ever seem strange to you?
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Map: only the devil talks, so 'The screen says... The hand says...' became 'About the screen you were told... About the hand you were told...'; 'the hand goes shopping, and it knows' became 'you go shopping, and you know' (the man carries); 'the same old pest in his kitchen' (the pest lives upstairs and never left; the kitchen is the industry's) became 'the same old dinner going up the stairs'. Logic: 'Not your wife, or she wouldn't need imagining' became 'Be honest. It's rarely your wife', with one line for the night it is her; FLAGGED for James (softens his claim). The skeptic's line now gives a plain reason and is worded differently from The One-Way Mirror's: 'drop the verse and keep the chain... And porn is the thing you just quit' (was 'Porn is a woman who isn't yours', which only restated the believer's conclusion). Picture diet: whiskey-and-beer cut (the cigarettes say it and have the drawing). 'every room from here on' (sends the reader forward) became 'Here's one test to keep'. 'One question' was said twice about two different questions. 'pouring yourself out on a woman' reworded. LEFT for James: 'simping' (his word; another chapter dropped 'beta male' under the no-slang rule). NO SOURCE NOTE on file for the man who quit porn twice. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'shocked to see the same old dinner going up the stairs' became 'shocked to find himself carrying the same old dinner up the stairs' (nothing gets fed without the man; the plate moves only in his hands). -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Part Three loophole (the cam girl against gift or hit) closed: 'A woman on a live cam is a person at the other end, but you pay her and then you log off. That's a hit with a price tag.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

@@ -38,13 +38,11 @@ Take the woman on Instagram who seems to wake up looking like that. She doesn't.
 
 Advertisers go further. They show two versions of the same picture to different people and keep whichever one gets more clicks. They call it A/B testing. Somebody tweaks the egg, watches whether you sit on it, and tweaks it again.
 
-![](images/illustrations/egg-lab-rat.png){.illustration width=80%}
-
 ## Made to order {-}
 
 The screen seems to win on one more count. It's made to order. You pick the woman, the act and the angle. In your head it's you in the picture, and everything goes exactly your way. Nothing real ever goes exactly your way.
 
-That's the giveaway. A woman who does just what you want, when you want it, with no will of her own, isn't a woman. She's a puppet, and you're working it. You wrote her lines. You're alone in that room, feeling what your body feels when somebody's with you.
+That's the giveaway. A woman who does just what you want, when you want it, with no will of her own, isn't a woman. She's a doll, and you're playing with it. You wrote her lines. You're alone in that room, feeling what your body feels when somebody's with you.
 
 A plaster egg never hatches. The bird warms it for nothing, and her own eggs go cold.
 
@@ -65,3 +63,5 @@ There's one more part of the kick, and it has nothing to do with the woman on th
 <!-- 2026-12-01 OUTLINE REBUILD, PART TWO (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE: 'This is better than a real woman.' Trimmed: one animal only. Parked in editorial/PARKING.md: the jewel beetle and the bottle (second animal, same point), Devendra Singh 1993 on waist-to-hip shape, Stanley Rachman 1966 on the boots (two studies that each needed a check and led away from the bird). Drawing no longer used: egg-beetle-bottle. Added one line: 'Your wiring isn't broken. It's being played.' -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): the opening called the lie 'an honest report' from 'your brain'; now the feeling is honest and the line is the lie, heard in your own voice. Helen passage cut to one sentence (Marlowe, the legends and the ten-year war parked; 'he'd have told the story till he died' sold the egg). 'Some accounts' became 'Advertisers' (the claim holds for them); 'lab rat' cut from the text (one animal). 'Mother bird' became 'the bird' (unverified). 'The screen beats the real thing' became 'seems to win'. Added: 'The bird never finds out it's plaster. You just did.' NOTE: drawing egg-lab-rat is left in place but the text no longer says 'lab rat'; James to keep or drop. Full log: editorial/devil-merge/review/r1/p2-EDIT.md. -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Decision 8: 'She's a puppet, and you're working it' became 'She's a doll, and you're playing with it' (the puppet collided with the ventriloquist). Drawing line egg-lab-rat removed (no lab rat in the text). Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

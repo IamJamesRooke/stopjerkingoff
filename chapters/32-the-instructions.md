@@ -5,7 +5,7 @@ Here's the whole method, to carry in your pocket. Two things: decide, and be gla
 ![](images/illustrations/pocket-card.png){.illustration width=80%}
 
 1. Be glad. You've been let out, so don't mope.
-2. Ignore the forums and the friends who tell you to count days, cut down or "moderate". On your health and your mind, never ignore your doctor, your counselor or your pastor.
+2. Ignore the forums and the friends who tell you to count days, cut down or "moderate". On your health and your mind, never ignore your doctor, your counselor or your pastor. If a counselor tells you to moderate, respect that and keep your appointments. This book's way is still never, not once.
 3. Refuse every stopgap and every substitute.
 4. Get it straight: the few seconds feel good, and you pay for them before and after. The relief was only the Little Monster going quiet. Lust has no benefits at all. You're giving up nothing.
 5. Don't wait for a better day. You stopped at the final step. Nothing is left to wait for.
@@ -58,3 +58,5 @@ That's the list. One fear is left.
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. The card now carries the map in two short lines: rule 4 says what the relief was (the Little Monster going quiet), rule 6 says who never gets an answer (the old liar, in your own voice). The Little Monster can't talk, so the verses are no longer 'not for shouting at the Little Monster'; they are 'not for arguing with the old lie'. Heading 'Verses for the moment' contradicted its own paragraph and became 'Four lines to keep'. 'Two words' (it was four) became 'Two things'. Rule 2 no longer tells a man to ignore the advice and never ignore the adviser in one breath. Each verse says who is speaking, for the listener who has never opened a Bible. FLAGS for James: whether Scripture may be spoken in the bad hour; a plain reason beside rule 8's 'any bed outside marriage'; Romans 6:14 punctuation against the WEB. -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Decision 21: rule 2 now covers the counselor who says moderate: 'If a counselor tells you to moderate, respect that and keep your appointments. This book's way is still never, not once.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->

@@ -68,6 +68,8 @@ Nobody can promise you a wife. But a man who keeps his word, wants one woman, an
 
 There'll be hard Tuesdays too, when she's angry and you're wrong. Now picture an ordinary one, years from now. Burnt eggs. Her hair flat on one side. Nothing to gain and nobody to impress. And across the table, somebody who knows you all the way down and stays.
 
+Maybe you're married already, and she doesn't know you like that yet. Don't write it off. The habit kept a locked room in your marriage. When it's gone, there's nothing left to hide, and she can start to know you.
+
 That's what the line leaves room for.
 
 One thing has kept the Little Monster fed in every room, and it was never desire.
@@ -123,3 +125,5 @@ One thing has kept the Little Monster fed in every room, and it was never desire
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p7-EDIT.md. No devil added. 'What the bet buys' became 'What the promise holds': the part teaches gift or hit, and the good of marriage was being sold as four things a man buys; it now says what he can find, and that it asks the same of him. The bet is announced once, under 'The bet is real'. One line added so nobody hears a wedding as the cure ('a wedding doesn't sober a man up'). The checklist lost the two questions already asked in But I'm Going to Marry Her. 'A bad marriage is worse than none' became 'Better no wedding than the wrong one' (a husband could hear a reason to leave). Ice became chips; 'the paper' made plain; 'a new woman is a new tab' is now the habit's view, not the book's; 'the pest' became 'the Little Monster' on the last line. CHECK before print: the Bridges quotation, 'wives do most of the leaving', 'the children mostly go with them'. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'kept the Little Monster alive' became 'fed' (he is starved, never killed). -->
+
+<!-- 2026-12-02 JAMES'S CALLS: Decision 18: one line of hope for the married man who has the wife and not the knowing: 'Maybe you're married already, and she doesn't know you like that yet. Don't write it off. The habit kept a locked room in your marriage. When it's gone, there's nothing left to hide, and she can start to know you.' (The locked room is the same picture as It Costs Me Nothing and The Locked Door; it does not claim the habit was the whole reason.) Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
