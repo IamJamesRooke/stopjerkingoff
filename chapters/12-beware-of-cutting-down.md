@@ -6,20 +6,19 @@ Sooner or later almost every man in the trap sets himself a limit. It usually fo
 
 "Saturdays only. Or only in the shower. Or only from my own head, with no screen. I can handle it in small doses. I'll keep it on a leash."
 
-You may be living on one of these deals now. "Only without porn" is a limit. So is "only the tame videos". So is "I'll look, but I won't touch".
+You may be living on one of these deals now. "Only without porn" is a limit. So is "only the tame videos". So is "I'll look, but I won't touch myself".
 
-It sounds like the grown-up option. It keeps men chained for life.
+It sounds like the grown-up option. The devil's best lines always sound like good sense. This one keeps men chained for life.
 
 ## What a limit does {-}
 
-Four things happen to the man who sets one.
+Three things happen to the man who sets one.
 
-1. **He pays twice.** He's still feeding the Little Monster, so the itch never dies. And he thinks about the habit more than he ever did.
-2. **He wishes his week away.** Monday to Friday become a corridor he has to walk down. He's a grown man counting the days until Saturday.
-3. **He carries the itch for six days.** Before the limit, he gave in when the urge came. Now he drags it behind him all week. He gets short with his wife and kids and can't think why.
-4. **Every time becomes special.** Before, most times were automatic. He barely noticed them. Now he's waited six days, and Saturday night feels like Christmas.
+- **He still feeds the Little Monster.** The pest eats every Saturday, so the itch never dies.
+- **He waits all week.** Before the limit, he gave in when the urge came. Now Sunday to Friday is a corridor he has to walk down. The itch is small. The waiting is what wears on him. He snaps at his wife and kids and can't think why. He's a grown man counting the days until Saturday.
+- **Every time becomes special.** Before, most times were automatic. He barely noticed them. Now he's waited six days, and Saturday night feels like Christmas.
 
-Look hard at number four. The whole trick is in it.
+Look hard at that last one. The whole trick is in it.
 
 Most of the relief was never in the act. It's the itch ending. The longer the itch nags, the bigger the relief, and the surer he is that he's enjoying something. He's turned a dull routine into a treat by making himself suffer for it first.
 
@@ -31,19 +30,17 @@ The man set out to shrink the habit. He's made it the center of his calendar.
 
 ## Less is not less {-}
 
-Many men believe that the less they do it, the less they'll want it. The reverse is true.
+Many men believe that the less they do it, the less they'll want it. As long as a man keeps feeding the pest, the reverse is true.
 
-You can test this without changing a thing. Think back to a day you did it twice. How was the second time? Flat and pointless, more than likely. Now think of a time you'd gone ten days and then gave in. Fireworks.
+You can test this without changing a thing. Think back to a day you did it twice. How was the second time? Flat and pointless, more than likely. Now think of a time you'd gone ten days and then gave in. It felt like fireworks.
 
-Same act. Same hand. The only thing that changed was how long you'd been kept waiting.
-
-If a thing were truly good, it would still be good the second time. A second helping of mashed potatoes is still mashed potatoes.
+Same act. Same hand. The only thing that changed was how long the itch had been nagging.
 
 So the limit doesn't hold up. Either there's something real in the habit or there isn't. If there is, why wait a week for it? If there isn't, why do it at all?
 
 ## Willpower for life {-}
 
-An appetite that's fed, even a little, comes back asking for more. It never asks for less. So to hold the line at once a week, he has to push back against the pull every day until he dies.
+A habit like this one, fed even a little, comes back asking for more. It never asks for less. So to hold the line at once a week, he has to push back against the pull every day until he dies.
 
 **Cutting down means willpower for life.**
 
@@ -55,27 +52,29 @@ A limit is the habit with a schedule.
 
 ![](images/illustrations/cutting-down-dinner-by-appointment.png){.illustration width=80%}
 
-The same goes for every half-measure dressed up as progress. Edging is one. A man goes right up to the end and stops, and tells himself, "At least I didn't finish." He's kept the engine revving for an hour. "Just checking" is another. They're all ways of cutting down, and a smaller meal is still a meal.
+The same goes for every half-measure dressed up as progress. Edging is one. A man goes right up to the end and stops, and tells himself, "At least I didn't finish." He's kept the engine revving for an hour. It's all cutting down, and a smaller meal is still a meal.
 
 ![](images/illustrations/cutting-down-one-crumb.png){.illustration width=80%}
 
-Paul, the apostle, wrote a line about this to the Christians in Rome. "Make no provision for the flesh." A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's a standing reservation: table for one, every Saturday, name on the list.
+Paul, the apostle, wrote a line about this to the Christians in Rome. "Put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
+
+He starts with a person to put on, like a coat. Then comes the half any man can use. The flesh is his word for appetite with nobody steering. In this book it has a face, the Little Monster. A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's a standing reservation: table for one, every Saturday, name on the list.
 
 Paul doesn't say to make a smaller provision. He says to make none.
 
-If you don't pray, a commenter under one man's story said it without a verse. You can't kill something you continue to feed.
+Leave the verse out, and it still holds. You can't kill something you keep feeding.
 
 ## The relief {-}
 
 **DON'T CUT IT DOWN. CUT IT OUT.**
 
-That sounds harder than a limit. It's far easier. The man with a limit has to decide every single day. Is it Saturday yet? Does tonight count? Did the shower count? He's doing math with a pest breathing on his neck.
+That sounds harder than a limit. It's far easier. The man with a limit has to decide every single day. Is it Saturday yet? Does tonight count? Did the shower count? He's doing math with a pest breathing down his neck.
 
 There's no moderating this. That's a relief. You never have to do the math again.
 
-That's where you're headed. For now, you're not on a diet. He bangs, and you're free to go up. Just remember who's the hungry one here, and who's the grown man.
+That's where you're headed. Not tonight, and not by force. For now, nobody's rationing you. When the Little Monster bangs, you're free to go up. Only don't add back anything you've already dropped. If the screen is gone, leave it gone. Just remember who's the hungry one here, and who's the grown man.
 
-That leaves the smallest request of all.
+That leaves the last bargain. Just once.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Never again is too much. Saturdays only.' Trimmed from Beware of Cutting Down. Adds James's heroin rule of 12-01 ('I can take it and moderate it with willpower'; there is no moderation). Parked: the Romans epigraph (the phrase is kept and explained in place); the Lent man; Augustine in the garden; the edging quotation. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -117,3 +116,5 @@ That leaves the smallest request of all.
 <!-- CARRIED OVER from chapters/12-beware-of-cutting-down.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- CARRIED OVER from chapters/12-beware-of-cutting-down.md (some items below are no longer quoted in the body): 2026-11-27 PROOF LOOP (James, tempted: 'I CAN watch it, but do I really need to feed that little monster?'; wants light reminders sprinkled through the book: you can, nobody is stopping you, the urge is the Little Monster asking, no pressure, no force). One short reminder added here, worded differently in each chapter. Never a vow, never willpower. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Part Five editor; log in editorial/devil-merge/review/r1/p5-EDIT.md. MAP: one touch ('The devil's best lines always sound like good sense'), so 'the whole trick' has a trickster. LIST: four numbered points became three bullets with no call-back by number ('He pays twice' never named its two payments; 'Monday to Friday' fought 'six days'); 'The itch is small. The waiting is what wears on him' squares the week of itch with Just Once ('Nobody ever went back because the itch was unbearable'). CUT AND PARKED: the mashed potatoes (a second helping is in fact worse, so the line argued against itself) and 'Just checking' (never said what was checked). LOGIC: 'The reverse is true' now holds only while he keeps feeding; 'An appetite that's fed' narrowed to 'A habit like this one'. 'Fireworks.' became 'It felt like fireworks', with the itch named in the next line. SCRIPTURE: Romans 13:14 (WEB) now quoted from 'Put on the Lord Jesus Christ' (wording matches the copy held in the repo; the WEB verse opens 'But put on'; check before print), and 'the flesh' is explained in place. The no-verse line is now the book's own sentence: the YouTube commenter wrote 'GOD TOLD ME I COULDN'T KILL SOMETHING I CONTINUE TO FEED!', so she could not honestly be offered as the version without God. GUARD on the permission line: 'don't add back anything you've already dropped. If the screen is gone, leave it gone.' 'Not on a diet' removed (The First Touch uses diet for the half-measure). Hook changed so two chapters running don't end on 'the smallest ... of all'. -->

@@ -20,27 +20,27 @@ That picture comes from Gavin de Becker, an American security specialist. He spe
 
 You have a pursuer of your own.
 
-Upstairs the Little Monster bangs on the floor. Now picture him on the telephone. He's the caller who can't take no for an answer. Every urge is one more call from him.
+Upstairs the Little Monster bangs on the floor. Now hand him a telephone. He can't say a word into it. All he can do is make yours ring, and he won't take no for an answer. Every urge is one more call.
 
 ![](images/illustrations/negotiate-let-the-caller-call.png){.illustration width=80%}
 
-Every "just once" is you calling him back.
+Every "just once" is you picking up.
 
-It makes no difference that you only meant to quiet him. He learns the way the stalker learns, and all he learns is this: nagging gets fed. Hold out ten days and then give in, and you've taught him the price. Ten days of nagging. Next time he'll nag for eleven.
+It makes no difference that you only meant to quiet him. He learns the way the stalker learns, and all he learns is this: ringing gets fed. Hold out ten days and then give in, and you've taught him the price. Ten days of ringing. Next time he knows it pays, and he'll ring for ten more.
 
-So "then he'll leave me alone" has it backward. Answering is the one thing that keeps him calling.
+So "then he'll leave me alone" has it backward. Answering is the one thing that keeps the phone ringing.
 
 ## Three times a man picks up {-}
 
-The first is the very first time. No boy ever signed up for twenty years. He signed up for once, and the caller has had his number ever since.
+A man picks up at three points in his life. The first is the very first time. No boy ever signed up for twenty years. He signed up for once, and the caller has had his number ever since.
 
-The second comes in the middle of an attempt. A man is four days in and doing great. Then a rough week hits, or a funeral, or a layoff, and he picks up once to get through it. Look back at your own attempts. A hundred nights didn't beat most of them. One did.
+The second comes in the middle of an attempt. A man is a few days in and it's going fine. Then a rough week hits, or a funeral, or a layoff, and he picks up once to get through it. Look back at your own attempts. Most of them didn't die over a hundred bad nights. They died on one.
 
-The third is the cruelest. A man has been free for months, or years. The calls stopped long ago. He picks up once to prove he doesn't need the habit anymore. He wants to test himself.
+The third is the cruelest. A man has been free for months, or years. The calls stopped long ago. This time nobody rings. He dials the number himself, once, to prove he doesn't need the habit anymore. He wants to test himself.
 
 A man who's quit drinking doesn't pour one glass to see whether he's cured. The test is the relapse.
 
-Men say afterward that the habit "came back". Nothing came back. He picked up.
+A man says afterward that the habit "came back." Nothing came back. He picked up the phone.
 
 ![](images/illustrations/just-once-he-picked-up.png){.illustration width=80%}
 
@@ -56,44 +56,46 @@ It already has. Within a day or two the pull for another one arrives. The caller
 
 ## The only size it sells {-}
 
-If answering buys so little, why does anyone answer? Because of the message. The caller can't speak. He's only an itch. The devil does his talking, in your voice. Call him the Liar if you'd rather. The message doesn't change.
+If answering buys so little, why does anyone answer? Because of what you hear while it rings. The caller himself can't say a word. He's only an itch, and all he can do is ring. The talking is the devil's, in your own voice. "Go on, pick up. Just this once." Call him the Liar if you'd rather. The pitch doesn't change.
 
-The message is always about one special time. The one after a week away on business. The one after the fight. The one you've "earned".
+The pitch is always about one special time. The one after a week away on business. The one after the fight. The one you've "earned".
 
-Notice what it never says. "Go back to doing this every night for another twenty years." No man would take that deal. So it offers one night, because one night is the only size it can sell.
+Notice what the Liar never says. "Go back to doing this every night for another twenty years." No man would take that deal. So he offers one night, because one night is the only size he can sell.
 
 Get this fixed in your mind. **JUST ONCE DOES NOT EXIST.** It's a chain, and each link is forged by the one before.
 
 ![](images/illustrations/just-once-the-chain.png){.illustration width=80%}
 
-So never picture the single, harmless time. See the whole chain. Thousands of secret nights. Thousands of flat ten minutes afterward. A secret carried into every room you walk into.
+So never picture the single, harmless time. See the whole chain. Thousands of secret nights, and the flat ten minutes after every one. A secret carried into every room you walk into.
 
 ## Let it ring {-}
 
-De Becker gives the woman four instructions. They're yours too.
+De Becker's advice to the woman comes to four things. They're yours too.
 
 - **Say it once, and say it outright.** One plain No, with no hope left in it.
-- **Give no reason.** A reason is something he can argue with. Tell him you're too tired tonight, and he'll be back when you're rested.
-- **Don't let him down gently.** "Only this week" is a door left open an inch, and he hears it as hope.
-- **Then never answer again.** Arguing with him is contact. Bargaining with him is contact. Even telling him to go away is contact. "The way to stop contact", de Becker wrote, "is to stop contact." And if she's ever afraid of him, she goes to the police.
+- **Give no reason.** A reason is something he can argue with. Say you're busy tonight, and he'll call tomorrow.
+- **Don't let him down gently.** "Not right now" is a door left open an inch, and he hears it as hope.
+- **Then never answer again.** Arguing with him is contact. Bargaining with him is contact. Even telling him to go away is contact. "The way to stop contact," de Becker wrote, "is to stop contact."
 
-You don't have to win the argument, because there isn't one. A man debating whether tonight is an exception has already picked up the phone.
+Now put your own caller in her pursuer's place. The pet rings. The Liar does the arguing, in your voice. "Only this week" is your door left open an inch. You don't have to win the argument, because there isn't one. A man debating whether tonight is an exception has already picked up the phone.
 
-There's one difference between you and that woman, and it's all in your favor. Her pursuer may be dangerous. Yours isn't. He's a pipsqueak. He has to stand on a chair to reach the telephone, and his only weapon is a whine.
+There's one difference between you and that woman, and it's all in your favor. Her pursuer may be dangerous, and if she's ever afraid of him, she goes to the police. Yours isn't dangerous. He's a pipsqueak. He has to stand on a chair to reach the telephone, and his only weapon is the ring.
 
 ![](images/illustrations/negotiate-on-a-chair.png){.illustration width=80%}
 
 Nobody ever went back because the itch was unbearable. It isn't. Men go back because they believe "just once" will buy some peace. It buys another round of calls.
 
-A man who got out called the whole offer "just a poisoned cookie." The willpower man stands in front of the cookie, telling himself not to take it. You've seen it's poisoned. You don't have to resist it. You just don't eat it.
+A man who got out called porn "just a poisoned cookie." Just once is the same cookie. The willpower man stands in front of it, telling himself not to take it. You've seen it's poisoned. There's nothing to fight. You just don't eat it.
 
 ![](images/illustrations/just-once-poisoned-cookie.png){.illustration width=80%}
 
-The Bible puts it as a promise. James, one of the first leaders of the church, wrote: "Be subject therefore to God. Resist the devil, and he will flee from you." That's no call to wrestle. A man who's put himself in God's hands doesn't answer the caller.
+The Bible puts it as a promise. James, one of the first leaders of the church, wrote: "Be subject therefore to God. Resist the devil, and he will flee from you." Notice the order. First a man puts himself in God's hands. Then he resists, and to resist here is to stand, not to argue. The devil is the voice telling him to pick up. Leave that voice talking to nobody, and it goes.
 
-The plain version is de Becker's. A caller who's never answered has nothing to learn. He rings a little less each day, and then he stops.
+The plain version needs no verse. A caller who's never answered has nothing to learn. He rings less and less, and then he stops.
 
-None of this starts tonight. Until the final step of this book you're free to go up, and nobody's keeping score. The four instructions are for the day you give your answer.
+None of this starts tonight. Until the final step of this book there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. Nobody here is stopping you. Two things don't wait for the final step. If the pet has already gone quiet in your house, don't ring him up on this book's account. And anything that hurts another person stops today.
+
+The four instructions are for the day you give your answer.
 
 That No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once.
 
@@ -212,3 +214,5 @@ The smallest "once" of all takes two seconds, and it's the one that gets most me
 <!-- CARRIED OVER from chapters/13-just-once.md (some items below are no longer quoted in the body): 2026-12-01 SPLIT (split rule; about 1,800 words): The First Touch is its own chapter again (13b-the-first-touch.md), right after this one. -->
 
 <!-- 2026-12-02 DEVIL MERGE (James approved): "The old lie does his talking" is now the devil, with the plain name beside him. The James 4:7 passage is unchanged. Before and after: editorial/devil-merge/CHANGES.md. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Part Five editor; log in editorial/devil-merge/review/r1/p5-EDIT.md. THE CALLER SQUARED WITH THE MAP (the pet can't talk): the pet rings, the devil talks, you pick up. The Little Monster is handed a telephone he 'can't say a word into'; all he can do is make yours ring. 'Nagging' became 'ringing'; 'his only weapon is a whine' became 'the ring'. The talking ('Go on, pick up. Just this once') is the devil's, in the man's own voice, with 'Call him the Liar if you'd rather' kept beside it; 'it offers one night' became 'the Liar... he offers'. The four bullets now speak only of the woman's pursuer (who can argue), and one turn after them puts the reader's caller in his place: 'The pet rings. The Liar does the arguing, in your voice.' JAMES 4:7 now lands on the devil (the voice), not on the pipsqueak: 'to resist here is to stand, not to argue' replaces 'That's no call to wrestle' (which a churchgoer hears against Ephesians 6:12), and the cookie's 'You don't have to resist it' became 'There's nothing to fight' so the book and the verse don't disagree ten seconds apart. THIRD PICK-UP: the calls stopped long ago, so 'this time nobody rings. He dials the number himself.' POLICE line moved out of the list (it read as de Becker's and as an instruction to the reader) to the paragraph on how she and the reader differ; it stays glued to her. 'None of that is her fault' untouched. COOKIE attribution made honest: he said it of porn. GUARDS on the permission line: no vow, no counter, no test (was 'nobody's keeping score', heard as 'God isn't looking'); if the pet has gone quiet, don't ring him up on this book's account; anything that hurts another person stops today. 'He rings a little less each day' became 'less and less' and is no longer credited to de Becker. -->

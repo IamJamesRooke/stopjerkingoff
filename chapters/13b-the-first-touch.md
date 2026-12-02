@@ -2,21 +2,21 @@
 
 *A little, and then I'll stop.*
 
-It's morning. You wake up hard, as a healthy man does. Nobody's home, and you have half an hour.
+It's morning. You wake up hard, as men do. Nobody's home, and you have half an hour.
 
-You don't decide anything. Your hand drifts down, only to adjust. One touch. Then a second, a little longer. It feels good, and better if it's been a while. Somewhere around the third, the choice is gone. You never said yes. You're just a man who doesn't want to stop.
+You don't decide anything. Your hand drifts down, only to adjust. One touch. Then a second. It feels good. Somewhere around the third, it stops feeling like a choice. You never said yes. You're just a man who doesn't want to stop.
 
 That's how it nearly always happens. Nobody sits up in bed and announces a plan.
 
 ## The needle {-}
 
-Ask where a heroin addict makes his decision. It isn't when the drug hits. By then nobody's left to decide. It's before the needle goes in.
+Ask where a heroin addict makes his decision. It isn't when the drug hits. That's far too late. It's before the needle goes in.
 
-The first touch is the needle going in. After it he can still stop, but now he's arguing with the drug. The cheap place to choose is before.
+The first touch is the needle going in. After it, stopping means arguing with the drug. The cheap place to choose is before.
 
 ## The free sample {-}
 
-Picture the devil at that moment. He's a dealer on a street corner, and this morning he isn't selling. He's giving.
+Your body woke up on its own. The offer comes from somebody else. Picture the devil as a dealer on a street corner. Same old liar, new coat. This morning he isn't selling. He's giving.
 
 "First one's free. Just a taste. You don't have to buy anything."
 
@@ -32,15 +32,15 @@ The first chip isn't a small helping of chips. It's what opens the bag.
 
 ## Fasting is easier than dieting {-}
 
-Anyone who's tried both knows it's easier to fast than to diet.
+It's easier to fast than to diet.
 
-The dieter has to stop mid-meal, food in his mouth, a hundred times a week. The man who fasts decides once, before he's hungry, and then there's nothing to argue about.
+The dieter has to stop mid-meal, food in his mouth, at every meal. The man who fasts decides once, before he's hungry, and then there's nothing to argue about.
 
 "A little, and then I'll stop" is a diet. It's the hardest thing you could ask of yourself. Not starting is the easy version.
 
 ## Where the choice is {-}
 
-This is no rule to grit your teeth over. It's a map of where the choice is. The choice is in the first two seconds, while you're still wholly yourself. It costs nothing there.
+This is no rule to grit your teeth over. It only shows you where the choice is: in the first two seconds, while your head is still clear. There it costs nothing.
 
 So once your No is said, the instruction fits in four words, and your grandmother could have given it. Stop touching your junk.
 
@@ -48,7 +48,7 @@ When you wake up hard, it's plumbing. It's not an order. Get up and make the cof
 
 ![](images/illustrations/first-touch-make-the-coffee.png){.illustration width=80%}
 
-The lie has one more move. It points at another man and says, "Look at him. At least you're not that bad."
+The old liar has one more move. He points at another man and says, "Look at him. At least you're not that bad."
 
 <!-- 2026-11-22 NEW CHAPTER (James: 'a chapter kind of idea on Stop touching your junk... morning erection, you have some time, nobody is around, you touch once... then twice... it does feel good, especially if you haven't done it in a while... Then you don't want to stop. Like a heroin addict. Once the needle is in... It's in... I wish I could just see those cravings as a drug dealer on the street offering me a hit... A little sample. But like Lays Chips you can never eat just one. It's easier to fast than to diet.'). The dealer is 'the lie', since the Little Monster never talks. Lay's slogan 'Betcha can't eat just one' (introduced 1963) is given in place. Morning erections as plumbing: sourced in What Your Body Will Do. The closing hook was the last paragraph of Just Once. -->
 
@@ -59,3 +59,5 @@ The lie has one more move. It points at another man and says, "Look at him. At l
 <!-- 2026-12-01 SPLIT back out of Just Once (split rule: Just Once had reached about 1,800 words). Text unchanged. -->
 
 <!-- 2026-12-02 DEVIL MERGE (James approved): the dealer on the corner is now the devil ("Picture the devil at that moment"). Before and after: editorial/devil-merge/CHANGES.md. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Part Five editor; log in editorial/devil-merge/review/r1/p5-EDIT.md. CONTRADICTION FIXED: 'the choice is gone' and 'nobody's left to decide' fought 'he can still stop' and handed a man tonight's excuse; now 'it stops feeling like a choice', 'That's far too late', 'After it, stopping means arguing with the drug'. NO BAIT: 'a little longer' and 'and better if it's been a while' cut from the second-person walk-through (James's own observation; flagged for him in the log). MAP: 'Your body woke up on its own. The offer comes from somebody else' keeps the flesh and the devil apart; 'Same old liar, new coat' tells the listener the dealer is the same crook as the voice; the hook's 'The lie... It points' became 'The old liar... He points'. 'As a healthy man does' became 'as men do'. 'Anyone who's tried both knows' and 'a hundred times a week' cut (a claim on the reader's experience; nobody eats a hundred meals a week). 'Wholly yourself' was heard as 'holy'. -->

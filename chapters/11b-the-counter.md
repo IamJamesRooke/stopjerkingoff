@@ -16,13 +16,13 @@ Pass a driving test, and you know the moment you've passed. The examiner tells y
 
 Since the 2010s the count has been built into the phone. There are day counters and badges and ninety-day targets. A climbing number feels like proof.
 
-Look at what it measures. A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak thinks about the habit more than a man without one. He's keeping score.
+Look at what it measures. A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak can't forget the habit. He's keeping score.
 
 And who counts days? A man scratching lines on a cell wall. Prisoners count days. Free men lose count.
 
 ![](images/illustrations/counter-cell-wall.png){.illustration width=80%}
 
-Every number on that counter says "day forty of doing without". A man doing without has already decided he's losing something.
+Whatever the number, the counter says the same thing: another day of doing without. A man doing without has already decided he's losing something.
 
 ## Back to zero {-}
 
@@ -34,17 +34,17 @@ So what does the man at zero do? Most often he thinks, "Well, it's ruined now." 
 
 ## Why holding out is misery {-}
 
-Watch the method at work. He doesn't start out thinking, "Wonderful! I never have to do this again!" He starts in dread, like a man staring up at a cliff with no rope. He texts a friend: "Pray for me. This month is going to be rough."
+Watch the method at work. The man who quits by willpower doesn't start out thinking, "Wonderful! I never have to do this again!" He starts in dread, like a man staring up at a cliff with no rope. He texts a friend: "Pray for me. This month is going to be rough." Nothing wrong with the prayer. Listen to the forecast.
 
 ![](images/illustrations/willpower-the-cliff.png){.illustration width=80%}
 
-He still believes the habit gave him something. So every night without it is a night of doing without. He feels deprived, and feeling deprived is a strain all by itself.
+He still believes the habit gave him something. So he feels robbed every night, and feeling robbed is a strain all by itself.
 
 Fighting wears him down. Every night he holds out by force, the tank runs lower for the next.
 
 ![](images/illustrations/willpower-tank-runs-low.png){.illustration width=80%}
 
-Three days ago he was listing every reason to stop. Now he hunts, just as earnestly, for a reason to start.
+Three days ago he was listing every reason to stop. Now the reasons to start arrive, and every one sounds like his own good sense.
 
 - "Life's short. There are worse sins."
 - "I can't think straight. I can't do my job like this."
@@ -52,7 +52,7 @@ Three days ago he was listing every reason to stop. Now he hunts, just as earnes
 
 He gives in. Then he draws the obvious conclusion. He's weak.
 
-He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made perfect sense. He was running on false information.
+He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made perfect sense. He was running on false information. The devil wrote it, the same old liar who writes it for every man. The man only signed.
 
 ## The prize {-}
 
@@ -60,17 +60,19 @@ A man short of reasons to hold out adds a prize at the end.
 
 The plain version is a bribe. "If I make it to the end of the month, I'll buy those sneakers." Hear what the bribe tells him. The month is something to endure, and what he's leaving is worth paying him for.
 
-The internet offers grander prizes. Stop, and you'll get a deeper voice, clear skin and women drawn across the room by forces unknown. One big quit-porn forum grew out of a thread about a study that claimed a testosterone spike after seven days. The study was retracted in 2021.
+The internet offers grander prizes. Stop, and you'll get a deeper voice, clear skin and women drawn across the room by forces unknown. One study claimed a testosterone spike after seven days. A whole quit-porn forum grew up around it. The study was retracted in 2021.
 
-Then day twelve arrives. He squints into the bathroom mirror, checking for his cape. It's the same face. Then comes the thought: "It isn't working. I gave it up for nothing." He was promised wages, the wages didn't come, and he goes back to the old job.
+Then day twelve arrives. He squints into the bathroom mirror, checking for his superhero cape. It's the same face. Then comes the thought: "It isn't working. I gave it up for nothing." He was promised wages, the wages didn't come, and he goes back to the old job.
 
 ![](images/illustrations/wrong-reasons-cape-in-mirror.png){.illustration width=80%}
 
-One man who got free said the wisest thing on the subject. The so-called superpowers, he wrote, are just the qualities a man would have if he weren't hooked.
+One man who got free saw through it. The so-called superpowers, he wrote, are just the qualities a man would have if he weren't hooked.
 
 "I'll quit to get women" is the same bribe in a nicer shirt. It doesn't evict the Little Monster. It moves him down the hall, from the screen to the chase.
 
 A prize ties stopping to a payment. If the payment doesn't come, he feels cheated. If it comes, the reason has expired.
+
+One man on a quit-porn forum got past all of it. "I realize I do not need a why anymore."
 
 ## Arm-wrestling yourself {-}
 
@@ -80,23 +82,23 @@ But it's all one man. He's arm-wrestling himself, and whichever arm wins, he's t
 
 ![](images/illustrations/two-wills-arm-wrestling.png){.illustration width=80%}
 
-The most honest account of that match is two thousand years old. Paul, the apostle, was beaten, shipwrecked and pelted with stones, and he kept going. If grit were the cure, he had plenty. Yet he wrote this about himself. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice."
+The most honest account of that match is two thousand years old. Paul, the apostle, was beaten, shipwrecked and pelted with stones, and he kept going. If grit were the cure, he had plenty. Yet he wrote this about himself. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In plain words: I keep doing the thing I hate.
 
-Look at how he ends. "Who will deliver me?" He doesn't ask how to try harder. He asks who. Then he gives thanks to God, like a man handed a gift.
+Look at how he ends. "Who will deliver me?" He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
 
-If you don't pray, the plain half still holds. The war between two wills doesn't end when one finally wins. **IT ENDS WHEN ONE OF THEM IS GONE.**
+If you don't pray, the plain point still stands. Grit didn't end that war, even for Paul. The war between two wills doesn't end when one finally wins. **IT ENDS WHEN ONE OF THEM IS GONE.**
 
-The will that wants one more night lives on a single belief, that the night has something to offer. Take the belief away, and there's no second will left to fight. That's what this book is doing, a chapter at a time.
+The will that wants one more night lives on a single belief, that the night has something to offer. Take the belief away, and there's no second will left to fight. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
+
+That's this book's one job, a chapter at a time: to show you the night has nothing in it.
 
 ## Lose count {-}
 
-So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When he bangs tonight, you can carry the plate up. The only question worth asking is whether you need to.
-
-One man on a quit-porn forum wrote the sentence all of this aims at: "I realize I do not need a why anymore."
+So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can carry the plate up. The only question worth asking is whether you need to.
 
 Ask a man who quit biting his nails how many days it's been. He has no idea. That's what free looks like.
 
-Some men hear all this and choose the sensible middle road. It's the worst road of the lot.
+Some men hear all this and choose the sensible middle road. It's the worst road of them all.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'If I can just hold out long enough, the wanting will stop.' Merges The Willpower Method, The Counter and 'Wrong reasons to stop' (that section still sits in Can I Compartmentalize? until its own part is rebuilt). Holds the part header. No day counts are used in praise anywhere in this chapter. Parked: 'Stopping is absurdly easy' and the marathon; the first attempts; 'Meanwhile, on day forty'; the men who do get out on willpower; 'Why he really keeps it', the siege and the watchman (1 Peter); the bargain with God; the pact; Matthew 6:33. The retracted seven-day testosterone study is carried from the old World's Lies chapter ('The opposite lie'); check its source note there before print. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -169,3 +171,5 @@ Some men hear all this and choose the sensible middle road. It's the worst road 
 <!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
 
 <!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Part Five editor; log in editorial/devil-merge/review/r1/p5-EDIT.md. MAP: one touch added where the three excuses sit ('The devil wrote it, the same old liar who writes it for every man. The man only signed'); 'he hunts for a reason' became 'the reasons arrive'. PRONOUNS: 'When he bangs tonight' names the Little Monster; 'Watch the method at work' names the man. GUARDS: 'The Little Monster may bang a while longer. Banging isn't a will. It's noise' sits beside IT ENDS WHEN ONE OF THEM IS GONE; 'Nothing wrong with the prayer' beside the text to a friend; 'this book's one job... to show you the night has nothing in it' so the book doesn't stand where Paul put his rescuer. SCRIPTURE: Romans 7:25a (WEB) restored after 'Who will deliver me?': 'I thank God through Jesus Christ, our Lord!' (matches the wording already held in the repo; check before print). The forum line 'I do not need a why anymore' moved up to close The prize. Testosterone sentence split for the ear; the reason for the 2021 retraction is still unchecked. -->
