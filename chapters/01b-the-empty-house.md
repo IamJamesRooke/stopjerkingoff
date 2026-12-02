@@ -8,9 +8,9 @@ Maybe it went like this. You got scared, or sick of yourself, and this time you 
 
 ![](images/illustrations/empty-house-deleting-the-apps.png){.illustration width=80%}
 
-Three weeks went by. Then came one bone-tired Tuesday, and by midnight you were back. Worse than before, like a man making up for missed meals.
+Three weeks went by. Then came one bone-tired Tuesday, and by midnight you were back. Worse than before, plate after plate, as if he had missed meals to make up.
 
-So you drew the obvious conclusion. *I've quit before. It never lasts. I just don't have the willpower.*
+So you told yourself, "I've quit before. It never lasts. I just don't have the willpower."
 
 The conclusion is wrong. And a good picture of that Tuesday is two thousand years old.
 
@@ -30,7 +30,7 @@ You don't have to believe in spirits to know that house. Nobody's telling you an
 
 ## Why he got back in {-}
 
-One detail in the story explains your Tuesday. The house was clean, but nothing new moved in. It was still set up for the old tenant.
+One detail in the story explains your Tuesday. The house got swept, but nothing new moved in.
 
 ![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
 
@@ -40,11 +40,11 @@ Throw him out by force, and he doesn't go far. He sits down on the front step an
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-On the first tired Tuesday he slips back in, hungrier than before, and now there are more plates to carry.
+On the first tired Tuesday he slips back in, hungrier than before. Those are your seven worse spirits: more plates to carry.
 
 - The feed, where every third square is a woman on a beach towel.
 - The old scenes, rerun in your head.
-- The texts to a woman who quit answering.
+- The ex you swore you'd never text again.
 
 ![](images/illustrations/empty-house-stack-of-plates.png){.illustration width=80%}
 
@@ -68,9 +68,9 @@ You never ran short of will. You spent it holding yourself back from a thing you
 
 ## Nothing to come back to {-}
 
-Force never freed you. What empties his room is losing the belief. When you no longer believe he pays rent, there's no room kept ready. There's nothing for him to come back to.
+Force never freed you. Losing the belief does. The lie moves out, and the truth moves in: he never paid a dime of rent. Then there's no room kept ready, and nothing for him to come back to.
 
-A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it. A believer asks God to move in.
+A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and a believer asks him in. If you asked him in long ago and still fell on that Tuesday, a Christian will tell you he didn't move out.
 
 One question is left. You believed he paid rent. Where did you get that idea?
 

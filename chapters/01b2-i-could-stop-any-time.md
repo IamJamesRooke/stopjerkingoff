@@ -4,7 +4,7 @@ You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's
 
 *That's not me. I'm fine. I just like it. I could stop if I wanted to.*
 
-You may be right. Let's find out. It won't cost you a thing.
+You may be right. Finding out won't cost you a thing.
 
 ## A month off {-}
 
@@ -26,7 +26,7 @@ Most men don't shrug at this one. Most men hear a quick, reasonable voice. It so
 - "What would that prove?"
 - "I could. I just don't see the point."
 
-A reason isn't always a lie. Some months really are brutal. Just notice how fast the reason came. Faster than it would for the steak.
+A reason isn't always a lie. Some months really are brutal. Just notice how fast the reason came. For the steak, no reason would come at all.
 
 ## The time he never picks {-}
 
@@ -50,13 +50,13 @@ If it's nothing, it'll be nothing to drop. You'll finish this book, set the habi
 
 And if you find you can't set it down, it wasn't nothing. Then you'll be glad you kept reading.
 
-You can still be a happy man. Nobody said you weren't. Plenty of men in this trap have good jobs, good marriages and good lives. The pest doesn't need you miserable. A few evenings a week and a locked door will keep him fed for thirty years. He only needs you never to look at him closely.
+Plenty of men in this trap have good jobs, good marriages and good lives. The pest doesn't need you miserable. A few evenings a week and a locked door will keep him fed for years. All it takes is that you never look at him closely.
 
 ![](images/illustrations/stop-any-time-the-locked-door.png){.illustration width=80%}
 
 ## Don't prove it {-}
 
-Don't take the dare. Don't grit your teeth through a month to win an argument with yourself. You know the rule. No vows, no streaks and no cutting down while you read. A month by force proves only that you can hold your breath.
+Don't take the dare. Don't grit your teeth through a month to win an argument with yourself. This book asks for no vow, no streak and no cutting down while you read. A month by force proves only that you can hold your breath.
 
 Just keep what you noticed. Somebody offered you a month off from a thing you can take or leave. And a reason not to showed up, in your own voice, before the sentence was finished.
 
@@ -74,17 +74,17 @@ This one you can take or leave, and somehow you never leave it. So it's more tha
 
 Jesus had the word for it. He was arguing with men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave.
 
-You've never been owned, so spell it out. A slave doesn't decide when he goes to bed. Somebody else decides where he goes and what he does with his night. When the master calls, he drops whatever's in his hands and comes.
+You've never been owned, so here's what the word means. A slave doesn't decide when he goes to bed. Somebody else decides where he goes and what he does with his night. When the master calls, he drops whatever's in his hands and comes.
 
 Now look at your own week. A bang from upstairs at eleven, and the movie's paused. A bang while you're in the shower, and you're up the stairs with a plate. You meant to be asleep by midnight, and it's two. Who decided that?
 
-Men call it the habit, and so will this book. Just don't forget it's a master.
+Call it a habit if you like. Just don't forget it's a master.
 
-And here's the master's whole grip. The slave thinks his master is his comforter.
+And here's the master's whole grip. The slave thinks his master takes care of him.
 
-Some master. Take away the lie that he comforts you, and all that's left is a pest in a back room, banging.
+Some master. No whip, no chain, the size of a house cat. Take away the lie that the pest takes care of you, and all that's left is a scrawny thing in a back room, banging.
 
-A slave can be freed. Slavery is where you start. It isn't where you stay. Jesus didn't stop at the word "slave", either. He went on, "If therefore the Son makes you free, you will be free indeed."
+A slave can be freed. Slavery is where you start. It isn't where you stay. Jesus didn't stop at the word "slave", either. He went on, and by the Son he meant himself: "If therefore the Son makes you free, you will be free indeed."
 
 ![](images/illustrations/master-the-pipsqueak-king.png){.illustration width=80%}
 
