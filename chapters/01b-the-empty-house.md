@@ -12,7 +12,7 @@ The conclusion is wrong. And the best account of that Tuesday is two thousand ye
 
 ## Swept, and empty {-}
 
-Jesus once told a short story about an evil spirit and the man it lived in. It's in the Gospel of Matthew, and it takes four sentences.
+Jesus once told a short story about an evil spirit and the man it lived in. It's in Matthew, one of the Bible's four accounts of his life, and it takes four sentences.
 
 One day the spirit goes out of the man. It wanders through dry, empty country looking for a place to rest, and finds none. So it says, "I will return into my house from which I came out". The house is the man it left.
 
@@ -20,7 +20,7 @@ It goes back and finds the house "empty, swept, and put in order". Nobody has mo
 
 ![](images/illustrations/empty-house-seven-tough-spirits.png){.illustration width=80%}
 
-You don't have to believe in spirits to know that house. Nobody's telling you that you have one. You know the house because you've lived in it. Swept clean, left empty, and worse off at the end.
+You don't have to believe in spirits to know that house. Nobody's telling you that you have a spirit. You know the house because you've lived in it. Swept clean, left empty, and worse off at the end.
 
 ## Why he got back in {-}
 
@@ -48,13 +48,13 @@ No wonder it feels unbeatable. No wonder you decided the fault was in you.
 
 ## It was never your willpower {-}
 
-Look at what your will was up against. It wasn't him. He's a pipsqueak sulking in a back room, with no reach at all. You could punt him halfway down a football field.
+Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room, with no reach at all. You could punt him halfway down a football field.
 
 ![](images/illustrations/empty-house-punt.png){.illustration width=80%}
 
-The Little Monster has never once carried you up those stairs. All he can do is bang on the floor. You did the climbing, and you climbed because you believed he was paying rent.
+He has never once carried you up those stairs. All he can do is bang on the floor. You did the climbing, and you climbed because you believed he was paying rent.
 
-So check the books. What rent has he ever paid? You'll say he settles you. He takes the edge off a bad day.
+So check the books. What rent has he ever paid? You'll say he settles you, that he takes the edge off a bad day.
 
 He bangs until you bring his dinner up, and then he stops. That quiet is the only rent he's ever paid, and it was your quiet to begin with.
 
@@ -72,7 +72,7 @@ Are they? You move to a new house, and for two days your hand slaps the wrong wa
 
 ![](images/illustrations/master-the-light-switch.png){.illustration width=80%}
 
-This one you don't even like, and you can't drop it. So it's more than a habit.
+This one you've sworn off, and you still can't drop it. So it's more than a habit.
 
 Who's in charge of it? You said "never again", and you were back by Tuesday.
 
@@ -94,7 +94,7 @@ Force never freed you. Force puts the pest on the front step and leaves his room
 
 What frees you is losing the belief. When you no longer believe he pays rent, there's no room kept ready. There's nothing for him to come back to.
 
-A Christian will say more. Jesus didn't stop at the word "slave". He went on, "If therefore the Son makes you free, you will be free indeed." And a house isn't meant to stand empty. It has an owner, the God who built it, and he means to live in it. A believer asks him back in.
+A Christian will say more. Jesus didn't stop at the word "slave". He went on, "If therefore the Son makes you free, you will be free indeed." And a house isn't meant to stand empty. It has an owner, the God who built it, and he means to live in it. A believer asks God to move in.
 
 One question is left. You believed he paid rent. Where did you get that idea?
 
@@ -108,3 +108,5 @@ SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quote
 <!-- 2026-12-02 DEVIL MERGE (James approved): the map under "Two things hold you" rewritten. The name "Big Monster" is gone. The devil writes the reasons and throws his voice from under the window (ventriloquist); the Little Monster is his pet; "You carry the plate" guards against blame shift; "call him the Liar" for the skeptic; "a cheap act" keeps him mocked, not feared. SOURCES: John 8:44 (WEB), only the words "he is a liar, and its father" quoted; CHECK against the WEB text before print (no network at time of writing). Book of Common Prayer (1662), the Litany: "from all the deceits of the world, the flesh, and the devil"; check before print. The drawing master-the-map will need redrawing for the new map. Before and after: editorial/devil-merge/CHANGES.md. -->
 
 <!-- 2026-12-02 EDITORIAL REVIEW AFTER THE DEVIL MERGE, round 1 (four cold lenses; log in editorial/devil-merge/review/r1/p1-EDIT.md). SPLIT: all four lenses said the map was buried as the fifth move of the longest chapter in the part. The map, the hall warning and the hook into I Could Stop Any Time moved to a new chapter, chapters/01b1-the-voice-under-the-window.md. This chapter is again one lie ('I just don't have the willpower') and one picture (the room kept ready). It now closes its own picture ('Nothing to come back to'), keeps the believer's paragraph beside the slave verse it answers, and ends on a hook into the new chapter (who has been doing the pest's talking). The devil is not named here. Smaller changes: 'The man put the thing out' became 'The thing went out' (in Matthew the spirit leaves by itself); 'Your pest is no spirit. He's only a craving' (possession guard beside the parable); the beach-towel line lost 'girl arching her back' (tempting specific, and 'girl'); the 'Look closer' rent paragraph cut to two sentences (fourth telling of the quiet); 'So it isn't a habit' became 'So it's more than a habit' and 'A man with a habit is in charge of it' was cut (false of smoking and nail-biting) and 'Who's in charge' moved ahead of the verse, so the skeptic gets the plain reason first; 'the belief that he comforts you' became 'the lie that he comforts you'. Body about 1,440 words before, about 1,000 after. -->
+
+<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only, seven line fixes from the round 2 cold reviews (log in editorial/devil-merge/review/r2/p1-EDIT.md). 'A believer asks him back in' became 'asks God to move in' (heard aloud, 'him' was the pest, and 'back' claimed more than the chapter says); 'Nobody's telling you that you have one' became 'that you have a spirit' ('one' was heard as the house); 'It wasn't him' now names the Little Monster, and the next paragraph opens 'He has never once'; 'He takes the edge off a bad day' joined to 'You'll say' so the lie is not heard in the author's voice; 'This one you don't even like' became 'This one you've sworn off, and you still can't drop it' (not yet earned; the next chapter but one opens on a man who says he likes it); Matthew glossed in place ('one of the Bible's four accounts of his life'). No structure changed. -->
