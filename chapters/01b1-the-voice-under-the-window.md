@@ -25,7 +25,7 @@ Three things keep you climbing those stairs. Two of them are easy to spot.
 
 The third one wrote those reasons.
 
-## The man in the yard {-}
+## The devil in the yard {-}
 
 **The devil.** Jesus called him a liar and the father of lies. He said it to religious men who wanted Jesus dead and thought they were doing right. The reasons the world sells you, the devil wrote first. You've added plenty of your own since.
 
