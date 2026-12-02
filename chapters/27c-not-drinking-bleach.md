@@ -4,7 +4,7 @@
 
 Before the last step, one laugh.
 
-It comes from a writer who goes by Guillaco, in a short work called *Meditations of a Porn Addict*. His reasoning: the habit gives you nothing and only hurts you, so wanting it makes about as much sense as wanting to drink bleach. Then he pictured the support forum for it. Here it is, lightly edited.
+It comes from a writer who goes by Guillaco, in a short work called *Meditations of a Porn Addict*. His reasoning: the habit gives you nothing and only hurts you, so wanting it makes about as much sense as wanting to drink bleach. Then he pictured the support forum for it, the kind where men quitting this habit count their days and sign up for monthly challenges. Here it is, lightly edited.
 
 "Hi! We are NoBleach, and we host challenges in which participants, called Bleachstronauts, abstain from drinking bleach for a period of time. Whether you want a monthly challenge as a test of self-control, or whether excessive bleach drinking has become a problem in your life and you want to quit for longer, you will find a supportive community and plenty of resources here."
 
@@ -26,7 +26,7 @@ And the last has just wiped his counter back to zero:
 
 "Oh man, it was going so well. Nineteen whole days without doing it. The important thing is to learn from failure! Now I know what to avoid: looking at cleaning products in the supermarket. I'll try to make it to a month. I'm resetting my counter. Wish me luck!"
 
-Guillaco adds that he isn't mocking anyone's feelings. He wants you to see "how ridiculously easy it is (and always will be)" to be free. Then he asks: "How often do you allow yourself to drink a glass of bleach? Never? Why? Because it's a horrible thing, that's why!"
+Guillaco wants you to see "how ridiculously easy it is (and always will be)" to be free. Then he asks: "How often do you allow yourself to drink a glass of bleach? Never? Why? Because it's a horrible thing, that's why!"
 
 ## Sugar in the glass {-}
 
@@ -38,11 +38,9 @@ Now say the old bargains in a Bleachstronaut's voice.
 
 "I'm drinking bleach, but at least it isn't the strong kind."
 
-"At least I'm sharing the glass with a real woman."
+"At least I'm not drinking alone."
 
 "I'm only thinking about bleach. I'm not doing anything about it."
-
-"I may never get the good wine. So what else am I supposed to drink?"
 
 The joke isn't on the men. Every one of them is trying. It's on the idea that this takes heroics.
 
@@ -57,3 +55,5 @@ That's all the last step is.
 <!-- CARRIED OVER from chapters/27c-not-drinking-bleach.md (some items below are no longer quoted in the body): 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). The woman is not the bleach; the shared hit is. -->
 
 <!-- CARRIED OVER from chapters/27c-not-drinking-bleach.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+log in editorial/devil-merge/review/r1/p8b-EDIT.md. The four forum posts and 'It's a Tuesday' are untouched. A cold listener who has never seen such a forum now gets one clause saying what is being parodied. The 'not mocking' disclaimer is said once, in the book's own voice ('The joke isn't on the men'). 'At least I'm sharing the glass with a real woman' became 'At least I'm not drinking alone': heard alone, the old line put the woman, and a married man's own bed, in the bleach. The fourth bargain ('the good wine') is cut and parked: the phrase is explained nowhere in the book now, and three bargains land better than four. No devil here on purpose.

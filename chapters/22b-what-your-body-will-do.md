@@ -8,11 +8,11 @@ A man who stops is often startled by his own body. It keeps right on being a man
 
 **Ordinary desire.** You're a man, and that isn't going to stop. You'll still notice a beautiful woman, and your body will still stir. What goes is the need, the nagging sense that something must be done about it. One man who stopped described what's left: "I get urges. But wave them away like annoying flies."
 
-**Morning erections.** You'll wake up hard, same as before. It's plumbing. Doctors tie it to the cycles of sleep. An erection is not an instruction. Get up, and it goes.
+**Morning erections.** Most mornings you'll wake up hard, same as before. It's plumbing. Doctors tie it to the cycles of sleep. An erection is not an instruction. Get up, and it goes.
 
 **Wet dreams.** Sooner or later you'll probably have one. You weren't there to make a decision, so it's not a slip. There's nothing to confess. Strip the sheets and carry on. Just don't lie awake afterward replaying the dream. That part you are awake for.
 
-**A flat spell.** Some men find that desire switches off altogether for a while. It's not a slip, and nothing suggests it's damage. But there's a trap inside it, and the trap has sent a great many men back.
+**A flat spell.** Some men find that desire switches off altogether for a while. It's not a slip, and men who've been through it say it passes. But there's a trap inside it, and the trap has sent a great many men back.
 
 ## The trap in the flat spell {-}
 
@@ -22,25 +22,25 @@ Nobody warned him, so he draws the obvious conclusion. Stopping has broken him.
 
 ![](images/illustrations/body-he-thinks-it-broke-him.png){.illustration width=80%}
 
-He gets scared. One night he decides to check, just to be sure everything still works. It works. And that ends his freedom for a long time. The Little Monster has been fed, and the man comes away sure that stopping is dangerous.
+He gets scared. One night he decides to check, just to be sure everything still works. It works. And he's back where he started. The Little Monster has been fed, and the man comes away sure that stopping is dangerous.
 
-Look at what the old liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. The complaint has made a full U-turn. The cure hasn't changed at all. A liar doesn't need his story to stay straight. He only needs his pet fed.
+Look at what the old liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. The complaint has made a full U-turn. His advice hasn't changed at all. A liar doesn't need his story to stay straight. He only needs his pet fed.
 
-The check can't even tell him anything. If his body answers, the liar says, "Good. And now that you've started, why stop?" If it doesn't, he panics and goes hunting for something stronger. The Little Monster gets fed either way.
+The check can't even tell the man anything. If his body answers, the liar says, "Good. And now that you've started, why stop?" If it doesn't, the man panics and goes hunting for something stronger. The Little Monster gets fed either way.
 
 That isn't a check. It's the habit in a lab coat.
 
 ## What's really happening {-}
 
-No study has measured the flat spell. All anyone has is what many men report, and the likeliest reason. For years the body was flooded with more stimulation than any man was built for. It coped by turning its own sensitivity down. Take the flood away, and for a while ordinary life isn't loud enough to register. Then the dial comes back up.
+Nobody has measured the flat spell in a lab. Here's what men report, and the usual guess at the reason. For years the body was flooded with more stimulation than any man was built for. It coped by turning its own sensitivity down. Take the flood away, and for a while ordinary life isn't loud enough to register. Then the dial comes back up.
 
-So the flat spell is most likely repair. A man in bed with the flu doesn't run a marathon to prove his legs still work. He rests, and he gets well.
+So the flat spell looks like repair. A man in bed with the flu doesn't run a marathon to prove his legs still work. He rests, and he gets well.
 
 ![](images/illustrations/body-flu-no-marathon.png){.illustration width=80%}
 
-How long does it last? Some men never get one. Most who do say a week or two. For a few it runs much longer. There's no timetable, so don't measure yourself against one.
+How long does it last? Some men never get one. Men who do often say a week or two. For a few it runs much longer. There's no timetable, so don't measure yourself against one.
 
-See it for what it is. The caller has stopped calling, and you're worried about the silence. Enjoy the quiet. It's the easiest stretch you'll get.
+See it for what it is. The phone that rang every night has stopped ringing, and you're worried about the silence. Enjoy the quiet.
 
 ![](images/illustrations/body-quiet-phone.png){.illustration width=80%}
 
@@ -52,13 +52,13 @@ If low desire or erection trouble lasts more than a few weeks, or just worries y
 
 And if you feel low most of the day for more than two weeks, that's not the Little Monster. See a doctor about that too. It's very treatable.
 
-If you're married, and your body doesn't answer with your wife after years of the habit, be patient with it. Nobody can give you a date. Tell her what's going on, because the worst part for her is thinking it's her fault. And none of this means pulling away from her. She isn't the habit.
+If you're married, and your body doesn't answer with your wife after years of the habit, be patient with it. It looks like the same repair, and nobody can give you a date. Tell her what's going on, because the worst part for her is thinking it's her fault. And none of this means pulling away from her. She isn't the habit.
 
-One more thing. The internet promises that holding it in will let you bench-press a truck. Your body doesn't soak anything back up as fuel. If you feel better for stopping, as many men say they do, enjoy it as a bonus. You stopped to be free.
+One more thing. The internet promises that holding it in will let you bench-press a truck. Nothing you hold in turns into muscle. If you feel better for stopping, as many men say they do, enjoy it as a bonus. You stopped to be free.
 
 A man with the flu rests, and he gets well. If it lasts, he sees a doctor, like a grown man.
 
-And the rest of your life?
+That covers your body. What about the rest of your life?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Stopping broke me. I'd better check it still works.' Trimmed. Parked: the epigraph, the libido quotation, the timetable testimonies for men whose body doesn't work with their wife, the sex-therapist paragraph, most of 'Nothing to store up'. No day counts. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -73,3 +73,5 @@ And the rest of your life?
 <!-- CARRIED OVER from chapters/22b-what-your-body-will-do.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 DEVIL MERGE (James approved): "the old voice" is now "the old liar", who only needs his pet fed. The word "devil" is not used here on purpose. Before and after: editorial/devil-merge/CHANGES.md. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): small fixes only, log in editorial/devil-merge/review/r1/p8b-EDIT.md. Contradiction closed ('Most mornings you'll wake up hard' vs the flat-spell man who stops). Pronouns in the check paragraph now name the man, so the liar no longer seems to panic. 'The cure hasn't changed' became 'His advice hasn't changed' (it read as the book's cure). Claims sized to the evidence the chapter admits: 'looks like repair', 'often say a week or two', 'men who've been through it say it passes'. 'The caller' is restated in place as the phone that rang every night (the drawing is a quiet phone). 'That ends his freedom for a long time' became 'he's back where he started' (it read as a scare beside 'he gets up the same day'). 'Soak anything back up as fuel' became 'Nothing you hold in turns into muscle' (the old line was loosely false). One sentence of hope for the married man, using only the chapter's own claim. Closing hook made audible. -->

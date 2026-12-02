@@ -2,7 +2,7 @@
 
 *I'll just see if I've beaten it.*
 
-Some time after he stops, many a man has a moment when he simply knows he's free.
+Some time after they stop, many men have a moment when they simply know they're free. Right behind it comes a lie.
 
 It's hard to describe and impossible to mistake. The morning looks scrubbed clean. Up to then you've been telling yourself you don't need the habit. Now you don't have to tell yourself anything. The last thread has gone.
 
@@ -10,15 +10,15 @@ It usually comes in one of the old danger spots. A hotel room on a business trip
 
 ![](images/illustrations/moment-hotel-room.png){.illustration width=80%}
 
-For the man on the couch it comes like this. His wife reaches across and picks up his phone to check the time, and nothing in his chest jumps. Only afterward does he notice the phone was lying face up.
+Take the man on the couch, the one who kept his phone face down on the cushion. His wife reaches across and picks up his phone to check the time, and nothing in his chest jumps. Only afterward does he notice the phone was lying face up.
 
-One of the Psalms, the Bible's old songs, has a picture of it. "Our soul has escaped like a bird out of the fowler's snare." A fowler is a man who traps birds. The bird is out, and the snare lies broken on the ground behind it. The song says who broke it: "Our help is in the LORD's name."
+One of the Psalms, the Bible's old songs, has a picture of it. "Our soul has escaped like a bird out of the fowler's snare." A fowler is a man who traps birds. The bird is out, and the snare lies broken on the ground behind it. The song says who broke it: "Our help is in the LORD's name." If you don't pray, keep the bird. It's out, and it doesn't fly back in to see if the snare still works.
 
 ![](images/illustrations/moment-the-broken-snare.png){.illustration width=80%}
 
 ## The cleverest lie {-}
 
-Then comes the cleverest lie of all, and it comes dressed as confidence.
+Then comes the cleverest lie of all. It comes dressed as confidence, and it comes in your own voice.
 
 "I'm so far past this. I'll try one, just to prove it's dead. If it does nothing for me, I'll know I've beaten it."
 
@@ -26,11 +26,13 @@ Picture a man who's been off heroin for a year. He's working, sleeping through t
 
 Nobody ever proved he was free of heroin by putting the needle back in. The test is the relapse.
 
-Look at what the test takes for granted. It assumes you can have one and then stop on willpower. That's the Willpower Method dressed up as a victory lap. There's no moderating this. There's the whole chain or none of it.
+And the test is rigged. It'll feel good for a few seconds, and the same voice will call that proof you still want it.
+
+Look at what the test takes for granted. It assumes you can have one and then stop on willpower. That's the Willpower Method on a victory lap. There's no moderating this. One is the whole thing starting again.
 
 And thinking you're the one man who can is pride. An old proverb from the Bible has it right. "Pride goes before destruction, and an arrogant spirit before a fall." You don't need faith to have watched that happen to somebody.
 
-That test is also the Little Monster's first meal in weeks. He was nearly gone. One plate, and he's back at the top of the stairs.
+That test is also the Little Monster's first meal in weeks. He was nearly gone. One plate, and he's banging again, as loud as ever.
 
 ![](images/illustrations/revelation-back-at-the-top-of-the-stairs.png){.illustration width=80%}
 
@@ -42,9 +44,9 @@ The moment has an opposite danger. A man sits waiting for it.
 
 Plenty of men never get one. They just notice one day that it's been quiet for a while. For others it comes on like a dawn, by degrees, and they can never name the day. The slow kind is no less free.
 
-So don't sit by the window waiting for a sign. You're free when you decide. You're not free when the weather changes.
+So don't sit by the window waiting for a sign. You're free when you say your No, not when the weather changes.
 
-The habit is finished the minute you say your No. The supply is cut off. From that minute, go and enjoy your life. The moment, or the quiet, will arrive without your help.
+The supply is cut off the minute you say it. From that minute, go and enjoy your life. The moment, or the quiet, will arrive without your help.
 
 Before you decide, look past the door. What is all this freedom for?
 
@@ -79,3 +81,5 @@ Before you decide, look past the door. What is all this freedom for?
 <!-- CARRIED OVER from chapters/27-the-moment-of-revelation.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- CARRIED OVER from chapters/27-the-moment-of-revelation.md (some items below are no longer quoted in the body): 2026-12-01 (James: 'Porn and lust is a hell of a drug and it needs to be seen like heroin. You stop. Not want it. But NEVER put the needle in your arm back again just to test if you've conquered it. Do not be arrogant. Do not believe the lie that you can take heroin and then use will power to moderate it. There is no moderation.'). Heroin picture, the moderation lie and pride added to 'Don't test it'. Proverbs 16:18, WEB (as printed by Bible Study Tools; Bible Hub lists "a haughty spirit", so check against the WEB source text before print). Kept to one heroin picture (The First Touch already uses the needle for the first touch). -->
+
+log in editorial/devil-merge/review/r1/p8b-EDIT.md. The lie is now promised in the first line (it used to arrive 200 words in). THE ONE TOUCH OF THE MAP in this chapter: the cleverest lie 'comes in your own voice', and 'the same voice' rigs the test; the pride stays the man's own. The tempter's question ('if it does nothing for me, I'll know') is answered: the test is rigged. 'The whole chain' (unexplained) became 'One is the whole thing starting again.' The Little Monster is no longer 'back at the top of the stairs' (he never left the back room): he's 'banging again, as loud as ever'. NOTE: the drawing revelation-back-at-the-top-of-the-stairs.png sits beside that line and may need a look. 'The man on the couch' is restated in place (phone face down on the cushion), so the face-up phone pays off for a cold listener. A plain line for the man who doesn't pray sits beside the Psalm. 'You're free when you decide' and 'the habit is finished the minute you say your No' became one line that no longer argues with the Psalm or reads backward aloud. One of two 'dressed as' jokes dropped. CHECK BEFORE PRINT: Psalm 124:8 (WEB main text may read 'Yahweh's name'), Proverbs 16:18 ('an arrogant spirit' or 'a haughty spirit').

@@ -12,27 +12,27 @@ Picture a soldier who shows up drunk for duty. Maybe he's on the right side. May
 
 So it was never only your own business. A man ruled by lust is that soldier. He's loved, he's enlisted, and he's unfit. He can't serve at full strength, and the people leaning on him get a fraction of him.
 
-You know who they are. Your wife got the husband who was half elsewhere. Your kids got the hurried bedtime story. Your friends got the calls you never returned. Your work got what was left of your head.
+You know who they are. Your wife got the husband who was half elsewhere. Your kids got the hurried bedtime story. Your friends got the calls you never returned. Your work got what was left of your head. Don't take that from a book. Add up last week's hours, and ask who would've had them.
 
 None of them filed a complaint. They just got less.
 
-## Worth taking out {-}
+## Off the field {-}
 
-Think how cheaply you were taken out. Take a man with people to love and work to do. Maybe he has a house to frame, or a school to start, or a song to finish. How do you stop him? Show him a little skin on a screen, and he walks himself off the field. Twenty minutes later he's spent, and no use to anybody until morning.
+Think how cheaply you were put out of action. Take a man with people to love and work to do. Maybe he has a house to frame, or a school to start, or a song to finish. How would an enemy stop him? Show him a little skin on a screen, and he walks himself off the field. Twenty minutes later he's spent, and no use to anybody until morning.
 
 ![](images/illustrations/fit-the-house-and-the-bait.png){.illustration width=80%}
 
-Think what that says about you. Nobody bothers to distract a man who doesn't matter. You were worth taking out of the fight.
+Think what that says about you. The old liar doesn't waste a line on a man who doesn't matter. You were worth taking off the field.
 
 ## One ordinary Tuesday {-}
 
-Plenty of faiths honor the man who dies for what he believes. Paul, the apostle, asked for something that sounds smaller and is harder. "Present your bodies a living sacrifice." A sacrifice was an animal given to God on an altar, and it died. Paul asks for a life.
+Everybody honors the man who dies for what he believes. Paul, the apostle, asked for something that sounds smaller and lasts longer. Because of God's mercy, he wrote, "present your bodies a living sacrifice." A sacrifice was an animal given to God on an altar, and it died. Paul asks for a life.
 
 What's asked of you isn't a hero's death. It's one ordinary Tuesday, awake. Then the next one.
 
 If you don't pray, you know this already. Any man can be brave for one loud minute. The man people lean on is the one who shows up every day.
 
-And for this one thing, the daily sacrifice costs less than you'd think. Nothing precious goes on the altar. You're just turning down a pest's dinner order.
+And for this one thing, the daily sacrifice costs less than you'd think. What goes on the altar is you, awake. The habit isn't the offering. It's a pest's dinner order, and you're turning it down.
 
 ![](images/illustrations/fit-the-pests-order.png){.illustration width=80%}
 
@@ -40,17 +40,15 @@ And for this one thing, the daily sacrifice costs less than you'd think. Nothing
 
 Men who've quit drinking have a saying. Whatever you put ahead of staying sober, you'll lose.
 
-Putting sobriety first doesn't mean building your life around it. It means settling the question, so you can get on with everything else. A sober soldier doesn't spend the day thinking about drink. He does his job.
+That doesn't mean building your life around it. It means settling the question, so you can get on with everything else. A sober soldier doesn't spend the day thinking about drink. He does his job.
 
-Here's the good news. This question isn't hard to settle. Nobody's sending you on a ten-year campaign. You've read this far, and you know what lust is: an itch that feeds itself, and a lie about comfort. Putting down a thing you've seen through takes no courage.
-
-Save your grit for something that deserves it. You'll need it out there.
+And this question isn't hard to settle. Nobody's sending you on a ten-year campaign. Save your grit for something that deserves it. You'll need it out there.
 
 ## "Send me" {-}
 
 Being fit isn't the price of being loved. It's what a loved man is for.
 
-The Bible tells of a prophet named Isaiah who saw a vision of God on his throne. His first words were, "Woe is me!", because he knew what he was. Then an angel touched his lips with a coal from the altar and told him his sin was forgiven.
+The Bible tells of Isaiah, a prophet, a man who spoke for God. He saw a vision of God on his throne. His first words were, "Woe is me!" He thought he was done for, because he knew what he was. Then an angel touched his lips with a coal from the altar and told him his sin was forgiven.
 
 Then God asked, "Whom shall I send, and who will go for us?" The forgiven man didn't hesitate. He said, "Here I am. Send me!"
 
@@ -101,3 +99,5 @@ SOURCES (Fit for Service, unnumbered chapter before Chapter 28; added 2026-11-15
 <!-- CARRIED OVER from chapters/27b-fit-for-service.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- CARRIED OVER from chapters/27b-fit-for-service.md (some items below are no longer quoted in the body): 2026-11-28 (James: living sacrifice, not only martyrdom; Jesus on the cross ~6 hours with no tapping out; 40 days in the desert; he came as a man with our limits; tempted at his weakest with all the kingdoms, he said no but never said 'the world isn't yours to give'; the world's lies come from those who took the deal). Two sections added before 'Drunk on duty'. WEB verified: Romans 12:1; Luke 4:1-2, 4:7, 4:8 (quotes); Luke 4:5-6 paraphrased; Philippians 2:6-8 paraphrased; Mark 15:25, 34 (third to ninth hour). Martyrs honored, not disparaged; 'God mode' worded as setting aside his rights and taking our limits while staying who he was; the not-disputing point offered as a noticing; 'took the deal' is a picture of the world's system, naming no one. -->
+
+log in editorial/devil-merge/review/r1/p8b-EDIT.md. THE ENEMY IS NAMED ONCE: 'Nobody bothers to distract a man who doesn't matter' had a plan and no doer; it is now 'The old liar doesn't waste a line on a man who doesn't matter.' 'He walks himself off the field' is untouched, so nobody is let off. 'How do you stop him?' (the reader suddenly the enemy) is now 'How would an enemy stop him?' Heading 'Worth taking out' became 'Off the field' ('take out' also means a date or a meal). CONTRADICTION CLOSED: the daily sacrifice was 'harder' than dying, then 'costs less than you'd think', then 'takes no courage'; it now 'lasts longer'. Romans 12:1 gets its mercy back ('Because of God's mercy, he wrote'), and the altar line no longer makes the habit the offering: the man is the offering, the habit is a pest's dinner order. 'Plenty of faiths' became 'Everybody' (it read as a dig). 'Sober first' trimmed: its last lines were the next chapter's whole point, a page early. Isaiah: 'prophet' and 'Woe is me' explained in place. One check for the skeptic: add up last week's hours.

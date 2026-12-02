@@ -8,15 +8,15 @@ It's not a final session. There's no "one last time" in this book. Nobody sins o
 
 Already stopped before you got here? Good. Stay stopped, and take this step anyway. It says out loud what you've been doing.
 
-The final step is a decision, spoken out loud. For a believer it's a prayer, and for a man who doesn't pray there's a version right after it. Before you take it, ask yourself one thing. Does some part of you still believe lust has something to give you? If so, don't take the step yet. A passing doubt doesn't count. This is about a benefit you could name.
+The final step is a decision, spoken out loud. For a believer it's a prayer, and for a man who doesn't pray there's a version right after it.
 
-One thing doesn't count against you. The orgasm feels good for a few seconds, and nobody here says otherwise. Sugar tastes sweet to the man it's ruining. The question is whether those seconds are a benefit. Name the one thing you still think it gives you. Write that one thing down and look at it hard. Is it a benefit, or only the itch talking? Settle it now, then take the step. Putting it off to read more is just one more way of saying later.
+One check first. Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. A spoonful of sugar doesn't turn a glass of bleach into a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the old lie talking?
+
+If it still looks like a benefit, that's one lie left standing. Go back to the chapter on that lie today, and come straight here after. Otherwise, take the step now. Putting it off is just one more way of saying later.
 
 You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
 
 ![](images/illustrations/final-step-same-step.png){.illustration width=80%}
-
-Nobody *decides* to fall into this trap. You wandered in as a boy. But the trap is built to hold you for life, and few men wander out of it by accident. Getting out takes one clear, positive decision, and you're about to make it.
 
 ## "But I've promised this before" {-}
 
@@ -24,31 +24,39 @@ Of course you have, and you broke it every time. Maybe you're afraid of breaking
 
 What were you promising then? You promised to go without something you still wanted. That was a vow against yourself, and half of you never signed it. This time is different. There's nothing left you want from lust. You're only putting into words what's already happened in your head.
 
-So don't think about failing. You're not climbing by willpower this time. You're walking out through an open door, and you can enjoy the walk. If you're a Christian, you also have something stronger than your own word to stand on. A Christian counselor wrote it about pornography, and it holds for every form lust takes: "Jesus' grace to change you is stronger than pornography's power to destroy you."
+So don't think about failing. You're not climbing by willpower this time. You're walking out through an open door, and you can enjoy the walk.
 
 ![](images/illustrations/final-step-the-open-door.png){.illustration width=80%}
 
-Maybe you feel you've failed too often to come back again. Hear a man who felt exactly that. He pictures the prodigal son, the runaway in Jesus's story, halfway home. In his picture the son protests, "But God, I still smell like yesterday." And the Father answers with two words: "Just come." The man adds, for every man reading: "You're not too dirty. You're not too far."
+Maybe you feel you've failed too often to come back again. A man who felt exactly that tells it this way. The prodigal son, the runaway in Jesus's story, is halfway home. The son protests, "But God, I still smell like yesterday." And the Father answers with two words: "Just come." Then the man adds, for every man reading: "You're not too dirty. You're not too far."
 
-Jesus asked for plain speech: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean. You're showing the Little Monster the door, once, and you already know he has nothing you want. He may bang on the floor for a few days. Nobody's going up. Out there he starves, and in a few weeks he's gone quiet.
+Jesus told men not to swear oaths at all. He asked for plain speech instead: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean.
 
-## If there is another person {-}
+You say it once, to the devil's voice, the one that's sounded like your own all these years. Call him the Liar if you'd rather. He's had your signature long enough. Today he gets a plain No, and no argument.
 
-One thing comes before the prayer. Make sure that nothing you are doing breaks the law, and that nothing you are doing is harming another person. If something is, you already know what it is. Don't carry it one more day.
+Then the plate stays down. His pet may bang on the floor for a few days. Nobody's going up, and you already know there's nothing up there you want. The pet starves in his back room, and in a few weeks he's gone quiet.
 
-The No you are about to say covers any bed outside marriage. It doesn't cover your wife. Her bed is where the gift belongs. Don't take that as a rule somebody handed you. Check it one last time against your own years. Name the women you liked and stayed with. Where is each of them now, and which of you took the exit? Then ask one question again. Suppose you had kept sex for the woman you promised to keep. Would your decisions have been better, or worse?
+## One thing first {-}
 
-If a woman you love is in that bed, this is not a No to her. It is a No to the bed until the promise is made. This part of the No is not like the rest. Wanting her is not the itch, and waiting is not losing her. It asks something of you, and it brings her the whole man. You are not quitting her. You are keeping the bed for the promise. The best thing you can bring her is a man who doesn't need to take.
+One thing comes before the prayer. Make sure nothing you're doing breaks the law, and nothing you're doing is harming another person. If something is, you already know what it is. It stops today, before you say a word of this. If you can't stop it alone, tell someone today who can help you stop.
+
+## What the No covers {-}
+
+The No you're about to say covers any bed outside marriage. It doesn't cover your wife. Her bed is where the gift of sex belongs.
+
+Don't take that as a rule somebody handed you. Check it against your own years. Think of the women you liked and slept with. How many are still in your life? Now suppose you'd kept sex for the woman you promised to keep. Would your decisions have been better, or worse?
+
+If a woman you love is in that bed, this isn't a No to her. It's a No to the bed until the promise is made. This part of the No isn't like the rest. Wanting her isn't the itch, and waiting isn't losing her. It asks something of you, and it brings her the whole man: one who doesn't need to take.
 
 ## The prayer {-}
 
 Here is how.
 
-**1. Go somewhere you can be alone and speak out loud.** Kneel if you're able. A man's knees teach his mind what's going on.
+**1. Go somewhere you can be alone and speak out loud.** If you can't be alone right now, stop here, and come back the first minute you can, today. Kneel if you're able. A man's knees teach his mind what's going on.
 
 ![](images/illustrations/final-step-kneel.png){.illustration width=80%}
 
-**2. Pray this.** Use your own words if you prefer, but don't make it long or clever. Near the end you will ask to be shown a man to go back for. He is a man you know who is still where you were. A freed man goes back for one.
+**2. Pray this.** Use your own words if you prefer, but keep every line of the No, and don't make it long or clever. The prayer leans on a promise in the Bible: if we confess our sins, God forgives them and makes us clean. Near the end you'll ask to be shown one man to go back for, a man you know who is still where you were.
 
 > Father, I confess it.
 >
@@ -68,6 +76,8 @@ Here is how.
 
 ![](images/illustrations/final-step-on-his-knees.png){.illustration width=80%}
 
+If you're Catholic, take this to Confession as well, and soon. The Church asks Catholics to bring sins like this to a priest. Your priest has heard it all before, and he's bound never to repeat a word of it.
+
 **3. If you don't pray, say this instead.** Say it out loud, on your feet, to the man you intend to be. If you hold another faith, say it to God in the words your own faith gives you.
 
 > I admit it.
@@ -85,8 +95,6 @@ Here is how.
 Add what it cost you, in your own words. Don't cut anything from the No.
 
 That's the decision, and it counts in full. A decision you've only thought is easy to un-think. One you've spoken has been heard, if only by you. If one day you want to pray the other version, it will still be here.
-
-If you're Catholic, take this to Confession as well, and soon. The Church asks Catholics to bring sins like this to a priest. Many men say that was the moment the weight came off. Your priest has heard it all before, and he's bound never to repeat a word of it.
 
 **4. Then stand up and say it:**
 
@@ -147,3 +155,5 @@ Do it now.
 <!-- CARRIED OVER from chapters/28-the-final-step.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
 
 <!-- CARRIED OVER from chapters/28-the-final-step.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8b-EDIT.md. The two prayers are word for word as James approved them. WHO HEARS THE NO: it is now said once to the devil's voice ('the one that's sounded like your own all these years. Call him the Liar if you'd rather'), with the blame guard beside it ('He's had your signature long enough'). THE PET is only starved: 'You're showing the Little Monster the door' and 'Out there he starves' are gone (he was shown the door, upstairs and outside in four sentences, two paragraphs after the reader walks out an open door). Now: the plate stays down, nobody's going up, the pet starves in his back room. 'The itch talking' (the pet can't talk) is 'the old lie talking'. THE CHECK no longer says 'not yet' and 'not later' in one breath, and says what to do if the thing still looks like a benefit; 'write it down' became 'say it out loud'. HARM: 'Don't carry it one more day' now says 'It stops today, before you say a word of this', and where to turn. The old section 'If there is another person' is two: 'One thing first' (law and harm) and 'What the No covers' (the bed), contractions restored, the years check said in place without 'one last time' or 'again' or 'took the exit'. The Catholic paragraph moved up beside the prayer it belongs to, so nothing stands between the No and the shout; 'Many men say that was the moment the weight came off' cut (no source on file). 'Keep every line of the No' now guards the praying man's own words too. The promise behind 'as you promised you would' is given in place (1 John 1:9, sense only). Jesus's plain speech now carries its setting (he was telling men not to swear oaths), which nails 'this is not a vow'. Cut and parked: the counselor's sentence on grace (three quotations ran in a row, and 'Just come' carries the grace); 'Nobody decides to fall into this trap'; the explanation of the man to go back for (said three times); the sugar concession (said a page earlier). -->

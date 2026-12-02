@@ -6,7 +6,7 @@ What keeps a man in the trap is fear of life outside it. The fear comes in two s
 
 ## Tonight {-}
 
-The small size is panic. It comes when the evening stretches ahead with nobody in it. It's strongest just before you stop, when nothing is even banging yet.
+The small size is panic. It comes when the evening stretches ahead with nobody in it. It's strongest before you've even stopped. Nothing is banging yet. You're only afraid it will.
 
 It's what a boy feels on his first diving board. The board is two feet above the water. From up there it looks like ten. Every instinct tells him he's about to crack his skull.
 
@@ -22,15 +22,15 @@ Plenty of men have jumped before you. The water's deep enough.
 
 The large size is slower. It's the worry that some day will come that you can't bear without the habit. The lonely Christmas. The months when your wife is sick. A death in the family.
 
-The opposite is true. A free man handles a hard day better, because he isn't also fighting himself.
+The opposite is true. Think of the worst night you ever took to the habit. It didn't carry any of the weight. You got up with the same trouble, less sleep, and a secret on top. A free man meets the hard day with one problem, not two.
 
-That fear asks for two kinds of insurance. Don't buy either.
+That fear wants insurance: a way back, and something to hold in the meantime. Buy neither.
 
 ## No escape hatch {-}
 
 Some men stop but keep a way back. The saved folder labeled "taxes". The account they still follow "for the workouts". A private rule that says, "If it gets really bad, I'm allowed one."
 
-They think the hatch makes them braver. It does the reverse. A hatch is a door left open an inch, and the Little Monster keeps shoving at it. When a bad moment comes, going back costs nothing, because the excuse was written in advance.
+They think the hatch makes them braver. It does the reverse. A hatch is a door left open an inch, and every time the Little Monster bangs, you look at it. When a bad moment comes, going back costs nothing, because the excuse was written in advance.
 
 A man with no hatch has nothing to bargain with, and the urge passes.
 
@@ -38,19 +38,19 @@ So ask what the hatch is for. If you still want one, some lie is still standing.
 
 ## No substitute {-}
 
-When a man stops, he looks around for something to put in the gap. He finds two kinds of thing.
+When a man stops, he looks around for something to put in the gap.
 
-The first is another version of what he left. The scroll. The dating app kept "just to look". The film in his head. None of these is anything new. Each is the same drink in another glass.
+Mostly he finds another version of what he left. The scroll. The dating app kept "just to look". The film in his head. None of these is anything new. Each is the same drink in another glass.
 
-The second is food. The restless feeling is a lot like hunger, so some men feed it. But a stuffed man lies bloated and bored on the couch, and that's exactly where the old thought finds him.
+Or he finds the fridge. The restless feeling is a lot like hunger, so some men feed it. But a stuffed man lies bloated and bored, and that's exactly where the old liar finds him.
 
 **USE NONE OF THEM.**
 
 ![](images/illustrations/harder-use-none-of-them.png){.illustration width=80%}
 
-A substitute doesn't make stopping easier. It makes it harder. It tells you something fatal: "There's a hole here, and I need to stuff it."
+A substitute doesn't make stopping easier. It makes it harder. Reach for one, and you've agreed to something fatal: "There's a hole here, and I need to stuff it."
 
-Once the flu clears up, you don't go looking for another flu. A hole that isn't there needs no filling. The habit made the gap. It never filled it.
+A hole that isn't there needs no filling. The habit made the gap. It never filled it.
 
 ## The phone in the kitchen {-}
 
@@ -60,13 +60,13 @@ There are two opposite mistakes.
 
 The first is the fortress. This man bans the internet, avoids the beach, and lives as if every woman were a danger. Every wall tells him the same thing: "I'm in terrible danger, and I've given up a great deal." That's the Willpower Method with a fence around it.
 
-The second is the dare. This man props the phone on his chest in bed to prove how strong he is. Nobody proves he's quit drinking by sleeping in a bar.
+The second is the dare. This man props the phone on his chest in bed to prove how strong he is.
 
-Between the two sits plain sense, and it starts after your No. Charge the phone in the kitchen. A man on a diet doesn't keep cake on the nightstand. He isn't afraid of cake. The nightstand is just a stupid place for it.
+Between the two sits plain sense. None of it is the cure, and all of it comes with your No. Charge the phone in the kitchen. A man half asleep at two in the morning decides badly. A man on a diet doesn't keep cake on the nightstand. He isn't afraid of cake. The nightstand is just a stupid place for it.
 
 ![](images/illustrations/temptation-phone-in-the-kitchen.png){.illustration width=80%}
 
-Unfollow the accounts you followed for one reason. Cancel the subscriptions. Delete the folder, and the numbers you kept for one reason. If you're married and your wife asks for an open phone, give it gladly. That's honesty, and it's no fortress.
+The same day, unfollow the accounts you followed for one reason. Cancel the subscriptions. Delete the folder, and the numbers you kept for the same reason. If you're married and your wife asks to see your phone whenever she likes, hand it over gladly. That's honesty, and it's no fortress.
 
 Beyond that, you don't need to rearrange your life.
 
@@ -76,15 +76,17 @@ Beyond that, you don't need to rearrange your life.
 
 Don't hide at home for the first weeks. What sent you back to your room in the past was mostly an empty evening. So go out. Go to the wedding, the party, the beach. Talk to women, and look them in the eye.
 
-Enjoy one thing while you're out. You don't need anything from any woman in the room. You can talk to her, like her, and go home with a clear head.
+Enjoy one thing while you're out. You don't need anything from any woman in the room. You can talk to her, enjoy the talk, and go home with a clear head.
 
-Paul, the apostle, gave a young pastor two commands in one breath: flee youthful lusts, and pursue what's good, in company. If you don't pray, keep the two verbs. Run from the one thing, and run after the rest.
+Paul, the apostle, gave a young pastor two orders in one breath: run from youthful lusts, and chase what's good, alongside others who want the same. If you don't pray, keep both orders. Run from the one thing, and run after the rest.
 
 So go after it. A trail. A workbench. A long supper with friends. You're not filling a gap. The evenings are yours again.
 
+The step takes one second. The water's fine.
+
 ![](images/illustrations/substitutes-teapot.png){.illustration width=80%}
 
-And one day you'll simply know you're free.
+And one day, with or without warning, you notice you're free.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'How will I manage the rest of my life? I need something in its place.' Merges Should I Avoid Temptation? and 'Don't swap it for something else' (from Will It Be Harder for Me?). Parked: the epigraph, Joseph and Potiphar's wife, 'near occasion of sin', the roommate line, the antique-teapot man (his drawing is reused), 2 Timothy 2:22 as a quotation (paraphrased in place). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -113,3 +115,5 @@ And one day you'll simply know you're free.
 <!-- CARRIED OVER from chapters/26-should-i-avoid-temptation.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). Every room named; no longer says it takes nerve. -->
 
 <!-- CARRIED OVER from chapters/26-should-i-avoid-temptation.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+log in editorial/devil-merge/review/r1/p8b-EDIT.md. MAP: the Little Monster no longer shoves at the hatch door (he only bangs); 'the old thought' is now 'the old liar', the only touch in the chapter; the substitute no longer 'tells you' a lie, the man agrees to it. THE FEAR THE CHAPTER IS NAMED FOR now gets a picture (the worst night: same trouble, less sleep, a secret on top), built only from what the book already says. FOR THE EAR: two of the four 'two kinds of' lists are gone; 'for one reason' no longer said twice in a breath. SEAMS: the second flu is cut (the chapter before uses the flu for rest); the bar line is cut so the next chapter's heroin line lands fresh; the hook no longer promises every man a moment the next chapter says plenty never get. HALF-STEP GUARD: the phone, the folder and the accounts all come with the No, and none of it is the cure. Paul's 'in company' restored to its weight ('alongside others who want the same'; 2 Timothy 2:22, paraphrased). The diving board comes back for the last line. 'Like her' became 'enjoy the talk' (the married reader). One plain reason added beside the cake: a man half asleep decides badly.
