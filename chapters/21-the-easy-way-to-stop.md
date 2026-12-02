@@ -7,7 +7,7 @@ It is. The whole method is two instructions.
 1. **Decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. Never again.**
 2. **Don't mope about it. Be glad.**
 
-The Bible has older names for both. The first is repentance. The word doesn't mean feeling terrible. It means a change of mind. You turn around and walk the other way. The second is receiving grace. A forgiven man acts like a forgiven man.
+Thinking means the movie you choose to run in your head. A thought that turns up uninvited isn't on the list.
 
 "Then why all these chapters? Why not say so on page one?"
 
@@ -15,15 +15,15 @@ Because you've done the first one before.
 
 ## The old loop {-}
 
-You know the loop. You fell on Saturday. On Sunday you confessed, or you swore at the mirror. On Monday you resolved, and you meant it. By some gray Thursday you had un-decided.
+You know the loop. You fell on Saturday. On Sunday you confessed, or you made a vow to the mirror. On Monday you resolved, and you meant it. By some gray Thursday you had taken it back.
 
 Confess, resolve, fail. Confess, resolve, fail.
 
 ![](images/illustrations/decide-the-old-loop.png){.illustration width=80%}
 
-It never held, and now you know why. Each time you promised to go without something you still treasured. A man can't stay glad about losing a treasure. He mopes, the moping turns to craving, and the craving wins.
+It never held, and now you know why. The confessing wasn't the fault. The resolve was. Each time you promised to go without something you still treasured. A man can't stay glad about losing a treasure. He mopes, the moping turns to craving, and the craving wins.
 
-That belief in the treasure was the devil's whole act. Call him the Liar if you'd rather. It had to come down lie by lie before these two lines could work. Now it has. You're not giving up a treasure. You're refusing to go back for nothing.
+That belief in the treasure was the devil's whole act, or the Liar's, if you'd rather. The act had to come down, lie by lie, before a decision like this could hold. You're not giving up a treasure. You're refusing to go back for nothing.
 
 That's why this book asked no vow of you until the end. The old vow was a promise to go without. This decision comes when you no longer want what you're leaving.
 
@@ -39,9 +39,9 @@ One night he sets the phone face down on the nightstand and says to himself, out
 
 ![](images/illustrations/easy-way-face-down.png){.illustration width=80%}
 
-He braces for months of misery. What he gets, like many men who stop this way, is relief on the first day. It doesn't leave.
+He braces for months of misery. They don't come. What comes is relief, on the first day. It doesn't leave.
 
-Why so smooth? The terrible cravings he braced for come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're slammed at work or stuck in an airport, and you barely notice. The misery is in the wavering. It's the "maybe just tonight", the door left open a crack.
+Why so smooth? The terrible cravings he braced for come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work or stuck in an airport, and you barely notice. The misery is in the wavering. It's the "maybe just tonight", the door left open a crack.
 
 So when your turn comes, make the decision certain and final. Don't hope you've stopped. Know it.
 
@@ -55,23 +55,27 @@ So don't wait for the itch to fade before you let yourself be happy. Go outside.
 
 ## Why glad {-}
 
-Guilt loads the gun. The man who decides and then spends three weeks feeling filthy is moping in religious clothes, and he ends up back in the trap.
+The Bible has older names for the two instructions. Deciding is repentance. The word doesn't mean feeling terrible. It means a change of mind. You turn around and walk the other way. Being glad is receiving grace. A forgiven man acts like a forgiven man.
 
-The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote, "If we confess our sins, he is faithful and righteous to forgive us the sins". Confess, and he is faithful to forgive. It doesn't say he might.
+Guilt sets up the next fall. The man who decides and then spends three weeks feeling filthy is moping in religious clothes, and he ends up back in the trap.
+
+The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say he might. That's for the man walking out. It's no pass for the man planning tomorrow night.
 
 One man spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. He turned it around in one sentence. "Our motive for repentance is the fact that God is good. Not the fact that you are bad."
 
 ![](images/illustrations/easy-way-get-up.png){.illustration width=80%}
 
-If you don't pray, the plain half holds. Drop the self-hatred. It never helped you once. The years are spent either way, and hating yourself buys none of them back. What's still yours is the years ahead.
+If you don't pray, the plain part still holds. Drop the self-hatred. It never helped you once. The years are spent either way, and hating yourself buys none of them back. What's still yours is the years ahead.
 
 And you can't order yourself to feel glad about losing something you value. You don't have to. You aren't losing anything. Once you know that, the gladness comes by itself.
 
 ## Two warnings {-}
 
-**Don't make the decision tonight.** It has its own day, near the end of the book. A decision made on the strength of one good chapter is how the old vows were made. If you've already stopped, stay stopped, and keep reading.
+**Don't say your No tonight.** The final No has its own day, near the end of the book. A vow made on the strength of one good chapter is how the old vows were made.
 
-**Don't brace for the first weeks.** The Little Monster takes a few weeks to starve. That doesn't mean a few weeks of suffering. A man who mopes for three weeks will be moping in the fourth.
+That isn't a night off. You can turn around tonight. If you pray, confess tonight and be forgiven tonight. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that harms another person stops now, with no vow needed. Only the spoken No waits for its day.
+
+**Don't brace for the first weeks.** The Little Monster takes a few weeks to starve. That doesn't mean a few weeks of suffering.
 
 So here's what makes this one hold. It isn't guilt, and it isn't grit. It's that you've seen the trap for what it is.
 
@@ -115,3 +119,5 @@ What will the first weeks actually feel like?
 <!-- CARRIED OVER from chapters/21-the-easy-way-to-stop.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 DEVIL MERGE (James approved): "That belief in the treasure is the Big Monster" is now "the devil's whole act". Before and after: editorial/devil-merge/CHANGES.md. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. THE DOCTRINE FIX: 'Don't make the decision tonight' read as 'don't repent tonight', because the chapter names the decision repentance. It is now 'Don't say your No tonight', followed by what is open tonight: turning, confession and forgiveness, staying stopped, and an end to anything that harms another person. Only the spoken No waits (FLAG for James). The repentance and grace paragraph moved from line four to open 'Why glad', so the top runs from the two instructions straight to the loop. 1 John 1:9 now quoted to the end of the verse (WEB; check before print), with a guard against 'do it tonight, confess tomorrow'. 'Confess, resolve, fail': the chapter now says which part broke (the resolve). The devil seam closed: 'It had to come down' was heard as the Liar; now 'The act had to come down'; 'before these two lines could work' (the book taking credit for repentance) is now 'before a decision like this could hold'. 'like many men who stop this way' (unsourced) cut; the promise stays inside the man's story. 'Guilt loads the gun' is now 'Guilt sets up the next fall'. One sentence says an uninvited thought is not on the list. NOT changed, flagged: 'Like it or not, that was the last time'; 'taking'; the image easy-way-face-down.png appears twice. -->

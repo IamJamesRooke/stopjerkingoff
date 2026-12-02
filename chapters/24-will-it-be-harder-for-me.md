@@ -2,7 +2,7 @@
 
 *Thirty years in. I've failed with three books already. It'll be harder for me.*
 
-No two men come to this book from the same place. One's nineteen and one's sixty. One's married, and one has never been kissed. Nearly every one of them thinks his case is the hard one.
+No two men come to this book from the same place. One's nineteen and one's sixty. One's married, and one has never been kissed. Nearly every one of them thinks his case is the hard one. It isn't.
 
 ## The man who's been at it for decades {-}
 
@@ -16,49 +16,49 @@ It's the same. The Little Monster is no bigger at fifty than he was at fifteen, 
 
 He's tried the filters, the vows and three other books. Each failure feels like proof.
 
-Look at what failed. Each time he tried to go without something he still wanted. That's the Willpower Method, and it fails for nearly everybody. It says nothing about him. A man who pushed on a door marked "pull" for thirty years isn't weak. He was pushing.
+Look at what failed. Each time he tried to go without something he still wanted. That's the Willpower Method, and it was never going to hold. His failures say nothing about him. A man who pushed on a door marked "pull" for thirty years isn't weak. He was pushing.
 
 ## The man who thinks he's built this way {-}
 
 "I've got an unusually high drive." "I've got an addictive personality." Christians have their own version. "This is my thorn. I'll carry it to the grave."
 
-That last man is borrowing from Paul, the apostle, who wrote of a "thorn in the flesh". But Paul's thorn was a suffering God allowed. It was never a sin he was told to keep.
+That last man is borrowing from Paul, the apostle, who wrote of a "thorn in the flesh", a lasting trouble he never names. Whatever it was, it was a suffering God allowed. It was never a sin he was told to keep.
 
-Nobody is born needing this to get to sleep. You weren't lying in your crib plotting it. The trap catches a man, and then it's clever enough to make him blame his character.
+Nobody is born needing this to get to sleep. You weren't lying in your crib plotting it. The trap catches a man. Then the Liar hands him a line to explain it, in his own voice. "I'm just built this way."
 
 ![](images/illustrations/harder-the-crib.png){.illustration width=80%}
 
-Drop that belief. A man who thinks he's in for life behaves like it, long after the Little Monster has starved quiet.
+Drop that belief. A man who thinks he's got a life sentence acts like a prisoner, long after the Little Monster has starved and gone quiet.
 
 ## The man who leads the church {-}
 
 You'd think it would be easiest for the pastor, the elder or the worship leader. It isn't. He has more reasons to stop than anyone, and reasons were never the problem. He fears being found out, and fear sends a man reaching for his comfort. Often he has no pastor of his own.
 
-If that's you, you're in an ordinary trap, and it opens the ordinary way. When the time comes to tell one person, tell someone outside your own church. You've spent years carrying other men's secrets. You're allowed to put this one down.
+If that's you, you're in an ordinary trap, and it opens the ordinary way. When the time comes to tell one person, tell someone outside your own church first. You've spent years carrying other men's secrets. You're allowed to put this one down.
 
 ## The man who carries more {-}
 
 Some men carry more than the habit. A depression. A diagnosis. An old wound, or something that was done to them as children.
 
-If that's you, keep your doctor and read on. The method still works on the lies. You may need a person's help as well as a book, and getting it is no failure. If something was done to you as a boy, it was not your sin. A counselor trained in trauma is the place to take it.
+If that's you, keep your doctor and read on. The method still works on the lies. You may need a person's help as well as a book, and getting it is no failure. The help is for what you carry. The No is still yours to say. If something was done to you as a boy, it was not your sin. A counselor trained in trauma is the place to take it.
 
 ## The bad day {-}
 
 One thing trips men in every one of these cases, and it's a bad day.
 
-Get this straight before you start. You'll have good days and bad days whether you keep the habit or not. They come to the free man and the man in the trap alike.
+You'll have good days and bad days whether you keep the habit or not. They come to the free man and the man in the trap alike.
 
 ![](images/illustrations/harder-good-day-bad-day.png){.illustration width=80%}
 
-The willpower man spends his bad day pacing the kitchen, pining for his comfort. Now he has two problems. The free man has one, and he meets it with a clear head.
+The willpower man spends his bad day pacing the kitchen, pining for his comfort. The free man just has a bad day.
 
-So when a rotten day lands on you, say it plainly. "Today is rotten. Feeding him won't fix it. Tomorrow will be better. And today I've got one problem, not two."
+So when a rotten day lands on you, say it plainly. "Today is rotten. Feeding him won't fix it. Days like this pass. And today I've got one problem, not two."
 
 ## So, will it be harder? {-}
 
 No.
 
-Young or old, married or single, pastor or plumber, believer or not. Most men find it easier than they feared.
+Young or old, married or single, pastor or plumber, believer or not, it's the same door. The man who carries more gets help with the more. That's more help. It isn't a harder door.
 
 One thing does grow with the years in the trap. It isn't the difficulty. It's the relief.
 
@@ -125,3 +125,5 @@ You know the trap now, and every wrong way out. Here is the right one.
 <!-- CARRIED OVER from chapters/24-will-it-be-harder-for-me.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): 'Paul wrote this to Timothy' became 'Paul wrote to Timothy' ('this' pointed at nothing in the line before). Nothing moved or cut. -->
 
 <!-- CARRIED OVER from chapters/24-will-it-be-harder-for-me.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. The answer now comes at the top ('It isn't') and again at the end. The flat No no longer erases the man who carries more: 'That's more help. It isn't a harder door.' Unsourced counts cut ('fails for nearly everybody', 'Most men find it easier than they feared'); 'Tomorrow will be better' is now 'Days like this pass'. The one map touch in this chapter: 'the trap is clever enough to make him blame his character' became 'the Liar hands him a line... in his own voice', because 'I'm just built this way' is a lie spoken in the first person. Thorn glossed. 'One problem, not two' now said once, in the line the reader says aloud. -->

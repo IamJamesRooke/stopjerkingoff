@@ -28,8 +28,6 @@ Nothing happened, and nobody was caught. But for one minute he was a sentry on w
 
 ## What the secret does {-}
 
-Over the years the secret does three things.
-
 **It makes every man think he's the only one.** He assumes the men around him are clean, and they assume the same of him. Five minutes of honest talk would break the spell.
 
 **It protects the lies.** A lie kept in your head never has to face a question. Said aloud, it sounds as thin as it is. Try telling another grown man, with a straight face, "I need this in order to sleep."
@@ -40,15 +38,15 @@ A man with a secret can't be fully known. So he never feels fully loved. He's al
 
 ## In the light {-}
 
-Paul, the apostle, wrote a line about hidden things to the Christians in the city of Ephesus. "All things, when they are reproved, are revealed by the light." To reprove a thing is to show it up for what it is.
-
-That works with or without a prayer. In the dark this habit looks huge, and it looks like yours alone. In the light it's a small, dull thing that millions of men do, for no gain at all.
+In the dark this habit looks huge, and it looks like yours alone. In the light it's a small, dull thing that millions of men do, for no gain at all.
 
 ![](images/illustrations/locked-door-small-in-the-light.png){.illustration width=80%}
 
+Paul, the apostle, wrote a line about that to the Christians in the city of Ephesus. "All things, when they are reproved, are revealed by the light." To reprove a thing is to show it up for what it is. That works with or without a prayer.
+
 You've been carrying it into the light one piece at a time, a chapter at a time. That's why it's been shrinking.
 
-Doug Weiss is an American therapist who was caught by this habit as a young man. His rule fits in one sentence: "Masturbation is a secret and as long as it stays a secret, you will probably not get better." His own freedom began the day he said it aloud to another student. In his words, "from that moment on, it started to break off my life."
+Doug Weiss is an American therapist who was stuck in this habit as a young man. His rule fits in one sentence: "Masturbation is a secret and as long as it stays a secret, you will probably not get better." His own freedom began the day he told his roommate at school. In his words, "from that moment on, it started to break off my life."
 
 ## Who needs to know {-}
 
@@ -56,7 +54,7 @@ So who has to know? Fewer people than you fear, and not today.
 
 **Today, the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. He's seen every time, and he hasn't left. If you don't pray, say the plain facts aloud in an empty room. Notice how much smaller they sound.
 
-**After your No, one friend.** Not before. He should hear it from a free man who's finished with a secret, not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
+**After you've said your No, one friend.** You don't have to tell anyone before then. If a man already knows, keep him. But the friend you tell afterward should hear it from a free man who's finished with a secret, not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
 
 ![](images/illustrations/tell-one-man.png){.illustration width=80%}
 
@@ -66,7 +64,7 @@ Know what you're asking him for. You're not hiring a cop. A weekly "did you or d
 
 ## Do I have to tell my wife? {-}
 
-A marriage is better with no locked rooms. So yes, after your No, and don't wait years. She may already half know.
+A marriage is better with no locked rooms. So yes, after you've said your No, and don't wait years. She may already half know.
 
 Be clear what this is to her. To you it felt like a private habit. To her it may be a betrayal, and she's entitled to call it that. So tell her for her sake. If you only want to dump your guilt in her lap so you feel lighter, you're using her again.
 
@@ -76,15 +74,17 @@ Tell her once, and tell her whole. What it was, for how long, and whether there 
 
 Never bring it as good news. Say something like this. "I've hidden this from you for years. I've stopped, and I'll tell you if that ever changes."
 
-Then she sets the pace. She may be angry, or cold, or want to see your phone, or need time. None of that is failing to forgive. Trust comes back an inch at a time, and you don't get to say when. She doesn't owe you praise for stopping.
+Then she sets the pace. She may be angry, or cold, or want to see your phone, or need time. None of that means she's refusing to forgive. Trust comes back an inch at a time, and you don't get to say when. She doesn't owe you praise for stopping.
 
-A counselor can help you both, and she may want a friend or a counselor of her own. Help her find one. If there was an affair, or anything that touches her health or the law, see a counselor or a pastor first about how to tell her well. Do that soon.
+She may want a friend or a counselor of her own. Help her find one. If there was an affair, or anything that touches her health, see a counselor or a pastor first about how to tell her well. Do that soon.
+
+One thing doesn't wait for your No. An affair that's still going, or anything that harms another person or breaks the law, stops today.
 
 ## The bolt {-}
 
-Most men with this secret live in dread of being found out, and they take the dread for a conscience. Mostly it isn't one. It's the habit guarding itself.
+A man with this secret lives in dread of being found out, and he takes the dread for a conscience. Mostly it isn't one. It's the habit guarding itself. A conscience wants the thing ended. The dread only wants it hidden.
 
-So hear the terms again. Not today. After your No, one friend, and your wife if you have one. Until then, just notice the sentry shift you've been pulling.
+Nobody has to be told today. Until you've said your No, just notice the sentry shift you've been pulling.
 
 Men walk out into the light every day. The bolt was always on the inside.
 
@@ -123,3 +123,5 @@ So when do you stop?
 <!-- CARRIED OVER from chapters/16-a-secret-habit.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): two pointers fixed: 'that first lie' (four paragraphs back) is now 'that', pointing at the line before; 'an order to it' is now 'an order to the telling'. Nothing moved or cut. -->
 
 <!-- CARRIED OVER from chapters/16-a-secret-habit.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. No devil added; the chapter works without him. 'After your No' is now 'After you've said your No' (No and know sound alike). 'Not before' on telling a friend softened: nobody is told to hold back from a man who already knows (FLAG for James). Weiss: 'his roommate at school' matches the source note. The picture now leads 'In the light' and the verse follows. Harm guard added once: an affair still going, harm to another person or lawbreaking stops today. 'A conscience wants the thing ended. The dread only wants it hidden.' closes the gap after 'Mostly it isn't one.' Third restatement of the terms cut. -->

@@ -2,12 +2,7 @@
 
 *What if the banging never stops?*
 
-It stops. Here's what the weeks in between are made of.
-
-For a few weeks after you stop, you may feel an occasional urge. Urges come in two kinds, and most of the misery of the Willpower Method comes from mixing them up.
-
-1. **The leftover itch.** This is the Little Monster going hungry: a faint, empty, restless feeling, a sense that there's something you ought to be doing.
-2. **The cue triggers.** These are the times and places you've wired to the habit. The bed, the shower, the empty home and the phone in the dark are on the list. So are the app you used to open and a message from a woman you shouldn't be writing to.
+The banging stops. Here's one man's first week.
 
 ## The man on the couch, week one {-}
 
@@ -19,53 +14,53 @@ Monday he gets into bed and the old cue goes off on schedule, like a bell. He li
 
 Tuesday is nothing at all. He's almost offended.
 
-Wednesday he wakes up hard, and the old thought arrives with the alarm. He gets up and puts the kettle on. By the time it boils, the thought's gone.
+Wednesday he wakes up hard, and the old thought arrives with the alarm. He gets up and starts the coffee. By the time it's ready, the thought's gone.
 
 Thursday is a bad day at work, the kind he used to carry home and settle behind a locked door. He carries it home. At eleven it's still a bad day, and no worse than it would've been. He goes to bed annoyed and wakes up fine, with nothing to delete.
 
-Friday his wife takes the children to her mother's, and the place goes quiet at eight. For fifteen years that quiet was a starting gun. He puts on a film. At ten the film ends, and he gets up to lock the front door. Only then does he notice the gun never went off.
+Friday his wife takes the children to her mother's, and the place goes quiet at eight. For fifteen years that quiet was a starting gun. He puts on a movie. At ten the movie ends, and he gets up to lock the front door. Only then does he notice the gun never went off.
 
 Saturday the bell rings in the shower for a minute or two, fainter, like a caller who already expects no answer. On Sunday he can't remember whether it rang.
 
-Nothing in that week took courage. A bell rang a few times and nobody got up. Your week won't match his day for day, but it'll be made of the same two things. Take them one at a time.
+Nothing in that week took courage. A bell rang a few times and nobody got up. Your week won't match his day for day, but it'll be made of the same two things, the leftover itch and the bell. If one of your days is rougher than his, nothing has gone wrong. It's the same bell, and it wears out the same way.
 
 ![](images/illustrations/first-weeks-nobody-got-up.png){.illustration width=80%}
 
 ## The leftover itch {-}
 
-The leftover itch doesn't hurt at all. Think of skipping lunch. Your stomach growls and you snap at the guy in the next cubicle, but nothing hurts. The itch is milder, and your body needs lunch but doesn't need this. In a man who isn't moping, the itch fades fast and soon grows too faint to notice. The Little Monster has the staying power of a toddler at bedtime. He's loud, then quiet, then asleep.
+The leftover itch is the Little Monster going hungry. It's what the banging shrinks to once nobody's coming: a faint, empty, restless feeling, a sense that there's something you ought to be doing.
+
+It doesn't hurt. It's milder than a skipped lunch, and your body needs lunch. It doesn't need this. In a man who isn't moping, the itch fades fast and soon grows too faint to notice. The Little Monster has the staying power of a toddler at bedtime. He's loud, then whiny, then quiet.
 
 Men on the Willpower Method get through this part too. The itch isn't what brings them down. The cues do.
 
 ## The turn signal and the wipers {-}
 
-For years you've answered the itch at set times and in set places, so the places themselves now ring the bell. The world will keep ringing it too. It doesn't stop selling because you stopped buying. The bell sounds like this.
+For years you've answered the itch at set times and in set places, so the places themselves now ring the bell: the bed, the shower, the empty home, the phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep ringing it too. It doesn't stop selling because you stopped buying. The bell sounds like this.
 
 - "I'm in bed, so it's time."
 - "I've woken up hard, so I must."
 - "Everyone's out."
 
-You know this from changing cars. In the old one the turn signal was on the left. In the new one it's on the right. You know that perfectly well, and for two weeks you still switch on the wipers at every intersection.
+Rent a car in a country that drives on the other side of the road. The turn signal sits where the wipers should be. You know that perfectly well, and for two weeks you still switch on the wipers at every intersection.
 
 ![](images/illustrations/first-weeks-wipers.png){.illustration width=80%}
 
 Nothing's wrong with you or the car. It's an old groove, and it wears out fast if you don't treat each misfire as a crisis. When the bell rings in the first days, you'll think, "This is when I'd normally do it." That's all it is. A cue is a reminder, and it can't give you orders.
 
-A recovery coach found out how little a cue can do when it's left alone. An urge hit him as he walked home from the gym. He didn't argue with it and he didn't obey it, and by the time he got home it had passed. His whole method is to do nothing, and he reports that the urge "fades after maybe a minute or two". Dr. Kanojia, the psychiatrist, gives his patients the same instruction: "The main thing that you have to do is nothing".
+A recovery coach found out how little a cue can do when it's left alone. An urge hit him as he walked home from the gym. He didn't argue with it and he didn't obey it, and by the time he got home it had passed. His whole method is to do nothing. The urge, he says, "fades after maybe a minute or two".
 
-Now compare two men. The willpower man believes he's made a sacrifice, so every ring of the bell reminds him of his loss. He sits moping and waiting for the urges to stop, which is the surest way to keep them coming. The man who stopped to gain superpowers is worse off. He's been checking daily for his transformation. He tells himself a real man wouldn't be having these thoughts at all, so every stray thought becomes proof he's failing. Both men are making the bell louder.
+Two men make the bell louder. The willpower man thinks he's lost something, so every ring reminds him of it. The man who quit because the internet promised him superpowers checks himself every morning, so every stray thought looks like failure. Leave the bell alone, and it wears out.
 
 ## "When does it go for good?" {-}
 
-Nobody can give you a date, and you don't need one. The leftover itch is so faint you can't tell it from hunger, a yawn or a gray Monday.
-
-So don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone.
+Nobody can give you a date, and you don't need one. So don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone.
 
 ![](images/illustrations/questions-is-it-gone-yet.png){.illustration width=80%}
 
-If a twinge comes and you pray, pray. If you don't, say "I'm free" and get on with your day. Each bell is fainter than the last.
+If a twinge comes and you're a praying man, pray. If you don't, say "I'm free" and get on with your day. Each bell is fainter than the last.
 
-One bell is louder than the rest, and it may ring years from now.
+All but one. That one can ring years from now, and it rings loud.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'What if the banging never stops?' Kept, with the reader's lie added at the top and the epigraph removed (it is saved in PARKING.md). Takes 'When does the urge go for good?' from Questions Men Ask. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -123,3 +118,5 @@ One bell is louder than the rest, and it may ring years from now.
 <!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- CARRIED OVER from chapters/22-the-first-weeks.md (some items below are no longer quoted in the body): 2026-11-28 (James's proof loop: tempted, 'the idea of the itch stuck. Just waited a few seconds'; and the devil's-world theme). Light callback added. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. No devil here on purpose: this chapter is flesh and world. The opening list of two kinds of urge cut; the chapter now goes straight to the man's week, and the two kinds are named after it. Its one unrepeated line (the app, the message from a woman) moved to the cue section. A floor added under the painless promises: 'If one of your days is rougher than his, nothing has gone wrong.' The banging and the itch tied together in one sentence. The turn signal is now a rental car abroad (American cars all have it on the left). Kanojia cut ('gives his patients' was not supported by the source, a public video) and parked; the coach's walk home stays. 'Now compare two men' cut to four sentences, superpowers explained in place. 'asleep' (he can wake) is now 'quiet'. 'Each bell is fainter' no longer contradicts the last line. British 'kettle' and 'film' changed. -->

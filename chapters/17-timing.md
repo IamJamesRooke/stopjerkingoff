@@ -6,7 +6,7 @@ The trap has one clever twist.
 
 When life is hard, it's the wrong time to stop, because you think you need it. When life is calm, there's no hurry, because things aren't so bad. One or the other is always true. So the right week never comes.
 
-And it's never a bad week to carry on.
+And it's never a bad week to keep the habit.
 
 ![](images/illustrations/timing-calendar-later.png){.illustration width=80%}
 
@@ -24,27 +24,29 @@ He stands at the edge of his field every morning, looking at the sky. There's al
 
 You've been asking that third question since the day you found you couldn't leave it alone. The answer was always some better week.
 
-Stopping won't be easier next year. It'll be the same job, with another year of rut worn in. Nobody wakes up one morning to find he's simply lost interest.
+Stopping won't be easier next year. It'll be the same job, and you'll have paid another year for it. Don't count on waking up one morning to find you've simply lost interest.
 
 ## The date is set {-}
 
-So this book doesn't ask you to pick a good week. You aren't choosing a date at all. The book set it. You stop at the final step, near the end of this book, whatever kind of week that turns out to be.
+So this book doesn't ask you to pick a good week. You aren't choosing a date at all. It's already set. You stop at the final step, near the end of this book, whatever kind of week that turns out to be.
 
 Until then, no vow and no count. If you've already stopped, stay stopped. If you haven't, keep watching who carries the plate upstairs, and why.
 
+That's no pass. Anything that harms another person stops today, with no date and no vow needed.
+
 Whatever you do, don't say "not now, later" and put the book in a drawer. That's the lie winning with a bookmark in it.
 
-You've hauled this thing a long time, and probably told nobody. It deserves a proper ending, on a day you saw coming.
+You've hauled this thing a long time, and probably told nobody. Let it end on a day you saw coming.
 
 ## See the weeks coming {-}
 
-One piece of getting ready is worth doing now. Look at the three weeks after you expect to finish the book. A business trip alone? Your wife visiting her mother? A deadline, and a week of takeout in an empty apartment?
+Do one thing now. Look at the three weeks after you expect to finish the book. A business trip alone? Your wife visiting her mother? A deadline, and a week of takeout in an empty apartment?
 
-None of that has to put you off. You only need to see it coming. A man who expects the quiet hotel room, and knows he's missing nothing in it, strolls straight through.
+None of that has to put you off. You only need to see it coming. A man who expects the quiet hotel room, and knows he's missing nothing in it, walks straight through.
 
 ![](images/illustrations/timing-the-hotel-room.png){.illustration width=80%}
 
-A hard week is no worse a week to be free in. It's a better one. You'll meet it with one problem, not two.
+A hard week isn't a bad week to be free in. It's a better one. You'll meet it with a clear head.
 
 "Fine," you say. "But it'll be harder for me."
 
@@ -86,3 +88,5 @@ A hard week is no worse a week to be free in. It's a better one. You'll meet it 
 <!-- CARRIED OVER from chapters/17-timing.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). Answers 'but it feels good' where the reader asks whether he will miss it. -->
 
 <!-- CARRIED OVER from chapters/17-timing.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. Contradiction fixed: 'another year of rut worn in' (the next chapter says thirty years is the same as three) is now 'you'll have paid another year for it'. Harm guard added beside 'no vow and no count'. 'It deserves a proper ending' (heard as a farewell session) is now 'Let it end on a day you saw coming'. 'carry on' (heard as encouragement), 'strolls' (a promise), 'The book set it', and the worksheet line reworded. 'One problem, not two' saved for the next chapter, where it is the line the reader says. -->
