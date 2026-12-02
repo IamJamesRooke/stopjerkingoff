@@ -2,7 +2,7 @@
 
 *But I've promised this before.*
 
-You know what lust is, and you know what you're for. You're ready for the final step.
+You know lust gives you nothing. You know what you're for: the people and the work that are yours. You're ready for the final step.
 
 It's not a final session. There's no "one last time" in this book. Nobody sins once more for old times' sake on his way out of a sin, and you don't need to. Whenever your last time was, it's behind you now. You didn't hold a ceremony for it, and that's the right send-off for a thing that was never worth anything.
 
@@ -12,7 +12,7 @@ The final step is a decision, spoken out loud. For a believer it's a prayer, and
 
 One check first. Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. A spoonful of sugar doesn't turn a glass of bleach into a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the old lie talking?
 
-If it still looks like a benefit, that's one lie left standing. Go back to the chapter on that lie today, and come straight here after. Otherwise, take the step now. Putting it off is just one more way of saying later.
+If it still looks like a benefit, that's one lie left standing. Stop here. Look at that lie again today, until it stops looking like a benefit. Then come back to this page. Otherwise, take the step now. Putting it off is just one more way of saying later.
 
 You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
 
@@ -22,19 +22,19 @@ You don't have to feel brave, and you don't need a clean record. A man who's fai
 
 Of course you have, and you broke it every time. Maybe you're afraid of breaking another.
 
-What were you promising then? You promised to go without something you still wanted. That was a vow to go without something you still thought was good, and you never truly agreed to it. This time is different. There's nothing left you want from lust. You're only putting into words what's already happened in your head.
+What were you promising then? You promised to go without something you still wanted. That was a vow against yourself, and you never truly agreed to it. This time is different. You've seen that lust gives you nothing. You're only putting into words what's already happened in your head.
 
 So don't think about failing. You're not gritting your teeth this time. You're carrying a pest who weighs nothing to a door that's already open, and you can enjoy the walk.
 
 ![](images/illustrations/final-step-the-open-door.png){.illustration width=80%}
 
-Maybe you feel you've failed too often to come back again. A man who felt exactly that tells it this way. The prodigal son, the runaway in Jesus's story who wasted his father's money and ended up feeding pigs, is halfway home. The son protests, "But God, I still smell like yesterday." And the Father answers with two words: "Just come." Then the man adds, for every man like him: "You're not too dirty. You're not too far."
+Maybe you feel you've failed too often to come back again. A man who felt exactly that tells it this way, in his own words, not the Bible's. The prodigal son, the runaway in Jesus's story who wasted his father's money and ended up feeding pigs, is halfway home. The son protests, "But God, I still smell like yesterday." And the Father answers with two words: "Just come." Then the man adds, for every man like him: "You're not too dirty. You're not too far."
 
 Jesus told men not to swear oaths at all. He asked for plain speech instead: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean.
 
 You say it once. It's your answer to the devil's voice, the one that's sounded like your own all these years. Call him the Liar if you'd rather. He's had your signature long enough. Today he gets a plain No, and no argument.
 
-Then the plate stays down, and you carry the pet out the front door in one hand. No dinner, no room kept ready, nothing to come back for. For a few days the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. You already know he has nothing you want. He starves out there, and in a few weeks he's gone quiet.
+Then the plate stays down, and you carry the pet out the front door in one hand. No dinner, no room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. You already know he has nothing you want. He starves out there, and sooner or later he goes quiet.
 
 ## One thing first {-}
 
@@ -44,7 +44,7 @@ Make sure nothing you're doing breaks the law, and nothing you're doing is harmi
 
 The No you're about to say covers any bed outside marriage. It doesn't cover your wife. Her bed is where the gift of sex belongs.
 
-You didn't take that as a rule somebody handed you. You checked it against your own years, and the years agreed.
+That's the rule. If you doubt it, hold it against your own years and see.
 
 If a woman you love is in that bed, this isn't a No to her. It's a No to the bed until the promise is made. Wanting her isn't the itch, and waiting isn't losing her. She gets the whole man: one who doesn't need to take.
 
@@ -62,7 +62,7 @@ Here is how.
 >
 > I have used my body, my eyes and my mind for lust. I have looked at women as things to use. I have done it in secret, told myself it was nothing, and hidden it from the people who love me. It was sin, and I am sorry.
 >
-> Forgive me, as you promised you would. Make me clean.
+> Forgive me for Jesus's sake, as you promised you would. Make me clean.
 >
 > It never gave me anything. I am not giving anything up. I am being set free.
 >
@@ -102,7 +102,7 @@ Add what it cost you, in your own words. Don't cut anything from the No.
 
 That's the decision, and it counts in full. A decision you've only thought is easy to un-think. One you've spoken has been heard, if only by you. If one day you want to pray the other version, it will still be here.
 
-**4. Then answer the voice.** Whichever version you said, turn toward the window. Say one word, out loud, to the voice out there: "No." Give it no reason. Don't soften it. Then put the plate down. Pick up the Little Monster by the scruff, carry him out the front door, and shut it behind him.
+**4. Then answer the voice.** Whichever version you said, turn toward the window. Say one word, out loud, to the voice out there: "No." Give it no reason. Don't soften it. Then put the plate down. Pick up the Little Monster by the back of the neck, the way you'd lift a kitten, carry him out the front door, and shut it behind him.
 
 **5. Then, on your feet, say:**
 

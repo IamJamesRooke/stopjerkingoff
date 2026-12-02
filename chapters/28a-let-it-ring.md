@@ -10,7 +10,7 @@ You've said your No. Now you live as a free man. The telephone will still ring n
 
 Maxwell Maltz, a surgeon turned writer, had a picture for this: a ringing telephone you don't have to answer. Add an armchair.
 
-You're sitting in it, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate, and the old liar says you'd better answer. All your life you've jumped up and answered it. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
+You're sitting in it, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate, and the old liar says you'd better answer. For years you've jumped up and answered it. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
 
 ![](images/illustrations/let-it-ring-armchair.png){.illustration width=80%}
 
@@ -26,7 +26,7 @@ You know your hour. The shower, the parked car, a Sunday afternoon with nothing 
 
 ## The easy door {-}
 
-Men who've walked out and lived happily for years do go back in. People assume such a man was still hooked. Usually he wasn't. Stopping was so easy that he lost his respect for the trap. He thought, "I could allow myself one now and then. If it goes badly, I know the way out."
+Men who've walked out and lived happily for years do go back in. People assume such a man was still hooked. Often he wasn't. Stopping was so easy that he lost his respect for the trap. He thought, "I could allow myself one now and then. If it goes badly, I know the way out."
 
 It doesn't work like that.
 
@@ -42,7 +42,7 @@ Years from now, on some quiet evening, drying a dish, an old thought may drift p
 
 ## If you've already picked up {-}
 
-Say you catch yourself halfway in. You're at the screen, hand already busy.
+Say you catch yourself halfway in. You're at the screen, and it's already begun.
 
 You don't need a fight. Hang up first. Shut the screen, take your hand away, and walk out of the room. Give it a minute. An itch you don't scratch starts to fade on its own.
 
@@ -60,11 +60,11 @@ One more thing a free man does. He stops hiding.
 
 Sometime in the first week or so, tell one person you trust. Tell him like a man giving news. "This had me for years. It's over. I wanted one person to know." You're not hiring a guard.
 
-If you have a wife, tell her too, and don't wait years. Tell her once, and tell her the whole of it: what it was, and for how long. Spare her the details unless she asks, and answer what she asks. Don't bring it to her as a victory. To her it may be a betrayal. Then let her set the pace. If there was another woman, or anything that touches her health, see a pastor or a counselor this week about how to tell her. How, not whether.
+If you have a wife, tell her too, and don't wait years. Tell her yourself, and tell her the whole of it: what it was, and for how long. Spare her the details unless she asks, and answer what she asks. Don't bring it to her as a victory. To her it may be a betrayal. Then let her set the pace. If there was another woman, or anything that touches her health, see a pastor or a counselor this week about how to tell her. How, not whether.
 
 If you share a bed with a woman you haven't married, tell her today, before tonight. Your No covers that bed too. It changes her life as well as yours, so tell her plainly. The No is to the bed, not to her.
 
-Nobody else needs to know.
+Nobody else needs to be told, unless you've hurt them.
 
 One question is left. What if you fall?
 

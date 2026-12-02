@@ -8,7 +8,7 @@ Nobody can. Nobody has to.
 
 One idea before you go, and it'll outlast the rest.
 
-The habit lived in two places, and neither was real. It lived in the past: the shame of last night, the tally of broken promises. And it lived in the future: "How will I manage a whole lifetime without it?"
+The habit lived in two places, and neither one is here. It lived in the past: the shame of last night, the tally of broken promises. And it lived in the future: "How will I manage a whole lifetime without it?"
 
 A lifetime never arrives in one piece. It comes one ordinary day at a time. No man has ever had to stay free on any day but this one.
 
@@ -24,9 +24,9 @@ What you've been given is today.
 
 ![](images/illustrations/now-today.png){.illustration width=80%}
 
-So practice one thing. Maybe this week a thought will come up: "I could, just now." A second later you'll catch it and think, "That's not me." Then comes a small burst of gladness. The thought doesn't give orders anymore.
+So practice one thing. Maybe this week a thought will come up: "I could, just now." A second later you'll catch it and think, "That's the old line." Then comes a small burst of gladness. The thought doesn't give orders anymore.
 
-Right now, nothing's wrong. You're free, and you're breathing. Start from there, and start again from there tomorrow.
+Right now, this minute, you're free, and you're breathing. Start from there, and start again from there tomorrow.
 
 ## Where the hours go {-}
 
@@ -66,7 +66,7 @@ Open the windows. The smell won't last.
 
 ![](images/illustrations/open-windows.png){.illustration width=80%}
 
-And the man on the couch? His phone is lying face up on the cushion tonight, and he hasn't given it a thought.
+And the man on the couch beside his wife, the one who kept his phone face down? His phone is lying face up on the cushion tonight, and he hasn't given it a thought.
 
 ![](images/illustrations/now-phone-face-up.png){.illustration width=80%}
 
@@ -78,7 +78,7 @@ And the old liar? He's still out in the yard, throwing his voice up at an open w
 
 ## A blessing {-}
 
-Here is an old blessing from the Bible, the one the priests of Israel spoke over the people. If you don't believe, take them as a stranger wishing you well with his whole heart.
+Here is an old blessing from the Bible, the one the priests of Israel spoke over the people. If you don't believe, take it as a stranger wishing you well with his whole heart.
 
 > "The LORD bless you, and keep you.
 >
