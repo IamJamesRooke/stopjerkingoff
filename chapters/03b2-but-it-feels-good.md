@@ -12,7 +12,7 @@ So how can this book say the habit gives you nothing?
 
 A can of cola tastes great. Nobody denies it. Drink six a day for twenty years, then ask what the taste was worth. The taste was real every time. It was also the bait.
 
-"It feels good" and "it does me good" are two different sentences. The whole trap lives in the gap between them. Every drug on earth feels good for a moment. Nobody counts that as a point in its favor. That moment is how the drug works.
+"It feels good" and "it does me good" are two different sentences. The whole trap lives in the gap between them. Every drug that hooks a man feels good for a moment. Nobody counts that as a point in its favor. That moment is how the drug works.
 
 A fish would tell you the worm was delicious.
 
@@ -20,9 +20,9 @@ A fish would tell you the worm was delicious.
 
 ## "One little vice" {-}
 
-Maybe you'll grant all that and shrug. It's like candy. It's like a can of cola. Every man gets one little vice, and this one isn't going to hurt me.
+Maybe you'll grant all that and shrug. "Fine. It's like candy. It's like a can of cola. Every man gets one little vice, and this one isn't going to hurt me."
 
-Look at how you treat candy. You eat it in front of people. You don't lock the door. You don't wipe the wrapper out of your history. You've never finished a chocolate bar and stared at the ceiling.
+Look at how you treat candy. You eat it in front of people. You don't lock the door. You don't hide the wrapper. You've never finished a chocolate bar and stared at the ceiling.
 
 ![](images/illustrations/feels-good-candy-and-the-locked-door.png){.illustration width=80%}
 
@@ -30,53 +30,29 @@ A little vice stays little. One cola is one cola. This one doesn't hold still. I
 
 And a little vice is one you could drop on a Tuesday and never think about again. You've tried to drop this one. How many times?
 
-Don't take that as a pass on candy, or as a swap. Sugar is no friend either. It has its own hooks and its own bill. That's a fight for another book.
+That's no pass on candy, and no swap. Sugar has its own hooks. That's a fight for another book.
 
 It isn't candy. Candy never made you promise anything.
 
 ## Take the few seconds apart {-}
 
-Three things are mixed together in that moment. Pull them apart.
+Three things are mixed together in those few seconds. Pull them apart.
 
-**The first is relief.** The banging on the floor stops. This is most of what you feel, and it isn't pleasure at all. It's an irritation ending. The man who never started doesn't need it, because nothing's banging in his house.
+**The first is relief.** The Little Monster stops banging on the floor. This is most of what you feel, and it isn't pleasure at all. It's an irritation ending, like yanking off a shoe that pinched all day.
 
-**The second is the rush itself.** This part is real, and it lasts a few seconds. So weigh it like anything you buy. On one side, those seconds. On the other, the hour before, hunting for the right video. Then the flat ten minutes after, with the screen dark and your mood darker. Then the itch, set going again for tomorrow.
+**The second is the rush itself.** This part is real, and it lasts a few seconds. So weigh it like anything you buy. On one side, those seconds. On the other, the hour before, hunting for the right video. The hunt feels like a thrill. It's wanting, not having. A man will spend forty minutes choosing the video for an ending that takes six seconds. He has picked jobs with less care. Then come the flat ten minutes after, with the screen dark and your mood darker. Then the itch, set going again for tomorrow.
 
 ![](images/illustrations/feels-good-one-evening-diagram.png){.illustration width=80%}
 
-The rush shrinks, too. It was bigger at fifteen than it is now. It'll be smaller next year. The price goes up, and the portion goes down.
-
-![](images/illustrations/feels-good-tiny-portion-long-bill.png){.illustration width=80%}
-
-Look at where the excitement sits. It isn't at the end. It's in the lead-up: the door clicking shut, the scroll, the search for the right video. That's why so many men drag it out. A man will spend forty minutes choosing the video for an ending that takes six seconds. He has picked jobs with less care.
-
-**The third is what the rush is for.** A body doesn't hand out its strongest pleasure for nothing. That rush was built to tie a man to a woman. The habit spends it on nobody, behind a locked door, then wipes it up.
-
-## "The first time, at least" {-}
-
-Be exact about how good it was. The first one of the evening is the big one. Go back for a second, and it's a shadow. The third is a chore. Every man knows this, and nobody says it.
+The rush shrinks, too. The first one of the evening is the big one. Go back for a second, and it's a shadow. The third is a chore. Every man knows this, and nobody says it.
 
 ![](images/illustrations/feels-good-boom-pop-fizzle.png){.illustration width=80%}
 
-A real pleasure doesn't work like that. The second swim is as good as the first. This thing pays once, then has you chasing the payment. It's the tight shoe again. Yanking it off feels wonderful exactly once, and only because it pinched all day.
+It shrinks over the years as well. It was bigger at fifteen than it is now. It'll be smaller next year. The price goes up, and the portion goes down.
 
-## "Why would I ever quit?" {-}
+![](images/illustrations/feels-good-tiny-portion-long-bill.png){.illustration width=80%}
 
-Right at the peak, that question sounds like it has no answer. Notice when it gets asked. At the top of the rush. Never the morning after, when you're late for work and can't look your wife in the eye.
-
-So answer it straight. Ask what you'd actually lose.
-
-Not the feeling. Your body made it before the habit ever started, and it'll make it after. Nobody's taking the orgasm out of the world.
-
-What goes is the banging. And look again at what you've been calling pleasure. Most of it was the banging stopping.
-
-Now meet the man who never started. Nothing bangs in his house. He has that quiet at breakfast, at his desk and on the drive home. He doesn't pay for it. He doesn't lock a door for it. He just has it.
-
-You've been paying every night for six seconds of what he gets all day for free.
-
-![](images/illustrations/feels-good-quiet-machine.png){.illustration width=80%}
-
-That's why you'd quit. Not to give up a pleasure. To stop paying for the quiet.
+**The third is what the rush is for.** A body doesn't hand out its strongest pleasure for nothing. That rush was built to tie a man to a woman. The habit spends it on nobody, behind a locked door, then wipes it up.
 
 ## The next minute {-}
 
@@ -84,11 +60,29 @@ Here's a simple test for a real pleasure. Ask how you feel one minute later.
 
 A minute after a good dinner with friends, you're glad you went. A minute after a swim in the sea, you're glad you went. A man who's made love to a wife he loves is glad a minute later.
 
-A minute after this, you wish you hadn't. You clear the history. You can't meet your own eyes in the bathroom mirror.
+A minute after this, you're clearing the history.
 
 Judge a thing by the whole of it, the bait and the hook together. This book has never said it doesn't feel good. The few seconds are real, and they're the bait.
 
-Right at the peak, your brain makes one more claim. It's the biggest one yet. *This beats the real thing.*
+## "Why would I ever quit?" {-}
+
+Right at the peak a question comes up. *Why would I ever quit?* It sounds like it has no answer. Notice when it gets asked. At the top of the rush. Never the morning after, when you're late for work and can't look anyone in the eye.
+
+So answer it straight. Ask what you'd actually lose.
+
+Not the feeling. It was never the habit's to give. Your body made it before the habit ever started, and it'll make it after, with a wife, where it was built to go. Nobody's taking the orgasm out of the world.
+
+What goes is the banging.
+
+Now meet the man who never started. Nothing bangs in his house. He has that quiet at breakfast, at his desk and on the drive home. He doesn't pay for it. He doesn't lock a door for it. He just has it.
+
+You've been paying every night for a taste of what he gets all day for free.
+
+![](images/illustrations/feels-good-quiet-machine.png){.illustration width=80%}
+
+That's why you'd quit. Not to give up a pleasure. To stop paying for the quiet.
+
+One more line comes at the peak, in your own voice, and it's the biggest one yet. *This beats the real thing.*
 
 <!-- 2026-11-28 SPLIT (James, reading ch 10: 'This might need to split into chapters because the ideas are expanded on'). 'Better than the real thing' moved to the new chapter The Plaster Egg and expanded; 'The naughty part' moved to the new chapter Stolen Water and expanded. -->
 
@@ -121,3 +115,5 @@ Right at the peak, your brain makes one more claim. It's the biggest one yet. *T
 <!-- 2026-11-28 (James: we're not saying candy is fine, don't substitute; sugar is its own problem, not this book's focus). One short paragraph added in 'One little vice'. The Jocko Willink 'sugar-coated lies' line he suggested could not be verified in a published source, so it is not quoted. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART TWO (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). Trimmed lightly: 'What the claim is' folded into two sentences at the end of 'The next minute'; the hook now names the next lie. ONE LIE: 'But it feels good.' -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): the chapter restarted too often and argued with itself about the lead-up. The section 'The first time, at least' is folded into 'The rush shrinks, too' (its three sentences and the boom-pop-fizzle drawing kept; 'the second swim' and 'the tight shoe again' gone, the shoe restated in place under relief). 'Look at where the excitement sits. It isn't at the end' cut; the forty-minutes joke moved into the weighing, with 'The hunt feels like a thrill. It's wanting, not having.' 'The next minute' moved ahead of 'Why would I ever quit?' so the chapter ends on 'To stop paying for the quiet' and the hook; the mirror line cut (third 'can't look'). 'Your brain makes one more claim' became a line 'in your own voice'. The orgasm line now says where it belongs (closes the 'so the hand stays' loophole). 'Six seconds of what he gets all day' became 'a taste'. The sugar caveat (James, 11-28) kept, shortened. The Little Monster is named once. Full log: editorial/devil-merge/review/r1/p2-EDIT.md. -->

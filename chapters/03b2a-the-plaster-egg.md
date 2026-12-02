@@ -1,12 +1,12 @@
 # The Plaster Egg {#the-plaster-egg}
 
-*This is better than a real woman.* Right at the peak, your brain tells you this beats sex. Don't argue with it. It's an honest report of what you feel.
+*This is better than a real woman.* That's the line you hear right at the peak, in your own voice. Don't argue with the feeling under it. The feeling is honest. The line is the lie.
 
-Now look at what it's reporting on.
+Now look at what the feeling is reporting on.
 
 ## The bird and the egg {-}
 
-Last century a Dutch scientist named Niko Tinbergen offered nesting birds plaster eggs. He made them bigger than real eggs, with brighter color and bolder spots. Given the choice, most birds picked the fakes over their own. One fake was so big the mother bird kept sliding off it, and she climbed back on anyway.
+Last century a Dutch scientist named Niko Tinbergen offered nesting birds plaster eggs. He made them bigger than real eggs, with brighter color and bolder spots. Given the choice, most birds picked the fakes over their own. One fake was so big the bird kept sliding off it, and she climbed back on anyway.
 
 ![](images/illustrations/feels-good-the-plaster-egg.png){.illustration width=80%}
 
@@ -20,9 +20,9 @@ Here it is in plain words.
 
 You're built to be drawn to a woman. Her face, her figure, her curves. Nothing's dirty about that. It's wiring, and it's there so a man will want a wife and stay with her.
 
-Now look at what your phone shows that wiring before breakfast. Bodies a surgeon has reshaped. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in and everything else pushed out with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that. If he had, he'd have told the story till the day he died. Men used to write legends about a woman like that. The old Greeks told of Helen of Troy. She was so beautiful that a thousand warships sailed to bring her home, and a ten-year war was fought over her. The English playwright Christopher Marlowe called hers "the face that launched a thousand ships."
+Now look at what your phone shows that wiring before breakfast. Bodies a surgeon has reshaped. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in and everything else pushed out with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that, because there isn't one. She's part surgeon and part software.
 
-You see a hundred women in ten minutes, each one new, and not one of them can turn you down. Feed a man enough of that and Helen herself could walk past him, and he'd shrug.
+The old Greeks told of Helen of Troy, a woman so beautiful that a thousand warships sailed to bring her home. You see a hundred women in ten minutes, each one new, and not one of them can turn you down. Feed a man enough of that, and Helen herself could walk past him, and he'd shrug.
 
 ![](images/illustrations/plaster-egg-helen-is-mid.png){.illustration width=80%}
 
@@ -32,23 +32,23 @@ Nothing in your wiring was built for that, so the needle swings off the chart. T
 
 ## Hours for one picture {-}
 
-Take the woman on Instagram who seems to wake up looking like that. She doesn't. Count what went into the one picture you scrolled past in half a second. An hour or two of hair and makeup. A ring light. Two hundred shots from the same spot: chin up, chin down, hip out, try again. Then the best one goes through filters and editing apps until her own mother would squint at it. Then it goes up at the hour her numbers say men are online.
+Take the woman on Instagram who seems to wake up looking like that. She doesn't. Count what went into the one picture you scrolled past in half a second. An hour or two of hair and makeup. A ring light, which is a lamp built to flatter a face. Maybe two hundred shots from the same spot: chin up, chin down, hip out, try again. Then the best one goes through filters and editing apps until her own mother would squint at it. Then it goes up at the hour her numbers say men are online.
 
 ![](images/illustrations/egg-take-two-hundred.png){.illustration width=80%}
 
-Some accounts go further. They post two versions of the same picture to different people and keep whichever one gets more clicks. Marketers have a name for that, A/B testing. It means you're the lab rat. Somebody tweaks the egg, watches whether you sit on it, and tweaks it again.
+Advertisers go further. They show two versions of the same picture to different people and keep whichever one gets more clicks. They call it A/B testing. Somebody tweaks the egg, watches whether you sit on it, and tweaks it again.
 
 ![](images/illustrations/egg-lab-rat.png){.illustration width=80%}
 
 ## Made to order {-}
 
-The screen beats the real thing on one more count. It's made to order. You pick the woman, the act and the angle. In your head it's you in the picture, and everything goes exactly your way. Nothing real ever goes exactly your way.
+The screen seems to win on one more count. It's made to order. You pick the woman, the act and the angle. In your head it's you in the picture, and everything goes exactly your way. Nothing real ever goes exactly your way.
 
 That's the giveaway. A woman who does just what you want, when you want it, with no will of her own, isn't a woman. She's a puppet, and you're working it. You wrote her lines. You're alone in that room, feeling what your body feels when somebody's with you.
 
 A plaster egg never hatches. The bird warms it for nothing, and her own eggs go cold.
 
-Your wiring isn't broken. It's being played.
+Your wiring isn't broken. It's being played. The bird never finds out it's plaster. You just did.
 
 There's one more part of the kick, and it has nothing to do with the woman on the screen. It's the locked door.
 
@@ -63,3 +63,5 @@ There's one more part of the kick, and it has nothing to do with the woman on th
 <!-- 2026-11-28: James's Helen of Troy point added after the great-grandfather line, with drawing plaster-egg-helen-is-mid (original cartoon, not the meme). Marlowe, Doctor Faustus: "Was this the face that launched a thousand ships". -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART TWO (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE: 'This is better than a real woman.' Trimmed: one animal only. Parked in editorial/PARKING.md: the jewel beetle and the bottle (second animal, same point), Devendra Singh 1993 on waist-to-hip shape, Stanley Rachman 1966 on the boots (two studies that each needed a check and led away from the bird). Drawing no longer used: egg-beetle-bottle. Added one line: 'Your wiring isn't broken. It's being played.' -->
+
+<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): the opening called the lie 'an honest report' from 'your brain'; now the feeling is honest and the line is the lie, heard in your own voice. Helen passage cut to one sentence (Marlowe, the legends and the ten-year war parked; 'he'd have told the story till he died' sold the egg). 'Some accounts' became 'Advertisers' (the claim holds for them); 'lab rat' cut from the text (one animal). 'Mother bird' became 'the bird' (unverified). 'The screen beats the real thing' became 'seems to win'. Added: 'The bird never finds out it's plaster. You just did.' NOTE: drawing egg-lab-rat is left in place but the text no longer says 'lab rat'; James to keep or drop. Full log: editorial/devil-merge/review/r1/p2-EDIT.md. -->
