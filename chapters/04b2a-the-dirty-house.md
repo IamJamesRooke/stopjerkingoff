@@ -2,7 +2,7 @@
 
 *It's normal. Everybody does it. Even my doctor says it's healthy.*
 
-That's what a man says after he's lived with a smell too long.
+That's what a man says about the hand and the screen after he's lived with a smell too long.
 
 In the 1990s Procter & Gamble, the company behind Tide and Pampers, made a spray that wiped out bad smells. It was built to destroy them, not just cover them up. The company was sure it would sell like crazy.
 
@@ -22,7 +22,7 @@ Now sniff your own house. Not the one with your name on the mailbox. The one in 
 - An ad for burgers sold by a woman in her underwear.
 - A feed that serves you a stranger in a bikini between your cousin's wedding and the weather.
 
-Your grandfather would have walked out of that house holding his nose. You eat dinner in it.
+Your grandfather would have walked out of that house holding his nose. You live in it.
 
 You don't smell it. Most of us don't. That's not because the house is clean. It's because you've lived in it your whole life.
 
@@ -68,7 +68,7 @@ Now try the claim on yourself. What a man does for his health is dull. He takes 
 
 If you did this for your prostate, it would look like that. Has it ever?
 
-The world goes a lot further than your doctor ever did. Picture a man with a rash. He goes to a doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!"
+The world goes a lot further than your doctor ever did. Picture a man with a rash. He goes to a doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. Harder. Harder!"
 
 You'd walk out and find another doctor. That's the world's whole medical advice for this itch, and you've been taking it for years.
 
