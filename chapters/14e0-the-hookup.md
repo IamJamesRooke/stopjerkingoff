@@ -66,7 +66,7 @@ Listen for how fast your answer comes. If the answer was no, you knew what the n
 
 She may have been lied to as well, and by the same Liar under the window who told you it was only a little fun. Often nobody told her how the morning would feel, and nobody treated her as worth staying for.
 
-If you slept with her and left, you were one of the men who did that to her.
+If you slept with her and left, you may have been one of the men who did that to her.
 
 There's forgiveness for that, as there is for any wrong. If you pray, ask for it. If you don't, start here. Tell yourself the truth about those nights, and stop adding to them.
 
