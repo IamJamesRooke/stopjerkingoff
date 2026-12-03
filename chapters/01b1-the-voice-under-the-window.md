@@ -12,7 +12,7 @@ It comes in your own voice, so you take it for your own thought. *That's just me
 
 These days it may even quote this book. *Go on. Even the book said you could go up.* The book did say that. It said it so you'd watch yourself carry the plate, not so you'd call the plate a reward. The voice kept the permission and dropped the watching.
 
-But the pest can't talk. He only bangs. So who wrote the sentence?
+So who wrote the sentence?
 
 ## Three names {-}
 
@@ -39,7 +39,7 @@ One writer found a name for the Liar's cousin. Steven Pressfield wrote a short b
 
 ## His pet, your plate {-}
 
-And the Little Monster? He's still your own craving, and he's the Liar's pet.
+And the Little Monster? He's the Liar's pet.
 
 The pet bangs. The Liar talks. You carry the plate.
 
