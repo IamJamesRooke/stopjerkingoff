@@ -25,7 +25,7 @@ That's a full working day every two weeks. Over a year it's a month of working d
 
 What did you make in that time? Who did you get to know? The woman in your head doesn't know you exist.
 
-Then add the things that never happened. The business you've talked about for five years. The language, the guitar, the friend you never called back. One coach says the habit leaves you "a man with a bunch of ideas, but zero execution". Every man with a drawer full of half-started projects knows what he means.
+Then add the things that never happened. The business you've talked about for five years. The language, the guitar, the friend you never called back. Every man with a drawer full of half-started projects knows what he means.
 
 ![](images/illustrations/time-drawer-of-projects.png){.illustration width=80%}
 
@@ -41,7 +41,7 @@ He weighs every other choice in his life. Not this one. If he did, the scale wou
 
 ![](images/illustrations/time-eyes-off-the-scales.png){.illustration width=80%}
 
-You can stop. That's what the rest of this book is for.
+You can stop.
 
 ## The month {-}
 
@@ -53,7 +53,7 @@ Paul, the apostle, had a phrase for this. He told his readers to be "redeeming t
 
 ![](images/illustrations/time-buying-back-the-watch.png){.illustration width=80%}
 
-So do one small thing before the next chapter. Pick what you'd do with that extra month. One thing. The engine in the garage, the book, the kid who wants you at his games.
+So do one small thing today. Pick what you'd do with that extra month. One thing. The engine in the garage, the book, the kid who wants you at his games.
 
 Don't start it. Just pick it, and tell yourself what it is.
 

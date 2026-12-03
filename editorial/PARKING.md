@@ -9492,3 +9492,8 @@ You're free, and you're fit for service. Go in peace.
 | 2026-12-03 | The Dirty House | Madonna/Pepsi example (1989 'Like a Prayer' video, Vatican, $5M, ad pulled; re-aired at 2023 MTV VMAs; "Nothing in it had changed in thirty-four years"). Sourced in the chapter notes, but all ten window-17 readers called it a detour (crosses, not lust; dates and dollars lost the ear). | Moving window 17 |
 
 | 2026-12-03 | In Bed with the Phone | Section "The tiredness you blame on your age" (energy comes back "within days"; "remarkably consistent" testimony; "At twenty-eight you talk like an old man"). A fourth lie in the chapter, unproven, and 9 of 10 window-19 readers drifted there. | Moving window 19 |
+
+## 2026-12-03 moving window 21 (It Costs Me Nothing, Ten Minutes)
+- Sleep paragraph (Ten Minutes owns time): "The first is sleep. The habit lives after dark. It eats the hour, then the hour after that. A man who rolls out of bed like a sack of wet sand is paying with his body, whatever the textbook says." Drawing body-sack-of-wet-sand no longer used.
+- Salt paragraph (third picture in one section): "Picture a man who salts his food a little heavier every year. His tongue isn't ruined, but plain food tastes of nothing. A tongue that learned salt can unlearn it." Drawing body-salting-the-food no longer used.
+- Ten Minutes: 'One coach says the habit leaves you "a man with a bunch of ideas, but zero execution".' (FitXFearless; unnamed in text, and "execution" misheard by ear).
