@@ -101,6 +101,8 @@ So he throws it. You've seen a ventriloquist. He's the man on stage with a puppe
 
 And he's nothing to look at. He's a soft, flabby slob in a T-shirt two sizes too small, his gut hanging out the bottom, orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the scariest thing about him.
 
+![](images/illustrations/intro-voice-under-the-window.png){.illustration width=80%}
+
 The Liar writes the first draft. You sign it.
 
 Don't believe in a devil? The name still fits. The lies are real either way, and somebody gets paid every time you believe one.
@@ -110,8 +112,6 @@ Don't be scared of him, either. He's a cheap act. All he can do is talk. Look ou
 And the pipsqueak upstairs? He's your own itch. The Liar didn't make him. He just keeps him as a pet. The Liar can't even feed his own pet. He has to talk you into it.
 
 The pet bangs. The Liar talks. You carry the plate.
-
-![](images/illustrations/intro-voice-under-the-window.png){.illustration width=80%}
 
 That last part is on you, and it's the best news in this book. The plate has only ever moved in your hands. Your hands can put it down.
 
