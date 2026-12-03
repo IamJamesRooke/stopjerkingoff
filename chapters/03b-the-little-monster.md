@@ -24,9 +24,9 @@ That isn't just a strong drive. It's a strong drive with a bend in it.
 
 ## Bent, not broken {-}
 
-C.S. Lewis, who wrote the Narnia stories, also wrote a book of letters from a senior devil named Screwtape. He's coaching a young devil on how to tempt a man. In one letter Screwtape grumbles about God: "He made the pleasures: all our research so far has not enabled us to produce one."
+C.S. Lewis, who wrote the Narnia stories, also wrote a book of letters from an imaginary senior devil named Screwtape, coaching a young devil on how to tempt a man. In one letter Screwtape grumbles about God: "He made the pleasures: all our research so far has not enabled us to produce one."
 
-Hell can't make a pleasure. It can only bend one. Leave hell out of it, and the point still stands. The habit invented nothing. Every feeling in it was in your body first.
+Hell can't make a pleasure. It can only bend one. Leave hell out of it, and it's still true. The habit invented nothing. Every feeling in it was in your body first.
 
 Here's the bend. Desire says, "She's lovely." Lust says, "I want that, for me, now." Desire sees a person. Lust sees something to use. The drive was built to point outward, at one woman. Lust is the same drive, bent until it points back at you.
 
@@ -34,7 +34,7 @@ Think of your grandfather's watch, the good one. Now picture it hammering a nail
 
 ![](images/illustrations/flesh-watch-as-a-hammer.png){.illustration width=80%}
 
-A drive built to bind a man to a woman ends in a wad of tissue.
+
 
 ## Watch who's eating {-}
 
@@ -42,11 +42,11 @@ A drive built to bind a man to a woman ends in a wad of tissue.
 
 The Little Monster lives in the back room up there. He's the size of a house cat, and he can't talk. He does one thing. He bangs on the floor until you carry a plate up.
 
-It runs the same way every time.
+The loop runs the same way every time.
 
 1. **A cue.** You get into bed. You step into the shower. The house goes quiet.
 2. **An urge.** Upstairs, the banging starts.
-3. **Relief.** You carry the plate up, and the banging stops.
+3. **Relief.** A voice says *go on*, you carry the plate up, and the banging stops.
 
 Notice what's missing from that list. A woman. You didn't have to be aroused, or in the mood, or even paying attention. You stepped into the shower, and he started banging.
 
@@ -58,11 +58,11 @@ He isn't picky, either. A video feeds him. A memory feeds him. A long look at a 
 
 You aren't picky either, if you're honest. Forty tabs, and an hour later you can't remember one face. You were never after her. You wanted the banging to stop.
 
-A sex drive wants a woman. This wants quiet. One man in the trap said it in eight words:
+A sex drive wants a woman. The habit wants quiet. One man in the trap said it in eight words:
 
 > "I hate it, but I continually feed it."
 
-Here's why nobody sees it. It works back to front. You feel the empty, fidgety itch when you're *not* doing it, so you never blame the last time. The moment you start, the itch eases, so the habit gets the thanks.
+Here's why nobody sees it. The habit works back to front. You feel the empty, fidgety itch when you're *not* doing it, so you never blame the last time. The moment you start, the itch eases, so the habit gets the thanks.
 
 The habit causes the itch, and then gets thanked for scratching it.
 
@@ -70,11 +70,11 @@ The habit causes the itch, and then gets thanked for scratching it.
 
 The habit does look like hunger. There's an empty feeling, you act, and you get relief. Set the two side by side.
 
-- **Food feeds you. This drains you.** You get up from a meal with more than you sat down with. You get up from this with less.
-- **Food stays good.** You'll still enjoy a good dinner at eighty. This pays a little less every year.
-- **Eating ends hunger. This makes its own.** Each time guarantees the next.
+- **Food feeds you. The habit drains you.** You get up from a meal with more than you sat down with. You get up from this with less.
 
-"But sex is a real appetite." It is, and that's the point. Sex with your wife is the meal. If you're single, that meal is still ahead of you. The habit is licking the photo of the steak on the menu.
+- **Eating ends hunger. The habit makes its own.** Each time guarantees the next.
+
+"But sex is a real appetite." It is, and that's the point. Making love with your wife is the meal. If you're single, that meal is still ahead of you. The habit is licking the photo of the steak on the menu.
 
 ![](images/illustrations/little-monster-licking-the-menu.png){.illustration width=80%}
 
@@ -84,7 +84,7 @@ A man can lick that photo for thirty years. He'll never be fed, and he'll never 
 
 So you aren't built wrong. Your brain isn't broken, and your drive isn't too big. You have a path.
 
-It's a shortcut across a lawn. The first time, you barely leave a mark. Walk the same line every night for ten years, and you've worn a bare strip of dirt. Your feet take it without asking.
+It's a shortcut across a lawn. The first time, you barely leave a mark. Walk the same line every night for ten years, and you've worn a bare strip of dirt. Your feet know it by heart.
 
 ![](images/illustrations/flesh-path-across-the-lawn.png){.illustration width=80%}
 

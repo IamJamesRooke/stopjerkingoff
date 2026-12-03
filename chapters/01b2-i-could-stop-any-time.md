@@ -26,7 +26,7 @@ Most men don't shrug at this one. Most men hear a quick, reasonable voice. It so
 - "What would that prove?"
 - "I could. I just don't see the point."
 
-A reason isn't always a lie. Some months really are brutal. Just notice how fast the reason came. For the steak, no reason would come at all.
+A reason isn't always a lie. Some months really are brutal. Just notice how fast the reason came. For the pizza, no reason would come at all.
 
 ## The time he never picks {-}
 
@@ -84,11 +84,11 @@ Call it a habit if you like. Just don't forget it's a master.
 
 And here's the master's whole grip. The slave thinks his master takes care of him.
 
-Some master. No whip, no chain, the size of a house cat. Take away the lie that the Little Monster takes care of you, and all that's left is a scrawny thing in a back room, banging.
+Some master. No whip, no chain, not even a voice. Take away the lie that the Little Monster takes care of you, and all that's left is a scrawny thing in a back room, banging.
 
 A slave can be freed. Slavery is where you start. It isn't where you stay. Jesus didn't stop at the word "slave", either. He went on, and by the Son he meant himself: "If therefore the Son makes you free, you will be free indeed."
 
-Free of what, though? Go upstairs and take a good look at him. He's smaller than you think.
+Free of what, though? Go upstairs and take a good look at the Little Monster. He's smaller than you think.
 
 ![](images/illustrations/master-the-pipsqueak-king.png){.illustration width=80%}
 
