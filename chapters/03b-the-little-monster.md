@@ -72,7 +72,7 @@ The habit does look like hunger. There's an empty feeling, you act, and you get 
 
 - **Food feeds you. The habit drains you.** You get up from a meal with more than you sat down with. You get up from this with less.
 
-- **Eating ends hunger. The habit makes its own.** Each time guarantees the next.
+- **Eating ends hunger. The habit makes its own.** Each time trains the next.
 
 "But sex is a real appetite." It is, and that's the point. Making love with your wife is the meal. If you're single, that meal is still ahead of you. The habit is licking the photo of the steak on the menu.
 

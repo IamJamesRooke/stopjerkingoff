@@ -2,7 +2,7 @@
 
 Yes. It does.
 
-It feels incredible. The lead-up is a thrill, and for a few seconds at the end it's the strongest feeling your body can make. The orgasm is real. The high is real, and it's a big one. If it weren't, nobody would be hooked. A trap with bad bait catches nothing.
+It feels incredible. The lead-up is a thrill, and for a few seconds at the end it's one of the strongest feelings your body can make. The orgasm is real. The high is real, and it's a big one. If it weren't, nobody would be hooked. A trap with bad bait catches nothing.
 
 A book that told you otherwise would be lying, and you'd be right to close it.
 
@@ -20,7 +20,7 @@ A fish would tell you the worm was delicious.
 
 ## "One little vice" {-}
 
-Maybe you'll grant all that and shrug. "Fine. It's like candy. It's like a can of cola. Every man gets one little vice, and this one isn't going to hurt me."
+Maybe you'll grant all that and shrug. "Fine. It's like candy. Every man gets one little vice, and this one isn't going to hurt me."
 
 Look at how you treat candy. You eat it in front of people. You don't lock the door. You don't hide the wrapper. You've never finished a chocolate bar and stared at the ceiling.
 
@@ -30,13 +30,13 @@ A little vice stays little. One cola is one cola. This one doesn't hold still. I
 
 And a little vice is one you could drop on a Tuesday and never think about again. You've tried to drop this one. How many times?
 
-None of this says candy is fine, and don't trade one habit for the other. Sugar has hooks of its own, and that's another book.
+Don't swap this habit for candy, either. Sugar has hooks of its own.
 
 It isn't candy. Candy never made you promise anything.
 
 ## Take the few seconds apart {-}
 
-There are three things to see in those few seconds. Take them one at a time.
+There are two things to see in those few seconds. Take them one at a time.
 
 **The first is relief.** The Little Monster stops banging on the floor. This is most of what you feel, and it isn't pleasure at all. It's an irritation ending, like yanking off a shoe that pinched all day.
 
@@ -44,15 +44,15 @@ There are three things to see in those few seconds. Take them one at a time.
 
 ![](images/illustrations/feels-good-one-evening-diagram.png){.illustration width=80%}
 
-The rush shrinks, too. The first one of the evening is the big one. Go back for a second, and it's a shadow. The third is a chore. Every man knows this, and nobody says it.
+The rush shrinks, too. Go back for more, and each one is smaller. Every man knows this, and nobody says it.
 
 ![](images/illustrations/feels-good-boom-pop-fizzle.png){.illustration width=80%}
 
-It shrinks over the years as well. It was bigger at fifteen than it is now. It'll be smaller next year. The price goes up, and the portion goes down.
+It shrinks over the years as well. It was bigger when you started than it is now. It'll be smaller next year. The price goes up, and the portion goes down.
 
 ![](images/illustrations/feels-good-tiny-portion-long-bill.png){.illustration width=80%}
 
-**The third is what the rush is for.** A body doesn't hand out its strongest pleasure for nothing. That rush was built to tie a man to a woman. The habit spends it on nobody, behind a locked door, then wipes it up.
+
 
 ## The next minute {-}
 
@@ -66,15 +66,15 @@ Judge a thing by the whole of it, the bait and the hook together. This book has 
 
 ## "Why would I ever quit?" {-}
 
-Right at the peak a question comes up. *Why would I ever quit?* It sounds like it has no answer. Notice when it gets asked. At the top of the rush. Never the morning after, when you're late for work and can't look anyone in the eye.
+Right at the peak a question comes up, in your own voice. *Why would I ever quit?* It sounds like it has no answer. Notice when it gets asked. At the top of the rush. Never the morning after, when you're late for work and can't look anyone in the eye.
 
 So answer it straight. Ask what you'd actually lose.
 
-Not the feeling. It was never the habit's to give. Your body makes it, not the habit. It'll go on making it after the habit is gone, with a wife, where it was built to go. Nobody's taking the orgasm out of the world.
+Not the feeling. The habit never made it. Your body did. It'll go on making it after the habit is gone, with a wife, where it was built to go. Nobody's taking the orgasm out of the world.
 
 What goes is the banging.
 
-Now meet the man who never started. Nothing bangs in his house. He has that quiet at breakfast, at his desk and on the drive home. He doesn't pay for it. He doesn't lock a door for it. He just has it.
+Now meet the man who never started. Nothing bangs in his house. He has that quiet at breakfast, at his desk and on the drive home. He doesn't pay for it. He just has it.
 
 You've been paying every night for a taste of what he gets all day for free.
 

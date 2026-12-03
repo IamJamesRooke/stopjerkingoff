@@ -1,6 +1,6 @@
 # The Plaster Egg {#the-plaster-egg}
 
-*This beats the real thing.* That's the line you hear right at the peak, in your own voice. Don't argue with the feeling under it. The feeling is honest. The line is the lie.
+*This beats the real thing.* It's the Liar's biggest line yet, and it comes in your own voice. Don't argue with the feeling under it. The feeling is honest. The line is the lie.
 
 Now look at what the feeling is reporting on.
 

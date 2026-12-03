@@ -9485,3 +9485,5 @@ You're free, and you're fit for service. Go in peace.
 <!-- 2026-11-23 FLOW PASS (book-wide): in "Pass it on", the Attribution pointer moved behind the sentence it cut off ("It came the same way" now points at the book again). -->
 
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
+
+| 2026-12-03 | But It Feels Good (moving-window review, window 6) | "**The third is what the rush is for.** A body doesn't hand out its strongest pleasure for nothing. That rush was built to tie a man to a woman. The habit spends it on nobody, behind a locked door, then wipes it up." Cut: the same point sits in the chapters on either side (The Little Monster's "one flesh", The Plaster Egg's "so a man will want a wife and stay with her"). | Nowhere needed; kept for James's veto. |
