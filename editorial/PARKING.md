@@ -9501,3 +9501,6 @@ You're free, and you're fit for service. Go in peace.
 ## 2026-12-03 moving window 29: The First Touch
 - "The needle": "Ask where a heroin addict makes his decision. It isn't when the drug hits. That's far too late. It's before the needle goes in. The first touch is the needle going in. After it, stopping means arguing with the drug. The cheap place to choose is before." (Cut: heroin already carries Saturdays Only two chapters earlier.)
 - "Just one chip": the Lay's slogan "Betcha can't eat just one" and "The first chip isn't a small helping of chips. It's what opens the bag." Drawing first-touch-one-chip no longer used. (Cut: fourth picture; the poisoned cookie in Just Once does the same job.)
+
+## 2026-12-03 moving window 33: Only in My Head
+- Chris Rock: "A man, he says, is basically as faithful as his options." (Cut: unverified wording, and "Faithful, because nobody offered" already lands the point.)

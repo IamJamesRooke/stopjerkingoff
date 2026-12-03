@@ -28,6 +28,8 @@ Most nights there's no woman at the bar at all. On those nights he's only one th
 
 **Faithful, because nobody offered.**
 
+That isn't who he has to stay.
+
 ![](images/illustrations/would-nobody-offered.png){.illustration width=80%}
 
 ## A rehearsal {-}
@@ -38,9 +40,7 @@ In all those runs, he has never once rehearsed saying no.
 
 ![](images/illustrations/only-in-my-head-cheering-section.png){.illustration width=80%}
 
-None of that makes the film as bad as the bed. The bed is worse. The film is the road there.
-
-Chris Rock, the American comedian, has a blunt joke about this. A man, he says, is only as faithful as his options. It gets a big laugh, because every man in the audience knows what he means.
+The film isn't the bed. It's the road there.
 
 Is that the man you want to be? There's another kind. He wouldn't, even if he could, and he isn't gritting his teeth. He's stopped wanting it, so there's nothing left to offer him. A woman deserves that man.
 
@@ -48,9 +48,9 @@ Is that the man you want to be? There's another kind. He wouldn't, even if he co
 
 The single man thinks none of this touches him. Look at what he's practicing.
 
-Every night he takes a woman who has no say, no needs and no name tomorrow. A woman made of memory never says no. Next to her, real ones start to feel like work. The film may be part of why he has nobody.
+Night after night he takes a woman who has no say, no needs and no life of her own. A woman made of memory never says no. Next to her, real ones start to feel like work. Is the film part of why he has nobody? Only he can say.
 
-Try one test. Say a woman from work is in his film tonight. She never agreed to be in it. Could he look her in the eye at lunch tomorrow, if she knew?
+Here's a test. Say a woman from work is in his film tonight. She never agreed to be in it. Could he look her in the eye at lunch tomorrow, if she knew?
 
 ![](images/illustrations/would-lunch-test.png){.illustration width=80%}
 
@@ -64,29 +64,29 @@ An old saying does better. You can't stop a bird flying over your head. You can 
 
 ![](images/illustrations/would-bird-not-nest.png){.illustration width=80%}
 
-The bird is the first thought. It comes by itself. It's no sin and no failure, and it isn't yours to answer for. If you're a man who checks every thought for guilt, that's for you most of all. The nest is what a man builds out of it afterward.
+The bird is the first thought. It comes by itself. It's no sin and no failure, and it isn't yours to answer for. The nest is what a man builds out of it afterward.
 
 Watch a nest go up. A man is stopped at a red light, and a woman crosses in front of his car. He thinks, "She's attractive." That's the bird. So far nothing has happened.
 
-Then he plays it forward in his head. Then a line comes, in his own voice. "It's only in my head." The bird came by itself. That line didn't. The old liar wrote it, and the man signs it.
+Then he starts running the film. Then a line comes, in his own voice. "It's only in my head." The bird came by itself. That line didn't. The Liar wrote it, out under the window, throwing his voice. The man signs it.
 
-Tonight, alone, the choice will feel sudden. It isn't. He made most of it in the minute after the red light, when he started on the nest. It's still his to make tonight. It was only cheaper at the light.
+Tonight, alone, the choice will feel sudden. It isn't. He made most of it in the minute after the red light, when he started on the nest. It's still his to make tonight. It was only easier at the light.
 
-So the cheap place to act is the start. Not the bird. The first twig. He isn't fighting the thought. He just doesn't build.
+So the easy place to act is the start. Not the bird. The first twig. He isn't fighting the thought. He just doesn't build.
 
-Paul, the apostle, wrote about throwing down arguments, and he used a soldier's words. He spoke of "bringing every thought into captivity to the obedience of Christ". The argument to capture here is "It's only in my head."
+Paul, the early Christian leader, wrote about throwing down false ideas raised up against God. He spoke of "bringing every thought into captivity to the obedience of Christ". Captivity means held like a prisoner. The idea to take prisoner here is "It's only in my head." That isn't a fight with the bird. It's refusing to sign the line.
 
-If you don't pray, the bird will do. Let it fly over. Don't build it a nest.
+Leave the verse out, and the bird will do. Let it fly over. Don't build it a nest.
 
 ## Nowhere to land {-}
 
 Leaving the nest unbuilt is easier than you fear. A man builds it because he believes there's something in it for him. Once he sees there isn't, the bird finds nowhere to land and flies on.
 
-So ask the film one thing. What has it ever given you, except the itch for the next showing?
+So ask the film one thing. What did it ever pay you, besides a hunger for the next one? The Little Monster upstairs doesn't care that the plate is a film. He eats it all the same.
 
 Nobody can vow his way out of a thought, and nobody's asking you to. Let the bird fly over, and see how the day goes.
 
-So far the wanting has only watched. Now it borrows your feet.
+So far the wanting has only watched. Now it borrows your thumbs.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'It's only in my head. I'd never actually do it.' Merges You Would If You Could and Taking Thoughts Captive. Says plainly that a passing thought is no failure. Parked: 'Filling the gap' (It Isn't Cheating owns the tired wife), the harem and the Lewis letter (The Lonely Room quotes Lewis once), the machine girlfriend survey (The Woman Who Says Your Name owns her), most of 'Mothers, sisters, daughters' (one short paragraph kept), 'Seeing people again'. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

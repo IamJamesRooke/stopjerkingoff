@@ -30,7 +30,7 @@ So the second look was never free. It was always a meal for the pet.
 
 ## One question {-}
 
-Here's a different reaction. Try it next time, before the second look. Ask the woman in the picture one question, in your head, and ask it kindly.
+Here's a different reaction, for next time, before the second look. Ask the woman in the picture one question, in your head, and ask it kindly.
 
 **Why are you doing that?**
 
@@ -62,7 +62,7 @@ Jesus drew his line at the look. "Everyone who gazes at a woman to lust after he
 
 He doesn't say that seeing a beautiful woman is a sin. Noticing beauty isn't lust. The difference is in three small words, "to lust after". That's a look with a purpose. For most men it's the second look, the one you go back for.
 
-If you don't pray, the plain version is this. Noticing a pretty woman costs nothing. The second look is a choice, and it's the one that feeds him.
+If you don't pray, the plain version is this. Noticing a pretty woman costs nothing. The second look is a choice, and it's the one that feeds the Little Monster.
 
 So be honest about the scroll. It's the second look, pretending to be an accident.
 
