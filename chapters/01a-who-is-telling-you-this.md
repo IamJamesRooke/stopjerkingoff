@@ -4,7 +4,7 @@ This book is about you. But "no benefits at all" is a big claim, so here's how I
 
 I was the awkward boy who couldn't talk to girls. At sixteen I found masturbation, and it became my drug. At twenty-one I got fast internet, and the porn came with it.
 
-When I got my first girlfriend, I couldn't finish with her. My body had been trained on a screen. A real woman was in my bed, and I kept watching porn.
+When I got my first girlfriend, my body wouldn't respond to her. My body had been trained on a screen. A real woman was in my bed, and I kept watching porn.
 
 It cost me five relationships. Three girlfriends, a fiancée and a wife.
 
@@ -14,15 +14,15 @@ Then I went the other way. I chased woman after woman, just to add to my count. 
 
 Then I started paying for sex. I wasn't lonely. I wanted one thing, and once I got it, I lost interest in the woman.
 
-I treated her like a rental car: pay, drive, hand back the keys. She was a person. The habit taught me to forget it.
+I treated her like a rental car: pay, drive, hand back the keys. She was a person. The habit taught me to forget it. That was wrong.
 
 And I never got what I thought I was buying.
 
 ## Men are sedated {-}
 
-What was I using it for? To go numb. Lust was my sedative, the thing I took to feel nothing. It never gave me calm. It switched me off for ten minutes, and I came back to the same life. Lust wasn't my only sedative. Look at one ordinary evening.
+What was I really buying? A way to go numb. Lust was my sedative, the thing I took to feel nothing. It never gave me calm. It quieted the banging for ten minutes, and I came back to the same life. Lust wasn't my only sedative. Look at one ordinary evening.
 
-A man comes home tired and pours a drink to take the edge off. Dinner's a burger and fries out of a paper bag, then a whole sleeve of cookies. He games till his eyes sting. He scrolls in bed for an hour. He finishes on a porn site.
+A man comes home tired and pours a drink to take the edge off. He eats a whole pack of cookies. He games till his eyes sting. He scrolls in bed for an hour. He finishes on a porn site.
 
 ![](images/illustrations/who-the-ordinary-evening.png){.illustration width=80%}
 
@@ -44,11 +44,11 @@ That's enough about me.
 
 ## If you believe, and if you don't {-}
 
-The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you. When you hear God or sin mentioned, take it as your conscience talking.
+The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you. When you hear God or sin mentioned, don't swallow it whole. Weigh it against your own nights.
 
-If you're a Christian, hear one verse early. Romans is a letter in the New Testament, and Romans, chapter eight, verse one, begins, "There is therefore now no condemnation to those who are in Christ Jesus." In plain words, God isn't out to crush a man who trusts Jesus. That's mercy, not permission. When this book says "sin", it's telling you the truth. It isn't beating you.
+If you're a Christian, hear one verse early. Romans is a letter in the New Testament. Chapter eight, verse one, opens with these words: "There is therefore now no condemnation to those who are in Christ Jesus." In plain words, God isn't out to crush a man who trusts Jesus. That's mercy, not permission. When this book says "sin", it's telling you the truth. It isn't beating you.
 
-The Little Monster is the pest in the back room who only bangs. If he does nothing for you, why has every try at throwing him out failed?
+One question before you go on. If the Little Monster does nothing for you, why has every try at throwing him out failed?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART ONE (James: outline first, 'nothing is sacred', 'If we can cut stuff about me, BETTER'; he approved the outline in editorial/OUTLINE-NEXT.md and trusted the calls). Trimmed from about 900 words to about 520. Kept: the short record that earns 'no benefits at all', 'You pay her to leave' (She's Real calls back to it), 'Men are sedated' as the engine, why the book was made, the Carr credit in one line, the note for believers and non-believers. Cut to editorial/PARKING.md with the whole previous text: the school dance, 'several times a day', the swiping and sexting, 'paying seemed more honest' and 'cheaper, too, and faster' (never confirmed by James), the weed pen and the betting app, the 'rigged against him' line, the long method-credit section, Romans 12:2. STILL UNCONFIRMED by James: whether 'three relationships, an engagement and a marriage' is five things or three. The book must not say or imply the narrator is already free, or a Christian. Scripture (World English Bible): Romans 8:1 (first half). Earlier history of this file is in git. -->
 
