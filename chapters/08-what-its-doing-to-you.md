@@ -6,23 +6,23 @@
 
 Most men think they've counted the cost and found it small. Nothing has blown up. The wife doesn't know. The job is fine. The body works.
 
-Look at the picture inside that thought. It's a landmine, buried somewhere ahead. One day a man might step on it. His wife finds the history, or his boss finds the laptop. Or he might cross the whole field and never touch it. Plenty seem to. So each morning he checks himself over, finds both legs attached, and says, "So far, so good."
+Look at the picture inside that thought. It's a landmine, buried somewhere ahead. One day a man might step on it. His wife finds the history, or his boss finds the laptop. Or he might cross the whole field and never touch it. So each morning he checks himself over, finds both legs attached, and says, "So far, so good."
 
-That picture is wrong, and it's the one that keeps you walking.
+That picture is wrong, and it's the one that keeps you walking. It sounds like your own thought. It's the Liar's line, thrown from under the window, and you've been signing it every morning.
 
 ## The account {-}
 
-A truer picture is a bank account somebody skims every day. A few coins at a time, never enough to miss. You'd spot a robbery. You don't spot this. Years later you add it up, and a fortune is gone.
+A truer picture is a bank account somebody skims every day. He quietly takes a few coins at a time, never enough to miss. You'd spot a robbery. You don't spot this. Years later you add it up, and a fortune is gone.
 
 ![](images/illustrations/costs-the-bank-account.png){.illustration width=80%}
 
-That's how the habit charges you. The cost isn't buried up ahead. It's already being paid. You paid some last night, in the hour you spent and the sleep you lost. You paid some this morning, getting up a little flat and a little ashamed. You'll pay some this afternoon, when your mind slides off your work.
+That's how the habit charges you. The cost isn't buried up ahead. It's already being paid. You paid some last night, You paid some this morning, getting up a little flat and a little ashamed.
 
 None of it is big enough to call a disaster. That's why you never see the total.
 
-A young man sees it least. At twenty he has energy to burn and nobody leaning on him. He pays the same as everybody. He just has enough left over not to feel it.
+A young man sees it least. At twenty he has energy to spare and nobody leaning on him. He pays the same as everybody. He just has enough left over not to feel it.
 
-So here's the statement. It isn't a medical report. Check each line against your own life. Drop any line that doesn't fit.
+So here's the statement, line by line, like the one a bank sends. It isn't a medical report. Check each line against your own life. Drop any line that doesn't fit.
 
 ## Your drive {-}
 
@@ -34,9 +34,9 @@ That's the flat feeling. You've got your coffee, your list and your good intenti
 
 ## Your head {-}
 
-C.S. Lewis, the Narnia writer, put it in three words: "indulgence brings fog". He meant a man stops seeing himself straight. There's a plainer fog too. Part of it is tiredness. The bigger part is that the habit takes over a corner of your mind. You're always planning the next time or regretting the last one.
+C.S. Lewis, the Christian writer best known for the Narnia books, put it in three words: "indulgence brings fog". He meant a man stops seeing himself straight. There's a plainer fog too. Part of it is tiredness. The bigger part is that the habit takes over a corner of your mind. You're always replaying the last time.
 
-One man who stopped wrote, "I feel like coming out from a fog that has been around me all this time." He hadn't known he was in it. Nobody does until it lifts.
+Another man wrote, "I feel like coming out from a fog that has been around me all this time." He hadn't known he was in it. Nobody does until it lifts.
 
 ![](images/illustrations/doing-out-of-the-fog.png){.illustration width=80%}
 
@@ -62,25 +62,17 @@ So the husband lies a foot from his wife and a hundred miles away.
 
 She can't name what's wrong. She can feel that part of him is being spent somewhere else. He can't tell her, so now the marriage has a secret in it. None of that is her fault.
 
-A single man shouldn't count on a wedding ring to fix it. Plenty of married men took the habit on their honeymoon.
+A single man shouldn't count on a wedding ring to fix it. Marriage doesn't switch the habit off.
 
 ## Your body {-}
 
-Doctors say masturbation itself does the body no harm. This book won't argue. But the habit still collects from the body in two places.
+This book makes no medical claim about the act itself. But the habit can still collect from the body, through the grip.
 
-The first is sleep. The habit lives after dark. It eats the hour, then the hour after that. A man who rolls out of bed like a sack of wet sand is paying with his body, whatever the textbook says.
-
-![](images/illustrations/body-sack-of-wet-sand.png){.illustration width=80%}
-
-The second is the grip. A hand squeezes harder than a woman's body ever will, and it moves faster. Do it the same way for years, and the body learns to answer to one thing, its owner's fist. Men's slang for this is the death grip.
+A hand squeezes harder than a woman's body ever will, and it moves faster. Do it the same way for years, and the body learns to answer to one thing, its owner's fist. Men's slang for this is the death grip.
 
 Then a real woman arrives, warm and soft. To a body trained on a fist, she feels like almost nothing. Some men can't finish with her. Some can't stay ready.
 
-Picture a man who salts his food a little heavier every year. His tongue isn't ruined, but plain food tastes of nothing. A tongue that learned salt can unlearn it.
-
-![](images/illustrations/body-salting-the-food.png){.illustration width=80%}
-
-A medical student told his story on a forum for men who are quitting. With his first girlfriend, "even after months, still no orgasm for me." Then comes the line every man should hear: "She started to think it was her fault, but deep inside, I knew what the problem was."
+A medical student told his story on a forum for men who are quitting. With his first girlfriend, nothing worked, even after months. Then comes the line every man should hear: "She started to think it was her fault, but deep inside, I knew what the problem was."
 
 He stopped. A little over a month later he wrote: "I had an orgasm during sex, for the first time in my life."
 
@@ -98,7 +90,7 @@ One of the Bible's first stories shows how that works. Adam, the first man, ate 
 
 ![](images/illustrations/doing-adam-hiding.png){.illustration width=80%}
 
-God didn't leave. Adam hid. And God came through the garden calling for him, "Where are you?" The way back is still open. All you do is step out of the trees.
+God didn't leave. Adam hid. And God came through the garden calling for him, "Where are you?" The way back is still open. He's already calling. All you do is answer, and step out of the trees.
 
 If you don't pray, the story still fits. Nobody sends a man into hiding. His own shame does it, and it's his own conscience he's hiding from.
 
@@ -106,9 +98,9 @@ If you don't pray, the story still fits. Nobody sends a man into hiding. His own
 
 That's the statement. Your drive, your clear head, your nerve, your wife, your body. None of it went in one blow. All of it went a few coins at a time.
 
-Now the good part. No lump sum is due. The skimming stops the day you stop. Men who've stopped say a good deal of it comes back.
+Now the good part. Nothing big is due. The skimming stops the day you stop. Men who've stopped say a good deal of it comes back.
 
-One cost wasn't on the statement, because you can count it yourself. All you need is a clock.
+One cost wasn't on the statement, because you can count it yourself.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'So far, so good. It costs me nothing.' Merges What It's Doing to You and What It Does to Your Body (the body is now one section). Parked: the Galatians 6:7 epigraph; the coach's three sentences and the pastor on pursuing your wife; the wife finding out; the erection-trouble surveys (2021, three countries, 2023) and Dr. Kanojia's line (the text now says only that death grip is no diagnosis, nobody has proved how common it is, and to see a doctor); the dry-friction theory; the sex-therapist paragraph. 'Your standing before God' is kept as a short last line for the man who prays, with the conscience reading for the man who doesn't. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
