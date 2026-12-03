@@ -12,7 +12,7 @@ So who's doing the handing?
 
 ## The clerk {-}
 
-Picture the Liar at work. Forget the pitchfork and the flames. Picture a clerk in a back office, with a file on every man alive. It's the same slob from the yard, and he licks the snack dust off his fingers to turn the pages.
+Picture the Liar at work. Forget the pitchfork and the flames. Picture a clerk in a back office, with a file on every man alive. It's the same slob who stands under your window, and he licks the snack dust off his fingers to turn the pages.
 
 He pulls yours. He reads what you looked at last Tuesday at one in the morning. He knows your weak hour: Sunday night, when the week ahead sits on your chest. He knows which faces stop your thumb and which ones you scroll right past.
 
@@ -48,7 +48,7 @@ Back in the house, it comes to this. You know the Little Monster's menu. They kn
 
 ## Who's behind it {-}
 
-The Bible says plainly who runs the sales pitch. Paul, the apostle, called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says his work is to blind minds.
+The Bible says plainly who runs the sales pitch. Paul, the early Christian leader, called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says his work is to blind minds.
 
 Blind is the word. The Liar doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying.
 

@@ -4,13 +4,13 @@
 
 **First:** there's nothing in it for you. We carry on because we think there is, and we picture a gap in our lives if the habit went. There is no gap. All you ever got was the bait, a few seconds, and the Little Monster going quiet. Count the whole of it, and the habit gives you nothing. It takes.
 
-**Second:** you're not badly hooked. You never were. The Little Monster is tiny. The urge, by itself, is so faint you've mistaken it for boredom for half your life.
+**Second:** you're not badly hooked. The hook is small, and it always was. Yes, he bangs sooner than he used to, but sooner isn't bigger. The Little Monster is tiny. The urge, by itself, is so faint you've mistaken it for boredom for half your life.
 
 Then why do so many men find stopping so hard, suffer for months, and still long for it years later? Because the itch isn't the only thing holding a man here. There's the itch, the Little Monster banging. And there are the lies about it. The itch on its own is easy to handle, and your own life proves it.
 
 ## The week away {-}
 
-Think of the week you spent at your parents' place or your in-laws', sleeping in the guest room with the thin walls. The camping trip with your friends. The conference where you shared a hotel room with a coworker. Basic training, where a soldier doesn't get a minute to himself for weeks. Did you suffer? Plenty of men hardly think about it. You went days, and it cost you nothing.
+Think of the week you spent at your parents' place or your in-laws', sleeping in the guest room with the thin walls. The camping trip with your friends. Basic training, where a soldier doesn't get a minute to himself for weeks. Did you suffer? Maybe you hardly thought about it. You went days, and it cost you nothing.
 
 "A man needs the release," they say. "The pressure has to go somewhere." Then where did it go that week? Nothing burst. Your body has its own way to let off pressure, in your sleep, and it needs no help from your hand.
 
@@ -20,13 +20,11 @@ Then you got home, shut the bedroom door, and the Little Monster was up and bang
 
 ![](images/illustrations/good-news-home-again.png){.illustration width=80%}
 
-What changed? Not your body. Same body in the tent as in the bedroom. The cue came back, and the expectation came with it. He stays quiet when no meal can come, and he bangs the moment a meal might come. What you felt wasn't need. It was expectation.
+What changed? Not your body. Same body in the tent as in the bedroom. The cue came back, and the expectation came with it. The Little Monster stays quiet when no meal can come, and he bangs the moment a meal might come. What you felt wasn't need. It was expectation.
 
-So the itch is easy to live with, even now, while you're still in it. It isn't what holds a man. Some men do it once every two weeks all their lives and are every bit as caught as the daily man. A man can go a year clean, have "just one", and be back on the old path within the week. The itch didn't drag him back. A lie did.
+So the itch is easy to live with, even now, while you're still in it. A man who does it only once every two weeks can be every bit as caught as the daily man. A man can go a year clean, have "just one", and be back on the old path within the week. The itch didn't drag him back. A lie did.
 
-That doesn't make the damage small. Ask any man who's been at it for twenty years what it's taken from him. But the damage isn't permanent. You may have heard the path is worn in for life. Men walk off it every day.
-
-Grass grows back.
+That doesn't make the damage small. Ask any man who's been at it for twenty years what it's taken from him. But the damage isn't permanent. You may have heard the path is worn in for life. Men walk off it every day, and grass grows back over a path nobody walks.
 
 ![](images/illustrations/good-news-grass-grows-back.png){.illustration width=80%}
 
@@ -34,9 +32,9 @@ Once you stop carrying the plate, nothing feeds the Little Monster, and he shriv
 
 It's never too late. If you've been at this for decades, or several times a day, don't lose heart. It's no harder for you than for the man who does it once a month, and in one way it's better. The further down it's taken you, the bigger the relief.
 
-Never too late doesn't mean no hurry. Every night on the path is one more night it takes from you.
+Never too late is not the same as take your time. Sooner is kinder to you.
 
-Men do go from daily to nothing in one step. The so-called withdrawal is often no more than a few restless evenings. A man can even enjoy them, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
+Men do go from daily to nothing in one step. For many men, the so-called withdrawal is no more than a few restless evenings. A man can even enjoy them, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
 
 If it turns out harder than that for a while, you aren't lost. Look for a lie that's still standing. And if it stays heavy, talk to a doctor or a counselor.
 
@@ -44,12 +42,12 @@ If it turns out harder than that for a while, you aren't lost. Look for a lie th
 
 You don't have to take any of this on trust. See for yourself.
 
-Next time the Little Monster bangs, don't fight him, and don't go up yet either. Sit down, set a timer for ten minutes, and listen. This isn't quitting, and it isn't a streak. You're promising nothing. When the timer rings, the choice is yours, same as it always was.
+Next time the Little Monster bangs, don't fight him, and don't go up yet either. Sit down, set a timer for ten minutes, and listen. This isn't quitting, and it isn't a streak. You're promising nothing. When the timer rings, the choice is yours, same as it always was. If you go up, you're still the one carrying the plate.
 
 While you wait, notice three things.
 
-- How loud is it, really? Give it a number from one to ten.
-- Does it hold still, or does it come and go in waves?
+- How loud is the banging, really? Give it a number from one to ten.
+- Does the banging hold still, or does it come and go in waves?
 - What are the lies saying while you sit there? They'll come in your own voice. That's the Liar under your window, throwing his voice. See if you can catch his lips moving.
 
 You may find the number drops before the timer rings. The banging comes in waves, and every wave passes. The loudest thing in the room isn't the Little Monster. It's the voice saying you can't stand this.
@@ -64,9 +62,9 @@ You're not proving you're strong. You're finding out how small the Little Monste
 
 The lies paint a picture: a Friday night alone on the couch, with nothing to reach for, and that going on until you're eighty. Here's the real one.
 
-A man comes home tired on a Friday. He eats. He watches the game and texts his brother about it. Around eleven he notices he's sleepy, so he goes to bed. Nothing bangs upstairs. He's asleep in ten minutes, and on Saturday he's up before the alarm, with the whole day in front of him.
+A man comes home tired on a Friday. He eats. He watches the game and texts his brother about it. Around eleven he notices he's sleepy, so he goes to bed. If anything bangs upstairs, it's faint. The man is asleep in ten minutes, and on Saturday he's up before the alarm, with the whole day in front of him.
 
-Nothing happened. That's the point. It's the evening the man in the trap is so afraid of, and it's just an evening, with no hole in the middle of it.
+Nothing happened. That's the point. It's the evening the man caught in the habit is so afraid of, and it's just an evening, with no hole in the middle of it.
 
 ![](images/illustrations/good-news-friday-night-later.png){.illustration width=80%}
 
@@ -76,7 +74,7 @@ Paul, the early Christian leader, knew fists don't do it. He told the Christians
 
 A few lines on, he lists what grows in a man who walks that way. The last item on the list is self-control. He calls it a fruit, and fruit grows on a tree. Nobody ever got an apple by clenching his teeth.
 
-A Christian calls that fruit a gift. If you don't pray, the point still holds. Self-control is something that grows, not something you clench. It grows once the lies stop sending you upstairs with a plate.
+A Christian says God's Spirit grows that fruit, as a gift. If you don't pray, the point still holds. Self-control is something that grows, not something you clench. It grows once the lies stop sending you upstairs with a plate.
 
 ![](images/illustrations/good-news-clenched-teeth-no-apple.png){.illustration width=80%}
 
