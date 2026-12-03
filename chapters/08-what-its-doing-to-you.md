@@ -16,7 +16,7 @@ A truer picture is a bank account somebody skims every day. A few coins at a tim
 
 ![](images/illustrations/costs-the-bank-account.png){.illustration width=80%}
 
-That's how the habit charges you. The cost isn't buried up ahead. **IT'S ALREADY BEING PAID.** You paid some last night, in the hour you spent and the sleep you lost. You paid some this morning, getting up a little flat and a little ashamed. You'll pay some this afternoon, when your mind slides off your work.
+That's how the habit charges you. The cost isn't buried up ahead. It's already being paid. You paid some last night, in the hour you spent and the sleep you lost. You paid some this morning, getting up a little flat and a little ashamed. You'll pay some this afternoon, when your mind slides off your work.
 
 None of it is big enough to call a disaster. That's why you never see the total.
 
@@ -34,7 +34,7 @@ That's the flat feeling. You've got your coffee, your list and your good intenti
 
 ## Your head {-}
 
-C.S. Lewis, the Christian writer, put it in three words: "indulgence brings fog". He meant a man stops seeing himself straight. There's a plainer fog too. Part of it is tiredness. The bigger part is that the habit rents a corner of your mind. You're always planning the next time or regretting the last one.
+C.S. Lewis, the Narnia writer, put it in three words: "indulgence brings fog". He meant a man stops seeing himself straight. There's a plainer fog too. Part of it is tiredness. The bigger part is that the habit takes over a corner of your mind. You're always planning the next time or regretting the last one.
 
 One man who stopped wrote, "I feel like coming out from a fog that has been around me all this time." He hadn't known he was in it. Nobody does until it lifts.
 
@@ -60,13 +60,13 @@ So the husband lies a foot from his wife and a hundred miles away.
 
 ![](images/illustrations/doing-a-hundred-miles-away.png){.illustration width=80%}
 
-She can't name what's wrong. She can feel that part of him is being spent somewhere else. He can't tell her, so now the marriage has a locked room in it. None of that is her fault.
+She can't name what's wrong. She can feel that part of him is being spent somewhere else. He can't tell her, so now the marriage has a secret in it. None of that is her fault.
 
-A single man shouldn't count on a wedding ring to fix it. Ask any married man in the trap. He took the habit on his honeymoon.
+A single man shouldn't count on a wedding ring to fix it. Plenty of married men took the habit on their honeymoon.
 
 ## Your body {-}
 
-Doctors say masturbation itself does the body no harm, and this book won't argue, but the habit still collects from the body in two places.
+Doctors say masturbation itself does the body no harm. This book won't argue. But the habit still collects from the body in two places.
 
 The first is sleep. The habit lives after dark. It eats the hour, then the hour after that. A man who rolls out of bed like a sack of wet sand is paying with his body, whatever the textbook says.
 
