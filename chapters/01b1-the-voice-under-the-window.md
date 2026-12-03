@@ -39,7 +39,7 @@ One writer named a cousin of the Liar. In a short book called *The War of Art*, 
 
 ## His pet, your plate {-}
 
-And the Little Monster? He's your own craving, and the Liar has made him a pet.
+And the Little Monster? He's your own craving, and the Liar has found a use for him.
 
 The pet bangs. The Liar talks. You carry the plate.
 

@@ -16,11 +16,11 @@ What did you just feel?
 
 Think of a TV show you like. If somebody said, "Skip it for a month," you'd shrug. You wouldn't ask what that would prove. You wouldn't check the calendar for a better month.
 
-You'll say this is a bigger pleasure than a show. All right. Make it steak, or your team's whole season. You'd grumble. You wouldn't bargain.
+You'll say this is a bigger pleasure than a show. All right. Make it pizza night, or your team's whole season. You'd grumble. You wouldn't bargain.
 
 ![](images/illustrations/stop-any-time-the-shrug.png){.illustration width=80%}
 
-Most men don't shrug at this one. Most men hear a quick, reasonable voice. It sounds like their own, and it comes from under the window.
+Most men don't shrug at this one. Most men hear a quick, reasonable voice. It sounds like their own. It's the Liar, throwing his voice from under the window.
 
 - "Sure. Just not this month. Work's brutal."
 - "What would that prove?"
@@ -32,7 +32,7 @@ A reason isn't always a lie. Some months really are brutal. Just notice how fast
 
 The man who could stop any time has one odd habit. He never picks a time.
 
-Ask him at twenty, and he'll stop when he has a girlfriend. Ask him at thirty, with the girlfriend asleep in the next room, and there's no need. Ten years have gone by, and "any time" hasn't once landed on a date.
+Ask him at twenty, and he'll stop when he's married. Ask him at thirty, with his wife asleep in the next room, and there's no need. Ten years have gone by, and "any time" hasn't once landed on a date.
 
 ![](images/illustrations/stop-any-time-no-date-circled.png){.illustration width=80%}
 
@@ -46,11 +46,11 @@ Imagine a friend who told you, "I can go two whole weeks without toast, and it d
 
 So take your own word for it. You say it's nothing. A small pleasure, like dessert.
 
-If it's nothing, it'll be nothing to drop. You'll finish this book, set the habit down like a show that got dull, and never think of it again. All you've lost is a few evenings of reading.
+If it's nothing, it'll be nothing to drop. You'll finish this book, set the habit down like a show that got dull, and not miss it. All you've lost is a few evenings of reading.
 
 And if you find you can't set it down, it wasn't nothing. Then you'll be glad you kept reading.
 
-Plenty of men in this trap have good jobs, good marriages and good lives. The pest doesn't need you miserable. A few evenings a week and a locked door will keep him fed for years. All it takes is that you never look at him closely.
+Plenty of men in this trap have good jobs, good marriages and good lives. The Little Monster doesn't need you miserable. A few evenings a week and a locked door will keep him fed for years. All it takes is that you never look at him closely.
 
 ![](images/illustrations/stop-any-time-the-locked-door.png){.illustration width=80%}
 
@@ -76,15 +76,19 @@ Jesus had the word for it. He was arguing with men who bragged they'd never been
 
 You've never been owned, so here's what the word means. A slave doesn't decide when he goes to bed. Somebody else decides where he goes and what he does with his night. When the master calls, he drops whatever's in his hands and comes.
 
-Now look at your own week. A bang from upstairs at eleven, a voice says *go on*, and the movie's paused. A bang while you're in the shower, and you're up the stairs with a plate. You meant to be asleep by midnight, and it's two. Who decided that?
+Now look at your own week. A bang from upstairs at eleven, a voice says *go on*, and the movie's paused. A bang during the late news, and you're up the stairs with a plate. You meant to be asleep by midnight, and it's two. Who decided that?
+
+Nobody dragged you. The pet banged, a voice said *go on*, and you carried the plate.
 
 Call it a habit if you like. Just don't forget it's a master.
 
 And here's the master's whole grip. The slave thinks his master takes care of him.
 
-Some master. No whip, no chain, the size of a house cat. Take away the lie that the pest takes care of you, and all that's left is a scrawny thing in a back room, banging.
+Some master. No whip, no chain, the size of a house cat. Take away the lie that the Little Monster takes care of you, and all that's left is a scrawny thing in a back room, banging.
 
 A slave can be freed. Slavery is where you start. It isn't where you stay. Jesus didn't stop at the word "slave", either. He went on, and by the Son he meant himself: "If therefore the Son makes you free, you will be free indeed."
+
+Free of what, though? Go upstairs and take a good look at him. He's smaller than you think.
 
 ![](images/illustrations/master-the-pipsqueak-king.png){.illustration width=80%}
 
