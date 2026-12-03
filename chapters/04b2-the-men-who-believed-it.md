@@ -1,26 +1,26 @@
 # The Woman Who Says Your Name {#the-woman-who-says-your-name}
 
-Some men will tell you the woman on their screen is different. *She's not a video. She knows me. She says my name.*
+The Liar has a line for the man who wants more than a video, and it sounds like your own. *She's not a video. She knows me. She says my name.*
 
 One man sends money to a woman who plays video games on a live stream, so she'll say his name out loud. She says it. Then she says the next man's.
 
 Maybe you've never paid a woman online a cent. What these men are buying, you've reached for too.
 
-## The man who never asked for a photo {-}
+## The man who rarely asked for a photo {-}
 
-In 2025 the magazine VICE interviewed a woman who sells pictures of herself online. She was asked about her biggest customer. By her account, he was a married man who'd paid her a fortune, and he barely wanted the pictures. Here's how she put it.
+In 2025 the magazine VICE interviewed a woman who sells pictures of herself online. She was asked about her biggest customer. By her account, he was a married man who'd paid her a great deal, and he barely wanted the pictures. Here's how she put it.
 
 > "He rarely asks for nudity. He sends voice notes asking how I'm doing and just wants to connect."
 
-He wasn't buying sex. He was paying for somebody to talk to. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid.
+Mostly, he was paying for somebody to talk to. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid.
 
 ## Who's typing {-}
 
-He may not have been saying it to her at all.
+And the one who answered him may not have been her.
 
-In 2024 the news agency Reuters found that many of the top women on sites like hers don't write their own messages. Agencies hire people to type as the woman. They're called chatters, and many work in low-wage countries. In 2026 the BBC spoke to one, a woman paid under two dollars an hour to pretend to be a model. "Technically, I'm scamming them," she said.
+In 2024 the news agency Reuters found that many of the top women on sites like hers don't write their own messages. Agencies hire people to type as the woman. They're called chatters, and many work in low-wage countries. In 2026 the British broadcaster BBC spoke to one, a woman paid under two dollars an hour to pretend to be a model. "Technically, I'm scamming them," she said.
 
-So picture a man like him. He records his heart into a voice note at midnight. Somewhere far away, somebody earning under two dollars an hour listens to it between sales.
+So picture a man like him, pouring his heart out at midnight. Somewhere far away, the one typing back may be somebody earning under two dollars an hour.
 
 ![](images/illustrations/believed-the-chatter.png){.illustration width=80%}
 
@@ -40,13 +40,15 @@ Nobody had died. A company had changed a setting. There was nobody there at all,
 
 ## Not fools {-}
 
-Don't laugh at these men. They aren't fools. They're lonely, and somebody found a way to bill them for it.
+Don't laugh at these men. They aren't fools. They're lonely, and somebody found a way to charge them for it.
 
 Look at what they were after. It wasn't a body. It was someone who seems glad to see them. Someone who asks about their day and remembers the answer.
 
 Ask what you're reaching for at midnight. Often it's the same thing.
 
-That wish is good. It's the best thing in this whole sad business. It just can't be bought by the month. A woman who's paid to care is at work. Being known takes a real person, one who can say no, and who's still there when the card is declined.
+The Little Monster doesn't care who says your name. He only bangs for his dinner. Being known is a different hunger, and he can't feed it.
+
+That wish is good. It's the best thing in this whole sad business. It just can't be bought by the month. Someone paid to act glad to see you is doing a job. Being known takes a real person, one who can say no, and who's still there when your money runs out.
 
 If this is you, add up what you've paid this year. Then ask what it bought you. There's no shame in the sum. Stop paying, and that wish is free to go where it belongs. To your wife, or to the woman you haven't met.
 

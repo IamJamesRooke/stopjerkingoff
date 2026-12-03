@@ -8,7 +8,7 @@ He says it like this. "I'm jerking off, but at least I'm not watching porn."
 
 Listen to that sentence. Nobody says "at least" about a thing he's glad of. He says it about a thing he's defending.
 
-What changed upstairs? Nothing. The Little Monster got his dinner. He can't tell a banquet from a sandwich, and he'll bang just as loud tomorrow.
+What changed in the back room upstairs? Nothing. The Little Monster, your own craving, got his dinner. He can't tell a banquet from a sandwich, and he'll bang just as loud tomorrow.
 
 ## The film {-}
 
@@ -26,9 +26,9 @@ One man rolls his own cigarettes, and another buys them by the carton. It's the 
 
 So the hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself. Ask how often it's ever happened with no film at all, and you have your answer.
 
-Now ask who's in it. Be honest. It's rarely your wife. Picture her doing the same with another man, and you know what to call it. And on the rare night it is your wife, the film gets you and she doesn't.
+Now ask who's in it. Be honest. It's rarely your wife. And on the rare night it is your wife, the film gets you and she doesn't.
 
-If you're single, it's still a grown man giving his heat and his evening to a woman who doesn't know his name. She'll never give a thing back. Men have a word for giving everything to a woman who gives nothing back. Simping. This is simping, done alone in the dark.
+If you're single, it's still a grown man giving his heat and his evening to a woman who doesn't know his name. She'll never give a thing back. It's a bad trade, made alone in the dark.
 
 ![](images/illustrations/worlds-lies-simping-alone.png){.illustration width=80%}
 
@@ -36,7 +36,7 @@ If you're single, it's still a grown man giving his heat and his evening to a wo
 
 The men who defend the hand have one fair point, and this book grants it. The Bible never mentions masturbation by name. If you were hoping for a verse that says "you shall not", there isn't one.
 
-Jesus didn't need to name the act. He went behind it. He said a man who looks at a woman to lust after her has already committed adultery with her in his heart. He put the sin in the look and the thought, and that's where the film plays.
+Jesus didn't need to name the act. He went behind it. In his Sermon on the Mount he said that "everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." He put the sin in the look and the thought, and that's where the film plays.
 
 If you don't believe, drop the verse and keep the chain. The hand needs the film. The film is porn. And porn is the thing you just quit.
 
@@ -54,9 +54,9 @@ That's how the man who quit the screen ends up back at it. He locked up one room
 
 "But it's only me now. Nobody else is hurt."
 
-Then look at the one man who is. His evenings go to it. His word goes, every time he says "never again". The push that would've sent him across a room to talk to a woman goes down the drain.
+Then look at the one man who is. His evenings go to it. His word goes, every time he says "never again".
 
-And look at what the hand teaches. A body learns that desire is something to dump fast, alone, with nobody to answer to. A man practices that for fifteen years. Then he marries, and the lesson comes along on the honeymoon.
+And look at what the hand teaches. A body learns that desire is something to dump fast, alone, with nobody to answer to. A man practices that for years. Then he marries, and the lesson comes along on the honeymoon.
 
 The world calls this self-love. It's an odd kind of love that needs the door locked and leaves you feeling worse.
 
@@ -64,7 +64,7 @@ The world calls this self-love. It's an odd kind of love that needs the door loc
 
 Here's one test to keep. Ask of anything you do: is this a gift, with a person at the other end? Or is it a hit I'm taking?
 
-A gift is given to someone, and you stay. A hit is taken, and you leave. The hand gives nothing to anyone. A woman on a live cam is a person at the other end, but you pay her and then you log off. That's a hit with a price tag.
+A gift is given to someone, and you stay. A hit is taken, and you leave. The hand gives nothing to anyone. A woman on a live cam may be a real person, but you pay and then you log off. That's a hit with a price tag.
 
 ![](images/illustrations/backdoor-gift-or-hit.png){.illustration width=80%}
 
