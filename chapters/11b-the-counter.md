@@ -96,6 +96,8 @@ That's this book's one job, a chapter at a time: to show you the night has nothi
 
 So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can carry the plate up. Nobody's telling you to sin, and anything that hurts someone else stops today. The only question worth asking is whether you need to.
 
+You may have noticed something by now. Nobody's told you to stop. But the last time you lay down with the phone, or sank into the old chair, a picture got there first: the pest banging upstairs, the voice under the window. Nobody put it there. It showed up on its own. That isn't willpower. That's you seeing. What you do next is still your choice, either way. Just notice what you see.
+
 Ask a man who quit biting his nails how many days it's been. He has no idea. That's what free looks like.
 
 Some men hear all this and choose the sensible middle road. It's the worst road of them all.
@@ -173,3 +175,5 @@ Some men hear all this and choose the sensible middle road. It's the worst road 
 <!-- CARRIED OVER from chapters/11b-the-counter.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Part Five editor; log in editorial/devil-merge/review/r1/p5-EDIT.md. MAP: one touch added where the three excuses sit ('The devil wrote it, the same old liar who writes it for every man. The man only signed'); 'he hunts for a reason' became 'the reasons arrive'. PRONOUNS: 'When he bangs tonight' names the Little Monster; 'Watch the method at work' names the man. GUARDS: 'The Little Monster may bang a while longer. Banging isn't a will. It's noise' sits beside IT ENDS WHEN ONE OF THEM IS GONE; 'Nothing wrong with the prayer' beside the text to a friend; 'this book's one job... to show you the night has nothing in it' so the book doesn't stand where Paul put his rescuer. SCRIPTURE: Romans 7:25a (WEB) restored after 'Who will deliver me?': 'I thank God through Jesus Christ, our Lord!' (matches the wording already held in the repo; check before print). The forum line 'I do not need a why anymore' moved up to close The prize. Testosterone sentence split for the ear; the reason for the 2021 retraction is still unchecked. -->
+
+<!-- 2026-12-03 (James, for mid-book: 'You were never told you have to stop. But you may have noticed that when you fall back into that cue or bed, that thought of the monster banging and Satan whispering passed through your mind. Your choice to stop, your choice to continue. No pressure here. But be aware.'). One paragraph in 'Lose count', the middle of the book. Not quoted back to James. -->
