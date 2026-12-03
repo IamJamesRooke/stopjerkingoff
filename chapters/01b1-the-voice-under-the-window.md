@@ -33,7 +33,7 @@ Think of a ventriloquist, the stage act with a puppet on his knee. He talks with
 
 His whole act depends on one thing: you never look out the window. Catch his lips moving, and that lie is finished. He has to start another.
 
-And when you finally look, you may laugh. The voice sounded so sure of itself. Out in the yard stands a flabby slob in a cheap suit, orange snack dust on his fingers, wiping them on his shirt between lines. That's who's been telling you how to live.
+And when you finally look, you may laugh. The voice sounded so sure of itself. Out in the yard stands a flabby slob in a T-shirt two sizes too small, his gut hanging out, orange snack dust on his fingers. He wipes them on his shirt between lines. That's who's been telling you how to live.
 
 Don't believe in a devil? Then just call the voice a liar. The lines are false either way. Test one against your own nights. Did *just tonight* ever stay just tonight?
 
