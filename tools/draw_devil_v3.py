@@ -330,7 +330,7 @@ def draw_scenes(OUT):
     s+=speech(280,40,"I earned this.",222,150,20)+speech(306,104,"Just tonight.",226,158,20)+speech(256,168,"Rough day. I deserve it.",230,170,20)
     save("bed-3am-voice-at-your-ear",s)
 
-def draw_cheer(OUT):
+def draw_cheer(OUT,withphone=False):
     def save(name,s): open(OUT+name+".svg","w").write(s.replace('<g filter="url(#r)"',PAPER+'<g filter="url(#r)"',1)+TAIL)
     W,H=680,440
     # Only in My Head: the man rehearses in bed under the covers; in the corner, the slob's see-through copy watches from a chair, eating snacks and cheering him on
@@ -340,10 +340,14 @@ def draw_cheer(OUT):
     s+='<rect x="50" y="262" width="110" height="44" rx="16" fill="#fff"/>'
     s+='<path d="M140,300 L140,284 Q260,248 410,286 L410,330 L140,330 Z" fill="#5C7AEA"/>'
     s+='<circle cx="112" cy="262" r="30" fill="#E8F0FF"/>'+dot(110,254)+dot(124,252)+'<path d="M108,276 Q116,272 124,276" stroke-width="3.5"/>'+sweat(86,236)
-    # the foggy, blank film in his head
-    s+=puffs([(150,226,6),(170,206,9)])
-    s+='<path d="M150,190 C120,190 118,150 146,146 C146,110 196,104 210,128 C226,100 276,108 274,138 C304,138 306,180 276,186 C270,206 230,210 218,194 C204,210 160,212 150,190 Z" fill="#C9C6DA" stroke-width="4"/>'
-    s+='<path d="M156,160 q14,-10 28,0 t28,0 t28,0 t28,0 M166,178 q14,-10 28,0 t28,0 t28,0 M176,142 q14,-10 28,0 t28,0" stroke="#9A96B4" stroke-width="4"/>'
+    if withphone:
+        s+='<path d="M150,228 L88,256 L132,280 Z" fill="#BFE3FF" fill-opacity="0.5" stroke="none"/>'
+        s+='<path d="M196,292 L194,248 L172,222" stroke-width="7"/>'
+        s+=f'<g transform="rotate(-30 160 200)"><rect x="143" y="172" width="34" height="56" rx="6" fill="{INK}"/><rect x="147" y="179" width="26" height="42" rx="2" fill="#BFE3FF" stroke="none"/><ellipse cx="160" cy="200" rx="9" ry="13" fill="#E9D8FF" stroke="none" opacity="0.8"/></g>'
+    else:
+        s+=puffs([(150,226,6),(170,206,9)])
+        s+='<path d="M150,190 C120,190 118,150 146,146 C146,110 196,104 210,128 C226,100 276,108 274,138 C304,138 306,180 276,186 C270,206 230,210 218,194 C204,210 160,212 150,190 Z" fill="#C9C6DA" stroke-width="4"/>'
+        s+='<path d="M156,160 q14,-10 28,0 t28,0 t28,0 t28,0 M166,178 q14,-10 28,0 t28,0 t28,0 M176,142 q14,-10 28,0 t28,0" stroke="#9A96B4" stroke-width="4"/>'
     # the see-through copy in the corner chair
     g='<g transform="translate(540,410) scale(1.35)">'
     g+='<path d="M-50,-104 L50,-104 L54,-20 L-54,-20 Z" fill="#7FD8BE" stroke-width="4"/><path d="M-50,-84 L52,-84 M-52,-64 L52,-64 M-52,-44 L54,-44" stroke="#5FB89E" stroke-width="6"/>'
@@ -352,7 +356,7 @@ def draw_cheer(OUT):
     s+='<g opacity="0.72">'+g+'<g transform="translate(1080,0) scale(-1,1)">'+'<g transform="rotate(-8 540 410)">'+soy(540,410,1.35,"gape","thumb",crumb=True,hat='<path d="M6,-84 Q8,-76 6,-68" stroke="#7FC8FF" stroke-width="3"/><circle cx="6" cy="-66" r="2.5" fill="#7FC8FF" stroke="none"/>'+sweat(34,-150)+sweat(-40,-136))+'</g></g></g>'
     s+=f'<path d="M500,140 q-8,-12 0,-24 q8,-12 0,-24 M530,132 q-8,-12 0,-24 q8,-12 0,-24 M560,140 q-8,-12 0,-24 q8,-12 0,-24" stroke="{STINK}" stroke-width="4" opacity="0.8"/>'
     s+=speech(400,22,"Do it!",520,190,20)+speech(330,76,"Yeah, keep going!",525,200,19)+speech(312,132,"I earned this. I mean,\nYOU earned this.",528,236,16)
-    save("only-in-my-head-cheering-section",s)
+    save("bed-phone-cheering-section" if withphone else "only-in-my-head-cheering-section",s)
 
 if __name__=="__main__":
-    draw_sheet(sys.argv[1]); draw_scenes(sys.argv[1]); draw_cheer(sys.argv[1])
+    draw_sheet(sys.argv[1]); draw_scenes(sys.argv[1]); draw_cheer(sys.argv[1]); draw_cheer(sys.argv[1],True)
