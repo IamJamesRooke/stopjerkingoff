@@ -20,7 +20,7 @@ This is part of why this book hasn't told you to stop.
 
 Forbid a thing and you sweeten it. Lock the cookie jar and a boy thinks about nothing else. If this book had opened with "Stop now and don't you dare", it would have handed the habit a fresh coat of forbidden and made it sweeter than ever.
 
-So this book isn't forbidding you anything. You can feed the Little Monster if you like. Nobody here is stopping you. That's no blessing on it, and anything that hurts another person stops today. This book only shows you what you're feeding. Try stealing from a fridge that's standing open, and see how sweet it tastes.
+So this book isn't forbidding you anything. You can feed the Little Monster if you like. Nobody here is stopping you. That's no blessing on it. This book only shows you what you're feeding. Try stealing from a fridge that's standing open, and see how sweet it tastes.
 
 ## Cartoons {-}
 

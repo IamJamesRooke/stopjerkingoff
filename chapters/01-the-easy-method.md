@@ -81,12 +81,12 @@ Each one is a tight shoe. The relief is only the pinch stopping. Each one gets a
 Tonight, do three things. None of them is "try harder".
 
 1. **Call off the war.** No quitting while you read: no vows, no streaks, no cutting down. Add one thing tonight. Stop hating yourself. It never helped once.
-2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, go up with your eyes open. Notice who's giving the orders. Anything that hurts another person still stops today.
+2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, go up with your eyes open. Notice who's giving the orders. Anything that hurts another person stops today.
 3. **Keep reading, in order.** The length costs you nothing, because nobody asks you to stop before the end. An hour a night finishes it in under a week, but a chapter or two a day is plenty.
 
 However often he bangs, keep reading.
 
-The stopping comes once, near the end, with a plain No you'll be glad to say. It's not the old vow. The old vow was a promise made on your own strength, before you understood the trap. This one you'll say with your eyes open. If you pray, you'll say it leaning on God.
+The stopping comes once, near the end, with a plain No you'll be glad to say. It's not the old vow. The old vow was a promise made on your own strength, before you understood the trap. This one you'll say with your eyes open. If you pray, you'll say it leaning on God. Read in order, say that No, never test it, and you can't fail.
 
 Before any of that, a fair question. Who's telling you this?
 

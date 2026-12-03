@@ -10,7 +10,7 @@ Listen to what it promises. *You've earned it* says this is a reward. *Just toni
 
 It comes in your own voice, so you take it for your own thought. *That's just me. It's what I want.*
 
-These days it may even quote this book. *Go on. Even the book said to feed him as much as you like.* The book did say that. It said it so you'd watch yourself carry the plate, not so you'd call the plate a reward. The voice kept the permission and dropped the watching.
+These days it may even quote this book. *Go on. Even the book said you could go up.* The book did say that. It said it so you'd watch yourself carry the plate, not so you'd call the plate a reward. The voice kept the permission and dropped the watching.
 
 But the pest can't talk. He only bangs. So who wrote the sentence?
 

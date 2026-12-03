@@ -44,7 +44,7 @@ So this book doesn't ask you to pick a good week. You aren't choosing a date at 
 
 Until then, no vow and no count. If you've already stopped, stay stopped. If you haven't, keep watching who carries the plate upstairs, and why.
 
-That's no pass. Anything that harms another person stops today, with no date and no vow needed.
+That's no pass. Anything that hurts another person stops today.
 
 Whatever you do, don't say "not now, later" and put the book in a drawer. That's the lie winning with a bookmark in it.
 

@@ -1,62 +1,40 @@
 # The Final Step {#the-final-step}
 
-*But I've promised this before.*
+*I'm not ready.*
 
-You know lust gives you nothing. You know what you're for: the people and the work that are yours. You're ready for the final step.
+If you're hearing this in the car, keep listening. Then say it out loud the first time you can be alone, today.
 
-It's not a final session. There's no "one last time" in this book. Nobody sins once more for old times' sake on his way out of a sin, and you don't need to. Whenever your last time was, it's behind you now. You didn't hold a ceremony for it, and that's the right send-off for a thing that was never worth anything.
+The final step is a decision, spoken out loud. For a believer it's a prayer, and for a man who doesn't pray there's a version right after it. Every man ends with the same word: No.
 
-Already stopped before you got here? Good. Stay stopped, and take this step anyway. It says out loud what you've been doing.
+## One check {-}
 
-The final step is a decision, spoken out loud. For a believer it's a prayer, and for a man who doesn't pray there's a version right after it.
+Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. A spoonful of sugar doesn't turn a glass of bleach into a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the old lie talking?
 
-One check first. Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. A spoonful of sugar doesn't turn a glass of bleach into a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the old lie talking?
+Most men find the same one. *It calmed me down. It helped me sleep. It was mine.* Take it apart the way you've learned to. What you felt was the Little Monster going quiet. Ten minutes later you were clearing the history, and by the next night he was banging again. Nothing came out of that room with you.
 
-If it still looks like a benefit, that's one lie left standing. Stop here. Look at that lie again today, until it stops looking like a benefit. Then come back to this page. Otherwise, take the step now. Putting it off is just one more way of saying later.
+If it still holds, don't force the words. Sleep on it, and take the step tomorrow. One night costs you nothing. Just don't let one night become two. The second night is the old lie again.
 
 You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
 
 ![](images/illustrations/final-step-same-step.png){.illustration width=80%}
 
-## "But I've promised this before" {-}
-
-Of course you have, and you broke it every time. Maybe you're afraid of breaking another.
-
-What were you promising then? You promised to go without something you still wanted. That was a vow against yourself, and you never truly agreed to it. This time is different. You've seen that lust gives you nothing. You're only putting into words what's already happened in your head.
-
-So don't think about failing. You're not gritting your teeth this time. You're carrying a pest who weighs nothing to a door that's already open, and you can enjoy the walk.
-
-![](images/illustrations/final-step-the-open-door.png){.illustration width=80%}
-
-Maybe you feel you've failed too often to come back again. A man who felt exactly that tells it this way, in his own words, not the Bible's. The prodigal son, the runaway in Jesus's story who wasted his father's money and ended up feeding pigs, is halfway home. The son protests, "But God, I still smell like yesterday." And the Father answers with two words: "Just come." Then the man adds, for every man like him: "You're not too dirty. You're not too far."
-
 Jesus told men not to swear oaths at all. He asked for plain speech instead: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean.
+
+So it isn't the old vow. A vow is a promise kept on your own strength, and yours ran out every time. This is an answer and a plea for help. You answer the Liar, and you ask for help to keep it. That's why you can't fail: none of it rests on your grit.
 
 You say it once. It's your answer to the Liar, the voice that's sounded like your own all these years. He's had your signature long enough. Today he gets a plain No, and no argument.
 
 Then the plate stays down, and you carry the pet out the front door in one hand. No dinner, no room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. You already know he has nothing you want. He starves out there, and sooner or later he goes quiet.
 
-## One thing first {-}
-
-Make sure nothing you're doing breaks the law, and nothing you're doing is harming another person. If something is, you already know what it is. It stops today, before you say a word of this. If you can't stop it alone, tell someone today who can help you stop.
-
-## What the No covers {-}
-
-The No you're about to say covers any bed outside marriage. It doesn't cover your wife. Her bed is where the gift of sex belongs.
-
-That's the rule. If you doubt it, hold it against your own years and see.
-
-If a woman you love is in that bed, this isn't a No to her. It's a No to the bed until the promise is made. Wanting her isn't the itch, and waiting isn't losing her. All the No takes from you is the cheap way out. She gets the whole man: one who doesn't need to take.
-
 ## The prayer {-}
 
 Here is how.
 
-**1. Go somewhere you can be alone and speak out loud.** If you can't be alone right now, stop here, and come back the first minute you can, today. Kneel if you're able. A man's knees teach his mind what's going on.
+**1. Go somewhere you can be alone and speak out loud.** If you can't be alone right now, wait for the first minute you can, today, and start here. Kneel if you're able. A man's knees teach his mind what's going on.
 
 ![](images/illustrations/final-step-kneel.png){.illustration width=80%}
 
-**2. Pray this.** Use your own words if you prefer, but keep every line of the No, and don't make it long or clever. The prayer leans on a promise in the Bible: if we confess our sins, God forgives them and makes us clean. Near the end you'll ask to be shown one man to go back for, a man you know who is still where you were.
+**2. Pray this.** Use your own words if you prefer, but keep every line of the No, and don't make it long or clever. The prayer leans on a promise in the Bible: if we confess our sins, God forgives them and makes us clean. Near the end you'll ask to be shown one man to go back for, a man you know who is still where you were. And you'll ask God to come and live in this house. That's the swept, empty house from Jesus's story, filled this time, and with no stopgap moved in.
 
 > Father, I confess it.
 >
@@ -115,6 +93,8 @@ Shout it if the neighbors can stand it.
 Don't walk out of that room thinking "I must never do that again" or "I'm not allowed anymore". Those are a prisoner's sentences. Walk out thinking, "Isn't it wonderful? I never have to do that again. I'm free."
 
 Do it now.
+
+<!-- 2026-12-03 PLAN item 2 (James: 'Go ahead'): split in two; the first half is now But I've Promised This Before (chapters/27d). New lie line 'I'm not ready.'; a stop line for car listeners; the last check no longer sends the reader away: it answers the usual last benefit in place, then lets him sleep on it one night; the vow question named (an answer and a plea for help, so you can't fail); step 1 says keep your place, not stop here; one sentence squares 'Come and live in this house' with the no-stopgap rule. Both prayers are word for word as James approved them. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'But I've promised this before.' Kept, with the reader's lie added at the top and the epigraph removed (it is saved in PARKING.md). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

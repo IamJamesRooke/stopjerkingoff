@@ -60,7 +60,7 @@ Shut one room on the Little Monster, and he doesn't leave the house. He picks up
 
 There's only one way to shut a door. You look inside, and you see there's nothing in the room you want.
 
-So there's no pressure on this walk. You look inside each room from right here, on the page. Two things don't wait, though. If you've already left a room, stay out of it. And anything that hurts another person stops today.
+So there's no pressure on this walk. You're doing it right just by reading. The No comes once, out loud, at the end. Until then, you look inside each room from right here, on the page. Two things don't wait, though. If you've already left a room, stay out of it. And anything that hurts another person stops today.
 
 At each door, ask one thing. What has this ever given me?
 

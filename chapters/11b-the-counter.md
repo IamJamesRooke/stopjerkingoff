@@ -94,7 +94,7 @@ That's this book's one job, a chapter at a time: to show you the night has nothi
 
 ## Lose count {-}
 
-So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can carry the plate up. Nobody's telling you to sin, and anything that hurts someone else stops today. The only question worth asking is whether you need to.
+So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can carry the plate up. The only question worth asking is whether you need to.
 
 You may have noticed something by now. Nobody's told you to stop. But the last time you lay down with the phone, or sank into the old chair, a picture got there first: the pest banging upstairs, the voice under the window. Nobody put it there. It showed up on its own. That isn't willpower. That's you seeing. What you do next is still your choice, either way. Just notice what you see.
 
