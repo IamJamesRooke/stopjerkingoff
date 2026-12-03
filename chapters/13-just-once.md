@@ -20,13 +20,13 @@ That picture comes from Gavin de Becker, an American security specialist. He spe
 
 You have a pursuer of your own.
 
-Upstairs the Little Monster bangs on the floor. Now hand him a telephone. He can't say a word into it. All he can do is make yours ring, and he won't take no for an answer. Every urge is one more call.
+Upstairs the Little Monster bangs on the floor. Now give him a telephone, the way he'll use it once you've said your No. He can't say a word into it. All he can do is make yours ring, and he won't take no for an answer. Every urge is one more call.
 
 ![](images/illustrations/negotiate-let-the-caller-call.png){.illustration width=80%}
 
 Every "just once" is you picking up.
 
-It makes no difference that you only meant to quiet him. He learns the way the stalker learns, and all he learns is this: ringing gets fed. Hold out ten days and then give in, and you've taught him the price. Ten days of ringing. Next time he knows it pays, and he'll ring for ten more.
+It makes no difference that you only meant to quiet him. The pest learns the way the stalker learns, and all he learns is this: ringing gets fed. Hold out a week and then give in, and you've taught him the price. A week of ringing. Next time he knows it pays, and he'll ring for another week.
 
 So "then he'll leave me alone" has it backward. Answering is the one thing that keeps the phone ringing.
 
@@ -54,7 +54,7 @@ It already has. Soon enough the pull for another one arrives. The man woke the c
 
 ## The only size it sells {-}
 
-If answering buys so little, why does anyone answer? Because of what you hear while it rings. The caller himself can't say a word. He's only an itch, and all he can do is ring. The talking is the Liar's. He talks in your own voice. "Go on, pick up. Just this once." The pitch doesn't change.
+If answering buys so little, why does anyone answer? Because of what you hear while it rings. The caller himself can't say a word. He's only an itch, and all he can do is ring. The talking is the Liar's. The Liar talks in your own voice. "Go on, pick up. Just this once." The pitch doesn't change.
 
 The pitch is always about one special time. The one after a week away on business. The one after the fight. The one you've "earned".
 
@@ -93,11 +93,11 @@ The Bible puts it as a promise. James, a leader of the first Christians, wrote: 
 
 The plain version needs no verse. A caller who's never answered has nothing to learn. He rings less and less, and then he stops.
 
-The four instructions aren't for tonight. They're for the day you give your answer, at the final step of this book. Until then there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. Two things don't wait for the final step. If your craving has already gone quiet, don't start again because of this book. And anything that hurts another person stops today.
+The four instructions aren't for tonight. They're for the day you say your one No out loud. Until then there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. Two things don't wait for the final step. If your craving has already gone quiet, don't start again because of this book. And anything that hurts another person stops today.
 
 On the day of your answer, the No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once.
 
-The smallest "once" of all takes two seconds, and it's the one that gets most men.
+The smallest "once" of all takes two seconds, and it's the one that gets many men.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Just once. Then he'll leave me alone.' Merges Do Not Negotiate and Just Once around the one picture, the caller. Adds James's heroin rule of 12-01 to the third pick-up (no hit to test whether he's cured). Parked: Owen, Luther, Job, 'One little look', Cain at the door, the three-things list, the moved-town line. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

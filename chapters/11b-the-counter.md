@@ -98,7 +98,7 @@ Next time the banging starts, watch for a picture: the pest upstairs, the voice 
 
 Ask a man who quit biting his nails how many days it's been. He has no idea. That's what free looks like.
 
-Some men hear all this and choose the sensible middle road. It's the worst road of them all.
+Some men hear all this and set a limit instead. That road is the worst of all.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'If I can just hold out long enough, the wanting will stop.' Merges The Willpower Method, The Counter and 'Wrong reasons to stop' (that section still sits in Can I Compartmentalize? until its own part is rebuilt). Holds the part header. No day counts are used in praise anywhere in this chapter. Parked: 'Stopping is absurdly easy' and the marathon; the first attempts; 'Meanwhile, on day forty'; the men who do get out on willpower; 'Why he really keeps it', the siege and the watchman (1 Peter); the bargain with God; the pact; Matthew 6:33. The retracted seven-day testosterone study is carried from the old World's Lies chapter ('The opposite lie'); check its source note there before print. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

@@ -15,14 +15,14 @@ It sounds like the grown-up option. The Liar's best lines always sound like good
 Three things happen to the man who sets one.
 
 - **He still feeds the Little Monster.** The pest eats every Saturday, so the itch never dies down.
-- **He waits all week.** Before the limit, he gave in when the urge came. Now Sunday to Friday is a corridor he has to walk down. The itch is small. The waiting is what wears on him. He snaps at his wife and kids and can't think why. He's a grown man counting the days until Saturday.
+- **He waits all week.** Before the limit, he gave in when the urge came. Now Sunday to Friday is a corridor he has to walk down. The waiting is what wears on him. He snaps at his wife and kids and can't think why. He's a grown man counting the days until Saturday.
 - **Every time becomes special.** Before, most times were automatic. He barely noticed them. Now he's waited six days, and Saturday night feels like Christmas.
 
-Look hard at that last one. The whole trick is in it.
+Look hard at that third thing, the special Saturday. The whole trick is in it.
 
-Most of the relief was never in the act. It's the itch ending. The longer the itch nags, the bigger the relief, and the surer he is that he's enjoying something. He's turned a dull routine into a treat by making himself suffer for it first.
+The relief was never in the act. It's the itch ending. The longer the itch nags, the bigger the relief, and the surer he is that he's enjoying something. He's turned a dull routine into a treat by making himself suffer for it first.
 
-Meanwhile the banging learns the schedule. All week the itch builds toward Saturday, and the Little Monster bangs louder the closer it gets.
+Meanwhile the feeding sets the schedule. All week the itch builds toward Saturday, and the Little Monster bangs louder the closer it gets.
 
 ![](images/illustrations/cutting-down-opening-hours.png){.illustration width=80%}
 
@@ -46,7 +46,7 @@ A habit like this one, fed even a little, comes back asking for more. It never a
 
 Nobody has that kind of willpower to spare.
 
-Nobody sensible tells a man on heroin to keep it to weekends. Everybody knows how that ends. He thinks he can take a little and manage it. The drug has never agreed to those terms, and neither has this one.
+Nobody sensible tells a man on heroin to keep it to weekends. Everybody knows how that ends. A man on heroin thinks he can take a little and manage it. The drug has never agreed to those terms, and neither has this one.
 
 A limit is the habit with a schedule.
 
@@ -58,7 +58,7 @@ The same goes for every half-measure dressed up as progress. Stopping just short
 
 Paul, an early Christian leader who knew that inner fight well, wrote a line about this to the Christians in Rome. "But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
 
-He starts with a person to put on, like a coat. Then comes the half any man can use. The flesh is his word for appetite with nobody steering. In this book it has a face, the Little Monster. A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's a standing reservation: table for one, every Saturday, name on the list.
+Paul says two things. First, put on Jesus, like a coat. Second, make no provision for the flesh, and any man can use that half. The flesh is his word for appetite with nobody steering. In this book it has a face, the Little Monster. A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's the pest's plate, set aside every Saturday with his name on it.
 
 Paul doesn't say to make a smaller provision. He says to make none.
 
@@ -72,9 +72,9 @@ That sounds harder than a limit. It's far easier. The man with a limit has to de
 
 There's no moderating this. That's a relief. You never have to do the math again.
 
-That's where you're headed. Not tonight, and not by force. For now, nobody's rationing you. When the Little Monster bangs, you're free to go up. Only don't add back anything you've already dropped. If the screen is gone, leave it gone. The pest is the hungry one. You're the grown man.
+You don't have to cut it out tonight, and nobody's forcing you. For now, nobody's rationing you either. Only, if you've already stopped something, stay stopped. If the screen is gone, leave it gone. The pest is the hungry one. You're the grown man.
 
-That leaves the last bargain. Just once.
+One bargain is left, and it sounds like the smallest of all.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Never again is too much. Saturdays only.' Trimmed from Beware of Cutting Down. Adds James's heroin rule of 12-01 ('I can take it and moderate it with willpower'; there is no moderation). Parked: the Romans epigraph (the phrase is kept and explained in place); the Lent man; Augustine in the garden; the edging quotation. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
