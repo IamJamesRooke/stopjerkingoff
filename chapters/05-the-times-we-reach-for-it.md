@@ -12,7 +12,7 @@ It's not life's disasters that send you upstairs. It's the ordinary grind. The b
 
 Somewhere in the afternoon a thought creeps in. *Tonight, when everyone's in bed.* You haven't decided anything, and already you're leaning on it.
 
-One man caught himself reaching for porn and saw what he was really after. He wasn't aroused, he said. He was sad. He wrote it down online, and thousands of people agreed with his next sentence: "I don't know how to handle being sad".
+One man caught himself reaching for porn and saw what he was really after. He wasn't aroused, he said. He was sad. He wrote it down online, in one plain sentence: "I don't know how to handle being sad".
 
 Alok Kanojia, an American psychiatrist who treats porn addiction, says the same of the men who come to him: "people think that it's about sex. They think it's about lust. It's not." He says it's about handling how they feel.
 
@@ -24,7 +24,7 @@ What does a strong urge feel like at the end of that day? A tight chest. Jittery
 
 Now think where else you've felt exactly that. Outside an exam room. Before a job interview. It's anxiety.
 
-Being horny is real, and on its own it's a small thing that comes and goes. What makes it loud is fear. You're afraid of lying there wanting and miserable. The Little Monster bangs with a fist the size of a cat's paw. Up close, it's a tap. Fear turns the tap into thunder.
+Wanting sex is real, and on its own it's a small thing that comes and goes. What makes it loud is fear. You're afraid of lying there wanting and miserable. The Little Monster bangs with a fist the size of a cat's paw. Up close, it's a tap. Fear turns the tap into thunder.
 
 ![](images/illustrations/times-tap-into-thunder.png){.illustration width=80%}
 
@@ -38,13 +38,13 @@ But look at what lifted. You were carrying two loads all day. One was the day's 
 
 Now add the flat, empty ten minutes afterward, the short night and one more broken promise. You end the night with more to carry than you started with.
 
-Be honest about last time. Did the edge come off? Or did a tantrum just stop for an hour?
+Think back to last time. Did the edge come off? Or did a tantrum just stop for an hour?
 
 ## The day that really is a disaster {-}
 
 Some days aren't the grind. The market drops and takes a year of your savings with it. The job goes. The call comes from the hospital.
 
-On that night the old liar doesn't bother with *you've earned it*. He has a shorter line. *Who cares now?*
+On that night the Liar under the window doesn't bother with *you've earned it*. He has a shorter line. *Who cares now?*
 
 It sounds like despair. It's still a sales pitch. Look at what he's asking you to hand over: a clear head, on the one night you need it most.
 

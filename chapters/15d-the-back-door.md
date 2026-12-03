@@ -4,7 +4,7 @@ The Liar has a back-door line, and it sounds like you. *Fine. No porn. But the h
 
 Nearly every man has stood here. He quits the screen, and he's proud of it. He keeps the hand.
 
-He says it like this. "I'm jerking off, but at least I'm not watching porn."
+A man says it like this. "I'm jerking off, but at least I'm not watching porn."
 
 Listen to that sentence. Nobody says "at least" about a thing he's glad of. He says it about a thing he's defending.
 
