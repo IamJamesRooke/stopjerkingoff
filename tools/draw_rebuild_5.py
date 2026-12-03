@@ -194,17 +194,23 @@ def draw(OUT):
     # 3 AM in bed with the phone; the devil outside the window throws his voice, and it arrives at your ear like a ghost
     s=head(W,H,"#1B2148")
     s+='<defs><clipPath id="w3"><rect x="470" y="70" width="170" height="170"/></clipPath></defs>'
-    s+=f'<rect x="470" y="70" width="170" height="170" fill="#0E1638"/><g clip-path="url(#w3)">'+moon(600,100,14)+stars([(500,90),(620,160)])+devil(550,296,1.15,"talk","cup")+'</g><rect x="470" y="70" width="170" height="170" fill="none"/><line x1="470" y1="155" x2="640" y2="155" stroke-width="3"/><line x1="460" y1="240" x2="650" y2="240" stroke-width="8"/>'
+    s+=f'<rect x="470" y="70" width="170" height="170" fill="#0E1638"/><g clip-path="url(#w3)">'+moon(600,100,14)+stars([(500,90),(620,160)])+'</g><rect x="470" y="70" width="170" height="170" fill="none"/><line x1="470" y1="155" x2="640" y2="155" stroke-width="3"/><line x1="460" y1="240" x2="650" y2="240" stroke-width="8"/>'
     s+=f'<rect x="490" y="290" width="110" height="60" rx="6" fill="#3D2B56"/>'+clock3(505,300)
     s+='<rect x="50" y="300" width="400" height="60" rx="12" fill="#FFF6E5"/><line x1="70" y1="360" x2="70" y2="408"/><line x1="430" y1="360" x2="430" y2="408"/>'
     s+='<rect x="60" y="262" width="110" height="44" rx="16" fill="#fff"/>'
     s+='<path d="M150,300 L150,288 Q300,250 440,290 L440,330 L150,330 Z" fill="#5C7AEA"/>'
-    s+='<path d="M196,220 L150,290 L120,250 Z" fill="#FFF3B0" fill-opacity="0.45" stroke="none"/>'
+    s+='<path d="M286,250 L150,290 L140,248 Z" fill="#FFF3B0" fill-opacity="0.4" stroke="none"/>'
     s+='<circle cx="130" cy="262" r="30" fill="#E8F0FF"/>'+dot(140,256)+dot(150,262)+'<path d="M136,280 L150,276" stroke-width="4"/>'
-    s+=f'<path d="M190,290 L200,240"/><g transform="rotate(-20 200 222)"><rect x="186" y="200" width="30" height="46" rx="6" fill="{INK}"/><rect x="190" y="206" width="22" height="34" rx="2" fill="#fff" stroke="none"/><path d="M192,212 L198,218 L202,214 L210,236" stroke="{RED}" stroke-width="3"/></g>'
-    ghost=f'<g opacity="0.55"><g transform="translate(96,262) scale(0.7)">'+'<path d="M-40,-90 Q-44,-30 -20,-24 Q-6,-34 0,-22 Q8,-34 20,-24 Q44,-30 40,-90 Z" fill="#E0463A" stroke-width="3"/>'+devil_face("talk")+'</g></g>'
-    s+=ghost
-    s+=squiggle(486,196,140,206,9,9,"#FFF3B0")
+    s+=f'<path d="M190,292 L272,266"/><g transform="translate(86,30) rotate(-20 200 222)"><rect x="186" y="200" width="30" height="46" rx="6" fill="{INK}"/><rect x="190" y="206" width="22" height="34" rx="2" fill="#fff" stroke="none"/><path d="M192,212 L198,218 L202,214 L210,236" stroke="{RED}" stroke-width="3"/></g>'
+    s+='<defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0.6" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="gm"><rect x="0" y="60" width="680" height="196" fill="url(#fade)"/></mask></defs>'
+    s+='<g opacity="0.65" mask="url(#gm)"><g transform="translate(430,0) scale(-1,1)">'+devil(252,252,0.95,"talk","cup")+'</g></g>'
+    s+='<path d="M160,250 q-10,10 4,18 M184,254 q-10,10 4,16 M206,250 q8,8 -2,16" stroke="#BFE3FF" stroke-width="3" opacity="0.6"/>'
+    def sb(x,y,w,txt,tx,ty):
+        o=f'<path d="M{x+20},{y+40} L{tx},{ty} L{x+44},{y+40} Z" fill="#fff" stroke-width="3"/><rect x="{x}" y="{y}" width="{w}" height="44" rx="20" fill="#fff" stroke-width="3"/><path d="M{x+21},{y+40} L{x+43},{y+40}" stroke="#fff" stroke-width="5"/>'
+        return o+f'<text x="{x+w/2}" y="{y+29}" text-anchor="middle" font-family="Comic Sans MS, Chalkboard SE, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="21" fill="#141414" stroke="none">{txt}</text>'
+    s+=sb(270,40,170,"I earned this.",215,180)
+    s+=sb(300,104,150,"Just tonight.",218,186)
+    s+=sb(250,166,250,"Rough day. I deserve it.",220,192)
     save("bed-3am-voice-at-your-ear",s)
 if __name__=="__main__":
     draw(sys.argv[1])
