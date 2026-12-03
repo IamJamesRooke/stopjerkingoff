@@ -358,5 +358,23 @@ def draw_cheer(OUT,withphone=False):
     s+=speech(400,22,"Do it!",520,190,20)+speech(330,76,"Yeah, keep going!",525,200,19)+speech(312,132,"I earned this. I mean,\nYOU earned this.",528,236,16)
     save("bed-phone-cheering-section" if withphone else "only-in-my-head-cheering-section",s)
 
+def draw_sorry(OUT):
+    def save(name,s): open(OUT+name+".svg","w").write(s.replace('<g filter="url(#r)"',PAPER+'<g filter="url(#r)"',1)+TAIL)
+    W,H=680,440
+    # I'll Be Sorry in the Morning: the slob in the yard holds out a long receipt; the guilt is sold on credit
+    s=floor(head(W,H,"#1F2A5A"),"#fff")+moon(560,60,18)+stars([(80,50),(240,40),(380,70),(640,110)])
+    s+='<path d="M440,410 L440,120 L680,120 L680,410 Z" fill="#FFF6E5" stroke="none"/><line x1="440" y1="120" x2="440" y2="410"/><line x1="440" y1="120" x2="680" y2="120"/>'
+    s+='<defs><clipPath id="sw"><rect x="490" y="160" width="130" height="100"/></clipPath></defs>'
+    s+='<rect x="490" y="160" width="130" height="100" fill="#FFD23F"/><g clip-path="url(#sw)">'
+    s+=scaled(man(0,0,"flat","#2F6BFF"),555,200,0.6)+'</g><rect x="490" y="160" width="130" height="100" fill="none"/><line x1="480" y1="260" x2="630" y2="260" stroke-width="8"/>'
+    # the receipt: from his hand, down, and curling across the grass to the wall
+    s+='<path d="M262,282 L284,284 L282,392 C300,404 340,404 380,398 L430,392 L432,406 L380,412 C330,418 290,418 266,404 Z" fill="#fff" stroke-width="3.5"/>'
+    s+="".join(f'<line x1="266" y1="{y}" x2="{278 if i%3==2 else 280}" y2="{y}" stroke-width="2.5" stroke="#8C8C8C"/>' for i,y in enumerate(range(296,388,10)))
+    s+="".join(f'<line x1="{x}" y1="{402+(x-300)*0.0}" x2="{x+14}" y2="{402}" stroke-width="2.5" stroke="#8C8C8C"/>' for x in range(310,420,24))
+    s+=f'<g transform="translate(170,410) scale(1.4)"><path d="M-34,-22 C-58,-18 -62,-44 -76,-40" stroke-width="3"/><path d="M-72,-50 L-86,-42 L-74,-34 Z" fill="{DRED}" stroke-width="2.5"/></g>'
+    s+=soy(170,410,1.4,"smug","point",crumb=True,tail=False)
+    s+=speech(150,96,"Buy now. Feel sorry later!",208,262,18)+speech(24,36,"No payment till morning.",None,None,15)+sweat(600,190)
+    save("sorry-guilt-on-credit",s)
+
 if __name__=="__main__":
-    draw_sheet(sys.argv[1]); draw_scenes(sys.argv[1]); draw_cheer(sys.argv[1]); draw_cheer(sys.argv[1],True)
+    draw_sheet(sys.argv[1]); draw_scenes(sys.argv[1]); draw_cheer(sys.argv[1]); draw_cheer(sys.argv[1],True); draw_sorry(sys.argv[1])

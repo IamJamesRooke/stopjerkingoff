@@ -20,6 +20,8 @@ Look at who's selling. For years the Liar told you it wasn't wrong. You've stopp
 
 Same old slob. Now he offers credit.
 
+![](images/illustrations/sorry-guilt-on-credit.png){.illustration width=80%}
+
 And the guilt never paid for anything. It feels like payment because it hurts. But ask who got paid. Not your wife. Not God. Not you. A bad morning buys back nothing.
 
 It does one other thing. A man who feels low looks for comfort, and you know where you've trained yourself to find it. The guilt isn't the price of last night. It's the first step toward tonight.
