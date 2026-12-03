@@ -14,7 +14,7 @@ They aren't.
 
 Listen to how people talk about what they really enjoy. A fisherman tells you how often he gets out on the water, and he wishes it were more. So why does a man boast about how little he does this?
 
-What the two-week man is really saying is, "I survived two weeks." And if two weeks took survival, imagine how sweet the next time felt.
+What the two-week man is really saying is, "I survived two weeks." And if two weeks took survival, imagine how big the relief felt the next time. Relief, not pleasure.
 
 So the man who does it rarely is, in one way, caught more firmly. The relief looks bigger to him, the way water does after a long dry hike. He has less reason to get out, too. It eats less of his week, and the damage hides better. When the gray mood comes, he blames his job, his sleep or his age.
 
@@ -34,13 +34,13 @@ Line the men up by how deep they're in. You may find yourself in it more than on
 - **The man who quit porn and kept the hand.** At least, he says, he doesn't watch anything.
 - **The man who keeps it all in his head.** At least, he says, nothing's on a screen.
 - **The man who chases.** He swipes, flatters, pays for dinner and waits. At least, he says, his are real women.
-- **The man who pays.** A monthly fee for one woman's pictures, or an hour with a woman in a city where nobody knows him. At least, he says, it's honest.
+- **The man who pays.** A monthly fee for one woman's pictures, or a woman he pays for an hour. At least, he says, it's honest.
 
 ![](images/illustrations/every-man-one-pit.png){.illustration width=80%}
 
 ## One pit {-}
 
-Jesus told a story about two men who went up to the temple to pray. The first was a Pharisee, one of the strictest religious men of that day. He stood and prayed, "God, I thank you that I am not like the rest of men".
+Jesus told a story about two men who went up to the temple to pray. The first was a Pharisee, one of the strictest religious men of that day. He stood and prayed, "God, I thank you, that I am not like the rest of men".
 
 Every man in the trap says a version of that prayer.
 
@@ -64,7 +64,7 @@ So there's no pressure on this walk. You're doing it right just by reading. The 
 
 At each door, ask one thing. What has this ever given me?
 
-You've already looked inside the first two rooms, the screen and the hand. Say you shut out porn tonight. The next door down is the phone in your pocket.
+The screen and the hand are the first two rooms. Say porn is shut out. The next door down is the phone in your pocket.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'At least I'm not him.' Trimmed. Holds the part header, now 'Down the Hall'. Parked: the epigraph (the prayer is quoted in place), the three things to keep in view, the toast speech (I Could Stop Any Time owns it), the four brakes (kept as two sentences), five men of the twelve-man line-up, 'One hit, three strengths' and the forum letters PMO and MO. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
