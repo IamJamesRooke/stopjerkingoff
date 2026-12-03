@@ -46,17 +46,17 @@ A habit like this one, fed even a little, comes back asking for more. It never a
 
 Nobody has that kind of willpower to spare.
 
-Nobody tells a man on heroin to keep it to weekends. Everybody knows how that ends. He thinks he can take a little and manage it. The drug has never agreed to those terms, and neither has this one.
+Nobody sensible tells a man on heroin to keep it to weekends. Everybody knows how that ends. He thinks he can take a little and manage it. The drug has never agreed to those terms, and neither has this one.
 
 A limit is the habit with a schedule.
 
 ![](images/illustrations/cutting-down-dinner-by-appointment.png){.illustration width=80%}
 
-The same goes for every half-measure dressed up as progress. Edging is one. A man goes right up to the end and stops, and tells himself, "At least I didn't finish." He's kept the engine revving for an hour. It's all cutting down, and a smaller meal is still a meal.
+The same goes for every half-measure dressed up as progress. Stopping just short is one. "At least I didn't finish," a man tells himself. It's all cutting down, and a smaller meal is still a meal.
 
 ![](images/illustrations/cutting-down-one-crumb.png){.illustration width=80%}
 
-Paul, the apostle, wrote a line about this to the Christians in Rome. "Put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
+Paul, an early Christian leader who knew that inner fight well, wrote a line about this to the Christians in Rome. "But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
 
 He starts with a person to put on, like a coat. Then comes the half any man can use. The flesh is his word for appetite with nobody steering. In this book it has a face, the Little Monster. A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's a standing reservation: table for one, every Saturday, name on the list.
 
@@ -72,7 +72,7 @@ That sounds harder than a limit. It's far easier. The man with a limit has to de
 
 There's no moderating this. That's a relief. You never have to do the math again.
 
-That's where you're headed. Not tonight, and not by force. For now, nobody's rationing you. When the Little Monster bangs, you're free to go up. Only don't add back anything you've already dropped. If the screen is gone, leave it gone. Just remember who's the hungry one here, and who's the grown man.
+That's where you're headed. Not tonight, and not by force. For now, nobody's rationing you. When the Little Monster bangs, you're free to go up. Only don't add back anything you've already dropped. If the screen is gone, leave it gone. The pest is the hungry one. You're the grown man.
 
 That leaves the last bargain. Just once.
 
