@@ -97,9 +97,9 @@ The world sells them. You repeat them, and you add a few of your own. But somebo
 
 He's out in the yard, under your window. He goes by a few names. The Bible calls him Satan, which is Hebrew for the adversary, or the accuser. It calls him the devil, from the Greek word for a slanderer. Jesus called him a liar and the father of lies, so this book calls him the Liar. He has no key to your house and no hands in it. All he's got is a voice.
 
-And he's nothing to look at. He's a soft, flabby slob in a T-shirt two sizes too small, his gut hanging out the bottom, orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the scariest thing about him.
-
 So he throws it. You've seen a ventriloquist. He's the man on stage with a puppet on his knee. He talks without moving his lips, and the puppet seems to speak. The Liar does that trick on you. His voice comes up through your window and lands in your head, sounding just like you. It says, *Go on. You've earned it. Just tonight.*
+
+And he's nothing to look at. He's a soft, flabby slob in a T-shirt two sizes too small, his gut hanging out the bottom, orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the scariest thing about him.
 
 The Liar writes the first draft. You sign it.
 
