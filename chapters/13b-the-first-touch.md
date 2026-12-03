@@ -6,7 +6,7 @@ It's morning. Nobody's home, and you have half an hour.
 
 You don't decide anything. Your hand drifts, only to adjust. One touch. Then a second. Somewhere around the third, it stops feeling like a choice. You never said no.
 
-That's how it nearly always happens. Nobody sits up in bed and announces a plan. He just tells himself, *a little, and then I'll stop.*
+That's how it nearly always happens. Nobody sits up in bed and announces a plan. A man just tells himself, *a little, and then I'll stop.*
 
 ## The free sample {-}
 
