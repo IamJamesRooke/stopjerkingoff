@@ -12,7 +12,7 @@ So who's doing the handing?
 
 ## The clerk {-}
 
-Picture the devil at work. Forget the pitchfork and the flames. Picture a clerk in a back office, with a file on every man alive.
+Picture the devil at work. Forget the pitchfork and the flames. Picture a clerk in a back office, with a file on every man alive. He's a soft slob in a T-shirt two sizes too small, and he licks the snack dust off his fingers to turn the pages.
 
 He pulls yours. He reads what you looked at last Tuesday at one in the morning. He knows your weak hour: Sunday night, when the week ahead sits on your chest. He knows which faces stop your thumb and which ones you scroll right past.
 
@@ -130,3 +130,4 @@ No drawing yet. -->
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): The full ventriloquist picture is retold here with what this chapter adds to it: the voice under the window reads from YOUR FILE, which is why the line fits and why the man took it for his own (the opening lie 'It's my own choice' is paid off there). Map fixes: 'You didn't invent one of them' became 'You didn't invent them. They were handed to you, and you kept them' (the man signs and adds lines; no clash with After a Bad Day); 'makes you carry it' became 'talks you into carrying it' (the devil never forces); the plate is handed back at 'outnumbered' and at 'That's you'. Contradiction fixed: 'delivery is free' against 'charges you by the minute'. Facts tightened to the source note: 'earn more the longer you stay'; 'more than twenty thousand porn sites'; 'a private window gave almost no protection'; 'He meant it'. Scripture: 1 John 5:19 cut (three quotes stacked) and parked; 2 Cor 4:4 now quotes only 'the god of this world' and gives the blinding as sense (by ear 'god' was heard as God, and 'the unbelieving' filed the reader as blind before his bridge); pronouns in the John 8:44 lead-in named. John 8:44 WEB wording STILL TO CHECK before print. Preachers' line moved up beside 'never sees what he's carrying'. Dr. Scratchmore's section and drawing MOVED to The Dirty House (the doctor lie), flagged for James since an earlier note called this chapter his home. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'he won't carry one plate' became 'he can't carry one plate' (the devil has no hands; 'won't' implied he could). -->
+<!-- 2026-12-03: the clerk now looks like the redrawn devil (PR #22): a soft slob in a too-small T-shirt with snack dust on his fingers. One line added; matches The Voice Under the Window. -->
