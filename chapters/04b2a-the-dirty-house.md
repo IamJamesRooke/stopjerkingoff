@@ -16,7 +16,7 @@ That's why the spray, called Febreze, didn't sell. The people who needed it most
 
 ## The house you live in {-}
 
-Now sniff your own house. Not the one with your name on the mailbox. The one in your head, where the Little Monster lives. Here's what drifts into it on a normal evening.
+Now sniff your own house. Not the one with your name on the mailbox. The one in your head, where the Little Monster lives. He reeks too, and you stopped smelling him years ago. Here's what drifts into it on a normal evening.
 
 - A football halftime show for the whole family that looks like a strip club.
 - An ad for burgers sold by a woman in her underwear.
@@ -30,23 +30,17 @@ You don't smell it. Most of us don't. That's not because the house is clean. It'
 
 You weren't born numb. You were trained, one step at a time, and every step was sold as no big deal.
 
-Somebody puts something shocking on a stage. People gasp. Ten years later it's wallpaper, so the next act has to go further to get the same gasp.
-
-One example. In 1989 the pop star Madonna put burning crosses in the music video for a new song. The Vatican condemned it. Pepsi had signed her for five million dollars, and its new commercial was built on that same song. After the outcry, Pepsi pulled the commercial off the air.
-
-In 2023 Pepsi aired it again, at a music awards show on television, and nobody blinked.
-
-Nothing in it had changed in thirty-four years. The audience had. You don't have to care about crosses. Just notice the size of the gasp.
+Somebody puts something shocking on a stage. People gasp. Ten years later it's wallpaper, the background nobody sees anymore. So the next act has to go further to get the same gasp. Just notice the size of the gasp.
 
 ![](images/illustrations/dirty-house-the-shock-ladder.png){.illustration width=80%}
 
-Paul, who wrote a good part of the New Testament, had a word for people this happens to. He wrote that they had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
+Paul, who wrote a good part of the New Testament, had a word for people this happens to. In his letter to the church at Ephesus, he wrote that they had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
 
 ## "Everybody does it" {-}
 
 So take the sentence apart. It's normal. Everybody does it. Even my doctor says it's healthy.
 
-*Everybody does it.* Nearly true. A crowded trap is still a trap. Since when do you take directions from a crowd that's lost?
+*Everybody does it.* Plenty do. A crowded trap is still a trap. Since when do you take directions from a crowd that's lost?
 
 ![](images/illustrations/worlds-lies-crowded-trap.png){.illustration width=80%}
 
@@ -56,17 +50,19 @@ So take the sentence apart. It's normal. Everybody does it. Even my doctor says 
 
 Now the doctor. That part comes with a white coat, so it sounds the most like a fact.
 
-Say your doctor is right about your body. This book won't argue with him.
+Say your doctor is right that it won't hurt your body. That's his department, and this book won't argue with him.
 
 But the doctor answered a question you never asked. You didn't ask, "Will this damage me?" You asked, "Why can't I stop? And why do I feel like a smaller man afterward?"
 
 A blood test can't answer that. So keep your doctor, and listen to him about your body. Just don't take "it won't harm you" for "it's doing you good".
 
-Some men go further and call it medicine. *It's good for the prostate.* They're quoting one study. In 2016 American researchers reported on about thirty-two thousand men. The ones who ejaculated most often had somewhat less prostate cancer. But the study counted every kind together: with a wife, in his sleep, by hand. It never asked which. So it can't tell you the habit did anything. A study like that can show a link. It can't show a cause. And your body already sees to itself in your sleep, with no help from you.
+Some men go further and call it medicine. *It's good for the prostate.* They're quoting one study. In 2016 American researchers reported on about thirty-two thousand men. The ones who ejaculated most often had somewhat less prostate cancer.
+
+But the study counted every kind together: with a wife, in his sleep, by hand. It never asked which. So it shows a link, not a cause. It can't tell you the habit did anything.
 
 Now try the claim on yourself. What a man does for his health is dull. He takes the pill. He flosses. It's over in two minutes, and he forgets it. Nobody locks the door to floss. Nobody hunts forty minutes for the right vitamin, then clears his history.
 
-If you did this for your prostate, it would look like that. Has it ever?
+If you did this for your prostate, it would look like that. It never does.
 
 The world goes a lot further than your doctor ever did. Picture a man with a rash. He goes to a doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. Harder. Harder!"
 
@@ -78,9 +74,9 @@ You'd walk out and find another doctor. That's the world's whole medical advice 
 
 Here's the good news, and it's very good.
 
-Walk out of a smelly house for a weekend, and come back. The smell hits you at the door. Your nose wasn't broken. It was only asleep.
+Picture leaving a smelly house for a weekend, then coming back. The smell hits you at the door. Your nose wasn't broken. It was only asleep.
 
-The same thing happens to a man who stops feeding the Little Monster. Many men who quit say it surprised them. The billboard they never noticed now looks loud and strange. The show they used to have on in the background makes them reach for the remote.
+The same thing happens to a man who stops feeding the Little Monster. Many men who quit are surprised by it. The billboard they never noticed now looks loud and strange. The show they used to have on in the background makes them reach for the remote.
 
 Nobody had to scrub the world for them. They just stopped breathing it in on purpose.
 
@@ -88,7 +84,7 @@ You don't have to hide from the world, and you don't have to fight it. Just do o
 
 ![](images/illustrations/dirty-house-door-open-fresh-air.png){.illustration width=80%}
 
-That's the world's line. The next one you say yourself, in your own voice, at the end of a bad day.
+That's the world's line, and you can smell it now. The harder ones come in your own voice.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). This chapter now merges The Dirty House, My Doctor Says It's Okay and the 'normal' half of The Lies About the Hand. ONE LIE, in the reader's words: 'It's normal. Everybody does it. Even my doctor says it's healthy.' Previous text of all three files is saved whole in editorial/PARKING.md. Parked: Lot in Sodom (a hard story to tell briefly and cleanly) and its drawing; Jeremiah; the Ephesians 4:19 epigraph (the word 'callous' is kept in place); the video-game item; the Paris Olympics paragraph (dated, and disputed); the medical-history run (1851, 1973, 2013), 'Which experts?', 'Experts have monsters too' and both surveys (one clean turn does the work: he answered a question you never asked; the run attacked experts as people); 'I'm not doing anything wrong' (Stolen Water owns it); 'It's natural' and the pigs; 'It keeps you out of worse trouble'; the quiet pulpit. 'The opposite lie' (superpowers, the retracted study) is saved for The Counter in Part Five. Mud on Purpose is parked whole (James asked for it on 11-26; its lie keeps no man in the habit, and its named acts will date). Drawings no longer used: dirty-house-lot-lingers, film-which-experts, film-weathervane, doctor-experts-have-monsters-too, worlds-lies-pigs-eat-trash, worlds-lies-armor-for-a-pipsqueak (free for The Counter). The source notes of the old Dirty House file are carried over below; check each against its page before print. -->
 
