@@ -62,6 +62,12 @@ But the doctor answered a question you never asked. You didn't ask, "Will this d
 
 A blood test can't answer that. So keep your doctor, and listen to him about your body. Just don't take "it won't harm you" for "it's doing you good".
 
+Some men go further and call it medicine. *It's good for the prostate.* They're quoting one study. In 2016 American researchers reported on about thirty-two thousand men. The ones who ejaculated most often had somewhat less prostate cancer. But the study counted every kind together: with a wife, in his sleep, by hand. It never asked which. So it can't tell you the habit did anything. A study like that can show a link. It can't show a cause. And your body already sees to itself in your sleep, with no help from you.
+
+Now try the claim on yourself. What a man does for his health is dull. He takes the pill. He flosses. It's over in two minutes, and he forgets it. Nobody locks the door to floss. Nobody hunts forty minutes for the right vitamin, then clears his history.
+
+If you did this for your prostate, it would look like that. Has it ever?
+
 The world goes a lot further than your doctor ever did. Picture a man with a rash. He goes to a doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. More. MORE!"
 
 You'd walk out and find another doctor. That's the world's whole medical advice for this itch, and you've been taking it for years.
@@ -101,3 +107,5 @@ SOURCES:
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only. The book no longer states 'Medicine says it doesn't hurt your body' in its own voice; it grants the doctor his point and moves on. Madonna run tied to one song and one commercial and cut by a third (the wounds and 'the company that ran from her' parked). 'the ad before the video' became 'before the weather'. 'the apostle' explained in place. Closing hook no longer an order with an unclear 'it'. Log: editorial/devil-merge/review/r2/a-EDIT.md. -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Drawings: the two stacked doctor drawings are now one. Kept worlds-lies-keep-scratching (Dr. Scratchmore and the man with the rash, as the text tells it); removed doctor-scratchmore-bottle (it gives the Little Monster a speech bubble, 'MORE!', and the pet can't talk). Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): "It's healthy" was named in the Introduction as a lie the world sold and then granted here. Added the prostate claim and its answer. FACT (checked 12-03 against the paper, PMC5040619): Rider et al., European Urology 2016, Health Professionals Follow-up Study, 31,925 men, prospective cohort; 21+ ejaculations a month vs 4 to 7, hazard ratio about 0.78 to 0.81; "no information on the specific type of activity leading to ejaculation was requested." The floss test is the picture. -->

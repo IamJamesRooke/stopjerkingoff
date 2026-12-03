@@ -40,6 +40,18 @@ Now add the flat, empty ten minutes afterward, the short night and one more brok
 
 Be honest about last time. Did the edge come off? Or did a tantrum just stop for an hour?
 
+## The day that really is a disaster {-}
+
+Some days aren't the grind. The market drops and takes a year of your savings with it. The job goes. The call comes from the hospital.
+
+On that night the old liar doesn't bother with *you've earned it*. He has a shorter line. *Who cares now?*
+
+It sounds like despair. It's still a sales pitch. Look at what he's asking you to hand over: a clear head, on the one night you need it most.
+
+A captain doesn't get drunk because the storm is bad. That's the night he stays on deck.
+
+Tomorrow there'll be decisions to make, and you'll make them on whatever sleep you got. Go upstairs, and you meet the morning with the same disaster and a worse head.
+
 ## "I need it to function" {-}
 
 Some men say they need it to think straight. You sit down to the tax return, and you're stuck. The itch nags, so you "get it out of the way", go back to the desk, and decide it helped.
@@ -92,3 +104,5 @@ Those are the bad days. Most of the habit happens on the ordinary ones, in the l
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): The part's hinge sentence contradicted the map ('You wrote some yourself' against the devil writes them); now 'Some of them you now say in your own voice'. The habit no longer talks: 'it tells you it's the only thing holding you together' became 'a voice that sounds like yours says' (the one light touch here; no ventriloquist retold). Tap and bang reconciled inside the picture: 'The Little Monster bangs with a fist the size of a cat's paw. Up close, it's a tap. Fear turns the tap into thunder'; the two-loads paragraph now says banging. Permission line: 'you can go up... ask on the way back down' built one more feeding into the instruction, two chapters after It Isn't Cheating; now 'nobody will be standing on the stairs. Nobody's stopping you. Just ask one question before the first step.' 'The edge' defined in a line for the reader who doesn't know the idiom. Kanojia's quote now ends at 'It's not.' and the jargon ('emotional regulation') is given as plain sense; 'lust is only the shape the habit takes' cut. 'Thousands of men agreed' became 'people' (likes, sex unknown). 'A man who isn't hiding anything walks into a room differently' cut and parked (the chapter is about stress, not hiding). Close: 'the big days' contradicted the opening ('not life's disasters'); now 'the bad days... the ordinary ones'. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'If he bangs' named as 'If the Little Monster bangs' (the last 'he' before it was the man who never had the habit). -->
+
+<!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): new section for the real disaster day and the line "Who cares now?" (proof loop: the night after the market crash). Picture: the captain in the storm. -->

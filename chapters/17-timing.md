@@ -26,6 +26,18 @@ You've been asking that third question since the day you found you couldn't leav
 
 Stopping won't be easier next year. It'll be the same job, and you'll have paid another year for it. Don't count on waking up one morning to find you've simply lost interest.
 
+## "Not tonight, anyway" {-}
+
+"Later" has a small cousin, and it sounds like a win. *Not tonight, anyway.*
+
+Some night while you read this book, the banging may start and you won't go up. Nobody forced you. You saw the pest for what he is, and you stayed put. Nothing's wrong with that night. But listen to the words. Not tonight.
+
+A salesman at your door hears "no" and crosses your house off his list. He hears "not today" and writes down when to come back. Short of a yes, "not today" is the best thing he hears all week.
+
+The Liar is that salesman. He can lose tonight and not mind, so long as the question stays open. He only needs one yes. You'd need a fresh no every night until you die, and that's willpower for life.
+
+Don't fix it yet. The answer that closes the question is the plain No at the final step, and it has its day. Until then, when you hear yourself say "not tonight, anyway", just notice who's writing it down.
+
 ## The date is set {-}
 
 So this book doesn't ask you to pick a good week. You aren't choosing a date at all. It's already set. You stop at the final step, near the end of this book, whatever kind of week that turns out to be.
@@ -90,3 +102,5 @@ A hard week isn't a bad week to be free in. It's a better one. You'll meet it wi
 <!-- CARRIED OVER from chapters/17-timing.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. Contradiction fixed: 'another year of rut worn in' (the next chapter says thirty years is the same as three) is now 'you'll have paid another year for it'. Harm guard added beside 'no vow and no count'. 'It deserves a proper ending' (heard as a farewell session) is now 'Let it end on a day you saw coming'. 'carry on' (heard as encouragement), 'strolls' (a promise), 'The book set it', and the worksheet line reworded. 'One problem, not two' saved for the next chapter, where it is the line the reader says. -->
+
+<!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): new section "Not tonight, anyway" (James's own 3 AM line, 12-03). A no for tonight keeps the question open; never praised as a step, never turned into a vow. Picture: the salesman who writes down when to come back. -->

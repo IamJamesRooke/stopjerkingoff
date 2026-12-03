@@ -46,7 +46,7 @@ The No you're about to say covers any bed outside marriage. It doesn't cover you
 
 That's the rule. If you doubt it, hold it against your own years and see.
 
-If a woman you love is in that bed, this isn't a No to her. It's a No to the bed until the promise is made. Wanting her isn't the itch, and waiting isn't losing her. She gets the whole man: one who doesn't need to take.
+If a woman you love is in that bed, this isn't a No to her. It's a No to the bed until the promise is made. Wanting her isn't the itch, and waiting isn't losing her. All the No takes from you is the cheap way out. She gets the whole man: one who doesn't need to take.
 
 ## The prayer {-}
 
@@ -102,7 +102,7 @@ Add what it cost you, in your own words. Don't cut anything from the No.
 
 That's the decision, and it counts in full. A decision you've only thought is easy to un-think. One you've spoken has been heard, if only by you. If one day you want to pray the other version, it will still be here.
 
-**4. Then answer the voice.** Whichever version you said, turn toward the window. Say one word, out loud, to the voice out there: "No." Give it no reason. Don't soften it. Then put the plate down. Pick up the Little Monster by the back of the neck, the way you'd lift a kitten, carry him out the front door, and shut it behind him.
+**4. Then answer the voice.** Whichever version you said, turn toward the window. Say one word, out loud, to the voice out there: "No." Give it no reason. Don't soften it. "Not tonight" is soft. Then put the plate down. Pick up the Little Monster by the back of the neck, the way you'd lift a kitten, carry him out the front door, and shut it behind him.
 
 **5. Then, on your feet, say:**
 
@@ -171,3 +171,5 @@ Do it now.
 <!-- 2026-12-02 PICTURE PASS: The pest now goes out at the No, as the locked Introduction promises ('Starve the little pest, then throw his ass out'; 'He goes out near the end of the book'). Was: he bangs on the floor and starves in his back room, so he never left. Now: the plate stays down, his pet goes out ('no room kept ready', the Empty House's answer to the front step), bangs and rattles from outside and rings the telephone (Just Once), nobody answers, he starves out there. Never killed. Prayers untouched. -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): two short lines only: "All the No takes from you is the cheap way out" (answers the bed clause, see But I'm Going to Marry Her) and '"Not tonight" is soft' at step 4 (see The Week That Never Comes). -->
