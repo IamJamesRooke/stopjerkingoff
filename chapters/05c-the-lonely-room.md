@@ -1,36 +1,36 @@
 # The Lonely Room {#the-lonely-room}
 
-The quietest reason of all is company. *It feels like somebody's there.*
+That reason is company. *It feels like somebody's there.*
 
-It comes in a small size and a large one.
+It comes in two sizes, a small one and a large one.
 
 ## After the date {-}
 
-The small size first. A date went badly, or nowhere. Or you had a fight with your wife and she's gone to bed with her back to you. You've got the sour ache of a man who's been turned down. Tonight of all nights, you tell yourself, you're owed something. The ache is real. The debt isn't.
+The small size first. A date went badly, or nowhere. Or you had a fight with your wife and she's gone to bed with her back to you. You've got the sour ache of being rejected. Tonight of all nights, you tell yourself, you're owed something. The ache is real. The debt isn't.
 
-What the habit offers is company that can't say no, because nobody is there. And each night you take that offer makes a real woman a little harder to look in the eye.
+What the habit offers is company that can't say no, because nobody is there.
 
-These are the nights you think you'd miss it most. It's the usual trick. You quieted the Little Monster on a night when he was loud, which guaranteed he'd be loud on the next one.
+These are the nights you think you'd miss it most. It's the old trap. You quieted the Little Monster on a night when he was loud, which guaranteed he'd be loud on the next one.
 
 ## Loneliness {-}
 
-Now the large size. Loneliness itself. It lies under most of the other reasons.
+Now the large size. Plain loneliness. It lies under many of the other reasons.
 
-You're alone in an apartment or a hotel room, or lying beside a wife who feels a long way off. Nobody to touch, nobody who knows you. And the habit, at least, feels like somebody holding you.
+You're alone in an apartment or a hotel room. Nobody to touch, nobody who knows you. And the habit, at least, feels like somebody holding you.
 
-The ache is real, and it's a good ache. You were made for company. "It is not good for the man to be alone" is the first thing God calls not good in the whole Bible.
+The ache is real, and it's a good ache. You were made for company. "It is not good for the man to be alone" is the first thing God calls not good in the whole Bible, back in Genesis.
 
 C.S. Lewis, who wrote the Narnia books, answered a letter about this very habit. He said it "sends the man back into the prison of himself, there to keep a harem of imaginary brides." A harem is a houseful of wives. His are all imaginary.
 
 Every time, you finish more alone than you began, in the same empty room with one more thing nobody knows about you.
 
-A secret is a wall. You're building it yourself, one evening at a time, between you and everyone who might love you.
+A secret is a wall. You're building it yourself, one evening at a time, between you and everyone who might love you. And a wall can come down.
 
 ![](images/illustrations/lonely-the-wall.png){.illustration width=80%}
 
-Loneliness is also what breaks the men who quit by gritting their teeth. One man set himself a goal of five years and reached day 280. He had, in his own words, "even lost interest in porn". Then he wrote, "I ended up relapsing because I was overwhelmed by extreme loneliness and the feeling that nothing in my life was going right."
+Loneliness is also what breaks the men who quit by willpower alone. One man set himself a goal of five years and reached day 280. He had, in his own words, "even lost interest in porn". Then he wrote, "I ended up relapsing because I was overwhelmed by extreme loneliness and the feeling that nothing in my life was going right."
 
-The porn had gone, and one sentence was still standing. When a man is lonely enough, this is where he goes. He took that for his own thought. It was the Liar's line, in the man's own voice, and he was still signing it. No number of days will make it go away. It has to be seen through.
+The porn had gone, but one lie was still standing: when a man is lonely enough, this is where he goes. It sounded like his own thought. It was the Liar's line, and the man was still signing it. No number of days will make it go away. It has to be seen through.
 
 Loneliness is a hunger for people, and the habit feeds it a photograph.
 
@@ -40,13 +40,13 @@ If the loneliness has turned dark, and you've thought of ending your life, that'
 
 ## What you were reaching for {-}
 
-The bad day, the empty hour, the sleepless night, the lonely room. In every one you were told the habit helps. In every one it left the real trouble where it was. It only quieted, for a few minutes, the restlessness it had added.
+A hard day, a bored hour, a sleepless night, a lonely room. In every one you were told the habit helps. In every one it left the real trouble where it was. It only quieted, for a few minutes, the restlessness it had added.
 
-A man who believes he needs the habit to cope will reach for it every time life leans on him. A man who knows he doesn't need it stops reaching for it, and his hands are free for something real.
+A man who believes he needs the habit to cope will reach for it every time life presses on him. A man who knows he doesn't need it stops reaching for it, and his hands are free for something real.
 
-Jesus made an offer to tired men. "Come to me, all you who labor and are heavily burdened, and I will give you rest." Believe him or not, keep his word for it. Rest. It's better than relief, and you know the difference. Relief is what you've been buying every night for years, and it has never lasted until morning.
+Jesus made an offer to tired men. "Come to me, all you who labor and are heavily burdened, and I will give you rest." Believe him or not, notice the word he chose. Rest. It's better than relief, and you know the difference. Relief is what you've been buying every night for years, and it has never lasted until morning.
 
-So the next time life leans on you, ask one small thing. Do I need this, or does the Little Monster?
+So the next time life presses on you, ask one small thing. Do I need this, or does the Little Monster?
 
 You've heard everything the habit is supposed to give. Now look at what it charges.
 
