@@ -16,7 +16,7 @@ Give a man a dead engine to rebuild, and he can go for days without one thought 
 
 Now leave him on a bed with nothing to do and a screen in his hand. Nothing stands between him and the Little Monster's banging. He isn't bored and then tempted. He's itchy, and with nothing to distract him, he notices.
 
-Alok Kanojia, a psychiatrist who treats porn addiction, says the number one reason men go back is boredom. His reason takes one line: "if you've got a gap in your day porn will fill it".
+The psychiatrist Alok Kanojia says the number one reason men go back is boredom. His reason takes one line: "if you've got a gap in your day porn will fill it".
 
 And the habit doesn't cure boredom. It breeds it. Afterward you're heavy and dull. You don't call a friend or fix the shelf. You lie there and scroll.
 
@@ -30,7 +30,7 @@ Does it relax you? You've got a locked door and one ear on the stairs. You clear
 
 Watch the evening before it. A man comes in from work, eats, puts his feet up, and he's content. The man with the habit can't quite be. Another appetite is waiting, and until it's fed he's not fully in the room.
 
-He'll hurry the children's bedtime story. He'll snap at his wife for no reason she can find. He'll wait for the house to go to bed. Afterward, for half an hour, he's as calm as other men are all evening.
+He'll hurry the children's bedtime story. He'll snap at his wife for no reason she can find. He'll wait for the house to go to bed. Afterward, for a little while, he's as calm as other men are all evening.
 
 ## "I can't sleep without it" {-}
 
@@ -46,7 +46,7 @@ The drowsy feeling afterward is real. But you slept without it for years.
 
 It's a poor sleeping pill anyway. The session runs long, and the scrolling runs longer. You're wide awake at one with work at eight, and in the morning you blame the mattress.
 
-When you stop, you may get a few nights when the old bell rings and you lie there awhile. Don't dread them. Lie there and smile. You know what's starving.
+When you stop, you may get a few nights when the old habit calls and you lie there awhile. Don't dread them. Lie there and smile. You know who's starving.
 
 If you still sleep badly a month later, that's a different problem, and a doctor is the person to see. Many men say they're soon sleeping the way they did as boys.
 
@@ -58,11 +58,11 @@ One more thing happens in that bed, so slowly that few men notice. The tiredness
 
 Men who stop say the energy comes back, and many say it starts within days. No lab report proves it. It's testimony, but it's remarkably consistent.
 
-The phone will be on the nightstand again tonight. Nobody's guarding it. If the pull comes, that's only the Little Monster, banging for his dinner.
+The phone will be on the nightstand again tonight. If the pull comes, that's only the Little Monster, banging for his dinner.
 
 If a sentence comes with it at three in the morning, *I earned this, just tonight*, it'll sound like you. It isn't. That's the voice from the yard, and it's whispering because it knows a tired man is the easiest one to sell.
 
-The house was quiet before he moved in. It will be again.
+The house was quiet before the Little Monster moved in. It will be again.
 
 Under the stress, the boredom and the sleep sits a quieter reason.
 

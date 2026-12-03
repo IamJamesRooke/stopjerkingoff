@@ -1,6 +1,6 @@
 # After a Bad Day {#after-a-bad-day}
 
-The world sold you its lies. Some of them you now say in your own voice, and each one is tied to an hour of your day. Start with the hour after a bad one.
+Each of these lies is tied to an hour of your day. Start with the hour after a bad one.
 
 *It takes the edge off. I need it to function.*
 
@@ -10,21 +10,21 @@ The edge is the tight, scratchy feeling a hard day leaves in you.
 
 It's not life's disasters that send you upstairs. It's the ordinary grind. The boss's email lands at ten to five. Then the bill you forgot, the argument in the kitchen, the kids screaming in the back of the car.
 
-Somewhere in the afternoon a thought creeps in. *Tonight, when everyone's in bed.* You haven't decided anything, and already you're leaning on it.
+Somewhere in the afternoon a thought arrives, in your own voice. *Tonight, when everyone's in bed.* You haven't decided anything, and already you're leaning on it.
 
 One man caught himself reaching for porn and saw what he was really after. He wasn't aroused, he said. He was sad. He wrote it down online, in one plain sentence: "I don't know how to handle being sad".
 
 Alok Kanojia, an American psychiatrist who treats porn addiction, says the same of the men who come to him: "people think that it's about sex. They think it's about lust. It's not." He says it's about handling how they feel.
 
-Don't hear that as an excuse. The lust is real. But often the man is using it as a dial on his mood.
+Don't hear that as an excuse. The lust is real. But often the man is using it to turn his mood up or down.
 
 ## Tap into thunder {-}
 
 What does a strong urge feel like at the end of that day? A tight chest. Jittery hands. A mind that won't settle.
 
-Now think where else you've felt exactly that. Outside an exam room. Before a job interview. It's anxiety.
+Now think where else you've felt exactly that. Outside an exam room. Before a job interview. It's a lot like fear.
 
-Wanting sex is real, and on its own it's a small thing that comes and goes. What makes it loud is fear. You're afraid of lying there wanting and miserable. The Little Monster bangs with a fist the size of a cat's paw. Up close, it's a tap. Fear turns the tap into thunder.
+Wanting sex is real, and on its own it's a small thing that comes and goes. What makes it loud is fear. You're afraid of lying there wanting and miserable. The Little Monster bangs with a fist the size of a cat's paw. Up close, it's a tap. Fear makes it sound like thunder. He's still the size of a cat.
 
 ![](images/illustrations/times-tap-into-thunder.png){.illustration width=80%}
 
@@ -36,7 +36,7 @@ But look at what lifted. You were carrying two loads all day. One was the day's 
 
 ![](images/illustrations/times-two-loads.png){.illustration width=80%}
 
-Now add the flat, empty ten minutes afterward, the short night and one more broken promise. You end the night with more to carry than you started with.
+Now add the flat, empty ten minutes afterward, the short night and the same old shame. You end the night with more to carry than you started with.
 
 Think back to last time. Did the edge come off? Or did a tantrum just stop for an hour?
 
@@ -44,9 +44,9 @@ Think back to last time. Did the edge come off? Or did a tantrum just stop for a
 
 Some days aren't the grind. The market drops and takes a year of your savings with it. The job goes. The call comes from the hospital.
 
-On that night the Liar under the window doesn't bother with *you've earned it*. He has a shorter line. *Who cares now?*
+On that night the Liar under the window doesn't bother with his usual line, *you've earned it*. He has a shorter one. *Who cares now?*
 
-It sounds like despair. It's still a sales pitch. Look at what he's asking you to hand over: a clear head, on the one night you need it most.
+It sounds like despair. It's still a sales pitch. Look at what he's asking you to hand over: a clear head, on the one night you need it most. And don't carry that night alone. Call a friend, a pastor or a doctor.
 
 A captain doesn't get drunk because the storm is bad. That's the night he stays on deck.
 
@@ -56,17 +56,17 @@ Tomorrow there'll be decisions to make, and you'll make them on whatever sleep y
 
 Some men say they need it to think straight. You sit down to the tax return, and you're stuck. The itch nags, so you "get it out of the way", go back to the desk, and decide it helped.
 
-It removed a distraction it had planted, and sent you back with a duller head. The man who never had the habit got stuck, stayed in his chair, and got unstuck.
+The habit removed a distraction it had planted, and sent you back with a duller head. The man who never had the habit got stuck, stayed in his chair, and got unstuck.
 
-Try a test. You expected the house to yourself for an evening, and then the plans changed. Your wife's night out is canceled, or a roommate comes home early. Remember that flash of irritation, almost panic, far too big for what happened?
+Try a test. You expected the place to yourself for an evening, and then the plans changed. Your wife's night out is canceled, or a roommate comes home early. Remember that flash of irritation, almost panic, far too big for what happened?
 
-A canceled evening doesn't do that to a man. The habit put it there.
+A man without the habit shrugs at a canceled evening. That flash was the Little Monster hearing his dinner would be late.
 
-It doesn't steady your nerves. It keeps them on edge. And all the while a voice that sounds like yours says it's the only thing holding you together.
+The habit doesn't steady your nerves. It keeps them on edge. And all the while a voice that sounds like yours says it's the only thing holding you together.
 
 The calm you've been looking for was yours before any of this started.
 
-If the Little Monster bangs after tomorrow's bad day, nobody will be standing on the stairs. Nobody's stopping you. Just ask one question before the first step. Last time, did the edge come off?
+If the Little Monster bangs after tomorrow's bad day, nobody will be standing on the stairs. Nobody's stopping you. Just ask one question before you climb the stairs. Last time, did the edge come off?
 
 Those are the bad days. Most of the habit happens on the ordinary ones, in the last hour before sleep.
 
