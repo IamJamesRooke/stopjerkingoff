@@ -2,7 +2,7 @@
 
 *It's ten minutes.*
 
-Is it?
+Is it? That's the Liar talking, in your voice. He wants the act to look small, so you never count the rest.
 
 This cost needs no doctor, no pastor and no argument about sin. It needs a clock.
 
@@ -19,13 +19,13 @@ The act is the smallest part of it. Count the rest.
 
 ## Do the math {-}
 
-Call it thirty minutes a day for everything on that list. You know that's low.
+Call it thirty minutes a day for everything on that list. You know that's low. If you get ten, you're counting only the act.
 
 That's a full working day every two weeks. Over a year it's a month of working days. Keep it up for forty years, and you've spent three and a half working years on it.
 
-What did you make in that time? Who did you get to know? The woman in your head doesn't know you exist.
+What did you make in that time? Who did you get to know?
 
-Then add the things that never happened. The business you've talked about for five years. The language, the guitar, the friend you never called back. Every man with a drawer full of half-started projects knows what he means.
+Then add the things that never happened. The business you've talked about for five years. The language, the guitar, the friend you never called back. Every man with a drawer full of half-started projects knows the feeling.
 
 ![](images/illustrations/time-drawer-of-projects.png){.illustration width=80%}
 
@@ -35,9 +35,9 @@ Suppose somebody offered you a job tomorrow. Same work, same pay, same boss. One
 
 You'd sign before he finished the sentence. Your only problem would be where to go.
 
-A man in the trap turns that offer down every year. Why?
+A man caught in this habit turns that offer down every year. Why?
 
-He weighs every other choice in his life. Not this one. If he did, the scale would crash down on one side, and he knows it. So he keeps his eyes off the scale. He never decided to carry on. He carries on because he believes he can't stop.
+The man weighs every other choice in his life. Not this one. If he did, the scale would crash down on one side, and he knows it. So he keeps his eyes off the scale. He never decided to carry on. He carries on because he believes he can't stop.
 
 ![](images/illustrations/time-eyes-off-the-scales.png){.illustration width=80%}
 
@@ -47,17 +47,17 @@ You can stop.
 
 Nobody can hand back the years already spent. The years ahead are still yours.
 
-Men who've stopped report one surprise. It's how much room there suddenly is. One says, "I'm actually reading books again for the first time in a decade". Another took up the piano in the space the habit left.
+Men who've stopped report one surprise. It's how much room there suddenly is. One wrote, "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
 
-Paul, the apostle, had a phrase for this. He told his readers to be "redeeming the time". To redeem a thing is to buy it back, the way a man buys back the watch he left at a pawnshop. Here's the difference. Those hours were always yours, and nobody's charging you to take them back.
+Paul, an early Christian leader, wrote a letter to the church in the city of Ephesus. He told them to be "redeeming the time." He meant: make the most of every hour. To redeem a thing is to buy it back, the way a man buys back a watch he pawned for a loan. Here the price is nothing. The hours ahead are already yours, and nobody charges you to take them back.
 
 ![](images/illustrations/time-buying-back-the-watch.png){.illustration width=80%}
 
 So do one small thing today. Pick what you'd do with that extra month. One thing. The engine in the garage, the book, the kid who wants you at his games.
 
-Don't start it. Just pick it, and tell yourself what it is.
+Promise nothing. Just pick it, and notice what it is.
 
-Time is the cost you can count. The next cost doesn't show on a clock. It hides in the part of your life you call private.
+That's the cost on the clock. The next cost doesn't show on one. It hides in the part of your life you call private.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'It's ten minutes.' Trimmed from Getting Your Time Back. Parked: the Ephesians epigraph (the phrase 'redeeming the time' is kept and explained in place); the slavery opening; the nineteen-years quote; the 'just this once' paragraph. New last beat from the outline: pick one thing you'd do with the month. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

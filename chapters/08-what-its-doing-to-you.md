@@ -16,7 +16,7 @@ A truer picture is a bank account somebody skims every day. He quietly takes a f
 
 ![](images/illustrations/costs-the-bank-account.png){.illustration width=80%}
 
-That's how the habit charges you. The cost isn't buried up ahead. It's already being paid. You paid some last night, You paid some this morning, getting up a little flat and a little ashamed.
+That's how the habit charges you. The cost isn't buried up ahead. It's already being paid. You paid some last night. You paid some this morning, getting up a little flat and a little ashamed.
 
 None of it is big enough to call a disaster. That's why you never see the total.
 
