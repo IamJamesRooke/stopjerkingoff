@@ -36,7 +36,7 @@ Leave God out of it, and the point stands by itself. An apology you schedule isn
 
 ## Nothing squared {-}
 
-Nobody's stopping you tonight, and nobody's telling you to sin. If the pest bangs and you go up, go up without the payment plan. Don't call tomorrow's guilt a price. Nothing will be squared by it.
+If the pest bangs tonight and you go up, go up without the payment plan. Don't call tomorrow's guilt a price. Nothing will be squared by it.
 
 Then watch what the evening looks like with that line gone. It's a plate, a pest, and a slob in the yard holding out a receipt.
 

@@ -93,7 +93,7 @@ The Bible puts it as a promise. James, a leader of the first Christians, wrote: 
 
 The plain version needs no verse. A caller who's never answered has nothing to learn. He rings less and less, and then he stops.
 
-The four instructions aren't for tonight. They're for the day you give your answer, at the final step of this book. Until then there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. Nobody here is stopping you, and nobody's telling you to sin. Two things don't wait for the final step. If your craving has already gone quiet, don't start again because of this book. And anything that hurts another person stops today.
+The four instructions aren't for tonight. They're for the day you give your answer, at the final step of this book. Until then there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. Two things don't wait for the final step. If your craving has already gone quiet, don't start again because of this book. And anything that hurts another person stops today.
 
 On the day of your answer, the No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once.
 

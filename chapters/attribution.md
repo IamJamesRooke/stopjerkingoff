@@ -8,8 +8,6 @@ The text of this book is released under the [Creative Commons Attribution-ShareA
 
 You may copy it, share it, print it, translate it and adapt it, for any purpose, as long as you give credit and release your version under the same license.
 
-The full text and its history are open to anyone, in a [public repository on GitHub](https://github.com/IamJamesRooke/stopjerkingoff).
-
 ## Write to me {-}
 
 If you want to write to me, with a correction, a question or your own story, the address is [hello@stopjerkingoff.com](mailto:hello@stopjerkingoff.com). I read what comes in.

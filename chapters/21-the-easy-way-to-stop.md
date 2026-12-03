@@ -4,7 +4,7 @@
 
 It is. The whole method is two instructions.
 
-1. **Decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. Never again.**
+1. **Decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. You'll say it as one No, out loud.**
 2. **Don't mope about it. Be glad.**
 
 Thinking means the movie you choose to run in your head. A thought that turns up uninvited isn't on the list.
@@ -71,7 +71,7 @@ And you can't order yourself to feel glad about losing something you value. You 
 
 **Don't say your No tonight.** The final No has its own day, near the end of the book. A vow made on the strength of one good chapter is how the old vows were made.
 
-That isn't a night off. You can turn around tonight. If you pray, confess tonight and be forgiven tonight. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that harms another person stops now, with no vow needed. Only the spoken No waits for its day.
+That isn't a night off. You can turn around tonight. If you pray, confess tonight and be forgiven tonight. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that hurts another person stops today. Only the spoken No waits for its day.
 
 **Don't brace for the first weeks.** The Little Monster takes a few weeks to starve. That doesn't mean a few weeks of suffering.
 
