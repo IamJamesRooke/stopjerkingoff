@@ -18,7 +18,7 @@ You are that bird.
 
 You're built to be drawn to a woman. Her face, her figure, her curves. Nothing's dirty about that. It's wiring.
 
-Now look at what your phone shows that wiring before breakfast. Bodies a surgeon has reshaped. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that, because there isn't one. The picture is part surgeon and part software.
+Now look at what your phone shows that wiring before breakfast. Bodies a surgeon has reshaped. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that, because almost no woman is. The picture is part surgeon and part software.
 
 The old Greeks told of Helen of Troy, a woman so beautiful that a thousand warships sailed to bring her home. You see a hundred women in ten minutes, each one new, and not one of them can turn you down. Feed a man enough of that, and Helen herself could walk past him, and he might not look up.
 

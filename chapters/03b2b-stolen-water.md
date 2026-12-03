@@ -1,26 +1,26 @@
 # Stolen Water {#stolen-water}
 
-*I'm doing nothing wrong.* You've heard that one in your own voice.
+*I'm doing nothing wrong.* You've heard that one in your own voice. It's the Liar's, thrown from under the window.
 
-Then look at the locked door. The ear listening for footsteps. The getting away with it. Where does that rush come from? A man locks the bathroom door too, and gets no thrill from it. Privacy has no rush. Getting away with something does.
+Then why the locked door? The ear listening for footsteps. The getting away with it. Where does that rush come from? A man locks the bathroom door to take a shower, and gets no thrill from it. Privacy has no rush. Getting away with something does.
 
-Nobody gets a thrill from sneaking a glass of orange juice. You only sneak a thing when you've already judged it. This book isn't ruling on you here. It's pointing out that you already have.
+Nobody gets a thrill from sneaking a glass of orange juice, because nothing in you objects to it. You only hide a thing when part of you has already judged it. This book isn't ruling on you here. It's pointing out that you already have.
 
 ![](images/illustrations/feels-good-sneaking-orange-juice.png){.illustration width=80%}
 
 ## The stealing is the sweet part {-}
 
-The Bible's book of Proverbs is well over two thousand years old. In it a foolish woman stands for folly itself. She sits at her door and calls to the men passing by: "Stolen water is sweet." A line later, the book tells what she leaves out: her guests end up among the dead. She sells the sweet part. She keeps quiet about the bill.
+The Bible's book of Proverbs is well over two thousand years old. In it a foolish woman stands for folly itself. She sits at her door and calls to the men passing by: "Stolen water is sweet." A line later, Proverbs tells what she leaves out: her guests end up among the dead. She sells the sweet part. She keeps quiet about the bill.
 
-Ask what's sweet about it. It isn't the water. It's the stealing. The secret is doing a job the thing itself can't do.
+Ask what's sweet about it. It isn't the water. It's the stealing. Take the secret away, and it's just water.
 
 ## Why this book forbids nothing {-}
 
-This is part of why this book hasn't told you to stop.
+That's part of why this book doesn't order you to stop.
 
-Forbid a thing and you sweeten it. Lock the cookie jar and a boy thinks about nothing else. If this book had opened with "Stop now and don't you dare", it would have handed the habit a fresh coat of forbidden and made it sweeter than ever.
+Forbid a thing and you sweeten it. Lock the cookie jar and a boy thinks about nothing else. If this book had opened with "Stop now and don't you dare", the habit would only taste sweeter.
 
-So this book isn't forbidding you anything. You can feed the Little Monster if you like. Nobody here is stopping you. That's no blessing on it. This book only shows you what you're feeding. Try stealing from a fridge that's standing open, and see how sweet it tastes.
+So this book isn't forbidding you anything. You can feed the Little Monster if you like. Nobody here is stopping you. That doesn't make it right, and anything that hurts another person stops today. This book only shows you what you're feeding. Try stealing from a fridge that's standing open, and see how sweet it tastes.
 
 ## Cartoons {-}
 
@@ -28,21 +28,21 @@ When you were a boy, somebody probably told you to stop watching so many cartoon
 
 Now you can watch cartoons all day. Nobody's stopping you. Chances are you don't.
 
-Nobody made you quit. You never counted days without cartoons. You never stood up at a recovery meeting and said, "My name is Mike, and it's been ninety days since my last cartoon." You didn't fight it at all. You grew up, and one day they just didn't interest you anymore. No shame, no streak, no meetings. You moved on.
+Nobody made you quit. You never counted days without cartoons. You never needed a meeting to stay away from them. You didn't fight it at all. You grew up, saw them for what they were, and they stopped interesting you. No shame, no streak, no meetings. You moved on.
 
 ![](images/illustrations/stolen-cartoons.png){.illustration width=80%}
 
-That's how this ends too. Not with a grown man gripping the couch to keep his eyes off the TV. With a man who glances at it and thinks, "That's for kids." He doesn't get there by waiting. He gets there by seeing the thing for what it is.
+That's how this ends too. Not with a grown man gripping the couch to keep his eyes off the TV. With a man who glances at it and thinks, "That's for kids." He doesn't get there by waiting. He gets there by seeing the thing for what it is. Cartoons never had a Little Monster banging for them, and this habit does. The way out is still the same.
 
 ## Childish things {-}
 
-Paul, one of the first Christian leaders, once wrote to a church about growing up in love. His line fits here too: "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things."
+Paul, one of the first Christian leaders, once wrote to a church about growing up in love. His point was about love, but the picture fits here too: "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things."
 
 He didn't say he fought them off. He put them away, the way a man boxes up his old toys, because he's outgrown them.
 
 ![](images/illustrations/stolen-childish-things.png){.illustration width=80%}
 
-Now picture the habit honestly. A grown man behind a locked door, with one ear on the hallway. Then he slips out like a boy who's been in his dad's wallet.
+Now picture the habit honestly. A grown man slips out of a locked room like a boy who's been in his dad's wallet.
 
 No man wants that picture of himself. It isn't who you are. It's who the habit makes you, ten minutes at a time.
 
