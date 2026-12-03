@@ -2,23 +2,23 @@
 
 *I'm only watching. Nobody gets hurt.* That's the Liar's line, in your own voice.
 
-Here's a picture from before the internet: the peep show. It was a row of small booths in a back-street shop. A man dropped coins in a slot, and a window opened onto a woman on the other side of one-way glass. He could see her. She couldn't see him. When the coins ran out, the window closed. Men paid, stepped in, and did their business in the dark.
+Here's a picture from before the internet: the peep show. It was a row of small booths in a back-street shop. A man dropped coins in a slot, and a window opened onto a woman on the other side of a one-way mirror. He could see her. She couldn't see him. When the coins ran out, the window closed. Men paid, stepped in, and did their business in the dark.
 
 Now suppose you find out she wasn't there by choice. Somebody forced her. Every man in those booths was paying to watch a crime.
 
-What should happen to those men? Your gut answers before you can stop it. It says men like that deserve to die.
+What should happen to those men? Your gut answers before you can stop it. It says men like that deserve to die. That's your gut talking, not this book.
 
-"But they didn't know."
+"But they didn't know," you say.
 
-They should have checked.
+Your gut says they should have checked.
 
 "They couldn't check."
 
-Then they never should have walked in.
+Then, says your gut, they never should have walked in.
 
-You just passed sentence. Now look at your own booth. You can't check either. The only difference is a screen instead of a mirror.
+You just passed sentence. That isn't to shame you. It shows your conscience works. Now look at your own booth. You can't check either. The only difference is a screen instead of a mirror.
 
-That's what the Bible means when Paul, the early Christian leader, writes that "the wages of sin is death." Wages are what a man earns. It's a verdict, and you just reached it yourself, about men doing what you do. It isn't a call to punish anybody. "Deserve to die" was your gut talking, not this book. Nobody should hurt those men, and you shouldn't hurt yourself.
+That's what the Bible means when Paul, the early Christian leader, writes that "the wages of sin is death." Wages are what a man earns. It's a verdict, and you just reached it yourself, about men doing what you do. It isn't a call to punish anybody. Nobody should hurt those men, and you shouldn't hurt yourself.
 
 Paul doesn't stop at the verdict. His sentence goes on: "but the free gift of God is eternal life in Christ Jesus our Lord." The verdict is real, and so is the pardon. The pardon has one door. You ask, and it's free. You don't clean up first. But nobody asks for a pardon for something he calls harmless. A man who's still telling himself nobody gets hurt never gets as far as asking.
 
@@ -32,21 +32,23 @@ In 2020 a New York Times report found videos of rape and of underage girls on on
 
 One California company promised young women their videos would never go online, then put them on the free sites. In 2025 its owner was sentenced to twenty-seven years in prison for sex trafficking.
 
-Ordinary men watched those videos. Not one thought he was watching a crime. But the man who watches isn't a bystander. He's the customer. The video was made for him, and his visit pays for the next one.
+Ordinary men watched those videos. Most never thought they were watching a crime. But the man who watches isn't a bystander. He's the customer. The video was made to be sold to him, and his visit pays for the next one.
 
 ## "But she wants to be there" {-}
 
 Say you know she's willing. She smiles, she signed the papers, she says she loves it. Fine. Walk it through.
 
-Start with how she got there. Porn is prostitution with a camera. Plenty of the women in it came by a hard road. In a 2003 study of more than eight hundred people in prostitution, across nine countries, nearly nine in ten said they wanted out but had no other way to survive. Not every woman on camera carries that. You can't tell which one she is from your couch.
+Start with how she got there. Porn is prostitution with a camera. Plenty of the women in it came by a hard road. A 2003 study asked more than eight hundred people in prostitution, in nine countries. Nearly nine in ten said they wanted out, but had no other way to survive. Not every woman on camera carries that. You can't tell which one she is from your couch.
 
-And say she's one of the others. Healthy, clear-headed, glad to do it. Your click still tells her that the best thing about her is her body. Her laugh, her mind, the work she might do, the kids she might raise, the woman she could be at sixty. None of that sells. Every click tells her to keep selling the one thing that won't last.
+And say she's one of the others. Healthy, clear-headed, glad to do it. Your click still pays her to sell her body and nothing else. Her laugh, her mind, the woman she could be at sixty. None of that sells. Every click pays her to keep selling the one thing that won't last.
 
-Say she isn't even real. She's drawn, or a machine made her. Then nobody's behind the glass at all, and you're still alone in the booth, paying for nothing.
+Say she isn't even real. She's drawn, or a machine made her. Then nobody's behind the glass at all, and you're still alone in the booth, still hooked, paying with your hours for nothing.
 
-There's no version where she's fine and you're off the hook.
+There's no version where it's harmless.
 
-*I'm only watching,* you'd say. So was every man in those booths.
+*I'm only watching,* says the voice that sounds like yours. So was every man in those booths.
+
+![A cartoon man steps smiling out of an open booth door toward daylight, under the words "The door was never locked."](images/illustrations/one-way-mirror-door-open.png){.illustration width=80%}
 
 The booth door isn't locked. Walking out costs you nothing but a habit that was never harmless.
 

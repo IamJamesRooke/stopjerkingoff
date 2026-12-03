@@ -6,15 +6,15 @@ There's a woman. And in most of what men watch, there's a man. He's the one with
 
 So where are you?
 
-You're not in that room. You're in the cheap seats, alone, pants around your ankles, watching another man get what you want. It isn't you in there. He got the woman, and he got paid. You got the view.
+You're not in that room. You're in the cheap seats, alone, watching another man get what you want. It isn't you in there. He got the woman, and he got paid. You got the view.
 
 ![](images/illustrations/other-man-outside-the-window.png){.illustration width=80%}
 
 Say out loud what the habit has trained you to do. It's trained you to get excited watching another man with a woman. Had you ever put it that way?
 
-Look at how the camera works. It isn't filming her for you. It keeps cutting back to him, and to the one part of him it was hired to film. That's what's filling your screen. Another man's equipment, from every angle, and you on the couch, staring.
+Look at how the camera works. It isn't filming her for you. It keeps cutting back to him. That's what's filling your screen. Another man, from every angle, and you on the couch, staring.
 
-Try telling your buddies. "What'd you do last night?" "Watched some guy's privates for twenty minutes. Really got me fired up." Nobody at that table would call it a great night. And yet that's the evening, said plainly.
+Try telling your buddies. "What'd you do last night?" "Watched some other guy with a woman for twenty minutes. Really got me fired up." Nobody at that table would call it a great night. And yet that's the evening, said plainly.
 
 If you're a man who likes women, ask yourself the plain question. Is this what you want? You never chose it. It crept in one video at a time, while you thought you were looking at her. It says nothing about who you are. It only shows what the habit trained into you.
 
@@ -30,9 +30,9 @@ Everything in a man says he should be the one in the story. Porn sits him in the
 
 "Fine," says the Liar, throwing his voice so it sounds like yours. "Then I'll watch the kind with no man in it."
 
-Notice what just happened. You saw the thing clearly for one second, and the first thing you heard was a way to keep it. He offered. You reached. But the seat hasn't changed. Nobody in that room knows you exist. You're still on the wrong side of the glass, and you're still alone.
+Notice what just happened. You saw the thing clearly for one second, and the first thing you heard was a way to keep it. He offered. You reached. But the seat hasn't changed. Nobody in that room knows you exist. You're still in the booth, behind the glass, and you're still alone.
 
-It was never you in the scene. And here's the good part: the seat on the wrong side of the glass was never the prize, so leaving it costs you nothing. Nobody's going to drag you out of it. You'll just know where you're sitting.
+It was never you in the scene. And here's the good part: the seat in that booth was never the prize, so leaving it costs you nothing. Nobody's going to drag you out of it. You'll just know where you're sitting.
 
 You've told yourself one more thing about that seat. *It isn't cheating.* Try telling a woman who loves you.
 
