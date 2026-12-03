@@ -9497,3 +9497,7 @@ You're free, and you're fit for service. Go in peace.
 - Sleep paragraph (Ten Minutes owns time): "The first is sleep. The habit lives after dark. It eats the hour, then the hour after that. A man who rolls out of bed like a sack of wet sand is paying with his body, whatever the textbook says." Drawing body-sack-of-wet-sand no longer used.
 - Salt paragraph (third picture in one section): "Picture a man who salts his food a little heavier every year. His tongue isn't ruined, but plain food tastes of nothing. A tongue that learned salt can unlearn it." Drawing body-salting-the-food no longer used.
 - Ten Minutes: 'One coach says the habit leaves you "a man with a bunch of ideas, but zero execution".' (FitXFearless; unnamed in text, and "execution" misheard by ear).
+
+## 2026-12-03 moving window 29: The First Touch
+- "The needle": "Ask where a heroin addict makes his decision. It isn't when the drug hits. That's far too late. It's before the needle goes in. The first touch is the needle going in. After it, stopping means arguing with the drug. The cheap place to choose is before." (Cut: heroin already carries Saturdays Only two chapters earlier.)
+- "Just one chip": the Lay's slogan "Betcha can't eat just one" and "The first chip isn't a small helping of chips. It's what opens the bag." Drawing first-touch-one-chip no longer used. (Cut: fourth picture; the poisoned cookie in Just Once does the same job.)

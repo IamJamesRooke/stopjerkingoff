@@ -2,53 +2,41 @@
 
 *A little, and then I'll stop.*
 
-It's morning. You wake up hard, as men do. Nobody's home, and you have half an hour.
+It's morning. Nobody's home, and you have half an hour.
 
-You don't decide anything. Your hand drifts down, only to adjust. One touch. Then a second. It feels good. Somewhere around the third, it stops feeling like a choice. You never said yes. You're just a man who doesn't want to stop.
+You don't decide anything. Your hand drifts, only to adjust. One touch. Then a second. Somewhere around the third, it stops feeling like a choice. You never said no.
 
-That's how it nearly always happens. Nobody sits up in bed and announces a plan.
-
-## The needle {-}
-
-Ask where a heroin addict makes his decision. It isn't when the drug hits. That's far too late. It's before the needle goes in.
-
-The first touch is the needle going in. After it, stopping means arguing with the drug. The cheap place to choose is before.
+That's how it nearly always happens. Nobody sits up in bed and announces a plan. He just tells himself, *a little, and then I'll stop.*
 
 ## The free sample {-}
 
-Your body woke up on its own. The offer comes from somebody else. Hear the Liar like a dealer on a street corner. Same old slob, new coat. He has no hands, so he can't give you a thing. He can only talk, and this morning his line is "First one's free."
+Your body woke up on its own. That's plumbing. Upstairs the Little Monster may be banging, but he can't say a word. The offer comes from somebody else.
+
+Hear the Liar, the slob under your window, talking like a dealer on a street corner. Same old slob, new coat. He has no hands, so he can't give you a thing. He can only talk, and this morning his line is "First one's free."
 
 "First one's free. Just a taste. You don't have to buy anything."
 
-You'd laugh and keep walking. Everybody knows what the free one is for. The first touch is the free sample. It costs nothing and commits you to nothing, and that's exactly how it works.
-
-## Just one chip {-}
-
-The makers of Lay's potato chips once ran a famous slogan. "Betcha can't eat just one." That's "bet you can't", said fast. It may be the most honest ad ever written. They weren't bragging about the taste. They were telling you how the product works.
-
-The first chip isn't a small helping of chips. It's what opens the bag.
-
-![](images/illustrations/first-touch-one-chip.png){.illustration width=80%}
+You'd laugh and keep walking. Everybody knows what the free one is for. The first touch is the free sample. It costs nothing and promises nothing. That's the trick.
 
 ## Fasting is easier than dieting {-}
 
-It's easier to fast than to diet.
+Now look at the lie itself. "A little, and then I'll stop" means stopping in the middle, at the very moment the pull is strongest. And the voice promising you'll stop is the same voice that doesn't want you to.
 
-The dieter has to stop mid-meal, food in his mouth, at every meal. The man who fasts decides once, before he's hungry, and then there's nothing to argue about.
+That's dieting. The dieter has to put the fork down mid-meal, food in his mouth, at every meal. The man who fasts decides once, before he's hungry, and then there's nothing to argue about.
 
-"A little, and then I'll stop" is a diet. It's the hardest thing you could ask of yourself. Not starting is the easy version.
+"A little, then I'll stop" asks you to quit mid-bite. Not starting is the easy version.
 
 ## Where the choice is {-}
 
-This is no rule to grit your teeth over. It only shows you where the choice is: in the first two seconds, while your head is still clear. There it costs nothing.
+This is no rule to grit your teeth over. It only shows you where the choice is: in the first two seconds, while your head is still clear. There it costs nothing. And if you're ever past those two seconds, you can still take your hand away. A slip never sends you back to zero.
 
-So once your No is said, the instruction fits in four words, and your grandmother could have given it. Stop touching your junk.
+So once your No is said, the instruction is short enough for a sticky note. Hands off. Get up.
 
 When you wake up hard, it's plumbing. It's not an order. Get up and make the coffee.
 
 ![](images/illustrations/first-touch-make-the-coffee.png){.illustration width=80%}
 
-The old liar has a line for the morning after, too. He'll even let you call it wrong.
+The Liar has a line ready for the morning after, too, and it sounds almost holy.
 
 <!-- 2026-11-22 NEW CHAPTER (James: 'a chapter kind of idea on Stop touching your junk... morning erection, you have some time, nobody is around, you touch once... then twice... it does feel good, especially if you haven't done it in a while... Then you don't want to stop. Like a heroin addict. Once the needle is in... It's in... I wish I could just see those cravings as a drug dealer on the street offering me a hit... A little sample. But like Lays Chips you can never eat just one. It's easier to fast than to diet.'). The dealer is 'the lie', since the Little Monster never talks. Lay's slogan 'Betcha can't eat just one' (introduced 1963) is given in place. Morning erections as plumbing: sourced in What Your Body Will Do. The closing hook was the last paragraph of Just Once. -->
 

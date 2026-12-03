@@ -2,7 +2,7 @@
 
 *I'll be sorry in the morning. That'll square it.*
 
-Sometimes the morning is planned before the phone is even out. Tonight, the habit. Tomorrow, the guilt. A man who prays has his own version. *Go on. You can confess it tomorrow. That's what grace is for.*
+Sometimes the morning is planned before the evening even starts. Tonight, the habit. Tomorrow, the guilt. A man who prays has his own version. *Go on. You can confess it tomorrow. That's what grace is for.*
 
 Hear how reasonable it sounds. You're not saying it's fine. You've even arranged to pay.
 
@@ -18,7 +18,7 @@ Sorry means you wish you hadn't. A man can't wish he hadn't done a thing he's st
 
 Look at who's selling. For years the Liar told you it wasn't wrong. You've stopped buying that. So now he grants that it's wrong, and he sells you the guilt along with it, as the price. Pay in the morning, and you're even.
 
-Same old slob. Now he offers credit.
+Now he offers credit.
 
 ![](images/illustrations/sorry-guilt-on-credit.png){.illustration width=80%}
 
@@ -28,9 +28,9 @@ It does one other thing. A man who feels low looks for comfort, and you know whe
 
 ## What grace is for {-}
 
-The first Christians heard this line too. Paul, the apostle, had been teaching that God's forgiveness is bigger than any sin. Somebody drew the clever conclusion. Then sin more, and collect more forgiveness. Paul wrote back, "Shall we continue in sin, that grace may abound? May it never be!" Grace is kindness you haven't earned, and to abound is to overflow.
+The first Christians heard this line too. Paul, the apostle, had been teaching that God's forgiveness is bigger than any sin. Somebody drew the clever conclusion: sin more, and collect more forgiveness. Paul wrote back, "Shall we continue in sin, that grace may abound? May it never be!" Grace is kindness you haven't earned, and to abound is to overflow.
 
-He doesn't take the forgiveness back. A man who falls and turns around is forgiven, every time. What Paul won't sign is the plan. Forgiveness is the way out of the room. It was never a ticket back in.
+Paul doesn't take the forgiveness back. A man who falls and turns around is forgiven, every time. What Paul won't sign is the plan. Forgiveness is the way out of the room. It was never a ticket back in.
 
 Leave God out of it, and the point stands by itself. An apology you schedule isn't one. Guilt you plan on is only part of the evening.
 
