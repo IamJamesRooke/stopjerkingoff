@@ -6,11 +6,11 @@ There's a man you may recognize. He doesn't chase women, and he's never paid for
 
 One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks himself an honest question. Was that lust? She's the woman I'm going to spend my life with.
 
-His "at least" is the best one in this book. At least I love her.
+That's his "at least." At least I love her.
 
-Take it seriously, and look at what happened. She did nothing wrong here. She sent him something of herself. He took it into a room alone, used it for ten minutes, and felt flat afterward. It was the old habit, with her face on it. For those ten minutes the woman he loves was material.
+Take it seriously, and look at what happened. She did nothing wrong here. She sent him something of herself. He took it into a room alone, used it for ten minutes, and felt flat afterward. It was the old habit, with her face on it. He carried the plate up to the pest, and the pest went quiet. For those ten minutes the woman he loves was material.
 
-Lust doesn't care who she is. It'll chew up a stranger or your future wife, and it chews them the same way.
+The habit doesn't care who she is. It'll chew up a stranger or your future wife, and it chews them the same way.
 
 ![](images/illustrations/marry-her-the-phone-passed-on.png){.illustration width=80%}
 
@@ -44,9 +44,9 @@ Now notice who never gets tested in that picture. You. Turn it around. She drove
 
 ![](images/illustrations/test-drive-the-car.png){.illustration width=80%}
 
-A car is the same on the first day as on the thousandth. That's why a test drive works. Sex isn't like that. Two people learn it together, over years. Ask a couple married twenty years whether their first night was the sample. They'll laugh, and then they'll tell you what year it finally got good.
+A car is the same on the first day as on the thousandth. That's why a test drive works. Sex isn't like that. Two people learn it together, over years. Ask a couple married twenty years whether their first night was the sample. Many will laugh, and some will tell you what year it finally got good.
 
-And the test spoils the result. Sex ties two people together. That's its job. Sleep with her, and you've fogged the windshield before you've seen the road.
+And the test spoils the result. Sleep with her, and you've fogged the windshield before you've seen the road.
 
 ![](images/illustrations/test-drive-fogged-windshield.png){.illustration width=80%}
 
@@ -80,11 +80,11 @@ Maybe you and the woman you love already share a bed. You haven't ruined anythin
 
 Still, you can't settle this alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her what you've seen about yourself. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
 
-After that, the two of you have real choices. You can bring the wedding forward. Plenty of couples have married within a month, with ten guests and a sheet cake. Or you can keep the bed for the wedding from here on. She may not want a wedding, or not yet. That's hers to say. Listen to her. Don't preach, and don't make her the problem. But even if she says no to a wedding, you can still say no to the bed. What you do with your own body is still yours to say.
+After that, the two of you have real choices. You can bring the wedding forward. Couples do marry within a month, with ten guests and a sheet cake. Or you can let the bed wait for the wedding, not as a vow, but because you've seen what it was giving you. She may not want a wedding, or not yet. That's hers to say. Listen to her. Don't preach, and don't make her the problem. Even if she says no to a wedding, what you do with your own body is still yours to decide.
 
 ![](images/illustrations/marry-her-small-wedding.png){.illustration width=80%}
 
-Only one choice is closed. Don't tell yourself you'll sort it out later and go on as before. "Later" is the oldest lie in the house.
+Only one choice is closed. Don't tell yourself you'll sort it out later and go on as before. "Later" is the oldest lie there is.
 
 One man has shaken his head through all of this. He doesn't expect a wife at all.
 

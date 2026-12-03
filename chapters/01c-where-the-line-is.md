@@ -6,7 +6,7 @@
 
 Fair enough. When did you last redraw yours?
 
-Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging. The old liar read you the line in your own voice, and you signed it.
+Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging. The Liar out under the window read you the line in your own voice, and you signed it.
 
 Nobody should write his grocery list while he's hungry.
 
@@ -31,38 +31,37 @@ You could draw the line somewhere easy. Most men do. Every easier line has a nam
 - "At least she's a real woman."
 - "At least I love her."
 
-Behind each line is a room: the feed, the film in your head, the chase, the stranger's bed. Each line shut some rooms and kept one ready. And a room that's kept ready gets used. The Little Monster shuffles down the hall to it. He only needs one.
+Behind each line is a room: the feed, the film in your head, the stranger's bed, the bed of the woman you love. Each line shut some rooms and kept one ready. And a room that's kept ready gets used. The Little Monster shuffles down the hall to it. He only needs one.
 
-A man with one room left is nowhere near free. He's fed in full, through one door.
+A man with one room left is nowhere near free. The Little Monster is still fed, through one door.
 
 ## The line that leaves no room {-}
 
 Only one line leaves the Little Monster no room, and it's very old. Sex belongs with your wife, the woman you've promised to keep.
 
-Here's the test, in full. Is this a gift, given inside a promise I've already made? Or is it a hit I'm taking?
+Here's the test, in full. Is this a gift, given inside a promise I've already made, out loud and in front of witnesses? Or is it a hit I'm taking, like a dose of a drug?
 
 A gift has a person at the other end and a promise underneath it. A hit has only you.
 
 ![](images/illustrations/line-gift-or-hit.png){.illustration width=80%}
 
-Look at what sex is. It ties two people together. It can make a child. It's the most one body can say to another: all of me, to you. With no promise under it, a man's body says all of that, and he doesn't mean it. No wonder it so often leaves a flat feeling, even when both were willing.
+Look at what sex is. It ties two people together. It can make a child. It's the most one body can say to another: all of me, to you. With no promise under it, a man's body says all of that, and he doesn't mean it. No wonder it can leave a flat feeling, even when both were willing.
 
 The Bible draws the line in the same place. Its book of Proverbs, well over two thousand years old, has a father teaching his son to be faithful to one woman. "Drink water out of your own cistern, running water out of your own well." A cistern was the tank a family kept for its own water.
 
 ![](images/illustrations/line-your-own-well.png){.illustration width=80%}
 
-If you don't pray, you don't need the verse. Test the lines the way you'd test a bridge. Put weight on them.
+If you don't pray, set the verse aside. Test the lines the way you'd test a bridge. Put three questions on them, one at a time.
 
 ![](images/illustrations/line-bridge-test.png){.illustration width=80%}
 
-- **Who gets used?** Behind every easier line, somebody is. It's a woman on a screen, or a woman in your head who never agreed, or a woman in a bed, or you. Inside the promise nobody has to be. Two people gave their word first, and both promised to stay.
-- **What has to be hidden?** Every easier line needs a locked door, a wiped history, or one word when she asks about your night: "Quiet."
+- **Who gets used?** Behind every easier line, somebody is. It's a woman on a screen, or a woman in your head who never agreed, or a woman in a bed, or you. Inside the promise nobody needs to be. Two people gave their word first, and both promised to stay.
+- **What has to be hidden?** Every easier line needs a locked door, a wiped history, or a flat "Nothing much" when someone asks about your night.
 - **Would you hand it on?** Would you teach your easier line to your son? Would you accept it from the man who dates your daughter? Which man do you want for her, the one who takes first and may stay, or the one who gives his word first?
-- **Where does the desire go?** On every easier line it's spent, on a screen or a tissue or a stranger. Inside the promise the same force builds a bond, a home and perhaps children.
 
 One question for any man, believer or not. Suppose you'd lived by that rule, sex only with the woman you've promised to keep. Would you have made better decisions, or worse? Look back over your own record. Count the costs, not the scenes, and answer honestly.
 
-Marriage isn't one more room with a license on the door, either. Inside the promise the same test still runs. Sex there is a gift, or it's the old using. A ring doesn't change which. A gift still has her at the other end. A hit still has only you.
+Marriage isn't a room where anything goes, either. Inside the promise the same test still runs. Sex there is a gift, or it's the old using. A ring doesn't change which.
 
 ## What it costs {-}
 
@@ -70,17 +69,17 @@ This book won't pretend the line is free.
 
 You may be single, past forty, and unsure you'll ever marry. Then the line looks like an empty table. That's a fair worry.
 
-You may think marriage is a bad bet for a man. It's a real bet, and some men lose.
+You may think marriage is a bad bet. It's a real bet, and it can go wrong. So can anything worth having.
 
-And if you've spent years on the wrong side of the line, so has nearly every man who ever lived. The line isn't a verdict on your past. It's a map. You can't leave a place until you know where its edge is.
+And if you've spent years on the wrong side of the line, so have a great many men. The line isn't a verdict on your past. It's a map. You can't leave a place until you know where its edge is.
 
 ![](images/illustrations/line-every-man-who-ever-lived.png){.illustration width=80%}
 
-Don't drag yourself over to the right side tonight by force. Force only puts the Little Monster on the front step and leaves his room made up. A man walks away from the wrong side when he sees nothing there worth having. One thing can't wait for that. If someone else is being hurt, that stops today.
+Don't drag yourself over to the right side tonight by force. Force only puts the Little Monster on the front step and leaves his room made up. A man walks away from the wrong side when he sees nothing there worth having. If someone else is being hurt, though, that stops today.
 
 You drew every easier line to keep something. What did the thing you kept ever give you?
 
-One excuse is left, and it's the best one in the house. It belongs to the man who's sure he's found the right woman.
+The hardest of those lines is still standing. It belongs to the man who's sure he's found the right woman.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'A grown man draws his own line.' Trimmed. Holds the part header, now 'The Last Room'. Gives the plain reason beside the line: every easier line was tested in Part Six and leaked. Parked: the five-ways recap, 'one drug in two strengths', the bridge question 'Does it let you find out who she is?', 'It didn't last three thousand years by being old'. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -118,3 +117,5 @@ SOURCES: Epigraph and body quotation: Proverbs 5:15 (WEB, checked 2026-11-20). "
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p7-EDIT.md. The part's one map touch is here: 'has an author, and it isn't you' (which named nobody and half excused the reader) became 'The Little Monster was banging. The old liar read you the line in your own voice, and you signed it'; the second 'in your own voice' cut. 'his body' given an owner ('a man's body'). Proverbs: 'The Bible drew the line three thousand years ago' became 'The Bible draws the line... close to three thousand years old'; the 'and' inside the quotation removed to match the WEB as the Hydra draft's epigraph printed it (CHECK Proverbs 5:15 WEB against ebible.org before print). 'Quiet' moved to the end of its sentence for the ear (it calls back the girlfriend's question in You Would If You Could). The daughter test now asks instead of telling. One line for the married man after 'A ring doesn't change which'. The two forward IOUs in What it costs cut ('this book will answer it straight'). The last paragraph rewritten: 'crosses the line' ran the wrong way for the ear, 'sweeping the house again' was a back-pointer (now restated with The Empty House's own words), and 'you can stop today' became 'That stops today'. -->
 
 <!-- 2026-12-02 PICTURE PASS: grocery list 'while he's starving' became 'hungry' (starving is what happens to the pest, painlessly; the book's trapped man is 'hungry'). -->
+
+<!-- 2026-12-03 MOVING WINDOW 36 (ten readers): 'the old liar' named as the Liar under the window; rooms now match the four lines (the fourth is the bed of the woman you love); the pet 'still fed', not 'fed in full' (canon); the test's promise is made 'out loud and in front of witnesses' (closes the private-promise loophole); 'hit' glossed as a dose; 'can leave' a flat feeling; the bridge test is three questions (the desire bullet repeated 'desire with the promise taken out' and named a tissue); 'Quiet' became 'Nothing much' from 'someone'; 'license on the door' plain; the repeated gift/hit pair cut; marriage bet line no longer dismisses men's fear; 'a great many men'; 'One thing can't wait' (third in the window) trimmed; hook no longer says 'best one in the house' (the next chapter opens on it). Proverbs 5:15 matches the WEB per three readers. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
