@@ -172,6 +172,10 @@ def soy(x,y,sc=1.0,expr="gape",arms="down",extra="",hat="",crumb=False,tail=True
     elif arms=="up": o+=a([L,(-52,-92),(-52,-116)])+a([R,(52,-92),(52,-116)])
     elif arms=="cup": o+=a([L,(-52,-52),(-54,-36)])+a([R,(50,-90),(36,-100)])
     elif arms=="point": o+=a([L,(-52,-52),(-54,-36)])+a([R,(58,-80),(76,-88)])
+    elif arms=="thumb":
+        o+=f'<path d="M-24,-48 L24,-48 L20,-18 L-20,-18 Z" fill="{DUST}" stroke-width="3"/><path d="M-12,-40 L12,-40" stroke="#fff" stroke-width="3"/>'
+        o+=a([L,(-50,-60),(-22,-92)])+f'<path d="M-30,-102 L-16,-98 L-24,-88 Z" fill="{DUST}" stroke-width="2"/>'
+        o+=a([R,(62,-84),(68,-104)])+f'<circle cx="68" cy="-106" r="9" fill="{DUST}" stroke-width="2.5"/><path d="M66,-112 L64,-132" stroke="#141414" stroke-width="12" stroke-linecap="round"/><path d="M66,-112 L64,-132" stroke="{DUST}" stroke-width="6" stroke-linecap="round"/>'
     elif arms=="hips": o+=a([L,(-62,-58),(-46,-42)])+a([R,(62,-58),(46,-42)])
     elif arms=="pockets": o+=f'<path d="M-40,-28 L-50,-14 L-36,-12 Z M40,-28 L50,-14 L36,-12 Z" fill="#fff" stroke-width="3"/>'+a([L,(-54,-60),(-62,-44)])+a([R,(54,-60),(62,-44)])
     elif arms=="file": o+=f'<rect x="-34" y="-82" width="68" height="46" rx="3" fill="#F2C14E" stroke-width="3.5"/><path d="M-24,-70 L20,-70 M-24,-60 L24,-60 M-24,-50 L10,-50" stroke-width="2.5"/>'+a([L,(-50,-56),(-34,-58)])+a([R,(50,-56),(34,-58)])
@@ -206,7 +210,15 @@ def clock3(x,y):
     o+=sg(x+11,y+10,'3')+f'<circle cx="{x+30}" cy="{y+15}" r="2" fill="{RED}" stroke="none"/><circle cx="{x+30}" cy="{y+25}" r="2" fill="{RED}" stroke="none"/>'+sg(x+38,y+10,'0')+sg(x+56,y+10,'0')
     return o
 def speech(x,y,txt,tx,ty,fs=19):
-    """A speech bubble with its tail pointing back at the speaker (tx,ty); (x,y) is the bubble's top left."""
+    """A speech bubble with its tail pointing back at the speaker (tx,ty); (x,y) is the bubble's top left. A newline in txt makes two lines."""
+    lines=txt.split("\n")
+    if len(lines)>1:
+        w=int(max(len(l) for l in lines)*fs*0.56+34); h=len(lines)*(fs+6)+22; cx=x+w/2
+        o=f'<path d="M{cx-12},{y+h-4} L{tx},{ty} L{cx+12},{y+h-4} Z" fill="#fff" stroke-width="3"/>' if tx is not None else ''
+        o+=f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="22" fill="#fff" stroke-width="3"/>'
+        if tx is not None: o+=f'<path d="M{cx-11},{y+h-1.5} L{cx+11},{y+h-1.5}" stroke="#fff" stroke-width="5"/>'
+        for i,l in enumerate(lines): o+=f'<text x="{cx}" y="{y+11+fs+i*(fs+6)}" text-anchor="middle" font-family="Comic Sans MS, Chalkboard SE, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="{fs}" fill="#141414" stroke="none">{l}</text>'
+        return o
     w=int(len(txt)*fs*0.56+30); h=fs+22; cx=x+w/2
     o=f'<path d="M{cx-12},{y+h-4} L{tx},{ty} L{cx+12},{y+h-4} Z" fill="#fff" stroke-width="3"/>' if tx is not None else ''
     o+=f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{h/2}" fill="#fff" stroke-width="3"/>'
@@ -318,5 +330,29 @@ def draw_scenes(OUT):
     s+=speech(280,40,"I earned this.",222,150,20)+speech(306,104,"Just tonight.",226,158,20)+speech(256,168,"Rough day. I deserve it.",230,170,20)
     save("bed-3am-voice-at-your-ear",s)
 
+def draw_cheer(OUT):
+    def save(name,s): open(OUT+name+".svg","w").write(s.replace('<g filter="url(#r)"',PAPER+'<g filter="url(#r)"',1)+TAIL)
+    W,H=680,440
+    # Only in My Head: the man rehearses in bed under the covers; in the corner, the slob's see-through copy watches from a chair, eating snacks and cheering him on
+    s=head(W,H,"#2A2550")+'<line x1="30" y1="410" x2="650" y2="410" stroke="#8C86B8"/><line x1="560" y1="40" x2="560" y2="410" stroke="#8C86B8" stroke-width="3"/>'
+    s+=window(60,60,90,80,"#0E1638")+moon(118,92,12)
+    s+='<rect x="40" y="300" width="380" height="60" rx="12" fill="#FFF6E5"/><line x1="60" y1="360" x2="60" y2="408"/><line x1="400" y1="360" x2="400" y2="408"/>'
+    s+='<rect x="50" y="262" width="110" height="44" rx="16" fill="#fff"/>'
+    s+='<path d="M140,300 L140,284 Q260,248 410,286 L410,330 L140,330 Z" fill="#5C7AEA"/>'
+    s+='<circle cx="112" cy="262" r="30" fill="#E8F0FF"/>'+dot(110,254)+dot(124,252)+'<path d="M108,276 Q116,272 124,276" stroke-width="3.5"/>'+sweat(86,236)
+    # the foggy, blank film in his head
+    s+=puffs([(150,226,6),(170,206,9)])
+    s+='<path d="M150,190 C120,190 118,150 146,146 C146,110 196,104 210,128 C226,100 276,108 274,138 C304,138 306,180 276,186 C270,206 230,210 218,194 C204,210 160,212 150,190 Z" fill="#C9C6DA" stroke-width="4"/>'
+    s+='<path d="M156,160 q14,-10 28,0 t28,0 t28,0 t28,0 M166,178 q14,-10 28,0 t28,0 t28,0 M176,142 q14,-10 28,0 t28,0" stroke="#9A96B4" stroke-width="4"/>'
+    # the see-through copy in the corner chair
+    g='<g transform="translate(540,410) scale(1.35)">'
+    g+='<path d="M-50,-104 L50,-104 L54,-20 L-54,-20 Z" fill="#7FD8BE" stroke-width="4"/><path d="M-50,-84 L52,-84 M-52,-64 L52,-64 M-52,-44 L54,-44" stroke="#5FB89E" stroke-width="6"/>'
+    g+='<path d="M-60,-22 L60,-22 M-56,-22 L-62,0 M56,-22 L62,0" stroke-width="5"/></g>'
+    s+='<ellipse cx="530" cy="300" rx="120" ry="150" fill="#C3A6FF" opacity="0.18" stroke="none"/>'
+    s+='<g opacity="0.72">'+g+'<g transform="translate(1080,0) scale(-1,1)">'+'<g transform="rotate(-8 540 410)">'+soy(540,410,1.35,"gape","thumb",crumb=True,hat='<path d="M6,-84 Q8,-76 6,-68" stroke="#7FC8FF" stroke-width="3"/><circle cx="6" cy="-66" r="2.5" fill="#7FC8FF" stroke="none"/>'+sweat(34,-150)+sweat(-40,-136))+'</g></g></g>'
+    s+=f'<path d="M500,140 q-8,-12 0,-24 q8,-12 0,-24 M530,132 q-8,-12 0,-24 q8,-12 0,-24 M560,140 q-8,-12 0,-24 q8,-12 0,-24" stroke="{STINK}" stroke-width="4" opacity="0.8"/>'
+    s+=speech(400,22,"Do it!",520,190,20)+speech(330,76,"Yeah, keep going!",525,200,19)+speech(312,132,"I earned this. I mean,\nYOU earned this.",528,236,16)
+    save("only-in-my-head-cheering-section",s)
+
 if __name__=="__main__":
-    draw_sheet(sys.argv[1]); draw_scenes(sys.argv[1])
+    draw_sheet(sys.argv[1]); draw_scenes(sys.argv[1]); draw_cheer(sys.argv[1])

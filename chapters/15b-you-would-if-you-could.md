@@ -36,6 +36,8 @@ What is a fantasy? It's a rehearsal. In his head he's already said yes. All that
 
 In all those runs, he has never once rehearsed saying no.
 
+![](images/illustrations/only-in-my-head-cheering-section.png){.illustration width=80%}
+
 None of that makes the film as bad as the bed. The bed is worse. The film is the road there.
 
 Chris Rock, the American comedian, has a blunt joke about this. A man, he says, is only as faithful as his options. It gets a big laugh, because every man in the audience knows what he means.
