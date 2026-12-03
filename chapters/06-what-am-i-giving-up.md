@@ -22,7 +22,7 @@ Now ask the question. When you throw that tube away, what are you giving up?
 
 The rash isn't the guilt, the bleary mornings or the distance from your wife. Those are extras. The rash is the itch itself, that edgy, hollow feeling that says *I need it*. It's the Little Monster's banging, felt from the inside.
 
-Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the panic on top.
+Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the itch on top of it.
 
 **THE CREAM DOESN'T CURE THE ITCH. IT FEEDS IT.**
 
