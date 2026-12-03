@@ -30,7 +30,7 @@ It stayed hidden until a prophet named Nathan came to the king with a story. A r
 
 David didn't argue. He admitted he'd sinned against God, and Nathan told him God had put his sin away.
 
-He was forgiven. But the harm was already loose, and it ran on. The Bible says the child died as part of God's judgment on what David did. His family never knew peace again. Forgiveness didn't put Uriah back. Whatever you make of the judgment, the plain part holds. A man's secret lands on people who never chose it.
+He was forgiven. But the harm was already loose, and it ran on. The Bible says the child died as part of God's judgment on what David did. Nathan warned that the sword would never leave his house, and it didn't. Forgiveness didn't put Uriah back. Whatever you make of the judgment, it's no forecast for your family. The plain part holds. A man's secret lands on people who never chose it.
 
 ## The box leaks {-}
 
@@ -54,7 +54,7 @@ Count your promises.
 
 You meant every one, and you broke every one.
 
-Break your word to yourself often enough, and you stop believing it. Then you say, "I'll start the business." Or "I'll get fit." Or "I'll be a better husband." And you don't believe a word of it. You know the man who's talking.
+Break your word to yourself often enough, and you stop believing it. Then you say, "I'll get our money in order." Or "I'll get fit." Or "I'll be a better husband." And you don't believe a word of it. You know the man who's talking.
 
 That's the deepest cost on the bill. Your word, in your own ears, is a bounced check, the kind the bank sends back unpaid.
 
