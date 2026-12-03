@@ -1,54 +1,52 @@
 # The Plaster Egg {#the-plaster-egg}
 
-*This beats the real thing.* It's the Liar's biggest line yet, and it comes in your own voice. Don't argue with the feeling under it. The feeling is honest. The line is the lie.
+*This beats the real thing.* That's the Liar's line. Don't argue with the feeling under it. The feeling is honest. The line is the lie.
 
 Now look at what the feeling is reporting on.
 
 ## The bird and the egg {-}
 
-Last century a Dutch scientist named Niko Tinbergen offered nesting birds plaster eggs. He made them bigger than real eggs, with brighter color and bolder spots. Given the choice, most birds picked the fakes over their own. One fake was so big the bird kept sliding off it, and she climbed back on anyway.
+In the middle of the last century, a Dutch scientist named Niko Tinbergen offered nesting birds plaster eggs. He made them bigger than real eggs, with brighter color and bolder spots. Given the choice, many birds picked the fakes over their own. One fake was so big the bird kept sliding off it, and she climbed back on anyway.
 
 ![](images/illustrations/feels-good-the-plaster-egg.png){.illustration width=80%}
 
-Nothing was wrong with those birds. Their wiring said "big spotted egg, sit", and somebody built an egg that shouted louder than a real one. Scientists have a name for a fake like that. They call it a supernormal stimulus: the real thing turned up past anything nature ever makes, so it pulls harder than the real thing does.
+Nothing was wrong with those birds. Their wiring said "big spotted egg, sit", and somebody built an egg that shouted louder than a real one. Scientists have a name for a fake like that. They call it a supernormal stimulus. That's the real thing turned up past anything nature makes. So it pulls harder than the real thing.
 
-## You are that bird {-}
+## Your wiring {-}
 
-Here it is in plain words.
+You are that bird.
 
-**YOU ARE THAT BIRD.**
+You're built to be drawn to a woman. Her face, her figure, her curves. Nothing's dirty about that. It's wiring.
 
-You're built to be drawn to a woman. Her face, her figure, her curves. Nothing's dirty about that. It's wiring, and it's there so a man will want a wife and stay with her.
+Now look at what your phone shows that wiring before breakfast. Bodies a surgeon has reshaped. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that, because there isn't one. The picture is part surgeon and part software.
 
-Now look at what your phone shows that wiring before breakfast. Bodies a surgeon has reshaped. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in and everything else pushed out with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that, because there isn't one. She's part surgeon and part software.
-
-The old Greeks told of Helen of Troy, a woman so beautiful that a thousand warships sailed to bring her home. You see a hundred women in ten minutes, each one new, and not one of them can turn you down. Feed a man enough of that, and Helen herself could walk past him, and he'd shrug.
+The old Greeks told of Helen of Troy, a woman so beautiful that a thousand warships sailed to bring her home. You see a hundred women in ten minutes, each one new, and not one of them can turn you down. Feed a man enough of that, and Helen herself could walk past him, and he might not look up.
 
 ![](images/illustrations/plaster-egg-helen-is-mid.png){.illustration width=80%}
 
-Nothing in your wiring was built for that, so the needle swings off the chart. That's the plaster egg: bigger, brighter and bolder than anything real. The Little Monster can't tell real from fake. Feed him something loud, and he bangs for louder.
+Nothing in your wiring was built for that. That's the plaster egg: bigger, brighter and bolder than anything real. Feed the Little Monster plaster eggs, and he bangs louder for the next one.
 
 ![](images/illustrations/egg-you-are-that-bird.png){.illustration width=80%}
 
 ## Hours for one picture {-}
 
-Take the woman on Instagram who seems to wake up looking like that. She doesn't. Count what went into the one picture you scrolled past in half a second. An hour or two of hair and makeup. A ring light, which is a lamp built to flatter a face. Maybe two hundred shots from the same spot: chin up, chin down, hip out, try again. Then the best one goes through filters and editing apps until her own mother would squint at it. Then it goes up at the hour her numbers say men are online.
+Take the photo of a woman who seems to wake up looking like that. Nobody does. Count what went into the one picture you scrolled past in half a second. An hour or two of hair and makeup. A ring light, which is a lamp built to flatter a face. Shot after shot from the same spot: chin up, chin down, hip out, try again. Then the best one goes through filters and editing apps until it's more edit than photo.
 
 ![](images/illustrations/egg-take-two-hundred.png){.illustration width=80%}
 
-Advertisers go further. They show two versions of the same picture to different people and keep whichever one gets more clicks. They call it A/B testing. Somebody tweaks the egg, watches whether you sit on it, and tweaks it again.
+Advertisers go further. They show two versions of the same picture to different people and keep whichever one gets more clicks. Somebody tweaks the egg, watches whether you sit on it, and tweaks it again.
 
 ## Made to order {-}
 
 The screen seems to win on one more count. It's made to order. You pick the woman, the act and the angle. In your head it's you in the picture, and everything goes exactly your way. Nothing real ever goes exactly your way.
 
-That's the giveaway. A woman who does just what you want, when you want it, with no will of her own, isn't a woman. She's a doll, and you're playing with it. You wrote her lines. You're alone in that room, feeling what your body feels when somebody's with you.
+That's the giveaway. Nothing that does just what you want, when you want it, with no will of its own, is a woman. It's a doll, and you're playing with it. You wrote its lines. You're alone in that room, feeling what your body feels when somebody's with you.
 
-A plaster egg never hatches. The bird warms it for nothing, and her own eggs go cold.
+A plaster egg never hatches. The bird warms it for nothing.
 
-Your wiring isn't broken. It's being played. The bird never finds out it's plaster. You just did.
+Your wiring isn't broken. It's being tricked. The bird never finds out it's plaster. You just did.
 
-There's one more part of the kick, and it has nothing to do with the woman on the screen. It's the locked door.
+There's one more part of the rush, and it has nothing to do with the woman on the screen. It's the locked door.
 
 <!-- 2026-11-28 NEW CHAPTER, split from But It Feels Good (James, reading ch 10: 'I think we need some sort of spelled out, YOU are that bird!!! With a diagram. You're attracted to breasts but those on the screen are super stimuli. Nothing in nature produces that. Those Instagram models. It's all filtered and edited. The woman spends hours getting that perfect shot, professionals might do split A/B testing to see which one works on you the best. You are being fooled with the super egg. Need drawings that show this without being too crude but really indicate the ridiculousness of it all.'). The Tinbergen passage and 'made to order' are moved unchanged from But It Feels Good. New: 'supernormal stimulus' named, 'You are that bird', 'Hours for one picture' (A/B testing hedged to 'some accounts'; platform-level testing is left to The Devil's Data Scientists), and the jewel beetle (Gwynne and Rentz, 1983, Journal of the Australian Entomological Society, 'Beetles on the bottle'; Ig Nobel Prize in biology 2011; males of Julodimorpha bakewelli attempted to mate with brown 'stubby' beer bottles whose dimpled base resembled the female's wing cases; ants of the genus Iridomyrmex attacked and killed some males on the bottles). Breasts kept to 'figure' and 'curves' per the no-tempting-specifics rule. -->
 
