@@ -30,11 +30,11 @@ You don't smell it. Most of us don't. That's not because the house is clean. It'
 
 You weren't born numb. You were trained, one step at a time, and every step was sold as no big deal.
 
-Somebody puts something shocking on a stage. People gasp. Ten years later it's wallpaper, the background nobody sees anymore. So the next act has to go further to get the same gasp. Just notice the size of the gasp.
+Somebody puts something shocking on a stage. People gasp. Ten years later it's background, and nobody sees it anymore. So the next act has to go further to get the same gasp. Just notice the size of the gasp.
 
 ![](images/illustrations/dirty-house-the-shock-ladder.png){.illustration width=80%}
 
-Paul, who wrote a good part of the New Testament, had a word for people this happens to. In his letter to the church at Ephesus, he wrote that they had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
+Paul, who wrote a good part of the New Testament, had a word for people this happens to. In his letter to the church at Ephesus, he wrote of the people around them, who had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
 
 ## "Everybody does it" {-}
 
