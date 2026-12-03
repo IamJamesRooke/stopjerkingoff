@@ -31,13 +31,13 @@ You could draw the line somewhere easy. Most men do. Every easier line has a nam
 - "At least she's a real woman."
 - "At least I love her."
 
-You've just walked the hall behind those lines. The feed, the film in your head, the chase, the stranger's bed. Each line shut some rooms and kept one ready. And a room that's kept ready gets used. The Little Monster moves in. He only needs one.
+Behind each line is a room: the feed, the film in your head, the chase, the stranger's bed. Each line shut some rooms and kept one ready. And a room that's kept ready gets used. The Little Monster shuffles down the hall to it. He only needs one.
 
 A man with one room left is nowhere near free. He's fed in full, through one door.
 
 ## The line that leaves no room {-}
 
-Only one line leaves the Little Monster no room, and it's very old. Sex belongs with the woman you've promised to keep.
+Only one line leaves the Little Monster no room, and it's very old. Sex belongs with your wife, the woman you've promised to keep.
 
 Here's the test, in full. Is this a gift, given inside a promise I've already made? Or is it a hit I'm taking?
 
@@ -47,7 +47,7 @@ A gift has a person at the other end and a promise underneath it. A hit has only
 
 Look at what sex is. It ties two people together. It can make a child. It's the most one body can say to another: all of me, to you. With no promise under it, a man's body says all of that, and he doesn't mean it. No wonder it so often leaves a flat feeling, even when both were willing.
 
-The Bible draws the line in the same place. Its book of Proverbs, close to three thousand years old, has a father teaching his son to be faithful to one woman. "Drink water out of your own cistern, running water out of your own well." A cistern was the tank a family kept for its own water.
+The Bible draws the line in the same place. Its book of Proverbs, well over two thousand years old, has a father teaching his son to be faithful to one woman. "Drink water out of your own cistern, running water out of your own well." A cistern was the tank a family kept for its own water.
 
 ![](images/illustrations/line-your-own-well.png){.illustration width=80%}
 
@@ -60,7 +60,7 @@ If you don't pray, you don't need the verse. Test the lines the way you'd test a
 - **Would you hand it on?** Would you teach your easier line to your son? Would you accept it from the man who dates your daughter? Which man do you want for her, the one who takes first and may stay, or the one who gives his word first?
 - **Where does the desire go?** On every easier line it's spent, on a screen or a tissue or a stranger. Inside the promise the same force builds a bond, a home and perhaps children.
 
-One question for any man, believer or not. Suppose you'd lived by that rule, sex only with the woman you've promised to keep. Would you have made better decisions, or worse? Go through your own record, one woman at a time, and answer for each.
+One question for any man, believer or not. Suppose you'd lived by that rule, sex only with the woman you've promised to keep. Would you have made better decisions, or worse? Look back over your own record. Count the costs, not the scenes, and answer honestly.
 
 Marriage isn't one more room with a license on the door, either. Inside the promise the same test still runs. Sex there is a gift, or it's the old using. A ring doesn't change which. A gift still has her at the other end. A hit still has only you.
 
@@ -68,7 +68,7 @@ Marriage isn't one more room with a license on the door, either. Inside the prom
 
 This book won't pretend the line is free.
 
-You may be single, past forty, and unsure you'll ever marry. Then the line looks like an empty plate. That's a fair worry.
+You may be single, past forty, and unsure you'll ever marry. Then the line looks like an empty table. That's a fair worry.
 
 You may think marriage is a bad bet for a man. It's a real bet, and some men lose.
 
@@ -76,11 +76,11 @@ And if you've spent years on the wrong side of the line, so has nearly every man
 
 ![](images/illustrations/line-every-man-who-ever-lived.png){.illustration width=80%}
 
-Don't drag yourself over to the right side tonight by force. Force only puts the Little Monster on the front step and leaves his room made up. A man walks away from the wrong side when he sees nothing there worth having. One thing can't wait for that. If another person is in it with you, you're making a choice about her. That stops today.
+Don't drag yourself over to the right side tonight by force. Force only puts the Little Monster on the front step and leaves his room made up. A man walks away from the wrong side when he sees nothing there worth having. One thing can't wait for that. If someone else is being hurt, that stops today.
 
 You drew every easier line to keep something. What did the thing you kept ever give you?
 
-The best excuse in the house was saved for the man who's found the right woman.
+One excuse is left, and it's the best one in the house. It belongs to the man who's sure he's found the right woman.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'A grown man draws his own line.' Trimmed. Holds the part header, now 'The Last Room'. Gives the plain reason beside the line: every easier line was tested in Part Six and leaked. Parked: the five-ways recap, 'one drug in two strengths', the bridge question 'Does it let you find out who she is?', 'It didn't last three thousand years by being old'. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

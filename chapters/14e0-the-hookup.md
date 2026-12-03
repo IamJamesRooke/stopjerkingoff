@@ -2,43 +2,43 @@
 
 *She's real, so it's not the same thing.*
 
-The last thing the wanting borrows is a man's bed.
+The last stop is a man's bed.
 
 Most men who've gone home with a woman for a night are no great seducers. The chance came, and they took it. Ask one the next morning. He doesn't look like a conqueror. He's hunting for his car keys.
 
 ![](images/illustrations/hookup-hunting-for-keys.png){.illustration width=80%}
 
-Not your story? Stay anyway. This night comes apart like the others.
+Not your story? Stay anyway. This night comes apart too.
 
 ## That's the trouble {-}
 
-His "at least" goes like this. "I'm not jerking off. At least I'm with a real woman."
+His excuse starts with "at least." "I'm not jerking off. At least I'm with a real woman."
 
 She is real, and that's the trouble. The screen used a picture. The hand used a memory. This uses her.
 
 "But she wanted it too." Maybe she did. Then where were the two of you going? If nowhere, each of you gave one night and kept the rest back. Two people each took a hit off the other, and nobody got a gift.
 
-A girlfriend of two years, with no plan to marry her, can be one long night. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used. If it is yours, love that's real can wait for the wedding, so marry her or wait.
+Two years with a girlfriend you won't marry can be one long night. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used. If it is yours, then marry her, or wait.
 
 ![](images/illustrations/hookup-one-long-night.png){.illustration width=80%}
 
 ## Take the night apart {-}
 
-A woman in your bed feels like far more than feeding a pest upstairs. So take the night apart, hour by hour.
+A woman in your bed feels like far more than a plate carried up to the pest. So take the night apart, hour by hour.
 
-**Before.** The match, the messages, the drinks. The high point of the evening is her yes, and it comes before anyone has touched anyone.
+**Before.** The match, the messages, the drinks. You spend your money and your charm on a woman you hope won't be there at breakfast.
 
 **During.** Be honest about where your head was. Half the time you were watching yourself. Was it going well? Was she comparing? You were with a stranger, and you were performing for her.
 
 **The minute after.** That's the test of any pleasure. Where were you a minute after? Most nights you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
 
-**The morning.** One of you is hunting for a missing sock. Nobody mentions next week. Then comes the gray drive home with the radio off. The phone is out again before lunch.
+**The morning.** One of you is already dressed. Nobody mentions next week. Then comes the gray drive home with the radio off. The phone is out again before lunch.
 
 ![](images/illustrations/hookup-gray-drive-home.png){.illustration width=80%}
 
-Add it up. For one night you had her body and nothing else of her, and she had yours. Within days you wanted the next one. That's no feast. It's the hit, with a witness.
+Add it up. For one night you had her body and nothing else of her, and she had yours. Within days you wanted the next one. That's no feast. It's the hit, with a witness. The pest upstairs went quiet, and you called it closeness.
 
-"But she was warm, and I wasn't alone." You were never more alone than in that minute after. A man can be lonelier beside a stranger than by himself.
+"But she was warm, and I wasn't alone." You may never have been more alone than in that minute after. A man can be lonelier beside a stranger than by himself.
 
 ![](images/illustrations/hookup-lonelier-beside-her.png){.illustration width=80%}
 
@@ -52,23 +52,23 @@ So that night is no exception. It shows what you were after the whole time.
 
 ## Would you have kept her? {-}
 
-Try something. Suppose every one of those nights came with what sex was built to carry. If you sleep with her, you stay with her. You'll spend far more years talking with her, eating with her and sitting through her bad days than in bed with her. And one part is no supposing. If a child comes, that child is yours to raise.
+Try something. Suppose every one of those nights came with a promise to stay. Sleep with her, and she's yours for life. You'll spend far more years talking with her, eating with her and sitting through her bad days than in bed with her. And one part is no supposing. If a child comes, that child is yours to raise.
 
 Would you still have gone home with her?
 
 ![](images/illustrations/hookup-would-you-keep-her.png){.illustration width=80%}
 
-Listen for how fast your answer comes. If the answer was no, you knew what the night was. She was never someone you wanted. You wanted the hit.
+Listen for how fast your answer comes. If the answer was no, you knew what the night was. She was never someone you wanted. You wanted the hit. If the answer was yes, she was worth a promise first. A night without one is still a hit.
 
 ## She was lied to as well {-}
 
 "It's only a little fun. She knew what it was." Did she? Did anybody ask her?
 
-She may have been lied to as well, and by the same Liar under the window who told you it was only a little fun. Many women are told that sleeping with a man and expecting nothing from him is freedom. Often nobody told her how the morning would feel, and nobody treated her as worth staying for.
+She may have been lied to as well, and by the same Liar under the window who told you it was only a little fun. Often nobody told her how the morning would feel, and nobody treated her as worth staying for.
 
-Men like to complain about women who've been with too many men. They never ask who those men were. If you slept with her and left, you were one of them.
+If you slept with her and left, you were one of the men who did that to her.
 
-There's forgiveness for that, the same as for everything else in this book. If you pray, ask for it. If you don't, start here. Tell yourself the truth about those nights, and stop adding to them.
+There's forgiveness for that, as there is for any wrong. If you pray, ask for it. If you don't, start here. Tell yourself the truth about those nights, and stop adding to them.
 
 ## The man who pays {-}
 
@@ -76,11 +76,11 @@ One man buys it outright, and his "at least" is that it's honest. A fair price, 
 
 He buys the same ten minutes and the same hollow thud afterward, at a higher price. That's the least of it.
 
-He can't know whether she chose this. Police in many countries have found women in this trade held there by a debt, a threat, or a passport in someone else's drawer. He can't know her age.
+He can't know whether she chose this. Some women in this trade are held there by a debt, a threat, or a passport someone else is keeping. He can't know her age.
 
-So this one doesn't wait for the end of the book. If you're paying for it, stop today. If you find you can't, tell a doctor or a counselor today.
+So this one can't wait. If you're paying for it, stop today. If you can't stop, get help from a doctor or a counselor now.
 
-The man who watches porn is already a customer. This one just walked up to the register.
+The man who watches porn is already a customer. This one just pays in person.
 
 ## The man with a wife {-}
 
@@ -90,7 +90,7 @@ Once isn't small here. His wife was promised all of him, so once is the whole pr
 
 ![](images/illustrations/hookup-the-whole-promise.png){.illustration width=80%}
 
-If that's you, and it's still going on, end it today. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth.
+If that's you, and it's still going on, end it today. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth. If you pray, ask God to forgive you. He doesn't turn away a man who owns what he did. If you don't pray, the truth still costs less than the secret.
 
 That means you tell your wife. Tell her plainly, and spare her the graphic details. Do it with a counselor or a pastor in the room if you can. Don't put it off.
 
@@ -98,11 +98,11 @@ You tell her because she's owed the truth about her own marriage and her own hea
 
 If you think it could turn dangerous for either of you, see the counselor first, and plan it together.
 
-## Another person in the room {-}
+## Tonight {-}
 
-This room has another person in it. You make a choice about her each time. You can make a different one tonight.
+Every night in this chapter had a woman in it. You made a choice about her each time. You can make a different one tonight.
 
-One room is left, and you've been circling it for a long time. Where exactly is the line?
+One question is left, and you've been circling it for a long time. Where exactly is the line?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'She's real, so it's not the same thing.' Merges The Hookup and The Collector and the Customer (the collector's buffet moved to The Chase). Parked: 'The old word for it', the test-before-you-sign paragraph (But I'm Going to Marry Her owns the test drive), the 2001 and 2012 studies, Louise Perry, the Thessalonians line, 'A real man gets as many women as he can'. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -157,3 +157,5 @@ One room is left, and you've been circling it for a long time. Where exactly is 
 <!-- 2026-12-02 PICTURE PASS: 'That's no meal' became 'That's no feast' (in this book every act is a meal for the pet; the night is an ordinary feeding, not a feast). -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 16: the two-year couple whose answers match: 'If it is yours, love that's real can wait for the wedding, so marry her or wait.' Decision 17: 'it goes through the truth' now says what it means: he tells his wife, plainly, without graphic detail, with a counselor or pastor in the room if he can; for her sake (her marriage, her health), not to unload guilt; he answers what she asks, gets tested if there was physical contact, lets her set the pace; if it could turn dangerous, the counselor comes first. Matches The Locked Door and If You Slip. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-03 MOVING WINDOW 35 (ten readers): 'at least' explained in place; the yes argument (The Chase owns it) replaced in 'Before'; the sock joke (twice 'hunting') became 'already dressed'; the pest tied to the hit ('went quiet, and you called it closeness'); a yes to 'would you have kept her' no longer reads as a license; 'Many women are told' and 'Men like to complain' cut (speaking for women, clippable); trafficking line softened to 'Some women'; forward reference and 'everything else in this book' cut; 'register' became 'pays in person'; grace added to the wife section; closing section retitled 'Tonight' so 'her' has one owner, and 'One room is left' became 'One question'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
