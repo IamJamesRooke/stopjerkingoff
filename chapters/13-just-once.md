@@ -6,9 +6,9 @@ A woman has a pursuer who won't stop calling. She ignores thirty messages. Then,
 
 She thinks she's ended it. Now listen to what he hears.
 
-He doesn't hear her words. He doesn't think, "She isn't interested in me." He thinks, "She called. Twenty-nine messages got me nothing, and the thirtieth got me her voice. So the price of her voice is thirty messages."
+He doesn't hear her words. He doesn't think, "She isn't interested in me." He thinks, "She called. Thirty messages got me nothing, and then I got her voice. So the price of her voice is thirty messages."
 
-It makes no difference what she said, or how angrily. She answered, and to him an answer is a prize. She did nothing wrong. She meant to shut the door. But to him, her answer meant thirty calls would do it next time. That's how his mind works.
+It makes no difference what she said, or how angrily. She answered, and to him an answer is a prize. She did nothing wrong. She meant to shut the door.
 
 ![](images/illustrations/negotiate-knocking-on-the-door.png){.illustration width=80%}
 
@@ -20,13 +20,13 @@ That picture comes from Gavin de Becker, an American security specialist. He spe
 
 You have a pursuer of your own.
 
-Upstairs the Little Monster bangs on the floor. Now give him a telephone, the way he'll use it once you've said your No. He can't say a word into it. All he can do is make yours ring, and he won't take no for an answer. Every urge is one more call.
+Upstairs the Little Monster bangs on the floor. Now give him a telephone, the way he'll use it once you've said your No. He can't say a word into it. All he can do is make yours ring, and he won't accept a No. Every urge is one more call.
 
 ![](images/illustrations/negotiate-let-the-caller-call.png){.illustration width=80%}
 
 Every "just once" is you picking up.
 
-It makes no difference that you only meant to quiet him. The pest learns the way the stalker learns, and all he learns is this: ringing gets fed. Hold out a week and then give in, and you've taught him the price. A week of ringing. Next time he knows it pays, and he'll ring for another week.
+You only meant to quiet him. It doesn't matter. The pest learns the way the stalker learns, and all he learns is this: ringing gets fed. Hold out a week and then give in, and you've taught him the price. A week of ringing. Next time he knows it pays, and he'll ring for another week.
 
 So "then he'll leave me alone" has it backward. Answering is the one thing that keeps the phone ringing.
 
@@ -34,11 +34,11 @@ So "then he'll leave me alone" has it backward. Answering is the one thing that 
 
 A man picks up at three points in his life. The first is the very first time. No boy ever signed up for twenty years. He signed up for once, and the caller has had his number ever since.
 
-The second comes in the middle of an attempt. A man is a few days in and it's going fine. Then a rough week hits, or a funeral, or a layoff, and he picks up once to get through it. Look back at your own attempts. Most of them didn't die over a hundred bad nights. They died on one.
+The second comes in the middle of an attempt. A man is a few days in and it's going fine. Then a rough week hits, or a death in the family, or a lost job, and he picks up once to get through it. Look back at your own attempts. Most of them didn't die over a hundred bad nights. They died on one.
 
-The third is the cruelest. A man has been free for months, or years. The calls stopped long ago. This time nobody rings. He dials the number himself, once, to prove he doesn't need the habit anymore. He wants to test himself.
+The third is the sneakiest. A man has been free for months, or years. The calls stopped long ago. This time nobody rings. He dials the number himself, once, to prove he doesn't need the habit anymore. He wants to test himself.
 
-A man says afterward that the habit "came back." Nothing came back. He picked up the phone.
+A man says afterward that the habit "came back." Nothing came back. He reached for the phone.
 
 ![](images/illustrations/just-once-he-picked-up.png){.illustration width=80%}
 
@@ -48,36 +48,36 @@ If that's your story, it's no verdict on you. It's how the lie works on every ma
 
 If the Little Monster is still hungry, answering buys a few minutes of quiet. It also teaches the caller how many times to ring.
 
-If he's long since starved quiet, there's no itch to relieve. The man gets a few seconds, then ten flat minutes, and feels like a fool. The flatness is so grim that he's sure nothing this miserable could hook him again.
+If the pest has long since gone quiet, there's no itch to relieve. The man gets a few seconds, then ten flat minutes, and feels like a fool. The flatness feels like proof that he's safe.
 
-It already has. Soon enough the pull for another one arrives. The man woke the caller, and now the phone is ringing again.
+It isn't. Soon enough the pull for another one arrives. The man woke the caller, and now the phone is ringing again.
 
 ## The only size it sells {-}
 
-If answering buys so little, why does anyone answer? Because of what you hear while it rings. The caller himself can't say a word. He's only an itch, and all he can do is ring. The talking is the Liar's. The Liar talks in your own voice. "Go on, pick up. Just this once." The pitch doesn't change.
+If answering buys so little, why does anyone answer? Because of what you hear while it rings. The talking is the Liar's. The Liar talks in your own voice. "Go on, pick up. Just this once." The pitch doesn't change.
 
 The pitch is always about one special time. The one after a week away on business. The one after the fight. The one you've "earned".
 
-Notice what the Liar never says. "Go back to doing this every night for another twenty years." No man would take that deal. So he offers one night, because one night is the only size he can sell.
+Notice what the Liar never says. "Go back to doing this every night for another twenty years." No man would take that deal. So he offers one night, because one night is the only size he can sell. He's been selling the same night for twenty years.
 
-Get this fixed in your mind. **JUST ONCE DOES NOT EXIST.** It's a chain, and each link is forged by the one before.
+Get this fixed in your mind. **JUST ONCE DOES NOT EXIST.** It's a chain, and each link is made by the one before.
 
 ![](images/illustrations/just-once-the-chain.png){.illustration width=80%}
 
 So never picture the single, harmless time. See the whole chain. Thousands of secret nights, and the flat ten minutes after every one. A secret carried into every room you walk into.
 
-A man who got out called porn "just a poisoned cookie." Just once is the same cookie. You've seen it's poisoned. There's nothing to fight. You just don't eat it.
+A man who got out called porn "just a poisoned cookie." It looks like a treat, and it's poison. Just once is the same cookie. You know it's poisoned. There's nothing to fight. You just don't eat it.
 
 ![](images/illustrations/just-once-poisoned-cookie.png){.illustration width=80%}
 
 ## Four rules for a pursuer {-}
 
-De Becker's advice to the woman comes to four things. They're yours too, and you use them on the voice that says pick up.
+Put his one rule to work, and it comes to four things. They'll be yours too, on the day you say your one No out loud.
 
 - **Say it once, and say it outright.** One plain No, with no hope left in it.
 - **Give no reason.** A reason is something he can argue with. Say you're busy tonight, and he'll call tomorrow.
 - **Don't let him down gently.** "Not right now" is a door left open an inch, and he hears it as hope.
-- **Then never answer again.** Arguing with him is contact. Bargaining with him is contact. Even telling him to go away is contact. "The way to stop contact," de Becker wrote, "is to stop contact."
+- **Then never answer again.** Arguing with him is contact. Bargaining with him is contact. Every No after the first is contact. "The way to stop contact," de Becker wrote, "is to stop contact."
 
 The reasons go to God, or to the friend you tell. The No goes to the voice, and it carries none.
 
@@ -89,15 +89,15 @@ There's one difference between you and that woman, and it's all in your favor. H
 
 Men don't go back because the itch is unbearable. The itch is bearable. Men go back because they believe "just once" will buy some peace. It buys another round of calls.
 
-The Bible puts it as a promise. James, a leader of the first Christians, wrote: "Be subject therefore to God. But resist the devil, and he will flee from you." Notice the order. First a man puts himself in God's hands. Then he resists, and to resist here is to stand, not to argue. The devil is the voice telling him to pick up. Leave that voice talking to nobody, and it goes.
+The Bible puts it as a promise. James, a leader of the first Christians, wrote: "Be subject therefore to God. But resist the devil, and he will flee from you." Notice the order. First a man puts himself in God's hands. Then he resists, and to resist here is to stand, not to argue. The devil is the voice telling him to pick up. Leave that voice talking to nobody, and in time it gives up.
 
 The plain version needs no verse. A caller who's never answered has nothing to learn. He rings less and less, and then he stops.
 
-The four instructions aren't for tonight. They're for the day you say your one No out loud. Until then there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. Two things don't wait for the final step. If your craving has already gone quiet, don't start again because of this book. And anything that hurts another person stops today.
+Until that day there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. One thing doesn't wait. Anything that hurts another person stops today.
 
-On the day of your answer, the No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once.
+On that day, the No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once.
 
-The smallest "once" of all takes two seconds, and it's the one that gets many men.
+One "once" is over before you've decided anything, and it's the one that gets many men.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Just once. Then he'll leave me alone.' Merges Do Not Negotiate and Just Once around the one picture, the caller. Adds James's heroin rule of 12-01 to the third pick-up (no hit to test whether he's cured). Parked: Owen, Luther, Job, 'One little look', Cain at the door, the three-things list, the moved-town line. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
