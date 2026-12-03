@@ -21,7 +21,7 @@ The act is the smallest part of it. Count the rest.
 
 Call it thirty minutes a day for everything on that list. You know that's low. If you get ten, you're counting only the act.
 
-That's a full working day every two weeks. Over a year it's a month of working days. Keep it up for forty years, and you've spent three and a half working years on it.
+That's nearly a full working day every two weeks. Over a year it's a month of working days. Keep it up for forty years, and you've spent three and a half working years on it.
 
 What did you make in that time? Who did you get to know?
 
@@ -47,7 +47,7 @@ You can stop.
 
 Nobody can hand back the years already spent. The years ahead are still yours.
 
-Men who've stopped report one surprise. It's how much room there suddenly is. One wrote, "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
+Men who've stopped report one surprise. It's how much room there suddenly is. One man wrote on a forum for men who quit, "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
 
 Paul, an early Christian leader, wrote a letter to the church in the city of Ephesus. He told them to be "redeeming the time." He meant: make the most of every hour. To redeem a thing is to buy it back, the way a man buys back a watch he pawned for a loan. Here the price is nothing. The hours ahead are already yours, and nobody charges you to take them back.
 
@@ -57,7 +57,7 @@ So do one small thing today. Pick what you'd do with that extra month. One thing
 
 Promise nothing. Just pick it, and notice what it is.
 
-That's the cost on the clock. The next cost doesn't show on one. It hides in the part of your life you call private.
+That's the first line on the bill. The next one doesn't show on a clock. It hides in the part of your life you call private.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'It's ten minutes.' Trimmed from Getting Your Time Back. Parked: the Ephesians epigraph (the phrase 'redeeming the time' is kept and explained in place); the slavery opening; the nineteen-years quote; the 'just this once' paragraph. New last beat from the outline: pick one thing you'd do with the month. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
