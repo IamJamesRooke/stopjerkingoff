@@ -14,15 +14,13 @@ The answer should have ended it. She was the wife of Uriah.
 
 David knew that name. Uriah was one of David's own picked fighters, on the short list of his best. That night Uriah was at the front, fighting David's war.
 
-David sent for her anyway and slept with her. Nobody asked what she wanted. He was the king. Some weeks later she sent him a message: "I am with child."
+David sent for her anyway and slept with her. She was in no position to refuse a king. He was the king. Some weeks later she sent him a message: "I am with child."
 
 So David called Uriah home. He wanted Uriah to spend a night with his own wife, so the child would pass as Uriah's. Uriah wouldn't go. He slept at the palace door with the servants. The whole army was living in tents, he said. "Shall I then go into my house to eat and to drink, and to lie with my wife? As you live, and as your soul lives, I will not do this thing!"
 
-Then David got him drunk. Even drunk, Uriah had more honor than the king had sober. He bedded down with the servants again.
-
 ![](images/illustrations/city-uriah-at-the-door.png){.illustration width=80%}
 
-In the morning David wrote to his general. "Send Uriah to the forefront of the hottest battle, and retreat from him, that he may be struck, and die." He gave the letter to Uriah to carry. The man walked back to the war carrying the order for his own death.
+In the morning David wrote to his general. "Send Uriah to the forefront of the hottest battle, and retreat from him, that he may be struck and die." He gave the letter to Uriah to carry. The man walked back to the war carrying the order for his own death.
 
 Uriah died under a city wall, and other soldiers died with him. David married the widow.
 
@@ -32,7 +30,7 @@ It stayed hidden until a prophet named Nathan came to the king with a story. A r
 
 David didn't argue. He admitted he'd sinned against God, and Nathan told him God had put his sin away.
 
-He was forgiven. But the harm was already loose, and it ran on. The Bible says the child died as part of the LORD's judgment on what David did. His family never knew peace again. Forgiveness didn't put Uriah back. Whatever you make of the judgment, the plain part holds. A man's secret lands on people who never chose it.
+He was forgiven. But the harm was already loose, and it ran on. The Bible says the child died as part of God's judgment on what David did. His family never knew peace again. Forgiveness didn't put Uriah back. Whatever you make of the judgment, the plain part holds. A man's secret lands on people who never chose it.
 
 ## The box leaks {-}
 
@@ -40,9 +38,9 @@ Look at what was in David's box. One long look from a roof. He'd have told you i
 
 It touched a marriage, then a soldier's loyalty, then a letter. A soldier is supposed to die before he lets down the man beside him. David had that man killed to keep a secret.
 
-Yours leaks too. Every session is a rehearsal, and a man turns into what he rehearses. He practices getting his own way, at his own speed. No real woman runs on his schedule.
+Your box leaks too. Every session is practice at getting your own way, at your own speed, answering to nobody. A wife never runs on that schedule.
 
-Nobody decided that at the table. It seeped out of the box. There was never a box. There's one man, and he walks into every room.
+Nobody decided that on purpose. It seeped out of the box. There was never a box. There's one man, and he walks into every room.
 
 ## Your own word {-}
 
@@ -64,9 +62,9 @@ That's the deepest cost on the bill. Your word, in your own ears, is a bounced c
 
 It comes down to one hard sentence. **A man who can't control his lust can't be trusted.** His wife can't fully trust him. Worst of all, he can't trust himself.
 
-That's no life sentence. It's where he stands today, and a man can change where he stands.
+It's where he stands today, and a man can change where he stands.
 
-And look what you've been losing to. Not a dragon. A grown man, trusted with a job and a family, can't keep his word. Against what? A Little Monster the size of a house cat. And the little pest can't even talk. All he does is bang. Every "just this once" was the Liar's line, thrown up from under your window to sound like you. The Liar wrote it. You signed it. If that annoys you, good.
+And look what you've been losing to. Not a dragon. A Little Monster the size of a house cat, up in the back room. The little pest can't even talk. All he does is bang. Every "last time" was the Liar's line, thrown up from under your window to sound like you. The Liar wrote it. You signed it. If that annoys you, good.
 
 ![](images/illustrations/trusted-cat-sized-monster.png){.illustration width=80%}
 
@@ -74,7 +72,7 @@ And look what you've been losing to. Not a dragon. A grown man, trusted with a j
 
 David's son, King Solomon, wrote a proverb that could be a portrait of his father. "Like a city that is broken down and without walls is a man whose spirit is without restraint." Turn it around and it's simple. A man with no restraint is a city with no walls.
 
-A city like that belongs to whoever shows up. A mood walks in. A bad day walks in. A pretty stranger on a screen walks in and puts her feet on the table.
+A city like that belongs to whoever shows up. A mood walks in. A bad day walks in. A stranger on a screen walks in and puts her feet on the table.
 
 ![](images/illustrations/city-without-walls.png){.illustration width=80%}
 
@@ -84,7 +82,7 @@ Jerusalem's wall once lay in rubble for well over a hundred years. Then a govern
 
 ![](images/illustrations/city-walls-rebuilt.png){.illustration width=80%}
 
-His men hauled stone. You won't have to. Your wall was worn down, one lie at a time, and it goes back up as the lies come down. A man who wants nothing on the other side keeps his word without trying, and his yes is worth something again. His wife can rest her weight on it. So can he.
+His men hauled stone. You won't have to. Your wall was worn down, one lie at a time, and it goes back up as the lies come down. A man who no longer wants what waits outside keeps his word without trying, and his yes is worth something again. His wife can rest her weight on it. So can he.
 
 You've seen the bill now. So why has no bill ever made you stop?
 
