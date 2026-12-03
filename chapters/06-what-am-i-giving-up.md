@@ -14,7 +14,7 @@ Then one day you read that the cause has been found. The cream doesn't cure the 
 
 Would you use the cream again?
 
-Would you need willpower to leave the tube in the drawer? Would you count the days? You might be nervous the first week, in case the article was wrong. Then you'd see the patch shrinking. You'd check your arms every morning and feel lighter every week.
+Would you need willpower to leave the tube in the drawer? Would you count the days? You might be nervous the first week, in case the article was wrong. Then you'd see the patch shrinking. You'd watch the patch shrink, and by the second month you'd stop checking.
 
 Now ask the question. When you throw that tube away, what are you giving up?
 
@@ -52,7 +52,7 @@ Much of that good feeling is relief. That's the cream going on. What's left is a
 
 Think of the man with the rash. He loses his cream. He also loses the itch, the scratching, the tube in every coat and the dread of running out. You lose nothing good. You lose a problem and its false cure, both at once.
 
-Picture yourself at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy. Something's got hold of him."
+Picture yourself at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy. He's stuck."
 
 ![](images/illustrations/giving-up-slipping-upstairs.png){.illustration width=80%}
 
