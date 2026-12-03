@@ -10,7 +10,7 @@ Every man has a line he swears he'll never cross.
 
 Each one is your own voice saying *I'll only go this far.* The Liar drafts that line, and you sign it.
 
-He says it at twenty, and he means it. At twenty-five he's watching it. He never sat down and decided to. So what moved?
+A man says it at twenty, and he means it. At twenty-five he's watching it. He never sat down and decided to. So what moved?
 
 ## Whatever you feed goes stale {-}
 
@@ -28,7 +28,7 @@ Each step was small. Each one felt like as far as you'd ever go.
 
 ## It was never about what you like {-}
 
-You'd think a man crosses his line because he's found something he likes better. Look at what he'll actually use. A swimsuit ad. The woman on a box of hair dye.
+You'd think a man crosses his line because he's found something he likes better. Look at what the man will actually use. A swimsuit ad. The woman on a box of hair dye.
 
 Look at when, too. We do it when we're sick. We do it when we're so tired we can't see straight. We do it when we're sad, and when we aren't remotely in the mood.
 
