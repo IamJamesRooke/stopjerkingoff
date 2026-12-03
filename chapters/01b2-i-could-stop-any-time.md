@@ -1,6 +1,6 @@
 # I Could Stop Any Time {#i-could-stop-any-time}
 
-You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's over in ten minutes, and nobody's the worse for it. Somebody calls this habit your master, and you think one thing.
+You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's over in ten minutes, and nobody's the worse for it. Say somebody told you this habit is your master. You'd think one thing.
 
 *That's not me. I'm fine. I just like it. I could stop if I wanted to.*
 
@@ -20,7 +20,7 @@ You'll say this is a bigger pleasure than a show. All right. Make it steak, or y
 
 ![](images/illustrations/stop-any-time-the-shrug.png){.illustration width=80%}
 
-Most men don't shrug at this one. Most men hear a quick, reasonable voice. It sounds like their own.
+Most men don't shrug at this one. Most men hear a quick, reasonable voice. It sounds like their own, and it comes from under the window.
 
 - "Sure. Just not this month. Work's brutal."
 - "What would that prove?"
@@ -76,7 +76,7 @@ Jesus had the word for it. He was arguing with men who bragged they'd never been
 
 You've never been owned, so here's what the word means. A slave doesn't decide when he goes to bed. Somebody else decides where he goes and what he does with his night. When the master calls, he drops whatever's in his hands and comes.
 
-Now look at your own week. A bang from upstairs at eleven, and the movie's paused. A bang while you're in the shower, and you're up the stairs with a plate. You meant to be asleep by midnight, and it's two. Who decided that?
+Now look at your own week. A bang from upstairs at eleven, a voice says *go on*, and the movie's paused. A bang while you're in the shower, and you're up the stairs with a plate. You meant to be asleep by midnight, and it's two. Who decided that?
 
 Call it a habit if you like. Just don't forget it's a master.
 

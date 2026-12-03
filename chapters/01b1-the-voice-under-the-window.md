@@ -1,20 +1,20 @@
 # The Voice Under the Window {#the-voice-under-the-window}
 
-You believed the Little Monster paid rent. Here's where that idea came from.
+You believed the Little Monster paid rent. That idea came from somewhere.
 
 Go back to the last tired Tuesday you gave in. It's around midnight. The Little Monster is banging. But banging is only noise, and noise never moved your feet. What got you up the stairs was a sentence.
 
 *Go on. You've earned it. Just tonight.*
 
-Listen to what it promises. *You've earned it* says this is a reward. *Just tonight* says it costs you nothing. That sentence is the rent. Every time you believed he pays his way, it came in a sentence like that one.
+Listen to what it promises. *You've earned it* says this is a reward. *Just tonight* says it costs you nothing. That sentence is the rent he claims to pay. Every time you believed he pays his way, it came in a sentence like that one.
 
 It comes in your own voice, so you take it for your own thought. *That's just me. It's what I want.*
 
-These days it may even quote this book. *Go on. Even the book said you could go up.* The book did say that. It said it so you'd watch yourself carry the plate, not so you'd call the plate a reward. The voice kept the permission and dropped the watching.
+These days it may even quote this book. *Go on. Even the book said you could keep feeding him.* The book did say that. It said you could keep going up while you read, so you'd watch yourself carry the plate, not so you'd call the plate a reward. The voice kept the permission and dropped the watching.
 
 So who wrote the sentence?
 
-## Three names {-}
+## Three of them {-}
 
 Three things keep you climbing those stairs. Two of them are easy to spot.
 
@@ -27,7 +27,7 @@ The third one wrote those reasons.
 
 ## The Liar in the yard {-}
 
-**The Liar.** He's the slob out in your yard, under the window, with snack dust on his fingers. Jesus called him the father of lies. He has no key to your house and no hands in it, so he throws his voice, and it lands in your head sounding like you. The reasons the world sells you, he wrote first. You've added plenty of your own since.
+**The Liar.** He's the slob out in your yard, under the window, with snack dust on his fingers. In John's account of his life, Jesus called him a liar and the father of lies. He has no key to your house and no hands in it. So he throws his voice, and it lands in your head sounding like you. The reasons the world sells you, he wrote first. You've added plenty of your own since.
 
 His whole act depends on one thing: you never look out the window. That Tuesday you didn't look. You heard *you've earned it*, took it for your own thought, and got up.
 
@@ -35,11 +35,11 @@ Look once, and you may laugh. The voice sounded so sure of itself. And there he 
 
 Don't believe in a devil? You don't have to. Test the line instead. Did *just tonight* ever stay just tonight?
 
-One writer found a name for the Liar's cousin. Steven Pressfield wrote a short book called *The War of Art*, about why we put off the work we're meant to do, and he calls the force that stops us Resistance. The two are close kin. Resistance keeps you from the good you meant to do. The Liar pushes you toward the bad. Most nights they work as a team.
+One writer named a cousin of the Liar. In a short book called *The War of Art*, Steven Pressfield calls the force that keeps us from our real work Resistance. Resistance keeps you from the good you meant to do. The Liar pushes you toward the bad. Most nights they work as a team.
 
 ## His pet, your plate {-}
 
-And the Little Monster? He's the Liar's pet.
+And the Little Monster? He's your own craving, and the Liar has made him a pet.
 
 The pet bangs. The Liar talks. You carry the plate.
 
@@ -49,7 +49,7 @@ The pet can't talk, and the Liar can't carry. So nobody gets fed without your ha
 
 ![](images/illustrations/map-pet-devil-plate.png){.illustration width=80%}
 
-Now look at which of the three is strong. The itch is small. Stop feeding the Little Monster, and he goes quiet in time. The reasons are what make the itch feel urgent. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. They've held you for years, and this book takes them down one at a time.
+Now look at which of the three is strong. The itch is small. Stop feeding the Little Monster, and he goes quiet in time. The reasons are what make the itch feel urgent, and the Liar writes them. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. They've held you for years, and they're weaker than they sound.
 
 ## He moves down the hall {-}
 
@@ -57,7 +57,7 @@ One warning. Porn and the hand are only where the Little Monster starts. Shut th
 
 When you hear that sentence, smile. That's the pet changing rooms, and the Liar covering for the pet.
 
-This book follows the pet room by room. You don't have to agree to anything in advance. Judge each room when we get there. For now, just look.
+This book follows the pet room by room. You don't have to agree to anything in advance. Judge each room as you come to it. For now, just look.
 
 ![](images/illustrations/empty-house-look-first.png){.illustration width=80%}
 
