@@ -40,6 +40,8 @@ You slept fine as a boy, with no help at all. So who's been keeping you awake si
 
 The bed became the Little Monster's dinner bell. Lights out is the cue. Every night the Little Monster wakes up just as you lie down, and you can't settle until he's been fed. Then you sleep, and you thank the habit.
 
+![](images/illustrations/bed-phone-cheering-section.png){.illustration width=80%}
+
 The drowsy feeling afterward is real. But you slept without it for years.
 
 It's a poor sleeping pill anyway. The session runs long, and the scrolling runs longer. You're wide awake at one with work at eight, and in the morning you blame the mattress.
