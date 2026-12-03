@@ -2,7 +2,7 @@
 
 *Half of me wants out. Half of me loves it.*
 
-Here's why no bill ever made you stop. You're picturing the wrong fight.
+Here's why no warning ever made you stop. You're picturing the wrong fight.
 
 You picture a tug-of-war, two teams hauling on one rope. One team is fear. "It's draining me. I hate the secrecy. It's wrong." The other team, you've been told, is pleasure. "It's my comfort and my release."
 
@@ -20,11 +20,11 @@ Now you can see what a scary warning does. It adds fear to a man who's already a
 
 So the sermon, the statistics and the horror story all end the same way. The man goes upstairs.
 
-The bill in this book wasn't meant to scare you. Some lines stung, but none was a threat about someday. It was a receipt. It showed what you're already paying for those few seconds.
+The list of costs in this book wasn't meant to scare you. Some lines stung, but none was a threat about someday. It was a receipt. It showed what you're already paying for those few seconds.
 
 ## The shadow {-}
 
-Fear on both ends of a rope casts a shadow. You'll be glad to lose it.
+Fear on both ends of the rope leaves a shadow. You'll be glad to lose it.
 
 Most men with this habit carry a shadow at the back of the mind. Most days a man doesn't look at it. He jokes and works and plays with his kids. The shadow goes wherever he goes.
 
@@ -34,7 +34,7 @@ It's the jolt when the talk turns to porn. It's the half second of dread when so
 
 Often the day didn't cause it.
 
-King David, the king on the roof, knew it well. He hid his own sin for a long while. A psalm credited to him, one of the Bible's songs, is often tied to that cover-up. It says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long."
+King David, who once hid his sin with another man's wife, knew it well. He hid his own sin for a long while. A psalm credited to him, one of the Bible's songs, is often tied to that cover-up. It says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long."
 
 Then the psalm says what lifted it. "I acknowledged my sin to you. I didn't hide my iniquity." And God, he wrote, "forgave the iniquity of my sin." Iniquity is an old word for wrongdoing.
 

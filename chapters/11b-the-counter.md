@@ -4,7 +4,7 @@
 
 *If I can just hold out long enough, the wanting will stop.*
 
-Most men try to quit the same way. They block the sites, grit their teeth and wait. Call it the Willpower Method. It's any way of quitting that leaves a man feeling he's sacrificed something.
+Here's how quitting usually goes. A man picks a date, blocks the sites, grits his teeth and waits. Call it the Willpower Method. It's any way of quitting that leaves a man feeling he's sacrificed something.
 
 Its whole plan is that one sentence. Hold out long enough, and the wanting stops.
 
@@ -34,7 +34,7 @@ So what does the man at zero do? Most often he thinks, "Well, it's ruined now." 
 
 ## Why holding out is misery {-}
 
-Watch the method at work. The man who quits by willpower doesn't start out thinking, "Wonderful! I never have to do this again!" He starts in dread, like a man staring up at a cliff with no rope. He texts a friend: "Pray for me. This month is going to be rough." Nothing wrong with the prayer. Listen to the forecast.
+Watch the method at work. The man who quits by willpower doesn't start out thinking, "Wonderful! I never have to do this again!" He starts in dread, like a man staring up at a cliff with no handhold. He texts a friend: "Pray for me. This month is going to be rough." Nothing wrong with the prayer. Listen to the forecast.
 
 ![](images/illustrations/willpower-the-cliff.png){.illustration width=80%}
 
