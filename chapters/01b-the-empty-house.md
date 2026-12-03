@@ -22,7 +22,7 @@ The spirit leaves a man and wanders through dry, empty country, looking for some
 
 The house is empty. Somebody has swept it clean and put everything in order, but nobody has moved in. So the spirit goes and gets seven others, each one worse than itself, and they all move in together.
 
-And the man ends up worse off than he was before it ever left. That's where the story ends. It isn't where yours has to.
+And the man ends up worse off than he was before it ever left. That's where the story ends. Yours doesn't have to.
 
 ![](images/illustrations/empty-house-seven-tough-spirits.png){.illustration width=80%}
 
