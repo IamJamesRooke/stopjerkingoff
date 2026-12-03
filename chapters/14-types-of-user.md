@@ -8,23 +8,23 @@ The man who does it once a week looks down on the man who does it every night. T
 
 The envy and the sneer are the same mistake. Both rest on one belief, that these are different kinds of men.
 
-They aren't.
+They aren't. "At least I'm not him" is the Liar's line, said in your voice. You sign it every time you think it.
 
 ## Don't envy the two-week man {-}
 
-Listen to how people talk about what they really enjoy. A fisherman tells you how often he gets out on the water, and he wishes it were more. So why does a man boast about how little he does this?
+Ask a fisherman about his month, and he brags about how often he got out on the water. Nobody brags about how long he went without something he loves. So why does a man boast about how little he does this?
 
 What the two-week man is really saying is, "I survived two weeks." And if two weeks took survival, imagine how big the relief felt the next time. Relief, not pleasure.
 
-So the man who does it rarely is, in one way, caught more firmly. The relief looks bigger to him, the way water does after a long dry hike. He has less reason to get out, too. It eats less of his week, and the damage hides better. When the gray mood comes, he blames his job, his sleep or his age.
+So the man who does it rarely isn't free. The relief only looks bigger to him, because he waited longer. He has less reason to quit, too. It eats less of his week, and the damage can hide better. When the gray mood comes, he blames his job, his sleep or his age.
 
-The two-week man is usually no stronger than you, either. Something is holding him back, and it isn't strength. It's a wife in the bed, or thin walls, or a fourteen-hour workday, or a tired body. Give him a week alone in a hotel, and he's where you are.
+The two-week man may be no stronger than you, either. Something is holding him back, and it isn't strength. It's a wife in the bed, or thin walls, or a fourteen-hour workday, or a tired body. Take away the wife, the walls and the workday, and he may well be where you are.
 
-None of that makes the nightly man safer. He's only deeper in.
+None of that makes the nightly man safer. He's only fed more often.
 
 ## The line-up {-}
 
-Line the men up by how deep they're in. You may find yourself in it more than once. Notice that nearly every man has a reason he's not as bad as the next one.
+Here are the usual men. You may see yourself in more than one. Notice that nearly every man has a reason he's not as bad as the next one.
 
 ![](images/illustrations/trap-shallow-to-deep.png){.illustration width=80%}
 
@@ -33,22 +33,22 @@ Line the men up by how deep they're in. You may find yourself in it more than on
 - **The married man.** He thought the wedding would end it. At least, he says, he's never cheated.
 - **The man who quit porn and kept the hand.** At least, he says, he doesn't watch anything.
 - **The man who keeps it all in his head.** At least, he says, nothing's on a screen.
-- **The man who chases.** He swipes, flatters, pays for dinner and waits. At least, he says, his are real women.
+- **The man who chases.** He swipes, flatters, pays for dinner and waits. At least, he says, he isn't hiding behind a screen.
 - **The man who pays.** A monthly fee for one woman's pictures, or a woman he pays for an hour. At least, he says, it's honest.
 
 ![](images/illustrations/every-man-one-pit.png){.illustration width=80%}
 
-## One pit {-}
+## One trap {-}
 
-Jesus told a story about two men who went up to the temple to pray. The first was a Pharisee, one of the strictest religious men of that day. He stood and prayed, "God, I thank you, that I am not like the rest of men".
+Jesus told a story about two men who went up to the temple in Jerusalem to pray. The first was a Pharisee, one of the strictest religious men of that day. He stood and prayed, "God, I thank you, that I am not like the rest of men." Then he named a few of them.
 
 Every man in the trap says a version of that prayer.
 
-The second man in the story was a tax collector. He took his own people's money for the Roman rulers, and everyone despised him. He compared himself with nobody. He only said, "God, be merciful to me, a sinner!" Jesus said he was the one who went home right with God that day.
+The second man in the story was a tax collector. He took his own people's money for the Roman rulers, and everyone despised him. He compared himself with nobody. He only said, "God, be merciful to me, a sinner!" He had nothing to offer. Jesus said he was the one who went home right with God that day.
 
 ![](images/illustrations/every-man-pharisee-and-tax-collector.png){.illustration width=80%}
 
-If you don't pray, the story still holds. There aren't really any types. There's one pit, and men are standing at different depths in it. Every one of them is feeding the same Little Monster, and the way out is the same from every depth.
+Even if you've never prayed, the story holds. There aren't really any types. There's one trap, and men are caught in it at different depths. Every one of them is feeding the same Little Monster, and the way out is the same from every depth.
 
 So stop envying the man who does it less. Stop sneering at the man who does it more. Neither one is the measure of you.
 
@@ -56,15 +56,15 @@ So stop envying the man who does it less. Stop sneering at the man who does it m
 
 Every "at least" is a room you haven't looked into yet.
 
-Shut one room on the Little Monster, and he doesn't leave the house. He picks up his blanket and moves down the hall. So the rest of this walk follows him, one door at a time. The feed. The daydream. The chase. A woman's bed.
+Shut one room on the Little Monster, and he doesn't leave the house. He picks up his blanket and moves down the hall.
 
 There's only one way to shut a door. You look inside, and you see there's nothing in the room you want.
 
-So there's no pressure on this walk. You're doing it right just by reading. The No comes once, out loud, at the end. Until then, you look inside each room from right here, on the page. Two things don't wait, though. If you've already left a room, stay out of it. And anything that hurts another person stops today.
+So there's no pressure on this walk. You're doing it right just by reading. The No comes once, out loud. Until then, you look inside each room from right here, on the page. Two things don't wait, though. If you've already left a room, stay out of it. And anything that hurts another person stops today.
 
 At each door, ask one thing. What has this ever given me?
 
-The screen and the hand are the first two rooms. Say porn is shut out. The next door down is the phone in your pocket.
+Porn and the hand are the first two rooms. Behind the next door, a phone is buzzing.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'At least I'm not him.' Trimmed. Holds the part header, now 'Down the Hall'. Parked: the epigraph (the prayer is quoted in place), the three things to keep in view, the toast speech (I Could Stop Any Time owns it), the four brakes (kept as two sentences), five men of the twelve-man line-up, 'One hit, three strengths' and the forum letters PMO and MO. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

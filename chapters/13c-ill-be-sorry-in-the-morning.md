@@ -38,6 +38,6 @@ If the Little Monster bangs tonight, notice who carries the plate up to him. You
 
 Then watch what the evening looks like with that line gone. It's a plate, a pest, and a slob in the yard waving a receipt nobody owes.
 
-The Liar has one more move. He points at another man.
+The Liar has one more move. He nods at another man.
 
 <!-- 2026-12-03 NEW CHAPTER, NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3). ONE LIE, in the reader's words: "I'll be sorry in the morning. That'll square it." (the praying man's version: "I'll confess it tomorrow. That's what grace is for."). Before this the book had two one-liners against it ("mercy, not permission"; "no pass for the man planning tomorrow night"). ONE PICTURE: the brother who schedules his apology for wrecking your truck. Liar callback in a clause ("Same old slob. Now he offers credit."). Romans 6:1-2 (WEB): "Shall we continue in sin, that grace may abound? May it never be!" VERIFY the WEB wording against ebible.org before print. No drawing yet: the brother on the phone, or the slob holding out a receipt. Guard kept: nobody's telling you to sin; no vow. -->
