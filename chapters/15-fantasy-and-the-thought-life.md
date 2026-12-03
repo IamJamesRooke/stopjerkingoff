@@ -4,7 +4,7 @@
 
 This room has no porn in it. It has a phone.
 
-Take a man who's quit porn, and means it. He's drawn a red line, and he stays on the safe side of it. Trouble is, the safe side of that line holds every feed a phone can show. Not one picture in it sets off a filter.
+Take a man who's quit porn, and means it. He's drawn a red line, and he stays on the safe side of it. Trouble is, the safe side of that line holds every app a phone can open. Not one picture in it sets off a filter.
 
 You know how the evening goes. "I won't look at porn. I'll just scroll for a bit."
 
@@ -12,19 +12,19 @@ Your cousin's dog. A meme. A guy selling knives.
 
 Then her. A woman you sort of knew back in high school, posing in a bathroom mirror.
 
-You know what happens next. The second look. The zoom. A tap to see the other nine pictures. Forty minutes later you're in the bathroom. Or you go to bed proud of yourself and wide awake.
+You know what happens next. The second look. The zoom. Then the bathroom. Or you go to bed proud of yourself and wide awake.
 
 ## Crumbs are still a meal {-}
 
 The Little Monster doesn't care where his food comes from. Scraps feed him as well as a banquet.
 
-A furnace has a pilot light. It's a tiny flame that burns all day on almost no gas, so the main burner can fire the instant it's asked. That's the scroll. The urge at midnight never comes out of nowhere. The pilot light has been on since breakfast.
+A furnace has a pilot light. It's a tiny flame. It burns all day on almost no gas, so the big burner can fire the instant it's asked. The scroll is your pilot light. The urge at midnight never comes out of nowhere. The flame has been on since breakfast.
 
 ![](images/illustrations/scroll-pilot-light.png){.illustration width=80%}
 
-And the feed learns. Pause on one photo for two seconds, and it brings you ten more tomorrow. It's a machine for finding your red line and parking you next to it.
+And the app learns. Pause on one photo for two seconds, and it brings you more like it tomorrow. It's a machine for finding your red line and parking you next to it.
 
-So looking was never free. Every second look was a meal for the pet.
+So the second look was never free. It was always a meal for the pet.
 
 ![](images/illustrations/scroll-crumbs-at-the-line.png){.illustration width=80%}
 
@@ -36,21 +36,21 @@ Here's a different reaction. Try it next time, before the second look. Ask the w
 
 Go back to the woman in the bathroom mirror. This time look at her, not at the body. What is she doing?
 
-She's standing in a bathroom, alone, holding a pose for a phone. The caption says she's living her best life. The picture may have taken her an hour. She's somebody's daughter. Maybe she's hoping strangers will tell her she's worth something. You can't know that. You do know she's a person.
+She's standing in a bathroom, alone, holding a pose for a phone. She's somebody's daughter, with a phone and a bathroom light. You can't know why she posted it. You do know she's a person.
 
 Don't blame her for the picture. She grew up in the same world you did, and it taught her what gets attention.
 
-Notice what just happened. A minute ago she was a picture. Now she's a person. "Looking is free" was the Liar's line, said in your voice, and you signed it. It can't survive that switch. It only works while she's a picture.
+Notice what just happened. A minute ago she was a picture. Now she's a person. "Looking is free" can't survive that switch. It only works while she's a picture.
 
 ## Picture him trying it {-}
 
 Now take the pose itself, and give it to the Little Monster.
 
-Picture him in front of the mirror. Lips pushed out. Belly sucked in, then popping right back out. One hip stuck out. Hair slicked flat with bacon grease. He reeks like cheese left to rot in a car in midsummer.
+Picture him in front of the mirror, pouting. Belly sucked in, then popping right back out. Hair slicked flat with bacon grease. He reeks like cheese left to rot in a car in midsummer.
 
 ![](images/illustrations/why-monster-duck-face-selfie.png){.illustration width=80%}
 
-That's the hunger with the filter off.
+That's the hunger with the mask off.
 
 A second look feeds him. Seeing a person doesn't. Ask the question, and he goes to bed hungry.
 
@@ -58,33 +58,31 @@ A second look feeds him. Seeing a person doesn't. Ask the question, and he goes 
 
 ## The first look and the second {-}
 
-Jesus drew his line at the look. "Everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." He doesn't draw it at the hand, or at any website. He draws it at the gaze.
+Jesus drew his line at the look. "Everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." In this verse he draws it at the gaze, not at any website.
 
-He doesn't say that seeing a beautiful woman is a sin. One man on a quit-porn forum put it well: "Admiration of beauty is not lust, know the difference." The difference is in three small words, "to lust after". That's a look with a purpose. For most men it's the second look, the one you go back for.
+He doesn't say that seeing a beautiful woman is a sin. Noticing beauty isn't lust. The difference is in three small words, "to lust after". That's a look with a purpose. For most men it's the second look, the one you go back for.
 
 If you don't pray, the plain version is this. Noticing a pretty woman costs nothing. The second look is a choice, and it's the one that feeds him.
 
 So be honest about the scroll. It's the second look, pretending to be an accident.
 
-One word for the man who can't tell which look he gave. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. When you can't tell, call it noticing and move on. Don't confess the same thing twice. This checking has a name, scrupulosity, and a doctor or a counselor can treat it.
+One word for the man who can't tell which look he gave. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. When you can't tell, don't put yourself on trial. Just don't go back for another look. Don't confess the same thing twice. Over-checking like that is a known struggle, and a doctor or a counselor can help.
 
 ## The women who are there {-}
 
-That question was for a woman on a screen. For the women in front of you, there's an older rule. Paul, the apostle, gave it to a young pastor, and it's hard to improve on. Treat "the elder women as mothers; the younger as sisters, in all purity."
+That question was for a woman on a screen. For the women in front of you, there's an older rule. Paul, the early Christian leader, gave it in a letter to a young pastor, and it's hard to improve on. Treat "the elder women as mothers; the younger as sisters, in all purity."
 
-Stretch it a little, and it covers every woman you'll ever meet. The older ones are mothers. The ones your age are sisters. The young ones are daughters. A man doesn't size up his sister. He's just glad she's there.
+The older ones are mothers. The ones your age are sisters. A man doesn't size up his sister. He's just glad she's there.
 
 ![](images/illustrations/mothers-holding-the-door.png){.illustration width=80%}
-
-Try it for a week, and notice how quiet your head gets.
 
 ## Nothing in the room {-}
 
 The woman on your phone isn't in the room. She's light on a piece of glass.
 
-Has the feed ever given you anything but the itch for the next swipe?
+Has the scroll ever given you anything but the itch for the next swipe?
 
-You don't have to throw out the phone. Before the second look, ask her why she's doing that. Ask once, and scroll on. You'll see a woman in a bathroom, and a pest in the mirror behind her.
+You don't have to throw out the phone. Before the second look, ask her why she's doing that. Then put the phone down. You'll see a woman in a bathroom, and a pest in the mirror behind her, pouting.
 
 Take the phone away, and the pictures move inside your head.
 

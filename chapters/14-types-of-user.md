@@ -12,8 +12,6 @@ They aren't. "At least I'm not him" is the Liar's line, said in your voice. You 
 
 ## Don't envy the two-week man {-}
 
-Ask a fisherman about his month, and he brags about how often he got out on the water. Nobody brags about how long he went without something he loves. So why does a man boast about how little he does this?
-
 What the two-week man is really saying is, "I survived two weeks." And if two weeks took survival, imagine how big the relief felt the next time. Relief, not pleasure.
 
 So the man who does it rarely isn't free. The relief only looks bigger to him, because he waited longer. He has less reason to quit, too. It eats less of his week, and the damage can hide better. When the gray mood comes, he blames his job, his sleep or his age.
@@ -64,7 +62,7 @@ So there's no pressure on this walk. You're doing it right just by reading. The 
 
 At each door, ask one thing. What has this ever given me?
 
-Porn and the hand are the first two rooms. Behind the next door, a phone is buzzing.
+Porn and the hand are the first two rooms. Behind the next door, a screen is glowing.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'At least I'm not him.' Trimmed. Holds the part header, now 'Down the Hall'. Parked: the epigraph (the prayer is quoted in place), the three things to keep in view, the toast speech (I Could Stop Any Time owns it), the four brakes (kept as two sentences), five men of the twelve-man line-up, 'One hit, three strengths' and the forum letters PMO and MO. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
