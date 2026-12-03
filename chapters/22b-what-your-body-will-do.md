@@ -58,7 +58,7 @@ One more thing. The internet promises that holding it in will let you bench-pres
 
 A man with the flu rests, and he gets well. If it lasts, he sees a doctor, like a grown man.
 
-That covers your body. What about the rest of your life?
+That covers your body. One morning, weeks from now, you'll notice you're free. A lie comes right behind that morning.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Stopping broke me. I'd better check it still works.' Trimmed. Parked: the epigraph, the libido quotation, the timetable testimonies for men whose body doesn't work with their wife, the sex-therapist paragraph, most of 'Nothing to store up'. No day counts. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

@@ -6,11 +6,9 @@ It sounded like you. Here's how to tell that voice from your own. This is for th
 
 **The Liar is a ventriloquist.** The Little Monster is only an itch, and an itch can't talk. The wanting is yours. The speeches for feeding the pet aren't. Somebody writes them.
 
-Jesus called the devil a liar and the father of lies. You know where he stands: out in the yard at night, under your window, throwing his voice. He never says, "This is the father of lies speaking." He says, "I could use it tonight," or "I've had a rough week," or "I deserve something." It lands in your head sounding exactly like you. So you take it for your own thought, and for years you've put your name to it.
+He stands out in the yard at night, under your window, and throws his voice. He never says, "This is the father of lies speaking." He says, "I could use it tonight," or "I've had a rough week," or "I deserve something." It lands in your head sounding exactly like you. So you take it for your own thought, and for years you've put your name to it.
 
 ![](images/illustrations/bed-3am-voice-at-your-ear.png){.illustration width=80%}
-
-If you don't believe in a devil, the name still fits. You've heard the voice either way.
 
 Here's the test. It comes from addiction recovery, and pastors teach the same thing. Don't argue and don't agree. Let the thought sit there, and listen to what comes next. Often the grammar changes. "I could use it" turns into "Oh, come on, *you* know you want to." Push back, and the voice gets frustrated. That's when it slips. When the voice starts calling you "you", somebody else is talking. His lips just moved.
 

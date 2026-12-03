@@ -24,6 +24,16 @@ Maybe you say the promise is already made in private. Then ask what the private 
 
 If you really are as good as married, the wedding is good news. It can be small and soon. If there's a reason you can't marry her yet, then you aren't as good as married, and you know it.
 
+## What the bed gives him {-}
+
+Be fair to this man. Ask him to name one good thing these nights give him, and he can. He names her. She's no picture on a screen. She knows him, and he loves her.
+
+So sort out what's hers from what's lust's. Her warmth is hers. Being known is hers. Every bit of it is still there on the far side of a wedding, with nothing taken off.
+
+Then what does the missing promise add? One thing. A way out. Without the promise he can still leave cheap. That's all he keeps by not waiting.
+
+Is the way out worth keeping? If it is, he isn't sure of her, and she ought to hear that before another night. If it isn't, he's named no benefit at all. He's only named her, and nobody's asking him to give her up.
+
 ## She isn't a car {-}
 
 "But how can I marry a woman I've never slept with? Nobody buys a car without a test drive."
@@ -137,3 +147,5 @@ One man has shaken his head through all of this. He doesn't expect a wife at all
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p7-EDIT.md. No devil added here. The story man keeps 'he' for the photograph; from 'as good as married' on the chapter speaks to 'you' (whose money, whose no, who tells her). 'No door left open behind him' and 'a way out that costs nothing' overclaimed and contradicted All In; now the witnesses make breaking it cost, and the private way out is 'cheap and quiet'. The survey paragraph is cut and parked in the log (it counted partners, which answers a different man, and held a universal negative). 'Read the map' became 'seen the road'. 'The most reasonable excuse in the house' became 'It sounds like plain good sense' (four superlatives in reach). 'A no, or a not yet, is hers to give' could be heard as her veto on the waiting: it now says the wedding is hers to say and his own body is his. FOR JAMES: that last rewrite sharpens meaning; check it. -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 18: 'her answer about the wedding doesn't settle the bed' became 'even if she says no to a wedding, you can still say no to the bed.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): new section "What the bed gives him". The final check asks for a benefit lust still gives; a man who loves his girlfriend can name one. This answers him in the book's own mode (nothing to want): what is good is hers and survives the wedding; the missing promise adds only the cheap way out. -->
