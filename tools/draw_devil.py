@@ -288,5 +288,31 @@ def draw_intro(OUT):
     s+=squiggle(222,300,404,330,6,9,"#FFD23F")
     save("intro-voice-under-the-window",s)
 
+def draw_3am(OUT):
+    def save(name,s): open(OUT+name+".svg","w").write(s.replace('<g filter="url(#r)"',PAPER+'<g filter="url(#r)"',1)+TAIL)
+    W,H=680,440
+    # Three in the morning: a man in bed on his phone, the devil hovering like a ghost, whispering in his ear (In Bed with the Phone)
+    s=floor(head(W,H,"#1F2A5A"),"#fff")
+    s+=window(540,40,100,90)+moon(590,82,16)
+    # bedside clock 3:00
+    s+='<rect x="40" y="300" width="90" height="108" fill="#9C6B3C"/><rect x="50" y="262" width="72" height="38" rx="7" fill="#141414"/>'
+    s+='<text x="86" y="290" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#FF3B30" stroke="none" text-anchor="middle">3:00</text>'
+    # bed with man lying down, phone glow on his face
+    s+=bed(150,300,480,"#5C7AEA")
+    s+='<rect x="150" y="300" width="480" height="70" rx="10" fill="#FFF6E5"/>'
+    s+='<rect x="166" y="272" width="110" height="46" rx="16" fill="#fff"/>'
+    s+='<circle cx="226" cy="268" r="34" fill="#fff"/>'+dot(220,262)+dot(236,262)+'<line x1="220" y1="282" x2="234" y2="282" stroke-width="3.5"/>'
+    s+='<path d="M250,300 C320,262 520,262 620,290 L620,330 L250,330 Z" fill="#5C7AEA"/>'
+    s+='<path d="M262,300 L300,236" stroke-width="7"/>'+phone(290,196,30,50,-10)
+    s+='<path d="M296,240 L246,262 L262,282 Z" fill="#BFE3FF" opacity="0.35" stroke="none"/>'
+    # the devil as a ghost, hovering by his ear
+    s+='<g opacity="0.62">'
+    s+='<path d="M140,196 C120,220 150,236 172,256 C176,236 196,232 214,240 C200,222 214,206 200,196 Z" fill="#E8E2FF" stroke-width="3"/>'
+    s+=devil(168,208,0.95,"talk","cup")
+    s+='</g>'
+    s+=squiggle(210,140,200,250,4,7,"#C3A6FF")
+    s+='<text x="246" y="80" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="22" fill="#E8E2FF" stroke="none">"I earned this. Just tonight."</text>'
+    save("bed-devil-whispers",s)
+
 if __name__=="__main__":
-    draw(sys.argv[1]); draw_spots(sys.argv[1]); draw_intro(sys.argv[1])
+    draw(sys.argv[1]); draw_spots(sys.argv[1]); draw_intro(sys.argv[1]); draw_3am(sys.argv[1])

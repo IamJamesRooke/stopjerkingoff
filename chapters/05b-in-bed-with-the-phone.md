@@ -58,6 +58,10 @@ Men who stop say the energy comes back, and many say it starts within days. No l
 
 The phone will be on the nightstand again tonight. Nobody's guarding it. If the pull comes, that's only the Little Monster, banging for his dinner.
 
+If a sentence comes with it at three in the morning, *I earned this, just tonight*, it'll sound like you. It isn't. That's the voice from the yard, and it's whispering because it knows a tired man is the easiest one to sell.
+
+![](images/illustrations/bed-devil-whispers.png){.illustration width=80%}
+
 The house was quiet before he moved in. It will be again.
 
 Under the stress, the boredom and the sleep sits a quieter reason.
@@ -65,3 +69,5 @@ Under the stress, the boredom and the sleep sits a quieter reason.
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). Trimmed from about 1,050 words to about 620. LIES, in the reader's words: 'I'm just bored. And I can't sleep without it.' Previous text is saved whole in editorial/PARKING.md. Parked: David's idle evening (A City Without Walls tells David once); 'It clears my head' (moved to After a Bad Day as 'I need it to function'); the morning shower; the debt collector (picture diet); the first-week-of-a-streak paragraph; Psalm 4:8; the 'lift you out of today' paragraph and the willpower condition from 'Energy'. Kanojia is identified again in place. 'At ten years old you were out cold before your mother shut the door' restates the Introduction's line instead of pointing back to it. Drawing no longer used: bed-debt-collector. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): He bangs (was 'tapping' and 'banging' in one chapter). Facts held to the chapter's own honest standard: 'It's only him going quiet after his dinner' denied ordinary sleepiness, now 'But you slept without it for years'; 'Most men are soon sleeping' became 'Many men say they're soon sleeping'. Kanojia no longer seems to contradict what he said one chapter earlier ('isn't strong emotion' cut). Third 'you're free to' in three chapters dropped; 'Nobody's guarding it' stays. By ear: the lie restated under the two headings that carried it; 'without a thought of it' given its noun; the pet named in the last line. 'Boredom is a state of mind' (abstract opener) cut. The motel stranger became the reader ('You're wide awake at one'). Idioms made plain: 'out cold', 'short with', 'filed under'. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
+
+<!-- 2026-12-03 PROOF LOOP (James: a 3 AM win after stress; 'would really like to see that image: being in your bed, 3am, on your phone, and the devil like a ghost whispering in your ear'). Drawing bed-devil-whispers (tools/draw_devil.py, draw_3am) and one short paragraph tying it to the voice from the yard. Not quoted back to James. -->
