@@ -1,6 +1,6 @@
 # The Back Door {#the-back-door}
 
-"Fine. No porn. But the hand on its own is natural."
+The Liar has a back-door line, and it sounds like you. *Fine. No porn. But the hand on its own is natural.*
 
 Nearly every man has stood here. He quits the screen, and he's proud of it. He keeps the hand.
 
@@ -8,27 +8,27 @@ He says it like this. "I'm jerking off, but at least I'm not watching porn."
 
 Listen to that sentence. Nobody says "at least" about a thing he's glad of. He says it about a thing he's defending.
 
-What changed in the back room upstairs? Nothing. The Little Monster, your own craving, got his dinner. He can't tell a banquet from a sandwich, and he'll bang just as loud tomorrow.
+What changed in the back room upstairs? Nothing. The Little Monster, your own craving, got his dinner. The pest can't tell a banquet from a sandwich, and he'll bang just as loud tomorrow.
 
 ## The film {-}
 
 The lie about the hand is different from the lie about the screen. About the screen you were told, "This is exciting." About the hand you were told, "This is nothing." Natural. Free. Maintenance, like trimming your nails.
 
-Don't take this book's word that it's something. Check what's playing behind your eyes while it happens.
+Don't take this book's word for it. Think back to the last time, and ask what was playing behind your eyes.
 
 Almost always, it's a woman. That's a film, and you're the director. Porn is the same film, shot by somebody else and turned up brighter. One plays on a screen. The other plays inside your skull.
 
 ![](images/illustrations/worlds-lies-same-film.png){.illustration width=80%}
 
-One man rolls his own cigarettes, and another buys them by the carton. It's the same leaf.
+One smoker rolls his own. Another buys a carton. It's the same tobacco.
 
 ![](images/illustrations/back-door-rolled-and-factory-cigarettes.png){.illustration width=80%}
 
-So the hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself. Ask how often it's ever happened with no film at all, and you have your answer.
+So the hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself. Has it ever happened with no film at all? You know the answer. You don't need to test it.
 
-Now ask who's in it. Be honest. It's rarely your wife. And on the rare night it is your wife, the film gets you and she doesn't.
+Now ask who's in it. Be honest. It's rarely your wife. And on the rare night it is your wife, it's still a picture of her, and the real woman gets none of it.
 
-If you're single, it's still a grown man giving his heat and his evening to a woman who doesn't know his name. She'll never give a thing back. It's a bad trade, made alone in the dark.
+If you're single, it's still a grown man giving his desire and his evening to a woman who doesn't know his name. She'll never give a thing back. It's a bad trade, made alone in the dark.
 
 ![](images/illustrations/worlds-lies-simping-alone.png){.illustration width=80%}
 
@@ -36,15 +36,15 @@ If you're single, it's still a grown man giving his heat and his evening to a wo
 
 The men who defend the hand have one fair point, and this book grants it. The Bible never mentions masturbation by name. If you were hoping for a verse that says "you shall not", there isn't one.
 
-Jesus didn't need to name the act. He went behind it. In his Sermon on the Mount he said that "everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." He put the sin in the look and the thought, and that's where the film plays.
+Jesus didn't need to name the act. He went behind it. In the Sermon on the Mount, his famous teaching on a hillside, he said that "everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." He put the sin in the look and the thought, and that's where the film plays.
 
-If you don't believe, drop the verse and keep the chain. The hand needs the film. The film is porn. And porn is the thing you just quit.
+If you don't believe, drop the verse and keep the chain. The hand needs the film. The film is porn. And porn is the very thing you meant to leave.
 
 ![](images/illustrations/film-the-chain.png){.illustration width=80%}
 
 ## The door he left open {-}
 
-A memory wears thin. So you go shopping for a stronger film, and you know exactly where it's kept.
+The film is only a memory, and a memory wears thin. So you go shopping for a stronger film, and you know exactly where it's kept.
 
 That's how the man who quit the screen ends up back at it. He locked up one room and left the next one wide open. Now he's shocked to find himself carrying the same old dinner up the stairs.
 
@@ -54,9 +54,9 @@ That's how the man who quit the screen ends up back at it. He locked up one room
 
 "But it's only me now. Nobody else is hurt."
 
-Then look at the one man who is. His evenings go to it. His word goes, every time he says "never again".
+Then look at the one man who is. His evenings go to the hand. His word goes, every time he says "never again".
 
-And look at what the hand teaches. A body learns that desire is something to dump fast, alone, with nobody to answer to. A man practices that for years. Then he marries, and the lesson comes along on the honeymoon.
+And look at what the hand teaches. A body learns that desire is something to dump fast, alone, with nobody to answer to. A man practices that for years. Then he marries, and the lesson may come along. The good news is that a body can learn something better, and it starts the day the feeding stops.
 
 The world calls this self-love. It's an odd kind of love that needs the door locked and leaves you feeling worse.
 
