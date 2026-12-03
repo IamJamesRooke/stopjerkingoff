@@ -1,10 +1,10 @@
 # The One-Way Mirror {#the-one-way-mirror}
 
-*I'm only watching. Nobody gets hurt.*
+*I'm only watching. Nobody gets hurt.* That's the Liar's line, in your own voice.
 
 Here's a picture from before the internet: the peep show. It was a row of small booths in a back-street shop. A man dropped coins in a slot, and a window opened onto a woman on the other side of one-way glass. He could see her. She couldn't see him. When the coins ran out, the window closed. Men paid, stepped in, and did their business in the dark.
 
-Now suppose you find out she wasn't there by choice. Somebody forced her. Every man in those booths was getting off on a crime.
+Now suppose you find out she wasn't there by choice. Somebody forced her. Every man in those booths was paying to watch a crime.
 
 What should happen to those men? Your gut answers before you can stop it. It says men like that deserve to die.
 
@@ -18,7 +18,7 @@ Then they never should have walked in.
 
 You just passed sentence. Now look at your own booth. You can't check either. The only difference is a screen instead of a mirror.
 
-That's what the Bible means when Paul, the apostle, writes that "the wages of sin is death." It's a verdict, and you just reached it yourself, about men doing what you do. It isn't a call to round anybody up. "Deserve to die" was your gut talking, not this book. Nobody should hurt those men, and you shouldn't hurt yourself.
+That's what the Bible means when Paul, the early Christian leader, writes that "the wages of sin is death." Wages are what a man earns. It's a verdict, and you just reached it yourself, about men doing what you do. It isn't a call to punish anybody. "Deserve to die" was your gut talking, not this book. Nobody should hurt those men, and you shouldn't hurt yourself.
 
 Paul doesn't stop at the verdict. His sentence goes on: "but the free gift of God is eternal life in Christ Jesus our Lord." The verdict is real, and so is the pardon. The pardon has one door. You ask, and it's free. You don't clean up first. But nobody asks for a pardon for something he calls harmless. A man who's still telling himself nobody gets hurt never gets as far as asking.
 

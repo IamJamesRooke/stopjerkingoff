@@ -2,7 +2,7 @@
 
 # The File on You {#the-file-on-you}
 
-The flesh supplies the itch. The world supplies the reasons to scratch it.
+The flesh, your own appetite, supplies the itch. The world supplies the reasons to scratch it.
 
 Most men would swear nobody's selling them anything. *It's my own choice. I choose what I look at.*
 
@@ -16,7 +16,7 @@ Picture the Liar at work. Forget the pitchfork and the flames. Picture a clerk i
 
 He pulls yours. He reads what you looked at last Tuesday at one in the morning. He knows your weak hour: Sunday night, when the week ahead sits on your chest. He knows which faces stop your thumb and which ones you scroll right past.
 
-So he builds your bait. Not bait for men in general. Bait for you. He sets it where you'll walk past it, at the hour you'll be weakest, and he waits.
+So he builds your bait. Not bait for men in general. Bait for you. He picks the spot where you'll walk past it, at the hour you'll be weakest, and he waits.
 
 Now picture him doing that for every man on earth. Billions of files, every night, each one cut to fit. Even the Liar would need help.
 
@@ -28,7 +28,7 @@ He's got it. He has a whole industry of helpers.
 
 The picture that stops your thumb on the feed isn't there by luck. Neither is the video that starts playing on its own at midnight. Putting it in front of you is a job. Somebody has that job, with a desk and a salary.
 
-The porn site, the dating app and the feed all earn the same way. They earn more the longer you stay. So every extra minute of yours is somebody's target for the quarter.
+The porn site, the dating app and the feed all earn the same way. They earn more the longer you stay. So every extra minute of yours is money to somebody.
 
 In 2017 the head of Netflix told his investors who the real competition was. Sleep.
 
@@ -40,31 +40,31 @@ In 2019 researchers checked more than twenty thousand porn sites. More than nine
 
 Then a machine reads the file, tries one thing after another on millions of men, and keeps whatever held them longest.
 
-You think you're choosing. Mostly, you're being served.
+You still choose. But the menu was written for you.
 
-Back in the house, it comes to this. You know the Little Monster's menu. They know it better. They run a whole kitchen across town, cooking for him, and they deliver to your door all night.
+Back in the house, it comes to this. You know the Little Monster's menu. They know it better. They run a whole kitchen across town, cooking for the Little Monster, and they deliver to your door all night.
 
 ![](images/illustrations/data-scientists-the-kitchen.png){.illustration width=80%}
 
 ## Who's behind it {-}
 
-The Bible says plainly who runs the sales pitch. Paul, the early Christian leader, called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says his work is to blind minds.
+The Bible names who's behind the sales pitch. Paul, the early Christian leader, called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says his work is to blind minds.
 
 Blind is the word. The Liar doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying.
 
-Some preachers have a line about him. He doesn't need to destroy a man if he can distract him. A sedated man builds nothing, leads nobody and threatens nothing.
 
-Jesus had a name for the devil too, and his friend John wrote it down. Some men wanted Jesus dead, and Jesus told them whose work that was. The devil's. Then Jesus said, "When he speaks a lie, he speaks on his own; for he is a liar, and its father." The lie is the one thing he ever made.
 
-That explains the clerk's last trick. He has no key to your house, and he can't climb your stairs. So he stands in your yard, under your window, with your file open, and throws his voice like a ventriloquist.
+Jesus had a name for the devil too, and his friend John wrote it down. Some men wanted Jesus dead, and Jesus told them whose work that was. The devil's. Then Jesus said, "When he speaks a lie, he speaks on his own; for he is a liar, and its father." Lies are his own work.
+
+That explains the clerk's last trick. He has no key to your house, and he can't climb your stairs. So he stands in your yard, under your window, with your file open, and throws his voice, the way a ventriloquist makes a puppet seem to talk.
 
 He isn't guessing what to say. He's reading from the file. So the line shows up at your weak hour, about the thing you'd pick, in the words you'd use. That's why it fits so well, and that's why you took it for your own. *It's my own choice.*
 
 ![](images/illustrations/file-reads-under-your-window.png){.illustration width=80%}
 
-The Little Monster is his pet, and look how he keeps it. He's got a whole kitchen cooking for that pet, and he can't carry one plate. He makes money off the dinner and still talks you into carrying it up. Some owner.
+The Liar treats the Little Monster like his pet, and look how he keeps it. His helpers run the kitchen. He can't carry one plate himself. He still talks you into carrying it up. Some owner.
 
-If you don't believe in a devil, the name still fits. Follow the money. The engineers don't have to believe in him either. They only have to hit their numbers, and their numbers go up every time you feed the Little Monster.
+If you don't believe in a devil, the name still fits. Look at who gets paid. The engineers don't have to believe in him either. They only have to meet their goals, and their numbers go up every time you feed the Little Monster.
 
 ## What it means {-}
 
@@ -76,11 +76,9 @@ First, go easy on yourself. You weren't weak. You were outnumbered. You carried 
 
 Second, their whole machine runs on one thing they can't make. They can cook the dinner and bring it to the door. They can't carry it up the stairs. Somebody in the house still has to believe the pitch and pick up the plate. That's you.
 
-A lie only works while you believe it. Once you see it, that lie is finished. The old liar will write another, and you'll see through that one too.
+A lie only works while you believe it. Once you see it, that lie is finished. The Liar will write another, and you'll see through that one too.
 
-So listen to what you were sold. Start with the sentence under everything the screen says.
-
-*Nobody gets hurt.*
+So listen to what you were sold. Start with the sentence under everything the screen says: nobody gets hurt.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). This chapter now merges The World's Lies and The Devil's Data Scientists under a new title, The File on You, and opens the part. ONE LIE, in the reader's words: 'It's my own choice. I choose what I look at.' Dr. Scratchmore gets one beat here (picture diet: this is his home). Kept from James's 11-28 theme: the devil's world wants you sedated; he needn't destroy a man he can distract; follow the money for the non-believer. Previous text of both files is saved whole in editorial/PARKING.md. Not carried over: Colossians 2:8 epigraph; 'the prince of this world' (John 12:31); the Netflix engineers' four-in-five figure; 'bait cut to fit' (the bottle, the bet); the island paragraph; the name 'Big Monster' is not re-explained here (The Empty House holds the map).
 SOURCES: 1 John 5:19 and 2 Corinthians 4:4 (WEB, the quoted words verbatim). The source notes for the Netflix, porn-site and YouTube figures are carried over below from the two old files; check each against its page before print. -->
