@@ -12,13 +12,13 @@ He says it at twenty, and he means it. At twenty-five he's watching it. He never
 
 ## Whatever you repeat goes stale {-}
 
-The memory that worked last month doesn't work this month. The video that shocked you last year bores you now. The same meal keeps the Little Monster quiet for less time. Upstairs he bangs sooner, and you carry up something stronger. He bangs for something stronger.
+The memory that worked last month doesn't work this month. The video that shocked you last year bores you now. The same meal keeps the Little Monster quiet for less time. Upstairs he bangs sooner, and you carry up something stronger.
 
 ![](images/illustrations/moving-line-shoves-the-plate.png){.illustration width=80%}
 
 Porn is built on this. It never runs out of new. A man can chase "a bit more" for hours, tab after tab, and finish emptier than he started.
 
-Screwtape, the senior devil in C.S. Lewis's book of letters, hands his pupil the recipe: "An ever increasing craving for an ever diminishing pleasure is the formula." He didn't invent the wearing out. He just counts on it.
+Screwtape, the senior devil in C.S. Lewis's book of letters, writes to his nephew, a junior devil, and hands him the recipe: "An ever increasing craving for an ever diminishing pleasure is the formula." He didn't invent the wearing out. He just counts on it.
 
 So the line creeps. First it's a daydream you barely notice. Then a memory. Then a woman you actually know, someone at work or a friend's wife. Then a picture on the phone. Then porn, and then harder porn. Your order may be different. The direction isn't.
 
