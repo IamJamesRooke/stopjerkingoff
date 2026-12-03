@@ -16,7 +16,7 @@ Now ask why. Would you press a button to have never tasted steak? To have never 
 
 So part of you already knows. The pest doesn't belong up there.
 
-There's no button. You don't need one. One decision does the same job, and you make it near the end of this book.
+There's no button. You don't need one. One plain No does the same job, and you'll be glad to say it near the end of this book.
 
 ## A trap, not a choice {-}
 
@@ -26,19 +26,19 @@ Sure, you choose each time. You lock the door. You pick up the phone. But you ne
 
 Here's what gives the trap away. No man in it wants his son in it.
 
-Ask any man in it if he'd start again. Not a chance. And tonight that same man will do it anyway. Nobody's making him. He'll tell you he just can't stop.
+Ask a man in it if he'd start again. Not a chance. And tonight that same man will do it anyway. Nobody's making him. He'll tell you he just can't stop.
 
 ## You already know how to stop {-}
 
-He's wrong about that. Stopping was never the problem.
+That man is wrong about one thing. Stopping was never the problem.
 
 You stop every time you finish. For the next sixty seconds you're the most committed quitter on earth.
 
 If stopping were the hard part, you'd be done. You've stopped a thousand times.
 
-The trouble comes later. Day three. Day thirty. Day three hundred. You're dead on your feet, or the house is empty for the weekend, and upstairs the banging starts. Then a voice from out under the window speaks up, sounding just like you. "Just this once." Once becomes twice, and you're staring at the ceiling again.
+The trouble comes later. Day three. Day thirty. Day three hundred. You're exhausted, or the house is empty for the weekend. Upstairs, the banging starts. Then a voice from out under the window speaks up, sounding just like you. "Just this once." Once becomes twice, and you're staring at the ceiling again.
 
-Some men don't make it to day three. A nineteen-year-old from a strict Christian home wrote about his first time: "I vowed never to do that again, only to find myself searching for a secret place after a couple of hours."
+Some men don't make it to day three. A nineteen-year-old from a strict Christian home wrote about it. In his words: "I vowed never to do that again, only to find myself searching for a secret place after a couple of hours."
 
 "How do I stop?" was the wrong question. You're a champion at stopping. The real question is why that voice wins, every time.
 
@@ -54,9 +54,9 @@ The same voice painted that picture for you. And the picture's wrong. Banging th
 
 If you've tried and failed a hundred times, the picture looks proven. One man wrote that he had failed so often he sometimes wondered whether God's grace for him had run out. Grace means kindness you haven't earned.
 
-It hasn't. Jesus told a story about a man who failed that badly. It's the one people call the prodigal son, and you don't have to believe to follow it. A son blew his whole inheritance and ended up feeding pigs, so hungry he eyed their slop. In that pigsty he came to himself. He got up and started home. While he was still a long way off, his father ran down the road to meet him.
+It hasn't run out. Jesus told a story about a man who failed that badly. It's the one people call the prodigal son, and you don't have to believe to follow it. A son blew his whole inheritance and ended up feeding pigs, so hungry he eyed their slop. In that pigsty he came to himself. He got up and started home. While he was still a long way off, his father ran down the road to meet him.
 
-You're not a hopeless case. Every streak you ever held, three days or ninety, proves you're strong enough. Losing it proves strength was never the problem. Fear was.
+You're not a hopeless case. Every streak you ever held, three days or ninety, shows you can stop. Losing it shows stopping was never the problem. The voice's lie was, and the fear it planted.
 
 ## No scares, no superpowers {-}
 
@@ -64,15 +64,15 @@ Fear is what keeps you here, so this book won't add any. No horror stories about
 
 Nobody's selling superpowers either. No deeper voice, no glowing skin, no women turning their heads. You get something plainer. You get your evenings back, and your attention, and your word.
 
-One caution, and it's not a scare. A book isn't a doctor, and nobody has tested this method in a clinic. If you have thoughts of harming yourself, see a doctor or a counselor now. Do the same if this began with something done to you as a child. Do the same if your urges frighten you, or pull you toward anything illegal. Read this book with their help. You're not beyond help.
+One caution, and it's not a scare. A book isn't a doctor, and nobody has tested this method in a clinic. If you have thoughts of harming yourself, if this began with something done to you as a child, or if your urges frighten you or pull you toward anything illegal, see a doctor or a counselor now, and read this book with their help. You're not beyond help.
 
 ## Nothing to lose {-}
 
 So read on, and question everything, this book included. Start with one question. If you enjoy it so much, why does your stomach tighten at the words "never again"?
 
-Here's the worst that can happen. You finish the book, shrug, and pick up the phone. You're out five hours.
+Here's the worst that can happen. You finish the book, shrug, and go on as before. You're out five hours.
 
-The fear may grow for a chapter or two. Some men put the book down halfway, because they sense that if they keep reading, they'll have to stop. Don't be one of them. That flutter is only the old lies. A liar starts sweating when somebody checks his story.
+The fear may grow for a chapter or two. Some men put the book down halfway, because they sense that if they keep reading, they'll have to stop. Don't be one of them. That flutter is only the old lies. A liar gets nervous when somebody checks his story.
 
 So how do you throw the pest out? It starts with the strangest promise anyone has made you about this.
 

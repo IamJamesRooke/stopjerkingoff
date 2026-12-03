@@ -6,7 +6,7 @@ That's the normal way. It drops you at the foot of a mountain and drags you up b
 
 ![](images/illustrations/easy-method-foot-of-the-mountain.png){.illustration width=80%}
 
-This way starts with relief. Like a man who walks out of the doctor's office with the all-clear and wants to hug the parking attendant.
+This way starts with relief. Like a man whose doctor just told him he's healthy, and who wants to hug the first stranger he sees.
 
 How? It won't make you stronger. It won't make you more disciplined. It changes one thing: how you see the habit.
 
@@ -16,7 +16,7 @@ Don't take my word for it. Pick up one lie and turn it over.
 
 It does feel like a reward. A rotten day, a locked door, and the knot in your shoulders lets go. Case closed?
 
-Ask what that knot was. Part of it was the day. Part of it was the Little Monster, banging on the floor since lunch.
+Ask what that knot was. Part of it was the day. Part of it was the Little Monster, the craving upstairs, banging on the floor since lunch.
 
 You fed him, and the banging stopped. That was the whole reward. The day is still there, and so is the email you didn't answer.
 
@@ -36,15 +36,15 @@ It sounds sensible. A few men do get free this way. Most end up where one man on
 
 It fails for two reasons.
 
-**One. Guilt and fear send you back to it.** What does a man do when he feels ashamed and worthless? He looks for comfort. And where has he trained himself to find it?
+**First, guilt and fear send you back to it.** What does a man do when he feels ashamed and worthless? He looks for comfort. And where has he trained himself to find it?
 
-That's why the scare videos and the sermons that rattled the windows never freed you. They scared you, and a scared man reaches for his comfort. Tell a man the habit is ruining him, and you've handed him one more reason to use it tonight.
+That's why the scare videos and the lectures never freed you. They scared you, and a scared man reaches for his comfort. Tell a man the habit is ruining him, and you've handed him one more reason to use it tonight.
 
-**Two. Every reason to stop makes stopping harder.** Tell a boy he can't have the cookie, and the cookie doubles in size.
+**Second, every reason to stop makes stopping harder.** Tell a boy he can't have the cookie, and the cookie doubles in size.
 
 ![](images/illustrations/easy-method-the-cookie.png){.illustration width=80%}
 
-Your reasons work the same way. They say you *ought* to give something up. So you go on believing there's something to give up. A comfort. A treat. An old buddy. You feel like a kid dragged out of the candy store by his ear.
+Your reasons work the same way. They say you should give something up. So you go on believing there's something to give up. A comfort. A treat. An old buddy.
 
 ## Three questions {-}
 
@@ -56,7 +56,7 @@ In their place, look straight at what you do and ask three questions.
 2. **Do I actually enjoy it?**
 3. **Why am I doing this to myself?**
 
-Start with the first. What's the habit doing for you? Nothing. The porn does nothing. The hand does nothing. Don't take my word for it. Judge it by your own nights. Once the answer is nothing, the other two answer fast. Do you enjoy it? Ask yourself ten minutes after. Why do it? Because you believed a lie.
+Start with the first question. What's the habit doing for you? Nothing. The porn does nothing. The hand does nothing. Judge it by your own nights. Once the answer is nothing, the other two answer fast. Do you enjoy it? Ask yourself ten minutes after. Why do it? Because you believed a lie.
 
 Get that exactly right. This isn't the old line that the costs are bigger than the benefits. Every man knows that already, and it has never helped him. There are no benefits.
 
@@ -66,22 +66,14 @@ Yes, the finish feels good. Bait always does. You'll see the hook under it.
 
 ![](images/illustrations/easy-method-bait-and-hook.png){.illustration width=80%}
 
-Then there's everything else it's supposed to give you.
-
-- The relaxation.
-- The stress relief.
-- The "release".
-- The thrill of something new.
-- The feeling of being wanted.
-
-Each one is a tight shoe. The relief is only the pinch stopping. Each one gets a chapter of its own, and so do the bargains, the "at least it's not porn" kind. So does lust, the bigger appetite behind the habit.
+Then there's everything else it's supposed to give you: the relaxation, the stress relief, the so-called release, the thrill of something new, the feeling of being wanted. Each one is a tight shoe. The relief is only the pinch stopping. This book takes them apart one at a time, along with the bargains, the "at least it's not porn" kind, and lust itself, the bigger appetite behind the habit.
 
 ## What to do tonight {-}
 
 Tonight, do three things. None of them is "try harder".
 
 1. **Call off the war.** No quitting while you read: no vows, no streaks, no cutting down. Add one thing tonight. Stop hating yourself. It never helped once.
-2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, go up with your eyes open. Notice who's giving the orders. Anything that hurts another person stops today.
+2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, don't hate yourself for it. Notice who's giving the orders, and keep reading. Anything that hurts another person stops today.
 3. **Keep reading, in order.** The length costs you nothing, because nobody asks you to stop before the end. An hour a night finishes it in under a week, but a chapter or two a day is plenty.
 
 However often he bangs, keep reading.

@@ -2,13 +2,13 @@
 
 You've thrown out your Little Monster before, that urge you can't seem to shake.
 
-He's your own craving, that scrawny pest in the back room upstairs. He can't talk. All he does is bang on the floor until you carry his dinner up, and every time you give in, that's the plate.
+He's your own craving, that scrawny pest in the back room upstairs. He can't talk. All he does is bang on the floor until you carry his dinner up, and every dinner you carry up is a plate.
 
 Maybe it went like this. You got scared, or sick of yourself, and this time you meant it. You deleted the apps. You blocked the sites. If you pray, you confessed it, and felt clean for the first time in months.
 
 ![](images/illustrations/empty-house-deleting-the-apps.png){.illustration width=80%}
 
-Three weeks went by. Then came one bone-tired Tuesday, and by midnight you were back. Worse than before, plate after plate, as if he had missed meals to make up.
+Three weeks went by. Then came one bone-tired Tuesday, and by midnight you were back. Worse than before, plate after plate, as if he were making up for lost meals.
 
 So you told yourself, "I've quit before. It never lasts. I just don't have the willpower."
 
@@ -16,7 +16,7 @@ The conclusion is wrong. And a good picture of that Tuesday is two thousand year
 
 ## Swept, and empty {-}
 
-Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life.
+Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life, and he aimed it at people who cleaned up their lives and never let God in.
 
 The spirit leaves a man and wanders through dry, empty country, looking for somewhere to rest. It finds nothing. So it heads back to the man it left, its old house.
 
@@ -40,7 +40,7 @@ Throw him out by force, and he doesn't go far. He sits down on the front step an
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-On the first tired Tuesday he slips back in, hungrier than before. Those are your seven worse spirits: more plates to carry.
+On the first tired Tuesday he slips back in, hungrier than before. In the story, seven worse spirits move in. For you, it's more plates to carry, and they look like this:
 
 - The feed, where every third square is a woman on a beach towel.
 - The old scenes, rerun in your head.
@@ -52,7 +52,7 @@ No wonder it feels unbeatable. No wonder you decided the fault was in you.
 
 ## It was never your willpower {-}
 
-Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room, with no reach at all. You could punt him like a football, halfway down the field.
+Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room, with no reach at all. You could kick him across the room like a football.
 
 ![](images/illustrations/empty-house-punt.png){.illustration width=80%}
 
@@ -68,9 +68,7 @@ You don't need willpower to stay away from something you don't want.
 
 Open the fridge and smell milk that went sour three weeks ago. You don't stand there gritting your teeth. You don't count the days since your last glass. You pour it down the sink and forget it. No struggle at all, because you don't want it.
 
-Willpower is what you reach for when part of you still wants the thing. And part of you did. Every time you quit, you believed you were giving something up: a comfort, a reward. So every day without it felt like a day of going without. Nobody can live like that forever.
-
-Believe that quitting is a sacrifice, and your willpower is bound to break. That isn't weakness. It's the lie at work. You confess, resolve, fail, and go around again. Confessing was never the mistake. You never ran short of will. You spent it all holding yourself back from a thing you still believed was good.
+Willpower is what you reach for when part of you still wants the thing. And part of you did. Every time you quit, you believed you were giving something up: a comfort, a reward. So every day without it felt like a day of going without, and your willpower was bound to break. That isn't weakness. It's the lie at work. You confess, resolve, fail, and go around again. Confessing was never the mistake. You never ran short of will. You spent it all holding yourself back from a thing you still believed was good.
 
 ## Nothing to come back to {-}
 

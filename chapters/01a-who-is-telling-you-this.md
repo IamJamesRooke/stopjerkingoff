@@ -8,21 +8,19 @@ When I got my first girlfriend, I couldn't finish with her. My body had been tra
 
 It cost me five relationships. Three girlfriends, a fiancée and a wife.
 
-Then I went the other way. I chased woman after woman, just to raise my number. When I liked one, I checked for her texts all day. To calm my nerves, I kept twelve others talking as backups. That's not a man with options. That's a man with thirteen ways to be anxious.
+Then I went the other way. I chased woman after woman, just to add to my count. When I liked one, I checked for her texts all day. To calm my nerves, I kept twelve others talking as backups. That's not a man with options. That's a man with thirteen ways to be anxious.
 
 ![](images/illustrations/who-thirteen-ways-to-be-anxious.png){.illustration width=80%}
 
 Then I started paying for sex. I wasn't lonely. I wanted one thing, and once I got it, I lost interest in the woman.
 
-Men who pay have a saying. You don't pay her for the sex. You pay her to leave. I used to think that was clever.
-
-Now I hear a man talking about a human being like a rental car. She was a person. The habit taught me to forget it.
+I treated her like a rental car: pay, drive, hand back the keys. She was a person. The habit taught me to forget it.
 
 And I never got what I thought I was buying.
 
 ## Men are sedated {-}
 
-What was I using it for? To go numb. Lust was my sedative, the thing I took to feel nothing. It never gave me calm. It switched me off for ten minutes, and I came back to the same life. It wasn't my only one. Look at one ordinary evening.
+What was I using it for? To go numb. Lust was my sedative, the thing I took to feel nothing. It never gave me calm. It switched me off for ten minutes, and I came back to the same life. Lust wasn't my only sedative. Look at one ordinary evening.
 
 A man comes home tired and pours a drink to take the edge off. Dinner's a burger and fries out of a paper bag, then a whole sleeve of cookies. He games till his eyes sting. He scrolls in bed for an hour. He finishes on a porn site.
 
@@ -34,7 +32,7 @@ Every one of those is sold as taking the edge off. But that edge is what gets a 
 
 I couldn't clear every drug off that list. I wanted to be free of one, the one that had cost me the most. Lust.
 
-Willpower failed me for years. Then a free book, [*The Easy Peasy Way to Quit Porn*](https://easypeasymethod.org/), kept me off porn for almost a year. That book borrowed its method from Allen Carr, an Englishman who taught smokers to quit without a fight. I went back to the habit, because I didn't do what the book said. That's on me, not the book.
+Willpower failed me for years. Then a free book called *The Easy Peasy Way to Quit Porn* kept me off porn for almost a year. That book borrowed its method from Allen Carr, an Englishman who taught smokers to quit without a fight. I went back to the habit, because I didn't do what the book said. That's on me, not the book.
 
 I wanted a book like it that went past porn to lust itself. I couldn't find one. So I made this one, for one reader. Me.
 
@@ -48,9 +46,9 @@ That's enough about me.
 
 The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you. When you hear God or sin mentioned, take it as your conscience talking.
 
-If you're a Christian, hear one verse early. Romans is a letter in the New Testament, and Romans 8:1 begins, "There is therefore now no condemnation to those who are in Christ Jesus." In plain words, God isn't out to crush a man who trusts Jesus. That's mercy, not permission. When this book says "sin", it's telling you the truth. It isn't beating you.
+If you're a Christian, hear one verse early. Romans is a letter in the New Testament, and Romans, chapter eight, verse one, begins, "There is therefore now no condemnation to those who are in Christ Jesus." In plain words, God isn't out to crush a man who trusts Jesus. That's mercy, not permission. When this book says "sin", it's telling you the truth. It isn't beating you.
 
-Now back to the Little Monster, the pest in the back room who only bangs. If he does nothing for you, why has every try at throwing him out failed?
+The Little Monster is the pest in the back room who only bangs. If he does nothing for you, why has every try at throwing him out failed?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART ONE (James: outline first, 'nothing is sacred', 'If we can cut stuff about me, BETTER'; he approved the outline in editorial/OUTLINE-NEXT.md and trusted the calls). Trimmed from about 900 words to about 520. Kept: the short record that earns 'no benefits at all', 'You pay her to leave' (She's Real calls back to it), 'Men are sedated' as the engine, why the book was made, the Carr credit in one line, the note for believers and non-believers. Cut to editorial/PARKING.md with the whole previous text: the school dance, 'several times a day', the swiping and sexting, 'paying seemed more honest' and 'cheaper, too, and faster' (never confirmed by James), the weed pen and the betting app, the 'rigged against him' line, the long method-credit section, Romans 12:2. STILL UNCONFIRMED by James: whether 'three relationships, an engagement and a marriage' is five things or three. The book must not say or imply the narrator is already free, or a Christian. Scripture (World English Bible): Romans 8:1 (first half). Earlier history of this file is in git. -->
 
