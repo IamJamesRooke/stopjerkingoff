@@ -97,6 +97,8 @@ The world sells them. You repeat them, and you add a few of your own. But somebo
 
 He's out in the yard, under your window. The Bible calls him the devil. Jesus called him a liar and the father of lies. He has no key to your house and no hands in it. All he's got is a voice.
 
+And he's nothing to look at. He's a soft, flabby slob in a T-shirt two sizes too small, his gut hanging out the bottom, orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the scariest thing about him.
+
 So he throws it. You've seen a ventriloquist. He's the man on stage with a puppet on his knee. He talks without moving his lips, and the puppet seems to speak. The devil does that trick on you. His voice comes up through your window and lands in your head, sounding just like you. It says, *Go on. You've earned it. Just tonight.*
 
 The devil writes the first draft. You sign it.
@@ -243,3 +245,5 @@ SOURCES (Introduction): every quote below is from the research files; check each
 
 <!-- 2026-12-02 ONE GESTALT (James lifted the lock: 'Everything from start to end must be one gestalt'). The Introduction now sets up what the book delivers. Added 'Who's doing the talking': the devil as father of lies and ventriloquist under the window, with no key and no hands; the skeptic's line; the pet; 'The pet bangs. The devil talks. You carry the plate.'; he writes, you sign. Added to 'Put down the sword': the swept, empty house in one paragraph (force him out while you still believe he pays rent, and he waits on the front step). 'While you read' now previews the final No: one No out loud to the voice, plate down, carry him out the front door, he bangs and rings the phone outside and starves. 'Part of you believes a lie' became 'you believe a lie' (no second liar). The rules gained 'listen for the sentence that sent you up the stairs'. The closing scene gained the devil writing tomorrow night's line. Everything else, including James's lines and the menu, is untouched. -->
 <!-- 2026-12-02 SERMON-NOTES PANEL (four cold lenses: Boss/Performer, Steady One/Pastor/Children, Analyst/Skeptic/Second-Language, Listener/Accuser; reports in /mnt/project-files/editorial/gestalt/review/). Fixes applied where two or more lenses agreed or the Pastor or Accuser flagged; see CHANGES in that folder. -->
+
+<!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->

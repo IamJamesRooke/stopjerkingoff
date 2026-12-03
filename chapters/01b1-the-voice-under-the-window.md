@@ -33,7 +33,7 @@ Think of a ventriloquist, the stage act with a puppet on his knee. He talks with
 
 His whole act depends on one thing: you never look out the window. Catch his lips moving, and that lie is finished. He has to start another.
 
-And when you finally look, you may laugh. The voice sounded so sure of itself. Out in the yard stands a flabby slob in a T-shirt two sizes too small, his gut hanging out, orange snack dust on his fingers. He wipes them on his shirt between lines. That's who's been telling you how to live.
+And when you finally look, you may laugh. The voice sounded so sure of itself. Out in the yard stands that same slob, gut hanging out of his shirt, wiping snack dust on it between lines. That's who's been telling you how to live.
 
 Don't believe in a devil? Then just call the voice a liar. The lines are false either way. Test one against your own nights. Did *just tonight* ever stay just tonight?
 
@@ -78,3 +78,5 @@ SOURCES: John 8:44 is given as sense only ('a liar and the father of lies'); the
 <!-- 2026-12-02 ONE GESTALT: the Introduction now introduces the devil and explains the ventriloquist, so this chapter draws the full map without re-explaining the trick; the skeptic's line is varied ('call him the Liar' is said in the Introduction). -->
 
 <!-- 2026-12-03 (James: 'it is a funny idea that a disgusting cheetoh dust stained soyjak is the one telling you to do degenerate shit'; the devil is being redrawn as a slob who casts a big shadow). One short paragraph to match the picture; no brand names. -->
+
+<!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->

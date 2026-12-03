@@ -40,7 +40,7 @@ Whatever it was, do three things, in this order.
 
 The forums call it a "relapse". The word burns in like a cattle brand. It turns one stupid act into an identity. What happened is smaller. You slipped.
 
-And now the devil changes his act. He's where he's always been, out in the yard under your window. The slip was yours, not his. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old liar, new costume.
+And now the devil changes his act. He's where he's always been, out in the yard under your window. The slip was yours, not his. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old slob, new line.
 
 ![](images/illustrations/slip-devil-changes-costume.png){.illustration width=80%}
 
@@ -165,3 +165,5 @@ That's everything you need for yourself. The last job is for somebody else.
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. What the pet does after a slip is now said (he bangs again for a few days; that's hunger, and he starves the same way), so the returning itch can't be read as 'back in the trap'. 'The real danger was never the fall' (clipped, it says a fall isn't dangerous) is now 'The fall is bad enough. What turns it into a month...'. The ventriloquist was touched five times; now the yard paragraph carries it once ('That's a lie' in step two, 'each one in your voice' cut, 'dressed for church' for a second costume). 'Remember the bleach' folded into step three, which it repeated; the joke forum (a reference to another chapter) parked. 'sworn off' (no oaths in this book) and 'keep to it' (no owner aloud) reworded. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'He starves the same way he did before' became 'He starves and goes out the same way he did before', so a slip lets him back in and he goes out again; the No still stands. -->
+
+<!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->

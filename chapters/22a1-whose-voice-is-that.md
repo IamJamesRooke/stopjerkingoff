@@ -18,7 +18,7 @@ You've caught him.
 
 ![](images/illustrations/devil-caught-in-the-beam.png){.illustration width=80%}
 
-Once you've seen the lips move, that lie is finished. He'll start another, and you'll catch that one too. Now he's only a little man in your yard, talking to himself. Don't answer him. Laugh at him. Thomas More, an English statesman of five hundred years ago, wrote that the devil is a proud spirit who "cannot endure to be mocked." The plain reason is as good. A lie you're laughing at has quit working.
+Once you've seen the lips move, that lie is finished. He'll start another, and you'll catch that one too. Now he's only a slob in your yard with dust on his fingers, talking to himself. Don't answer him. Laugh at him. Thomas More, an English statesman of five hundred years ago, wrote that the devil is a proud spirit who "cannot endure to be mocked." The plain reason is as good. A lie you're laughing at has quit working.
 
 Here's a second test, for the night the voice never says "you". Hold up your hand and wiggle your fingers. Now ask the devil and his pet, the Little Monster, to do it. They can't. The pet has no hands, and all he can do is bang. The devil is out in the yard, and all he can do is talk. Neither one can reach the plate, and neither has ever once done the deed. They need your hand. The devil can talk all night, and he can't carry the plate.
 
@@ -46,3 +46,5 @@ Your body, meanwhile, will do a few things nobody warned you about.
 <!-- 2026-12-02 PICTURE PASS: Wiggle test: 'The pet is shut in his room, and all he can do is pound on the floor' became 'The pet has no hands, and all he can do is bang.' He isn't shut in, and after the No he is outside; the test is meant for both times. -->
 
 <!-- 2026-12-03 (James heard a pastor: the devil tempts in the first person, 'I earned this. I...', and when you push back he gets frustrated and switches to 'you'). Already the chapter's test; added that pastors teach it too and that pushing back is what makes the voice slip. -->
+
+<!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->

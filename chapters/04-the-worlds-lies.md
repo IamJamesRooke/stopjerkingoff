@@ -12,7 +12,7 @@ So who's doing the handing?
 
 ## The clerk {-}
 
-Picture the devil at work. Forget the pitchfork and the flames. Picture a clerk in a back office, with a file on every man alive. He's a soft slob in a T-shirt two sizes too small, and he licks the snack dust off his fingers to turn the pages.
+Picture the devil at work. Forget the pitchfork and the flames. Picture a clerk in a back office, with a file on every man alive. It's the same slob from the yard, and he licks the snack dust off his fingers to turn the pages.
 
 He pulls yours. He reads what you looked at last Tuesday at one in the morning. He knows your weak hour: Sunday night, when the week ahead sits on your chest. He knows which faces stop your thumb and which ones you scroll right past.
 
@@ -131,3 +131,5 @@ No drawing yet. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'he won't carry one plate' became 'he can't carry one plate' (the devil has no hands; 'won't' implied he could). -->
 <!-- 2026-12-03: the clerk now looks like the redrawn devil (PR #22): a soft slob in a too-small T-shirt with snack dust on his fingers. One line added; matches The Voice Under the Window. -->
+
+<!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->
