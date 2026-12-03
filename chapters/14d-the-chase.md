@@ -2,19 +2,19 @@
 
 *I'm talking to real women now.*
 
-He texts one woman all day. He keeps a few more on the line, as backups. He checks his phone every ten minutes.
+He texts one woman all day. He keeps a few other women writing to him, as backups. He checks his phone every ten minutes.
 
 He'd tell you he's a man with options. He isn't. Any one of them can ruin his afternoon.
 
-If that's never been you, read on anyway. What leads him around can lead any man. His excuse is that the women are real. Ask what he's talking to them for.
+If that's never been you, read on anyway. What leads him around can lead any man. His excuse is that the women are real. Ask what he's talking to them for. The Little Monster upstairs doesn't care that the plate is a woman's yes. He eats it all the same.
 
 ## Shopping {-}
 
-You've seen him at the party. He walks in and goes straight to the women. He buys a round, and every glass goes to a woman. Ask him why, and he says, "I'm only being friendly."
+You've seen him at the party. He walks in and goes straight to the women. He buys a round, and every glass goes to a woman. Ask him why, and he says, "I'm only being friendly." The Liar wrote that line. The man signs it.
 
-Try a test. Does he buy the men a drink? A generous man is generous with everybody. This man isn't giving. He's shopping, and he knows what's on the list. It's a hit dressed up as a gift.
+Try a test. Does he buy the men a drink? A generous man is generous with everybody. This man isn't giving. He's shopping, and he knows what's on the list. It's a hit, a little jolt, dressed up as a gift.
 
-There's a quiet kind too, and there are far more of them. He has a friend who's a woman, and he's wanted her for three years. He drives her to the airport. He fixes her computer. He listens for an hour while she talks about the man she's actually seeing.
+There's a quiet kind too. He has a friend who's a woman, and he's wanted her for three years. He drives her to the airport. He fixes her computer. He listens for an hour while she talks about the man she's actually seeing.
 
 He calls it friendship. But a friend wants nothing back, and this man is keeping count. Every favor is a deposit in an account he's sure will pay out one day.
 
@@ -26,7 +26,7 @@ One of these men needs a plain word. A woman has told him no, and he's still wri
 
 Her no may have come as a slow reply, then "I'm busy this week", then silence. That's a no. Her silence is the answer. If you have to wonder, she's answered.
 
-Stop all contact today. No last message, no apology, no explanation, and no friend sent to ask. Every message since her no has frightened her a little more. Stopping is the one kind thing left to do for her. If you find you can't stop, tell a doctor or a counselor today.
+Stop all contact today. No last message, no apology, no explanation, and no friend sent to ask. Every message since her no can frighten her more. Stopping is the one kind thing left to do for her. If you find you can't stop, tell a doctor or a counselor today.
 
 ## The swipe {-}
 
@@ -38,15 +38,15 @@ A slot machine pays a little, now and then, on no schedule you can learn. That's
 
 ![](images/illustrations/chase-slot-machine.png){.illustration width=80%}
 
-And look at who earns. A man who finds his wife cancels the app. A man who almost finds her pays again. The app's best customer is the man who never quite gets there.
+And look at who earns. A man who finds his wife cancels the app. A man who almost finds her pays again next month.
 
-So the test is simple. Are you looking for a wife, or looking for a hit?
+So ask yourself plainly. Are you looking for a wife, or looking for a hit? A man looking for a wife writes slowly, to one woman.
 
 ## The man who wins {-}
 
 One man gets what he's after. He matches, he meets her, and he takes her home. He keeps a count of the women. He wouldn't tell his mother the number, but he knows it exactly.
 
-Take his thrill apart. Before each woman, a question hangs over him. Does she want me? Then she says yes, and the question goes quiet. The joy is an alarm shutting off. It lasts about as long as the walk to her door.
+Take his thrill apart. Before each woman, a question hangs over him. Does she want me? Then she says yes, and the question goes quiet. The joy is a banging that stops. It lasts about as long as the walk to her door.
 
 ![](images/illustrations/chase-waiting-for-a-result.png){.illustration width=80%}
 
@@ -60,23 +60,23 @@ Each of these men thinks he's the hunter. He has it backward.
 
 **A man ruled by what he wants ends up ruled by whoever can give it to him.**
 
-Think of his wanting as a lever sticking out of him. Anyone who grabs it can steer him. The advertiser knows it. So does the stranger online who thinks he's wonderful, and then needs his credit card.
+Think of the Little Monster's banging as a lever sticking out of him. Anyone who grabs it can steer him. The advertiser knows it. So does the stranger online who thinks he's wonderful, and then needs his credit card.
 
 ![](images/illustrations/led-by-woman-the-lever.png){.illustration width=80%}
 
 One of the oldest accounts of that lever is in the Bible, and it's about a man named Samson. He was the strongest man in his country. No army could hold him. His weakness was women, and his enemies knew it.
 
-He fell in love with a woman named Delilah. His enemies offered her silver to find the secret of his strength. Three times she asked him. Three times he lied, and named something that would make him weak. Each time she did exactly that to him, then shouted that his enemies had come. Twice, armed men were hiding in the next room.
+He fell in love with a woman named Delilah. His enemies offered her silver to find the secret of his strength. She asked him again and again. Three times he lied, and named something that would make him weak. Each time she did exactly that to him, then shouted that his enemies had come. Twice, armed men were hiding in the next room.
 
 Stop and look at him. Three times this woman has tried to hand him over to men who want him in chains. He can't have missed it, and he stays. He isn't fooled. He just can't leave.
 
-Then she used the oldest line there is. "How can you say, 'I love you,' when your heart is not with me?" She pressed him every day until he was worn out, and he told her. His strength was tied to a vow to God, and its sign was his uncut hair. She had it shaved off while he slept.
+Then she said this. "How can you say, 'I love you,' when your heart is not with me?" She pressed him every day until he was worn out, and he told her. His strength was tied to a vow to God, and its sign was his uncut hair. She had it shaved off while he slept.
 
 His enemies put out his eyes. The strongest man in the country ended up blind, grinding grain in a prison.
 
 ![](images/illustrations/led-samson-at-the-mill.png){.illustration width=80%}
 
-Delilah sold him, and that was treachery. But nobody took his secret. He gave it away.
+Delilah sold him, and that was betrayal. But nobody took his secret. He gave it away.
 
 That's not quite the end of him. On his last day, blind and brought out to be laughed at, he prayed, and God heard him. A ruined man can still be heard.
 
@@ -88,11 +88,11 @@ He can still see that a woman is beautiful. Her beauty just stops deciding thing
 
 ![](images/illustrations/led-free-at-the-party.png){.illustration width=80%}
 
-Where does a man learn he's worth having? Not from a yes. A yes wears off by Monday. He learns it from promises kept and work finished, and from people who'd call him at three in the morning. If you pray, the Bible says God settled it first, before you'd done a thing. If you don't, this much is plain. Worth a stranger can hand you, a stranger can take back.
+Where does a man learn he's worth having? Not from a yes. A yes wears off by Monday. He learns it from promises kept and work finished, and from friends he could call at three in the morning. If you pray, the Bible says God settled it first, before you'd done a thing: "But God commends his own love toward us, in that while we were yet sinners, Christ died for us." If you don't, this much is plain. Worth a stranger can hand you, a stranger can take back.
 
 A man who knows he's worth having doesn't need a vote every weekend.
 
-No vow is asked at this door either. One thing doesn't wait, though. If you're keeping women waiting as backups, they're people. Let them go today.
+One thing doesn't wait. If you're keeping women waiting as backups, they're people. Let them go today.
 
 If you've seen the lever, you may find there's nothing left for anyone to grab.
 

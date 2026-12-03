@@ -34,7 +34,7 @@ That isn't who he has to stay.
 
 ## A rehearsal {-}
 
-What is a fantasy? It's a rehearsal. In his head he's already said yes. All that's missing is a night when it's no bother. When that night comes, he's had a hundred practice runs.
+What is a fantasy? It's a rehearsal. In his head he's already said yes. All that's missing is a night when it's no bother. When that night comes, he's had a hundred practice runs, and what a man repeats gets easier.
 
 In all those runs, he has never once rehearsed saying no.
 
@@ -42,7 +42,7 @@ In all those runs, he has never once rehearsed saying no.
 
 The film isn't the bed. It's the road there.
 
-Is that the man you want to be? There's another kind. He wouldn't, even if he could, and he isn't gritting his teeth. He's stopped wanting it, so there's nothing left to offer him. A woman deserves that man.
+Is that the man you want to be? There's another kind. He wouldn't, even if he could, and he isn't gritting his teeth. He's stopped wanting it, so the offer just doesn't work on him anymore. A woman deserves that man.
 
 ## "I have nobody to betray" {-}
 
@@ -84,7 +84,7 @@ Leaving the nest unbuilt is easier than you fear. A man builds it because he bel
 
 So ask the film one thing. What did it ever pay you, besides a hunger for the next one? The Little Monster upstairs doesn't care that the plate is a film. He eats it all the same.
 
-Nobody can vow his way out of a thought, and nobody's asking you to. Let the bird fly over, and see how the day goes.
+Nobody can vow his way out of a thought, and nobody's asking you to. Let the bird fly over. Don't build.
 
 So far the wanting has only watched. Now it borrows your thumbs.
 
