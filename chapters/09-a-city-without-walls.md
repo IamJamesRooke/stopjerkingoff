@@ -40,7 +40,7 @@ Look at what was in David's box. One long look from a roof. He'd have told you i
 
 It touched a marriage, then a soldier's loyalty, then a letter. A soldier is supposed to die before he lets down the man beside him. David had that man killed to keep a secret.
 
-Yours leaks too. Every session is a rehearsal, and a man turns into what he rehearses. He practices getting his own way, at his own speed, with a cast he can swap when his interest dips. Then he sits across the table from one real woman, who can't be swapped. She's already been graded against the cast.
+Yours leaks too. Every session is a rehearsal, and a man turns into what he rehearses. He practices getting his own way, at his own speed. No real woman runs on his schedule.
 
 Nobody decided that at the table. It seeped out of the box. There was never a box. There's one man, and he walks into every room.
 
@@ -66,7 +66,7 @@ It comes down to one hard sentence. **A man who can't control his lust can't be 
 
 That's no life sentence. It's where he stands today, and a man can change where he stands.
 
-And look what you've been losing to. Not a dragon. A grown man, trusted with a job and a family, can't keep his word against a Little Monster the size of a house cat. And the little pest can't even talk. All he does is bang. Every "just this once" was the old liar's line, thrown up from under your window to sound like you. He wrote it. You signed it. If that annoys you, good.
+And look what you've been losing to. Not a dragon. A grown man, trusted with a job and a family, can't keep his word. Against what? A Little Monster the size of a house cat. And the little pest can't even talk. All he does is bang. Every "just this once" was the Liar's line, thrown up from under your window to sound like you. The Liar wrote it. You signed it. If that annoys you, good.
 
 ![](images/illustrations/trusted-cat-sized-monster.png){.illustration width=80%}
 
@@ -84,7 +84,7 @@ Jerusalem's wall once lay in rubble for well over a hundred years. Then a govern
 
 ![](images/illustrations/city-walls-rebuilt.png){.illustration width=80%}
 
-His men hauled stone. You won't have to. Your wall was talked down, one lie at a time, and it goes back up as the lies come down. A man who wants nothing on the other side keeps his word without trying, and his yes is worth something again. His wife can rest her weight on it. So can he.
+His men hauled stone. You won't have to. Your wall was worn down, one lie at a time, and it goes back up as the lies come down. A man who wants nothing on the other side keeps his word without trying, and his yes is worth something again. His wife can rest her weight on it. So can he.
 
 You've seen the bill now. So why has no bill ever made you stop?
 
