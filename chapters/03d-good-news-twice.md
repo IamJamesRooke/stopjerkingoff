@@ -32,17 +32,17 @@ Grass grows back.
 
 Once you stop carrying the plate, nothing feeds the Little Monster, and he shrivels fast.
 
-It's never too late. One man wrote that he finally got free in the forty-third year of his life. If you've been at this for decades, or several times a day, don't lose heart. It's no harder for you than for the man who does it once a month, and in one way it's better. The further down it's taken you, the bigger the relief.
+It's never too late. If you've been at this for decades, or several times a day, don't lose heart. It's no harder for you than for the man who does it once a month, and in one way it's better. The further down it's taken you, the bigger the relief.
 
 Never too late doesn't mean no hurry. Every night on the path is one more night it takes from you.
 
 Men do go from daily to nothing in one step. The so-called withdrawal is often no more than a few restless evenings. A man can even enjoy them, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
 
-If it turns out harder than that for a while, you aren't lost. Look for a lie that's still standing.
+If it turns out harder than that for a while, you aren't lost. Look for a lie that's still standing. And if it stays heavy, talk to a doctor or a counselor.
 
 ## Time him tonight {-}
 
-You don't have to take any of this on trust. Test it.
+You don't have to take any of this on trust. See for yourself.
 
 Next time the Little Monster bangs, don't fight him, and don't go up yet either. Sit down, set a timer for ten minutes, and listen. This isn't quitting, and it isn't a streak. You're promising nothing. When the timer rings, the choice is yours, same as it always was.
 
@@ -50,7 +50,7 @@ While you wait, notice three things.
 
 - How loud is it, really? Give it a number from one to ten.
 - Does it hold still, or does it come and go in waves?
-- What are the lies saying while you sit there? They'll come in your own voice. That's the old liar under your window, throwing his voice. See if you can catch his lips moving.
+- What are the lies saying while you sit there? They'll come in your own voice. That's the Liar under your window, throwing his voice. See if you can catch his lips moving.
 
 You may find the number drops before the timer rings. The banging comes in waves, and every wave passes. The loudest thing in the room isn't the Little Monster. It's the voice saying you can't stand this.
 
@@ -60,9 +60,9 @@ You're not proving you're strong. You're finding out how small the Little Monste
 
 ![](images/illustrations/good-news-try-it-tonight.png){.illustration width=80%}
 
-## A Friday night, later {-}
+## A Friday night {-}
 
-You know the picture the lies painted: a Friday night alone on the couch, with nothing to reach for, and that going on until you're eighty. Here's the real one.
+The lies paint a picture: a Friday night alone on the couch, with nothing to reach for, and that going on until you're eighty. Here's the real one.
 
 A man comes home tired on a Friday. He eats. He watches the game and texts his brother about it. Around eleven he notices he's sleepy, so he goes to bed. Nothing bangs upstairs. He's asleep in ten minutes, and on Saturday he's up before the alarm, with the whole day in front of him.
 
@@ -72,7 +72,7 @@ Nothing happened. That's the point. It's the evening the man in the trap is so a
 
 ## Fruit, not fists {-}
 
-Paul, one of the first Christian leaders, agrees on one thing. Fists don't do it. He told the Christians in Galatia, "walk by the Spirit, and you won't fulfill the lust of the flesh." The flesh is his word for appetite with nobody steering. Notice what he doesn't say here. Nothing about a harder jaw or a tighter fist.
+Paul, the early Christian leader, knew fists don't do it. He told the Christians in Galatia, a region in what is now Turkey, "walk by the Spirit, and you won't fulfill the lust of the flesh." The flesh is his word for appetite with nobody steering. Notice what he doesn't say here. Nothing about a harder jaw or a tighter fist.
 
 A few lines on, he lists what grows in a man who walks that way. The last item on the list is self-control. He calls it a fruit, and fruit grows on a tree. Nobody ever got an apple by clenching his teeth.
 

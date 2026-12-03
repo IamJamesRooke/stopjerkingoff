@@ -16,11 +16,11 @@ Ask what's sweet about it. It isn't the water. It's the stealing. Take the secre
 
 ## Why this book forbids nothing {-}
 
-That's part of why this book doesn't order you to stop.
+This book doesn't order you to stop.
 
 Forbid a thing and you sweeten it. Lock the cookie jar and a boy thinks about nothing else. If this book had opened with "Stop now and don't you dare", the habit would only taste sweeter.
 
-So this book isn't forbidding you anything. You can feed the Little Monster if you like. Nobody here is stopping you. That doesn't make it right, and anything that hurts another person stops today. This book only shows you what you're feeding. Try stealing from a fridge that's standing open, and see how sweet it tastes.
+You can feed the Little Monster if you like. Nobody here is stopping you. That doesn't make it right, and anything that hurts another person stops today. This book only shows you what you're feeding. Try stealing from a fridge that's standing open, and see how sweet it tastes.
 
 ## Cartoons {-}
 
@@ -28,7 +28,7 @@ When you were a boy, somebody probably told you to stop watching so many cartoon
 
 Now you can watch cartoons all day. Nobody's stopping you. Chances are you don't.
 
-Nobody made you quit. You never counted days without cartoons. You never needed a meeting to stay away from them. You didn't fight it at all. You grew up, saw them for what they were, and they stopped interesting you. No shame, no streak, no meetings. You moved on.
+Nobody made you quit. You never counted days without cartoons. You didn't fight it at all. You grew up, saw them for what they were, and they stopped interesting you. No shame, no streak. You moved on.
 
 ![](images/illustrations/stolen-cartoons.png){.illustration width=80%}
 
