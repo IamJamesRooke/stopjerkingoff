@@ -52,7 +52,7 @@ The screen never warmed a marriage. It only makes a cold one easier to live in.
 
 Nobody had to argue you out of the lie. You swapped places, and you knew.
 
-None of that is said to make you feel worse. Whether and how to tell her is its own question, worth taking to a wise friend. It isn't tonight's. For now, just stop calling it faithful. That's the whole step, and you can't fail at it.
+None of that is said to make you feel worse. Whether and how to tell her is its own question, worth taking to a wise friend. It isn't tonight's. For now, just stop calling it faithful. That's all this asks, and you can't fail at it.
 
 One kind of screen talks back.
 
