@@ -32,9 +32,9 @@ If you're a Christian, take one more thing to heart. It's not a sin to be tempte
 
 You had strong reasons for stopping, and now's the time to take them down off the shelf. Remember the lost years, the lost hours, the hiding and, if you pray, the distance from God. A voice will tell you they weren't so bad.
 
-You know that voice very well. It sounds like your own.
+You know that voice by now. It sounds like your own, and it comes from the yard.
 
-So whose is it?
+That's the first weeks. One larger fear is left: the rest of your life.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Just tonight. It'll help me through.' Kept, with the reader's lie added at the top. The nine lines for a hard moment are now six. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

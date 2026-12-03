@@ -44,11 +44,11 @@ The moment has an opposite danger. A man sits waiting for it.
 
 Plenty of men never get one. They just notice one day that it's been quiet for a while. For others it comes on like a dawn, by degrees, and they can never name the day. The slow kind is no less free.
 
-So don't sit by the window waiting for a sign. You're free when you say your No, not when the weather changes.
+So don't sit by the window waiting for a sign. You were free when you said your No, not when the weather changed.
 
-The supply is cut off the minute you say it. From that minute, go and enjoy your life. The moment, or the quiet, will arrive without your help.
+The supply was cut off the minute you said it. So go and enjoy your life. The moment, or the quiet, will arrive without your help.
 
-Before you decide, look past the door. What is all this freedom for?
+So nobody falls on purpose. What if you fall anyway?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'll just see if I've beaten it.' Retitled from The Moment You Know. The heroin rule (James, 12-01) is now the chapter's point. Parked: the epigraph (quoted in place), 'When does it come?' details and the EasyPeasy reader, 2 Corinthians 5:17. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

@@ -66,7 +66,7 @@ If you share a bed with a woman you haven't married, tell her today, before toni
 
 Nobody else needs to be told, unless you've hurt them.
 
-One question is left. What if you fall?
+The telephone isn't all you'll hear. Some nights a voice comes with it, and it sounds like yours.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART NINE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'One now and then won't hurt. I know the way out.' The first half of the old chapter. Holds the part header 'A Free Man'. 'Who needs to know' moved to The Locked Door and is restated here in a few lines for the day after the No. Parked: the four answers recap, the long wife section (its substance is in The Locked Door), the testing advice after paid sex. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
