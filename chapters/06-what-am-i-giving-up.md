@@ -22,7 +22,7 @@ Now ask the question. When you throw that tube away, what are you giving up?
 
 The rash isn't the guilt, the bleary mornings or the distance from your wife. Those are extras. The rash is that edgy, hollow, slightly panicky feeling of *I need it*.
 
-Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the panic on top. Men without the habit don't get that. It arrived with the habit, and every time since has fed it.
+Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the panic on top.
 
 **THE HABIT DOESN'T FILL A HOLE. IT DIGS ONE.**
 
@@ -32,7 +32,7 @@ You've got the proof in your own years. Every year you get less out of it and wa
 
 ## Who's asking {-}
 
-Listen to who asks, "What am I giving up?" It can't be the Little Monster. He can't talk. He only bangs.
+Listen to who asks, "What am I giving up?" It can't be the Little Monster. He only bangs.
 
 The dread is yours. You know the fidgety feeling when he isn't fed, and you'd sooner not have it. The words started with the Liar, in your voice. You've signed his line so often it feels like your own.
 
@@ -40,7 +40,7 @@ The dread is yours. You know the fidgety feeling when he isn't fed, and you'd so
 
 ## "But I'd be giving up sex" {-}
 
-No. If you're married, the habit has been spending, alone, what was meant for the two of you. Stop, and it comes home. One man who stopped wrote that he'd gained a "stronger real sex drive without wanting an easy release like porn".
+No. If you're married, the habit has been spending, alone, what was meant for the two of you. Stop, and it comes home. One man who stopped wrote on a forum that he'd gained a "stronger real sex drive without wanting an easy release like porn".
 
 ![](images/illustrations/giving-up-get-it-back.png){.illustration width=80%}
 
@@ -48,7 +48,7 @@ No. If you're married, the habit has been spending, alone, what was meant for th
 
 ## "I'll miss it" {-}
 
-Be straight about the one thing you might miss. The orgasm feels good. For a few seconds it's real pleasure.
+Be straight about the one thing you might miss. The orgasm feels good. For a few seconds it feels good.
 
 Much of that good feeling is the banging going quiet, and the habit made the banging. That's the cream going on. What's left is a few seconds, and you pay for them before and after.
 
@@ -76,7 +76,7 @@ A fair book gives both sides. You've heard what the habit costs. So here's the o
 
 &nbsp;
 
-That was all of them. The space was left empty on purpose. Take as long as you like to think of one.
+That was all of them. If you're listening, that silence was the whole list. Take as long as you like to think of one.
 
 If you said "it feels good", you're right. A few good seconds, paid for before and after. If you said it calms you down, or helps you sleep, that's the banging going quiet, and the habit made the banging. Nothing else is in the tube.
 
