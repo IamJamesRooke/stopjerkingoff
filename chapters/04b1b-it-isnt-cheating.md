@@ -1,12 +1,12 @@
 # It Isn't Cheating {#it-isnt-cheating}
 
-No woman was touched. No hotel room, no lipstick on a collar. Only a screen, or a picture behind your eyes. *So it isn't cheating.*
+No woman was touched. No hotel room, no lipstick on a collar. Only a screen, or a picture behind your eyes. *It isn't cheating.*
 
 Maybe you're single. Stay for this one anyway. Part of it is for you.
 
 ## Swap places {-}
 
-Try it the other way around. Your wife or your girlfriend is in the next room with the door locked and a screen full of other men. Or her eyes are shut, and one of them is in her head.
+Turn it around. Your wife is in the next room with the door locked and a screen full of other men. Or her eyes are shut, and one of them is in her head.
 
 Is she being faithful to you?
 
@@ -16,13 +16,13 @@ You answered that fast.
 
 Now a second test. She walks in and finds you at it, and the woman on the screen is her coworker. Or the neighbor. Or her best friend. Would she call that cheating? You know she would. So what changes when the woman is a stranger? Less than you'd like.
 
-Some couples have agreed that either one may look elsewhere. That's theirs to answer for, and all it takes away is the word cheating. The habit is still the habit. If the two of you haven't agreed that, she's keeping herself for one man, and she expects the same from you.
+She's keeping herself for one man, and she expects the same from you. A deal to look elsewhere wouldn't change that. The habit would still be the habit.
 
 ## When the lie works {-}
 
 Notice when you believe it. Only while you're worked up. For that half hour, "it isn't cheating" sounds like plain common sense.
 
-Ten minutes later you're calm, and you close the tabs before she comes upstairs. A man doesn't hide what he thinks his wife would be fine with. The calm man knows exactly what the worked-up man did behind her back.
+Ten minutes later you're calm, and you close the tabs before she comes in. A man doesn't hide what he thinks his wife would be fine with. The calm man knows exactly what the worked-up man did behind her back.
 
 A lie that only works while you're aroused isn't a belief. It's a permission slip. The Liar wrote it out, and you signed it.
 
