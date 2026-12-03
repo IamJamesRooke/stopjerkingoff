@@ -1,8 +1,8 @@
 # The Empty House {#the-empty-house}
 
-You've thrown out your Little Monster before, that urge you can't seem to shake.
+You've thrown out your Little Monster before.
 
-He's your own craving, that scrawny pest in the back room upstairs. He can't talk. All he does is bang on the floor until you carry his dinner up, and every dinner you carry up is a plate.
+He's your own craving, that scrawny pest in the back room upstairs. He can't talk. All he does is bang on the floor until you carry his dinner up on a plate.
 
 Maybe it went like this. You got scared, or sick of yourself, and this time you meant it. You deleted the apps. You blocked the sites. If you pray, you confessed it, and felt clean for the first time in months.
 
@@ -16,13 +16,13 @@ The conclusion is wrong. And a good picture of that Tuesday is two thousand year
 
 ## Swept, and empty {-}
 
-Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life, and he told it as a warning about a life cleaned up and left empty.
+Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life. It fits a life cleaned up and left empty.
 
 The spirit leaves a man and wanders through dry, empty country, looking for somewhere to rest. It finds nothing. So it heads back to the man it left, its old house.
 
 The house is empty. Somebody has swept it clean and put everything in order, but nobody has moved in. So the spirit goes and gets seven others, each one worse than itself, and they all move in together.
 
-And the man ends up worse off than he was before it ever left.
+And the man ends up worse off than he was before it ever left. That's where the story ends. It isn't where yours has to.
 
 ![](images/illustrations/empty-house-seven-tough-spirits.png){.illustration width=80%}
 
@@ -36,13 +36,13 @@ One detail in the story explains your Tuesday. The house got swept, but nothing 
 
 You did the same, every time. You stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed it, and you kept the Little Monster's room made up, bed and all, door open.
 
-Throw him out by force, and he doesn't go far. He sits down on the front step and waits.
+Throw him out by force, and he doesn't go far. He sits on the front step and bangs on the door.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-On the first tired Tuesday he slips back in, hungrier than before. In the story, seven worse spirits move in. For you, it's more plates to carry, and they look like this:
+On the first tired Tuesday you open the door, and he's hungrier than before. In the story, seven worse spirits move in. In your house it's the same pest, and more plates to carry:
 
-- The feed that always knows your weak spot.
+- The scroll that always knows your weak spot.
 - The old scenes, rerun in your head.
 - The ex you swore you'd never text again.
 
@@ -52,7 +52,7 @@ No wonder it feels unbeatable. No wonder you decided the fault was in you.
 
 ## It was never your willpower {-}
 
-Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room, with no reach at all. You could carry him out with one hand.
+Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room, with no reach at all.
 
 ![](images/illustrations/empty-house-punt.png){.illustration width=80%}
 
@@ -78,11 +78,11 @@ Now turn it around. If there's nothing good on the plate, there's nothing to giv
 
 Force never freed you. The truth does. The lie goes out, and the truth takes its place: he never paid a dime of rent. Then there's no room kept ready, and nothing for him to come back to.
 
-A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and a believer asks God in. If you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out.
+A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and a believer asks God in. If you don't believe, the plain part still holds: a room left empty doesn't stay empty. If you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out.
 
 One question is left. You believed he paid rent. Where did you get that idea?
 
-Not from the pest. He can't talk. He only bangs. The one who talks is out in the yard, under your window.
+Not from the pest. He only bangs. The one who talks is out in the yard, under your window.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART ONE (James approved editorial/OUTLINE-NEXT.md and said 'nothing is sacred'). This chapter now merges three: The Empty House, Why Is It Difficult to Stop? and A Master, Not a Habit. ONE LIE, in the reader's words: 'I've quit before. It never lasts. I just don't have the willpower.' It opens on the man and his tired Tuesday, then tells the parable (cold readers asked for a man first, the Bible story second). It names the confess, resolve, fail loop. It ends on the terms map James asked for on 11-28 ('The flesh supplies the itch. The world supplies the reasons to scratch it.'), the hall warning, and the hook into I Could Stop Any Time. About 2,900 words across the three old files became about 1,150. The previous text of all three files is saved whole in editorial/PARKING.md. Kept by rule: the pipsqueak and the punt joke; the Little Monster never speaks; 'tenant' is not used; the Big Monster is named here in the map.
 Not carried over (in PARKING.md): Augustine's 'only not yet'; the two forum quotations ('14 years... I'm only 23', 'I wasted 20 years'); the stone in his pocket; the three usual explanations (the unbearable urge is fear, with the dentist's waiting room; 'a man's body needs it' is answered in Good News, Twice; 'I simply enjoy it' is the next chapter and But It Feels Good); the quiet trap; 'Why he never gets out' (the bad-week cycle is The Week That Never Comes); the proof-loop question 'Did you take the edge off, or give in to a tantrum?' (its home is After a Bad Day); John 8:32. Drawings no longer used here: difficult-thumb-unlocks-the-phone, difficult-stone-in-his-pocket, difficult-dentist-waiting-room, master-the-quiet-trap, master-two-boxes-in-the-rain, master-calendar-pages-fly, master-wind-up-key, master-walked-out-puzzled. They are free for later chapters.
