@@ -48,7 +48,7 @@ Your reasons work the same way. They say you should give something up. So you go
 
 ## Three questions {-}
 
-Put your reasons for stopping on a shelf. All of them, the good ones and the godly ones too. They're true. They just never got you out. You'll take them down again later, when nobody can beat you over the head with them.
+Put your reasons for stopping on a shelf. All of them, the good ones and the godly ones too. They're true. They just never got you out. They'll keep, and nobody here will beat you over the head with them.
 
 In their place, look straight at what you do and ask three questions.
 
@@ -73,7 +73,7 @@ Then there's everything else it's supposed to give you: the relaxation, the stre
 Tonight, do three things. None of them is "try harder".
 
 1. **Call off the war.** No quitting while you read: no vows, no streaks, no cutting down. Add one thing tonight. Stop hating yourself. It never helped once.
-2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, don't hate yourself for it. Notice who's giving the orders, and keep reading. Anything that hurts another person stops today.
+2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, don't hate yourself for it. Notice whose hand carried the plate, and keep reading. Anything that hurts another person stops today.
 3. **Keep reading, in order.** The length costs you nothing, because nobody asks you to stop before the end. An hour a night finishes it in under a week, but a chapter or two a day is plenty.
 
 However often he bangs, keep reading.

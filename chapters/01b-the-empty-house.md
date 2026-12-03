@@ -16,7 +16,7 @@ The conclusion is wrong. And a good picture of that Tuesday is two thousand year
 
 ## Swept, and empty {-}
 
-Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life, and he aimed it at people who cleaned up their lives and never let God in.
+Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life, and he told it as a warning about a life cleaned up and left empty.
 
 The spirit leaves a man and wanders through dry, empty country, looking for somewhere to rest. It finds nothing. So it heads back to the man it left, its old house.
 
@@ -34,7 +34,7 @@ One detail in the story explains your Tuesday. The house got swept, but nothing 
 
 ![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
 
-You did the same, every time. You stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed it, and you kept his room made up, bed and all, door open.
+You did the same, every time. You stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed it, and you kept the Little Monster's room made up, bed and all, door open.
 
 Throw him out by force, and he doesn't go far. He sits down on the front step and waits.
 
@@ -42,7 +42,7 @@ Throw him out by force, and he doesn't go far. He sits down on the front step an
 
 On the first tired Tuesday he slips back in, hungrier than before. In the story, seven worse spirits move in. For you, it's more plates to carry, and they look like this:
 
-- The feed, where every third square is a woman on a beach towel.
+- The feed that always knows your weak spot.
 - The old scenes, rerun in your head.
 - The ex you swore you'd never text again.
 
@@ -52,7 +52,7 @@ No wonder it feels unbeatable. No wonder you decided the fault was in you.
 
 ## It was never your willpower {-}
 
-Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room, with no reach at all. You could kick him across the room like a football.
+Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room, with no reach at all. You could carry him out with one hand.
 
 ![](images/illustrations/empty-house-punt.png){.illustration width=80%}
 
@@ -68,7 +68,9 @@ You don't need willpower to stay away from something you don't want.
 
 Open the fridge and smell milk that went sour three weeks ago. You don't stand there gritting your teeth. You don't count the days since your last glass. You pour it down the sink and forget it. No struggle at all, because you don't want it.
 
-Willpower is what you reach for when part of you still wants the thing. And part of you did. Every time you quit, you believed you were giving something up: a comfort, a reward. So every day without it felt like a day of going without, and your willpower was bound to break. That isn't weakness. It's the lie at work. You confess, resolve, fail, and go around again. Confessing was never the mistake. You never ran short of will. You spent it all holding yourself back from a thing you still believed was good.
+Willpower is what you reach for when part of you still wants the thing. And part of you did. Every time you quit, you believed you were giving something up: a comfort, a reward. So every day without it felt like a day of going without, and your willpower was bound to break.
+
+That isn't weakness. It's the lie at work. You confess, resolve, fail, and go around again. Confessing was never the mistake. You never ran short of will. You spent it all holding yourself back from a thing you still believed was good.
 
 ## Nothing to come back to {-}
 
