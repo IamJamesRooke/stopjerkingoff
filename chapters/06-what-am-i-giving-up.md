@@ -14,47 +14,45 @@ Then one day you read that the cause has been found. The cream doesn't cure the 
 
 Would you use the cream again?
 
-Would you need willpower to leave the tube in the drawer? Would you count the days, or call yourself a warrior? You might be nervous the first week, in case the article was wrong. Then you'd see the patch shrinking. You'd check your arms every morning and grin at the mirror.
+Would you need willpower to leave the tube in the drawer? Would you count the days? You might be nervous the first week, in case the article was wrong. Then you'd see the patch shrinking. You'd check your arms every morning and feel lighter every week.
 
 Now ask the question. When you throw that tube away, what are you giving up?
 
 ## What the rash is {-}
 
-The rash isn't the guilt, the bleary mornings or the distance from your wife. Those are extras. The rash is that edgy, hollow, slightly panicky feeling of *I need it*.
+The rash isn't the guilt, the bleary mornings or the distance from your wife. Those are extras. The rash is the itch itself, that edgy, hollow feeling that says *I need it*. It's the Little Monster's banging, felt from the inside.
 
 Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the panic on top.
 
-**THE HABIT DOESN'T FILL A HOLE. IT DIGS ONE.**
+**THE CREAM DOESN'T CURE THE ITCH. IT FEEDS IT.**
 
-![](images/illustrations/giving-up-digging-the-hole.png){.illustration width=80%}
-
-You've got the proof in your own years. Every year you get less out of it and want it more. When you stop, the hole doesn't yawn open in front of you. It closes.
+You've got the proof in your own years. Year by year you get less out of it and want it more. When you stop, the rash doesn't flare up. It fades.
 
 ## Who's asking {-}
 
 Listen to who asks, "What am I giving up?" It can't be the Little Monster. He only bangs.
 
-The dread is yours. You know the fidgety feeling when he isn't fed, and you'd sooner not have it. The words started with the Liar, in your voice. You've signed his line so often it feels like your own.
+The words started with the Liar, in your voice. You've signed the Liar's line so often it feels like your own.
 
-"Giving up" is his lie in two words. It smuggles in a sacrifice, and there's no sacrifice here. So this book drops the phrase. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
+"Giving up" is the Liar's lie in two words. It sneaks in a sacrifice, and there's no sacrifice here. So this book drops the phrase. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
 
 ## "But I'd be giving up sex" {-}
 
-No. If you're married, the habit has been spending, alone, what was meant for the two of you. Stop, and it comes home. One man who stopped wrote on a forum that he'd gained a "stronger real sex drive without wanting an easy release like porn".
+No. If you're married, the habit has been spending, alone, what was meant for the two of you. Stop, and it comes home.
 
 ![](images/illustrations/giving-up-get-it-back.png){.illustration width=80%}
 
-"But I'm single. It's all I've got." Then all you've got is a rehearsal for being alone. Every night it takes the edge off the loneliness that might have sent you looking for a wife.
+"But I'm single. It's all I've got." Then it's a stand-in. Every night it takes the edge off the loneliness that might have sent you looking for a wife.
 
 ## "I'll miss it" {-}
 
-Be straight about the one thing you might miss. The orgasm feels good. For a few seconds it feels good.
+Be straight about the one thing you might miss. It's those few seconds. They feel good.
 
-Much of that good feeling is the banging going quiet, and the habit made the banging. That's the cream going on. What's left is a few seconds, and you pay for them before and after.
+Much of that good feeling is relief. That's the cream going on. What's left is a few seconds, and you pay for them before and after.
 
-You'll notice a difference. The man with the rash loses his cream, and he notices. He also loses the itch, the scratching, the tube in every coat and the dread of running out. You lose nothing good. You lose a problem and its false cure, both at once.
+Think of the man with the rash. He loses his cream. He also loses the itch, the scratching, the tube in every coat and the dread of running out. You lose nothing good. You lose a problem and its false cure, both at once.
 
-Picture yourself at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy, he can't sit through dinner."
+Picture yourself at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy. Something's got hold of him."
 
 ![](images/illustrations/giving-up-slipping-upstairs.png){.illustration width=80%}
 
@@ -78,7 +76,7 @@ A fair book gives both sides. You've heard what the habit costs. So here's the o
 
 That was all of them. If you're listening, that silence was the whole list. Take as long as you like to think of one.
 
-If you said "it feels good", you're right. A few good seconds, paid for before and after. If you said it calms you down, or helps you sleep, that's the banging going quiet, and the habit made the banging. Nothing else is in the tube.
+Feels good? Calms you down? Helps you sleep? That's the itch going quiet for a while, and the habit made the itch. Nothing else is in the tube.
 
 ![](images/illustrations/giving-up-cream-in-the-bin.png){.illustration width=80%}
 
