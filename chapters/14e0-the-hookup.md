@@ -2,13 +2,13 @@
 
 *She's real, so it's not the same thing.*
 
-The last thing the wanting borrows is a man's bed. The chase was heading there, and so was everything before it.
+The last thing the wanting borrows is a man's bed.
 
 Most men who've gone home with a woman for a night are no great seducers. The chance came, and they took it. Ask one the next morning. He doesn't look like a conqueror. He's hunting for his car keys.
 
 ![](images/illustrations/hookup-hunting-for-keys.png){.illustration width=80%}
 
-Maybe that's never been you. Read on anyway. The night comes apart the same way the screen did.
+Not your story? Stay anyway. This night comes apart like the others.
 
 ## That's the trouble {-}
 
@@ -30,7 +30,7 @@ A woman in your bed feels like far more than feeding a pest upstairs. So take th
 
 **During.** Be honest about where your head was. Half the time you were watching yourself. Was it going well? Was she comparing? You were with a stranger, and you were performing for her.
 
-**The minute after.** That's the test of any pleasure. And you? Where were you a minute after? Most nights you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
+**The minute after.** That's the test of any pleasure. Where were you a minute after? Most nights you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
 
 **The morning.** One of you is hunting for a missing sock. Nobody mentions next week. Then comes the gray drive home with the radio off. The phone is out again before lunch.
 
@@ -64,7 +64,7 @@ Listen for how fast your answer comes. If the answer was no, you knew what the n
 
 "It's only a little fun. She knew what it was." Did she? Did anybody ask her?
 
-She may have been lied to as well, and by the same old liar who told you it was only a little fun. Many women are told that sleeping with a man and expecting nothing from him is freedom. Often nobody told her how the morning would feel, and nobody treated her as worth staying for.
+She may have been lied to as well, and by the same Liar under the window who told you it was only a little fun. Many women are told that sleeping with a man and expecting nothing from him is freedom. Often nobody told her how the morning would feel, and nobody treated her as worth staying for.
 
 Men like to complain about women who've been with too many men. They never ask who those men were. If you slept with her and left, you were one of them.
 
@@ -76,7 +76,7 @@ One man buys it outright, and his "at least" is that it's honest. A fair price, 
 
 He buys the same ten minutes and the same hollow thud afterward, at a higher price. That's the least of it.
 
-He can't know whether she chose this. Police keep finding women in this trade who are held there by a debt, a threat, or a passport in someone else's drawer. It happens in country after country. He can't know her age.
+He can't know whether she chose this. Police in many countries have found women in this trade held there by a debt, a threat, or a passport in someone else's drawer. He can't know her age.
 
 So this one doesn't wait for the end of the book. If you're paying for it, stop today. If you find you can't, tell a doctor or a counselor today.
 
@@ -100,7 +100,7 @@ If you think it could turn dangerous for either of you, see the counselor first,
 
 ## Another person in the room {-}
 
-Nobody's asking for a vow at this door either. But this room has another person in it. You make a choice about her each time. You can make a different one tonight.
+This room has another person in it. You make a choice about her each time. You can make a different one tonight.
 
 One room is left, and you've been circling it for a long time. Where exactly is the line?
 

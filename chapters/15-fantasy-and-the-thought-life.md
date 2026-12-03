@@ -22,7 +22,7 @@ A furnace has a pilot light. It's a tiny flame. It burns all day on almost no ga
 
 ![](images/illustrations/scroll-pilot-light.png){.illustration width=80%}
 
-And the app learns. Pause on one photo for two seconds, and it brings you more like it tomorrow. It's a machine for finding your red line and parking you next to it.
+And the app learns. Linger on one photo, and it tends to bring you more like it. It's a machine for finding your red line and parking you next to it.
 
 So the second look was never free. It was always a meal for the pet.
 
