@@ -60,8 +60,6 @@ The phone will be on the nightstand again tonight. Nobody's guarding it. If the 
 
 If a sentence comes with it at three in the morning, *I earned this, just tonight*, it'll sound like you. It isn't. That's the voice from the yard, and it's whispering because it knows a tired man is the easiest one to sell.
 
-![](images/illustrations/bed-devil-whispers.png){.illustration width=80%}
-
 The house was quiet before he moved in. It will be again.
 
 Under the stress, the boredom and the sleep sits a quieter reason.
@@ -70,4 +68,6 @@ Under the stress, the boredom and the sleep sits a quieter reason.
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): He bangs (was 'tapping' and 'banging' in one chapter). Facts held to the chapter's own honest standard: 'It's only him going quiet after his dinner' denied ordinary sleepiness, now 'But you slept without it for years'; 'Most men are soon sleeping' became 'Many men say they're soon sleeping'. Kanojia no longer seems to contradict what he said one chapter earlier ('isn't strong emotion' cut). Third 'you're free to' in three chapters dropped; 'Nobody's guarding it' stays. By ear: the lie restated under the two headings that carried it; 'without a thought of it' given its noun; the pet named in the last line. 'Boredom is a state of mind' (abstract opener) cut. The motel stranger became the reader ('You're wide awake at one'). Idioms made plain: 'out cold', 'short with', 'filed under'. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
 
-<!-- 2026-12-03 PROOF LOOP (James: a 3 AM win after stress; 'would really like to see that image: being in your bed, 3am, on your phone, and the devil like a ghost whispering in your ear'). Drawing bed-devil-whispers (tools/draw_devil.py, draw_3am) and one short paragraph tying it to the voice from the yard. Not quoted back to James. -->
+<!-- 2026-12-03 PROOF LOOP (James: a 3 AM win after stress; 'would really like to see that image: being in your bed, 3am, on your phone, and the devil like a ghost whispering in your ear'). One short paragraph tying it to the voice from the yard. Not quoted back to James. -->
+
+<!-- 2026-12-03: my 3 AM drawing was dropped because the drawings thread added a better one at the same moment (bed-3am-voice-at-your-ear, in Whose Voice Is That?). -->
