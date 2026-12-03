@@ -12,13 +12,13 @@ So who's doing the handing?
 
 ## The clerk {-}
 
-Picture the devil at work. Forget the pitchfork and the flames. Picture a clerk in a back office, with a file on every man alive. It's the same slob from the yard, and he licks the snack dust off his fingers to turn the pages.
+Picture the Liar at work. Forget the pitchfork and the flames. Picture a clerk in a back office, with a file on every man alive. It's the same slob from the yard, and he licks the snack dust off his fingers to turn the pages.
 
 He pulls yours. He reads what you looked at last Tuesday at one in the morning. He knows your weak hour: Sunday night, when the week ahead sits on your chest. He knows which faces stop your thumb and which ones you scroll right past.
 
 So he builds your bait. Not bait for men in general. Bait for you. He sets it where you'll walk past it, at the hour you'll be weakest, and he waits.
 
-Now picture him doing that for every man on earth. Billions of files, every night, each one cut to fit. Even the devil would need help.
+Now picture him doing that for every man on earth. Billions of files, every night, each one cut to fit. Even the Liar would need help.
 
 ![](images/illustrations/data-scientists-devil-clerk.png){.illustration width=80%}
 
@@ -48,13 +48,13 @@ Back in the house, it comes to this. You know the Little Monster's menu. They kn
 
 ## Who's behind it {-}
 
-The Bible says plainly who runs the sales pitch. Paul, the apostle, called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says the devil's work is to blind minds.
+The Bible says plainly who runs the sales pitch. Paul, the apostle, called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says his work is to blind minds.
 
-Blind is the word. The devil doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying.
+Blind is the word. The Liar doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying.
 
 Some preachers have a line about him. He doesn't need to destroy a man if he can distract him. A sedated man builds nothing, leads nobody and threatens nothing.
 
-Jesus had a name for the devil too, and his friend John wrote it down. Some men wanted Jesus dead, and Jesus told them whose work that was. The devil's. Then Jesus said, "When he speaks a lie, he speaks on his own; for he is a liar, and its father." The lie is the one thing the devil ever made.
+Jesus had a name for the devil too, and his friend John wrote it down. Some men wanted Jesus dead, and Jesus told them whose work that was. The devil's. Then Jesus said, "When he speaks a lie, he speaks on his own; for he is a liar, and its father." That's why this book calls him the Liar. The lie is the one thing he ever made.
 
 That explains the clerk's last trick. He has no key to your house, and he can't climb your stairs. So he stands in your yard, under your window, with your file open, and throws his voice like a ventriloquist.
 
@@ -64,7 +64,7 @@ He isn't guessing what to say. He's reading from the file. So the line shows up 
 
 The Little Monster is his pet, and look how he keeps it. He's got a whole kitchen cooking for that pet, and he can't carry one plate. He makes money off the dinner and still talks you into carrying it up. Some owner.
 
-If you don't believe in a devil, call him the Liar and follow the money. The engineers don't have to believe in him either. They only have to hit their numbers, and their numbers go up every time you feed the Little Monster.
+If you don't believe in a devil, the name still fits. Follow the money. The engineers don't have to believe in him either. They only have to hit their numbers, and their numbers go up every time you feed the Little Monster.
 
 ## What it means {-}
 
@@ -133,3 +133,5 @@ No drawing yet. -->
 <!-- 2026-12-03: the clerk now looks like the redrawn devil (PR #22): a soft slob in a too-small T-shirt with snack dust on his fingers. One line added; matches The Voice Under the Window. -->
 
 <!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->

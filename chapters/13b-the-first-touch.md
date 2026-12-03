@@ -16,7 +16,7 @@ The first touch is the needle going in. After it, stopping means arguing with th
 
 ## The free sample {-}
 
-Your body woke up on its own. The offer comes from somebody else. Hear the devil like a dealer on a street corner. Same old liar, new coat. He has no hands, so he can't give you a thing. He can only talk, and this morning his line is "First one's free."
+Your body woke up on its own. The offer comes from somebody else. Hear the Liar like a dealer on a street corner. Same old slob, new coat. He has no hands, so he can't give you a thing. He can only talk, and this morning his line is "First one's free."
 
 "First one's free. Just a taste. You don't have to buy anything."
 
@@ -61,3 +61,5 @@ The old liar has one more move. He points at another man and says, "Look at him.
 <!-- 2026-12-02 DEVIL MERGE (James approved): the dealer on the corner is now the devil ("Picture the devil at that moment"). Before and after: editorial/devil-merge/CHANGES.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Part Five editor; log in editorial/devil-merge/review/r1/p5-EDIT.md. CONTRADICTION FIXED: 'the choice is gone' and 'nobody's left to decide' fought 'he can still stop' and handed a man tonight's excuse; now 'it stops feeling like a choice', 'That's far too late', 'After it, stopping means arguing with the drug'. NO BAIT: 'a little longer' and 'and better if it's been a while' cut from the second-person walk-through (James's own observation; flagged for him in the log). MAP: 'Your body woke up on its own. The offer comes from somebody else' keeps the flesh and the devil apart; 'Same old liar, new coat' tells the listener the dealer is the same crook as the voice; the hook's 'The lie... It points' became 'The old liar... He points'. 'As a healthy man does' became 'as men do'. 'Anyone who's tried both knows' and 'a hundred times a week' cut (a claim on the reader's experience; nobody eats a hundred meals a week). 'Wholly yourself' was heard as 'holy'. -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->

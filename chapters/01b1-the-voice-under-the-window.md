@@ -25,31 +25,33 @@ Three things keep you climbing those stairs. Two of them are easy to spot.
 
 The third one wrote those reasons.
 
-## The devil in the yard {-}
+## The Liar in the yard {-}
 
-**The devil.** Jesus called him a liar and the father of lies. He said it to religious men who wanted Jesus dead and thought they were doing right. The reasons the world sells you, the devil wrote first. You've added plenty of your own since.
+**The Liar.** That's the devil. Jesus called him a liar and the father of lies. He said it to religious men who wanted Jesus dead and thought they were doing right. The reasons the world sells you, the Liar wrote first. You've added plenty of your own since.
 
-Think of a ventriloquist, the stage act with a puppet on his knee. He talks without moving his lips, and the voice seems to come out of the puppet. The devil works the same trick. He stands out in the yard and throws his voice up through your window, so it lands in your head sounding like you.
+Think of a ventriloquist, the stage act with a puppet on his knee. He talks without moving his lips, and the voice seems to come out of the puppet. The Liar works the same trick. He stands out in the yard and throws his voice up through your window, so it lands in your head sounding like you.
 
 His whole act depends on one thing: you never look out the window. Catch his lips moving, and that lie is finished. He has to start another.
 
 And when you finally look, you may laugh. The voice sounded so sure of itself. Out in the yard stands that same slob, gut hanging out of his shirt, wiping snack dust on it between lines. That's who's been telling you how to live.
 
-Don't believe in a devil? Then just call the voice a liar. The lines are false either way. Test one against your own nights. Did *just tonight* ever stay just tonight?
+Don't believe in a devil? Then take the name at face value. The lines are false either way. Test one against your own nights. Did *just tonight* ever stay just tonight?
+
+One writer found a name for its cousin. Steven Pressfield wrote a short book called *The War of Art*, about why we put off the work we're meant to do, and he calls the force that stops us Resistance. The two are close kin. Resistance keeps you from the good you meant to do. The Liar pushes you toward the bad. Most nights they work as a team.
 
 ## His pet, your plate {-}
 
-**The Little Monster is his pet.** The pet is still your own craving. The devil didn't make him, and nobody's telling you something lives in you. The devil only found a use for your itch.
+**The Little Monster is his pet.** The pet is still your own craving. The Liar didn't make him, and nobody's telling you something lives in you. The Liar only found a use for your itch.
 
-The pet bangs. The devil talks. You carry the plate.
+The pet bangs. The Liar talks. You carry the plate.
 
-The pet can't talk, and the devil can't carry. Without you, nobody gets fed.
+The pet can't talk, and the Liar can't carry. Without you, nobody gets fed.
 
 ![](images/illustrations/devil-walks-his-pet.png){.illustration width=80%}
 
 None of this lets you off. He writes the first draft. You sign it. And the plate has only ever moved in your hands.
 
-That's good news. If the plate moves only in your hands, it stops when your hands stop. The devil has to talk you into it every single time, and every time, you can look out the window first.
+That's good news. If the plate moves only in your hands, it stops when your hands stop. The Liar has to talk you into it every single time, and every time, you can look out the window first.
 
 ![](images/illustrations/map-pet-devil-plate.png){.illustration width=80%}
 
@@ -59,7 +61,7 @@ The itch is small. Stop feeding the Little Monster, and he goes quiet in time. T
 
 One warning. Porn and the hand are only where the Little Monster starts. Shut that room, and he doesn't leave the house. He shuffles down the hall to the next one. Then you'll hear a sentence in your own voice: "Fine, not that. But this one's okay."
 
-When you hear that sentence, smile. That's the pet changing rooms, and the devil covering for the pet.
+When you hear that sentence, smile. That's the pet changing rooms, and the Liar covering for the pet.
 
 This book follows the pet room by room. You don't have to agree to anything in advance. Judge each room when we get there. For now, just look.
 
@@ -80,3 +82,5 @@ SOURCES: John 8:44 is given as sense only ('a liar and the father of lies'); the
 <!-- 2026-12-03 (James: 'it is a funny idea that a disgusting cheetoh dust stained soyjak is the one telling you to do degenerate shit'; the devil is being redrawn as a slob who casts a big shadow). One short paragraph to match the picture; no brand names. -->
 
 <!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->

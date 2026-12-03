@@ -32,7 +32,7 @@ Maybe you feel you've failed too often to come back again. A man who felt exactl
 
 Jesus told men not to swear oaths at all. He asked for plain speech instead: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean.
 
-You say it once. It's your answer to the devil's voice, the one that's sounded like your own all these years. Call him the Liar if you'd rather. He's had your signature long enough. Today he gets a plain No, and no argument.
+You say it once. It's your answer to the Liar, the voice that's sounded like your own all these years. He's had your signature long enough. Today he gets a plain No, and no argument.
 
 Then the plate stays down, and you carry the pet out the front door in one hand. No dinner, no room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. You already know he has nothing you want. He starves out there, and sooner or later he goes quiet.
 
@@ -169,3 +169,5 @@ Do it now.
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. THE NO HAS ITS OWN LINE: in both versions 'My answer is No, and I give it gladly.' now stands as its own stanza. Not one word of either prayer is changed (James approved them); only the break. NOTHING BEFORE THE PRAYER ADMITS A COST: 'This part of the No isn't like the rest' and 'It asks something of you' are gone from the girlfriend's-bed paragraph (they stood ninety seconds before 'I am not giving anything up'); the reopened argument ('Think of the women you liked and slept with...') is now one past-tense line that matches Let It Ring (FLAG for James). The No is 'your answer to the devil's voice', not a speech to him (the prayer is said to the Father). 'never signed it' is 'never agreed to it' (signing means signing the lie); 'climbing by willpower' is 'gritting your teeth' (climbing is what the man does with the plate). The prodigal is explained in place. One of three 'first's cut. Step 4 no longer tells him to stand up after he has stood. -->
 
 <!-- 2026-12-02 PICTURE PASS: The pest now goes out at the No, as the locked Introduction promises ('Starve the little pest, then throw his ass out'; 'He goes out near the end of the book'). Was: he bangs on the floor and starves in his back room, so he never left. Now: the plate stays down, his pet goes out ('no room kept ready', the Empty House's answer to the front step), bangs and rattles from outside and rings the telephone (Just Once), nobody answers, he starves out there. Never killed. Prayers untouched. -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->

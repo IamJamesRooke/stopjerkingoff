@@ -4,13 +4,13 @@
 
 It sounded like you. Here's how to tell that voice from your own. This is for the man who has seen through every lie in this book and still gets tripped up.
 
-**The devil is a ventriloquist.** The Little Monster is only an itch, and an itch can't talk. The wanting is yours. The speeches for feeding the pet aren't. Somebody writes them.
+**The Liar is a ventriloquist.** The Little Monster is only an itch, and an itch can't talk. The wanting is yours. The speeches for feeding the pet aren't. Somebody writes them.
 
 Jesus called the devil a liar and the father of lies. You know where he stands: out in the yard at night, under your window, throwing his voice. He never says, "This is the father of lies speaking." He says, "I could use it tonight," or "I've had a rough week," or "I deserve something." It lands in your head sounding exactly like you. So you take it for your own thought, and for years you've put your name to it.
 
 ![](images/illustrations/bed-3am-voice-at-your-ear.png){.illustration width=80%}
 
-If you don't believe in a devil, call him the Liar. You've heard the voice either way.
+If you don't believe in a devil, the name still fits. You've heard the voice either way.
 
 Here's the test. It comes from addiction recovery, and pastors teach the same thing. Don't argue and don't agree. Let the thought sit there, and listen to what comes next. Often the grammar changes. "I could use it" turns into "Oh, come on, *you* know you want to." Push back, and the voice gets frustrated. That's when it slips. When the voice starts calling you "you", somebody else is talking. His lips just moved.
 
@@ -20,7 +20,7 @@ You've caught him.
 
 Once you've seen the lips move, that lie is finished. He'll start another, and you'll catch that one too. Now he's only a slob in your yard with dust on his fingers, talking to himself. Don't answer him. Laugh at him. Thomas More, an English statesman of five hundred years ago, wrote that the devil is a proud spirit who "cannot endure to be mocked." The plain reason is as good. A lie you're laughing at has quit working.
 
-Here's a second test, for the night the voice never says "you". Hold up your hand and wiggle your fingers. Now ask the devil and his pet, the Little Monster, to do it. They can't. The pet has no hands, and all he can do is bang. The devil is out in the yard, and all he can do is talk. Neither one can reach the plate, and neither has ever once done the deed. They need your hand. The devil can talk all night, and he can't carry the plate.
+Here's a second test, for the night the voice never says "you". Hold up your hand and wiggle your fingers. Now ask the Liar and his pet, the Little Monster, to do it. They can't. The pet has no hands, and all he can do is bang. The Liar is out in the yard, and all he can do is talk. Neither one can reach the plate, and neither has ever once done the deed. They need your hand. The Liar can talk all night, and he can't carry the plate.
 
 ![](images/illustrations/wiggle-pet-and-devil.png){.illustration width=80%}
 
@@ -48,3 +48,5 @@ Your body, meanwhile, will do a few things nobody warned you about.
 <!-- 2026-12-03 (James heard a pastor: the devil tempts in the first person, 'I earned this. I...', and when you push back he gets frustrated and switches to 'you'). Already the chapter's test; added that pastors teach it too and that pushing back is what makes the voice slip. -->
 
 <!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->

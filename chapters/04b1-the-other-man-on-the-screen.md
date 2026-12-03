@@ -28,7 +28,7 @@ You'd say something was wrong with him.
 
 Everything in a man says he should be the one in the story. Porn sits him in the cheap seats and tells him the seat is the prize.
 
-"Fine," says the devil, throwing his voice so it sounds like yours. "Then I'll watch the kind with no man in it."
+"Fine," says the Liar, throwing his voice so it sounds like yours. "Then I'll watch the kind with no man in it."
 
 Notice what just happened. You saw the thing clearly for one second, and the first thing you heard was a way to keep it. He offered. You reached. But the seat hasn't changed. Nobody in that room knows you exist. You're still on the wrong side of the glass, and you're still alone.
 
@@ -59,3 +59,5 @@ You've told yourself one more thing about that seat. *It isn't cheating.* Try te
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Map seam closed: the devil spoke the line and the next sentence called it 'your first move'; now 'the first thing you heard was a way to keep it. He offered. You reached.' (he talks, the man signs). The reply now answers the loophole ('Nobody in that room knows you exist'). 'Sit there as long as you like' (an offer, one chapter after 'he's the customer') became 'Nobody's going to drag you out of it' (the same freedom, as a fact). 'You'd never live it down' became 'Nobody at that table would call it a great night' (the laugh rests on the absurd evening, not on the buddies' scorn). 'fired up' said twice in four lines, now once; one repeated sentence cut. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'outside the window' (twice in text) became 'on the wrong side of the glass': the window is the devil's spot in the yard, and he speaks one line earlier; 'the glass' ties back to the peep-show booth of The One-Way Mirror. Drawing untouched. -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->

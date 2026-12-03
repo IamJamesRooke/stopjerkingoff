@@ -60,7 +60,7 @@ Send one man the book with one line: "This worked for me." The men who need it w
 
 Look back at the house for a moment.
 
-The Little Monster never paid a day's rent. He banged, the devil stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the old liar's lips moving, one lie at a time, and you put the plate down. Then you carried the pet out the front door. There never was a dragon.
+The Little Monster never paid a day's rent. He banged, the Liar stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the Liar's lips moving, one lie at a time, and you put the plate down. Then you carried the pet out the front door. There never was a dragon.
 
 Open the windows. The smell won't last.
 
@@ -128,3 +128,5 @@ You're free, and you're fit for service. Go in peace.
 <!-- CARRIED OVER from chapters/33-now.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. 'One last look' now closes on the new map: the pet banged, the devil talked from the yard, you carried the plate; you caught his lips moving one lie at a time and put the plate down; and the section's last beat is the ventriloquist still throwing his voice at an open window, with a new line tomorrow and nobody carrying (no promise that he is gone, no fear, 'you carried the plate' stays). 'No body of his own. He lived on what you lent him' and 'sweeping harder' read as an evicted spirit beside a pointer nobody restated; cut. The practice line is the method's own: 'That's the old liar, still trying my voice' (was 'leftover noise'). 'Today only' is fenced off from day-counting in one line. 'Your grit' restates the Introduction's 'Save your grit for something that deserves it' in place. 'Nothing to hide' as the ground of prayer became 'done hiding'. 'The oldest words of blessing in the Bible' was not true as stated. The button is restated in place. The fourth ask to 'tell one man, you already have his name' thinned to the one-line send. 'Gone in a day or two' became 'won't last'. CHECK before print: Matthew 6:34 ('for' or 'because'); Numbers 6:24-26 ('The LORD' is the WEB British edition; the standard WEB prints 'Yahweh'). -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->

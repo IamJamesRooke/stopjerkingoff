@@ -40,11 +40,11 @@ Whatever it was, do three things, in this order.
 
 The forums call it a "relapse". The word burns in like a cattle brand. It turns one stupid act into an identity. What happened is smaller. You slipped.
 
-And now the devil changes his act. He's where he's always been, out in the yard under your window. The slip was yours, not his. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old slob, new line.
+And now the Liar changes his act. He's where he's always been, out in the yard under your window. The slip was yours, not his. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old slob, new line.
 
 ![](images/illustrations/slip-devil-changes-costume.png){.illustration width=80%}
 
-Don't believe in a devil? Call him the Liar. The lines are real either way. Here are three more he'll try.
+Here are three more lines he'll try.
 
 - **"I'll never be free."** One slip has become a life sentence. Would you say that to a friend?
 - **"From now on I must be perfect. Up at five, a ten-mile run, an hour of prayer, no sugar."** That's guilt posing as discipline. You'll keep it up for four days, collapse, and reach for the phone.
@@ -167,3 +167,5 @@ That's everything you need for yourself. The last job is for somebody else.
 <!-- 2026-12-02 PICTURE PASS: 'He starves the same way he did before' became 'He starves and goes out the same way he did before', so a slip lets him back in and he goes out again; the No still stands. -->
 
 <!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->

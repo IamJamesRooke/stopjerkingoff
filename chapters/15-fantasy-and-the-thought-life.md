@@ -40,7 +40,7 @@ She's standing in a bathroom, alone, holding a pose for a phone. The caption say
 
 Don't blame her for the picture. She grew up in the same world you did, and it taught her what gets attention.
 
-Notice what just happened. A minute ago she was a picture. Now she's a person. "Looking is free" was the devil's line, said in your voice, and you signed it. It can't survive that switch. It only works while she's a picture.
+Notice what just happened. A minute ago she was a picture. Now she's a person. "Looking is free" was the Liar's line, said in your voice, and you signed it. It can't survive that switch. It only works while she's a picture.
 
 ## Picture him trying it {-}
 
@@ -157,3 +157,5 @@ Take the phone away, and the pictures move inside your head.
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. 'The women who are there' kept (James's idea, restored after round 1) and tied in by ear: its opening now marks the turn from the woman on a screen to the women in front of you, and the close names 'the woman on your phone'. 'A meal for the pet'; 'Seeing a person doesn't' for 'Pity doesn't' (pity looked down on her, and was heard as pity for the pest); 'and you signed it' beside the devil's line; 'the second look, pretending to be an accident'; 'still' dropped from 'still reeks' (pointed at another chapter). -->
 
 <!-- 2026-12-02 PICTURE PASS: 'Scraps keep him alive' became 'Scraps feed him' (he is starved, never killed). -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->

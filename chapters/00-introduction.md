@@ -95,21 +95,21 @@ Here's the strange part. The pest can't talk. He bangs. That's all he's got. So 
 
 The world sells them. You repeat them, and you add a few of your own. But somebody wrote the first draft, and he doesn't live upstairs.
 
-He's out in the yard, under your window. The Bible calls him the devil. Jesus called him a liar and the father of lies. He has no key to your house and no hands in it. All he's got is a voice.
+He's out in the yard, under your window. He goes by a few names. The Bible calls him Satan, which is Hebrew for the adversary, or the accuser. It calls him the devil, from the Greek word for a slanderer. Jesus called him a liar and the father of lies, so this book calls him the Liar. He has no key to your house and no hands in it. All he's got is a voice.
 
 And he's nothing to look at. He's a soft, flabby slob in a T-shirt two sizes too small, his gut hanging out the bottom, orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the scariest thing about him.
 
-So he throws it. You've seen a ventriloquist. He's the man on stage with a puppet on his knee. He talks without moving his lips, and the puppet seems to speak. The devil does that trick on you. His voice comes up through your window and lands in your head, sounding just like you. It says, *Go on. You've earned it. Just tonight.*
+So he throws it. You've seen a ventriloquist. He's the man on stage with a puppet on his knee. He talks without moving his lips, and the puppet seems to speak. The Liar does that trick on you. His voice comes up through your window and lands in your head, sounding just like you. It says, *Go on. You've earned it. Just tonight.*
 
-The devil writes the first draft. You sign it.
+The Liar writes the first draft. You sign it.
 
-Don't believe in a devil? Call him the Liar. The lies are real either way, and somebody gets paid every time you believe one.
+Don't believe in a devil? The name still fits. The lies are real either way, and somebody gets paid every time you believe one.
 
 Don't be scared of him, either. He's a cheap act. All he can do is talk. Look out the window, and you'll catch his lips moving.
 
-And the pipsqueak upstairs? He's your own itch. The devil didn't make him. He just keeps him as a pet. The devil can't even feed his own pet. He has to talk you into it.
+And the pipsqueak upstairs? He's your own itch. The Liar didn't make him. He just keeps him as a pet. The Liar can't even feed his own pet. He has to talk you into it.
 
-The pet bangs. The devil talks. You carry the plate.
+The pet bangs. The Liar talks. You carry the plate.
 
 ![](images/illustrations/intro-voice-under-the-window.png){.illustration width=80%}
 
@@ -247,3 +247,5 @@ SOURCES (Introduction): every quote below is from the research files; check each
 <!-- 2026-12-02 SERMON-NOTES PANEL (four cold lenses: Boss/Performer, Steady One/Pastor/Children, Analyst/Skeptic/Second-Language, Listener/Accuser; reports in /mnt/project-files/editorial/gestalt/review/). Fixes applied where two or more lenses agreed or the Pastor or Accuser flagged; see CHANGES in that folder. -->
 
 <!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->

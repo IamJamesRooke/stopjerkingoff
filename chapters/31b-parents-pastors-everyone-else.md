@@ -50,7 +50,7 @@ This book is no replacement for you. It clears away the lies so a man can hear w
 
 This book is addressed to men, but the trap doesn't check who walks in. Read the comment threads on any Christian article about the habit and you'll find women's names all through them.
 
-If you're a woman reading for yourself, nearly everything in this book applies. The Little Monster is the same itch and the devil tells the same lies, with one or two written for women. He says it's empowering. He says it's self-care. Change the pronouns and read the book from the start. You aren't strange, and the door out is the one men use.
+If you're a woman reading for yourself, nearly everything in this book applies. The Little Monster is the same itch and the Liar tells the same lies, with one or two written for women. He says it's empowering. He says it's self-care. Change the pronouns and read the book from the start. You aren't strange, and the door out is the one men use.
 
 ## Help end the silence {-}
 
@@ -63,3 +63,5 @@ Now and then you'll get a blank look or a laugh. More often than you'd think, yo
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): three-lens review. Pastors' section: guilt became shame, 'up the stairs' and 'the grille' said plainly, fellowship separated from score-keeping, 'alongside absolution', 'a way out' for 'the door'. Parents: Paul named and both halves of the verse used, 'caught at ten' corrected to 'started at ten', one sentence for daughters. Women: the two lies given to the devil as spoken lines. SOURCES: "be the first presenter of truth to your children" is Ezekiel ("Brother Zeke"), We Need to Talk, https://www.youtube.com/watch?v=mppw_mrhlIY (he started at ten; see the note in chapter 31). Ephesians 6:4 (WEB). The FBI sextortion figures have NO source note in this file: verify against the FBI's public notice before print. Before and after: editorial/devil-merge/review/r1/p10-EDIT.md. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'what the habit feeds on' became 'what keep the habit alive' (feeding means only the act; The Locked Door already says privacy 'keeps it alive'). -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->

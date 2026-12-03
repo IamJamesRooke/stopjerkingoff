@@ -24,7 +24,7 @@ Notice when you believe it. Only while you're worked up. For that half hour, "it
 
 Ten minutes later you're calm, and you close the tabs before she comes upstairs. A man doesn't hide what he thinks his wife would be fine with. The calm man knows exactly what the worked-up man did behind her back.
 
-A lie that only works while you're aroused isn't a belief. It's a permission slip. The devil wrote it out, and you signed it.
+A lie that only works while you're aroused isn't a belief. It's a permission slip. The Liar wrote it out, and you signed it.
 
 ## If you're single {-}
 
@@ -61,3 +61,5 @@ One kind of screen talks back. Some men swear that changes everything.
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Opening turned around so the lie isn't heard three times running (hook, title, first words). 'If you're single' moved up to follow 'When the lie works', so the single man isn't kept waiting through the married section; its first line and the first line under 'She's never in the mood' now restate what the unheard heading said. One light map touch: 'The devil wrote it out, and you signed it' (he writes, the man signs). Loose claims tightened: 'Nothing but the name' became 'Less than you'd like'; 'Nobody hides what he thinks is innocent' became 'A man doesn't hide what he thinks his wife would be fine with'. 'blood is up' (means angry) became 'worked up'; 'an open door' (a fourth door in the part) said plainly. 'Nobody's asking you to confess anything tonight' became 'Whether to tell her is its own question, and it isn't tonight's' (it read as 'the book says don't confess'). Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only. The open-couples sentence now lets a man off this one lie and not the habit. 'she's promised one man' (heard three ways) became 'she's keeping herself for one man'. 'the other one' named as 'the worked-up man'. 'This isn't here' given something to point at. Log: editorial/devil-merge/review/r2/a-EDIT.md. -->
+
+<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
