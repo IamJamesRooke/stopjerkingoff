@@ -1,6 +1,6 @@
 # In Bed with the Phone {#in-bed-with-the-phone}
 
-If you're like most men, the phone is in your hand before your head hits the pillow. No decision was made. It just starts.
+For a lot of men, the phone is in your hand before your head hits the pillow. No decision was made. It just starts.
 
 ![](images/illustrations/bed-phone-before-the-pillow.png){.illustration width=80%}
 
@@ -14,9 +14,9 @@ Give a man a dead engine to rebuild, and he can go for days without one thought 
 
 ![](images/illustrations/bed-engine-never-bored.png){.illustration width=80%}
 
-Now leave him on a bed with nothing to do and a screen in his hand. Nothing stands between him and the Little Monster's banging. He isn't bored and then tempted. He's itchy, and with nothing to distract him, he notices.
+Now leave him on a bed with nothing to do and a screen in his hand. Nothing stands between him and the Little Monster's banging. He isn't bored and then tempted. The banging was there all along, and with nothing to distract him, the man hears it.
 
-The psychiatrist Alok Kanojia says the number one reason men go back is boredom. His reason takes one line: "if you've got a gap in your day porn will fill it".
+The psychiatrist Alok Kanojia puts boredom at the top of the list. His reason takes one line: "if you've got a gap in your day porn will fill it".
 
 And the habit doesn't cure boredom. It breeds it. Afterward you're heavy and dull. You don't call a friend or fix the shelf. You lie there and scroll.
 
@@ -24,17 +24,17 @@ Boredom is a signal telling a man to go do something. The habit mutes the signal
 
 ## "It relaxes me" {-}
 
-Does it relax you? You've got a locked door and one ear on the stairs. You clear the history and check the door twice. A relaxed man doesn't behave like that. A burglar does.
+Does it relax you? You've got a locked door and one ear on the hallway. You clear the history and check the door twice. A relaxed man doesn't behave like that. A burglar does.
 
 ![](images/illustrations/bed-not-relaxed.png){.illustration width=80%}
 
 Watch the evening before it. A man comes in from work, eats, puts his feet up, and he's content. The man with the habit can't quite be. Another appetite is waiting, and until it's fed he's not fully in the room.
 
-He'll hurry the children's bedtime story. He'll snap at his wife for no reason she can find. He'll wait for the house to go to bed. Afterward, for a little while, he's as calm as other men are all evening.
+He'll hurry the children's bedtime story. He'll wait for the house to go to bed. Afterward, for a little while, he's as calm as other men are all evening.
 
 ## "I can't sleep without it" {-}
 
-*I can't sleep without it.* For many men this is the last excuse to fall, because the fear feels so practical. "I've got work in the morning. I can't lie awake."
+For many men this is the last excuse to give way, because the fear feels so practical. "I've got work in the morning. I can't lie awake."
 
 You slept fine as a boy, with no help at all. So who's been keeping you awake since?
 
@@ -42,29 +42,25 @@ The bed became the Little Monster's dinner bell. Lights out is the cue. Every ni
 
 ![](images/illustrations/bed-phone-cheering-section.png){.illustration width=80%}
 
-The drowsy feeling afterward is real. But you slept without it for years.
+The drowsy feeling afterward is only the quiet after the banging stops.
 
-It's a poor sleeping pill anyway. The session runs long, and the scrolling runs longer. You're wide awake at one with work at eight, and in the morning you blame the mattress.
+It's a poor sleeping pill anyway. It runs long, and the scrolling runs longer. You're wide awake at one with work at eight, and in the morning you blame the mattress.
 
-When you stop, you may get a few nights when the old habit calls and you lie there awhile. Don't dread them. Lie there and smile. You know who's starving.
+When you stop, you may get a few nights when the old banging starts and you lie there awhile. Don't dread them. Lie there and smile. You know who's starving.
 
-If you still sleep badly a month later, that's a different problem, and a doctor is the person to see. Many men say they're soon sleeping the way they did as boys.
+If you still sleep badly a month later, that's a different problem, and a doctor is the person to see. Some men say they're soon sleeping the way they did as boys.
 
 ![](images/illustrations/bed-sleeping-like-a-boy.png){.illustration width=80%}
 
-## The tiredness you blame on your age {-}
 
-One more thing happens in that bed, so slowly that few men notice. The tiredness gets blamed on getting older. Your friends are tired too, so it seems normal. At twenty-eight you talk like an old man.
-
-Men who stop say the energy comes back, and many say it starts within days. No lab report proves it. It's testimony, but it's remarkably consistent.
 
 The phone will be on the nightstand again tonight. If the pull comes, that's only the Little Monster, banging for his dinner.
 
-If a sentence comes with it at three in the morning, *I earned this, just tonight*, it'll sound like you. It isn't. That's the voice from the yard, and it's whispering because it knows a tired man is the easiest one to sell.
+If a sentence comes with it at three in the morning, *One more minute, then I'll sleep*, it'll sound like you. It isn't. That's the Liar, out in the yard under the window, and he's whispering because he knows a tired man is the easiest one to sell.
 
 The house was quiet before the Little Monster moved in. It will be again.
 
-Under the stress, the boredom and the sleep sits a quieter reason.
+Under the bad days, the boredom and the sleepless nights sits one more reason, and it's the quietest of all.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). Trimmed from about 1,050 words to about 620. LIES, in the reader's words: 'I'm just bored. And I can't sleep without it.' Previous text is saved whole in editorial/PARKING.md. Parked: David's idle evening (A City Without Walls tells David once); 'It clears my head' (moved to After a Bad Day as 'I need it to function'); the morning shower; the debt collector (picture diet); the first-week-of-a-streak paragraph; Psalm 4:8; the 'lift you out of today' paragraph and the willpower condition from 'Energy'. Kanojia is identified again in place. 'At ten years old you were out cold before your mother shut the door' restates the Introduction's line instead of pointing back to it. Drawing no longer used: bed-debt-collector. -->
 

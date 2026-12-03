@@ -9490,3 +9490,5 @@ You're free, and you're fit for service. Go in peace.
 | 2026-12-03 | The File on You (moving-window review, window 11) | "Some preachers have a line about him. He doesn't need to destroy a man if he can distract him. A sedated man builds nothing, leads nobody and threatens nothing." (James's line.) Cut: 9 of 10 cold readers flagged it as an unattributed quote that stalls the chapter; the sedated-man idea lives in Who Is Telling You This. |
 
 | 2026-12-03 | The Dirty House | Madonna/Pepsi example (1989 'Like a Prayer' video, Vatican, $5M, ad pulled; re-aired at 2023 MTV VMAs; "Nothing in it had changed in thirty-four years"). Sourced in the chapter notes, but all ten window-17 readers called it a detour (crosses, not lust; dates and dollars lost the ear). | Moving window 17 |
+
+| 2026-12-03 | In Bed with the Phone | Section "The tiredness you blame on your age" (energy comes back "within days"; "remarkably consistent" testimony; "At twenty-eight you talk like an old man"). A fourth lie in the chapter, unproven, and 9 of 10 window-19 readers drifted there. | Moving window 19 |
