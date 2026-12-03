@@ -44,11 +44,11 @@ There are two things to see in those few seconds. Take them one at a time.
 
 ![](images/illustrations/feels-good-one-evening-diagram.png){.illustration width=80%}
 
-The rush shrinks, too. Go back for more, and each one is smaller. Every man knows this, and nobody says it.
+The rush shrinks, too. Go back for more, and each one is smaller.
 
 ![](images/illustrations/feels-good-boom-pop-fizzle.png){.illustration width=80%}
 
-It shrinks over the years as well. It was bigger when you started than it is now. It'll be smaller next year. The price goes up, and the portion goes down.
+It shrinks over the years as well. The price goes up, and the portion goes down.
 
 ![](images/illustrations/feels-good-tiny-portion-long-bill.png){.illustration width=80%}
 

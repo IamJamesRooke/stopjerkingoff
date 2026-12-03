@@ -1,8 +1,8 @@
 # Stolen Water {#stolen-water}
 
-The locked door. The ear listening for footsteps. The getting away with it. That part of the kick has nothing to do with the woman on the screen.
+*I'm doing nothing wrong.* You've heard that one in your own voice.
 
-*I'm doing nothing wrong.* That's the old line. Then where does the kick come from? A man locks the bathroom door too, and gets no thrill from it. Privacy has no kick. Getting away with something does.
+Then look at the locked door. The ear listening for footsteps. The getting away with it. Where does that rush come from? A man locks the bathroom door too, and gets no thrill from it. Privacy has no rush. Getting away with something does.
 
 Nobody gets a thrill from sneaking a glass of orange juice. You only sneak a thing when you've already judged it. This book isn't ruling on you here. It's pointing out that you already have.
 
@@ -10,7 +10,7 @@ Nobody gets a thrill from sneaking a glass of orange juice. You only sneak a thi
 
 ## The stealing is the sweet part {-}
 
-The Bible's book of Proverbs is well over two thousand years old. In it a woman called Folly stands for foolishness itself. She sits at her door and calls to the men passing by: "Stolen water is sweet." The very next line says her guests end up among the dead. She sells the sweet part. She keeps quiet about the bill.
+The Bible's book of Proverbs is well over two thousand years old. In it a foolish woman stands for folly itself. She sits at her door and calls to the men passing by: "Stolen water is sweet." A line later, the book tells what she leaves out: her guests end up among the dead. She sells the sweet part. She keeps quiet about the bill.
 
 Ask what's sweet about it. It isn't the water. It's the stealing. The secret is doing a job the thing itself can't do.
 
@@ -28,7 +28,7 @@ When you were a boy, somebody probably told you to stop watching so many cartoon
 
 Now you can watch cartoons all day. Nobody's stopping you. Chances are you don't.
 
-Nobody made you quit. You never counted days without cartoons. You never stood up at a church basement meeting and said, "My name is Mike, and it's been ninety days since my last cartoon." You didn't fight it at all. You grew up, and one day they just didn't interest you anymore. No shame, no streak, no meetings. You moved on.
+Nobody made you quit. You never counted days without cartoons. You never stood up at a recovery meeting and said, "My name is Mike, and it's been ninety days since my last cartoon." You didn't fight it at all. You grew up, and one day they just didn't interest you anymore. No shame, no streak, no meetings. You moved on.
 
 ![](images/illustrations/stolen-cartoons.png){.illustration width=80%}
 
@@ -42,13 +42,13 @@ He didn't say he fought them off. He put them away, the way a man boxes up his o
 
 ![](images/illustrations/stolen-childish-things.png){.illustration width=80%}
 
-Now picture the habit honestly. A grown man behind a locked door, with one ear on the hallway. Then he wipes up and slips out like a boy who's been in his dad's wallet.
+Now picture the habit honestly. A grown man behind a locked door, with one ear on the hallway. Then he slips out like a boy who's been in his dad's wallet.
 
 No man wants that picture of himself. It isn't who you are. It's who the habit makes you, ten minutes at a time.
 
 Here's who you're growing into. Not a boy who's been told no. A man who's got better things to do.
 
-One question is left. If it's this good, why does it take more every year?
+One question is left. If it's harmless, why does it keep taking you further?
 
 <!-- 2026-11-28 NEW CHAPTER, split from But It Feels Good (James, reading ch 10, on 'The naughty part': 'Good section. And we can say that this is part of the reason we don't tell you to cut now. I was told as a kid to not watch so many cartoons, but now that I can, I don't want to. I grew up. I wasn't told to. I just moved on. No shame. No no cartoon streaks. No Anonymous no cartoon meetings. Just stopped because I'm not a [swear] kid anymore. It's time to put away childish things. And jerking off like a monkey hiding away... That's not what a man on a mission does. Could you imagine Jesus saying he needed to rub one out one last time at the last supper before going to the cross?'). The opening three paragraphs and the orange-juice drawing are moved unchanged from But It Feels Good. New: 'Why nobody's forbidding you' (with a 'feed him if you like' reminder), 'Cartoons', and 'Childish things' (1 Cor 13:11, WEB). James's f-word kept out per the swearing cap. The Last Supper line is reworded reverently: it's kept as an image of the absurd, without crude words next to Jesus's name. -->
 
