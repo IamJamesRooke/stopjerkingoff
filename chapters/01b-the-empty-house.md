@@ -1,6 +1,6 @@
 # The Empty House {#the-empty-house}
 
-You've thrown out your Little Monster before.
+You've tried to throw out your Little Monster before.
 
 He's your own craving, that scrawny pest in the back room upstairs. He can't talk. All he does is bang on the floor until you carry his dinner up on a plate.
 
@@ -8,7 +8,7 @@ Maybe it went like this. You got scared, or sick of yourself, and this time you 
 
 ![](images/illustrations/empty-house-deleting-the-apps.png){.illustration width=80%}
 
-Three weeks went by. Then came one bone-tired Tuesday, and by midnight you were back. Worse than before, plate after plate, as if he were making up for lost meals.
+Three weeks went by. Then came one tired Tuesday, and by midnight you were back. Worse than before, plate after plate, as if he were making up for lost meals.
 
 So you told yourself, "I've quit before. It never lasts. I just don't have the willpower."
 
@@ -16,7 +16,7 @@ The conclusion is wrong. And a good picture of that Tuesday is two thousand year
 
 ## Swept, and empty {-}
 
-Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life. It fits a life cleaned up and left empty.
+Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life. He told it to some religious teachers who kept asking him for a sign, but it fits any life cleaned up and left empty.
 
 The spirit leaves a man and wanders through dry, empty country, looking for somewhere to rest. It finds nothing. So it heads back to the man it left, its old house.
 
@@ -34,15 +34,15 @@ One detail in the story explains your Tuesday. The house got swept, but nothing 
 
 ![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
 
-He came back because you never really kicked him out. You never really said no.
+The Little Monster came back because you never really kicked him out. You never really said no.
 
 You swept the floors, but you never cleared out his room. Look at it. His name is still on the door. You still collect his mail. All his things are right where he left them. You even left a mug of hot cocoa on his nightstand.
 
 ![](images/illustrations/empty-house-room-kept-for-him.png){.illustration width=80%}
 
-Why would a man keep a room ready for a pest? Because he stopped the act and went on believing it gave him something. A comfort on a bad day. A way to get to sleep. So you missed him, and you kept his room the way he liked it.
+Why would a man keep a room ready for a pest? Because you stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed him, and you kept his room the way he liked it.
 
-He's played this game before. He knows you love him. He knows you're not really mad. So he doesn't go far. He sulks on the front step and bangs on the door. All he needs is patience. Sooner or later you'll want the banging to stop more than you want him gone, and you'll let him in. It might take a few hours. It might take a few days, or a few weeks. But in the end you give in.
+The Little Monster has played this game before. He knows you love him. He knows you're not really mad. So he doesn't go far. He sulks on the front step and bangs on the door. All he needs is patience. Sooner or later you'll want the banging to stop more than you want him gone. Then you'll let him in. It might take a few hours. It might take a few days, or a few weeks. He's betting you'll give in.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
@@ -64,7 +64,7 @@ Look at what your will was up against. It wasn't the Little Monster. He's a pips
 
 He has never once carried you up those stairs. All he can do is bang on the floor. You did the climbing, and you climbed because you believed he was paying rent.
 
-So check the books. What rent has he ever paid? You'll say he settles you, that he takes the edge off a bad day.
+So add it up. What rent has he ever paid? You'll say he settles you, that he takes the edge off a bad day.
 
 He bangs until you bring his dinner up, and then he stops. That quiet isn't rent. It's only his banging stopping, and the quiet was yours before he ever started.
 
@@ -84,7 +84,7 @@ Now turn it around. If there's nothing good on the plate, there's nothing to giv
 
 Force never freed you. The truth does. The lie goes out, and the truth takes its place: he never paid a dime of rent. A man who sees that takes the name off the door. He sends the mail back and boxes up the pest's things. The cocoa goes down the sink, right after that milk. Then there's nothing for him to come back to.
 
-A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and a believer asks God in. If you don't believe, the plain part still holds: a room left empty doesn't stay empty. If you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out.
+A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and he doesn't wait for you to finish sweeping. A believer just asks him in. If you don't believe, the plain part still holds: a room left empty doesn't stay empty. If you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out. Grace never depended on your streak.
 
 One question is left. You believed he paid rent. Where did you get that idea?
 

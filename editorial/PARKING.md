@@ -9504,3 +9504,7 @@ You're free, and you're fit for service. Go in peace.
 
 ## 2026-12-03 moving window 33: Only in My Head
 - Chris Rock: "A man, he says, is basically as faithful as his options." (Cut: unverified wording, and "Faithful, because nobody offered" already lands the point.)
+
+## 2026-12-04 opening-chapters review (Intro to The Empty House)
+- Intro, "Put down the sword": "Even when you do force him out, you leave his room made up. He waits on the front step, and by some tired Tuesday he's back upstairs, hungrier than before." (Cut: it spent the Empty House's cocoa-room idea one chapter early.)
+- The Button: "That a life without emptying yourself into a tissue, over pixels of women who'd never give you the time of day, isn't worth living." (Trimmed to "a life without a screen and a tissue": 40 words aloud, and the women clause was the easiest clip in the opening.)

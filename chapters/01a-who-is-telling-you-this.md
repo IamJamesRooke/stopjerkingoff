@@ -14,13 +14,13 @@ It cost me three girlfriends, a fiancée and a wife.
 
 By then I was jaded. I hated women, and I still wanted their approval. I got hooked on the dating apps and chased woman after woman, just to add to my count.
 
-Then I'd fix on one, sometimes a girl I'd never even met, and I'd check my phone for her texts all day. I was sure she'd flake. So to calm my nerves, I kept a dozen others talking on the side. That's not a man with options. That's a man with thirteen ways to be anxious.
+Then I'd fix on one, sometimes a girl I'd never even met, and I'd check my phone for her texts all day. I was sure she'd back out. So to calm my nerves, I kept a dozen others talking on the side. That's not a man with options. That's a man with thirteen ways to be anxious.
 
 ![](images/illustrations/who-thirteen-ways-to-be-anxious.png){.illustration width=80%}
 
 Dating wore me out. The juice wasn't worth the squeeze: so much hassle, so much money, for women I didn't even like. They saw me as a walking ATM, and I saw them as gold diggers. Neither of us was seeing a person. My twisted logic said paying for it was cheaper. So I started paying for sex.
 
-The Liar had his lines ready. *It's an honest transaction. Plenty of these women like their job.* I wanted to believe him. But I knew what I was doing. I was treating a human being like a rental car: pay, drive, hand back the keys. She was a person, and that was wrong.
+The Liar, that voice under the window, had his lines ready. *It's an honest transaction. Plenty of these women like their job.* I wanted to believe him. But I knew what I was doing. I was treating a human being like a rental car: pay, drive, hand back the keys. She was a person, and that was wrong.
 
 It didn't even work. It didn't matter how attractive she was. I didn't enjoy the act. And once the chase was over, the emptiness inside me took over.
 
@@ -28,13 +28,13 @@ I never got what I thought I was buying.
 
 ## Men are sedated {-}
 
-What was I really buying? A way to go numb. Lust was my sedative, the thing I took to feel nothing. It never gave me calm. It quieted the banging for ten minutes, and I came back to the same life. Lust wasn't my only sedative. Look at one ordinary evening.
+What was I really buying? A way to go numb. Lust was my sedative, the thing I took to feel nothing. It never gave me calm. It quieted the Little Monster's banging for ten minutes, and I came back to the same life. Lust wasn't my only sedative. Look at one ordinary evening.
 
 A man comes home tired and pours a drink to take the edge off. He eats a whole pack of cookies. He games till his eyes sting. He scrolls in bed for an hour. He finishes on a porn site.
 
 ![](images/illustrations/who-the-ordinary-evening.png){.illustration width=80%}
 
-Every one of those is sold as taking the edge off. But that edge is what gets a man up to fix what's wrong. Nothing on that list looks like a crime, so nobody stops him. Dull the edge every night, and nothing gets fixed.
+Every one of those is sold as taking the edge off. But that edge is what gets a man up to fix what's wrong. Nothing on that list looks like a crime, so nobody stops him. Dull the edge every night, and nothing gets fixed. The Liar loves a numb man. A numb man never looks out the window.
 
 ## One drug {-}
 
@@ -54,7 +54,7 @@ That's enough about me.
 
 The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you, and weigh every word against your own nights.
 
-If you're a Christian, hold on to one verse from Romans, a letter in the New Testament: "There is therefore now no condemnation to those who are in Christ Jesus." God isn't out to crush a man who trusts Jesus. When this book says "sin", it's telling you the truth, not beating you.
+If you're a Christian, hold on to one verse from Romans, a letter in the New Testament: "There is therefore now no condemnation to those who are in Christ Jesus." The Liar is the accuser. God isn't out to crush a man who trusts Jesus. When this book says "sin", it means missing the mark, falling short of what you were made for. It's telling you the truth, not beating you.
 
 ![](images/illustrations/who-romans-8-1.png){.illustration width=80%}
 
