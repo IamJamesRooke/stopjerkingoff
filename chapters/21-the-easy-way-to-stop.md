@@ -21,7 +21,7 @@ Confess, resolve, fail. Confess, resolve, fail.
 
 ![](images/illustrations/decide-the-old-loop.png){.illustration width=80%}
 
-It never held, and now you know why. The confessing wasn't the fault. The resolve was. Each time you promised to go without something you still treasured. A man can't stay glad about losing a treasure. He mopes, the moping turns to craving, and the craving wins.
+It never held, and now you know why. The confessing wasn't the fault. The resolve was. A man can't stay glad about losing something he still treasures. He mopes, the moping turns to craving, and the craving wins.
 
 That belief in the treasure was the Liar's whole act. The act had to come down, lie by lie, before a decision like this could hold. You're not giving up a treasure. You're refusing to go back for nothing.
 
@@ -29,7 +29,7 @@ That's why this book has asked no vow of you. The old vow was a promise to go wi
 
 ## One man's last time {-}
 
-Take the man on the couch, the one with his phone face down on the cushion. Here's how it ends for him.
+Take a man on a couch, his phone face down on the cushion. Here's how it ends for him.
 
 He's spent years in the loop. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old flatness.
 
@@ -37,7 +37,7 @@ One night he sets the phone face down on the nightstand and knows it was the las
 
 ![](images/illustrations/easy-way-face-down.png){.illustration width=80%}
 
-He braces for months of misery. They don't come. What comes is relief, on the first day. It doesn't leave.
+He braces for months of misery. They don't come. What comes is relief, from the first day. The pest still bangs for a while. The relief stays.
 
 Why so smooth? The terrible cravings he braced for come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work or stuck in an airport, and you barely notice. The misery is in the wavering. It's the "maybe just tonight", the door left open a crack.
 
@@ -57,7 +57,7 @@ The Bible has older names for the two instructions. Deciding is repentance. The 
 
 Guilt sets up the next fall. The man who decides and then spends three weeks feeling filthy is moping in religious clothes, and he ends up back in the trap.
 
-The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say he might. That's for the man walking out. It's no pass for the man planning tomorrow night.
+The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say he might. That's for the man walking out. It's no pass for the man planning tomorrow night.
 
 One man spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. He turned it around in one sentence. "Our motive for repentance is the fact that God is good. Not the fact that you are bad."
 
@@ -69,9 +69,9 @@ And you can't order yourself to feel glad about losing something you value. You 
 
 ## Two warnings {-}
 
-**Don't say your No tonight.** The final No has its own day, near the end of the book. A vow made on the strength of one good chapter is how the old vows were made.
+**Don't say your No yet.** The final No has its own day, at the final step. A vow made on the strength of one good chapter is how the old vows were made.
 
-That isn't a night off. You can turn around tonight. If you pray, confess tonight and be forgiven tonight. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that hurts another person stops today. Only the spoken No waits for its day.
+That isn't the Liar's "not tonight, anyway." It isn't a night off either. You can turn around tonight. If you pray, confess tonight and be forgiven tonight. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that hurts another person stops today. Only the spoken No waits for its day.
 
 **Don't brace for the first weeks.** The Little Monster takes a few weeks to starve. That doesn't mean a few weeks of suffering.
 

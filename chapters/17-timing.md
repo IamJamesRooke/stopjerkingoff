@@ -42,7 +42,7 @@ Don't try to answer it yet. One plain No, said out loud at the final step, close
 
 So this book doesn't ask you to pick a good week. You stop at the final step, whatever kind of week that turns out to be. Don't stall on the way there, either. Reading slowly to put it off is the same lie.
 
-Until then, no vow and no count. If you've already stopped, stay stopped. If you haven't, keep watching who carries the plate up to the pest, and why.
+Until then, no vow and no count. Keep watching who carries the plate up to the pest, and why.
 
 Whatever you do, don't say "not now, later" and put the book in a drawer. That's the Liar winning, with your bookmark in it.
 
@@ -51,8 +51,6 @@ You've carried this thing a long time. Let it end at the final step, not at some
 ## See the weeks coming {-}
 
 Do one thing now. Name the hardest week you can see coming after you finish the book. You don't have to wait it out. You only need to see it coming. A man who expects the hard week, and knows he's missing nothing in it, walks straight through.
-
-A hard week isn't a bad week to be free in. The banging is no louder, and you'll know what it is.
 
 "Fine," you say. "But it'll be harder for me."
 
