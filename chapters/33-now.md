@@ -14,7 +14,7 @@ A lifetime never arrives in one piece. It comes one ordinary day at a time. No m
 
 This isn't counting days. Your No was said once, for good. Only your living comes one day at a time.
 
-Jesus told his friends the same thing. "Don't be anxious for tomorrow, for tomorrow will be anxious for itself."
+Jesus said something close, in a talk on a hillside about worrying over food and clothes. "Don't be anxious for tomorrow, for tomorrow will be anxious for itself."
 
 Yesterday is over and done.
 
@@ -24,9 +24,9 @@ What you've been given is today.
 
 ![](images/illustrations/now-today.png){.illustration width=80%}
 
-So practice one thing. Maybe this week a thought will come up: "I could, just now." A second later you'll catch it and think, "That's the old line." Then comes a small burst of gladness. The thought doesn't give orders anymore.
+So practice one thing. Maybe this week a thought will come up: "I could, just now." A second later you'll catch it: the Liar's old line. You say nothing back. Then comes a small burst of gladness. The thought doesn't give orders anymore.
 
-Right now, this minute, you're free, and you're breathing. Start from there, and start again from there tomorrow.
+Right now, this minute, you're free, and you're breathing. That's all today asks. Tomorrow you'll stand on the same No.
 
 ## Where the hours go {-}
 
@@ -36,9 +36,9 @@ For any man that means the people in front of you. Your wife, who deserves the w
 
 ![](images/illustrations/now-the-people-in-front-of-you.png){.illustration width=80%}
 
-For a Christian, God comes before all of them. God is the one you were made to enjoy. Pray like a man who's done hiding.
+For a Christian, God comes before all of them. The old book says you were made to know him, and a clear head finally has room for that. Pray like a man who's done hiding.
 
-If you're not a believer, here's one honest suggestion, and then it's dropped. This book has leaned on an old book from start to finish. That book has been describing men like you for close to three thousand years. Read the Gospel of Mark. It's the shortest of the four accounts of the life of Jesus, and you can read it in an evening. Or pray once, even if you aren't sure anyone's listening. "God, if you're there, show me." You've got nothing to lose. You found that out when you put lust down.
+If you're not a believer, here's one honest suggestion, and then it's dropped. This book has leaned on an old book from start to finish. Parts of that book are nearly three thousand years old, and they describe men like you. Read the Gospel of Mark. It's the shortest of the four accounts of the life of Jesus, and you can read it in an evening. Or pray once, even if you aren't sure anyone's listening. "God, if you're there, show me." You've got nothing to lose. You found that out when you put lust down.
 
 ## What it was for {-}
 
@@ -46,11 +46,11 @@ Stopping was never the whole point. A man can stop and still be small.
 
 The point was to become a man who wants the right things in the right order. A man who can love a woman without using her, and look at any woman without taking. A man with his strength back, spending it on something greater than himself. This is what you saved your grit for.
 
-You'll be growing into that for the rest of your life.
+You'll grow into that one day at a time, and you won't do it alone.
 
 ## Pass it on {-}
 
-This book is free to share. You may copy it, print it, translate it and hand it around without asking anyone. The free online book it grew out of, EasyPeasy, was given away the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
+This book is free to share. You may copy it, print it, translate it and hand it around without asking anyone. A free online book called EasyPeasy, the one this book grew out of, was given away the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
 
 Send one man the book with one line: "This worked for me." The men who need it will read it in the dark, alone, the way you probably did.
 
@@ -60,9 +60,9 @@ Send one man the book with one line: "This worked for me." The men who need it w
 
 Now look back at the house, one last time.
 
-The Little Monster never paid a day's rent. He banged, the Liar stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the Liar's lips moving, one lie at a time, and you put the plate down. Then you starved the pet and put him out the front door.
+The Little Monster never paid a day's rent. He banged, the Liar stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the Liar's lips moving, one lie at a time, and you put the plate down. Then you starved the pet and put him out the front door. He may bang on it and ring the phone for a while. Let it ring.
 
-Open the windows. The smell won't last.
+Open the windows. The pet's stink will fade.
 
 ![](images/illustrations/open-windows.png){.illustration width=80%}
 
@@ -74,7 +74,7 @@ And the man who used to lie in bed at two in the morning, scrolling in the dark?
 
 And the magic button you once wished for, the one on the nightstand that would have made you a man who never started? The one you'd have broken the nightstand to press? You never needed it.
 
-And the Liar? He's still out in the yard, throwing his voice up at an open window. He'll have a new line tomorrow. Let him. Nobody in this house carries a plate anymore, and you know whose voice that is.
+And the Liar? He's still out in the yard, throwing his voice up at an open window. He'll have a new line tomorrow. Let him. Nobody in this house has to carry a plate, and you know whose lips are moving.
 
 ## A blessing {-}
 
@@ -132,3 +132,5 @@ You're free, and you're ready to be useful. Go in peace.
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
 
 <!-- 2026-12-04 MOVING WINDOW 57 (ten readers): 'Only your living'; 'confessed' (church word, narrator isn't a believer) now 'over and done'; wife 'deserves', not 'owed'; guard line cut (said in the rules); EasyPeasy named as the free book this one grew out of; 'carried the pet' (clashed with carrying the plate) now 'starved the pet and put him out'; dragon line cut (no dragon in the canon); the couch man, the bed man and the button restated in place; 'the old liar' now 'the Liar'; 'fit for service' (sounds earned) now 'ready to be useful'. -->
+
+<!-- 2026-12-04 MOVING WINDOW 58 (ten readers): 'start again from there tomorrow' (sounded like zero) now 'That's all today asks. Tomorrow you'll stand on the same No.'; the practice line names the Liar and gives no answer back (rule 6); Matthew 6:34 placed honestly (hillside, worry over food and clothes); 'made to enjoy' (God-only, insider) now 'The old book says you were made to know him, and a clear head finally has room for that'; 'three thousand years' made defensible; 'for the rest of your life' (brought back the lifetime) now 'one day at a time, and you won't do it alone'; EasyPeasy introduced plainly; after the pet is put out, 'Let it ring' (matches rule 6); the smell explained as the pet's stink; 'carries a plate anymore' now 'has to carry a plate'; 'whose voice' now 'whose lips are moving'. -->

@@ -1,6 +1,6 @@
 # The Rules in One Place {- #the-instructions}
 
-You've got a man to go back for. First, here's the whole method, to carry in your pocket. Two things: stand on your No, and be glad. These ten rules spell it out. They're for the man who's taken the Final Step. If you haven't yet, don't try to quit yet, and read the book in order.
+Here's the whole method, to carry in your pocket. Two things: stand on your No, and be glad. These ten rules spell it out. They're for the man who's taken the Final Step. If you haven't yet, don't try to quit yet, and read the book in order.
 
 ![](images/illustrations/pocket-card.png){.illustration width=80%}
 
@@ -64,3 +64,5 @@ That's the list. One fear is left.
 <!-- 2026-12-04 MOVING WINDOW 56 (ten readers): 'decide' now 'say your No'; the start's two rules restated in place; 'the Final Step' capitalized; 'let out' (prison) now 'off the ship'; rule 2 shortened for the ear; 'the old liar' now 'the Liar'; rule 8 'Never go back' now 'Never return' (clashed with 'Go back for one man'); 'the chase' plain; rule 9's unexplained door replaced ('You're getting to know God, who set you free'); rule 10 'fit for service' (sounds earned) now 'Pass it on'. -->
 
 <!-- 2026-12-04 MOVING WINDOW 57 (ten readers): bridge from the ship chapter ('You've got a man to go back for. First...'); 'stand on your No' (the No is already said); rule 1 names the sinking ship, 'mope' cut; rule 2 shorter and plainer, counselor line no longer reads as defiance; 'stopgap' now 'half-step'; 'Get it straight' now 'Know this'; rule 6 gains the after-No picture (let the phone ring); rule 8 'your own hand' and slip hope ('your No still stands. Put the plate down.'); rule 10 cut to 'Pass it on. You know the man.' (third repeat of the rescue ask); 'the old lie. It' now 'the Liar. He'; em-dashes dropped from the four attributions. -->
+
+<!-- 2026-12-04 MOVING WINDOW 58: the W57 bridge 'You've got a man to go back for' read as a puzzle to most readers; cut. -->
