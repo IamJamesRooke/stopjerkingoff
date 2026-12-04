@@ -54,7 +54,7 @@ That's enough about me.
 
 The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you, and weigh every word against your own nights.
 
-If you're a Christian, hold on to one verse from Romans, a letter in the New Testament: "There is therefore now no condemnation to those who are in Christ Jesus." God isn't out to crush a man who trusts Jesus. When this book says "sin", it means missing the mark, falling short of what you were made for. It's telling you the truth, not beating you.
+If you're a Christian, hold on to one verse from Romans, a letter in the New Testament: "There is therefore now no condemnation to those who are in Christ Jesus." The Liar is the accuser. God isn't out to crush a man who trusts Jesus. When this book says "sin", it means missing the mark, falling short of what you were made for. It's telling you the truth, not beating you.
 
 ![](images/illustrations/who-romans-8-1.png){.illustration width=80%}
 

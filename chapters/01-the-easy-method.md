@@ -58,9 +58,11 @@ Put your reasons for stopping on a shelf. All of them, the good ones and the god
 
 In their place, look straight at what you do and ask three questions.
 
-1. **What's it actually doing for me?**
-2. **Do I actually enjoy it?**
-3. **Why am I doing this to myself?**
+First, **what's it actually doing for me?**
+
+Second, **do I actually enjoy it?**
+
+Third, **why am I doing this to myself?**
 
 Start with the first question. What's the habit doing for you? Nothing. The porn does nothing. The hand does nothing. Judge it by your own nights. Once the answer is nothing, the other two answer fast. Do you enjoy it? Ask yourself ten minutes after. Why do it? Because you believed a lie.
 
@@ -72,7 +74,7 @@ Yes, the finish feels good. Bait always does. You'll see the hook under it.
 
 ![](images/illustrations/easy-method-bait-and-hook.png){.illustration width=80%}
 
-Then there's everything else it's supposed to give you: the relaxation, the stress relief, the so-called release, the thrill of something new, the feeling of being wanted. Each one is a tight shoe. The relief is only the pinch stopping. This book takes them apart one at a time, along with the bargains, the "at least it's not porn" kind, and lust itself, the bigger appetite behind the habit.
+Then there's everything else it's supposed to give you: the relaxation, the so-called release, the thrill of something new, the feeling of being wanted. Each one is a tight shoe. The relief is only the pinch stopping. This book takes them apart one at a time, along with the bargains, the "at least it's not porn" kind, and lust itself, the bigger appetite behind the habit.
 
 ## What to do tonight {-}
 

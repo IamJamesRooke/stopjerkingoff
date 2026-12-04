@@ -110,7 +110,7 @@ Don't believe in a devil? The name still fits. The lies are real either way. You
 
 Don't be scared of him, either. He's a cheap act. All he can do is talk. Look out the window, and you'll catch his lips moving.
 
-And the pipsqueak upstairs? He's your own itch. The Liar didn't make the pest. He just keeps him as a pet. He can't even feed his own pet, so he has to talk you into it.
+And the pipsqueak upstairs? He's your own itch. The Liar didn't make the pest. The Liar just keeps him as a pet. He can't even feed his own pet, so he has to talk you into it.
 
 The pet bangs. The Liar talks. You carry the plate.
 

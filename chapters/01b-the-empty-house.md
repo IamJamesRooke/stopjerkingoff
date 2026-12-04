@@ -16,7 +16,7 @@ The conclusion is wrong. And a good picture of that Tuesday is two thousand year
 
 ## Swept, and empty {-}
 
-Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life. He told it as a warning to the crowd around him, but it fits any life cleaned up and left empty.
+Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life. He told it about the crowd that kept asking him for signs, but it fits any life cleaned up and left empty.
 
 The spirit leaves a man and wanders through dry, empty country, looking for somewhere to rest. It finds nothing. So it heads back to the man it left, its old house.
 
@@ -34,7 +34,7 @@ One detail in the story explains your Tuesday. The house got swept, but nothing 
 
 ![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
 
-He came back because you never really kicked him out. You never really said no.
+The Little Monster came back because you never really kicked him out. You never really said no.
 
 You swept the floors, but you never cleared out his room. Look at it. His name is still on the door. You still collect his mail. All his things are right where he left them. You even left a mug of hot cocoa on his nightstand.
 
@@ -84,7 +84,7 @@ Now turn it around. If there's nothing good on the plate, there's nothing to giv
 
 Force never freed you. The truth does. The lie goes out, and the truth takes its place: he never paid a dime of rent. A man who sees that takes the name off the door. He sends the mail back and boxes up the pest's things. The cocoa goes down the sink, right after that milk. Then there's nothing for him to come back to.
 
-A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and a believer asks God in. If you don't believe, the plain part still holds: a room left empty doesn't stay empty. If you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out. Grace never depended on your streak.
+A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and he doesn't wait for you to finish sweeping. A believer just asks him in. If you don't believe, the plain part still holds: a room left empty doesn't stay empty. If you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out. Grace never depended on your streak.
 
 One question is left. You believed he paid rent. Where did you get that idea?
 
