@@ -82,9 +82,9 @@ html=f'''<!doctype html><html><head><meta charset="utf-8">
 html,body{{margin:0}}body{{width:{W}px;height:{H}px;position:relative;overflow:hidden;background:#121937}}
 .art{{position:absolute;inset:0}}
 h1{{position:absolute;top:150px;left:0;right:0;margin:0;text-align:center;font:400 300px/.9 Anton,sans-serif;letter-spacing:.012em;color:#FFF7E8;text-transform:uppercase;text-shadow:0 6px 0 rgba(0,0,0,.28)}}
-.kick{{position:absolute;top:800px;left:0;right:0;text-align:center;font:800 46px Inter,sans-serif;letter-spacing:.32em;padding-left:.32em;color:{Y}}}
-.rule{{position:absolute;top:880px;left:50%;width:120px;margin-left:-60px;height:5px;background:{Y};border-radius:3px}}
-.sub{{position:absolute;top:915px;left:0;right:0;text-align:center;font:italic 600 84px/1.1 Literata,serif;color:#FFF7E8}}
+.kick{{position:absolute;top:790px;left:0;right:0;text-align:center;font:800 54px Inter,sans-serif;letter-spacing:.32em;padding-left:.32em;color:{Y}}}
+.rule{{position:absolute;top:878px;left:50%;width:120px;margin-left:-60px;height:5px;background:{Y};border-radius:3px}}
+.sub{{position:absolute;top:905px;left:0;right:0;text-align:center;font:italic 700 104px/1.04 Literata,serif;color:#FFF7E8}}
 </style></head><body><div class="art">{svg}</div>
 <h1>Stop<br>Jerking Off</h1><div class="kick">THE EASY PEASY WAY TO</div><div class="rule"></div><div class="sub">{"<br>".join(SUB_LINES)}</div></body></html>'''
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'cover.html'),'w').write(html)

@@ -97,6 +97,7 @@ for name in ("index.html", "introduction.html"):
     hero = f'''<div class="home-hero">
 {cover.group(0)}
 <div class="hero-text">
+<p class="hero-line">You’ve said “never again” a hundred times. This time, kick lust out for good, without willpower and without shame.</p>
 <p class="hero-facts">{total} short chapters · about {round(hours)} hours · read here or download</p>
 <p class="hero-actions"><a class="hero-start" href="#introduction">Start reading</a>
 <a class="hero-continue" href="{e(first)}" hidden>Continue</a></p>

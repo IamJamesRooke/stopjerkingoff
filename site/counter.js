@@ -1,4 +1,4 @@
-/* Shows "12,345 visitors conquering lust" in the sidebar, using GoatCounter's
+/* Shows "12,345 visitors kicking lust out" in the sidebar, using GoatCounter's
    public counter (no cookies, no personal data). Needs "Allow adding visitor
    counts on your website" switched on in GoatCounter's settings; until then,
    or if the count can't load, nothing is shown. */
@@ -11,7 +11,7 @@
       .then(function (d) {
         var n = d.count_unique || d.count;
         if (!n) return;
-        el.textContent = n + (String(n) === "1" ? " visitor" : " visitors") + " conquering lust";
+        el.textContent = n + (String(n) === "1" ? " visitor" : " visitors") + " kicking lust out";
         el.hidden = false;
       })
       .catch(function () {});
