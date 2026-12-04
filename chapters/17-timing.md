@@ -2,7 +2,7 @@
 
 *Not this week. When things calm down.*
 
-The trap has one clever twist.
+The Liar's line has one clever twist.
 
 When life is hard, it's the wrong time to stop, because you think you need it. When life is calm, there's no hurry, because things aren't so bad. One or the other is always true. So the right week never comes.
 
@@ -18,7 +18,7 @@ He stands at the edge of his field every morning, looking at the sky. There's al
 
 ## Three questions about when {-}
 
-1. The first time you did it, as a boy, did you decide to keep going for life? Of course not.
+1. When you started, did you decide to keep going for life? Of course not.
 2. Are you going to keep it up until you die? At sixty? At seventy-five, a grandfather waiting for the grandkids to go home? Of course not.
 3. Then when will you stop?
 
@@ -40,15 +40,13 @@ Don't fix it yet. The answer that closes the question is the plain No at the fin
 
 ## The date is set {-}
 
-So this book doesn't ask you to pick a good week. You aren't choosing a date at all. It's already set. You stop at the final step, near the end of this book, whatever kind of week that turns out to be.
+So this book doesn't ask you to pick a good week. You aren't choosing a date at all. It's already set. You stop at the final step, whatever kind of week that turns out to be.
 
 Until then, no vow and no count. If you've already stopped, stay stopped. If you haven't, keep watching who carries the plate upstairs, and why.
 
-That's no pass. Anything that hurts another person stops today.
-
 Whatever you do, don't say "not now, later" and put the book in a drawer. That's the lie winning with a bookmark in it.
 
-You've hauled this thing a long time, and probably told nobody. Let it end on a day you saw coming.
+You've hauled this thing a long time. Let it end on a day you saw coming.
 
 ## See the weeks coming {-}
 

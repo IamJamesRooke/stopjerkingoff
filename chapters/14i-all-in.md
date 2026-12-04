@@ -28,7 +28,7 @@ A witness to your whole life, and a reason to climb out of bed that isn't you.
 
 And somewhere for your desire to go. Everywhere else it went, it was spent. Here it builds something.
 
-It asks the same of you. You're the one who knows her worst and stays.
+Marriage asks the same of you. You're the one who knows her worst and stays.
 
 Jeff Bridges, the American actor, has been married to the same woman since 1977. "What they don't tell you about marriage is that it just keeps getting better on all levels," he told an interviewer. He named three of them: "emotion, sex, intimacy."
 
