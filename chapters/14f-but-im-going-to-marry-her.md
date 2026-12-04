@@ -4,11 +4,11 @@
 
 There's a man you may recognize. He doesn't chase women, and he's never paid for one. He's found the right woman, and he's thinking about a ring.
 
-One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks himself an honest question. Was that lust? She's the woman I'm going to spend my life with.
+One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks himself an honest question. "Was that lust? She's the woman I'm going to marry."
 
-That's his "at least." At least I love her.
+That's his "at least": at least I love her. It sounds like his own thought. It's the Liar's line, thrown from under the window, and he signed it.
 
-Take it seriously, and look at what happened. She did nothing wrong here. She sent him something of herself. He took it into a room alone, used it for ten minutes, and felt flat afterward. It was the old habit, with her face on it. He carried the plate up to the pest, and the pest went quiet. For those ten minutes the woman he loves was material.
+Take it seriously, and look at what happened. She did nothing wrong here. She sent him something of herself. He took it into a room alone, used it for ten minutes, and felt flat afterward. It was the old habit, with her face on it. He carried the plate up the stairs to the Little Monster, and the banging stopped. For those ten minutes the woman he loves was material.
 
 The habit doesn't care who she is. It'll chew up a stranger or your future wife, and it chews them the same way.
 
@@ -18,11 +18,11 @@ The habit doesn't care who she is. It'll chew up a stranger or your future wife,
 
 The photograph is half of it. The other half is the bed.
 
-"We're as good as married," he says. You may have said it yourself. Listen to the words. Everything that makes a marriage is in the part you haven't done yet. It's the promise, said aloud in front of witnesses, so that breaking it costs you.
+"We're as good as married," he says. You may have said it yourself. Listen to the words. Everything that makes a marriage is in the part you haven't done yet. It's the promise, made in public, so that breaking it costs you.
 
 Maybe you say the promise is already made in private. Then ask what the private promise leaves open. A way out that's cheap and quiet. She knows that door is there, and so do you.
 
-If you really are as good as married, the wedding is good news. It can be small and soon. If there's a reason you can't marry her yet, then you aren't as good as married, and you know it.
+If you really are as good as married, the wedding is good news. It can be small and soon. Just don't marry her to get the bed. Marry her because you'd stay when it got hard. If there's a reason you can't marry her yet, then you aren't there yet, and it's all right to say so.
 
 ## What the bed gives him {-}
 
@@ -30,9 +30,9 @@ Be fair to this man. Ask him to name one good thing these nights give him, and h
 
 So sort out what's hers from what's lust's. Her warmth is hers. Being known is hers. Every bit of it is still there on the far side of a wedding, with nothing taken off.
 
-Then what does the missing promise add? One thing. A way out. Without the promise he can still leave cheap. That's all he keeps by not waiting.
+Then what does skipping the promise add? Two things, and neither one is her. The Little Monster goes quiet, and he keeps a way out. Without the promise he can still leave cheap. That's all he keeps by not waiting.
 
-Is the way out worth keeping? If it is, he isn't sure of her, and she ought to hear that before another night. If it isn't, he's named no benefit at all. He's only named her, and nobody's asking him to give her up.
+Is the way out worth keeping? If it is, he isn't sure of her yet. That's worth finding out, gently and soon. If it isn't, he's named no benefit at all. He's only named her, and nobody's asking him to give her up.
 
 ## She isn't a car {-}
 
@@ -40,17 +40,17 @@ Is the way out worth keeping? If it is, he isn't sure of her, and she ought to h
 
 It sounds like plain good sense. Start with the picture. A car is a thing. You kick the tires, and if it disappoints, you toss the keys back on the salesman's desk. The car feels nothing.
 
-Now notice who never gets tested in that picture. You. Turn it around. She drove you for a few months, then traded you in for a newer model. Want to be the car?
+Now notice who never gets tested in that picture. You. Turn it around. Suppose she tried you out for a few months and gave her verdict: not bad, but she'll keep looking. Want to be the car?
 
 ![](images/illustrations/test-drive-the-car.png){.illustration width=80%}
 
-A car is the same on the first day as on the thousandth. That's why a test drive works. Sex isn't like that. Two people learn it together, over years. Ask a couple married twenty years whether their first night was the sample. Many will laugh, and some will tell you what year it finally got good.
+A car is the same on the first day as on the thousandth. That's why a test drive works. Sex isn't like that. Two people learn it together, over years. Ask a couple married twenty years whether their first night was the sample, and watch their faces.
 
-And the test spoils the result. Sleep with her, and you've fogged the windshield before you've seen the road.
+And the test spoils the result. Once you're sleeping with her, the bed starts doing your thinking. It fogs the windshield before you've seen the road.
 
 ![](images/illustrations/test-drive-fogged-windshield.png){.illustration width=80%}
 
-That's how a man stays two years with the wrong woman, because the bed was good. It's how he leaves the right one, because the first night was awkward.
+That's how a man can stay two years with the wrong woman, because the bed was good. It's how he can leave the right one, because the first night was awkward.
 
 ## What you need to know {-}
 
@@ -80,11 +80,15 @@ Maybe you and the woman you love already share a bed. You haven't ruined anythin
 
 Still, you can't settle this alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her what you've seen about yourself. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
 
-After that, the two of you have real choices. You can bring the wedding forward. Couples do marry within a month, with ten guests and a sheet cake. Or you can let the bed wait for the wedding, not as a vow, but because you've seen what it was giving you. She may not want a wedding, or not yet. That's hers to say. Listen to her. Don't preach, and don't make her the problem. Even if she says no to a wedding, what you do with your own body is still yours to decide.
+After that, the two of you have real choices.
+
+You can bring the wedding forward. If you already know her well, a wedding can come within a month, with ten guests and a cake. Or you can let the bed wait for the wedding, not as a vow, but because you've seen what it was giving you. She may not want a wedding, or not yet. That's hers to say. Listen to her. Don't preach, and don't make her the problem.
+
+Even if she says no to a wedding, nothing about the bed has changed. It still has no promise under it, and you still decide what you carry up those stairs.
 
 ![](images/illustrations/marry-her-small-wedding.png){.illustration width=80%}
 
-Only one choice is closed. Don't tell yourself you'll sort it out later and go on as before. "Later" is the oldest lie there is.
+Watch for one trap: telling yourself you'll sort it out later and going on as before. Later is one of the Liar's favorite words. He writes it, and you sign it.
 
 One man has shaken his head through all of this. He doesn't expect a wife at all.
 
@@ -149,3 +153,5 @@ One man has shaken his head through all of this. He doesn't expect a wife at all
 <!-- 2026-12-02 JAMES'S CALLS: Decision 18: 'her answer about the wedding doesn't settle the bed' became 'even if she says no to a wedding, you can still say no to the bed.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): new section "What the bed gives him". The final check asks for a benefit lust still gives; a man who loves his girlfriend can name one. This answers him in the book's own mode (nothing to want): what is good is hers and survives the wedding; the missing promise adds only the cheap way out. -->
+
+<!-- 2026-12-03 MOVING WINDOW 37 (ten readers): his question now in quotes for the ear; the Liar added as author of 'at least I love her'; 'pest' became the Little Monster on the stairs (first naming in the chapter); 'in front of witnesses' (said one chapter earlier) became 'made in public'; guard against marrying for the bed; 'aren't as good as married, and you know it' softened; 'what does skipping the promise add' now counts the quiet as well as the way out (closes 'I keep the sex'); 'traded you in for a newer model' (women as users) became her verdict 'not bad, but she'll keep looking'; married-couples claim cut to 'watch their faces'; windshield explained ('the bed starts doing your thinking'); 'can stay'/'can leave'; 'sheet cake' and the month-wedding claim hedged; 'yours to decide' (read as permission) became 'nothing about the bed has changed'; 'Only one choice is closed' (pressure) became 'Watch for one trap', with the Liar. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->

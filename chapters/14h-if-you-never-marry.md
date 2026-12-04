@@ -6,9 +6,9 @@ That one doesn't feel like an excuse. It feels like plain honesty. So take it ap
 
 ## The part that's true {-}
 
-On the dating apps, a few men get most of the attention, and most men get very little. One big dating site published its own numbers, and they point that way. If you're in the second group, you're not imagining it, and it isn't all your fault.
+On the dating apps, a few men get most of the attention, and most men get very little. One big dating site, OkCupid, published its own numbers in 2009, and they point that way. If you're in the second group, you're not imagining it, and it isn't all your fault.
 
-About sixty years ago the world bought one sentence: sex can cost nothing. The promise was that everybody would eat. A few men ate. Plenty of women lost at that table too. They gave years to a man who was never going to stay.
+In the 1960s the world started buying one sentence: sex can cost nothing. The promise was that everybody would eat. A few men ate. Plenty of women lost at that table too. They gave years to a man who was never going to stay.
 
 The line in this book does cost you something. If you never marry, it means no sex for the rest of your life. This book won't pretend otherwise. It won't tell you that what a husband and wife have is nothing, either. What they have is a good thing, and you may miss it.
 
@@ -20,11 +20,11 @@ The screen. The hand. Maybe a stranger from an app, gone by morning.
 
 You've had some of these for twenty or thirty years. If they fed a man, you'd be full by now. Are you?
 
-They're not a smaller helping of what the husband has. They're a photograph of his dinner. A man can chew photographs for thirty years and starve.
+They're not a smaller helping of what the husband has. They're a picture of his dinner. A man can chew pictures for thirty years and stay hungry.
 
 ![](images/illustrations/data-the-empty-feast.png){.illustration width=80%}
 
-Worse, the photograph dulls his hunger for the real thing. That's the whole point of it.
+Worse, the picture dulls his hunger for the real thing. That's the whole point of it.
 
 ## Who's handing it out {-}
 
@@ -46,7 +46,7 @@ The screen didn't comfort the man who was shut out. It kept him busy while the d
 
 So the choice in front of you was never sex or no sex. It's between two roads.
 
-Follow the first road to sixty-five. You're still at the screen, on whatever the phone has become. Nobody has a key to your door.
+Follow the first road to sixty-five. You're still at the screen, on whatever the phone has become. Nobody ever knocks.
 
 The other road carries no promise. It's open at fifty as well as at thirty, and it's open to the man whose marriage ended. Nobody can tell you a wife is at the end of it. But it's the only road she could be on.
 
@@ -62,15 +62,15 @@ If the loneliness ever turns dark, and you think of ending your life, that's big
 
 ## The rest of your life {-}
 
-And the rest of your life with no sex? Count what one day of it costs you. The good thing was never on your table. The photographs were. All you go without, today or any day, is a photograph.
+And the rest of your life with no sex? Count what one day of it costs you. The good thing was never on your table. The pictures were. All you go without, today or any day, is a picture.
 
-The man who's free of the habit doesn't lie awake counting decades. He isn't starving. He just doesn't have the itch you quiet for ten minutes.
+The man who's free of the habit doesn't lie awake counting decades. He isn't going hungry. He just doesn't have the itch you quiet for ten minutes.
 
-He may still want a wife. That wanting is good, and it's not the itch. It sends a man across a room. The itch only ever sent him up the stairs with a plate.
+He may still want a wife. That wanting is good, and it's not the itch. It sends a man across a room. The itch only ever sent him up the stairs with a plate for the Little Monster.
 
 Nobody's forcing you off the couch. The screen will still be there. You'll just know what it is: a picture of food, sold by the world that promised you a meal.
 
-Every chapter so far has shut a door. The next one opens one.
+You've seen what to put down. Now, what will you pick up?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'The women all went to a few men. I'll never marry. The screen is my share.' Merges If You Never Marry and The World It Made. Written with respect for the lonely man; says what is true first; carries the plain line for the man whose thoughts turn dark. Parked: the pill and the Peterson quotation, the OkCupid and Tinder figures (the text says only that the apps' own numbers show it), the 2010 waiting study, the coats-on-a-rack line. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
