@@ -1,14 +1,14 @@
 # Will It Be Harder for Me? {#will-it-be-harder-for-me}
 
-*Thirty years in. I've failed with three books already. It'll be harder for me.*
+*Thirty years in. I've failed with three books already.*
 
-No two men come to this book from the same place. One's nineteen and one's sixty. One's married, and one has never been kissed. Nearly every one of them thinks his case is the hard one. It isn't.
+No two men come to this book from the same place. One's nineteen and one's sixty. One's married, and one has never been kissed. Nearly every one of them thinks his case is the hard one. It feels that way, but it isn't.
 
 ## The man who's been at it for decades {-}
 
-He's sure thirty years in the rut can't be the same as three.
+He's sure thirty years in the habit can't be the same as three.
 
-It's the same. The Little Monster, the pest, is still the size of a house cat at fifty, and the lies are the same lies. More years inside don't change the way out.
+It's the same. The habit gives you nothing at fifty, the same nothing it gave you at twenty. The Little Monster, the pest, is still only the size of a house cat, and the lies are the same lies. A lie seen through stays seen through. More years inside don't change the way out.
 
 ![](images/illustrations/harder-no-bigger.png){.illustration width=80%}
 
@@ -16,29 +16,31 @@ It's the same. The Little Monster, the pest, is still the size of a house cat at
 
 He's tried the filters, the vows and three other books. Each failure feels like proof.
 
-Look at what failed. Each time he tried to go without something he still wanted. That's the Willpower Method, the grit-your-teeth way, and it was never going to hold. His failures say nothing about him. A man who pushed on a door marked "pull" for thirty years isn't weak. He was pushing.
+Look at what failed. Each time he tried to go without something he still wanted. That's the willpower way, gritting your teeth and going without, and it was never going to hold. His failures say nothing about him. A man who pushed on a door marked "pull" for thirty years isn't weak. He was pushing.
 
 ## The man who thinks he's built this way {-}
 
 "I've got an unusually high drive." "I've got an addictive personality." Christians have their own version. "This is my thorn. I'll carry it to the grave."
 
-That last man is borrowing from Paul, the apostle, who wrote of a "thorn in the flesh", a lasting trouble he never names. Paul never says what it was. Nothing in the passage calls it a sin he was told to keep.
+That last man is borrowing from Paul, an early leader of the church. In a letter to the church in Corinth, Paul wrote of "a thorn in the flesh." A thorn is a sharp spike on a plant. Paul meant a lasting pain, and he never says what it was. He begged God three times to take it away. God answered, "My grace is sufficient for you." That's a promise, not a sentence. Nothing in the passage calls the thorn a sin he was told to keep.
 
-Nobody is born needing this to get to sleep. You weren't lying in your crib plotting it. The trap catches a man. Then the Liar hands him a line to explain it, in his own voice. "I'm just built this way."
+Nobody is born needing this. You weren't lying in your crib plotting it. The trap catches a man. Then the Liar gives him a line to explain it, and it sounds like his own thought. "I'm just built this way."
 
-Drop that belief. A man who thinks he's got a life sentence acts like a prisoner, long after the Little Monster has been starved and thrown out.
+A strong drive is real. It doesn't need the habit. A loud craving is still only a craving, and it goes quiet the same way.
+
+Set that belief down. A man who thinks he's got a life sentence keeps acting like a prisoner after he's been let out.
 
 ## The man who leads the church {-}
 
-You'd think it would be easiest for the pastor, the elder or the worship leader. It isn't. He has more reasons to stop than anyone, and reasons were never the problem. He fears being found out, and fear sends a man reaching for his comfort. Often he has no pastor of his own.
+You'd think it would be easiest for the pastor, the elder or the worship leader. Not so. He has more reasons to stop than anyone, and reasons were never the problem. He fears being found out, and fear sends a man up the stairs with the plate. He may have no pastor of his own.
 
-If that's you, you're in an ordinary trap, and it opens the ordinary way. When the time comes to tell one person, tell someone outside your own church first. You've spent years carrying other men's secrets. You're allowed to put this one down.
+If that's you, you're in an ordinary trap, and it opens the ordinary way. Sooner or later, you'll want one person to know. Make it someone outside your own church. You've spent years carrying other men's secrets. You're allowed to put this one down.
 
 ## The man who carries more {-}
 
 Some men carry more than the habit. A depression. A diagnosis. An old wound, or something that was done to them as children.
 
-If that's you, keep your doctor and read on. The method still works on the lies. You may need a person's help as well as a book, and getting it is no failure. The help is for what you carry. The No is still yours to say. If something was done to you as a boy, it was not your sin. A counselor trained in trauma is the place to take it.
+If that's you, keep seeing your doctor, and don't stop any medicine without them. Read on. The method still works on the lies. You may need a person's help as well as a book. Get it now. Getting it is no failure. The help is for what you carry. The No is still yours to say. If something was done to you as a boy, it was not your sin. A counselor trained in trauma is the place to take it.
 
 ## The bad day {-}
 
@@ -48,17 +50,17 @@ You'll have good days and bad days whether you keep the habit or not. They come 
 
 ![](images/illustrations/harder-good-day-bad-day.png){.illustration width=80%}
 
-The willpower man spends his bad day pacing the kitchen, longing for his comfort. The free man just has a bad day.
+The willpower man spends his bad day pacing the kitchen, eyeing the stairs. The free man just has a bad day.
 
-So when a rotten day lands on you, say it plainly. "Today is rotten. Feeding the pet won't fix it. Days like this pass. And today I've got one problem, not two."
+So when a hard day lands on you, say it plainly. "Today is awful. Feeding the pet won't fix it. Days like this pass. And today I've got one problem, not two."
 
 ## So, will it be harder? {-}
 
 No.
 
-Young or old, married or single, pastor or plumber, believer or not, it's the same way out. If you carry more, you may need more help to reach it, and that's fine. More help isn't a harder way out.
+Young or old, married or single, pastor or plumber, believer or not, it's the same way out. If you carry more, get more help now, beside the No and never in place of it. More help isn't a harder way out.
 
-One thing does grow with the years in the trap. It isn't the difficulty. It's the relief of getting out.
+One thing does grow with the years in the trap. It isn't the difficulty. It's the gladness of getting out.
 
 You know the trap now, and every wrong way out. Here is the right one.
 
@@ -129,3 +131,5 @@ You know the trap now, and every wrong way out. Here is the right one.
 <!-- 2026-12-02 PICTURE PASS: 'Feeding him won't fix it' became 'Feeding the pet won't fix it' (pronoun rule: name the pet). -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Drawings: harder-the-crib removed (a drawn baby is a clip risk). Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-04 MOVING WINDOW 42 (ten readers): epigraph no longer repeats the last chapter's closing line; 'rut' now 'habit'; 'the same nothing' gives a reason age changes nothing; pest 'still only' house-cat size; Willpower Method now 'the willpower way, gritting your teeth'; Paul glossed (letter to Corinth, thorn defined, begged three times, 'My grace is sufficient for you', 2 Cor 12:9 WEB, check before print); high-drive answer added; 'to get to sleep' cut (echoed The Locked Door); the Liar's line 'sounds like his own thought' (he has no hands); prisoner picture no longer says starved and thrown out; 'comfort' (granted a benefit) now the plate and the stairs; 'Often he has no pastor' hedged; forward 'When the time comes to tell' now 'Sooner or later'; doctor line guards medicine; help 'now, beside the No and never in place of it'; 'rotten' now 'hard/awful'; 'relief' now 'gladness'. Joins: The Week That Never Comes lost its hard-week line and 'stay stopped'; Decide, and Be Glad: 'Don't say your No yet', 'isn't the Liar's not tonight, anyway', couch man introduced in place, repeated willpower line trimmed, relief no longer promised without the pest's banging. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
