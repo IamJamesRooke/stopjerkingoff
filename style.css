@@ -423,14 +423,14 @@ nav.next-card .next-meta { display: block; font-family: Inter, system-ui, sans-s
 
 /* Homepage hero: one screen, then the Introduction */
 .book .book-body .page-inner section.normal .home-hero {
-  display: flex; align-items: center; gap: 2.2em;
+  display: flex; align-items: center; justify-content: center; gap: 3em;
   min-height: calc(100vh - 140px);
   margin: 0 0 2em;
 }
 .book .book-body .page-wrapper .page-inner section.normal .home-hero img.home-cover {
-  flex: 0 0 auto; width: 250px; margin: 0 !important;
+  flex: 0 0 auto; width: clamp(280px, 30vw, 440px); margin: 0 !important;
 }
-.home-hero .hero-text { flex: 1 1 auto; }
+.home-hero .hero-text { flex: 0 1 26em; }
 .book .book-body .page-inner section.normal .home-hero p { text-indent: 0; }
 .book .book-body .page-inner section.normal .home-hero p.hero-line { font-size: 1.45em; line-height: 1.35; margin: 0 0 0.7em; color: var(--sjo-head, #111); }
 .book .book-body .page-inner section.normal .home-hero p.hero-facts { font-family: Inter, system-ui, sans-serif; font-size: 0.85em; color: var(--sjo-muted, #6b6b6b); margin: 0 0 1.4em; }
@@ -447,7 +447,7 @@ nav.next-card .next-meta { display: block; font-family: Inter, system-ui, sans-s
 .book .book-body .page-inner section.normal .home-hero p.hero-downloads { font-size: 0.9em; color: var(--sjo-muted, #6b6b6b); margin: 0; }
 @media (max-width: 700px) {
   .book .book-body .page-inner section.normal .home-hero { flex-direction: column; text-align: center; gap: 1.3em; min-height: 0; margin-top: 56px; }
-  .book .book-body .page-wrapper .page-inner section.normal .home-hero img.home-cover { width: min(190px, 50vw); }
+  .book .book-body .page-wrapper .page-inner section.normal .home-hero img.home-cover { width: min(340px, 82vw); }
   .home-hero .hero-actions { justify-content: center; }
   .book .book-body .page-inner section.normal .home-hero p.hero-line { font-size: 1.25em; }
 }
@@ -458,4 +458,11 @@ img.illustration {
   height: auto;
   margin: 1.6em auto;
   border-radius: 14px;
+}
+/* On a wide screen the hero breaks out of the 700px text column, so the cover can be big enough to read. */
+@media (min-width: 1100px) {
+  .book .book-body .page-inner section.normal .home-hero {
+    width: min(1040px, calc(100vw - 380px));
+    position: relative; left: 50%; transform: translateX(-50%);
+  }
 }
