@@ -38,7 +38,7 @@ And for this one thing, the daily sacrifice costs less than you'd think. What go
 
 ## Sober first {-}
 
-Men who've quit drinking have a saying. Whatever you put ahead of staying sober, you'll lose.
+Men who've quit drinking will tell you this. Whatever you put ahead of staying sober, you'll lose.
 
 That doesn't mean building your life around it. It means settling the question, so you can get on with everything else. A sober soldier doesn't spend the day thinking about drink. He does his job.
 
