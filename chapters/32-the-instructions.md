@@ -1,19 +1,19 @@
 # The Rules in One Place {- #the-instructions}
 
-Here's the whole method, to carry in your pocket. Two things: decide, and be glad. These ten rules spell it out. They're for the man who's taken the final step. If you haven't yet, the two rules from the start still stand. Don't try to quit yet, and read the book in order.
+Here's the whole method, to carry in your pocket. Two things: say your No, and be glad. These ten rules spell it out. They're for the man who's taken the Final Step. If you haven't yet, don't try to quit yet, and read the book in order.
 
 ![](images/illustrations/pocket-card.png){.illustration width=80%}
 
-1. Be glad. You've been let out, so don't mope.
-2. Ignore the forums and the friends who tell you to count days, cut down or "moderate". On your health and your mind, never ignore your doctor, your counselor or your pastor. If a counselor tells you to moderate, respect that and keep your appointments. This book's way is still never, not once.
+1. Be glad. You're off the ship, so don't mope.
+2. Ignore the forums and the friends who tell you to count days, cut down or "moderate". Never ignore your doctor, your counselor or your pastor about your health and your mind. If a counselor says to moderate, keep your appointments. This book's way is still never, not once.
 3. Refuse every stopgap and every substitute.
 4. Get it straight: the few seconds feel good, and you pay for them before and after. The relief was only the Little Monster going quiet. Lust has no benefits at all. You're giving up nothing.
-5. Don't wait for a better day. You stopped at the final step. Nothing is left to wait for.
-6. You said your plain No, once and outright. When the old liar comes back with a reason in your own voice, give none back. Don't soften it, and never answer him.
+5. Don't wait for a better day. You stopped at the Final Step. Nothing is left to wait for.
+6. You said your plain No, once and outright. When the Liar comes back with a reason in your own voice, give none back. Don't soften it, and never answer him.
 7. "Just once" does not exist.
-8. Never go back. Not to the porn, the hand, the feed or the fantasy, and not to the chase or any bed outside marriage.
-9. Stay close to God. Pray, read the Bible, and find a church. You aren't guarding a door. You're getting to know the one who opened it. If you're not a believer, stay close to the people who make you want to be this man.
-10. You're fit for service now. Go back for one man, and hand him this book.
+8. Never return. Not to the porn, the hand, the feed or the fantasy, and not to chasing women or any bed outside marriage.
+9. Stay close to God. Pray, read the Bible, and find a church. You aren't standing guard. You're getting to know God, who set you free. If you're not a believer, stay close to the people who make you want to be this man.
+10. Pass it on. Go back for one man, and hand him this book.
 
 ## Four lines to keep {-}
 
@@ -60,3 +60,5 @@ That's the list. One fear is left.
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. The card now carries the map in two short lines: rule 4 says what the relief was (the Little Monster going quiet), rule 6 says who never gets an answer (the old liar, in your own voice). The Little Monster can't talk, so the verses are no longer 'not for shouting at the Little Monster'; they are 'not for arguing with the old lie'. Heading 'Verses for the moment' contradicted its own paragraph and became 'Four lines to keep'. 'Two words' (it was four) became 'Two things'. Rule 2 no longer tells a man to ignore the advice and never ignore the adviser in one breath. Each verse says who is speaking, for the listener who has never opened a Bible. FLAGS for James: whether Scripture may be spoken in the bad hour; a plain reason beside rule 8's 'any bed outside marriage'; Romans 6:14 punctuation against the WEB. -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 21: rule 2 now covers the counselor who says moderate: 'If a counselor tells you to moderate, respect that and keep your appointments. This book's way is still never, not once.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-04 MOVING WINDOW 56 (ten readers): 'decide' now 'say your No'; the start's two rules restated in place; 'the Final Step' capitalized; 'let out' (prison) now 'off the ship'; rule 2 shortened for the ear; 'the old liar' now 'the Liar'; rule 8 'Never go back' now 'Never return' (clashed with 'Go back for one man'); 'the chase' plain; rule 9's unexplained door replaced ('You're getting to know God, who set you free'); rule 10 'fit for service' (sounds earned) now 'Pass it on'. -->

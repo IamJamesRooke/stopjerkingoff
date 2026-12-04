@@ -34,7 +34,7 @@ That test would also be the Little Monster's first meal since you put him out. H
 
 ![](images/illustrations/revelation-back-at-the-top-of-the-stairs.png){.illustration width=80%}
 
-So never again means never. Just once does not exist, not even to check. Nobody falls on purpose to run a test. That isn't a vow you strain to keep. A man who's seen the needle for what it is doesn't want it, and he doesn't need to find out.
+So never again means never. Just once does not exist, not even to check. Never fall on purpose to run a test. That isn't a vow you strain to keep. A man who's seen the needle for what it is doesn't want it, and he doesn't need to find out.
 
 ## Don't wait for the feeling {-}
 
@@ -87,3 +87,5 @@ But what if you fall anyway?
 <!-- 2026-12-04 MOVING WINDOW 53 (ten readers): opening's 'Right behind it comes a lie' (echo of the last chapter's hook) cut; the couch man introduced in place; 'The song says who broke it' (the verse doesn't) now 'gives the credit'; 'keep just the bird'; the rigged test 'quiets the banging' (no 'feel good': no benefits at all); 'Willpower Method' glossed as 'the old willpower way, gritting your teeth'; 'One is the whole thing starting again' (against the no-zero rule) now 'One plate, and the banging starts up again'; 'will arrive without your help' (repeat) cut. Psalm 124:8 'the LORD's name': the standard WEB reads 'Yahweh'; FLAGS. -->
 
 <!-- 2026-12-04 MOVING WINDOW 54 (nine readers): the phone man retold (face down/face up was muddled by ear); the Liar named as the speaker of the cleverest line; 'The test is the relapse' now 'the fall' (If You Slip calls 'relapse' a brand); the rigged-test paragraph cut (What Your Body Will Do owns that argument) and the duplicate 'One plate' line; 'first meal in weeks' now 'since you put him out'; 'Just once does not exist, not even to check'; 'he gets up the same day' left to If You Slip; 'by the window' (the Liar's spot) now 'up nights'; 'supply' (new picture) now the plate; the three 'So' openers trimmed. -->
+
+<!-- 2026-12-04 MOVING WINDOW 56: 'Nobody falls on purpose' (clashed with If You Slip's man who half welcomes a fall) now 'Never fall on purpose to run a test.' -->

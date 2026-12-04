@@ -22,11 +22,11 @@ Picture a runner on a track with a row of hurdles. He clears ten and clips the e
 
 Don't shrug it off, though. You fed the Little Monster, and your conscience knows it. Porn, the hand, a message to a woman you shouldn't be writing to. They all feed the pet. So expect him to bang again for a few days. That's hunger, and nothing more. He starves and goes out the same way he did before.
 
-Sex with a woman who isn't your wife hurts another person too. It ends today. Tell her plainly that it's over, and see a doctor and get tested, for her sake and your own. If you're married, you owe your wife the whole truth, and that's too heavy to carry alone. Bring in a pastor or a counselor.
+Sex with a woman who isn't your wife hurts another person too. It ends today. Tell her plainly that it's over, and see a doctor and get tested, for her sake and your own.
 
 Whatever it was, do three things, in this order.
 
-**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible, about hard falls of every kind, says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you don't pray, say it plainly to a friend you trust. And if you're married, don't start a new secret. Tell her today that it happened, and let a pastor or counselor help with the rest.
+**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible says, "a righteous man falls seven times, and rises up again". It was written about trouble of every kind, but the point holds. He gets up. If you don't pray, say it plainly to a friend you trust. And if you're married, don't start a new secret. Tell her today that it happened, and let a pastor or counselor help with the rest.
 
 ![](images/illustrations/falls-seven-rises.png){.illustration width=80%}
 
@@ -175,3 +175,5 @@ That's everything you need for yourself. The last job is for somebody else.
 <!-- 2026-12-04 MOVING WINDOW 54 (nine readers): the bleach callback now says what it stands for ('The habit is a glass of bleach'); 'the friend you told' (never set up) now 'a friend you trust'; 'A bed is heavier' (euphemism) said plainly; 'Ask your wife how much she wants to be told' (heard as permission for half-truths, against 'the whole truth' above) now 'Tell her the truth ... never less than the truth', with a pastor or counselor for the detail. -->
 
 <!-- 2026-12-04 MOVING WINDOW 55 (ten readers): grace now shown, not only named, before the three jobs (confession and cleansing, 1 John 1:9 in sense; a plain line for the man who doesn't pray); 'If you kept looking after the first second, you chose' (closes the half-asleep loophole); 'A fall is a fall' repeat trimmed; the bed paragraph: 'hurts another person too', tell her it's over, see a doctor and get tested; the wife's truth said once, today, with a pastor for the rest; Proverbs 24:16 framed honestly ('about hard falls of every kind'); the long 'find the lie' paragraph split for the ear; bleach glossed ('a poison dressed up as a drink'); 'You broke it' (against 'still stands') now 'You stepped over it. You didn't erase it'; 'relapse' without quote marks, 'cattle brand' plain; repentance glossed; 'next step' (pointer) now 'a smart move'. -->
+
+<!-- 2026-12-04 MOVING WINDOW 56 (ten readers): the wife's truth now said once only (bed paragraph's copy cut, 'Tell her today' kept); Proverbs 24:16 framed honestly as about trouble, point kept. -->
