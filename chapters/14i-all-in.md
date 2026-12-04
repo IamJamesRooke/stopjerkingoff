@@ -2,7 +2,7 @@
 
 *So all you've left me is a list of things I can't have.*
 
-You may be hearing this whole book that way. Look at what's on offer.
+You may be hearing this whole book that way. A list of things you can't have? Most of them you never had. Look at what's on offer.
 
 ## Forty books, one chapter each {-}
 
@@ -20,13 +20,13 @@ Being known is the one thing you can't get new. It takes years. You can't buy it
 
 ## What the promise holds {-}
 
-Here's what a man can find on the far side of the promise. Someone who knows the worst of you and stays.
+Here's what a man can find on the far side of a wedding vow. Someone who knows the worst of you and stays.
 
 A bed with no performance in it, no clock running, and nobody creeping out before morning.
 
 A witness to your whole life, and a reason to climb out of bed that isn't you.
 
-And somewhere for your desire to go. Everywhere else it went, it was spent. Here it lays another brick each time.
+And somewhere for your desire to go. Everywhere else it went, it was spent. Here it builds something.
 
 It asks the same of you. You're the one who knows her worst and stays.
 
@@ -34,23 +34,19 @@ Jeff Bridges, the American actor, has been married to the same woman since 1977.
 
 ## The bet is real {-}
 
-Marriage is an all-in bet, and nobody should tell you otherwise. You push everything into the pot. Your money, your name, your future.
+Marriage is an all-in bet, like pushing every chip into the middle in poker. Nobody should tell you otherwise. You put in everything. Your money, your name, your future.
 
 ![](images/illustrations/all-in-the-bet.png){.illustration width=80%}
 
-Men lose that bet. In America, wives do most of the leaving, and the children mostly go with them. A man who's watched it happen to a friend is right to count his chips before he pushes them in. The game is tilted less than men tell each other over beers, but it's tilted.
+Men lose that bet. In America most divorces are started by the wife, and a father can lose his everyday life with his children. A man who's watched it happen to a friend is right to think hard before he bets. The odds are better than men claim over beers, but they aren't safe.
 
-Skipping the wedding doesn't make it safe. Have a child with her, and much of the risk comes with the child, wedding or no wedding. And a man with one hand on the door is never fully known, because nobody shows everything to someone who may be leaving.
+Skipping the wedding doesn't make it safe, either. It only hides the risk. Have a child with her, and much of the risk comes with the child, wedding or no wedding. And a man who's ready to leave is never fully known, because nobody shows everything to someone who may be leaving.
 
-None of that is an argument against the bet. It's an argument for choosing with clear eyes. A careful man does what he does with any large bet. He learns the odds, he picks his game, and he doesn't play drunk.
+None of that is an argument against the bet. It's an argument for choosing with clear eyes. A careful man does what he does with any large bet. He learns the odds, he picks his game, and he keeps a clear head.
 
-Lust is the drink.
+The habit never let you choose with a clear head. A man ruled by lust picks a wife with the one part of him that can't read character.
 
-![](images/illustrations/safe-road-push-away-the-drink.png){.illustration width=80%}
-
-The habit never let you choose sober. A man ruled by lust picks a wife with the one part of him that can't read character.
-
-And a wedding doesn't sober a man up. A husband who brings the habit with him still carries the plate upstairs.
+And a wedding doesn't clear a man's head. A husband who brings the habit with him still carries the plate up the stairs to the Little Monster.
 
 ## How a free man chooses {-}
 
@@ -60,19 +56,19 @@ Does she want the same life you want, in children, in faith, in money? Can she s
 
 She's choosing too. Her risks aren't the same as yours, and they're real. So be the kind of man a woman like that would bet on.
 
-Some men shouldn't marry, and nobody here will push you. Better no wedding than the wrong one. The line never said "marry or else". It says no bed without the promise.
+Some men shouldn't marry, and nobody here will push you. Better no wedding than the wrong one. The line in this book never said "marry or else". It only says no bed without a wedding vow.
 
 ## What's on offer {-}
 
-Nobody can promise you a wife. But a man who keeps his word, wants one woman, and isn't looking over her shoulder is rare. Women notice rare.
+A man who keeps his word, wants one woman, and isn't looking over her shoulder is rare. Women notice a man like that.
 
 There'll be hard Tuesdays too, when she's angry and you're wrong. Now picture an ordinary one, years from now. Burnt eggs. Her hair flat on one side. Nothing to gain and nobody to impress. And across the table, somebody who's still there.
 
-Maybe you're married already, and she doesn't know you like that yet. Don't write it off. The habit kept a locked room in your marriage. When it's gone, there's nothing left to hide, and she can start to know you.
+Maybe you're married already, and she doesn't know you like that yet. Don't write it off. The habit kept part of you hidden from her. When it's gone, she can start to know you.
 
 That's what the line leaves room for.
 
-One thing has kept the Little Monster fed in every room, and it was never desire.
+One thing has kept the Little Monster fed since you were a boy, and it was never desire.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'So all you've left me is a list of things I can't have.' Keeps All In and takes one paragraph each from The Rigged Game and The Safe Road, which are parked whole (James's call of 12-01: the divorce-law chapters stay parked; the anonymous 'man who lost the bet' is in PARKING.md with them). Parked from All In: Hugh Grant, the 2022 survey and the Harvard study. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -127,3 +123,5 @@ One thing has kept the Little Monster fed in every room, and it was never desire
 <!-- 2026-12-02 PICTURE PASS: 'kept the Little Monster alive' became 'fed' (he is starved, never killed). -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 18: one line of hope for the married man who has the wife and not the knowing: 'Maybe you're married already, and she doesn't know you like that yet. Don't write it off. The habit kept a locked room in your marriage. When it's gone, there's nothing left to hide, and she can start to know you.' (The locked room is the same picture as It Costs Me Nothing and The Locked Door; it does not claim the habit was the whole reason.) Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-04 MOVING WINDOW 39 (ten readers): the opening lie now answered in one line ('Most of them you never had'); 'the promise' glossed as a wedding vow; the brick (an unset picture) became 'builds something'; poker glossed once, chips/pot/tilted cut for the second-language ear; the divorce line restated in the sourced form (Rosenfeld: most divorces wanted by wives) without 'the children mostly go with them'; 'It only hides the risk'; 'one hand on the door' made plain; 'Lust is the drink' and its drawing (safe-road-push-away-the-drink) cut, a third picture in one section; 'nobody can promise you a wife' (said one chapter earlier) cut; 'Women notice rare' made plain; 'locked room' (the next chapter's picture) became 'kept part of you hidden'; the hook no longer repeats the next chapter word for word. Bridges kept (AARP 2014, source above). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->

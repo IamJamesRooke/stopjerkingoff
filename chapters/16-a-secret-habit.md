@@ -8,7 +8,7 @@ The first week you did it, as a boy, you locked the door. Nobody taught you to h
 
 You knew.
 
-Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do, and that secret is what kept the Little Monster fed in every room.
+Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do, and the pest has been living on that secret ever since.
 
 ## The work of hiding {-}
 
