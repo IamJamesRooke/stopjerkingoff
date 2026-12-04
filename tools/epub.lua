@@ -5,7 +5,7 @@ if not FORMAT:match("epub") then return {} end
 local function copyright_page()
   local month = os.date("%B %Y")
   local paras = {
-    "*Stop Jerking Off: The Easy Peasy Way to Conquer Lust*",
+    "*Stop Jerking Off: The Easy Peasy Way to Kick Lust Out of Your Life for Good*",
     "Published anonymously. This edition: " .. month .. ".",
     "The text of this book is released under the Creative Commons Attribution-ShareAlike 4.0 International license (CC BY-SA 4.0). You may copy, share, print, translate and adapt it, for any purpose, as long as you give credit and release your version under the same license.",
     "The structure and method are inspired by *EasyPeasy* by Hackauthor², also released under CC BY-SA 4.0, which is itself based on Allen Carr's Easyway method. This book is not affiliated with or endorsed by either. Full credits are given in the Attribution at the back of the book.",

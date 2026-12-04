@@ -18,7 +18,7 @@
     var header = document.querySelector(".book-header");
     if (!header || header.querySelector(".sjo-share")) return;
     var url = location.origin + location.pathname;
-    var title = "Stop Jerking Off: The Easy Peasy Way to Conquer Lust";
+    var title = "Stop Jerking Off: The Easy Peasy Way to Kick Lust Out of Your Life for Good";
     var text = "Stop masturbating, stop watching porn, and stop making bad decisions with women because you're thinking with the wrong head.";
     var u = encodeURIComponent(url), t = encodeURIComponent(text);
     var items = [

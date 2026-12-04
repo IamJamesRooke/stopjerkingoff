@@ -12,7 +12,7 @@ from pathlib import Path
 
 SITE = "https://stopjerkingoff.com/"
 TITLE = "Stop Jerking Off"
-FULL_TITLE = "Stop Jerking Off: The Easy Peasy Way to Conquer Lust"
+FULL_TITLE = "Stop Jerking Off: The Easy Peasy Way to Kick Lust Out of Your Life for Good"
 DESCRIPTION = ('You\'ve said "never again" a hundred times. Porn, masturbation, the second look, the chase: stop'
                ' fighting lust and see what it really is. No willpower. No shame.')
 IMAGE = SITE + "images/og-image.png?v=8"
@@ -78,7 +78,7 @@ def head_tags(url, title, is_home, noindex, desc=DESCRIPTION, extra_ld=None):
         data = {
             "@context": "https://schema.org", "@type": "Book", "@id": BOOK_ID,
             "name": TITLE,
-            "alternativeHeadline": "The Easy Peasy Way to Conquer Lust",
+            "alternativeHeadline": "The Easy Peasy Way to Kick Lust Out of Your Life for Good",
             "description": DESCRIPTION, "url": SITE, "image": IMAGE,
             "publisher": PUBLISHER,
             "inLanguage": "en-US",
