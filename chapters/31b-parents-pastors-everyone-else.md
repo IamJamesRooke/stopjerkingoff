@@ -4,7 +4,7 @@ This part is for the rest of the people beside him: parents, pastors and priests
 
 ## To parents {-}
 
-Most men in the trap fell in as boys, alone, with nobody explaining anything. In a 2022 survey of American teenagers, the average age when they first saw porn was twelve, and some were ten or younger. That's the age to think about, earlier than you'd like.
+Most men in the trap fell in as boys, alone, with nobody explaining anything. In a 2022 survey of American teenagers by Common Sense Media, the average age when they first saw porn was twelve, and some were ten or younger. That's the age to think about, earlier than you'd like.
 
 Don't condemn your son. Shame a boy and you teach him two things: that he's disgusting, and that he must hide better. Secrecy and self-loathing are what keep the habit alive. The apostle Paul wrote to fathers: "You fathers, don't provoke your children to wrath, but nurture them in the discipline and instruction of the Lord." Both halves count. Don't provoke him. Do teach him.
 
@@ -21,7 +21,7 @@ Fathers, a few suggestions.
 ![](images/illustrations/parents-his-fathers-story.png){.illustration width=80%}
 - **Never spy and then explode.** If you find something, wait a day. Then talk to him the way you wish someone had talked to you.
 - **Use ordinary sense about screens.** Blocking software alone doesn't free a man. But a twelve-year-old alone with a screen behind a shut bedroom door isn't being trusted. He's been abandoned to it. Phones out of bedrooms at night is plain parenting, and a good rule for the adults too.
-- **Warn him about the stranger who asks for a picture.** A stranger pretending to be a pretty girl may write to your son and ask for a picture. If the boy sends one, the "girl" turns out to be a criminal who demands money and threatens to show the picture to everyone he knows. Between October 2021 and March 2023, the FBI counted at least twelve thousand six hundred young victims of this. Most were boys of fourteen to seventeen, and at least twenty of them took their own lives. Tell your son before it happens. Tell him that if it ever does, he can come straight to you and he won't be shamed.
+- **Warn him about the stranger who asks for a picture.** A stranger pretending to be a pretty girl may write to your son and ask for a picture. If the boy sends one, the "girl" turns out to be a criminal. He demands money and threatens to show the picture to everyone the boy knows. In 2024 the FBI reported at least twelve thousand six hundred young victims of this between October 2021 and March 2023. Most were boys of fourteen to seventeen, and at least twenty of them took their own lives. Tell your son before it happens. Tell him that if it ever does, he can come straight to you and he won't be shamed.
 - **When he's old enough, give him this book.** You're the judge of when.
 
 If you're a mother raising a son without his father, you can say most of this yourself, and he'll survive the embarrassment. If you can't, find a man you trust, a grandfather or uncle or youth leader, and ask him to.
@@ -67,3 +67,5 @@ Now and then you'll get a blank look or a laugh. More often than you'd think, yo
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
 
 <!-- 2026-12-04 MOVING WINDOW 59 (ten readers, last window): the 'once, kindly, leave the book' line cut here (said word for word in the previous afterword); 'nearly every man who starts' softened; 'Fences' now 'Blocking software alone'; absolution and penance glossed; the Little Monster and the Liar glossed in place for readers who skipped ahead, 'He says' now 'The Liar says'; repeated 'Most men got here through silence' cut (said in the parents section); 'break it' now 'end that silence'. -->
+
+<!-- 2026-12-04 SOURCES SETTLED (coordinator, James's decide-every-call rule): average age twelve = Common Sense Media, "Teens and Pornography", survey of 1,358 US teens 13-17, Sept 12-21 2022, released Jan 10 2023 ("The average age reported for first viewing pornography is 12"; 15% at 10 or younger). FBI = press release "Sextortion: A Growing Threat Targeting Minors", Jan 16 2024: Oct 2021-Mar 2023, at least 12,600 victims, primarily boys, typically 14-17, at least 20 suicides (FBI and HSI reports). The criminal sentence split for the ear. -->

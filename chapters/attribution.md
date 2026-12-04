@@ -26,7 +26,7 @@ The credit for the method belongs to them. The mistakes in applying it to this h
 
 ## Scripture {-}
 
-Bible quotations are from the **World English Bible (WEB)**, which is in the public domain, with "the LORD" for God's name, as most English Bibles have it.
+Bible quotations are from the **World English Bible Updated (WEBU)**, published by eBible.org. It is in the public domain, uses American spelling, and prints "the LORD" for God's name, as most English Bibles do.
 
 ## Quotations {-}
 

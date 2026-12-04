@@ -50,7 +50,7 @@ You'll grow into that one day at a time, and you won't do it alone.
 
 ## Pass it on {-}
 
-This book is free to share. You may copy it, print it, translate it and hand it around without asking anyone. A free online book called EasyPeasy, the one this book grew out of, was given away the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
+This book is free to share. You may copy it, print it, translate it and hand it around without asking anyone. Just keep the credit line and share it on the same terms. A free online book called EasyPeasy, the one this book grew out of, was given away the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
 
 Send one man the book with one line: "This worked for me." The men who need it will read it in the dark, alone, the way you probably did.
 

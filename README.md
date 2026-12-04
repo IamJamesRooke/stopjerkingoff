@@ -47,7 +47,7 @@ Open `_book/index.html` in a browser to read the result.
 
 - **Book text:** [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0). You may copy, share, print, translate and adapt it, for any purpose, as long as you give credit and release your version under the same license. Quoted testimonies and quotations from other writers belong to their authors and are not covered by this license.
 - **Build code:** GPLv3 (adapted from the EasyPeasy repository). See [LICENSE](LICENSE).
-- **Scripture:** quotations are from the World English Bible, which is in the public domain.
+- **Scripture:** quotations are from the World English Bible Updated (eBible.org), which is in the public domain and prints "the LORD" for God's name.
 
 ## Credits
 
