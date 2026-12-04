@@ -22,7 +22,7 @@ Plenty of men have jumped before you. The water's deep enough.
 
 The large size is slower. It's the worry that some day will come that you can't bear without the habit. The lonely Christmas. The months when your wife is sick. A death in the family.
 
-The opposite is true. Think of the worst night you ever took to the habit. It didn't carry any of the weight. You got up with the same trouble, less sleep, and a secret on top.
+The opposite is true. The habit never carried one hard night for you. You got up with the same trouble, less sleep, and a secret on top.
 
 That fear wants insurance: a way back, and something to hold in the meantime. Buy neither.
 
@@ -42,7 +42,7 @@ When a man stops, he looks around for something to put in the gap.
 
 Mostly he finds another version of what he left. The scroll. The dating app kept "just to look". The film in his head. None of these is anything new. Each is the same dinner on another plate.
 
-Or he finds the fridge. The restless feeling is a lot like hunger, so some men try to eat it away. But a stuffed man lies bloated and bored, and that's exactly where the old liar finds him.
+Or he finds the fridge. The restless feeling is a lot like hunger, so some men try to eat it away. But a stuffed man lies bloated and bored, and that's exactly where the Liar finds him.
 
 **USE NONE OF THEM.**
 
@@ -50,7 +50,7 @@ Or he finds the fridge. The restless feeling is a lot like hunger, so some men t
 
 A substitute doesn't make stopping easier. It makes it harder. Reach for one, and you've agreed to something fatal: "There's a hole here, and I need to stuff it."
 
-This isn't the empty house from Jesus's story. That house stood empty because the man kept the room made up. Yours won't stand empty. It fills with people, work and long evenings, and none of them is another plate. The habit made the gap. It never filled it.
+Jesus told a story about a house swept clean and left empty. The evil spirit that had lived there came back and brought seven worse. Yours won't stand empty. It fills with people, work and long evenings, and none of them is another plate. The habit made the gap. It never filled it.
 
 ## The phone in the kitchen {-}
 
@@ -78,7 +78,7 @@ Don't hide at home for the first weeks. What sent you back to your room in the p
 
 Enjoy one thing while you're out. You don't need anything from any woman in the room. You can talk to her, enjoy the talk, and go home with a clear head.
 
-Paul, the apostle, gave a young pastor two orders in one breath: run from youthful lusts, and chase what's good, alongside others who want the same. If you don't pray, keep both orders. Run from the one thing, and run after the rest.
+Paul, writing to Timothy, a young pastor he had trained, gave two orders in one breath: run from youthful lusts, and chase what's good, alongside others who want the same. Both orders are plain good sense, whether you pray or not. Run from the one thing, and run after the rest.
 
 So go after it. A trail. A workbench. A long supper with friends. You're not filling a gap. The evenings are yours again.
 

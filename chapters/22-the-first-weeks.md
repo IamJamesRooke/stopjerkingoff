@@ -26,7 +26,7 @@ Nothing in that week took courage. A bell rang a few times and nobody got up. Yo
 
 ## The leftover itch {-}
 
-The leftover itch is the Little Monster going hungry. It's what the banging shrinks to once he's out of the house and nobody's coming with a plate. It's a faint, empty, restless feeling, a sense that there's something you ought to be doing.
+The leftover itch is the Little Monster going hungry. It's what the banging shrinks to once the pest is out of the house and nobody's coming with a plate. It's a faint, empty, restless feeling, a sense that there's something you ought to be doing.
 
 It doesn't hurt. It's milder than a skipped lunch, and your body needs lunch. It doesn't need this. In a man who isn't moping, the itch fades fast and soon grows too faint to notice. The Little Monster has the staying power of a toddler at bedtime. He's loud, then whiny, then quiet.
 
@@ -52,7 +52,7 @@ It takes a few weeks. Nobody can give you the day, and you don't need it. Don't 
 
 ![](images/illustrations/questions-is-it-gone-yet.png){.illustration width=80%}
 
-If a twinge comes and you're a praying man, pray. If you're not, let it ring and get on with your day. Each bell is fainter than the last.
+If a twinge comes and you're a praying man, pray. If you're not, let it pass and get on with your day. Each bell is fainter than the last.
 
 All but one. That one isn't a bell. It's a voice, and it can come years from now, on the worst night you've had. It sounds perfectly reasonable.
 
