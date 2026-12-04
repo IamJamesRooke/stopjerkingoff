@@ -8,6 +8,8 @@ It sits on the nightstand, an arm's length from the man with the phone. Big and 
 
 Press it, and a spring goes off upstairs. The Little Monster's bed turns out to be an ejection seat. The roof of the back room pops open, and the pest shoots out into the night, plate and all. He sails over the yard, right past the Liar under the window, over the rooftops and the trees, until he's a dot, and then nothing.
 
+![](images/illustrations/button-ejection-seat.png){.illustration width=80%}
+
 The man wakes up tomorrow as someone who never started. No porn. No hand. No banging on the floor. Down in the yard, the Liar's jaw drops. The pest is gone, like he was never there.
 
 Would the man press it? He'd break the nightstand. So would you.
@@ -60,6 +62,8 @@ Most men see the same thing. They see themselves awake at one, at two, at three,
 
 That's the false evidence. The Liar painted that picture and hung it on your wall, and the picture's wrong. Banging that never gets an answer dies down. It takes a while, but a starved pest can't bang forever.
 
+![](images/illustrations/button-fear-slide-show.png){.illustration width=80%}
+
 ## It hasn't run out {-}
 
 If you've tried and failed a hundred times, the picture looks proven. One man wrote that he had failed so often he sometimes wondered whether God's grace for him had run out. Grace means kindness you haven't earned.
@@ -73,6 +77,8 @@ Then a famine hit. The only work he could find was feeding a farmer's pigs, and 
 In that pigsty he came to himself. He thought, *My father's hired men eat better than this.* So he got up and started home, rehearsing a speech on the way. *I'm not fit to be called your son. Take me on as a hired hand.*
 
 While he was still a long way off, his father saw him. The old man ran down the road, threw his arms around him and kissed him. The son started his speech, and his father cut him off. He called for the best robe, a ring for his finger, sandals for his feet and a feast. This son of mine was dead, he said, and he's alive again.
+
+![](images/illustrations/button-father-runs.png){.illustration width=80%}
 
 That son was feeding pigs. You've been feeding a pest. Same road home.
 

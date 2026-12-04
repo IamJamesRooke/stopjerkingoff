@@ -38,6 +38,8 @@ He came back because you never really kicked him out. You never really said no.
 
 You swept the floors, but you never cleared out his room. Look at it. His name is still on the door. You still collect his mail. All his things are right where he left them. You even left a mug of hot cocoa on his nightstand.
 
+![](images/illustrations/empty-house-room-kept-for-him.png){.illustration width=80%}
+
 Why would a man keep a room ready for a pest? Because he stopped the act and went on believing it gave him something. A comfort on a bad day. A way to get to sleep. So you missed him, and you kept his room the way he liked it.
 
 He's played this game before. He knows you love him. He knows you're not really mad. So he doesn't go far. He sulks on the front step and bangs on the door. All he needs is patience. Sooner or later you'll want the banging to stop more than you want him gone, and you'll let him in. It might take a few hours. It might take a few days, or a few weeks. But in the end you give in.
