@@ -8,7 +8,7 @@ No two men come to this book from the same place. One's nineteen and one's sixty
 
 He's sure thirty years in the rut can't be the same as three.
 
-It's the same. The Little Monster is still the size of a house cat at fifty, and the lies are the same lies. More years inside don't change how the door opens.
+It's the same. The Little Monster, the pest, is still the size of a house cat at fifty, and the lies are the same lies. More years inside don't change the way out.
 
 ![](images/illustrations/harder-no-bigger.png){.illustration width=80%}
 
@@ -16,17 +16,17 @@ It's the same. The Little Monster is still the size of a house cat at fifty, and
 
 He's tried the filters, the vows and three other books. Each failure feels like proof.
 
-Look at what failed. Each time he tried to go without something he still wanted. That's the Willpower Method, and it was never going to hold. His failures say nothing about him. A man who pushed on a door marked "pull" for thirty years isn't weak. He was pushing.
+Look at what failed. Each time he tried to go without something he still wanted. That's the Willpower Method, the grit-your-teeth way, and it was never going to hold. His failures say nothing about him. A man who pushed on a door marked "pull" for thirty years isn't weak. He was pushing.
 
 ## The man who thinks he's built this way {-}
 
 "I've got an unusually high drive." "I've got an addictive personality." Christians have their own version. "This is my thorn. I'll carry it to the grave."
 
-That last man is borrowing from Paul, the apostle, who wrote of a "thorn in the flesh", a lasting trouble he never names. Whatever it was, it was a suffering God allowed. It was never a sin he was told to keep.
+That last man is borrowing from Paul, the apostle, who wrote of a "thorn in the flesh", a lasting trouble he never names. Paul never says what it was. Nothing in the passage calls it a sin he was told to keep.
 
 Nobody is born needing this to get to sleep. You weren't lying in your crib plotting it. The trap catches a man. Then the Liar hands him a line to explain it, in his own voice. "I'm just built this way."
 
-Drop that belief. A man who thinks he's got a life sentence acts like a prisoner, long after the Little Monster has starved and gone quiet.
+Drop that belief. A man who thinks he's got a life sentence acts like a prisoner, long after the Little Monster has been starved and thrown out.
 
 ## The man who leads the church {-}
 
@@ -48,7 +48,7 @@ You'll have good days and bad days whether you keep the habit or not. They come 
 
 ![](images/illustrations/harder-good-day-bad-day.png){.illustration width=80%}
 
-The willpower man spends his bad day pacing the kitchen, pining for his comfort. The free man just has a bad day.
+The willpower man spends his bad day pacing the kitchen, longing for his comfort. The free man just has a bad day.
 
 So when a rotten day lands on you, say it plainly. "Today is rotten. Feeding the pet won't fix it. Days like this pass. And today I've got one problem, not two."
 
@@ -56,9 +56,9 @@ So when a rotten day lands on you, say it plainly. "Today is rotten. Feeding the
 
 No.
 
-Young or old, married or single, pastor or plumber, believer or not, it's the same door. The man who carries more gets help with the more. That's more help. It isn't a harder door.
+Young or old, married or single, pastor or plumber, believer or not, it's the same way out. If you carry more, you may need more help to reach it, and that's fine. More help isn't a harder way out.
 
-One thing does grow with the years in the trap. It isn't the difficulty. It's the relief.
+One thing does grow with the years in the trap. It isn't the difficulty. It's the relief of getting out.
 
 You know the trap now, and every wrong way out. Here is the right one.
 

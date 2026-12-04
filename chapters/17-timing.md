@@ -6,11 +6,11 @@ The Liar's line has one clever twist.
 
 When life is hard, it's the wrong time to stop, because you think you need it. When life is calm, there's no hurry, because things aren't so bad. One or the other is always true. So the right week never comes.
 
-And it's never a bad week to keep the habit.
+So by the Liar's math, every week is a fine week to keep the habit.
 
 ![](images/illustrations/timing-calendar-later.png){.illustration width=80%}
 
-The book of Ecclesiastes, in the Bible, has a line for the farmer who waits for perfect weather. "He who observes the wind won't sow; and he who regards the clouds won't reap."
+The book of Ecclesiastes, in the Bible, has a line for the farmer who waits for perfect weather. "He who observes the wind won't sow; and he who regards the clouds won't reap." To sow is to plant. To reap is to harvest.
 
 He stands at the edge of his field every morning, looking at the sky. There's always a cloud somewhere. He never plants.
 
@@ -19,7 +19,7 @@ He stands at the edge of his field every morning, looking at the sky. There's al
 ## Three questions about when {-}
 
 1. When you started, did you decide to keep going for life? Of course not.
-2. Are you going to keep it up until you die? At sixty? At seventy-five, a grandfather waiting for the grandkids to go home? Of course not.
+2. Are you going to keep it up until you die? At sixty? At seventy-five? Of course not.
 3. Then when will you stop?
 
 You've been asking that third question since the day you found you couldn't leave it alone. The answer was always some better week.
@@ -28,35 +28,31 @@ Stopping won't be easier next year. It'll be the same job, and you'll have paid 
 
 ## "Not tonight, anyway" {-}
 
-"Later" has a small cousin, and it sounds like a win. *Not tonight, anyway.*
+The Liar has a second line, and it sounds like a win. *Not tonight, anyway.*
 
-Some night while you read this book, the banging may start and you won't go up. Nobody forced you. You saw the pest for what he is, and you stayed put. Nothing's wrong with that night. But listen to the words. Not tonight.
+Some night while you read this book, the banging may start and you won't go up. Nobody forced you. Don't call that night a win. Listen to the words. Not tonight.
 
-A salesman at your door hears "no" and crosses your house off his list. He hears "not today" and writes down when to come back. Short of a yes, "not today" is the best thing he hears all week.
+A door-to-door salesman hears "no" and crosses your house off his list. He hears "not today" and writes down when to come back. To him, "not today" is almost as good as a yes.
 
-The Liar is that salesman. He can lose tonight and not mind, so long as the question stays open. He only needs one yes. You'd need a fresh no every night until you die, and that's willpower for life.
+The Liar works like that salesman, from under your window. He can lose tonight and not mind, so long as the question stays open. He only needs one yes. You'd need a fresh no every night until you die, and that's willpower for life.
 
-Don't fix it yet. The answer that closes the question is the plain No at the final step, and it has its day. Until then, when you hear yourself say "not tonight, anyway", just notice who's writing it down.
+Don't try to answer it yet. One plain No, said out loud at the final step, closes the question for good. Until then, when you hear yourself say "not tonight, anyway", listen for who's writing it down.
 
-## The date is set {-}
+## No date to pick {-}
 
-So this book doesn't ask you to pick a good week. You aren't choosing a date at all. It's already set. You stop at the final step, whatever kind of week that turns out to be.
+So this book doesn't ask you to pick a good week. You stop at the final step, whatever kind of week that turns out to be. Don't stall on the way there, either. Reading slowly to put it off is the same lie.
 
-Until then, no vow and no count. If you've already stopped, stay stopped. If you haven't, keep watching who carries the plate upstairs, and why.
+Until then, no vow and no count. If you've already stopped, stay stopped. If you haven't, keep watching who carries the plate up to the pest, and why.
 
-Whatever you do, don't say "not now, later" and put the book in a drawer. That's the lie winning with a bookmark in it.
+Whatever you do, don't say "not now, later" and put the book in a drawer. That's the Liar winning, with your bookmark in it.
 
-You've hauled this thing a long time. Let it end on a day you saw coming.
+You've carried this thing a long time. Let it end at the final step, not at some better week.
 
 ## See the weeks coming {-}
 
-Do one thing now. Look at the three weeks after you expect to finish the book. A business trip alone? Your wife visiting her mother? A deadline, and a week of takeout in an empty apartment?
+Do one thing now. Name the hardest week you can see coming after you finish the book. You don't have to wait it out. You only need to see it coming. A man who expects the hard week, and knows he's missing nothing in it, walks straight through.
 
-None of that has to put you off. You only need to see it coming. A man who expects the quiet hotel room, and knows he's missing nothing in it, walks straight through.
-
-![](images/illustrations/timing-the-hotel-room.png){.illustration width=80%}
-
-A hard week isn't a bad week to be free in. It's a better one. You'll meet it with a clear head.
+A hard week isn't a bad week to be free in. The banging is no louder, and you'll know what it is.
 
 "Fine," you say. "But it'll be harder for me."
 
@@ -102,3 +98,5 @@ A hard week isn't a bad week to be free in. It's a better one. You'll meet it wi
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. Contradiction fixed: 'another year of rut worn in' (the next chapter says thirty years is the same as three) is now 'you'll have paid another year for it'. Harm guard added beside 'no vow and no count'. 'It deserves a proper ending' (heard as a farewell session) is now 'Let it end on a day you saw coming'. 'carry on' (heard as encouragement), 'strolls' (a promise), 'The book set it', and the worksheet line reworded. 'One problem, not two' saved for the next chapter, where it is the line the reader says. -->
 
 <!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): new section "Not tonight, anyway" (James's own 3 AM line, 12-03). A no for tonight keeps the question open; never praised as a step, never turned into a vow. Picture: the salesman who writes down when to come back. -->
+
+<!-- 2026-12-04 MOVING WINDOW 40-41 (ten readers): 'never a bad week to keep the habit' (heard as the opposite) now 'by the Liar's math'; the grandfather image cut; 'Later has a small cousin' became 'The Liar has a second line'; 'Nothing's wrong with that night' (praised a half-step) became 'Don't call that night a win'; the salesman is door-to-door and the Liar 'works like' him from under the window (canon: no door); 'Don't fix it yet ... has its day' replaced by one plain No at the final step; 'just notice' (closer used one chapter earlier) became 'listen for'; 'The date is set' (contradicted 'not choosing a date') became 'No date to pick', with a guard against reading slowly to stall; the plate goes 'up to the pest'; the opportunity list (business trip, wife away, empty apartment, hotel room) cut and its drawing timing-the-hotel-room dropped; 'It's a better one' (unproven) became 'The banging is no louder'; sow and reap glossed. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->

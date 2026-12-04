@@ -50,9 +50,9 @@ Doug Weiss is an American therapist who was stuck in this habit as a young man. 
 
 ## Who needs to know {-}
 
-So who has to know? Fewer people than you fear, and not today.
+So who has to know? Fewer people than you fear, and not before your No.
 
-**Today, the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. The Bible says he has seen every time, and he hasn't left. If you don't pray, say the plain facts aloud in an empty room. Notice how much smaller they sound.
+**Today, the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. You can't hide it from him anyway. If you don't pray, say the plain facts aloud in an empty room. Notice how much smaller they sound.
 
 **After you've said your No, one friend.** That's the one No, said out loud at the final step. You don't have to tell anyone before then. If a man already knows, keep him. The friend you tell afterward should hear it from a free man who's finished with a secret. Not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
 
@@ -86,7 +86,7 @@ A man with this secret lives in dread of being found out, and he takes the dread
 
 And who told you nobody can ever know? The Liar, from under the window. He wrote that line, and you signed it. Said aloud to one safe person, it falls apart.
 
-Nobody has to be told today. Until you've said your No, just notice how long you've been standing guard.
+Nobody has to be told before your No. Until you've said your No, just notice how long you've been standing guard.
 
 Men walk out into the light every day. The bolt was always on the inside.
 
