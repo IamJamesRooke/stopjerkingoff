@@ -1,6 +1,6 @@
 # Attribution {-}
 
-**Stop Jerking Off: The Easy Peasy Way to Conquer Lust**. The book carries no author name.
+**Stop Jerking Off: The Easy Peasy Way to Kick Lust Out of Your Life for Good**. The book carries no author name.
 
 ## License {-}
 

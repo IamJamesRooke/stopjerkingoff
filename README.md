@@ -1,4 +1,4 @@
-# Stop Jerking Off: The Easy Peasy Way to Conquer Lust
+# Stop Jerking Off: The Easy Peasy Way to Kick Lust Out of Your Life for Good
 
 **Read it at [stopjerkingoff.com](https://stopjerkingoff.com/)**, online or as a PDF or EPUB.
 
