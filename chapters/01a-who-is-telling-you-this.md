@@ -20,7 +20,7 @@ Then I'd fix on one, sometimes a girl I'd never even met, and I'd check my phone
 
 Dating wore me out. The juice wasn't worth the squeeze: so much hassle, so much money, for women I didn't even like. They saw me as a walking ATM, and I saw them as gold diggers. Neither of us was seeing a person. My twisted logic said paying for it was cheaper. So I started paying for sex.
 
-The Liar had his lines ready. *It's an honest transaction. Plenty of these women like their job.* I wanted to believe him. But I knew what I was doing. I was treating a human being like a rental car: pay, drive, hand back the keys. She was a person, and that was wrong.
+The Liar, that voice under the window, had his lines ready. *It's an honest transaction. Plenty of these women like their job.* I wanted to believe him. But I knew what I was doing. I was treating a human being like a rental car: pay, drive, hand back the keys. She was a person, and that was wrong.
 
 It didn't even work. It didn't matter how attractive she was. I didn't enjoy the act. And once the chase was over, the emptiness inside me took over.
 
@@ -28,7 +28,7 @@ I never got what I thought I was buying.
 
 ## Men are sedated {-}
 
-What was I really buying? A way to go numb. Lust was my sedative, the thing I took to feel nothing. It never gave me calm. It quieted the banging for ten minutes, and I came back to the same life. Lust wasn't my only sedative. Look at one ordinary evening.
+What was I really buying? A way to go numb. Lust was my sedative, the thing I took to feel nothing. It never gave me calm. It quieted the Little Monster's banging for ten minutes, and I came back to the same life. Lust wasn't my only sedative. Look at one ordinary evening.
 
 A man comes home tired and pours a drink to take the edge off. He eats a whole pack of cookies. He games till his eyes sting. He scrolls in bed for an hour. He finishes on a porn site.
 

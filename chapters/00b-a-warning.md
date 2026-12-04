@@ -76,13 +76,13 @@ Then a famine hit, and food ran out across the land. The only work he could find
 
 In that pigsty, he finally saw the truth. He thought, *My father's hired men eat better than this.* So he got up and started home, rehearsing a speech on the way. *I'm not fit to be called your son. Take me on as a hired hand.*
 
-While he was still a long way off, his father saw him and was filled with compassion. The old man ran down the road, threw his arms around him and kissed him. The son started his speech, and his father stopped him before he finished. He called for the best robe, a ring for his finger, sandals for his feet and a feast. This son of mine was dead, he said, and he's alive again. He was lost, and now he's found.
+While he was still a long way off, his father saw him and was filled with compassion. The old man ran down the road, threw his arms around him and kissed him. The son started his speech, but his father never let him get to the part about the hired hand. He called for the best robe, a ring for his finger, sandals for his feet and a feast. This son of mine was dead, he said, and he's alive again. He was lost, and now he's found.
 
 ![](images/illustrations/button-father-runs.png){.illustration width=80%}
 
 That son was feeding pigs. You've been feeding a pest. Same road home.
 
-You're not a hopeless case. Every streak you ever held, three days or ninety, shows you can stop. Losing it shows stopping was never the problem. The voice's lie was, and the fear it planted.
+You're not a hopeless case. Every streak you ever held, three days or ninety, shows you can stop. Losing it shows stopping was never the problem. The voice's lie was the problem, and so was the fear it planted.
 
 ## No scares, no superpowers {-}
 
