@@ -8,9 +8,9 @@ You've said your No. Now you live as a free man. The telephone will still ring n
 
 ## The armchair {-}
 
-Maxwell Maltz, a surgeon turned writer, had a picture for this: a ringing telephone you don't have to answer. Add an armchair.
+Maxwell Maltz, a plastic surgeon who wrote a famous self-help book, had a picture for this: a ringing telephone you don't have to answer. Add an armchair.
 
-You're sitting in it, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate, and the old liar says you'd better answer. For years you've jumped up and answered it. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
+You're sitting in it, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate, and the Liar says you'd better answer. For years you've jumped up and answered it. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
 
 ![](images/illustrations/let-it-ring-armchair.png){.illustration width=80%}
 
@@ -20,7 +20,7 @@ First, the ringing has no power. A bell is a noise in the air, and a noise can't
 
 Second, not answering takes no effort. You're not wrestling the telephone. You're doing nothing, and doing it comfortably.
 
-Every cue you'll meet is that telephone. The empty apartment. The photo in the feed. The hotel room on a work trip. The bad day. Let it ring. It will stop, usually sooner than you'd think.
+Every cue you'll meet can set that telephone ringing. The empty apartment. The photo in the feed. The hotel room on a work trip. The bad day. Let it ring. It will stop, usually sooner than you'd think.
 
 You know your hour. The shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A bell you saw coming is only a bell.
 
@@ -36,7 +36,7 @@ You know him. You were him for years, with rules and Saturdays and "only this on
 
 So keep one rule for life, however long you've been free. Not once, for any reason. Not on a lonely anniversary, not "to help me sleep", not "just to see".
 
-Years from now, on some quiet evening, drying a dish, an old thought may drift past. It's like your hand reaching for the light switch where it was in your old apartment. Nothing's there. It's only the memory of a call. Notice it, smile, and don't pick up.
+Years from now, on some quiet evening, drying a dish, an old thought may drift past. It's like reaching for a light switch that was in your old apartment. Nothing's there. It's only the memory of a call. Notice it, smile, and don't pick up.
 
 ![](images/illustrations/ring-drying-dish.png){.illustration width=80%}
 
@@ -45,6 +45,8 @@ Years from now, on some quiet evening, drying a dish, an old thought may drift p
 Say you catch yourself halfway in. You're at the screen, and it's already begun.
 
 You don't need a fight. Hang up first. Shut the screen, take your hand away, and walk out of the room. Give it a minute. An itch you don't scratch starts to fade on its own.
+
+And if you went all the way? Your No still stands. You're not back at zero, and you don't start over. You carried one plate. Don't carry another.
 
 ## Already free {-}
 
@@ -58,7 +60,7 @@ Don't make stopping your whole story, either. The habit was a pest in the back r
 
 One more thing a free man does. He stops hiding.
 
-Sometime in the first week or so, tell one person you trust. Tell him like a man giving news. "This had me for years. It's over. I wanted one person to know." You're not hiring a guard.
+Sometime in the first week or so, tell one person you trust. Tell him like a man giving news. "This had me for years. It's over. I wanted one person to know." You're not asking him to watch you.
 
 If you have a wife, tell her too, and don't wait years. Tell her yourself, and tell her the whole of it: what it was, and for how long. Spare her the details unless she asks, and answer what she asks. Don't bring it to her as a victory. To her it may be a betrayal. Then let her set the pace. If there was another woman, or anything that touches her health, see a pastor or a counselor this week about how to tell her. How, not whether.
 
@@ -105,3 +107,5 @@ The telephone isn't all you'll hear. Some nights a voice comes with it, and it s
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. Tightened toward one point (a free man lets it ring), not split. 'An easy door swings both ways' cut: it agreed with the lie it answered (easy both ways), and the next paragraph says the opposite. Halfway in: hang up FIRST, then the minute (the old order let a man sit at the lit screen 'giving it a minute'); 'Tell the truth about it today' now says to whom and what next. 'Already free': the third telling of doubt-and-wait cut (Isn't It Marvelous? owns doubt); the man who never had the habit and 'Don't make stopping your whole story' kept. 'Now tell them' opens with one line marking the turn; 'all of it' against 'spare her the details' is now 'the whole of it: what it was, and for how long'; the man whose secret includes another woman is sent to a pastor or counselor first, as in The Locked Door and If You Slip; 'tell her soon' is 'today, before tonight' (the bed is tonight). The 'checked it against your own years' restatement cut here: The Final Step now says it in the same words a chapter earlier. -->
 
 <!-- 2026-12-02 PICTURE PASS: Armchair call: 'The pet is banging for his plate' became 'The pet's outside now, ringing for his plate', so the call after the No comes from outside, as The Final Step now says. -->
+
+<!-- 2026-12-04 MOVING WINDOW 50 (ten readers): Maltz placed ('a plastic surgeon who wrote a famous self-help book', Psycho-Cybernetics; check the telephone picture against the book before print, FLAGS); 'the old liar' is 'the Liar'; 'Every cue is that telephone' (canon: cues ring, the pet rings the phone) now 'can set that telephone ringing'; a full slip now answered ('Your No still stands. You're not back at zero ... You carried one plate. Don't carry another.'); light-switch sentence simplified; 'hiring a guard' (idiom) now 'asking him to watch you'. -->
