@@ -2,7 +2,7 @@
 
 *But I've promised this before.*
 
-You know lust gives you nothing. You know what you're for: the people and the work that are yours. You're one step from the end of the trap.
+You know lust gives you nothing. You're one step from the end of the trap.
 
 It's not a final session. There's no "one last time" in this book. Nobody sins once more for old times' sake on his way out of a sin, and you don't need to. Whenever your last time was, it's behind you now. You didn't hold a ceremony for it, and that's the right send-off for a thing that was never worth anything.
 
@@ -12,11 +12,11 @@ You've promised before, of course, and you broke it every time. Maybe you're afr
 
 What were you promising then? You promised to go without something you still wanted. That was a vow against yourself, and you never truly agreed to it. This time is different. You've seen that lust gives you nothing. You're only putting into words what's already happened in your head.
 
-So don't think about failing. You're not gritting your teeth this time. You're carrying a pest who weighs nothing to a door that's already open, and you can enjoy the walk.
+So don't think about failing. You're not gritting your teeth this time. You're setting down the plate and walking to a door that's already open, and you can enjoy the walk.
 
 ![](images/illustrations/final-step-the-open-door.png){.illustration width=80%}
 
-Maybe you feel you've failed too often to come back again. A man who felt exactly that told it as a picture, in his own words, not the Bible's. The prodigal son is the runaway in Jesus's story who wasted his father's money and ended up feeding pigs. Picture him halfway home. He says, "But God, I still smell like yesterday." And the Father answers with two words: "Just come." Then the man adds, for every man like him: "You're not too dirty. You're not too far."
+Maybe you feel you've failed too often to come back again. A man who felt exactly that told it as a picture. He used his own words, not the Bible's. The prodigal son is the runaway in Jesus's story who wasted his father's money and ended up feeding pigs. Picture him halfway home. He says, "But God, I still smell like yesterday." And the Father answers with two words: "Just come." Then the man adds, for every man like him: "You're not too dirty. You're not too far."
 
 ## One thing first {-}
 
