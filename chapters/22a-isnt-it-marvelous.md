@@ -6,25 +6,25 @@ Picture a man who's been free for years. His father dies. A voice that sounds li
 
 Suppose he does. The habit can't calm him, because he has no itch for it to relieve. He gets five minutes of distraction. A bad movie would've done as well. Then the grief is still there, plus shame, and the Little Monster is back in the house.
 
-Tomorrow night he has a choice he didn't have before: put up with the itch or feed it. That's how free men end up carrying plates again.
+Tomorrow night he has a choice he didn't have before: put up with the itch or feed it. That's how free men end up carrying plates again. "Just tonight" is only "just once" with a sad story attached, and just once does not exist.
 
 So settle it now. You don't need the habit on the good nights or on the worst night of your life. It was never a crutch.
 
 ## Name it {-}
 
-Whether it's the leftover itch or the old bell, accept it. The feeling isn't bad. What hurts is *wanting something and believing you're denied it*. So don't mope. Name it:
+Back to the first weeks. When the leftover itch comes, or the old bell at bedtime, accept it. The feeling isn't bad. What hurts is *wanting something and believing you're denied it*. So don't mope. Name it:
 
-"I know what this is. It's the Little Monster starving. Men in the trap live with this every day of their lives. Free men don't have it. ISN'T IT MARVELOUS that I'm nearly rid of it?"
+"I know what this is. It's the Little Monster starving. Men still feeding him live with this every day of their lives. Free men soon stop having it. Isn't it marvelous that I'm nearly rid of it?"
 
 ![](images/illustrations/marvelous-nearly-rid-of-him.png){.illustration width=80%}
 
-For a few weeks there'll be a small rumble in you, and all through those weeks something wonderful is happening. You're starving the Little Monster, and the old liar will try every trick to get his pet fed. One will catch you off guard, when something flashes up on your feed and for a second you forget you've stopped. Each one you see through is a trick he's lost.
+For a few weeks there'll be a small rumble in you, and all through those weeks something wonderful is happening. You're starving the Little Monster, and the Liar will try every trick to get his pet fed. One will catch you off guard, when something flashes up on your screen and for a second you forget you've stopped. Each one you see through is a trick the Liar has lost.
 
-Paul, the apostle, says two things about these moments. "No temptation has taken you except what is common to man," so you're not a special case. And "God is faithful," he says, and will "make the way of escape." So there's always a way out. Usually it's simply to let the moment pass, and that works whether you pray or not.
+Paul, an early leader of the church, wrote two things about these moments to the church in Corinth. "No temptation has taken you except what is common to man," so you're not a special case. And "God is faithful," he says, and will "make the way of escape." So there's always a way out. Usually it's simply to let the moment pass, and that works whether you pray or not.
 
-If you're a Christian, take one more thing to heart. It's not a sin to be tempted. Look at Jesus. The letter to the Hebrews says he was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is weather. It's no verdict on you.
+If you're a Christian, take one more thing to heart. It's not a sin to be tempted. Look at Jesus. The letter to the Hebrews, in the New Testament, says he was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is like weather. It comes and goes, and it's no verdict on you.
 
-**Don't try not to think about it.** Willpower men spend their days trying to forget. That works about as well as trying to fall asleep by staring at the clock. You can't forget in the first few days anyway. The banging will remind you, and so will every bus-stop ad. And you don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, say it a hundred times, and enjoy saying it: *I'm free.* You'll be surprised how soon you stop thinking of it at all.
+**Don't try not to think about it.** Willpower men spend their days trying to forget. That works about as well as trying to fall asleep by staring at the clock. You can't forget in the first few days anyway. The banging will remind you, and so will every bus-stop ad. And you don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, let it cross, and enjoy the thought that follows it. I'm free. You'll be surprised how soon you stop thinking of it at all.
 
 ![](images/illustrations/marvelous-staring-at-the-clock.png){.illustration width=80%}
 
@@ -32,9 +32,9 @@ If you're a Christian, take one more thing to heart. It's not a sin to be tempte
 
 You had strong reasons for stopping, and now's the time to take them down off the shelf. Remember the lost years, the lost hours, the hiding and, if you pray, the distance from God. A voice will tell you they weren't so bad.
 
-You know that voice by now. It sounds like your own, and it comes from the yard.
+That voice is the Liar. It sounds like your own, and it comes from the yard under your window.
 
-One larger fear is left: the rest of your life.
+One fear is left, and it comes in two sizes: tonight, and the rest of your life.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Just tonight. It'll help me through.' Kept, with the reader's lie added at the top. The nine lines for a hard moment are now six. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -59,3 +59,5 @@ One larger fear is left: the rest of your life.
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. SPLIT at the old heading 'Whose voice is that?': both round 2 reviewers found two points here (name the urge and be glad; catch the thrown voice). The second half is now its own chapter, chapters/22a1-whose-voice-is-that.md, which follows this one. This chapter keeps the worst night, 'Name it', the two 'Don't' rules and the reasons off the shelf, and ends on the hook 'So whose is it?'. 'Whichever kind of urge' named in place (the leftover itch or the old bell). 'It says nothing about you' overshot ('The wanting is yours'); now 'It's no verdict on you'. The friend-sends-you-something sentence cut (it read as following from the doctor sentence); parked. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'That's the door free men go back in through' mixed the man walking back in with the pest getting back in the house in the line before. Now: 'That's how free men end up carrying plates again.' -->
+
+<!-- 2026-12-04 MOVING WINDOW 45 (ten readers): core line added after the father story ('just once does not exist'); 'Back to the first weeks' bridges the time jump; 'Men in the trap' now 'Men still feeding him'; 'Free men don't have it' now 'soon stop having it'; capitals gone from 'Isn't it marvelous' (audio); 'old liar' now 'the Liar'; feed (clashed with feeding the pet) now screen; the trick 'the Liar has lost'; Paul placed (Corinth), Hebrews placed; weather glossed; 'say it a hundred times' (a ritual that clashed with The First Weeks' do-nothing) now 'let it cross'; the voice named as the Liar 'in the yard under your window'; hook now names the two sizes of fear the next chapter opens on. Joins: The First Weeks 'let it pass' (bell is a cue, not the phone), 'the pest is out of the house'; Off the Diving Board: worst-night repeat cut, empty house told in place (Matt 12:43-45), Paul to Timothy placed, 'whether you pray or not'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
