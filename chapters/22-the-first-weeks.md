@@ -2,9 +2,9 @@
 
 *What if the banging never stops?*
 
-The banging stops. Here's one man's first week after his last time.
+The banging stops. Here's what that looks like for one man, in the first week after his last time.
 
-## The man on the couch, week one {-}
+## One man, week one {-}
 
 Monday he gets into bed and the old cue goes off on schedule, like a bell. He lies there. It's a little like wanting to sneeze. He doesn't argue with it and he doesn't answer it. Twenty minutes later he's asleep.
 
@@ -12,13 +12,13 @@ Monday he gets into bed and the old cue goes off on schedule, like a bell. He li
 
 Tuesday is nothing at all. He's almost offended.
 
-Wednesday he wakes up aroused, and the old thought arrives with the alarm. He gets up and starts the coffee. By the time it's ready, the thought's gone.
+Wednesday he wakes up and the old thought arrives with the alarm. He gets up and starts the coffee. By the time it's ready, the thought's gone.
 
-Thursday is a bad day at work, the kind he used to carry home and settle behind a locked door. He carries it home. At eleven it's still a bad day, and no worse than it would've been. He goes to bed annoyed and wakes up fine, with nothing to delete.
+Thursday is a bad day at work, the kind he used to carry home and settle behind a locked door. He carries it home. At eleven it's still a bad day, and no worse than it would've been. He goes to bed annoyed and wakes up fine, with no history to delete.
 
-Friday his wife takes the children to her mother's, and the place goes quiet at eight. For fifteen years that quiet was a starting gun. He puts on a movie. At ten the movie ends, and he gets up to lock the front door. Only then does he notice the gun never went off.
+Friday his wife takes the children to her mother's, and the place goes quiet at eight. For fifteen years that quiet was a starting gun, like the shot that starts a race. He puts on a movie. At ten the movie ends, and he gets up to lock the front door. Only then does he notice the gun never went off.
 
-Saturday the bell rings in the shower for a minute or two, fainter, like a bell with a dying battery. On Sunday he can't remember whether it rang.
+Saturday the bell rings in the shower for a minute or two, fainter, like a doorbell with a dying battery. On Sunday he can't remember whether it rang.
 
 Nothing in that week took courage. A bell rang a few times and nobody got up. Your week won't match his day for day, but it'll be made of the same two things, the leftover itch and the bell. If one of your days is rougher than his, nothing has gone wrong. It's the same bell, and it wears out the same way.
 
@@ -26,19 +26,15 @@ Nothing in that week took courage. A bell rang a few times and nobody got up. Yo
 
 ## The leftover itch {-}
 
-The leftover itch is the Little Monster going hungry. It's what the banging shrinks to once he's out of the house and nobody's coming with a plate: a faint, empty, restless feeling, a sense that there's something you ought to be doing.
+The leftover itch is the Little Monster going hungry. It's what the banging shrinks to once he's out of the house and nobody's coming with a plate. It's a faint, empty, restless feeling, a sense that there's something you ought to be doing.
 
 It doesn't hurt. It's milder than a skipped lunch, and your body needs lunch. It doesn't need this. In a man who isn't moping, the itch fades fast and soon grows too faint to notice. The Little Monster has the staying power of a toddler at bedtime. He's loud, then whiny, then quiet.
 
-Men on the Willpower Method get through this part too. The itch isn't what brings them down. The cues do.
+Men who quit by gritting their teeth get through this part too. The itch isn't what brings them down. The cues do.
 
 ## The turn signal and the wipers {-}
 
-For years you've answered the itch at set times and in set places, so the places themselves now set the banging off: the bed, the shower, the empty home, the phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep setting off the banging too. It doesn't stop selling because you stopped buying. Here's how the bell sounds.
-
-- "I'm in bed."
-- "I've just woken up."
-- "Everyone's out."
+For years you've answered the itch at set times and in set places. Now the places themselves set the banging off. The bed. The shower. The empty house. The phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep setting off the banging too. It doesn't stop selling because you stopped buying. The bell is the cue, and the banging is what it stirs up. The bell sounds like three plain thoughts. "I'm in bed." "I've just woken up." "Everyone's out."
 
 Say you borrow your brother's truck. His turn signal sits where your wipers are. You know that perfectly well, and for two weeks you still switch on the wipers at every corner.
 
@@ -48,7 +44,7 @@ Nothing's wrong with you or the car. It's an old groove, and it wears out fast i
 
 A recovery coach found out how little a cue can do when it's left alone. An urge hit him as he walked home from the gym. He didn't argue with it and he didn't obey it, and by the time he got home it had passed. His whole method is to do nothing. The urge, he says, "fades after maybe a minute or two."
 
-Two men make the bell louder. The willpower man thinks he's lost something, so every ring reminds him of it. The man who quit for the superpowers he read about online checks himself every morning, so every stray thought looks like failure. Leave the bell alone, and it wears out.
+Two men make the bell louder. The willpower man thinks he's lost something, so every ring reminds him of it. The man who quit to get the superpowers some websites promise checks himself every morning, so every stray thought looks like failure. Leave the bell alone, and it wears out.
 
 ## "When does it go for good?" {-}
 
@@ -56,9 +52,9 @@ It takes a few weeks. Nobody can give you the day, and you don't need it. Don't 
 
 ![](images/illustrations/questions-is-it-gone-yet.png){.illustration width=80%}
 
-If a twinge comes and you're a praying man, pray. If you're not, say "I'm free" and get on with your day. Each bell is fainter than the last.
+If a twinge comes and you're a praying man, pray. If you're not, let it ring and get on with your day. Each bell is fainter than the last.
 
-All but one. That one can ring years from now, on the worst night you've had, and it sounds perfectly reasonable.
+All but one. That one isn't a bell. It's a voice, and it can come years from now, on the worst night you've had. It sounds perfectly reasonable.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'What if the banging never stops?' Kept, with the reader's lie added at the top and the epigraph removed (it is saved in PARKING.md). Takes 'When does the urge go for good?' from Questions Men Ask. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -122,3 +118,5 @@ All but one. That one can ring years from now, on the worst night you've had, an
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. The bell no longer argues: 'so it's time' and 'so I must' were reasons for feeding the pet in a bell's mouth; the three bullets are now bare cues, and the chapter stays without a devil. The rental car is in Japan (the swapped stalk is not true of every left-driving country). 'It takes a few weeks. Nobody can give you the day' (was 'Nobody can give you a date... So'). 'If you're not' for 'If you don't'. -->
 
 <!-- 2026-12-02 PICTURE PASS: The bell is the pet's telephone (Just Once, Let It Ring: the pet rings). 'the places themselves now ring the bell' became 'set the pet ringing'; 'The world will keep ringing it' became 'setting him off'. 'doesn't feed it' (a bell) became 'doesn't answer it'. The leftover itch is now the banging once 'he's out of the house and nobody's coming with a plate', matching the timeline in The Final Step. -->
+
+<!-- 2026-12-04 MOVING WINDOW 44 (ten readers): last line now a voice, not a bell ('That one isn't a bell. It's a voice'), so a cue never 'sounds reasonable' and Isn't It Marvelous? opens on that voice; bell defined once as the cue, the banging as what it stirs up; the three bell thoughts are spoken, not a bullet list; long places sentence split; Willpower Method now 'gritting their teeth'; superpowers glossed; 'I'm free' left to Isn't It Marvelous? (here: 'let it ring'); heading 'One man, week one' (he's in bed, not on a couch); 'aroused' cut; 'no history to delete'; starting gun glossed; doorbell. Coach quote kept: sourced above (QuitByHealing). Joins: Decide, and Be Glad lost its 'Don't brace' warning (this chapter answers it) and heading is 'One warning'; 'Waiting isn't a night off'; 'That promise is for the man walking out of the habit'; Isn't It Marvelous? no longer ends 'That's the first weeks'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
