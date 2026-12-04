@@ -2,21 +2,27 @@
 
 This book is about you. But "no benefits at all" is a big claim, so here's how I know.
 
+I'm not writing as an authority, looking down at you from the top of the hill. I'm writing as a man whose lust wrecked everything that mattered to him. This is the book I wish I'd had as a teenager, before I ever stepped into this minefield. If you're reading it, you're already in the minefield. So here's the map I followed out.
+
 I was the awkward boy who couldn't talk to girls. At sixteen I found masturbation, and it became my drug. At twenty-one I got fast internet, and the porn came with it.
 
-When I got my first girlfriend, my body wouldn't respond to her. My body had been trained on a screen. A real woman was in my bed, and I kept watching porn.
+When I got my first girlfriend, my body wouldn't respond to her. It had been trained on a screen. A real woman was in my bed, and I kept watching porn.
 
-It cost me five relationships. Three girlfriends, a fiancée and a wife.
+It cost me three girlfriends, a fiancée and a wife.
 
-Then I went the other way. I chased woman after woman, just to add to my count. When I liked one, I checked for her texts all day. To calm my nerves, I kept twelve others talking as backups. That's not a man with options. That's a man with thirteen ways to be anxious.
+By then I was jaded. I hated women, and I still wanted their approval. I got hooked on the dating apps and chased woman after woman, just to add to my count.
+
+Then I'd fix on one, sometimes a girl I'd never even met, and I'd check my phone for her texts all day. I was sure she'd flake. So to calm my nerves, I kept a dozen others talking on the side. That's not a man with options. That's a man with thirteen ways to be anxious.
 
 ![](images/illustrations/who-thirteen-ways-to-be-anxious.png){.illustration width=80%}
 
-Then I started paying for sex. I wasn't lonely. I wanted one thing, and once I got it, I lost interest in the woman.
+Dating wore me out. The juice wasn't worth the squeeze: so much hassle, so much money, for women I didn't even like. They saw me as a walking ATM, and I saw them as gold diggers. Neither of us was seeing a person. My twisted logic said paying for it was cheaper. So I started paying for sex.
 
-I treated her like a rental car: pay, drive, hand back the keys. She was a person. The habit taught me to forget it. That was wrong.
+The Liar had his lines ready. *It's an honest transaction. Plenty of these women like their job.* I wanted to believe him. But I knew what I was doing. I was treating a human being like a rental car: pay, drive, hand back the keys. She was a person, and that was wrong.
 
-And I never got what I thought I was buying.
+It didn't even work. It didn't matter how attractive she was. I didn't enjoy the act. And once the chase was over, the emptiness inside me took over.
+
+I never got what I thought I was buying.
 
 ## Men are sedated {-}
 
@@ -32,7 +38,7 @@ Every one of those is sold as taking the edge off. But that edge is what gets a 
 
 I couldn't clear every drug off that list. I wanted to be free of one, the one that had cost me the most. Lust.
 
-Willpower failed me for years. Then a free book called *The Easy Peasy Way to Quit Porn* kept me off porn for almost a year. That book borrowed its method from Allen Carr, an Englishman who taught smokers to quit without a fight. I went back to the habit, because I didn't do what the book said. That's on me, not the book.
+Willpower failed me for years. Then a free book called [*The Easy Peasy Way to Quit Porn*](https://easypeasymethod.org/), by a writer who goes by Hackauthor², kept me off porn for almost a year. Credit where it's due: the Little Monster comes from that book, and so does the heart of this method. That book borrowed its method from Allen Carr, an Englishman who taught smokers to quit without a fight. I went back to the habit, because I didn't do what the book said. That's on me, not the book.
 
 I wanted a book like it that went past porn to lust itself. I couldn't find one. So I made this one, for one reader. Me.
 
@@ -44,9 +50,9 @@ That's enough about me.
 
 ## If you believe, and if you don't {-}
 
-The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you. When you hear God or sin mentioned, don't swallow it whole. Weigh it against your own nights.
+The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you, and weigh every word against your own nights.
 
-If you're a Christian, hear one verse early. Romans is a letter in the New Testament. Chapter eight, verse one, opens with these words: "There is therefore now no condemnation to those who are in Christ Jesus." In plain words, God isn't out to crush a man who trusts Jesus. That's mercy, not permission. When this book says "sin", it's telling you the truth. It isn't beating you.
+If you're a Christian, hold on to one verse from Romans, a letter in the New Testament: "There is therefore now no condemnation to those who are in Christ Jesus." God isn't out to crush a man who trusts Jesus. When this book says "sin", it's telling you the truth, not beating you.
 
 One question before you go on. If the Little Monster does nothing for you, why has every try at throwing him out failed?
 
@@ -57,3 +63,5 @@ One question before you go on. If the Little Monster does nothing for you, why h
 <!-- 2026-12-02 ONE GESTALT: 'When the devil turns up, call him the Liar' cut; the Introduction now meets the devil and gives that line in place. -->
 
 <!-- 2026-12-02 SERMON-NOTES PANEL (four cold lenses; reports who-A..D.md in /mnt/project-files/editorial/gestalt/review/). Sedative no longer reads as a benefit; the paid woman named as a person; Romans 8:1 glossed ('mercy, not permission'); closing line restates who the Little Monster is; 'cured' became 'free', 'clean' became 'off porn'. FLAGGED FOR JAMES, not changed: three lenses want one line saying where the narrator stands today (not free yet), since a cold reader assumes the author is cured. -->
+
+<!-- 2026-12-04 (Author): James asked for his first-person bio here in his order (overrides the old "not about James" rule for this chapter): not-an-authority/minefield-map opening, three girlfriends, a fiancée and a wife; apps and count; obsession and thirteen ways; dating cost, paying for sex with the Liar's lines; no enjoyment, emptiness. EasyPeasy now linked and credited (Hackauthor², as in attribution.md). Romans 8:1 paragraph shortened. -->

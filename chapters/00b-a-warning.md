@@ -2,11 +2,13 @@
 
 # The Button {#a-warning}
 
-It sits on the nightstand, an arm's length from the man with the phone.
+It sits on the nightstand, an arm's length from the man with the phone. Big and red, like the eject button in a fighter jet.
 
 ![](images/illustrations/button-on-the-nightstand.png){.illustration width=80%}
 
-Press it, and the man wakes up tomorrow as someone who never started. No porn. No hand. No pipsqueak upstairs banging on the floor. The pest is gone, like he was never there.
+Press it, and a spring goes off upstairs. The Little Monster's bed turns out to be an ejection seat. The roof of the back room pops open, and the pest shoots out into the night, plate and all. He sails over the yard, right past the Liar under the window, over the rooftops and the trees, until he's a dot, and then nothing.
+
+The man wakes up tomorrow as someone who never started. No porn. No hand. No banging on the floor. Down in the yard, the Liar's jaw drops. The pest is gone, like he was never there.
 
 Would the man press it? He'd break the nightstand. So would you.
 
@@ -16,13 +18,13 @@ Now ask why. Would you press a button to have never tasted steak? To have never 
 
 So part of you already knows. The pest doesn't belong up there.
 
-There's no button. You don't need one. One plain No does the same job, and you'll be glad to say it near the end of this book.
+Here's the good news. You have a button. It's one plain No, said out loud to the voice under the window, near the end of this book. Say it, and you'll carry him out the front door with nothing left to come back for. It sends him just as far as any spring, and you'll be glad to press it.
 
 ## A trap, not a choice {-}
 
 So how did the pest get in? Nobody invited him. No boy sits down and chooses fifteen years of this. Curiosity started it. Puberty helped. For most of us, porn did the rest.
 
-Sure, you choose each time. You lock the door. You pick up the phone. But you never chose the habit. It's a trap. You walked into it as a boy, and the bait was your own body.
+Sure, you choose each time. You lock the door. You pick up the phone. But you never chose the habit. It's a trap. You walked into it as a boy, and the bait was your own body. The Liar has been minding that trap ever since.
 
 Here's what gives the trap away. No man in it wants his son in it.
 
@@ -44,17 +46,35 @@ Some men don't make it to day three. A nineteen-year-old from a strict Christian
 
 ## What brings you back {-}
 
-It isn't desire. It's fear. The voice has you afraid of what life would be like without it.
+It isn't desire. It's fear.
 
-Picture that life. What do you see?
+There's an old saying that FEAR stands for False Evidence Appearing Real. That's the Liar's whole game. He can't drag you up the stairs, so he scares you up them.
+
+- You're afraid of what happens if you stop feeding him.
+- You're afraid his tantrums will only get worse.
+- You're afraid the Liar's lies aren't lies after all. That without lust, life loses its meaning. That a life without emptying yourself into a tissue, over pixels of women who'd never give you the time of day, isn't worth living.
+
+Picture that life without him. What do you see?
 
 Most men see the same thing. They see themselves awake at one, at two, at three, with the banging going on and on overhead. They see a brutal day with nothing waiting at the end of it. They see a Friday night alone on the couch, with nothing to reach for. And they see that going on until they're eighty.
 
-The same voice painted that picture for you. And the picture's wrong. Banging that never gets an answer dies down. It takes a while, but a starved pest can't bang forever.
+That's the false evidence. The Liar painted that picture and hung it on your wall, and the picture's wrong. Banging that never gets an answer dies down. It takes a while, but a starved pest can't bang forever.
+
+## It hasn't run out {-}
 
 If you've tried and failed a hundred times, the picture looks proven. One man wrote that he had failed so often he sometimes wondered whether God's grace for him had run out. Grace means kindness you haven't earned.
 
-It hasn't run out. Jesus told a story about a man who failed that badly. It's the one people call the prodigal son, and you don't have to believe to follow it. A son blew his whole inheritance and ended up feeding pigs, so hungry he eyed their slop. In that pigsty he came to himself. He got up and started home. While he was still a long way off, his father ran down the road to meet him.
+It hasn't run out. Jesus told a story about a man who failed that badly. People call it the prodigal son, which means the son who threw everything away. You don't have to believe to follow it.
+
+A young man went to his father and asked for his share of the family money early, as good as saying he wished the old man were dead. His father gave it to him. The son went off to a far country and blew every cent on wild living.
+
+Then a famine hit. The only work he could find was feeding a farmer's pigs, and he got so hungry he eyed their slop. Nobody gave him any.
+
+In that pigsty he came to himself. He thought, *My father's hired men eat better than this.* So he got up and started home, rehearsing a speech on the way. *I'm not fit to be called your son. Take me on as a hired hand.*
+
+While he was still a long way off, his father saw him. The old man ran down the road, threw his arms around him and kissed him. The son started his speech, and his father cut him off. He called for the best robe, a ring for his finger, sandals for his feet and a feast. This son of mine was dead, he said, and he's alive again.
+
+That son was feeding pigs. You've been feeding a pest. Same road home.
 
 You're not a hopeless case. Every streak you ever held, three days or ninety, shows you can stop. Losing it shows stopping was never the problem. The voice's lie was, and the fear it planted.
 
@@ -62,7 +82,7 @@ You're not a hopeless case. Every streak you ever held, three days or ninety, sh
 
 Fear is what keeps you here, so this book won't add any. No horror stories about your hormones or your hairline. Doctors say masturbation doesn't damage your body, and I won't argue with them. This book isn't about your body. If fear worked, you'd have stopped years ago.
 
-Nobody's selling superpowers either. No deeper voice, no glowing skin, no women turning their heads. You get something plainer. You get your evenings back, and your attention, and your word.
+Nobody's selling superpowers either. No deeper voice, no glowing skin, no women turning their heads. You get something plainer. You get your evenings back, and your attention, and your self-respect.
 
 One caution, and it's not a scare. A book isn't a doctor, and nobody has tested this method in a clinic. If you have thoughts of harming yourself, if this began with something done to you as a child, or if your urges frighten you or pull you toward anything illegal, see a doctor or a counselor now, and read this book with their help. You're not beyond help.
 
@@ -72,9 +92,9 @@ So read on, and question everything, this book included. Start with one question
 
 Here's the worst that can happen. You finish the book, shrug, and go on as before. You're out five hours.
 
-The fear may grow for a chapter or two. Some men put the book down halfway, because they sense that if they keep reading, they'll have to stop. Don't be one of them. That flutter is only the old lies. A liar gets nervous when somebody checks his story.
+The fear may grow for a chapter or two. Some men put the book down halfway, because they sense that if they keep reading, they'll have to stop. Don't be one of them. That flutter is only false evidence. Out under the window, the Liar is getting nervous, because somebody's finally checking his story.
 
-So how do you throw the pest out? It starts with the strangest promise anyone has made you about this.
+So go back to the man in the bed, with the button an arm's length away. How does he get to press it? It starts with the strangest promise anyone has made you about this.
 
 It will be easy.
 
@@ -110,3 +130,5 @@ It will be easy.
 
 <!-- 2026-12-02 (James: everything is your call): the middle no longer re-covers the Introduction. Cut: the two-lie list ('I'll go crazy if I don't', 'That's just how men are'), 'Each of those lies sends you up the stairs with a plate', 'The pest eats only what you carry up. Stop carrying', and 'You were handed a method that almost never works, and that method was the sword'. What's left moves forward: fear is what brings you back, and unanswered banging dies down. -->
 <!-- 2026-12-02 SERMON-NOTES PANEL (four cold lenses: Boss/Performer, Steady One/Pastor/Children, Analyst/Skeptic/Second-Language, Listener/Accuser; reports in /mnt/project-files/editorial/gestalt/review/). Fixes applied where two or more lenses agreed or the Pastor or Accuser flagged; see CHANGES in that folder. -->
+
+<!-- 2026-12-04 (Author): James's notes applied. Button rewritten as an ejection seat that launches the Little Monster; the real button is the No near the end, which carries him out the front door. FEAR = False Evidence Appearing Real added ("an old saying", origin unknown, so not attributed). New section "It hasn't run out" retells the prodigal son (Luke 15:11-32) in paraphrase, no quote marks. "your word" changed to "your self-respect". Ending ties back to the man in bed. -->

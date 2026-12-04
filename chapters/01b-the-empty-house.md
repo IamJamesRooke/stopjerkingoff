@@ -28,15 +28,19 @@ And the man ends up worse off than he was before it ever left. That's where the 
 
 You don't have to believe in spirits to know that house. Nobody's telling you an evil spirit lives in you. You know the house because you've lived in it. Swept clean, left empty, and worse off at the end.
 
-## Why he got back in {-}
+## Why the Little Monster came back {-}
 
 One detail in the story explains your Tuesday. The house got swept, but nothing new moved in.
 
 ![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
 
-You did the same, every time. You stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed it, and you kept the Little Monster's room made up, bed and all, door open.
+He came back because you never really kicked him out. You never really said no.
 
-Throw him out by force, and he doesn't go far. He sits on the front step and bangs on the door.
+You swept the floors, but you never cleared out his room. Look at it. His name is still on the door. You still collect his mail. All his things are right where he left them. You even left a mug of hot cocoa on his nightstand.
+
+Why would a man keep a room ready for a pest? Because he stopped the act and went on believing it gave him something. A comfort on a bad day. A way to get to sleep. So you missed him, and you kept his room the way he liked it.
+
+He's played this game before. He knows you love him. He knows you're not really mad. So he doesn't go far. He sulks on the front step and bangs on the door. All he needs is patience. Sooner or later you'll want the banging to stop more than you want him gone, and you'll let him in. It might take a few hours. It might take a few days, or a few weeks. But in the end you give in.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
@@ -76,7 +80,7 @@ That isn't weakness. It's the lie at work. You confess, resolve, fail, and go ar
 
 Now turn it around. If there's nothing good on the plate, there's nothing to give up. No benefits at all means no sacrifice at all. And with no sacrifice, you don't need willpower. You need the truth, the way you only needed one sniff of that milk.
 
-Force never freed you. The truth does. The lie goes out, and the truth takes its place: he never paid a dime of rent. Then there's no room kept ready, and nothing for him to come back to.
+Force never freed you. The truth does. The lie goes out, and the truth takes its place: he never paid a dime of rent. A man who sees that takes the name off the door. He sends the mail back and boxes up the pest's things. The cocoa goes down the sink, right after that milk. Then there's nothing for him to come back to.
 
 A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and a believer asks God in. If you don't believe, the plain part still holds: a room left empty doesn't stay empty. If you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out.
 
@@ -102,3 +106,5 @@ SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quote
 <!-- 2026-12-02 (James showed this chapter alone to a friend, who didn't know who the Little Monster was): three plain sentences after the first line say who he is, so the chapter stands on its own. -->
 
 <!-- 2026-12-02 UNTANGLED (James: 'something off... confusing with all the analogies'; approved plan 'Fix it'). One move: you threw him out and he came back because you kept his room ready, still believing he paid rent. Cut: 'your pest brings no friends' and the seven-spirits comparison; the 'Jesus stops there' flag (the made-up room is now plainly yours, not the story's). MOVED: 'A master, not a habit' (light switch, bondservant, the slave's week, comforter, pipsqueak king) and 'the Son makes you free' to the end of I Could Stop Any Time, where it answers 'this thing you can take or leave, and never leave'. -->
+
+<!-- 2026-12-04 (Author): James's note: "Why he got back in" renamed "Why the Little Monster came back"; you never really kicked him out (name on the door, his mail, his things, hot cocoa on the nightstand), he sulks on the step and you let him in. Ending now undoes that room. -->
