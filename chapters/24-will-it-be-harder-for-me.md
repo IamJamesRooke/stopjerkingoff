@@ -22,7 +22,7 @@ Look at what failed. Each time he tried to go without something he still wanted.
 
 "I've got an unusually high drive." "I've got an addictive personality." Christians have their own version. "This is my thorn. I'll carry it to the grave."
 
-That last man is borrowing from Paul, an early leader of the church. In a letter to the church in Corinth, Paul wrote of "a thorn in the flesh." A thorn is a sharp spike on a plant. Paul meant a lasting pain, and he never says what it was. He begged God three times to take it away. God answered, "My grace is sufficient for you." That's a promise, not a sentence. Nothing in the passage calls the thorn a sin he was told to keep.
+That last man is borrowing from Paul, an early leader of the church. In a letter to the church in Corinth, a city in Greece, Paul wrote of "a thorn in the flesh." A thorn is a sharp spike on a plant. Paul meant a lasting pain, and he never says what it was. He begged God three times to take it away. God answered, "My grace is sufficient for you." God didn't take the thorn away. He gave grace to carry it. Nothing in the passage calls the thorn a sin he was told to keep.
 
 Nobody is born needing this. You weren't lying in your crib plotting it. The trap catches a man. Then the Liar gives him a line to explain it, and it sounds like his own thought. "I'm just built this way."
 

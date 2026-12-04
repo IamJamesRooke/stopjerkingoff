@@ -2,11 +2,9 @@
 
 *What if the banging never stops?*
 
-The banging stops. You haven't said your No yet, so take this as a look ahead. Here's one man's first week after his.
+The banging stops. Here's one man's first week after his last time.
 
 ## The man on the couch, week one {-}
-
-Take the man on the couch, the week after his last time.
 
 Monday he gets into bed and the old cue goes off on schedule, like a bell. He lies there. It's a little like wanting to sneeze. He doesn't argue with it and he doesn't answer it. Twenty minutes later he's asleep.
 
@@ -14,7 +12,7 @@ Monday he gets into bed and the old cue goes off on schedule, like a bell. He li
 
 Tuesday is nothing at all. He's almost offended.
 
-Wednesday he wakes up hard, and the old thought arrives with the alarm. He gets up and starts the coffee. By the time it's ready, the thought's gone.
+Wednesday he wakes up aroused, and the old thought arrives with the alarm. He gets up and starts the coffee. By the time it's ready, the thought's gone.
 
 Thursday is a bad day at work, the kind he used to carry home and settle behind a locked door. He carries it home. At eleven it's still a bad day, and no worse than it would've been. He goes to bed annoyed and wakes up fine, with nothing to delete.
 
@@ -36,13 +34,13 @@ Men on the Willpower Method get through this part too. The itch isn't what bring
 
 ## The turn signal and the wipers {-}
 
-For years you've answered the itch at set times and in set places, so the places themselves now set the banging off: the bed, the shower, the empty home, the phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep setting him off too. It doesn't stop selling because you stopped buying. The bell rings like this.
+For years you've answered the itch at set times and in set places, so the places themselves now set the banging off: the bed, the shower, the empty home, the phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep setting off the banging too. It doesn't stop selling because you stopped buying. Here's how the bell sounds.
 
 - "I'm in bed."
-- "I've woken up hard."
+- "I've just woken up."
 - "Everyone's out."
 
-Borrow your brother's truck, where the turn signal sits where your wipers are. You know that perfectly well, and for two weeks you still switch on the wipers at every corner.
+Say you borrow your brother's truck. His turn signal sits where your wipers are. You know that perfectly well, and for two weeks you still switch on the wipers at every corner.
 
 ![](images/illustrations/first-weeks-wipers.png){.illustration width=80%}
 
@@ -50,7 +48,7 @@ Nothing's wrong with you or the car. It's an old groove, and it wears out fast i
 
 A recovery coach found out how little a cue can do when it's left alone. An urge hit him as he walked home from the gym. He didn't argue with it and he didn't obey it, and by the time he got home it had passed. His whole method is to do nothing. The urge, he says, "fades after maybe a minute or two."
 
-Two men make the bell louder. The willpower man thinks he's lost something, so every ring reminds him of it. The man who quit because the internet promised him superpowers checks himself every morning, so every stray thought looks like failure. Leave the bell alone, and it wears out.
+Two men make the bell louder. The willpower man thinks he's lost something, so every ring reminds him of it. The man who quit for the superpowers he read about online checks himself every morning, so every stray thought looks like failure. Leave the bell alone, and it wears out.
 
 ## "When does it go for good?" {-}
 
@@ -60,7 +58,7 @@ It takes a few weeks. Nobody can give you the day, and you don't need it. Don't 
 
 If a twinge comes and you're a praying man, pray. If you're not, say "I'm free" and get on with your day. Each bell is fainter than the last.
 
-All but one. That one can ring years from now, and it rings loud.
+All but one. That one can ring years from now, on the worst night you've had, and it sounds perfectly reasonable.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'What if the banging never stops?' Kept, with the reader's lie added at the top and the epigraph removed (it is saved in PARKING.md). Takes 'When does the urge go for good?' from Questions Men Ask. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
