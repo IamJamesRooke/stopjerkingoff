@@ -22,11 +22,11 @@ Picture a runner on a track with a row of hurdles. He clears ten and clips the e
 
 Don't shrug it off, though. You fed the Little Monster, and your conscience knows it. Porn, the hand, a message to a woman you shouldn't be writing to. They all feed the pet. So expect him to bang again for a few days. That's hunger, and nothing more. He starves and goes out the same way he did before.
 
-A bed is heavier, because now another person is hurt. It ends today. You owe that woman the truth. If you're married, you owe your wife the whole truth as well, and that's too heavy to carry alone. Bring in a pastor or a counselor.
+Sex with a woman who isn't your wife is heavier, because now another person is hurt. It ends today. You owe that woman the truth. If you're married, you owe your wife the whole truth as well, and that's too heavy to carry alone. Bring in a pastor or a counselor.
 
 Whatever it was, do three things, in this order.
 
-**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you don't pray, say it plainly to the friend you told. And if you're married, don't start a new secret. Ask your wife how much she wants to be told. Then tell her that much, every time.
+**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you don't pray, say it plainly to a friend you trust. And if you're married, don't start a new secret. Tell her the truth. If you're unsure how much detail, ask a pastor or counselor first, and never tell her less than the truth.
 
 ![](images/illustrations/falls-seven-rises.png){.illustration width=80%}
 
@@ -34,7 +34,7 @@ Whatever it was, do three things, in this order.
 
 ![](images/illustrations/may-as-well.png){.illustration width=80%}
 
-**Last, find the lie that crept back.** The lesson of a slip is never "try harder". A fall doesn't prove you're the one broken man this book can't reach. It proves one lie got back in. Somewhere you started believing again that the habit had something in it for you. It's a glass of bleach, and nobody mourns a glass of bleach. Maybe you doubted, or you waited. Maybe you kept a substitute, tested yourself, or left a way back. Nothing you learned has been unlearned. Find the gap and close it. Your No still stands. You broke it. You didn't cancel it. Stand on it again, and be glad again.
+**Last, find the lie that crept back.** The lesson of a slip is never "try harder". A fall doesn't prove you're the one broken man this book can't reach. It proves one lie got back in. Somewhere you started believing again that the habit had something in it for you. It never did. The habit is a glass of bleach, and nobody mourns a glass of bleach. Maybe you doubted, or you waited. Maybe you kept a substitute, tested yourself, or left a way back. Nothing you learned has been unlearned. Find the gap and close it. Your No still stands. You broke it. You didn't cancel it. Stand on it again, and be glad again.
 
 ## The lies that follow a slip {-}
 
@@ -169,3 +169,5 @@ That's everything you need for yourself. The last job is for somebody else.
 <!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-04 MOVING WINDOW 54 (nine readers): the bleach callback now says what it stands for ('The habit is a glass of bleach'); 'the friend you told' (never set up) now 'a friend you trust'; 'A bed is heavier' (euphemism) said plainly; 'Ask your wife how much she wants to be told' (heard as permission for half-truths, against 'the whole truth' above) now 'Tell her the truth ... never less than the truth', with a pastor or counselor for the detail. -->
