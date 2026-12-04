@@ -4,14 +4,14 @@
 
 It is. The whole method is two instructions.
 
-1. **Decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. You'll say it as one No, out loud.**
+1. **Decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. When your day comes, you'll say it as one No, out loud.**
 2. **Don't mope about it. Be glad.**
 
 Thinking means the movie you choose to run in your head. A thought that turns up uninvited isn't on the list.
 
 "Then why all these chapters? Why not say so on page one?"
 
-Because you've done the first one before.
+Because you've tried deciding before.
 
 ## The old loop {-}
 
@@ -23,7 +23,7 @@ Confess, resolve, fail. Confess, resolve, fail.
 
 It never held, and now you know why. The confessing wasn't the fault. The resolve was. A man can't stay glad about losing something he still treasures. He mopes, the moping turns to craving, and the craving wins.
 
-That belief in the treasure was the Liar's whole act. The act had to come down, lie by lie, before a decision like this could hold. You're not giving up a treasure. You're refusing to go back for nothing.
+That belief in the treasure was the Liar's whole trick. The trick had to be seen through, lie by lie, before a decision like this could hold. You're not giving up a treasure. You're done carrying the plate up the stairs for nothing.
 
 That's why this book has asked no vow of you. The old vow was a promise to go without. This decision comes when you no longer want what you're leaving.
 
@@ -33,7 +33,7 @@ Take a man on a couch, his phone face down on the cushion. Here's how it ends fo
 
 He's spent years in the loop. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old flatness.
 
-One night he sets the phone face down on the nightstand and knows it was the last time. It isn't a vow. He's seeing what's true.
+One night he leaves the phone face down on the cushion, gets up, and knows it was the last time. It isn't a vow. He's seeing what's true.
 
 ![](images/illustrations/easy-way-face-down.png){.illustration width=80%}
 
@@ -45,7 +45,7 @@ So when your turn comes, make the decision certain and final. Don't hope you've 
 
 ## Free from the first day {-}
 
-The moment you say your No, you're already a man who doesn't do it. You don't become him later, once the Little Monster has starved quiet. You're him in that moment.
+On the day you say your No, you're already a man who doesn't do it. You don't become him later, once the Little Monster has starved quiet. You're him in that moment.
 
 So don't wait for the itch to fade before you let yourself be happy. Go outside. Eat a real dinner. Laugh at something.
 
@@ -53,11 +53,11 @@ So don't wait for the itch to fade before you let yourself be happy. Go outside.
 
 ## Why glad {-}
 
-The Bible has older names for the two instructions. Deciding is repentance. The Greek word behind it doesn't mean feeling terrible. It means a change of mind. You turn around and walk the other way, back toward God. Being glad is receiving grace. A forgiven man acts like a forgiven man.
+The Bible has older names for the two instructions. Deciding is repentance. The Greek word behind it doesn't mean feeling terrible. It means a change of mind. You turn around and walk the other way, back toward God. Being glad is receiving grace, a gift you didn't earn. A forgiven man acts like a forgiven man.
 
-Guilt sets up the next fall. The man who decides and then spends three weeks feeling filthy is moping in religious clothes, and he ends up back in the trap.
+Guilt sets up the next fall. The man who decides and then spends three weeks feeling filthy is still moping, only with a Bible in his hand, and he ends up back in the trap.
 
-The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say he might. That's for the man walking out. It's no pass for the man planning tomorrow night.
+The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say God might. That's for the man walking out. It's no pass for the man planning tomorrow night.
 
 One man spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. He turned it around in one sentence. "Our motive for repentance is the fact that God is good. Not the fact that you are bad."
 
@@ -69,15 +69,15 @@ And you can't order yourself to feel glad about losing something you value. You 
 
 ## Two warnings {-}
 
-**Don't say your No yet.** The final No has its own day, at the final step. A vow made on the strength of one good chapter is how the old vows were made.
+**Don't say your No yet.** Say it once you've seen through every lie, at the final step. A vow made on the strength of one good chapter is how the old vows were made.
 
-That isn't the Liar's "not tonight, anyway." It isn't a night off either. You can turn around tonight. If you pray, confess tonight and be forgiven tonight. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that hurts another person stops today. Only the spoken No waits for its day.
+That isn't a night off. Turn around tonight. If you pray, confess and be forgiven now. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that hurts another person stops today. Only the spoken No waits for its day, and the wait is no license to feed the pest until then.
 
-**Don't brace for the first weeks.** The Little Monster takes a few weeks to starve. That doesn't mean a few weeks of suffering.
+**Don't brace for the first weeks.** Starving the Little Monster doesn't mean weeks of suffering.
 
 Here's what makes this decision hold. It isn't guilt, and it isn't grit. It's that you've seen the trap for what it is.
 
-What will the first weeks actually feel like?
+So what does it feel like once the plate stops going up?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'It can't be that simple.' Retitled from The Easy Way to Stop, which sounded like chapter 2 by ear. Names the confess, resolve, fail loop. Parked: the epigraph (the verse is quoted in place), 'A man who can be trusted' and Chalmers (A City Without Walls owns the hard sentence), Romans 8:1, 'JESUS DID IT!', the Kanojia guilt line, the recovery writer's identity line. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -123,3 +123,5 @@ What will the first weeks actually feel like?
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. 'asked no vow of you until the end' said the end is a vow (The Final Step says a plain No, no oath); now 'has asked no vow of you'. The man's spoken 'last time' gets one sentence saying it is a report, not a vow ('Like it or not' kept, still flagged). 'The Greek word behind it'; repentance turns 'back toward God' (inside the paragraph labeled as the Bible's names). 'this one' is now 'this decision'. -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-04 MOVING WINDOW 43 (ten readers): decide-now vs No-later untangled: instruction 1 says 'When your day comes'; 'On the day you say your No'; the warning says 'Say it once you've seen through every lie, at the final step'; the tonight paragraph cut to one 'tonight' with a guard ('no license to feed the pest'); the Liar's-not-tonight line added in w42 cut (confused readers). 'done the first one' now 'tried deciding'; 'act' now 'trick'; 'refusing to go back' now the plate and stairs; couch man stays on the couch (cushion, not nightstand); grace glossed; 'moping in religious clothes' now 'with a Bible in his hand'; 'he might' now 'God might'; 'few weeks to starve' left to The First Weeks; hook no longer names the next title. Repentance quote flagged by all ten is sourced (Brother Zeke, notes above). Joins: The First Weeks (no No-yet repeat, couch line cut, 'woken up hard' plain, 'him' fixed, truck sentence split, last line no longer contradicts 'fainter', hook leads to Isn't It Marvelous?); Will It Be Harder for Me? (Corinth placed; thorn not removed, grace to carry it). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
