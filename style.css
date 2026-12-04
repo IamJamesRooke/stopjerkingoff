@@ -459,10 +459,22 @@ img.illustration {
   margin: 1.6em auto;
   border-radius: 14px;
 }
-/* On a wide screen the hero breaks out of the 700px text column, so the cover can be big enough to read. */
-@media (min-width: 1100px) {
-  .book .book-body .page-inner section.normal .home-hero {
-    width: min(1040px, calc(100vw - 380px));
-    position: relative; left: 50%; transform: translateX(-50%);
+/* On a wide screen the hero breaks out of the 700px text column, so the cover can be big enough to read.
+   gitbook clips section.normal (overflow: hidden), so that clip is lifted on the homepage only,
+   and the breakout runs only in browsers that understand :has(); others keep the plain column. */
+@supports selector(:has(a)) {
+  .book .book-body .page-wrapper .page-inner section.normal:has(.home-hero) { overflow: visible; }
+  @media (min-width: 1100px) {
+    .book .book-body .page-inner section.normal .home-hero {
+      width: min(1040px, calc(100vw - 440px));
+      position: relative; left: 50%; transform: translateX(-50%);
+    }
   }
+}
+/* Never taller than the screen: the cover's width follows the window height too (cover is 1600x2560). */
+.book .book-body .page-wrapper .page-inner section.normal .home-hero img.home-cover {
+  width: min(clamp(280px, 30vw, 440px), calc((100vh - 120px) * 0.625));
+}
+@media (max-width: 700px) {
+  .book .book-body .page-wrapper .page-inner section.normal .home-hero img.home-cover { width: min(340px, 82vw); }
 }
