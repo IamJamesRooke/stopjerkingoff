@@ -30,6 +30,8 @@ Once you see it, you see how ridiculous you look: a grown man pinching himself a
 
 But the Liar didn't tell you one lie. He has one for every night of the week. That's why this is a whole book and not a page. It catches him in each lie and takes them apart one at a time.
 
+![](images/illustrations/easy-method-lies-crossed-out.png){.illustration width=80%}
+
 ## Why the normal way is so hard {-}
 
 The normal way never looks. It makes a list. You write down what the habit costs you. The guilt. The bleary mornings. The Saturdays that vanished. The prayers that bounce off the ceiling. Then you make yourself a promise.

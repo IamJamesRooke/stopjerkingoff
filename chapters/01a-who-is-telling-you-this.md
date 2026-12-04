@@ -4,6 +4,8 @@ This book is about you. But "no benefits at all" is a big claim, so here's how I
 
 I'm not writing as an authority, looking down at you from the top of the hill. I'm writing as a man whose lust wrecked everything that mattered to him. This is the book I wish I'd had as a teenager, before I ever stepped into this minefield. If you're reading it, you're already in the minefield. So here's the map I followed out.
 
+![](images/illustrations/who-map-through-the-minefield.png){.illustration width=80%}
+
 I was the awkward boy who couldn't talk to girls. At sixteen I found masturbation, and it became my drug. At twenty-one I got fast internet, and the porn came with it.
 
 When I got my first girlfriend, my body wouldn't respond to her. It had been trained on a screen. A real woman was in my bed, and I kept watching porn.
@@ -53,6 +55,8 @@ That's enough about me.
 The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you, and weigh every word against your own nights.
 
 If you're a Christian, hold on to one verse from Romans, a letter in the New Testament: "There is therefore now no condemnation to those who are in Christ Jesus." God isn't out to crush a man who trusts Jesus. When this book says "sin", it's telling you the truth, not beating you.
+
+![](images/illustrations/who-romans-8-1.png){.illustration width=80%}
 
 One question before you go on. If the Little Monster does nothing for you, why has every try at throwing him out failed?
 
