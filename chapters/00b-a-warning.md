@@ -20,7 +20,7 @@ Now ask why. Would you press a button to have never tasted steak? To have never 
 
 So part of you already knows. The pest doesn't belong up there.
 
-Here's the good news. You have a button. It's one plain No, said out loud to the voice under the window, near the end of this book. Say it, and you'll carry him out the front door with nothing left to come back for. It sends him just as far as any spring, and you'll be glad to press it.
+Here's the good news. You have a button. It's one plain No, said out loud to the voice under the window, near the end of this book. Say it, and you'll carry him out the front door with nothing left to come back for. It does the same job as any spring, and you'll be glad to press it.
 
 ## A trap, not a choice {-}
 
@@ -50,15 +50,15 @@ Some men don't make it to day three. A nineteen-year-old from a strict Christian
 
 It isn't desire. It's fear.
 
-There's an old saying that FEAR stands for False Evidence Appearing Real. That's the Liar's whole game. He can't drag you up the stairs, so he scares you up them.
+There's an old saying that fear stands for four words: False Evidence Appearing Real. That's the Liar's whole game. He can't drag you up the stairs, so he scares you up them.
 
 - You're afraid of what happens if you stop feeding him.
 - You're afraid his tantrums will only get worse.
-- You're afraid the Liar's lies aren't lies after all. That without lust, life loses its meaning. That a life without emptying yourself into a tissue, over pixels of women who'd never give you the time of day, isn't worth living.
+- You're afraid the Liar's lies aren't lies after all. That without lust, life loses its meaning. That a life without a screen and a tissue isn't worth living.
 
 Picture that life without him. What do you see?
 
-Most men see the same thing. They see themselves awake at one, at two, at three, with the banging going on and on overhead. They see a brutal day with nothing waiting at the end of it. They see a Friday night alone on the couch, with nothing to reach for. And they see that going on until they're eighty.
+You probably see what most men see. They see themselves awake at one, at two, at three, with the banging going on and on overhead. They see a brutal day with nothing waiting at the end of it. They see a Friday night alone on the couch, with nothing to reach for. And they see that going on until they're eighty.
 
 That's the false evidence. The Liar painted that picture and hung it on your wall, and the picture's wrong. Banging that never gets an answer dies down. It takes a while, but a starved pest can't bang forever.
 
@@ -68,15 +68,15 @@ That's the false evidence. The Liar painted that picture and hung it on your wal
 
 If you've tried and failed a hundred times, the picture looks proven. One man wrote that he had failed so often he sometimes wondered whether God's grace for him had run out. Grace means kindness you haven't earned.
 
-It hasn't run out. Jesus told a story about a man who failed that badly. People call it the prodigal son, which means the son who threw everything away. You don't have to believe to follow it.
+It hasn't run out. Jesus told a story about a man who failed that badly. It's in the book of Luke, in the Bible. People call it the prodigal son, which means the son who threw everything away. You don't have to believe to follow it.
 
-A young man went to his father and asked for his share of the family money early, as good as saying he wished the old man were dead. His father gave it to him. The son went off to a far country and blew every cent on wild living.
+A young man went to his father and asked for his share of the family money early, which in that culture was close to saying he wished the old man were dead. His father gave it to him. The son went off to a far country and wasted every cent on wild living.
 
 Then a famine hit. The only work he could find was feeding a farmer's pigs, and he got so hungry he eyed their slop. Nobody gave him any.
 
-In that pigsty he came to himself. He thought, *My father's hired men eat better than this.* So he got up and started home, rehearsing a speech on the way. *I'm not fit to be called your son. Take me on as a hired hand.*
+In that pigsty he came to his senses. He thought, *My father's hired men eat better than this.* So he got up and started home, rehearsing a speech on the way. *I'm not fit to be called your son. Take me on as a hired hand.*
 
-While he was still a long way off, his father saw him. The old man ran down the road, threw his arms around him and kissed him. The son started his speech, and his father cut him off. He called for the best robe, a ring for his finger, sandals for his feet and a feast. This son of mine was dead, he said, and he's alive again.
+While he was still a long way off, his father saw him, and his heart went out to him. The old man ran down the road, threw his arms around him and kissed him. The son started his speech, and his father cut him off. He called for the best robe, a ring for his finger, sandals for his feet and a feast. This son of mine was dead, he said, and he's alive again.
 
 ![](images/illustrations/button-father-runs.png){.illustration width=80%}
 
@@ -86,7 +86,7 @@ You're not a hopeless case. Every streak you ever held, three days or ninety, sh
 
 ## No scares, no superpowers {-}
 
-Fear is what keeps you here, so this book won't add any. No horror stories about your hormones or your hairline. Doctors say masturbation doesn't damage your body, and I won't argue with them. This book isn't about your body. If fear worked, you'd have stopped years ago.
+Fear is what keeps you here, so this book won't add any. No horror stories about your hormones or your hairline. Doctors generally agree masturbation doesn't damage your body, and I won't argue with them. This book isn't about your body. If fear worked, you'd have stopped years ago.
 
 Nobody's selling superpowers either. No deeper voice, no glowing skin, no women turning their heads. You get something plainer. You get your evenings back, and your attention, and your self-respect.
 

@@ -8,7 +8,7 @@ Never again.
 
 He means it. He always means it.
 
-Nothing in him is broken. He's been lied to, and a lie can be seen through.
+Nothing in him is defective. He's been lied to, and a lie can be seen through.
 
 Everybody tells him it's normal. Nobody tells him why a normal thing leaves him staring at the ceiling.
 
@@ -26,7 +26,7 @@ There is no dragon.
 
 ## What you're really fighting {-}
 
-That overwhelming urge when temptation hits? That faint, fidgety itch, that craving? It's no dragon. It's a little monster. He isn't real. He's that craving, and his name is the Little Monster.
+That overwhelming urge when temptation hits? That faint, fidgety itch, that craving? It's no dragon. It's a little monster. He isn't a real creature. He's a picture of that craving, and his name is the Little Monster.
 
 Your head is a house. Up in the back room lurks the Little Monster. A scrawny pipsqueak, the size of a house cat, who reeks like cheese left to rot in a car in midsummer. This pest has never paid a dime of rent. He doesn't even buy his own food, because you're the one who feeds him.
 
@@ -96,21 +96,21 @@ The world sells them. You repeat them, and you add a few of your own. But somebo
 
 He's out in the yard, under your window. He has no key to your house and no hands in it. All he's got is a voice.
 
-So he throws his voice. Picture a ventriloquist on stage, with a puppet on his knee. The man talks without moving his lips, and the puppet seems to speak. That's the trick he plays on you. His voice comes up through your window and lands in your head, sounding just like you. It says, *Go on. You've earned it. Just tonight.*
+So he throws his voice. Picture a ventriloquist on stage, with a puppet on his knee. The man talks without moving his lips, and the voice seems to come from somewhere else. That's the trick the Liar plays on you. His voice comes up through your window and lands in your head, sounding just like you. It says, *Go on. You've earned it. Just tonight.*
 
-And he's nothing to look at. He's a soft, flabby slob in a T-shirt two sizes too small, his gut hanging out the bottom, orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the scariest thing about him.
+And he's nothing to look at. He's a soft, flabby slob in a T-shirt two sizes too small, with his gut hanging out the bottom. He's got orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the scariest thing about him.
 
 ![](images/illustrations/intro-voice-under-the-window.png){.illustration width=80%}
 
-He goes by a few names. The Bible calls him Satan, which is Hebrew for the adversary, or the accuser. It calls him the devil, from the Greek word for a slanderer. Jesus called him a liar and the father of lies, so this book calls him the Liar.
+He goes by a few names. The Bible calls him Satan, a Hebrew word that means the accuser. It calls him the devil, from a Greek word for a slanderer. In the Gospel of John, Jesus called him a liar and the father of lies. So this book calls him the Liar.
 
 The Liar writes the first draft. You sign it.
 
-Don't believe in a devil? The name still fits. The lies are real either way, and somebody gets paid every time you believe one.
+Don't believe in a devil? The name still fits. The lies are real either way. You didn't make up a single one of them. An ad said it first, or a buddy, or a website that gets paid every time you believe it.
 
 Don't be scared of him, either. He's a cheap act. All he can do is talk. Look out the window, and you'll catch his lips moving.
 
-And the pipsqueak upstairs? He's your own itch. The Liar didn't make him. He just keeps him as a pet. The Liar can't even feed his own pet. He has to talk you into it.
+And the pipsqueak upstairs? He's your own itch. The Liar didn't make the pest. He just keeps him as a pet. He can't even feed his own pet, so he has to talk you into it.
 
 The pet bangs. The Liar talks. You carry the plate.
 
@@ -120,9 +120,7 @@ That last part is on you, and it's the best news in this book. The plate has onl
 
 That's why trying harder never worked. Most methods take the pest for a dragon. They hand you a sword and shove you up the stairs. The filter, the cold shower, the streak counter: all swords. So there you stand in the doorway, blade shaking, facing a thing you still half believe you need. No man swings hard at that.
 
-Even when you do force him out, you leave his room made up. He waits on the front step, and by some tired Tuesday he's back upstairs, hungrier than before.
-
-This book hands you no sword. It catches the old liar's lips moving, one lie at a time, until you see the Little Monster has nothing you want. A man who sees that doesn't need willpower. It takes no willpower to walk past a bowl of dog food. That man just stops carrying dinner up the stairs.
+This book hands you no sword. It catches the Liar's lips moving, one lie at a time, until you see the Little Monster has nothing you want. A man who sees that doesn't need willpower. It takes no willpower to walk past a bowl of dog food. That man just stops carrying dinner up the stairs.
 
 Save your grit for something that deserves it. There are things to build and children to raise. This is a pest in a back room. Throw him out, and go build something.
 
@@ -136,11 +134,11 @@ Until then, two rules.
 
 **First, don't try to quit.** Make no vows. Start no streaks. Don't cut down. You've done all that before, and here you are. You'll quit once, for good, when you see he has nothing you want. So call off the war.
 
-You don't have to fight him while you read. When he bangs and you go up, go up with your eyes open. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it. You're waiting on a dirty, sulking little freeloader, and he's treating you like his slave. And listen for the sentence that sent you up the stairs. Whose voice was that?
+You don't have to fight him while you read. When he bangs and you go up, go up with your eyes open. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it, and don't call it a reward. You're waiting on a dirty, sulking little freeloader, and he's treating you like his slave. And listen for the sentence that sent you up the stairs. Whose voice was that?
 
 That's not an order. One thing can't wait, though. Anything that hurts another person stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law.
 
-If you're married, that covers every woman who isn't your wife: the flirting, the texts, the meeting up. And don't tell yourself the rest is harmless to her. It isn't. You'll deal with it near the end of this book, and you'll tell her.
+If you're married, that covers every woman who isn't your wife: the flirting, the texts, the meeting up. And don't tell yourself the rest is harmless to her. It isn't. Near the end of this book, you'll tell her, with a counselor's help if you can get it.
 
 Nobody's telling you to sin. If you want to turn around tonight, nothing in this book stops you. If you've already stopped, stay stopped, and if you've deleted something, leave it deleted. If you pray, keep praying. God isn't waiting for you to clean up first.
 

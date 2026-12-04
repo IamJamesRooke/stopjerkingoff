@@ -2,7 +2,7 @@
 
 Easy? You've quit before. You remember how it went. You clenched your jaw and crossed days off the calendar, and one night the count went back to zero.
 
-That's the normal way. It drops you at the foot of a mountain and drags you up by the collar, craving the whole climb and sure you've been robbed.
+That's the normal way. It's a fight from the first day to the last. You crave the whole time, and you're sure you've been robbed.
 
 ![](images/illustrations/easy-method-foot-of-the-mountain.png){.illustration width=80%}
 
@@ -24,7 +24,7 @@ Picture a man who wears shoes two sizes too small, all day, for the joy of yanki
 
 ![](images/illustrations/easy-method-tight-shoes.png){.illustration width=80%}
 
-That's one lie, seen as it is. Did seeing it take any willpower?
+Yet that's exactly what the voice under the window sells you. *You've earned it,* he says, and he means the pinch stopping. That's one lie, seen as it is. Did seeing it take any willpower?
 
 Once you see it, you see how ridiculous you look: a grown man pinching himself all day for the pleasure of the pinch stopping. Then a plain thought shows up on its own. *This is stupid. Why am I doing this?* A man who thinks that doesn't have to drag himself away. He stops, the way you'd kick off those shoes.
 
@@ -34,7 +34,7 @@ But the Liar didn't tell you one lie. He has one for every night of the week. Th
 
 ## Why the normal way is so hard {-}
 
-The normal way never looks. It makes a list. You write down what the habit costs you. The guilt. The bleary mornings. The Saturdays that vanished. The prayers that bounce off the ceiling. Then you make yourself a promise.
+The normal way never looks. It makes a list. You write down what the habit costs you. The guilt. The bleary mornings. The Saturdays that vanished. The prayers that seem to stop at the ceiling. Then you make yourself a promise.
 
 "If I can just hold out long enough, the urge will die, and then I'll be happy."
 
@@ -54,7 +54,7 @@ Your reasons work the same way. They say you should give something up. So you go
 
 ## Three questions {-}
 
-Put your reasons for stopping on a shelf. All of them, the good ones and the godly ones too. They're true. They just never got you out. They'll keep, and nobody here will beat you over the head with them.
+Put your reasons for stopping on a shelf. All of them, the good ones and the godly ones too. They're true. They just never got you out. They'll keep, and nobody here will scold you with them.
 
 In their place, look straight at what you do and ask three questions.
 
@@ -64,7 +64,7 @@ In their place, look straight at what you do and ask three questions.
 
 Start with the first question. What's the habit doing for you? Nothing. The porn does nothing. The hand does nothing. Judge it by your own nights. Once the answer is nothing, the other two answer fast. Do you enjoy it? Ask yourself ten minutes after. Why do it? Because you believed a lie.
 
-Get that exactly right. This isn't the old line that the costs are bigger than the benefits. Every man knows that already, and it has never helped him. There are no benefits.
+Get that exactly right. This isn't the old line that the costs are bigger than the benefits. Most men know that already, and it has never helped them. There are no benefits.
 
 Not one.
 
@@ -79,7 +79,7 @@ Then there's everything else it's supposed to give you: the relaxation, the stre
 Tonight, do three things. None of them is "try harder".
 
 1. **Call off the war.** No quitting while you read: no vows, no streaks, no cutting down. Add one thing tonight. Stop hating yourself. It never helped once.
-2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, don't hate yourself for it. Notice whose hand carried the plate, and keep reading. Anything that hurts another person stops today.
+2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, don't hate yourself for it. Notice whose hand carried the plate, and keep reading.
 3. **Keep reading, in order.** The length costs you nothing, because nobody asks you to stop before the end. An hour a night finishes it in under a week, but a chapter or two a day is plenty.
 
 However often he bangs, keep reading.

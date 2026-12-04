@@ -14,7 +14,7 @@ It cost me three girlfriends, a fiancée and a wife.
 
 By then I was jaded. I hated women, and I still wanted their approval. I got hooked on the dating apps and chased woman after woman, just to add to my count.
 
-Then I'd fix on one, sometimes a girl I'd never even met, and I'd check my phone for her texts all day. I was sure she'd flake. So to calm my nerves, I kept a dozen others talking on the side. That's not a man with options. That's a man with thirteen ways to be anxious.
+Then I'd fix on one, sometimes a girl I'd never even met, and I'd check my phone for her texts all day. I was sure she'd back out. So to calm my nerves, I kept a dozen others talking on the side. That's not a man with options. That's a man with thirteen ways to be anxious.
 
 ![](images/illustrations/who-thirteen-ways-to-be-anxious.png){.illustration width=80%}
 
@@ -34,7 +34,7 @@ A man comes home tired and pours a drink to take the edge off. He eats a whole p
 
 ![](images/illustrations/who-the-ordinary-evening.png){.illustration width=80%}
 
-Every one of those is sold as taking the edge off. But that edge is what gets a man up to fix what's wrong. Nothing on that list looks like a crime, so nobody stops him. Dull the edge every night, and nothing gets fixed.
+Every one of those is sold as taking the edge off. But that edge is what gets a man up to fix what's wrong. Nothing on that list looks like a crime, so nobody stops him. Dull the edge every night, and nothing gets fixed. The Liar loves a numb man. A numb man never looks out the window.
 
 ## One drug {-}
 
@@ -54,7 +54,7 @@ That's enough about me.
 
 The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you, and weigh every word against your own nights.
 
-If you're a Christian, hold on to one verse from Romans, a letter in the New Testament: "There is therefore now no condemnation to those who are in Christ Jesus." God isn't out to crush a man who trusts Jesus. When this book says "sin", it's telling you the truth, not beating you.
+If you're a Christian, hold on to one verse from Romans, a letter in the New Testament: "There is therefore now no condemnation to those who are in Christ Jesus." God isn't out to crush a man who trusts Jesus. When this book says "sin", it means missing the mark, falling short of what you were made for. It's telling you the truth, not beating you.
 
 ![](images/illustrations/who-romans-8-1.png){.illustration width=80%}
 
