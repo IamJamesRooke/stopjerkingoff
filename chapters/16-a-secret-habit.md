@@ -8,7 +8,7 @@ The first week you did it, as a boy, you locked the door. Nobody taught you to h
 
 You knew.
 
-Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do, and the pest has been living on that secret ever since.
+Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do. That secret, more than any desire, is what has kept the pest fed since you were a boy.
 
 ## The work of hiding {-}
 
@@ -18,11 +18,11 @@ He's on the couch beside his wife, and his phone lies face down on the cushion. 
 
 ![](images/illustrations/locked-door-phone-face-down.png){.illustration width=80%}
 
-There's nothing on the screen. He cleared it an hour ago, as he clears it every night. He runs the checklist in his head anyway. The history. The other tab. The folder with the dull name.
+There's nothing on the screen. He cleared it an hour ago, as he clears it every night. He runs the checklist in his head anyway. Every hiding place, twice.
 
 She hands the phone back and says it's nearly ten.
 
-Nothing happened, and nobody was caught. But for one minute he was a sentry on watch in his own living room. He pulls that shift twenty times a day. He's pulled it for fifteen years, and he no longer notices it's work.
+Nothing happened, and nobody was caught. But for one minute he was a guard on watch in his own living room. He stands guard twenty times a day. He's done it for fifteen years, and he no longer notices it's work.
 
 ![](images/illustrations/locked-door-sentry.png){.illustration width=80%}
 
@@ -34,7 +34,7 @@ Nothing happened, and nobody was caught. But for one minute he was a sentry on w
 
 **It sets you against your own side.** A secret has to be guarded against somebody. This one is guarded against the people who are for you: your wife, your friends, your children.
 
-A man with a secret can't be fully known. So he never feels fully loved. He's always thinking, "You wouldn't say that if you knew."
+A man with a secret never feels fully loved. He's always thinking, "You wouldn't say that if you knew."
 
 ## In the light {-}
 
@@ -42,7 +42,7 @@ In the dark this habit looks huge, and it looks like yours alone. In the light i
 
 ![](images/illustrations/locked-door-small-in-the-light.png){.illustration width=80%}
 
-Paul, the apostle, wrote a line about that to the Christians in the city of Ephesus. "All things, when they are reproved, are revealed by the light." To reprove a thing is to show it up for what it is. That works with or without a prayer.
+Paul, the apostle, wrote a line about that to the Christians in the city of Ephesus. "All things, when they are reproved, are revealed by the light." To reprove a thing is to expose it, to show it for what it is. That works with or without a prayer.
 
 Carry it into the light one piece at a time, and it shrinks.
 
@@ -52,39 +52,41 @@ Doug Weiss is an American therapist who was stuck in this habit as a young man. 
 
 So who has to know? Fewer people than you fear, and not today.
 
-**Today, the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. He's seen every time, and he hasn't left. If you don't pray, say the plain facts aloud in an empty room. Notice how much smaller they sound.
+**Today, the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. The Bible says he has seen every time, and he hasn't left. If you don't pray, say the plain facts aloud in an empty room. Notice how much smaller they sound.
 
-**After you've said your No, one friend.** You don't have to tell anyone before then. If a man already knows, keep him. But the friend you tell afterward should hear it from a free man who's finished with a secret, not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
+**After you've said your No, one friend.** That's the one No, said out loud at the final step. You don't have to tell anyone before then. If a man already knows, keep him. The friend you tell afterward should hear it from a free man who's finished with a secret. Not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
 
 ![](images/illustrations/tell-one-man.png){.illustration width=80%}
 
-Know what you're asking him for. You're not hiring a cop. A weekly "did you or didn't you" keeps the habit at the center of your life. Tell him like a man giving news. "This had me for years. It's over. I wanted one person to know."
+Know what you're asking him for. You're not hiring a guard. A friend who only polices you keeps the habit at the center of your life. Tell him like a man giving news. "This had me for years. It's over. I wanted one person to know."
 
 **Nobody else.** Don't post it anywhere. You don't need a crowd clapping.
 
 ## Do I have to tell my wife? {-}
 
-A marriage is better with no locked rooms. So yes, after you've said your No, and don't wait years. She may already half know.
+A marriage is better with no locked rooms. So yes, after you've said your No, within weeks, not years. She may already half know.
 
-Be clear what this is to her. To you it felt like a private habit. To her it may be a betrayal, and she's entitled to call it that. So tell her for her sake. If you only want to dump your guilt in her lap so you feel lighter, you're using her again.
+Be clear what this is to her. To you it felt like a private habit. To her it may be a betrayal, and she's entitled to call it that. That hurt is real, and hurt can heal. So tell her for her sake. If you only want to unload your guilt on her so you feel lighter, you're using her again.
 
-Tell her once, and tell her whole. What it was, for how long, and whether there was porn or another woman. Don't make her pull it out of you like a splinter, a piece at a time, for six months. Spare her the details unless she asks, and answer what she asks.
+Tell her once, and tell her whole. What it was, for how long, and whether there was porn or another woman. Don't make her drag it out of you a piece at a time, for six months. Spare her the details unless she asks, and answer what she asks.
 
 ![](images/illustrations/secret-tell-her-whole.png){.illustration width=80%}
 
-Never bring it as good news. Say something like this. "I've hidden this from you for years. I've stopped, and I'll tell you if that ever changes."
+Never bring it as a prize. Say something like this. "I've hidden this from you for years. I've stopped, and I'll tell you if that ever changes."
 
 Then she sets the pace. She may be angry, or cold, or want to see your phone, or need time. None of that means she's refusing to forgive. Trust comes back an inch at a time, and you don't get to say when. She doesn't owe you praise for stopping.
 
-She may want a friend or a counselor of her own. Help her find one. If there was an affair, or anything that touches her health, see a counselor or a pastor first about how to tell her well. Do that soon.
+She may want a counselor of her own. Help her find one. If there was an affair, or anything that puts her health at risk, see a doctor now, and a counselor or a pastor about how to tell her well.
 
 One thing doesn't wait for your No. An affair that's still going, or anything that harms another person or breaks the law, stops today.
 
 ## The bolt {-}
 
-A man with this secret lives in dread of being found out, and he takes the dread for a conscience. Mostly it isn't one. It's the habit guarding itself. A conscience wants the thing ended. The dread only wants it hidden.
+A man with this secret lives in dread of being found out, and he takes the dread for a conscience. Some of it may be. But a conscience wants the thing ended. The dread only wants it hidden.
 
-Nobody has to be told today. Until you've said your No, just notice the sentry shift you've been pulling.
+And who told you nobody can ever know? The Liar, from under the window. He wrote that line, and you signed it. Said aloud to one safe person, it falls apart.
+
+Nobody has to be told today. Until you've said your No, just notice how long you've been standing guard.
 
 Men walk out into the light every day. The bolt was always on the inside.
 
@@ -125,3 +127,5 @@ So when do you stop?
 <!-- CARRIED OVER from chapters/16-a-secret-habit.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. No devil added; the chapter works without him. 'After your No' is now 'After you've said your No' (No and know sound alike). 'Not before' on telling a friend softened: nobody is told to hold back from a man who already knows (FLAG for James). Weiss: 'his roommate at school' matches the source note. The picture now leads 'In the light' and the verse follows. Harm guard added once: an affair still going, harm to another person or lawbreaking stops today. 'A conscience wants the thing ended. The dread only wants it hidden.' closes the gap after 'Mostly it isn't one.' Third restatement of the terms cut. -->
+
+<!-- 2026-12-04 MOVING WINDOW 40 (ten readers): the opening answers the last chapter's hook (the secret, more than desire, fed the pest); the concealment checklist cut to 'Every hiding place, twice'; 'sentry ... pulls that shift' made plain ('stands guard'); 'can't be fully known' (said in All In) cut; 'reprove' glossed as 'expose'; the God claim framed ('The Bible says'); 'your No' defined at first use; the 27-word friend sentence split; 'cop' and 'did you or didn't you' softened; 'within weeks, not years'; 'That hurt is real, and hurt can heal'; idioms (dump in her lap, splinter) made plain; 'good news' (clashed with 'giving news') became 'a prize'; health risk now sends him to a doctor; 'Mostly it isn't one' (dismissed conscience) became 'Some of it may be'; the Liar named as author of 'Nobody can ever know'. Weiss quotes kept (source below). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
