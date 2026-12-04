@@ -12,11 +12,11 @@ The habit lived in two places, and neither one is here. It lived in the past: th
 
 A lifetime never arrives in one piece. It comes one ordinary day at a time. No man has ever had to stay free on any day but this one.
 
-This isn't counting days. Your No was said once, for good. Only the living comes a day at a time.
+This isn't counting days. Your No was said once, for good. Only your living comes one day at a time.
 
 Jesus told his friends the same thing. "Don't be anxious for tomorrow, for tomorrow will be anxious for itself."
 
-Yesterday is confessed and finished.
+Yesterday is over and done.
 
 Tomorrow isn't yours yet.
 
@@ -32,11 +32,11 @@ Right now, this minute, you're free, and you're breathing. Start from there, and
 
 You've got your hours back. The energy and the attention the habit used to swallow are yours too. Spend them well.
 
-For any man that means the people in front of you. Your wife, who's owed the whole of you now, and who may need time. Your children, who get a father who isn't half elsewhere. Your friends, your work, and the thing you always meant to build. No wife and no children? The list isn't any shorter. It starts with the friends you let drift.
+For any man that means the people in front of you. Your wife, who deserves the whole of you now, and who may need time. Your children, who get a father who isn't half elsewhere. Your friends, your work, and the thing you always meant to build. No wife and no children? The list isn't any shorter. It starts with the friends you let drift.
 
 ![](images/illustrations/now-the-people-in-front-of-you.png){.illustration width=80%}
 
-For a Christian, God comes before all of them. Not as a guard posted at the door. As the one you were made to enjoy. Pray like a man who's done hiding.
+For a Christian, God comes before all of them. God is the one you were made to enjoy. Pray like a man who's done hiding.
 
 If you're not a believer, here's one honest suggestion, and then it's dropped. This book has leaned on an old book from start to finish. That book has been describing men like you for close to three thousand years. Read the Gospel of Mark. It's the shortest of the four accounts of the life of Jesus, and you can read it in an evening. Or pray once, even if you aren't sure anyone's listening. "God, if you're there, show me." You've got nothing to lose. You found that out when you put lust down.
 
@@ -50,7 +50,7 @@ You'll be growing into that for the rest of your life.
 
 ## Pass it on {-}
 
-This book is free to share. You may copy it, print it, translate it and hand it around without asking anyone. The book it grew out of was given away the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
+This book is free to share. You may copy it, print it, translate it and hand it around without asking anyone. The free online book it grew out of, EasyPeasy, was given away the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
 
 Send one man the book with one line: "This worked for me." The men who need it will read it in the dark, alone, the way you probably did.
 
@@ -58,23 +58,23 @@ Send one man the book with one line: "This worked for me." The men who need it w
 
 ## One last look {-}
 
-Look back at the house for a moment.
+Now look back at the house, one last time.
 
-The Little Monster never paid a day's rent. He banged, the Liar stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the Liar's lips moving, one lie at a time, and you put the plate down. Then you carried the pet out the front door. There never was a dragon.
+The Little Monster never paid a day's rent. He banged, the Liar stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the Liar's lips moving, one lie at a time, and you put the plate down. Then you starved the pet and put him out the front door.
 
 Open the windows. The smell won't last.
 
 ![](images/illustrations/open-windows.png){.illustration width=80%}
 
-And the man on the couch beside his wife, the one who kept his phone face down? His phone is lying face up on the cushion tonight, and he hasn't given it a thought.
+And the man who used to sit on the couch beside his wife with his phone face down, so she couldn't see the screen? His phone is lying face up on the cushion tonight, and he hasn't given it a thought.
 
 ![](images/illustrations/now-phone-face-up.png){.illustration width=80%}
 
-And the man in the bed at two in the morning? He's asleep. His phone is charging in the kitchen.
+And the man who used to lie in bed at two in the morning, scrolling in the dark? He's asleep. His phone is charging in the kitchen.
 
-And the button on the nightstand, the one that would have made you a man who never started? The one you'd have broken the nightstand to press? You never needed it.
+And the magic button you once wished for, the one on the nightstand that would have made you a man who never started? The one you'd have broken the nightstand to press? You never needed it.
 
-And the old liar? He's still out in the yard, throwing his voice up at an open window. He'll have a new line tomorrow. Let him. Nobody in this house carries a plate anymore, and you know whose voice that is.
+And the Liar? He's still out in the yard, throwing his voice up at an open window. He'll have a new line tomorrow. Let him. Nobody in this house carries a plate anymore, and you know whose voice that is.
 
 ## A blessing {-}
 
@@ -86,7 +86,7 @@ Here is an old blessing from the Bible, the one the priests of Israel spoke over
 >
 > The LORD lift up his face toward you, and give you peace."
 
-You're free, and you're fit for service. Go in peace.
+You're free, and you're ready to be useful. Go in peace.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART NINE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'How will I manage a whole lifetime?' Trimmed. Parked: the epigraph (quoted in place), the handing-over half for Christians, the 'machine runs on one fuel' paragraph, the single man's Friday dinner, the first-person lines before the blessing. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -130,3 +130,5 @@ You're free, and you're fit for service. Go in peace.
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. 'One last look' now closes on the new map: the pet banged, the devil talked from the yard, you carried the plate; you caught his lips moving one lie at a time and put the plate down; and the section's last beat is the ventriloquist still throwing his voice at an open window, with a new line tomorrow and nobody carrying (no promise that he is gone, no fear, 'you carried the plate' stays). 'No body of his own. He lived on what you lent him' and 'sweeping harder' read as an evicted spirit beside a pointer nobody restated; cut. The practice line is the method's own: 'That's the old liar, still trying my voice' (was 'leftover noise'). 'Today only' is fenced off from day-counting in one line. 'Your grit' restates the Introduction's 'Save your grit for something that deserves it' in place. 'Nothing to hide' as the ground of prayer became 'done hiding'. 'The oldest words of blessing in the Bible' was not true as stated. The button is restated in place. The fourth ask to 'tell one man, you already have his name' thinned to the one-line send. 'Gone in a day or two' became 'won't last'. CHECK before print: Matthew 6:34 ('for' or 'because'); Numbers 6:24-26 ('The LORD' is the WEB British edition; the standard WEB prints 'Yahweh'). -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-04 MOVING WINDOW 57 (ten readers): 'Only your living'; 'confessed' (church word, narrator isn't a believer) now 'over and done'; wife 'deserves', not 'owed'; guard line cut (said in the rules); EasyPeasy named as the free book this one grew out of; 'carried the pet' (clashed with carrying the plate) now 'starved the pet and put him out'; dragon line cut (no dragon in the canon); the couch man, the bed man and the button restated in place; 'the old liar' now 'the Liar'; 'fit for service' (sounds earned) now 'ready to be useful'. -->
