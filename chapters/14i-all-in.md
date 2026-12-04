@@ -2,7 +2,7 @@
 
 *So all you've left me is a list of things I can't have.*
 
-You may have read the last few chapters that way. Look at what's on offer.
+You may be hearing this whole book that way. Look at what's on offer.
 
 ## Forty books, one chapter each {-}
 
@@ -34,15 +34,15 @@ Jeff Bridges, the American actor, has been married to the same woman since 1977.
 
 ## The bet is real {-}
 
-Marriage is an all-in bet, and nobody should tell you otherwise. You shove everything to the middle of the table. Your money, your name, your future.
+Marriage is an all-in bet, and nobody should tell you otherwise. You push everything into the pot. Your money, your name, your future.
 
 ![](images/illustrations/all-in-the-bet.png){.illustration width=80%}
 
-Men lose that bet. In America, wives do most of the leaving, and the children mostly go with them. A man who's watched it happen to a friend is right to count his chips before he pushes them in. The table is tilted less than men tell each other over beers, but it's tilted.
+Men lose that bet. In America, wives do most of the leaving, and the children mostly go with them. A man who's watched it happen to a friend is right to count his chips before he pushes them in. The game is tilted less than men tell each other over beers, but it's tilted.
 
 Skipping the wedding doesn't make it safe. Have a child with her, and much of the risk comes with the child, wedding or no wedding. And a man with one hand on the door is never fully known, because nobody shows everything to someone who may be leaving.
 
-None of that is an argument against the bet. It's an argument for choosing with clear eyes. A careful man does what he does with any large bet. He learns the odds, he picks his table, and he doesn't play drunk.
+None of that is an argument against the bet. It's an argument for choosing with clear eyes. A careful man does what he does with any large bet. He learns the odds, he picks his game, and he doesn't play drunk.
 
 Lust is the drink.
 
@@ -66,7 +66,7 @@ Some men shouldn't marry, and nobody here will push you. Better no wedding than 
 
 Nobody can promise you a wife. But a man who keeps his word, wants one woman, and isn't looking over her shoulder is rare. Women notice rare.
 
-There'll be hard Tuesdays too, when she's angry and you're wrong. Now picture an ordinary one, years from now. Burnt eggs. Her hair flat on one side. Nothing to gain and nobody to impress. And across the table, somebody who knows you all the way down and stays.
+There'll be hard Tuesdays too, when she's angry and you're wrong. Now picture an ordinary one, years from now. Burnt eggs. Her hair flat on one side. Nothing to gain and nobody to impress. And across the table, somebody who's still there.
 
 Maybe you're married already, and she doesn't know you like that yet. Don't write it off. The habit kept a locked room in your marriage. When it's gone, there's nothing left to hide, and she can start to know you.
 
