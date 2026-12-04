@@ -2,15 +2,17 @@
 
 *How will I manage the rest of my life? I need something in its place.*
 
-What keeps a man in the trap is fear of life outside it. The fear comes in two sizes.
+What keeps a man in the trap is fear of life outside it.
 
 ## Tonight {-}
 
-The small size is panic. It comes when the evening stretches ahead with nobody in it. It's strongest before you've even stopped. Nothing is banging yet. You're only afraid it will.
+The small size is panic. It comes when the evening stretches ahead with nobody in it. It's strongest right before the step, before you've even stopped. Nothing is banging yet. You're only afraid it will.
 
 It's what a boy feels on his first diving board. The board is two feet above the water. From up there it looks like ten. Every instinct tells him he's about to crack his skull.
 
 He isn't afraid of the water. He's afraid of the step.
+
+Your step is one word, No, said out loud when your day comes.
 
 The step takes one second. The rest is easy, and he comes up laughing.
 
@@ -20,7 +22,7 @@ Plenty of men have jumped before you. The water's deep enough.
 
 ## The rest of my life {-}
 
-The large size is slower. It's the worry that some day will come that you can't bear without the habit. The lonely Christmas. The months when your wife is sick. A death in the family.
+The large size is slower. It's the worry that some day will come that you can't bear without the habit. The lonely Christmas. The months when your wife is sick. The week you lose your job.
 
 The opposite is true. The habit never carried one hard night for you. You got up with the same trouble, less sleep, and a secret on top.
 
@@ -30,7 +32,7 @@ That fear wants insurance: a way back, and something to hold in the meantime. Bu
 
 Some men stop but keep a way back. The saved folder labeled "taxes". The account they still follow "for the workouts". A private rule that says, "If it gets really bad, I'm allowed one."
 
-They think the hatch makes them braver. It does the reverse. A hatch is a door left open an inch, and every time the Little Monster bangs, you look at it. When a bad moment comes, going back costs nothing, because the excuse was written in advance.
+They think the hatch makes them braver. It does the reverse. A hatch is a door left open an inch, and every time the Little Monster bangs, you glance at the hatch. When a bad moment comes, going back costs nothing, because the excuse was written in advance.
 
 A man with no hatch has nothing to bargain with, and the urge passes.
 
@@ -44,13 +46,13 @@ Mostly he finds another version of what he left. The scroll. The dating app kept
 
 Or he finds the fridge. The restless feeling is a lot like hunger, so some men try to eat it away. But a stuffed man lies bloated and bored, and that's exactly where the Liar finds him.
 
-**USE NONE OF THEM.**
+Use none of them. Not one.
 
 ![](images/illustrations/harder-use-none-of-them.png){.illustration width=80%}
 
 A substitute doesn't make stopping easier. It makes it harder. Reach for one, and you've agreed to something fatal: "There's a hole here, and I need to stuff it."
 
-Jesus told a story about a house swept clean and left empty. The evil spirit that had lived there came back and brought seven worse. Yours won't stand empty. It fills with people, work and long evenings, and none of them is another plate. The habit made the gap. It never filled it.
+Jesus told a story about a house swept clean and left empty. It didn't stay empty. Worse trouble moved in than had moved out. Yours won't stand empty. It fills with people, work and long evenings, and none of them is another plate. The habit made the gap. It never filled it.
 
 ## The phone in the kitchen {-}
 
@@ -58,11 +60,11 @@ Jesus told a story about a house swept clean and left empty. The evil spirit tha
 
 There are two opposite mistakes.
 
-The first is the fortress. This man bans the internet, avoids the beach, and lives as if every woman were a danger. Every wall tells him the same thing: "I'm in terrible danger, and I've given up a great deal." That's the Willpower Method with a fence around it.
+The first is the fortress. This man bans the internet, avoids the beach, and lives as if every woman were a danger. Every wall tells him the same thing: "I'm in terrible danger, and I've given up a great deal." That's gritting your teeth, with a fence around it.
 
 The second is the dare. This man props the phone on his chest in bed to prove how strong he is.
 
-Between the two sits plain sense. None of it is the cure, and all of it comes with your No. Charge the phone in the kitchen. A man half asleep at two in the morning decides badly. A man on a diet doesn't keep cake on the nightstand. He isn't afraid of cake. The nightstand is just a stupid place for it.
+Between the two sits plain sense. None of it is the cure. The No is the cure, and this is only housekeeping that starts the day you say it. Charge the phone in the kitchen. A man half asleep at two in the morning decides badly. A man on a diet doesn't keep cake on the nightstand. He isn't afraid of cake. The nightstand is just a stupid place for it.
 
 ![](images/illustrations/temptation-phone-in-the-kitchen.png){.illustration width=80%}
 
@@ -74,11 +76,11 @@ Beyond that, you don't need to rearrange your life.
 
 ## Then go live {-}
 
-Don't hide at home for the first weeks. What sent you back to your room in the past was mostly an empty evening. So go out. Go to the wedding, the party, the beach. Talk to women, and look them in the eye.
+Once you've said your No, don't hide at home for the first weeks. What sent you back to your room in the past was mostly an empty evening. So go out. Go to the wedding, the party, the beach. Talk to women, and look them in the eye.
 
 Enjoy one thing while you're out. You don't need anything from any woman in the room. You can talk to her, enjoy the talk, and go home with a clear head.
 
-Paul, writing to Timothy, a young pastor he had trained, gave two orders in one breath: run from youthful lusts, and chase what's good, alongside others who want the same. Both orders are plain good sense, whether you pray or not. Run from the one thing, and run after the rest.
+Paul wrote to Timothy, a young pastor he had trained, and gave two orders in one breath. Run from youthful lusts. Chase what's good, alongside others who want the same. Both orders are plain good sense for anyone. Run from the one thing, and run after the rest.
 
 So go after it. A trail. A workbench. A long supper with friends. You're not filling a gap. The evenings are yours again.
 
@@ -119,3 +121,5 @@ Before you take the step, look past the water. What is all this freedom for?
 <!-- 2026-12-02 DEVIL MERGE round 1 (log in editorial/devil-merge/review/r1/p8b-EDIT.md). MAP: the Little Monster no longer shoves at the hatch door (he only bangs); 'the old thought' is now 'the old liar', the only touch in the chapter; the substitute no longer 'tells you' a lie, the man agrees to it. THE FEAR THE CHAPTER IS NAMED FOR now gets a picture (the worst night: same trouble, less sleep, a secret on top), built only from what the book already says. FOR THE EAR: two of the four 'two kinds of' lists are gone; 'for one reason' no longer said twice in a breath. SEAMS: the second flu is cut (the chapter before uses the flu for rest); the bar line is cut so the next chapter's heroin line lands fresh; the hook no longer promises every man a moment the next chapter says plenty never get. HALF-STEP GUARD: the phone, the folder and the accounts all come with the No, and none of it is the cure. Paul's 'in company' restored to its weight ('alongside others who want the same'; 2 Timothy 2:22, paraphrased). The diving board comes back for the last line. 'Like her' became 'enjoy the talk' (the married reader). One plain reason added beside the cake: a man half asleep decides badly. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'the same drink in another glass' became 'the same dinner on another plate' (the plate is the book's picture for each feeding; the glass belongs to the bleach chapter). 'some men feed it' (eating to quiet the restless feeling) became 'try to eat it away', so feeding means only the act. -->
+
+<!-- 2026-12-04 MOVING WINDOW 46 (ten readers): 'two sizes' no longer said twice (Isn't It Marvelous? now ends on it); the step named in place ('one word, No, said out loud when your day comes') so the board and The Final Step agree; grief example (repeated the father story) now losing your job; the hatch, not 'it'; Jesus's swept house told without a spirit coming back ('Worse trouble moved in than had moved out'; Matt 12:43-45 paraphrase); capitals gone (audio); Willpower Method now 'gritting your teeth'; 'The No is the cure, and this is only housekeeping'; Paul to Timothy split into short sentences; 'plain good sense for anyone'; first weeks advice tied to after the No. Joins: Isn't It Marvelous? 'Now picture the first weeks after your No', 'Men who run on willpower', 'five minutes of noise' (no benefit), 'a little banging'; Fit for Service: the sober men's saying now 'will tell you this'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
