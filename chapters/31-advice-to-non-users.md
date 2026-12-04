@@ -6,37 +6,37 @@
 >
 > — Ecclesiastes 4:9-10
 
-The book is finished. The man it was written for has finished it and is on his way. These pages aren't for him. They're for the people standing beside him: his wife or the woman he's seeing, his parents, his pastor, his friends. If you're the man himself, read over their shoulders. You'll see how the habit looks from the outside.
+The book is finished. The man it was written for may have finished it and be on his way. If he hasn't, the second half of this chapter is about that. These pages aren't for him. They're for the people standing beside him: his wife or the woman he's seeing, his parents, his pastor, his friends. If you're the man himself, read along with them. You'll see how the habit looks from the outside.
 
-If you're one of the people beside him, and you've come straight here, welcome. Wives come first.
+If you're one of the people beside him, welcome. Wives come first.
 
 ## To wives {-}
 
 This part is for you, whether you're married to him or not. It isn't about how to help him.
 
-**It is a betrayal, and you may call it that.** Whatever he calls it, he hid something from you, maybe for years. He gave to a screen, or to his own head, what he promised to you. You're allowed to be hurt, angry or numb, or all three in one afternoon. This book calls the habit a trap, and it says he was lied to. That explains how he got there. It doesn't excuse it or cancel what it cost you. He's the one who did it.
+**It is a betrayal, and you may call it that.** Whatever he calls it, he hid something from you, maybe for years. He gave to a screen, or to his own head, what he promised to you. You're allowed to be hurt, angry or numb, or all three in one afternoon. This book calls the habit a trap, and it says he was lied to. That explains how he got there. It doesn't excuse it or cancel what it cost you. He's the one who did it, and he's the one who can stop.
 
-**It was never about you.** He almost certainly carried it into the marriage from his teens, like a suitcase he never unpacked, before he knew your name. It's no verdict on your looks, your body or how often you say yes. Men married to women they adore are caught in it. Ashley Willis, a pastor's wife, writing to husbands who watch pornography, put the first question in six words: "Am I not enough for him?" She went on, "I felt ugly and unwanted." You were never the measure. If he's seemed far away in the bedroom, the habit is the likeliest reason. It's not your fault.
+**It was never about you.** Most often he carried it into the marriage from his teens, like a suitcase he never unpacked, before he knew your name. It's no verdict on your looks, your body or how often you say yes. Men married to women they adore are caught in it. Ashley Willis, a pastor's wife, writing to husbands who watch pornography, put the first question in six words: "Am I not enough for him?" She went on, "I felt ugly and unwanted." You were never the measure. If he's seemed far away in the bedroom, the habit may be part of why. It's not your fault.
 
 ![](images/illustrations/beside-him-the-suitcase.png){.illustration width=80%}
 
 **You are owed the truth.** One full, honest account: what, for how long, and whether anyone else was involved. He gives it once and whole, not in pieces. You decide how much detail you want. You may ask questions later, and he answers them.
 
-**You set the pace.** He may stop in a day. Trust can come back, but it comes back more slowly, and you don't have to hurry it to reward him. If you want to see his phone, ask, and he should show you. If you don't want that job, don't take it. You're not responsible for whether he stays free, and a fall of his is never your fault.
+**You set the pace.** He may stop in a day. Trust takes much longer, and you don't have to hurry it to reward him. If you want to see his phone, ask, and he should show you. If you don't want that job, don't take it. You're not responsible for whether he stays free, and a fall of his is never your fault.
 
-**Your no is yours.** Sex isn't a medicine you owe him for his habit. The apostle Paul, who wrote much of the New Testament, does say a husband and wife owe each other affection, and he says it to both alike. Nothing in his words licenses force or pressure, least of all from a husband who's broken your trust. Your being tired, sick or hurt was never his excuse, and this book tells him so. If closeness comes back, it comes at your speed.
+**Your no is yours.** Sex isn't a medicine you owe him for his habit. The apostle Paul wrote much of the New Testament. He does say a husband and wife owe each other affection, and he says it to both alike. Nothing in his words allows force or pressure, least of all from a husband who's broken your trust. Your being tired, sick or hurt never gave him a reason to push, and this book tells him so. If closeness comes back, it comes at your speed.
 
 **You don't owe him cheerfulness.** If he's short-tempered in the first weeks, that's his to carry. You don't have to praise him, manage his mood or make life pleasant for him. Encourage him if you want to. It's not a duty.
 
-**Get support of your own.** Two people were hurt here, and only one of them did it. Find someone wise who's yours and not his: a friend who can keep a confidence, a pastor, a counselor. Some counselors work especially with wives after a discovery like this. They call it betrayal trauma. Ask for that by name. Seeing a counselor together can help too, when you're ready.
+**Get support of your own.** Two people were hurt here, and only one of them did it. Find someone wise who's yours and not his: a friend who can keep a confidence, a pastor, a counselor. Some counselors work especially with wives after a discovery like this. They call it betrayal trauma. Ask for that by name. Seeing a counselor together can help too, when you're ready and only if you're safe.
 
 **Know when it's bigger than a book.** There may have been an affair, years of lying, anger turned on you, pressure in the bedroom, or something illegal. You may be afraid. Any of that is beyond a book. If you're in danger now, call your local emergency number. Tell someone you trust and get help. If anyone else was involved, see a doctor and ask to be tested. Getting help isn't disloyalty. Your safety and your children's come before his recovery.
 
-In time you may want to understand what had hold of him. Read this book yourself, for your own sake. It may answer what you've been asking yourself at night.
+Marriages do come through this. Take all the time you need. In time you may want to understand what had hold of him. Read this book yourself, for your own sake. It may answer what you've been asking yourself at night.
 
 ## Getting him to read this book {-}
 
-If you're his wife, none of this is your job. Skip it if you like. And nothing in it cancels what you're owed. Asking him for the truth isn't a lecture. For anyone who does want to try, don't hand him the book with a speech about his marriage, his mind or his soul.
+If you're his wife, none of this is your job. Skip it if you like. Asking him for the truth is never a lecture. If you do want to try, don't hand him the book with a speech about his marriage, his mind or his soul.
 
 He knows.
 
@@ -48,11 +48,11 @@ Here's what's hard to see from outside. He doesn't keep doing it for the few sec
 
 Corner him and he'll dig in. Demand that he stop and he'll want it more. He'll hide it better too, and a hidden habit grows more precious.
 
-So work the other way. Don't tell him how bad it is. Show him it can be left. If you're a man who's gotten out, say so. One sentence from someone he respects, "That had me for fifteen years and it's gone," does more than any lecture. If you're not, find him one: a testimony, or an older man with some sense. Be careful where you send him. Many forums run on day counters and gritted teeth, which is the hard way with a crowd watching.
+So work the other way. Don't tell him how bad it is. Show him it can be left. If you're a man who's gotten out, say so. One sentence from someone he respects, "That had me for fifteen years and it's gone," does more than any lecture. If you're not, find him one: a testimony, or an older man with some sense. Be careful where you send him. Some forums run on day counters and gritted teeth, which is the hard way with a crowd watching.
 
 He'll be braced for a book full of hellfire or hormone charts. Tell him there's neither. Tell him the book asks him to read first and decide at the end. The one exception is anything that harms another person, and the book tells him that stops today.
 
-No confrontations, no arguments. Win one and you've lost him. Mention the book once, kindly, and leave it where he'll see it.
+No confrontations, no arguments. Even if you win, you lose him. Mention the book once, kindly, and leave it where he'll see it.
 
 ![](images/illustrations/book-on-table.png){.illustration width=80%}
 
@@ -96,3 +96,5 @@ No confrontations, no arguments. Win one and you've lost him. Mention the book o
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): three-lens review. Paul named and the 'owe' lines untangled; guards added where the husband could lift a line (truth still owed, harm stops today, 'he's the one who did it'); house words a straight-here reader doesn't know replaced (blessing, Willpower Method, streak counters); emergency number and testing said plainly; 'her husband's pornography' made safe until verified. NOTE: the SOURCES block above is stale (most quotes listed are no longer in this chapter; Ephesians 6:4 and the Ezekiel quote now live in 31b). Before and after: editorial/devil-merge/review/r1/p10-EDIT.md. -->
 
 <!-- 2026-12-04 MOVING WINDOW 58 (ten readers): the wife's quote now names its source in place (Ashley Willis, ChurchLeaders 2017, per SOURCES); Paul's line no longer claims more than 1 Corinthians 7 says ('Nothing in his words licenses force or pressure'); 'from the start' pointer now 'Read this book yourself'; 'bare his teeth' now 'dig in'; forward pointer 'Parents and pastors come next' cut. -->
+
+<!-- 2026-12-04 MOVING WINDOW 59 (ten readers): 'read over their shoulders' and 'come straight here' cut; 'He's the one who did it, and he's the one who can stop'; bedroom distance 'may be part of why' (was 'likeliest reason', an overclaim); trust line plain; Paul sentence split; 'licenses' now 'allows'; tired/sick line clarified ('never gave him a reason to push'); hope added for wives ('Marriages do come through this. Take all the time you need.'); 'Getting him to read' opening untangled; 'Win one and you've lost him' now 'Even if you win, you lose him'. Ashley Willis kept (sourced in SOURCES; wording still to verify). -->
