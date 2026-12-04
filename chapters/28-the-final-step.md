@@ -10,7 +10,7 @@ The final step is a decision, spoken out loud. For a believer it's a prayer, and
 
 Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. A spoonful of sugar doesn't turn a glass of bleach into a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the old lie talking?
 
-Most men find the same one. *It calmed me down. It helped me sleep. It was mine.* Take it apart. What you felt was the Little Monster going quiet. Ten minutes later you were clearing the history, and by the next night he was banging again. Nothing came out of that room with you.
+Many men find the same one. *It calmed me down. It helped me sleep. It was mine.* Take it apart. What you felt was the Little Monster going quiet. Ten minutes later you were clearing the history, and by the next night he was banging again. Nothing came out of that room with you.
 
 If it still holds, don't force the words, and don't put them off either. Say the doubt out loud, and look at it again before the day is out. "Tomorrow" is the old lie's favorite word.
 

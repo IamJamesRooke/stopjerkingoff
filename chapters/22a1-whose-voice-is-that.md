@@ -10,7 +10,7 @@ He stands out in the yard at night, under your window, and throws his voice. He 
 
 ![](images/illustrations/bed-3am-voice-at-your-ear.png){.illustration width=80%}
 
-Here's the test. It comes from addiction recovery, and pastors teach the same thing. Don't argue and don't agree. Let the thought sit there, and listen to what comes next. Often the grammar changes. "I could use it" turns into "Oh, come on, *you* know you want to." Push back, and the voice gets frustrated. That's when it slips. When the voice starts calling you "you", somebody else is talking. His lips just moved.
+Here's an old, plain test. Don't argue and don't agree. Let the thought sit there, and listen to what comes next. Often the grammar changes. "I could use it" turns into "Oh, come on, *you* know you want to." Push back, and the voice gets frustrated. That's when it slips. When the voice starts calling you "you", somebody else is talking. His lips just moved.
 
 You've caught him.
 
@@ -18,17 +18,17 @@ You've caught him.
 
 Once you've seen the lips move, that lie is finished. He'll start another, and you'll catch that one too. Now he's only a slob in your yard with dust on his fingers, talking to himself. Don't answer him. Laugh at him. Thomas More, an English statesman of five hundred years ago, wrote that the devil is a proud spirit who "cannot endure to be mocked." The plain reason is as good. A lie you're laughing at has quit working.
 
-Here's a second test, for the night the voice never says "you". Hold up your hand and wiggle your fingers. Now ask the Liar and his pet, the Little Monster, to do it. They can't. The pet has no hands, and all he can do is bang. The Liar is out in the yard, and all he can do is talk. Neither one can reach the plate, and neither has ever once done the deed. They need your hand. The Liar can talk all night, and he can't carry the plate.
+Here's a second test, for the night the voice never says "you". Hold up your hand and wiggle your fingers. Now ask the Liar and his pet, the Little Monster, to do it. They can't. The pet has no hands, and all he can do is bang and ring. The Liar is out in the yard, and all he can do is talk. Neither one can reach the plate, and neither has ever once done the deed. They need your hand. The Liar can talk all night, and he can't carry the plate.
 
 ![](images/illustrations/wiggle-pet-and-devil.png){.illustration width=80%}
 
 Hearing the voice doesn't mean you believe the lies again. A man hears "I need it tonight" in his own head and his stomach drops: "The book hasn't worked." Ask one question: *do I actually believe what that voice just said?* If the honest answer is no, your understanding is fine. You've only heard the old act.
 
-Paul, the apostle, drew a line inside himself, between the man he was and the pull in him. That doesn't make it someone else's fault. The craving is yours, and the plate is in your hand. It means a pull isn't an order, and you don't have to obey it.
+Paul, the apostle, wrote to the church in Rome that he did the very things he hated. He drew a line inside himself, between the man he was and the pull in him. That isn't an excuse. The craving is yours, and the plate is in your hand. It means a pull isn't an order, and you don't have to obey it.
 
 ## Lines for a hard moment {-}
 
-These lines aren't spells, and they aren't answers to the voice. It gets none. Each one is a true sentence for you, a reminder of what you already know. Pick the ones that fit, and keep those.
+These lines aren't spells, and they aren't answers to the voice. After your one No, it gets nothing more. Each one is a true sentence for you, a reminder of what you already know. Pick the ones that fit, and keep those.
 
 - "A feeling is not an order. I can feel this and do nothing about it, and it'll go."
 - "It never fixed a bad day. I got the same bad day back with shame added."
@@ -48,3 +48,5 @@ Your body, meanwhile, will do a few things nobody warned you about.
 <!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-04 MOVING WINDOW 51 (ten readers): the test's unsourced provenance ('from addiction recovery, and pastors teach the same') now 'an old, plain test'; the pet 'can bang and ring' (he rings the phone after the No); Paul placed (Romans: 'did the very things he hated'), 'That isn't an excuse'; 'It gets none' (against the one spoken No) now 'After your one No, it gets nothing more'. -->
