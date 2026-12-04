@@ -76,7 +76,7 @@ Then a famine hit, and food ran out across the land. The only work he could find
 
 In that pigsty, he finally saw the truth. He thought, *My father's hired men eat better than this.* So he got up and started home, rehearsing a speech on the way. *I'm not fit to be called your son. Take me on as a hired hand.*
 
-While he was still a long way off, his father saw him and was filled with compassion. The old man ran down the road, threw his arms around him and kissed him. The son started his speech, and his father cut him off. He called for the best robe, a ring for his finger, sandals for his feet and a feast. This son of mine was dead, he said, and he's alive again. He was lost, and now he's found.
+While he was still a long way off, his father saw him and was filled with compassion. The old man ran down the road, threw his arms around him and kissed him. The son started his speech, and his father stopped him before he finished. He called for the best robe, a ring for his finger, sandals for his feet and a feast. This son of mine was dead, he said, and he's alive again. He was lost, and now he's found.
 
 ![](images/illustrations/button-father-runs.png){.illustration width=80%}
 

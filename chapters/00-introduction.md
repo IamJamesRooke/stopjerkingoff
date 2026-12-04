@@ -84,7 +84,7 @@ Every one of them says the same thing: he pays his rent. Even a bargain says it.
 
 He hasn't earned a crumb.
 
-Take one. "It helps me sleep." At ten years old you were out cold before your mother shut the door. Nobody helped. Who's been keeping you awake since? He bangs, you feed him, he quits banging, and you drop off. He didn't give you sleep. He sells you back a sliver of it, one plate at a time.
+Take one. "It helps me sleep." At ten years old you were out cold before your mother shut the door. Nobody helped. Who's been keeping you awake since? He bangs, you feed him, he quits banging, and you drop off. He didn't give you sleep. You buy back a sliver of it, one plate at a time.
 
 The house was quiet before he moved in.
 
@@ -106,11 +106,11 @@ He goes by a few names. The Bible calls him Satan, a Hebrew word that means the 
 
 The Liar writes the first draft. You sign it.
 
-Don't believe in a devil? The name still fits. The lies are real either way. You didn't write the first draft of a single one of them. An ad said it first, or a buddy, or a website that gets paid every time you believe it.
+Don't believe in a devil? The name still fits. The lies are real either way. Even the ones you added, you heard somewhere first. An ad said it, or a buddy, or a website that gets paid every time you believe it.
 
 Don't be scared of him, either. He's a cheap act. All he can do is talk. Look out the window, and you'll catch his lips moving.
 
-And the pipsqueak upstairs? He's your own itch. The Liar didn't make the pest. The Liar just keeps him as a pet. He can't even feed his own pet, so he has to talk you into it.
+And the pipsqueak upstairs? He's your own itch. The Liar didn't make the pest. He just keeps him as a pet. The Liar can't even feed his own pet, so he has to talk you into it.
 
 The pet bangs. The Liar talks. You carry the plate.
 
