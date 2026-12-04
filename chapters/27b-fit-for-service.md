@@ -12,13 +12,13 @@ Picture a soldier who shows up drunk for duty. Maybe he's on the right side. May
 
 So it was never only your own business. A man ruled by lust is that soldier. He's loved, he's enlisted, and he's unfit. He can't serve at full strength, and the people leaning on him get a fraction of him.
 
-You know who they are. Your wife, if you have one, got the husband who was half elsewhere. Your kids got the hurried bedtime story. Your friends got the calls you never returned. Your work got what was left of your head. Don't take that from a book. Add up last week's hours, and ask who would've had them.
+You know who they are. Your wife, if you have one, got the husband who was half elsewhere. Your kids got the hurried bedtime story. Your friends got the calls you never returned. Your work got what was left of your head. Don't take my word for it. Add up last week's hours, and ask who would've had them.
 
-None of them filed a complaint. They just got less.
+None of them filed a complaint. They just got less. And if you live alone, you know who got the leftovers. You did.
 
 ## Off the field {-}
 
-Think how cheaply you were put out of action. Take a man with people to love and work to do. Maybe he has a house to frame, or a school to start, or a song to finish. How would the Liar stop him? He has no hands, so he throws his voice: "It's my own business." Then a screen does the rest, and the man walks himself off the field. Twenty minutes later he's spent, and no use to anybody until morning.
+Think how cheaply you were put out of action. Take a man with people to love and work to do. Maybe he has a house to frame, or a school to start, or a song to finish. How would the Liar stop him? The Liar has no hands, so he throws his voice: "It's my own business." Then a screen does the rest, and the man walks himself off the field. Twenty minutes later he's spent, and no use to anybody until morning.
 
 ![](images/illustrations/fit-the-house-and-the-bait.png){.illustration width=80%}
 
@@ -46,7 +46,7 @@ And this question isn't hard to settle. Nobody's sending you on a ten-year campa
 
 Being fit isn't the price of being loved. It's what a loved man is for.
 
-The Bible tells of Isaiah, a prophet, a man who spoke for God. He saw a vision of God on his throne. He cried out in despair. He thought he was done for, because he knew what he was. Then an angel touched his lips with a coal from the altar and told him his sin was forgiven.
+The Bible tells of Isaiah, a prophet, a man who spoke for God. He saw a vision of God on his throne. He cried out in despair. He thought he was done for, because he knew what he was. Then a seraph, one of the angels around God's throne, touched his lips with a coal from the altar and told him his sin was forgiven.
 
 Then God asked, "Who will go for us?" The forgiven man didn't hesitate. He said, "Here I am. Send me!"
 

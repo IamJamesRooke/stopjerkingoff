@@ -4,9 +4,9 @@
 
 Here's the laugh.
 
-It comes from a writer who goes by Guillaco, in a short work called *Meditations of a Porn Addict*. His reasoning: the habit gives you nothing and only hurts you, so wanting it makes about as much sense as wanting to drink bleach. Then he pictured the support forum for it, the kind where men quitting this habit count their days and sign up for monthly challenges. Here it is, lightly edited.
+It comes from a writer who goes by Guillaco, in a short work called *Meditations of a Porn Addict*. His reasoning: the habit gives you nothing and only hurts you, so wanting it makes about as much sense as wanting to drink bleach. Then he pictured the support forum for it, the kind where men quitting this habit count their days and sign up for monthly challenges. Here is the forum, lightly edited.
 
-"Hi! We are NoBleach, and we host challenges in which participants, called Bleachstronauts, abstain from drinking bleach for a period of time. Whether you want a monthly challenge as a test of self-control, or whether excessive bleach drinking has become a problem in your life and you want to quit for longer, you will find a supportive community and plenty of resources here."
+"Hi! We are NoBleach, and we host challenges in which participants, called Bleachstronauts, abstain from drinking bleach for a period of time. Whether you want a monthly challenge, or you want to quit for longer, you will find a supportive community here."
 
 ![](images/illustrations/bleach-bleachstronaut.png){.illustration width=80%}
 
@@ -30,11 +30,11 @@ Guillaco wants you to see "how ridiculously easy it is (and always will be)" to 
 
 ## Sugar in the glass {-}
 
-You'll say bleach tastes foul, and the orgasm feels good for a few seconds. Fine. Stir a spoonful of sugar into the glass. It's still bleach.
+You'll say bleach tastes foul, and the habit feels good for a few seconds. Fine. That good feeling is only the Little Monster going quiet. Stir a spoonful of sugar into the glass. It's still bleach.
 
 ![](images/illustrations/bleach-sugar-in-the-glass.png){.illustration width=80%}
 
-Now say the old bargains in a Bleachstronaut's voice.
+Now say the old bargains in a forum member's voice.
 
 "I'm drinking bleach, but at least it isn't the strong kind."
 
@@ -44,9 +44,9 @@ Now say the old bargains in a Bleachstronaut's voice.
 
 The joke isn't on the men. Every one of them is trying. It's on the idea that this takes heroics.
 
-You're smiling because you can see what the Bleachstronauts can't. Nobody needs courage, a counter or a monthly challenge to keep from drinking bleach. He only has to look at what's in the glass. After that, not drinking it isn't an achievement. It's a Tuesday.
+You're smiling because you can see what those men can't. Nobody needs courage, a counter or a monthly challenge to keep from drinking bleach. A man only has to look at what's in the glass. After that, not drinking it isn't an achievement. It's just what a sane man does.
 
-That's all the final step is.
+That's all your No is. You look, and you say out loud what you see.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Stopping takes courage.' Kept. One line makes clear who the joke is on. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -57,3 +57,5 @@ That's all the final step is.
 <!-- CARRIED OVER from chapters/27c-not-drinking-bleach.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 DEVIL MERGE round 1 (log in editorial/devil-merge/review/r1/p8b-EDIT.md). The four forum posts and 'It's a Tuesday' are untouched. A cold listener who has never seen such a forum now gets one clause saying what is being parodied. The 'not mocking' disclaimer is said once, in the book's own voice ('The joke isn't on the men'). 'At least I'm sharing the glass with a real woman' became 'At least I'm not drinking alone': heard alone, the old line put the woman, and a married man's own bed, in the bleach. The fourth bargain ('the good wine') is cut and parked: the phrase is explained nowhere in the book now, and three bargains land better than four. No devil here on purpose. -->
+
+<!-- 2026-12-04 MOVING WINDOW 48 (ten readers): 'the orgasm feels good' (conceded a benefit, explicit word) now 'the habit feels good for a few seconds ... only the Little Monster going quiet'; NoBleach welcome trimmed to one breath (within 'lightly edited'); 'Here is the forum'; Bleachstronauts said only inside the forum text; bare 'He' now 'A man'; 'It's a Tuesday' (repeated Fit for Service) now 'just what a sane man does'; last line names the No ('You look, and you say out loud what you see'), so 'final step' no longer clashes with the next chapter's 'not a final session'. Guillaco source is in the notes above (flagged by every reader for wording and permission; FLAGS.md). Joins: Fit for Service (living alone line, seraph, 'The Liar has no hands', 'Don't take my word for it'); But I've Promised This Before (recap trimmed; you set down the plate, not carry the pest; prodigal sentence split). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
