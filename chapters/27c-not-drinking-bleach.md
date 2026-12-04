@@ -2,7 +2,7 @@
 
 *Stopping takes courage.*
 
-Before the final step, one laugh.
+Here's the laugh.
 
 It comes from a writer who goes by Guillaco, in a short work called *Meditations of a Porn Addict*. His reasoning: the habit gives you nothing and only hurts you, so wanting it makes about as much sense as wanting to drink bleach. Then he pictured the support forum for it, the kind where men quitting this habit count their days and sign up for monthly challenges. Here it is, lightly edited.
 

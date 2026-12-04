@@ -12,35 +12,33 @@ Picture a soldier who shows up drunk for duty. Maybe he's on the right side. May
 
 So it was never only your own business. A man ruled by lust is that soldier. He's loved, he's enlisted, and he's unfit. He can't serve at full strength, and the people leaning on him get a fraction of him.
 
-You know who they are. Your wife got the husband who was half elsewhere. Your kids got the hurried bedtime story. Your friends got the calls you never returned. Your work got what was left of your head. Don't take that from a book. Add up last week's hours, and ask who would've had them.
+You know who they are. Your wife, if you have one, got the husband who was half elsewhere. Your kids got the hurried bedtime story. Your friends got the calls you never returned. Your work got what was left of your head. Don't take that from a book. Add up last week's hours, and ask who would've had them.
 
 None of them filed a complaint. They just got less.
 
 ## Off the field {-}
 
-Think how cheaply you were put out of action. Take a man with people to love and work to do. Maybe he has a house to frame, or a school to start, or a song to finish. How would an enemy stop him? Show him a little skin on a screen, and he walks himself off the field. Twenty minutes later he's spent, and no use to anybody until morning.
+Think how cheaply you were put out of action. Take a man with people to love and work to do. Maybe he has a house to frame, or a school to start, or a song to finish. How would the Liar stop him? He has no hands, so he throws his voice: "It's my own business." Then a screen does the rest, and the man walks himself off the field. Twenty minutes later he's spent, and no use to anybody until morning.
 
 ![](images/illustrations/fit-the-house-and-the-bait.png){.illustration width=80%}
 
-Think what that cost. A house, a school, a song. Traded for a little skin on a screen.
+A house, a school, a song. Traded for twenty minutes.
 
 ## One ordinary Tuesday {-}
 
-Everybody honors the man who dies for what he believes. Paul, the apostle, asked for something that sounds smaller and lasts longer. Because of God's mercy, he wrote, "present your bodies a living sacrifice." A sacrifice was an animal given to God on an altar, and it died. Paul asks for a life.
+Everybody honors the man who dies for what he believes. Paul, an early leader of the church, asked for something that sounds smaller and lasts longer. Because of God's mercy, he wrote, "present your bodies a living sacrifice." A sacrifice was an animal given to God on an altar, and it died. Paul asks for a life.
 
-What's asked of you isn't a hero's death. It's one ordinary Tuesday, awake. Then the next one.
+What's asked of you isn't a hero's death. It's one ordinary Tuesday, awake. Then the next one, and it's easy, because the question is settled.
 
 If you don't pray, you know this already. Any man can be brave for one loud minute. The man people lean on is the one who shows up every day.
 
-And for this one thing, the daily sacrifice costs less than you'd think. What goes on the altar is you, awake. The habit isn't the offering. It's a pest's dinner order, and you're turning it down.
+And for this one thing, the sacrifice costs you nothing. What goes on the altar is you, awake. The habit isn't the offering. It's the Little Monster's dinner order, and you're about to turn it down.
 
 ![](images/illustrations/fit-the-pests-order.png){.illustration width=80%}
 
 ## Sober first {-}
 
-Men who've quit drinking will tell you this. Whatever you put ahead of staying sober, you'll lose.
-
-That doesn't mean building your life around it. It means settling the question, so you can get on with everything else. A sober soldier doesn't spend the day thinking about drink. He does his job.
+Settle the question once. That doesn't mean building your life around it. It means getting it out of the way, so you can get on with everything else. A sober soldier doesn't spend the day thinking about drink. He does his job.
 
 And this question isn't hard to settle. Nobody's sending you on a ten-year campaign. Save your grit for something that deserves it. You'll need it out there.
 
@@ -50,7 +48,7 @@ Being fit isn't the price of being loved. It's what a loved man is for.
 
 The Bible tells of Isaiah, a prophet, a man who spoke for God. He saw a vision of God on his throne. He cried out in despair. He thought he was done for, because he knew what he was. Then an angel touched his lips with a coal from the altar and told him his sin was forgiven.
 
-Then God asked who would go for him. The forgiven man didn't hesitate. He said, "Here I am. Send me!"
+Then God asked, "Who will go for us?" The forgiven man didn't hesitate. He said, "Here I am. Send me!"
 
 ![](images/illustrations/fit-here-am-i.png){.illustration width=80%}
 
@@ -58,7 +56,7 @@ If you pray, that's your line. "Here I am. Send me."
 
 If you don't, the plain version is just as true. Somebody needs you sober.
 
-The first job will be small. You'll go back for one man you know, someone still where you were.
+The first job will be small. One man you know is still where you were, and he could use a friend who got out.
 
 You're about to say your No. But laugh first.
 
@@ -103,3 +101,5 @@ SOURCES (Fit for Service, unnumbered chapter before Chapter 28; added 2026-11-15
 <!-- 2026-12-02 DEVIL MERGE round 1 (log in editorial/devil-merge/review/r1/p8b-EDIT.md). THE ENEMY IS NAMED ONCE: 'Nobody bothers to distract a man who doesn't matter' had a plan and no doer; it is now 'The old liar doesn't waste a line on a man who doesn't matter.' 'He walks himself off the field' is untouched, so nobody is let off. 'How do you stop him?' (the reader suddenly the enemy) is now 'How would an enemy stop him?' Heading 'Worth taking out' became 'Off the field' ('take out' also means a date or a meal). CONTRADICTION CLOSED: the daily sacrifice was 'harder' than dying, then 'costs less than you'd think', then 'takes no courage'; it now 'lasts longer'. Romans 12:1 gets its mercy back ('Because of God's mercy, he wrote'), and the altar line no longer makes the habit the offering: the man is the offering, the habit is a pest's dinner order. 'Plenty of faiths' became 'Everybody' (it read as a dig). 'Sober first' trimmed: its last lines were the next chapter's whole point, a page early. Isaiah: 'prophet' and 'Woe is me' explained in place. One check for the skeptic: add up last week's hours. -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 20: 'Think what that says about you. The old liar doesn't waste a line on a man who doesn't matter. You were worth taking off the field.' cut (two reviewers found it confusing); replaced with the round 1 editor's cut version: 'Think what that cost. A house, a school, a song. Traded for a little skin on a screen.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-04 MOVING WINDOW 47 (ten readers): the unnamed 'enemy' is now the Liar, who has no hands and throws his voice ('It's my own business'), and 'a little skin on a screen' (a tempting cue, said twice) is gone; the repeat now 'Traded for twenty minutes'; wife 'if you have one'; Paul placed; the daily sacrifice 'costs you nothing' (no benefits given up) and the Tuesdays are 'easy, because the question is settled'; the pest named as the Little Monster, 'about to turn it down' (No not yet said); the unsourced sober men's saying cut ('Settle the question once'); Isaiah: 'Who will go for us?' (Isa 6:8 WEB, check before print); the first job no longer sends the reader back. Joins: Off the Diving Board 'small fear'/'large fear' (sizes now stand on their own), 'the boy', and from the window-46 leftovers 'It's your life, handed back', 'women included', 'false', 'sits'; Not Drinking Bleach opens 'Here's the laugh' (no double announcement). Guillaco quotes flagged by six readers: source is in that chapter's notes; check at w48. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->

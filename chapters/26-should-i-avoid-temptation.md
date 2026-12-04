@@ -6,7 +6,7 @@ What keeps a man in the trap is fear of life outside it.
 
 ## Tonight {-}
 
-The small size is panic. It comes when the evening stretches ahead with nobody in it. It's strongest right before the step, before you've even stopped. Nothing is banging yet. You're only afraid it will.
+The small fear is panic. It comes when the evening stretches ahead with nobody in it. It's strongest right before the step, before you've even stopped. Nothing is banging yet. You're only afraid it will.
 
 It's what a boy feels on his first diving board. The board is two feet above the water. From up there it looks like ten. Every instinct tells him he's about to crack his skull.
 
@@ -14,7 +14,7 @@ He isn't afraid of the water. He's afraid of the step.
 
 Your step is one word, No, said out loud when your day comes.
 
-The step takes one second. The rest is easy, and he comes up laughing.
+The step takes one second. The rest is easy, and the boy comes up laughing.
 
 ![](images/illustrations/temptation-diving-board.png){.illustration width=80%}
 
@@ -22,7 +22,7 @@ Plenty of men have jumped before you. The water's deep enough.
 
 ## The rest of my life {-}
 
-The large size is slower. It's the worry that some day will come that you can't bear without the habit. The lonely Christmas. The months when your wife is sick. The week you lose your job.
+The large fear is slower. It's the worry that some day will come that you can't bear without the habit. The lonely Christmas. The months when your wife is sick. The week you lose your job.
 
 The opposite is true. The habit never carried one hard night for you. You got up with the same trouble, less sleep, and a secret on top.
 
@@ -44,13 +44,13 @@ When a man stops, he looks around for something to put in the gap.
 
 Mostly he finds another version of what he left. The scroll. The dating app kept "just to look". The film in his head. None of these is anything new. Each is the same dinner on another plate.
 
-Or he finds the fridge. The restless feeling is a lot like hunger, so some men try to eat it away. But a stuffed man lies bloated and bored, and that's exactly where the Liar finds him.
+Or he finds the fridge. The restless feeling is a lot like hunger, so some men try to eat it away. But a stuffed man sits bloated and bored, and that's exactly where the Liar finds him.
 
 Use none of them. Not one.
 
 ![](images/illustrations/harder-use-none-of-them.png){.illustration width=80%}
 
-A substitute doesn't make stopping easier. It makes it harder. Reach for one, and you've agreed to something fatal: "There's a hole here, and I need to stuff it."
+A substitute doesn't make stopping easier. It makes it harder. Reach for one, and you've agreed to something false: "There's a hole here, and I need to stuff it."
 
 Jesus told a story about a house swept clean and left empty. It didn't stay empty. Worse trouble moved in than had moved out. Yours won't stand empty. It fills with people, work and long evenings, and none of them is another plate. The habit made the gap. It never filled it.
 
@@ -76,13 +76,13 @@ Beyond that, you don't need to rearrange your life.
 
 ## Then go live {-}
 
-Once you've said your No, don't hide at home for the first weeks. What sent you back to your room in the past was mostly an empty evening. So go out. Go to the wedding, the party, the beach. Talk to women, and look them in the eye.
+Once you've said your No, don't hide at home for the first weeks. What sent you back to your room in the past was mostly an empty evening. So go out. Go to the wedding, the party, the game. Talk to people, women included, and look them in the eye.
 
 Enjoy one thing while you're out. You don't need anything from any woman in the room. You can talk to her, enjoy the talk, and go home with a clear head.
 
 Paul wrote to Timothy, a young pastor he had trained, and gave two orders in one breath. Run from youthful lusts. Chase what's good, alongside others who want the same. Both orders are plain good sense for anyone. Run from the one thing, and run after the rest.
 
-So go after it. A trail. A workbench. A long supper with friends. You're not filling a gap. The evenings are yours again.
+So go after it. A trail. A workbench. A long supper with friends. None of these is another plate. It's your life, handed back.
 
 The step takes one second. The water's fine.
 
