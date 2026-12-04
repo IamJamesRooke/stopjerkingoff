@@ -6,9 +6,9 @@ A man who stops is often startled by his own body. It keeps right on being a man
 
 ## Four things that are not a slip {-}
 
-**Ordinary desire.** You're a man, and that isn't going to stop. You'll still notice a beautiful woman, and your body will still stir. What goes is the need, the nagging sense that something must be done about it. One man who stopped described what's left: "I get urges. But wave them away like annoying flies."
+**Ordinary desire.** You're a man, and that isn't going to stop. You'll still notice a beautiful woman, and your body will still stir. What goes is the need, the nagging sense that something must be done about it. One man, seventy-six days in, described what's left: "I get urges. But wave them away like annoying flies."
 
-**Morning erections.** Most mornings you'll wake up hard, same as before. It's plumbing. Doctors tie it to the cycles of sleep. An erection is not an instruction. Get up, and it goes.
+**Morning erections.** Most mornings you'll wake up hard, same as before, unless a flat spell pauses it for a while. It's plumbing, just how the body works. Doctors tie it to the cycles of sleep. An erection is not an instruction. Get up, and it goes.
 
 **Wet dreams.** Sooner or later you'll probably have one. You weren't there to make a decision, so it's not a slip. There's nothing to confess. Strip the sheets and carry on. Just don't lie awake afterward replaying the dream. That part you are awake for.
 
@@ -18,13 +18,13 @@ A man who stops is often startled by his own body. It keeps right on being a man
 
 Here's how it goes. A man stops, and for the first days his desire is loud. Then it goes quiet. He stops waking up hard. A beautiful woman walks past, and nothing stirs. He feels unplugged below the waist.
 
-Nobody warned him, so he draws the obvious conclusion. Stopping has broken him.
+He doesn't know that, and a thought arrives that sounds like his own worry: "Stopping broke you. Better check." Notice the word "you". That's the Liar, throwing his voice from the yard.
 
 ![](images/illustrations/body-he-thinks-it-broke-him.png){.illustration width=80%}
 
 He gets scared. One night he decides to check, just to be sure everything still works. It works. And that ends his freedom for a long time. The Little Monster has been fed, and the man comes away sure that stopping is dangerous.
 
-Look at what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. The complaint has made a full U-turn. His advice hasn't changed at all. A liar doesn't need his story to stay straight. He only needs his pet fed.
+Look at what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. His story has made a full U-turn. His advice hasn't changed at all. A liar doesn't need his story to stay straight. He only needs his pet fed.
 
 The check can't even tell the man anything. If his body answers, the Liar says, "Good. And now that you've started, why stop?" If it doesn't, the man panics and goes hunting for something stronger. The Little Monster gets fed either way.
 
@@ -32,7 +32,7 @@ That isn't a check. It's the habit in a lab coat.
 
 ## What's really happening {-}
 
-Nobody has measured the flat spell in a lab. Here's what men report, and the usual guess at the reason. For years the body was flooded with more stimulation than any man was built for. It coped by turning its own sensitivity down. Take the flood away, and for a while ordinary life isn't loud enough to register. Then the dial comes back up.
+Doctors haven't studied the flat spell well. Here's what men report, and the usual guess at the reason. For years the body was flooded with more stimulation than any man was built for. It coped by turning its own sensitivity down. Take the flood away, and for a while ordinary life isn't loud enough to register. Then the dial comes back up.
 
 So the flat spell looks like repair. A man in bed with the flu doesn't run a marathon to prove his legs still work. He rests, and he gets well.
 
@@ -52,11 +52,11 @@ If low desire or erection trouble lasts more than a few weeks, or just worries y
 
 And if you feel low most of the day for more than two weeks, that's not the Little Monster. See a doctor about that too. It's very treatable.
 
-If you're married, and your body doesn't answer with your wife after years of the habit, be patient with it. It looks like the same repair, and nobody can give you a date. Tell her what's going on, because the worst part for her is thinking it's her fault. And none of this means pulling away from her. She isn't the habit.
+If you're married and your body is slow to respond to your wife after years of the habit, be patient with it. It looks like the same repair, and nobody can give you a date. Tell her what's going on, because the worst part for her is thinking it's her fault. And none of this means pulling away from her. She isn't the habit.
 
-One more thing. The internet promises that holding it in will let you bench-press a truck. Nothing you hold in turns into muscle. If you feel better for stopping, as many men say they do, enjoy it as a bonus. You stopped to be free.
+One more thing. The internet promises that holding it in will make you as strong as a bull. Nothing you hold in turns into muscle. If you feel better for stopping, as many men say they do, enjoy it as a bonus. You stopped to be free.
 
-That covers your body. One morning, weeks from now, you'll notice you're free. A lie comes right behind that morning.
+That covers your body. One morning, maybe, you'll notice you're free. Watch what shows up next.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Stopping broke me. I'd better check it still works.' Trimmed. Parked: the epigraph, the libido quotation, the timetable testimonies for men whose body doesn't work with their wife, the sex-therapist paragraph, most of 'Nothing to store up'. No day counts. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -77,3 +77,5 @@ That covers your body. One morning, weeks from now, you'll notice you're free. A
 <!-- 2026-12-02 JAMES'S CALLS: Decision 20: restored 'And that ends his freedom for a long time.' (was 'And he's back where he started.'). Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-04 MOVING WINDOW 52 (ten readers): 'the old liar'/'the liar' now 'the Liar'; 'a great many men' (uncounted) now 'men'; the phone (the pet's, after the No) now 'The pet has gone quiet'; the closing flu repeat and 'like a grown man' cut (the doctor advice already stands above). Kept: 'And that ends his freedom for a long time' (James's Decision 20); the 'annoying flies' quote (sourced: research/round2/sources-log.md, a 76-day man). -->
+
+<!-- 2026-12-04 MOVING WINDOW 53 (ten readers): the Liar now speaks inside the flat-spell story ('Stopping broke you. Better check.' with the I-to-you clue from Whose Voice Is That?), so 'Look at what the Liar just did' has a referent; the flies quote placed ('seventy-six days in', sourced); 'plumbing' glossed; morning erections note the flat-spell pause; 'complaint' now 'story'; 'measured in a lab' now 'Doctors haven't studied ... well'; married sentence untangled; 'bench-press a truck' now 'as strong as a bull'; the hook no longer promises a morning ('maybe') or repeats Never Test It's opening. Kept, against eight readers: 'And that ends his freedom for a long time' (James's Decision 20; FLAGS). -->

@@ -2,7 +2,7 @@
 
 *I'll just see if I've beaten it.*
 
-Some time after they stop, many men have a moment when they simply know they're free. Right behind it comes a lie.
+Some time after they stop, many men have a moment when they simply know they're free.
 
 It's hard to describe and impossible to mistake. The morning looks scrubbed clean. Up to then you've been telling yourself you don't need the habit. Now you don't have to tell yourself anything. The last thread has gone.
 
@@ -10,9 +10,9 @@ It usually comes in one of the old danger spots. A hotel room on a business trip
 
 ![](images/illustrations/moment-hotel-room.png){.illustration width=80%}
 
-Take the man on the couch, the one who kept his phone face down on the cushion. His wife reaches across and picks up his phone to check the time, and nothing in his chest jumps. Only afterward does he notice the phone was lying face up.
+Picture a man who always kept his phone face down on the couch cushion. His wife reaches across and picks up his phone to check the time, and nothing in his chest jumps. Only afterward does he notice the phone was lying face up.
 
-One of the Psalms, the Bible's old songs, has a picture of it. "Our soul has escaped like a bird out of the fowler's snare." A fowler is a man who traps birds. The bird is out, and the snare lies broken on the ground behind it. The song says who broke it: "Our help is in the LORD's name." If you don't pray, keep the bird. It's out, and it doesn't fly back in to see if the snare still works.
+One of the Psalms, the Bible's old songs, has a picture of it. "Our soul has escaped like a bird out of the fowler's snare." A fowler is a man who traps birds. The bird is out, and the snare lies broken on the ground behind it. The song gives the credit: "Our help is in the LORD's name." If you don't pray, keep just the bird. It's out, and it doesn't fly back in to see if the snare still works.
 
 ![](images/illustrations/moment-the-broken-snare.png){.illustration width=80%}
 
@@ -26,9 +26,9 @@ Picture a man who's been off heroin for a year. He's working, sleeping through t
 
 Nobody ever proved he was free of heroin by putting the needle back in. The test is the relapse.
 
-And the test is rigged. It'll feel good for a few seconds, and the same voice will call that proof you still want it.
+And the test is rigged. It'll quiet the banging for a few seconds, and the same voice will call that proof you still want it.
 
-Look at what the test takes for granted. It assumes you can have one and then stop on willpower. That's the Willpower Method on a victory lap. There's no moderating this. One is the whole thing starting again.
+Look at what the test takes for granted. It assumes you can have one and then stop on willpower. That's the old willpower way, gritting your teeth, out on a victory lap. There's no moderating this. One plate, and the banging starts up again.
 
 And thinking you're the one man who can is pride. An old proverb from the Bible has it right. "Pride goes before destruction, and an arrogant spirit before a fall." You don't need faith to have watched that happen to somebody.
 
@@ -46,7 +46,7 @@ Plenty of men never get one. They just notice one day that it's been quiet for a
 
 So don't sit by the window waiting for a sign. You were free when you said your No, not when the weather changed.
 
-The supply was cut off the minute you said it. So go and enjoy your life. The moment, or the quiet, will arrive without your help.
+The supply was cut off the minute you said it. So go and enjoy your life. 
 
 So nobody falls on purpose. What if you fall anyway?
 
@@ -85,3 +85,5 @@ So nobody falls on purpose. What if you fall anyway?
 <!-- 2026-12-02 DEVIL MERGE round 1 (log in editorial/devil-merge/review/r1/p8b-EDIT.md). The lie is now promised in the first line (it used to arrive 200 words in). THE ONE TOUCH OF THE MAP in this chapter: the cleverest lie 'comes in your own voice', and 'the same voice' rigs the test; the pride stays the man's own. The tempter's question ('if it does nothing for me, I'll know') is answered: the test is rigged. 'The whole chain' (unexplained) became 'One is the whole thing starting again.' The Little Monster is no longer 'back at the top of the stairs' (he never left the back room): he's 'banging again, as loud as ever'. NOTE: the drawing revelation-back-at-the-top-of-the-stairs.png sits beside that line and may need a look. 'The man on the couch' is restated in place (phone face down on the cushion), so the face-up phone pays off for a cold listener. A plain line for the man who doesn't pray sits beside the Psalm. 'You're free when you decide' and 'the habit is finished the minute you say your No' became one line that no longer argues with the Psalm or reads backward aloud. One of two 'dressed as' jokes dropped. CHECK BEFORE PRINT: Psalm 124:8 (WEB main text may read 'Yahweh's name'), Proverbs 16:18 ('an arrogant spirit' or 'a haughty spirit'). -->
 
 <!-- 2026-12-02 PICTURE PASS: The test meal: 'He was nearly gone' became 'He was out, and nearly starved... he's back in', matching the timeline (out at the No; a plate lets him back in, as Isn't It Marvelous says). -->
+
+<!-- 2026-12-04 MOVING WINDOW 53 (ten readers): opening's 'Right behind it comes a lie' (echo of the last chapter's hook) cut; the couch man introduced in place; 'The song says who broke it' (the verse doesn't) now 'gives the credit'; 'keep just the bird'; the rigged test 'quiets the banging' (no 'feel good': no benefits at all); 'Willpower Method' glossed as 'the old willpower way, gritting your teeth'; 'One is the whole thing starting again' (against the no-zero rule) now 'One plate, and the banging starts up again'; 'will arrive without your help' (repeat) cut. Psalm 124:8 'the LORD's name': the standard WEB reads 'Yahweh'; FLAGS. -->
