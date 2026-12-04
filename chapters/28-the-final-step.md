@@ -12,7 +12,7 @@ Can you name a benefit lust still gives you? A passing doubt doesn't count. Neit
 
 Most men find the same one. *It calmed me down. It helped me sleep. It was mine.* Take it apart the way you've learned to. What you felt was the Little Monster going quiet. Ten minutes later you were clearing the history, and by the next night he was banging again. Nothing came out of that room with you.
 
-If it still holds, don't force the words. Sleep on it, and take the step tomorrow. One night costs you nothing. Just don't let one night become two. The second night is the old lie again.
+If it still holds, don't force the words, and don't put them off either. Say the doubt out loud, and look at it again before the day is out. "Tomorrow" is the old lie's favorite word.
 
 You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
 
@@ -20,11 +20,11 @@ You don't have to feel brave, and you don't need a clean record. A man who's fai
 
 Jesus told men not to swear oaths at all. He asked for plain speech instead: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean.
 
-So it isn't the old vow. A vow is a promise kept on your own strength, and yours ran out every time. This is an answer and a plea for help. You answer the Liar, and you ask for help to keep it. That's why you can't fail: none of it rests on your grit.
+So it isn't the old vow. A vow is a promise kept on your own strength, and yours ran out every time. This is an answer and a plea for help. You answer the Liar, and you ask for help to keep your answer. That's why you can't fail: none of it rests on your grit.
 
 You say it once. It's your answer to the Liar, the voice that's sounded like your own all these years. He's had your signature long enough. Today he gets a plain No, and no argument.
 
-Then the plate stays down, and you carry the pet out the front door in one hand. No dinner, no room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. You already know he has nothing you want. He starves out there, and sooner or later he goes quiet.
+Then the plate stays down. No dinner, no room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. You already know he has nothing you want. He starves out there, and sooner or later he goes quiet.
 
 ## The prayer {-}
 
@@ -34,7 +34,7 @@ Here is how.
 
 ![](images/illustrations/final-step-kneel.png){.illustration width=80%}
 
-**2. Pray this.** Use your own words if you prefer, but keep every line of the No, and don't make it long or clever. The prayer leans on a promise in the Bible: if we confess our sins, God forgives them and makes us clean. Near the end you'll ask to be shown one man to go back for, a man you know who is still where you were. And you'll ask God to come and live in this house. That's the swept, empty house from Jesus's story, filled this time, and with no stopgap moved in.
+**2. Pray this.** Use your own words if you prefer, but keep every line of the No, and don't make it long or clever. The prayer leans on a promise in the Bible: if we confess our sins, God forgives them and makes us clean. Near the end you'll ask to be shown one man you can help later, a man you know who is still where you were. And you'll ask God to come and live in this house. That's the swept, empty house from Jesus's story, filled this time, and with no stopgap moved in.
 
 > Father, I confess it.
 >
@@ -153,3 +153,5 @@ Do it now.
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
 
 <!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): two short lines only: "All the No takes from you is the cheap way out" (answers the bed clause, see But I'm Going to Marry Her) and '"Not tonight" is soft' at step 4 (see The Week That Never Comes). -->
+
+<!-- 2026-12-04 MOVING WINDOW 49 (ten readers): 'Sleep on it, and take the step tomorrow' (a nightly loophole) now 'don't put them off either ... "Tomorrow" is the old lie's favorite word'; the duplicate carry-out (step 4 has it) cut from the plate paragraph; 'keep it' now 'keep your answer'; 'one man to go back for' (idiom) now 'one man you can help later'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
