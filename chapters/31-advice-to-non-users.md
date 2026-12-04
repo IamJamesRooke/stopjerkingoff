@@ -16,7 +16,7 @@ This part is for you, whether you're married to him or not. It isn't about how t
 
 **It is a betrayal, and you may call it that.** Whatever he calls it, he hid something from you, maybe for years. He gave to a screen, or to his own head, what he promised to you. You're allowed to be hurt, angry or numb, or all three in one afternoon. This book calls the habit a trap, and it says he was lied to. That explains how he got there. It doesn't excuse it or cancel what it cost you. He's the one who did it.
 
-**It was never about you.** He almost certainly carried it into the marriage from his teens, like a suitcase he never unpacked, before he knew your name. It's no verdict on your looks, your body or how often you say yes. Men married to women they adore are caught in it. One pastor's wife, writing to husbands who watch pornography, put the first question in six words: "Am I not enough for him?" She went on, "I felt ugly and unwanted." You were never the measure. If he's seemed far away in the bedroom, the habit is the likeliest reason. It's not your fault.
+**It was never about you.** He almost certainly carried it into the marriage from his teens, like a suitcase he never unpacked, before he knew your name. It's no verdict on your looks, your body or how often you say yes. Men married to women they adore are caught in it. Ashley Willis, a pastor's wife, writing to husbands who watch pornography, put the first question in six words: "Am I not enough for him?" She went on, "I felt ugly and unwanted." You were never the measure. If he's seemed far away in the bedroom, the habit is the likeliest reason. It's not your fault.
 
 ![](images/illustrations/beside-him-the-suitcase.png){.illustration width=80%}
 
@@ -24,7 +24,7 @@ This part is for you, whether you're married to him or not. It isn't about how t
 
 **You set the pace.** He may stop in a day. Trust can come back, but it comes back more slowly, and you don't have to hurry it to reward him. If you want to see his phone, ask, and he should show you. If you don't want that job, don't take it. You're not responsible for whether he stays free, and a fall of his is never your fault.
 
-**Your no is yours.** Sex isn't a medicine you owe him for his habit. The apostle Paul, who wrote much of the New Testament, does say a husband and wife owe each other affection, and he says it to both alike. He gives neither one the right to take it or demand it, least of all a husband who's broken your trust. Your being tired, sick or hurt was never his excuse, and this book tells him so. If closeness comes back, it comes at your speed.
+**Your no is yours.** Sex isn't a medicine you owe him for his habit. The apostle Paul, who wrote much of the New Testament, does say a husband and wife owe each other affection, and he says it to both alike. Nothing in his words licenses force or pressure, least of all from a husband who's broken your trust. Your being tired, sick or hurt was never his excuse, and this book tells him so. If closeness comes back, it comes at your speed.
 
 **You don't owe him cheerfulness.** If he's short-tempered in the first weeks, that's his to carry. You don't have to praise him, manage his mood or make life pleasant for him. Encourage him if you want to. It's not a duty.
 
@@ -32,7 +32,7 @@ This part is for you, whether you're married to him or not. It isn't about how t
 
 **Know when it's bigger than a book.** There may have been an affair, years of lying, anger turned on you, pressure in the bedroom, or something illegal. You may be afraid. Any of that is beyond a book. If you're in danger now, call your local emergency number. Tell someone you trust and get help. If anyone else was involved, see a doctor and ask to be tested. Getting help isn't disloyalty. Your safety and your children's come before his recovery.
 
-In time you may want to understand what had hold of him. Read the book from the start, for your own sake. It may answer what you've been asking yourself at night.
+In time you may want to understand what had hold of him. Read this book yourself, for your own sake. It may answer what you've been asking yourself at night.
 
 ## Getting him to read this book {-}
 
@@ -46,7 +46,7 @@ He's known for years, and he's preached that sermon to himself harder than you e
 
 Here's what's hard to see from outside. He doesn't keep doing it for the few seconds that feel good, whatever he says. He does it because he believes he can't manage without it. He thinks it calms him down, sends him to sleep and gets him through bad days. Underneath sits a bigger dread: that life without it would be gray.
 
-Corner him and he'll bare his teeth. Demand that he stop and he'll want it more. He'll hide it better too, and a hidden habit grows more precious.
+Corner him and he'll dig in. Demand that he stop and he'll want it more. He'll hide it better too, and a hidden habit grows more precious.
 
 So work the other way. Don't tell him how bad it is. Show him it can be left. If you're a man who's gotten out, say so. One sentence from someone he respects, "That had me for fifteen years and it's gone," does more than any lecture. If you're not, find him one: a testimony, or an older man with some sense. Be careful where you send him. Many forums run on day counters and gritted teeth, which is the hard way with a crowd watching.
 
@@ -55,8 +55,6 @@ He'll be braced for a book full of hellfire or hormone charts. Tell him there's 
 No confrontations, no arguments. Win one and you've lost him. Mention the book once, kindly, and leave it where he'll see it.
 
 ![](images/illustrations/book-on-table.png){.illustration width=80%}
-
-Parents and pastors come next.
 
 <!-- SOURCES (Chapter 31): every quote below is from the research files; check each against its page before publishing.
 - "Get in a group where you exhort one another every day against the deceitfulness of sin." — John Piper, "Strategies for Fighting Sexual Sin", https://www.desiringgod.org/messages/strategies-for-fighting-sexual-sin. Confirmed word for word on desiringgod.org, 2026-11-14 (research/quote-verification.md), and restored as a quote.
@@ -96,3 +94,5 @@ Parents and pastors come next.
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): three-lens review. Paul named and the 'owe' lines untangled; guards added where the husband could lift a line (truth still owed, harm stops today, 'he's the one who did it'); house words a straight-here reader doesn't know replaced (blessing, Willpower Method, streak counters); emergency number and testing said plainly; 'her husband's pornography' made safe until verified. NOTE: the SOURCES block above is stale (most quotes listed are no longer in this chapter; Ephesians 6:4 and the Ezekiel quote now live in 31b). Before and after: editorial/devil-merge/review/r1/p10-EDIT.md. -->
+
+<!-- 2026-12-04 MOVING WINDOW 58 (ten readers): the wife's quote now names its source in place (Ashley Willis, ChurchLeaders 2017, per SOURCES); Paul's line no longer claims more than 1 Corinthians 7 says ('Nothing in his words licenses force or pressure'); 'from the start' pointer now 'Read this book yourself'; 'bare his teeth' now 'dig in'; forward pointer 'Parents and pastors come next' cut. -->
