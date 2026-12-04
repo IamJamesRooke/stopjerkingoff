@@ -16,7 +16,7 @@ The conclusion is wrong. And a good picture of that Tuesday is two thousand year
 
 ## Swept, and empty {-}
 
-Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life. He told it about the crowd that kept asking him for signs, but it fits any life cleaned up and left empty.
+Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life. He told it to some religious teachers who kept asking him for a sign, but it fits any life cleaned up and left empty.
 
 The spirit leaves a man and wanders through dry, empty country, looking for somewhere to rest. It finds nothing. So it heads back to the man it left, its old house.
 
@@ -42,7 +42,7 @@ You swept the floors, but you never cleared out his room. Look at it. His name i
 
 Why would a man keep a room ready for a pest? Because you stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed him, and you kept his room the way he liked it.
 
-The Little Monster has played this game before. He knows you love him. He knows you're not really mad. So he doesn't go far. He sulks on the front step and bangs on the door. All he needs is patience. Sooner or later you'll want the banging to stop more than you want him gone. Then you'll let him in. It might take a few hours. It might take a few days, or a few weeks. But in the end you give in.
+The Little Monster has played this game before. He knows you love him. He knows you're not really mad. So he doesn't go far. He sulks on the front step and bangs on the door. All he needs is patience. Sooner or later you'll want the banging to stop more than you want him gone. Then you'll let him in. It might take a few hours. It might take a few days, or a few weeks. He's betting you'll give in.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 

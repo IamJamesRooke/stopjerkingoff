@@ -80,8 +80,8 @@ Then there's everything else it's supposed to give you: the relaxation, the so-c
 
 Tonight, do three things. None of them is "try harder".
 
-1. **Call off the war.** No quitting while you read: no vows, no streaks, no cutting down. Add one thing tonight. Stop hating yourself. It never helped once.
-2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, don't hate yourself for it. Notice whose hand carried the plate, and keep reading.
+1. **Call off the war.** Add one thing tonight. Stop hating yourself. It never helped once.
+2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, notice whose hand carried the plate, and keep reading.
 3. **Keep reading, in order.** The length costs you nothing, because nobody asks you to stop before the end. An hour a night finishes it in under a week, but a chapter or two a day is plenty.
 
 However often he bangs, keep reading.

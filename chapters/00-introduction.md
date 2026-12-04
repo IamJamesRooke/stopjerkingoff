@@ -106,7 +106,7 @@ He goes by a few names. The Bible calls him Satan, a Hebrew word that means the 
 
 The Liar writes the first draft. You sign it.
 
-Don't believe in a devil? The name still fits. The lies are real either way. You didn't make up a single one of them. An ad said it first, or a buddy, or a website that gets paid every time you believe it.
+Don't believe in a devil? The name still fits. The lies are real either way. You didn't write the first draft of a single one of them. An ad said it first, or a buddy, or a website that gets paid every time you believe it.
 
 Don't be scared of him, either. He's a cheap act. All he can do is talk. Look out the window, and you'll catch his lips moving.
 
@@ -146,7 +146,7 @@ Nobody's telling you to sin. If you want to turn around tonight, nothing in this
 
 ## Two in the morning {-}
 
-Now go back to the man in the bed. It's still two in the morning. The phone is face down, and he's staring at the ceiling. Out under the window, somebody's already working on tomorrow night's line.
+Now go back to the man in the bed. It's still two in the morning. The phone is face down, and he's staring at the ceiling. Out under the window, the Liar is already working on tomorrow night's line.
 
 Put one thing on the nightstand, right beside the phone.
 

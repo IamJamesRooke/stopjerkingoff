@@ -54,7 +54,7 @@ There's an old saying that fear stands for four words: False Evidence Appearing 
 
 - You're afraid of what happens if you stop feeding him.
 - You're afraid his tantrums will only get worse.
-- You're afraid the Liar's lies aren't lies after all. That without lust, life loses its meaning. That a life without a screen and a tissue isn't worth living.
+- You're afraid the Liar was telling the truth after all. That without lust, life loses its meaning. That a life without a screen and a tissue isn't worth living.
 
 Picture that life without him. What do you see?
 
@@ -72,9 +72,9 @@ It hasn't run out. Jesus told a story about a man who failed that badly. It's in
 
 A young man went to his father and asked for his share of the family money early, a shocking thing to ask of a living father. His father gave it to him. The son went off to a far country and wasted every cent on wild living.
 
-Then a famine hit. The only work he could find was feeding a farmer's pigs, and he got so hungry he wanted to eat their slop. Nobody gave him any.
+Then a famine hit, and food ran out across the land. The only work he could find was feeding a farmer's pigs, and he got so hungry he wanted to eat the pigs' food. Nobody gave him any.
 
-In that pigsty he came to his senses. He thought, *My father's hired men eat better than this.* So he got up and started home, rehearsing a speech on the way. *I'm not fit to be called your son. Take me on as a hired hand.*
+In that pigsty, he finally saw the truth. He thought, *My father's hired men eat better than this.* So he got up and started home, rehearsing a speech on the way. *I'm not fit to be called your son. Take me on as a hired hand.*
 
 While he was still a long way off, his father saw him and was filled with compassion. The old man ran down the road, threw his arms around him and kissed him. The son started his speech, and his father cut him off. He called for the best robe, a ring for his finger, sandals for his feet and a feast. This son of mine was dead, he said, and he's alive again. He was lost, and now he's found.
 
