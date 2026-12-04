@@ -1,39 +1,39 @@
 # The Rules in One Place {- #the-instructions}
 
-Here's the whole method, to carry in your pocket. Two things: say your No, and be glad. These ten rules spell it out. They're for the man who's taken the Final Step. If you haven't yet, don't try to quit yet, and read the book in order.
+You've got a man to go back for. First, here's the whole method, to carry in your pocket. Two things: stand on your No, and be glad. These ten rules spell it out. They're for the man who's taken the Final Step. If you haven't yet, don't try to quit yet, and read the book in order.
 
 ![](images/illustrations/pocket-card.png){.illustration width=80%}
 
-1. Be glad. You're off the ship, so don't mope.
-2. Ignore the forums and the friends who tell you to count days, cut down or "moderate". Never ignore your doctor, your counselor or your pastor about your health and your mind. If a counselor says to moderate, keep your appointments. This book's way is still never, not once.
-3. Refuse every stopgap and every substitute.
-4. Get it straight: the few seconds feel good, and you pay for them before and after. The relief was only the Little Monster going quiet. Lust has no benefits at all. You're giving up nothing.
+1. Be glad. You're off the sinking ship, and you lost nothing.
+2. Ignore the forums and the friends who say to count days or cut down. Never ignore your doctor, your counselor or your pastor about your health. If a counselor says to cut down, keep your appointments, and tell him plainly you've chosen never.
+3. Refuse every half-step and every substitute.
+4. Know this: the few seconds feel good, and you pay for them before and after. The relief was only the Little Monster going quiet. Lust has no benefits at all. You're giving up nothing.
 5. Don't wait for a better day. You stopped at the Final Step. Nothing is left to wait for.
-6. You said your plain No, once and outright. When the Liar comes back with a reason in your own voice, give none back. Don't soften it, and never answer him.
+6. You said your plain No, once and outright. When the Liar comes back with a reason in your own voice, give none back. Don't soften it, and never answer him. When the Little Monster bangs or rings the phone, let it ring.
 7. "Just once" does not exist.
-8. Never return. Not to the porn, the hand, the feed or the fantasy, and not to chasing women or any bed outside marriage.
+8. Never return. Not to the porn, your own hand, the feed or the fantasy, and not to chasing women or any bed outside marriage. If you ever slip, your No still stands. Put the plate down.
 9. Stay close to God. Pray, read the Bible, and find a church. You aren't standing guard. You're getting to know God, who set you free. If you're not a believer, stay close to the people who make you want to be this man.
-10. Pass it on. Go back for one man, and hand him this book.
+10. Pass it on. You know the man.
 
 ## Four lines to keep {-}
 
-Here are four old lines from the Bible. Learn one or two by heart. They're not for arguing with the old lie. It gets no answer. They're for you, on any ordinary day, at a red light or the sink, to remember who you belong to. If you're not a believer, borrow them anyway. They'll serve you better than a slogan on a coffee mug.
+Here are four old lines from the Bible. Learn one or two by heart. They're not for arguing with the Liar. He gets no answer. They're for you, on any ordinary day, at a red light or the sink, to remember who you belong to. If you're not a believer, borrow them anyway. They'll serve you better than a slogan on a coffee mug.
 
 > "For sin will not have dominion over you. For you are not under law, but under grace."
 >
-> — Paul, writing to the Christians in Rome (Romans 6:14)
+> Paul, writing to the Christians in Rome (Romans 6:14)
 
 > "Create in me a clean heart, O God. Renew a right spirit within me."
 >
-> — King David, praying after his worst sin (Psalm 51:10)
+> King David, praying after his worst sin (Psalm 51:10)
 
 > "Let's therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need."
 >
-> — From the letter to the Hebrews (Hebrews 4:16)
+> From the letter to the Hebrews (Hebrews 4:16)
 
 > "If therefore the Son makes you free, you will be free indeed."
 >
-> — Jesus, in John's Gospel (John 8:36)
+> Jesus, in John's Gospel (John 8:36)
 
 That's the list. One fear is left.
 
@@ -62,3 +62,5 @@ That's the list. One fear is left.
 <!-- 2026-12-02 JAMES'S CALLS: Decision 21: rule 2 now covers the counselor who says moderate: 'If a counselor tells you to moderate, respect that and keep your appointments. This book's way is still never, not once.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-04 MOVING WINDOW 56 (ten readers): 'decide' now 'say your No'; the start's two rules restated in place; 'the Final Step' capitalized; 'let out' (prison) now 'off the ship'; rule 2 shortened for the ear; 'the old liar' now 'the Liar'; rule 8 'Never go back' now 'Never return' (clashed with 'Go back for one man'); 'the chase' plain; rule 9's unexplained door replaced ('You're getting to know God, who set you free'); rule 10 'fit for service' (sounds earned) now 'Pass it on'. -->
+
+<!-- 2026-12-04 MOVING WINDOW 57 (ten readers): bridge from the ship chapter ('You've got a man to go back for. First...'); 'stand on your No' (the No is already said); rule 1 names the sinking ship, 'mope' cut; rule 2 shorter and plainer, counselor line no longer reads as defiance; 'stopgap' now 'half-step'; 'Get it straight' now 'Know this'; rule 6 gains the after-No picture (let the phone ring); rule 8 'your own hand' and slip hope ('your No still stands. Put the plate down.'); rule 10 cut to 'Pass it on. You know the man.' (third repeat of the rescue ask); 'the old lie. It' now 'the Liar. He'; em-dashes dropped from the four attributions. -->
