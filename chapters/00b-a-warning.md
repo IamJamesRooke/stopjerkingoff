@@ -20,7 +20,7 @@ Now ask why. Would you press a button to have never tasted steak? To have never 
 
 So part of you already knows. The pest doesn't belong up there.
 
-Here's the good news. You have a button. It's one plain No, said out loud to the voice under the window, near the end of this book. Say it, and you'll carry him out the front door with nothing left to come back for. It does the same job as any spring, and you'll be glad to press it.
+Here's the good news. You have a button. It's one plain No, said out loud to the voice under the window, near the end of this book. Say it, and you'll carry him out the front door and kick him off the step, with nothing left to come back for. It does the same job as any spring, and you'll be glad to press it.
 
 ## A trap, not a choice {-}
 
@@ -28,7 +28,7 @@ So how did the pest get in? Nobody invited him. No boy sits down and chooses fif
 
 Sure, you choose each time. You lock the door. You pick up the phone. But you never chose the habit. It's a trap. You walked into it as a boy, and the bait was your own body. The Liar has been minding that trap ever since.
 
-Here's what gives the trap away. No man in it wants his son in it.
+Here's what gives the trap away. Hardly a man in it wants his son in it.
 
 Ask a man in it if he'd start again. Not a chance. And tonight that same man will do it anyway. Nobody's making him. He'll tell you he just can't stop.
 

@@ -40,7 +40,7 @@ Every one of those is sold as taking the edge off. But that edge is what gets a 
 
 I couldn't clear every drug off that list. I wanted to be free of one, the one that had cost me the most. Lust.
 
-Willpower failed me for years. Then a free book called [*The Easy Peasy Way to Quit Porn*](https://easypeasymethod.org/), by a writer who goes by Hackauthor², kept me off porn for almost a year. Credit where it's due: the Little Monster comes from that book, and so does the heart of this method. That book borrowed its method from Allen Carr, an Englishman who taught smokers to quit without a fight. I went back to the habit, because I didn't do what the book said. That's on me, not the book.
+Willpower failed me for years. Then a free book called [*The Easy Peasy Way to Quit Porn*](https://easypeasymethod.org/), by a writer who goes by Hackauthor², kept me off porn for almost a year. I owe that book a debt: the Little Monster comes from that book, and so does the heart of this method. That book borrowed its method from Allen Carr, an Englishman who taught smokers to quit without a fight. I went back to the habit, because I didn't do what the book said. That's on me, not the book.
 
 I wanted a book like it that went past porn to lust itself. I couldn't find one. So I made this one, for one reader. Me.
 
