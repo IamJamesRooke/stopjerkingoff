@@ -10,21 +10,21 @@ The final step is a decision, spoken out loud. For a believer it's a prayer, and
 
 Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. A spoonful of sugar doesn't turn a glass of bleach into a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the old lie talking?
 
-Most men find the same one. *It calmed me down. It helped me sleep. It was mine.* Take it apart the way you've learned to. What you felt was the Little Monster going quiet. Ten minutes later you were clearing the history, and by the next night he was banging again. Nothing came out of that room with you.
+Most men find the same one. *It calmed me down. It helped me sleep. It was mine.* Take it apart. What you felt was the Little Monster going quiet. Ten minutes later you were clearing the history, and by the next night he was banging again. Nothing came out of that room with you.
 
 If it still holds, don't force the words, and don't put them off either. Say the doubt out loud, and look at it again before the day is out. "Tomorrow" is the old lie's favorite word.
 
-You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
+"I'm not ready" is the Liar's line too. Ready is a feeling, and it shows up after the No, not before. You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
 
 ![](images/illustrations/final-step-same-step.png){.illustration width=80%}
 
 Jesus told men not to swear oaths at all. He asked for plain speech instead: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean.
 
-So it isn't the old vow. A vow is a promise kept on your own strength, and yours ran out every time. This is an answer and a plea for help. You answer the Liar, and you ask for help to keep your answer. That's why you can't fail: none of it rests on your grit.
+So it isn't the old vow. This is an answer and a plea for help. You answer the Liar, and you ask for help to keep your answer. That's why you can't fail: none of it rests on your grit.
 
-You say it once. It's your answer to the Liar, the voice that's sounded like your own all these years. He's had your signature long enough. Today he gets a plain No, and no argument.
+It's one plain No, your answer to the Liar, the voice that's sounded like your own all these years. He's had your signature long enough. Today he gets a plain No, and no argument.
 
-Then the plate stays down. No dinner, no room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. You already know he has nothing you want. He starves out there, and sooner or later he goes quiet.
+After that, the plate stays down. No dinner, no room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. The pet has nothing you want. He starves out there, and sooner or later he goes quiet.
 
 ## The prayer {-}
 
@@ -34,7 +34,7 @@ Here is how.
 
 ![](images/illustrations/final-step-kneel.png){.illustration width=80%}
 
-**2. Pray this.** Use your own words if you prefer, but keep every line of the No, and don't make it long or clever. The prayer leans on a promise in the Bible: if we confess our sins, God forgives them and makes us clean. Near the end you'll ask to be shown one man you can help later, a man you know who is still where you were. And you'll ask God to come and live in this house. That's the swept, empty house from Jesus's story, filled this time, and with no stopgap moved in.
+**2. Pray this.** Use your own words if you prefer, but keep every line of the No, and don't make it long or clever. The prayer leans on a promise in the Bible, from the apostle John: if we confess our sins, God forgives them and makes us clean. It also asks God to come and live in this house, meaning your life. Jesus told of a house swept clean and left empty, and worse trouble moved back in. This time the house gets filled. Near the end you'll also ask to be shown a man to go back for: one man you know who is still where you were, so you can help him.
 
 > Father, I confess it.
 >
@@ -80,11 +80,11 @@ Add what it cost you, in your own words. Don't cut anything from the No.
 
 That's the decision, and it counts in full. A decision you've only thought is easy to un-think. One you've spoken has been heard, if only by you. If one day you want to pray the other version, it will still be here.
 
-**4. Then answer the voice.** Whichever version you said, turn toward the window. Say one word, out loud, to the voice out there: "No." Give it no reason. Don't soften it. "Not tonight" is soft. Then put the plate down. Pick up the Little Monster by the back of the neck, the way you'd lift a kitten, carry him out the front door, and shut it behind him.
+**4. Then answer the voice.** Whichever version you said, turn toward the window, where the Liar stands in the yard. Say one word to him, out loud: "No." Give it no reason. Don't soften it. "Not tonight" is soft. Then put the plate down. Pick up the Little Monster by the back of the neck, the way you'd lift a kitten, carry him out the front door, and shut it behind him.
 
 **5. Then, on your feet, say:**
 
-**"YES! I'M FREE!"**
+**"Yes! I'm free!"**
 
 Shout it if the neighbors can stand it.
 
@@ -155,3 +155,5 @@ Do it now.
 <!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): two short lines only: "All the No takes from you is the cheap way out" (answers the bed clause, see But I'm Going to Marry Her) and '"Not tonight" is soft' at step 4 (see The Week That Never Comes). -->
 
 <!-- 2026-12-04 MOVING WINDOW 49 (ten readers): 'Sleep on it, and take the step tomorrow' (a nightly loophole) now 'don't put them off either ... "Tomorrow" is the old lie's favorite word'; the duplicate carry-out (step 4 has it) cut from the plate paragraph; 'keep it' now 'keep your answer'; 'one man to go back for' (idiom) now 'one man you can help later'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-04 MOVING WINDOW 50 (ten readers): the title lie is now answered in place ('"I'm not ready" is the Liar's line too. Ready is a feeling, and it shows up after the No, not before'); the vow definition (now in But I've Promised This Before) cut here; 'You say it once' (heard as clashing with the Nos in the prayer and step 4) now 'It's one plain No'; the plate paragraph is a look-ahead ('After that') so step 4 owns putting it down; 'the way you've learned to' (send-back) cut; the prayer preamble rebuilt: 1 John named, the swept house told in place, 'stopgap' gone, 'go back for' explained; step 4 places the Liar in the yard; the shout lowercased for audio. The two prayers are untouched (word for word as James approved). Not taken: the reviewers' wish to turn 'I will not feed' into 'I am done feeding' (prayer wording is James's). -->
