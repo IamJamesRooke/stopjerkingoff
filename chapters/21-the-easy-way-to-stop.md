@@ -57,7 +57,7 @@ The Bible has older names for the two instructions. Deciding is repentance. The 
 
 Guilt sets up the next fall. The man who decides and then spends three weeks feeling filthy is still moping, only with a Bible in his hand, and he ends up back in the trap.
 
-The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say God might. That's for the man walking out. It's no pass for the man planning tomorrow night.
+The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say God might. That promise is for the man walking out of the habit. It's no pass for the man planning tomorrow night.
 
 One man spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. He turned it around in one sentence. "Our motive for repentance is the fact that God is good. Not the fact that you are bad."
 
@@ -67,13 +67,11 @@ If you don't pray, the plain part still holds. Drop the self-hatred. It never he
 
 And you can't order yourself to feel glad about losing something you value. You don't have to. You aren't losing anything. Once you know that, the gladness comes by itself.
 
-## Two warnings {-}
+## One warning {-}
 
 **Don't say your No yet.** Say it once you've seen through every lie, at the final step. A vow made on the strength of one good chapter is how the old vows were made.
 
-That isn't a night off. Turn around tonight. If you pray, confess and be forgiven now. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that hurts another person stops today. Only the spoken No waits for its day, and the wait is no license to feed the pest until then.
-
-**Don't brace for the first weeks.** Starving the Little Monster doesn't mean weeks of suffering.
+Waiting isn't a night off. Turn around tonight. If you pray, confess and be forgiven now. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that hurts another person stops today. Only the spoken No waits for its day, and the wait is no license to feed the pest until then.
 
 Here's what makes this decision hold. It isn't guilt, and it isn't grit. It's that you've seen the trap for what it is.
 
