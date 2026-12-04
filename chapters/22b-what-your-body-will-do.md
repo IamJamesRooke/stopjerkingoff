@@ -12,7 +12,7 @@ A man who stops is often startled by his own body. It keeps right on being a man
 
 **Wet dreams.** Sooner or later you'll probably have one. You weren't there to make a decision, so it's not a slip. There's nothing to confess. Strip the sheets and carry on. Just don't lie awake afterward replaying the dream. That part you are awake for.
 
-**A flat spell.** Some men find that desire switches off altogether for a while. It's not a slip, and men who've been through it say it passes. But there's a trap inside it, and the trap has sent a great many men back.
+**A flat spell.** Some men find that desire switches off altogether for a while. It's not a slip, and men who've been through it say it passes. But there's a trap inside it, and the trap has sent men back.
 
 ## The trap in the flat spell {-}
 
@@ -24,9 +24,9 @@ Nobody warned him, so he draws the obvious conclusion. Stopping has broken him.
 
 He gets scared. One night he decides to check, just to be sure everything still works. It works. And that ends his freedom for a long time. The Little Monster has been fed, and the man comes away sure that stopping is dangerous.
 
-Look at what the old liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. The complaint has made a full U-turn. His advice hasn't changed at all. A liar doesn't need his story to stay straight. He only needs his pet fed.
+Look at what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. The complaint has made a full U-turn. His advice hasn't changed at all. A liar doesn't need his story to stay straight. He only needs his pet fed.
 
-The check can't even tell the man anything. If his body answers, the liar says, "Good. And now that you've started, why stop?" If it doesn't, the man panics and goes hunting for something stronger. The Little Monster gets fed either way.
+The check can't even tell the man anything. If his body answers, the Liar says, "Good. And now that you've started, why stop?" If it doesn't, the man panics and goes hunting for something stronger. The Little Monster gets fed either way.
 
 That isn't a check. It's the habit in a lab coat.
 
@@ -40,7 +40,7 @@ So the flat spell looks like repair. A man in bed with the flu doesn't run a mar
 
 How long does it last? Some men never get one. Men who do often say a week or two. For a few it runs much longer. There's no timetable, so don't measure yourself against one.
 
-See it for what it is. The phone that rang every night has stopped ringing, and you're worried about the silence. Enjoy the quiet.
+See it for what it is. The pet has gone quiet, and you're worried about the silence. Enjoy the quiet.
 
 ![](images/illustrations/body-quiet-phone.png){.illustration width=80%}
 
@@ -55,8 +55,6 @@ And if you feel low most of the day for more than two weeks, that's not the Litt
 If you're married, and your body doesn't answer with your wife after years of the habit, be patient with it. It looks like the same repair, and nobody can give you a date. Tell her what's going on, because the worst part for her is thinking it's her fault. And none of this means pulling away from her. She isn't the habit.
 
 One more thing. The internet promises that holding it in will let you bench-press a truck. Nothing you hold in turns into muscle. If you feel better for stopping, as many men say they do, enjoy it as a bonus. You stopped to be free.
-
-A man with the flu rests, and he gets well. If it lasts, he sees a doctor, like a grown man.
 
 That covers your body. One morning, weeks from now, you'll notice you're free. A lie comes right behind that morning.
 
@@ -77,3 +75,5 @@ That covers your body. One morning, weeks from now, you'll notice you're free. A
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): small fixes only, log in editorial/devil-merge/review/r1/p8b-EDIT.md. Contradiction closed ('Most mornings you'll wake up hard' vs the flat-spell man who stops). Pronouns in the check paragraph now name the man, so the liar no longer seems to panic. 'The cure hasn't changed' became 'His advice hasn't changed' (it read as the book's cure). Claims sized to the evidence the chapter admits: 'looks like repair', 'often say a week or two', 'men who've been through it say it passes'. 'The caller' is restated in place as the phone that rang every night (the drawing is a quiet phone). 'That ends his freedom for a long time' became 'he's back where he started' (it read as a scare beside 'he gets up the same day'). 'Soak anything back up as fuel' became 'Nothing you hold in turns into muscle' (the old line was loosely false). One sentence of hope for the married man, using only the chapter's own claim. Closing hook made audible. -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 20: restored 'And that ends his freedom for a long time.' (was 'And he's back where he started.'). Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-04 MOVING WINDOW 52 (ten readers): 'the old liar'/'the liar' now 'the Liar'; 'a great many men' (uncounted) now 'men'; the phone (the pet's, after the No) now 'The pet has gone quiet'; the closing flu repeat and 'like a grown man' cut (the doctor advice already stands above). Kept: 'And that ends his freedom for a long time' (James's Decision 20); the 'annoying flies' quote (sourced: research/round2/sources-log.md, a 76-day man). -->
