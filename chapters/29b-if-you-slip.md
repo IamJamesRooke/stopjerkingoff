@@ -4,13 +4,13 @@
 
 Nobody should plan on needing this chapter. It gives no permission. The rule stands: not once, for any reason.
 
-The grace is real too.
+The grace is real too. If you pray, the promise stands: confess, and God forgives and makes you clean, the tenth time as surely as the first. If you don't pray, know this much: shame never fixed anyone.
 
 ## What isn't a slip {-}
 
-First, a line for the anxious man. A stray thought is not a slip. Neither is a dream, or a glance, or noticing that a woman is beautiful. A slip is something you chose and did.
+First, a line for the anxious man. A stray thought is not a slip. Neither is a dream, or a glance, or noticing that a woman is beautiful. A slip is something you chose and did. If you kept looking after the first second, you chose.
 
-And don't let the fear of slipping become a new master. A fall is a fall. It isn't the end of you. A man who falls has carried up one more plate, and he gets up the same day.
+And don't let the fear of slipping become a new master. A fall isn't the end of you. A man who falls has carried up one more plate, and he gets up the same day.
 
 ## Am I back to zero? {-}
 
@@ -22,11 +22,11 @@ Picture a runner on a track with a row of hurdles. He clears ten and clips the e
 
 Don't shrug it off, though. You fed the Little Monster, and your conscience knows it. Porn, the hand, a message to a woman you shouldn't be writing to. They all feed the pet. So expect him to bang again for a few days. That's hunger, and nothing more. He starves and goes out the same way he did before.
 
-Sex with a woman who isn't your wife is heavier, because now another person is hurt. It ends today. You owe that woman the truth. If you're married, you owe your wife the whole truth as well, and that's too heavy to carry alone. Bring in a pastor or a counselor.
+Sex with a woman who isn't your wife hurts another person too. It ends today. Tell her plainly that it's over, and see a doctor and get tested, for her sake and your own. If you're married, you owe your wife the whole truth, and that's too heavy to carry alone. Bring in a pastor or a counselor.
 
 Whatever it was, do three things, in this order.
 
-**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you don't pray, say it plainly to a friend you trust. And if you're married, don't start a new secret. Tell her the truth. If you're unsure how much detail, ask a pastor or counselor first, and never tell her less than the truth.
+**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible, about hard falls of every kind, says, "a righteous man falls seven times, and rises up again". It doesn't say he never falls. It says he gets up. If you don't pray, say it plainly to a friend you trust. And if you're married, don't start a new secret. Tell her today that it happened, and let a pastor or counselor help with the rest.
 
 ![](images/illustrations/falls-seven-rises.png){.illustration width=80%}
 
@@ -34,11 +34,13 @@ Whatever it was, do three things, in this order.
 
 ![](images/illustrations/may-as-well.png){.illustration width=80%}
 
-**Last, find the lie that crept back.** The lesson of a slip is never "try harder". A fall doesn't prove you're the one broken man this book can't reach. It proves one lie got back in. Somewhere you started believing again that the habit had something in it for you. It never did. The habit is a glass of bleach, and nobody mourns a glass of bleach. Maybe you doubted, or you waited. Maybe you kept a substitute, tested yourself, or left a way back. Nothing you learned has been unlearned. Find the gap and close it. Your No still stands. You broke it. You didn't cancel it. Stand on it again, and be glad again.
+**Last, find the lie that crept back.** The lesson of a slip is never "try harder". A fall doesn't prove you're the one broken man this book can't reach. It proves one lie got back in.
+
+Somewhere you started believing again that the habit had something in it for you. It never did. The habit is a glass of bleach, a poison dressed up as a drink, and nobody mourns a glass of bleach. Maybe you doubted, or you waited. Maybe you kept a substitute, tested yourself, or left a way back. Nothing you learned has been unlearned. Find the gap and close it. Your No still stands. You stepped over it. You didn't erase it. Stand on it again, and be glad again.
 
 ## The lies that follow a slip {-}
 
-The forums call it a "relapse". The word burns in like a cattle brand. It turns one stupid act into an identity. What happened is smaller. You slipped.
+Men online call it a relapse. That word sticks like a brand burned into a cow's hide. It turns one stupid act into an identity. What happened is smaller. You slipped.
 
 And now the Liar changes his act. He's where he's always been, out in the yard under your window. The slip was yours, not his. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old slob, new line.
 
@@ -50,7 +52,7 @@ Here are three more lines he'll try.
 - **"From now on I must be perfect. Up at five, a ten-mile run, an hour of prayer, no sugar."** That's guilt posing as discipline. You'll keep it up for four days, collapse, and reach for the phone.
 - **"I shouldn't even feel desire."** Yes, you should. You're a man, not a statue. The trouble was never the noticing. It was the second look, the one you take on purpose.
 
-Every one of those thoughts feels like repentance, and none of them is. Repentance is quick, and it faces forward.
+Every one of those thoughts feels like repentance, and none of them is. Repentance, turning around, is quick, and it faces forward.
 
 ![](images/illustrations/slip-face-forward.png){.illustration width=80%}
 
@@ -66,7 +68,7 @@ The plain version holds for any man. Hating yourself never bought back one hour.
 
 ## If the struggle goes on {-}
 
-Say you've followed all of it, and you're still struggling months later. That doesn't mean you misread the book. Some men need a counselor as well as a book. That's the next step, and no defeat.
+Say you've followed all of it, and you're still struggling months later. That doesn't mean you misread the book. Some men need a counselor as well as a book. That's a smart move, and no defeat.
 
 If what you feel is darker than a bad day, and you think of harming yourself, put this book down and tell a doctor or a friend today. If you can't reach either one, call a crisis line or your local emergency number. That isn't the Little Monster, and no book is the right tool for it. People get through this, with help.
 
@@ -171,3 +173,5 @@ That's everything you need for yourself. The last job is for somebody else.
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
 
 <!-- 2026-12-04 MOVING WINDOW 54 (nine readers): the bleach callback now says what it stands for ('The habit is a glass of bleach'); 'the friend you told' (never set up) now 'a friend you trust'; 'A bed is heavier' (euphemism) said plainly; 'Ask your wife how much she wants to be told' (heard as permission for half-truths, against 'the whole truth' above) now 'Tell her the truth ... never less than the truth', with a pastor or counselor for the detail. -->
+
+<!-- 2026-12-04 MOVING WINDOW 55 (ten readers): grace now shown, not only named, before the three jobs (confession and cleansing, 1 John 1:9 in sense; a plain line for the man who doesn't pray); 'If you kept looking after the first second, you chose' (closes the half-asleep loophole); 'A fall is a fall' repeat trimmed; the bed paragraph: 'hurts another person too', tell her it's over, see a doctor and get tested; the wife's truth said once, today, with a pastor for the rest; Proverbs 24:16 framed honestly ('about hard falls of every kind'); the long 'find the lie' paragraph split for the ear; bleach glossed ('a poison dressed up as a drink'); 'You broke it' (against 'still stands') now 'You stepped over it. You didn't erase it'; 'relapse' without quote marks, 'cattle brand' plain; repentance glossed; 'next step' (pointer) now 'a smart move'. -->

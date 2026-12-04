@@ -26,7 +26,7 @@ Picture a man who's been off heroin for a year. He's working, sleeping through t
 
 Nobody ever proved he was free of heroin by putting the needle back in. The test is the fall.
 
-Look at what the test takes for granted. It assumes you can have one and then stop on willpower. That's the old willpower way, gritting your teeth, out on a victory lap. There's no moderating this.
+Look at what the test takes for granted. It assumes you can have one and then stop on willpower. That's the old willpower way, gritting your teeth, out on a victory lap. You can't do a little of this.
 
 And thinking you're the one man who can is pride. An old proverb from the Bible has it right. "Pride goes before destruction, and an arrogant spirit before a fall." You don't need faith to have watched that happen to somebody.
 
