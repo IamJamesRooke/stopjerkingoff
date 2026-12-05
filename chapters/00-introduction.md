@@ -36,7 +36,7 @@ When he's hungry he bangs and bangs and bangs on the floor. That banging is the 
 
 You know his menu.
 
-- Every time you jerk off to women on a screen.
+- Every time you masturbate to a pixelated woman on a screen.
 - Every "last one" in a private window, with eleven tabs still open.
 - Every sex scene you rewind in a show you swear you watch for the plot.
 - Every right swipe on a dating app, from the toilet seat, on women you'll never message.
