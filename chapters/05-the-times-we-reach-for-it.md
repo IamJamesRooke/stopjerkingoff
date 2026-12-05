@@ -1,30 +1,26 @@
 # After a Bad Day {#after-a-bad-day}
 
-Each of these lies is tied to an hour of your day. Start with the hour after a bad one.
-
-*It takes the edge off. I need it to function.*
+Some lies come at a set hour of the day. Start with the hour after a bad one. The Liar's line for that hour sounds like you: "It takes the edge off. I need it to function."
 
 ## What the edge is {-}
 
 The edge is the tight, scratchy feeling a hard day leaves in you.
 
-It's not life's disasters that send you upstairs. It's the ordinary grind. The boss's email lands at ten to five. Then the bill you forgot, the argument in the kitchen, the kids screaming in the back of the car.
+It's not life's disasters that send you upstairs. It's the ordinary stress of a day. The boss's email lands at ten to five. Then the bill you forgot, the argument in the kitchen, the kids screaming in the back of the car.
 
-Somewhere in the afternoon a thought arrives, in your own voice. *Tonight, when everyone's in bed.* You haven't decided anything, and already you're leaning on it.
+Somewhere in the afternoon a thought arrives, in your own voice: "Tonight, when everyone's in bed." It may be porn. It may be the dating app, an hour of short videos, a text to a match you don't even like. Any plate will do. You haven't decided anything, and already you're counting on it.
 
 One man caught himself reaching for porn and saw what he was really after. He wasn't aroused, he said. He was sad. He wrote it down online, in one plain sentence: "I don't know how to handle being sad".
 
-Alok Kanojia, an American psychiatrist who treats porn addiction, says the same of the men who come to him: "people think that it's about sex. They think it's about lust. It's not." He says it's about handling how they feel.
+Don't hear that as an excuse. The lust is real. But often a man is using it to change how he feels.
 
-Don't hear that as an excuse. The lust is real. But often the man is using it to turn his mood up or down.
-
-## Tap into thunder {-}
+## A tap that sounds like thunder {-}
 
 What does a strong urge feel like at the end of that day? A tight chest. Jittery hands. A mind that won't settle.
 
 Now think where else you've felt exactly that. Outside an exam room. Before a job interview. It's a lot like fear.
 
-Wanting sex is real, and on its own it's a small thing that comes and goes. What makes it loud is fear. You're afraid of lying there wanting and miserable. The Little Monster bangs with a fist the size of a cat's paw. Up close, it's a tap. Fear makes it sound like thunder. He's still the size of a cat.
+Wanting sex is real, and on its own it's a small thing that comes and goes. What makes it loud is often fear. You're afraid of lying there wanting and miserable. The Little Monster bangs with a paw the size of a cat's. Up close, it's a tap. Fear makes it sound like thunder. He's still the size of a cat.
 
 ![](images/illustrations/times-tap-into-thunder.png){.illustration width=80%}
 
@@ -42,13 +38,11 @@ Think back to last time. Did the edge come off? Or did a tantrum just stop for a
 
 ## The day that really is a disaster {-}
 
-Some days aren't the grind. The market drops and takes a year of your savings with it. The job goes. The call comes from the hospital.
+Some days are worse than stress. The market drops and takes a year of your savings with it. The job goes. The call comes from the hospital.
 
 On that night the Liar under the window doesn't bother with his usual line, *you've earned it*. He has a shorter one. *Who cares now?*
 
 It sounds like despair. It's still a sales pitch. Look at what he's asking you to hand over: a clear head, on the one night you need it most. And don't carry that night alone. Call a friend, a pastor or a doctor.
-
-A captain doesn't get drunk because the storm is bad. That's the night he stays on deck.
 
 Tomorrow there'll be decisions to make, and you'll make them on whatever sleep you got. Go upstairs, and you meet the morning with the same disaster and a worse head.
 
@@ -56,17 +50,17 @@ Tomorrow there'll be decisions to make, and you'll make them on whatever sleep y
 
 Some men say they need it to think straight. You sit down to the tax return, and you're stuck. The itch nags, so you "get it out of the way", go back to the desk, and decide it helped.
 
-The habit removed a distraction it had planted, and sent you back with a duller head. The man who never had the habit got stuck, stayed in his chair, and got unstuck.
+The habit removed a distraction it had planted, and sent you back with a duller head. A man without the habit gets stuck too. He stays in his chair until it passes.
 
 Try a test. You expected the place to yourself for an evening, and then the plans changed. Your wife's night out is canceled, or a roommate comes home early. Remember that flash of irritation, almost panic, far too big for what happened?
 
-A man without the habit shrugs at a canceled evening. That flash was the Little Monster hearing his dinner would be late.
+A man without the habit might be a little let down by a canceled evening. That flash was the Little Monster hearing his dinner would be late.
 
-The habit doesn't steady your nerves. It keeps them on edge. And all the while a voice that sounds like yours says it's the only thing holding you together.
+The habit doesn't steady your nerves. It keeps them on edge. And all the while the Liar, under the window, says in your voice that it's the only thing holding you together.
 
-The calm you've been looking for was yours before any of this started.
+A calm evening doesn't have to be bought.
 
-If the Little Monster bangs after tomorrow's bad day, nobody will be standing on the stairs. Nobody's stopping you. Just ask one question before you climb the stairs. Last time, did the edge come off?
+If the Little Monster bangs after tomorrow's bad day, don't argue with him. Just ask one question before you climb the stairs. Last time, did the edge come off?
 
 Those are the bad days. Most of the habit happens on the ordinary ones, in the last hour before sleep.
 
@@ -106,3 +100,9 @@ Those are the bad days. Most of the habit happens on the ordinary ones, in the l
 <!-- 2026-12-02 PICTURE PASS: 'If he bangs' named as 'If the Little Monster bangs' (the last 'he' before it was the man who never had the habit). -->
 
 <!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): new section for the real disaster day and the line "Who cares now?" (proof loop: the night after the market crash). Picture: the captain in the storm. -->
+
+<!-- 2026-12-05 CH20-23 FIVE-STAR RUN, round 1 (ten reviewers): the Liar named at the top; lust range widened (app, reels, texting a match); the Kanojia paragraph cut (sourced, but borrowed authority where the story was working; he stays in In Bed with the Phone); 'tap into' heading made plain; paw, not fist; captain cut (third comparison); 'never had the habit' overclaims softened; 'A calm evening doesn't have to be bought.' Log: /mnt/project-files/editorial/ch20-23-5star/CHANGES.md. -->
+
+<!-- 2026-12-05 CH20-23 round 2: 'often fear'; 'short videos'; 'grind' and 'leaning on it' made plain; the ending no longer reads as permission. -->
+
+<!-- 2026-12-05 CH20-23 round 3 polish: 'don't argue with him' (no green light at the exit). -->
