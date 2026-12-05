@@ -12,7 +12,7 @@ In 2025 the magazine VICE interviewed a woman who sells pictures of herself onli
 
 > "He rarely asks for nudity. He sends voice notes asking how I'm doing and just wants to connect."
 
-Mostly, he seems to have wanted somebody to talk to. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid.
+So, by her account, the big spender mostly wanted somebody to talk to. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid.
 
 ## Who's typing {-}
 
@@ -32,21 +32,19 @@ In 2023 the company behind one of these apps changed the program overnight. The 
 
 > "The worst part of this is the isolation. How do I tell anyone around me about how I'm grieving?"
 
-Nobody had died. A company had changed a setting. There was nobody there at all, not even a hired typist. There was a program, made by a company that earns its money when men keep coming back.
+Nobody had died. A company had changed a setting, and the grief was real anyway. There was nobody there at all, not even a hired typist. There was a program, made by a company that earns its money when men keep coming back.
 
 ## Not fools {-}
 
 Don't laugh at these men. They aren't fools. They're lonely, and somebody found a way to charge them for it.
 
-Look at what they were after. It wasn't a body. It was someone who seems glad to see them. Someone who asks about their day and remembers the answer.
-
 Ask what you're reaching for at midnight. Often it's the same thing.
 
-The Little Monster only bangs for his dinner. Being known is a different hunger, and he can't feed it.
+Being known is a different hunger, and the Little Monster can't feed it.
 
 That wish is good. It just can't be bought with a monthly fee. Someone paid to act glad to see you is doing a job. The Liar calls it closeness and sends the bill.
 
-A Christian would add that God knows a man all the way through, and stays. Believe that or not, being known here takes a real person, one who can say no, and who's still there when your money runs out.
+A Christian would add that God knows a man all the way through, and stays. Believe that or not, being known here takes a real person. One who can say no. One who's still there when your money runs out.
 
 If this is you, add up what you've paid this year. Then ask what it bought you. There's no shame in the sum. When the paying stops, that wish is free to go where it belongs. To your wife, or to the woman you haven't met.
 
@@ -75,3 +73,5 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- 2026-12-05 CH16-19 FIVE-STAR RUN, round 1: news stack cut down (BBC sentence and its repeat, the second app quote, the switched-off drawing); VICE checked 12-05 ('That fan, by the way, is married.'); the Liar's ventriloquist act tied to the chatter; free forms added (the midnight match); a God line with a plain reason beside it; 'When the paying stops' (no vow before the final step). Log: /mnt/project-files/editorial/ch16-19-5star/CHANGES.md. -->
 
 <!-- 2026-12-05 CH16-19 round 2: 'seems to have wanted' (stays inside the quote); a lecture line cut; the 'doesn't care' refrain not used three chapters running. -->
+
+<!-- 2026-12-05 CH16-19 round 3 polish: the big spender named after the quote; the grief taken seriously; repeated lines cut; long sentence split for the ear. -->

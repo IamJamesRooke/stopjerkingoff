@@ -2,7 +2,7 @@
 
 The Liar has a back-door line, and it sounds like you. *Fine. No porn. But the hand on its own is natural.*
 
-Many men have stood here. He quits the screen, and he's proud of it. He keeps the hand. He locked the front door and slipped out the back.
+Many men have stood here. He quits the screen, and he's pleased with himself. He keeps the hand. He locked the front door and slipped out the back.
 
 A man says it like this. "I'm jerking off, but at least I'm not watching porn."
 
@@ -20,7 +20,7 @@ Almost always, it's a picture of a woman: a face from the feed, a stranger from 
 
 ![](images/illustrations/worlds-lies-same-film.png){.illustration width=80%}
 
-So the hand is rarely the whole act. It's the hand plus the film, and the film is porn you make yourself.
+The film is porn you make yourself.
 
 Now ask who's in it. Be honest. It's rarely your wife. And if it is your wife, it's still a picture of her, and the real woman gets none of it.
 
@@ -36,7 +36,7 @@ If you don't believe, drop the verse and keep the chain. The hand needs the film
 
 ## The door he left open {-}
 
-The film is only a memory, and a memory wears thin. So you go shopping for a stronger film, and you know exactly where it's kept. The Liar is happy to give directions.
+The film is only a memory, and a memory wears thin. So you go shopping for a stronger film, and you know exactly where it's kept. The Liar is happy to give directions, pointing one orange, dusty finger at the back door.
 
 That's how the man who quit the screen ends up back at it. Now he's shocked to find himself carrying the same old dinner up the stairs. Other men find a smaller room: the scroll, the swipe, the story, the late text to a match. Same pest, same plate.
 
@@ -46,17 +46,17 @@ That's how the man who quit the screen ends up back at it. Now he's shocked to f
 
 "But it's only me now. Nobody else is hurt."
 
-Then look at the one man who is. His evenings go to the hand. His word goes, every time he says "never again".
+Then look at the one man who is. It's one in the morning, the door's locked, and he's promising himself Monday. His evenings go to the hand. His word goes, every time he says "never again".
 
 And look at what the hand teaches. A body learns that desire is something to get rid of fast, alone, with nobody to answer to. A man practices that for years. Then he marries, and the habit can follow him into the marriage. The good news is that a body can learn something better, and it starts the day the feeding stops.
 
-The world calls this self-love. It's an odd kind of love that needs the door locked and leaves you feeling worse.
+The world calls this self-love. It's an odd kind of love that needs the door locked and so often leaves you feeling worse.
 
 ## Gift or hit {-}
 
 Here's one test to keep. Ask of anything you do: is this a gift, with a person at the other end? Or is it a hit I'm taking?
 
-A gift is given to someone, and you stay. Sex was made to be that kind of gift, inside a marriage. A hit is taken, and you leave. The hand gives nothing to anyone. A woman on a live cam may be a real person, but you pay and then you log off. That's a hit with a price tag.
+A gift is given to someone, and you stay. Sex was made to be that kind of gift, inside a marriage. Believe that or not, a gift needs someone there to receive it. A hit is taken, and you leave. The hand gives nothing to anyone. A woman on a live cam may be a real person, but you pay and then you log off. That's a hit with a price tag.
 
 ![](images/illustrations/backdoor-gift-or-hit.png){.illustration width=80%}
 
@@ -75,3 +75,5 @@ That's the hand and the film. So why did none of this ever seem strange to you?
 <!-- 2026-12-05 CH16-19 FIVE-STAR RUN, round 1: title explained (front door locked, out the back); 'proud of'; no invitation to replay the last time; the film widened (feed, street, old scenes); 'rarely'; 'Has it ever happened with no film?' cut (a test to try tonight); the smoker comparison and three drawings cut (six was too many; 'simping' slang); 'The film is lust'; the Liar gives directions; smaller rooms (scroll, swipe, story, match). Log: /mnt/project-files/editorial/ch16-19-5star/CHANGES.md. -->
 
 <!-- 2026-12-05 CH16-19 round 2: 'Many men'; 'if it is your wife' (no half-step); repeated door picture cut; the gift test closed to sex outside marriage. -->
+
+<!-- 2026-12-05 CH16-19 round 3 polish: 'pleased with himself' (the 'at least' test no longer contradicts it); repeated film line cut; the slob visible at the back door; a one-a.m. scene; a plain reason beside the marriage line; 'so often'. -->

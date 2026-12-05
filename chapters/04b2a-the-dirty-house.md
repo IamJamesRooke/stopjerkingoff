@@ -16,7 +16,7 @@ That's why the spray, called Febreze, didn't sell. The people who needed it most
 
 ## The house you live in {-}
 
-Now sniff your own house. Not the one with your name on the mailbox. The one this book keeps picturing, your life, with the Little Monster in the back room upstairs. He reeks too, and you stopped smelling him years ago. And the world pipes its own smell in through the windows every evening. The football halftime show, built to look like a nightclub. A burger ad sold by a woman in her underwear. A feed that serves you a stranger in a bikini between your cousin's wedding and the weather.
+Now sniff your own house. Not the one with your name on the mailbox. The one this book keeps picturing, your life, with the Little Monster in the back room upstairs. He reeks too, and you stopped smelling him years ago. And the world pipes its own smell in through the windows every evening. The American football halftime show, built to look like a nightclub. A burger ad sold by a woman in her underwear. A feed that serves you a stranger in a bikini between your cousin's wedding and the weather.
 
 You don't smell it. Most of us don't. That's not because the house is clean. It's because you've lived in it your whole life.
 
@@ -32,9 +32,9 @@ Paul, who wrote a good part of the New Testament, had a word for people this hap
 
 ## "Everybody does it" {-}
 
-*Everybody does it.* Plenty do. A whole crowd can be lost. Since when do you follow one that is?
+You say, "Everybody does it." Plenty do. A whole crowd can walk the wrong way. Why follow it?
 
-*It's normal.* Normal only means common. And common is exactly what a nose stops noticing.
+You say, "It's normal." Normal only means common. And common is exactly what a nose stops noticing.
 
 ## "My doctor says it's healthy" {-}
 
@@ -97,3 +97,5 @@ SOURCES:
 <!-- 2026-12-05 CH16-19 FIVE-STAR RUN, round 1: the Liar repeats the world's line in your voice (he was missing); lust range named; the pet's smell and the world's smoke kept apart (in through the windows); bullets turned into spoken sentences, 'halftime show built to look like a nightclub'; grandfather cut (twice); 'the gasp gets smaller'; crowded-trap drawing cut; prostate study (Rider et al. 2016, checked 12-03) in fewer words; 'look back at your plate'. Ephesians 4:19 WEB 'having become callous'. Log: /mnt/project-files/editorial/ch16-19-5star/CHANGES.md. -->
 
 <!-- 2026-12-05 CH16-19 round 2: spoken cue before the opening line (the Liar's words in quotes for the ear); the house is your life, the pet in the back room upstairs (picture canon); 'sell like crazy' and the crowded trap made plain; repeated sentence cut; the doctor line no longer reads as the book's own medical claim; 'Men who quit often say'. -->
+
+<!-- 2026-12-05 CH16-19 round 3 polish: the lines under 'Everybody does it' cued for the ear; the crowd picture made plain; 'American football'. -->
