@@ -28,7 +28,13 @@ C.S. Lewis, who wrote the Narnia stories, also wrote a book of letters from an i
 
 The Liar is the same. He can't make a pleasure. He can only sell you a bent one. Leave the Liar out of it, and it's still true. The habit invented nothing. Every feeling in it was in your body first.
 
-Here's the bend. Desire says, "She's lovely." Lust says, "I want that, for me, now." Desire sees a person. Lust sees something to use. The drive was built to point outward, at one woman. Lust is the same drive, bent until it points back at you.
+Christians saw this long ago. Their old teachers made a list called the seven deadly sins: pride, greed, envy, wrath, gluttony, sloth and lust. They called them deadly because each one breeds a crowd of other wrongs. Look closely, and every one of them is something good, bent.
+
+- Gluttony is enjoying food, bent. A good dinner with friends turns into the ninth chicken wing you don't even taste.
+- Greed is providing for your family, bent. Saving for their future turns into a pile you can never stop adding to.
+- Wrath is anger at what's wrong, bent. The heat that makes you stand up for a bullied kid turns into a fist through the drywall.
+
+Lust works the same way. Desire says, "She's lovely." Lust says, "I want that, for me, now." Desire sees a person. Lust sees something to use. The drive was built to point outward, at one woman. Lust is the same drive, bent until it points back at you.
 
 
 
@@ -101,3 +107,5 @@ SOURCES: Genesis 2:24 (WEB), part of the verse quoted verbatim: "will join with 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): the Little Monster is now introduced in place under 'Watch who's eating' (the body never named him); 'a chore years ago, all but a few seconds at the end' became 'pays a little less every year' (it contradicted the next chapter); a plain reason sits beside 'Hell can't make a pleasure'; lust is the name of the bend, no longer a third character who picks up the watch; 'So nothing's wrong with you' narrowed to 'you aren't built wrong'; Genesis 2 is no longer called the Bible's first story; Lewis set-up shortened; 'Every night you walk it, you wear it deeper' guards 'grass grows back'. Full log: editorial/devil-merge/review/r1/p2-EDIT.md. -->
 
 <!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): Liar ties added: Screwtape now 'The Liar is the same. He can't make a pleasure. He can only sell you a bent one'; the loop's voice is the Liar's; 'A man has to eat' named as one of his lines with new drawing little-monster-a-man-has-to-eat. Watch-as-hammer and its drawing cut (stacked pictures; in PARKING.md). 'One flesh. Two lives joined into one'; 'A real woman'; 'The habit trains the itch'; 'The banging upstairs fades with it' after the lawn. Screwtape is letter 9 (some reviewers said 22; check before print). -->
+
+<!-- 2026-12-05 (James: more examples using the seven deadly sins, all distortions of something good, three bullets): gluttony, greed, wrath (his word, not anger) lead into the lust bend. The list is explained in place. The full six-sins chapter stays parked; only these three lines came back. -->
