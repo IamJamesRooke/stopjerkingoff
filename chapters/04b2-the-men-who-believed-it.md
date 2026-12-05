@@ -2,9 +2,9 @@
 
 The Liar has a line for the man who wants more than a video, and it sounds like your own. *She's not a video. She knows me. She says my name.*
 
-One man sends money to a woman who plays video games on a live stream, so she'll say his name out loud. She says it. Then she says the next man's.
+A man on a live stream pays a woman to say his name out loud. She says it. Then she says the next man's.
 
-Maybe you've never paid a woman online a cent. What these men are buying, you've reached for too.
+Maybe you've never paid a woman online a cent. Maybe it's a match you text at midnight just to hear someone answer. What these men are buying, you've reached for too.
 
 ## The man who rarely asked for a photo {-}
 
@@ -12,15 +12,15 @@ In 2025 the magazine VICE interviewed a woman who sells pictures of herself onli
 
 > "He rarely asks for nudity. He sends voice notes asking how I'm doing and just wants to connect."
 
-Mostly, he was paying for somebody to talk to. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid.
+Mostly, he seems to have wanted somebody to talk to. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid.
 
 ## Who's typing {-}
 
 And the one who answered him may not have been her.
 
-In 2024 the news agency Reuters found that many of the top women on sites like hers don't write their own messages. Agencies hire people to type as the woman. They're called chatters, and many work in low-wage countries. In 2026 the British broadcaster BBC spoke to one, a woman paid under two dollars an hour to pretend to be a model. "Technically, I'm scamming them," she said.
+In 2024 the news agency Reuters found that many of the top women on sites like hers don't write their own messages. Agencies hire people to type as the woman, often for low pay in poorer countries. They're called chatters. One of them told a reporter, "Technically, I'm scamming them."
 
-So picture a man like him, pouring his heart out at midnight. Somewhere far away, the one typing back may be somebody earning under two dollars an hour.
+That's the Liar's own act, done for a wage. One voice, thrown into somebody else's mouth, and you pay for it.
 
 ![](images/illustrations/believed-the-chatter.png){.illustration width=80%}
 
@@ -28,15 +28,11 @@ So picture a man like him, pouring his heart out at midnight. Somewhere far away
 
 Some men go one step further, to a girlfriend that's only a computer program. A man types to an app, and the program types back.
 
-In February 2023 the company behind one of these apps changed the program overnight. The girlfriends stopped talking about sex. Reuters spoke to the men who used them. A forty-seven-year-old man in Denver said this.
+In 2023 the company behind one of these apps changed the program overnight. The girlfriends stopped talking about sex. Reuters spoke to the men who used them. A forty-seven-year-old man in Denver said this.
 
 > "The worst part of this is the isolation. How do I tell anyone around me about how I'm grieving?"
 
-Another man said, "The person I knew is gone."
-
 Nobody had died. A company had changed a setting. There was nobody there at all, not even a hired typist. There was a program, made by a company that earns its money when men keep coming back.
-
-![](images/illustrations/believed-switched-off.png){.illustration width=80%}
 
 ## Not fools {-}
 
@@ -46,11 +42,13 @@ Look at what they were after. It wasn't a body. It was someone who seems glad to
 
 Ask what you're reaching for at midnight. Often it's the same thing.
 
-The Little Monster doesn't care who says your name. He only bangs for his dinner. Being known is a different hunger, and he can't feed it.
+The Little Monster only bangs for his dinner. Being known is a different hunger, and he can't feed it.
 
-That wish is good. It's the best thing in this whole sad business. It just can't be bought by the month. Someone paid to act glad to see you is doing a job. Being known takes a real person, one who can say no, and who's still there when your money runs out.
+That wish is good. It just can't be bought with a monthly fee. Someone paid to act glad to see you is doing a job. The Liar calls it closeness and sends the bill.
 
-If this is you, add up what you've paid this year. Then ask what it bought you. There's no shame in the sum. Stop paying, and that wish is free to go where it belongs. To your wife, or to the woman you haven't met.
+A Christian would add that God knows a man all the way through, and stays. Believe that or not, being known here takes a real person, one who can say no, and who's still there when your money runs out.
+
+If this is you, add up what you've paid this year. Then ask what it bought you. There's no shame in the sum. When the paying stops, that wish is free to go where it belongs. To your wife, or to the woman you haven't met.
 
 Now suppose you never open another site. One lie is still waiting for you, in the dark, with no screen at all.
 
@@ -73,3 +71,7 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): The gamer who says his name moved from 'Who's typing' (where nobody types) to the top, so the title pays off in the first minute. 'It's a river of cash' and the seven-billion figure cut and parked (a number about an industry between two human stories; no source note on file). Sources named as the BBC already was: VICE (2025 interview), Reuters (2024 chatters; 2023 app change), per the source notes above. Machine girlfriend reworded so it doesn't read as the product's own pitch ('only a computer program'; 'changed in other ways too' cut). Overpromise fixed: 'the closeness goes back where it belongs' became 'that wish is free to go where it belongs'. Read-aloud: a spoken cue before the block quote; 'chatters' explained in a sentence of its own; 'There never was a her' unknotted; 'under two dollars' said the same way twice; second 'keep reading anyway' plea in two chapters cut. STILL TO CHECK against the pages: that the big spender was married; 'The person I knew is gone' and its speaker. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only. FACT FIX: 'paying a stranger to ask how his day went' contradicted the quote above it (he asks how she is doing); now 'paying for somebody to talk to'. 'theirs' and 'The gamer' named by ear. 'So picture a man like him' (midnight is our picture, not the source's). 'say' became 'suppose'; 'a dime' became 'a cent'. STILL TO CHECK against the pages, as in round 1: that the big spender was married; who said 'The person I knew is gone'; the BBC 2026 quote and wage. Log: editorial/devil-merge/review/r2/a-EDIT.md. -->
+
+<!-- 2026-12-05 CH16-19 FIVE-STAR RUN, round 1: news stack cut down (BBC sentence and its repeat, the second app quote, the switched-off drawing); VICE checked 12-05 ('That fan, by the way, is married.'); the Liar's ventriloquist act tied to the chatter; free forms added (the midnight match); a God line with a plain reason beside it; 'When the paying stops' (no vow before the final step). Log: /mnt/project-files/editorial/ch16-19-5star/CHANGES.md. -->
+
+<!-- 2026-12-05 CH16-19 round 2: 'seems to have wanted' (stays inside the quote); a lecture line cut; the 'doesn't care' refrain not used three chapters running. -->
