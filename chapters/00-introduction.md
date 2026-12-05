@@ -57,7 +57,7 @@ You know the solution. Stop carrying his dinner up. Throw his ass out the front 
 
 But you don't. You don't because you think he's bigger and more dangerous than he is. You think he's the dragon. And you don't because you believe a lie. The lie says he belongs there. That he's earned his room. That it's his right.
 
-He hasn't. It isn't.
+He hasn't earned it. It isn't his right.
 
 ## Why you keep feeding him {-}
 
@@ -84,7 +84,7 @@ Every one of them says the same thing: he pays his rent. Even a bargain says it.
 
 He hasn't earned a crumb.
 
-Take one. "It helps me sleep." At ten years old you were out cold before your mother shut the door. Nobody helped. Who's been keeping you awake since? He bangs, you feed him, he quits banging, and you drop off. He didn't give you sleep. You buy back a sliver of it, one plate at a time.
+Take one lie. "It helps me sleep." At ten years old you were out cold before your mother shut the door. Nobody helped you then. So who's been keeping you awake since? He bangs, you feed him, he quits banging, and you drop off. He didn't give you sleep. You buy back a sliver of it, one plate at a time.
 
 The house was quiet before he moved in.
 
@@ -128,7 +128,7 @@ Save your grit for something that deserves it. There are things to build and chi
 
 Not yet, though. He goes out near the end of the book, and not before.
 
-Here's how it'll go. You'll say one plain No, out loud, to that voice under the window. Then you'll put the plate down, pick up the pest, and carry him out the front door. He can bang on the door and rattle the windows. He can ring the old telephone in the hall. Nobody's answering. With no room to come back to and no dinner coming, he starves.
+Here's how it'll go. You'll say one plain No, out loud, to that voice under the window. Then you'll put the plate down, pick up the pest, carry him out the front door, and kick him off the step. Out in the yard, the Liar takes off running. The pest can bang on the door and rattle the windows. He can ring the old telephone in the hall. Nobody's answering. With no room to come back to and no dinner coming, he starves.
 
 Until then, two rules.
 
@@ -140,7 +140,7 @@ That's not an order. One thing can't wait, though. Anything that hurts another p
 
 If you're married, that covers every woman who isn't your wife: the flirting, the texts, the meeting up. And don't tell yourself the rest is harmless to her. It isn't. Near the end of this book, you'll tell her, with a counselor's help if you can get it.
 
-Nobody's telling you to sin. If you want to turn around tonight, nothing in this book stops you. If you've already stopped, stay stopped, and if you've deleted something, leave it deleted. If you pray, keep praying. God isn't waiting for you to clean up first.
+Nobody's telling you to sin. If you want to stop tonight, nothing in this book holds you back. If you've already stopped, stay stopped, and if you've deleted something, leave it deleted. If you pray, keep praying. God isn't waiting for you to clean up first.
 
 **Second, don't skip chapters.** Read them in order. Each chapter catches one lie. Skip one, and that lie is still talking when you reach the end.
 
