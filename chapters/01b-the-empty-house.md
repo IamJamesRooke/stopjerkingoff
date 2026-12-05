@@ -58,9 +58,13 @@ He has never once carried you up those stairs. All he can do is bang on the floo
 
 So add it up. What rent has he ever paid? You'll say he settles you, that he takes the edge off a bad day.
 
-He bangs until you bring his dinner up, and then he stops. That quiet isn't rent. It's only his banging stopping, and the quiet was yours before he ever started.
+Look at the deal again. He bangs until you bring his dinner up, and then he stops. That isn't rent. It's protection money. He's running a racket, and the only thing he protects you from is his own noise.
 
-![](images/illustrations/empty-house-dinner-upstairs.png){.illustration width=80%}
+Picture who you're paying off. A snot-nosed little gangster the size of a house cat, stamping his feet and wailing until the payment comes up the stairs. Every plate is another envelope of cash. You've been negotiating with a terrorist in a diaper.
+
+![](images/illustrations/empty-house-protection-money.png){.illustration width=80%}
+
+And the quiet you keep buying was yours for free before he ever started.
 
 You don't need willpower to stay away from something you don't want.
 
@@ -106,3 +110,5 @@ SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quote
 <!-- 2026-12-04 (Author): James's note: "Why he got back in" renamed "Why the Little Monster came back"; you never really kicked him out (name on the door, his mail, his things, hot cocoa on the nightstand), he sulks on the step and you let him in. Ending now undoes that room. -->
 
 <!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (ten reviewers, four rounds; log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): the pest no longer 'knows' or 'bets' (he only bangs); the relapse told in past tense; 'You set him on the front step, and you never really said no' (matches James's step); plate list spoken; John 8:32 added beside 'The truth does', with 'this truth is a person, Jesus' and a plain reason; ending pronouns fixed; drawings swept-and-ready and punt left out. SOURCES: John 8:32 (WEB) 'You will know the truth, and the truth will make you free.' Said to "those Jews who had believed him" (8:31). Wording checked 2026-12-05 against the WEB on Bible Hub (parallel John 8:32): matches. -->
+
+<!-- 2026-12-05 (James: reframe the rent beat as extortion, protection money, negotiating with a tiny terrorist, a ransom picture): 'That isn't rent. It's protection money' passage and new drawing empty-house-protection-money replace the dinner-upstairs drawing here. -->

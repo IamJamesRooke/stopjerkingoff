@@ -49,4 +49,23 @@ def draw(OUT):
 
     save(OUT,"feels-good-question-at-the-peak",s)
 
-if __name__=="__main__": draw(sys.argv[1])
+def draw_ransom(OUT):
+    W,H=680,440
+    # The Empty House: protection money. You hand a sack of cash to the tantrum pest in his room; a crayon ransom note on the wall.
+    s=floor(head(W,H,"#FFD23F"))
+    s+='<rect x="40" y="60" width="120" height="350" fill="#FFF6E5"/><rect x="60" y="90" width="80" height="320" fill="#9C6B3C"/><circle cx="126" cy="260" r="6" fill="#141414"/>'
+    s+=standing(240,"squeeze")
+    s+='<path d="M262,250 L330,262" stroke-width="7"/>'
+    s+='<path d="M330,236 Q318,262 330,290 Q360,304 392,290 Q404,262 392,236 Q376,226 361,234 Q346,226 330,236 Z" fill="#7FD8BE"/><path d="M346,232 L376,232" stroke-width="4"/>'
+    s+='<text x="361" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#141414" stroke="none">$</text>'
+    s+='<rect x="430" y="330" width="180" height="40" rx="14" fill="#FF8FB1"/><line x1="450" y1="370" x2="450" y2="408"/><line x1="590" y1="370" x2="590" y2="408"/>'
+    s+=monster(520,330,"bang",1.3)
+    s+='<g transform="rotate(-6 560 120)"><rect x="470" y="70" width="170" height="100" fill="#fff" stroke-width="3"/>'
+    s+='<text x="555" y="112" text-anchor="middle" font-family="Comic Sans MS, Chalkboard SE, Arial, sans-serif" font-weight="700" font-size="30" fill="#FF3B30" stroke="none">PAY UP</text>'
+    s+='<text x="555" y="150" text-anchor="middle" font-family="Comic Sans MS, Chalkboard SE, Arial, sans-serif" font-weight="700" font-size="20" fill="#2F6BFF" stroke="none">or I BANG</text></g>'
+    s+='<path d="M470,300 l-10,-10 M470,280 l-14,-2 M570,300 l10,-10 M570,280 l14,-2" stroke-width="4"/>'
+    save(OUT,"empty-house-protection-money",s)
+
+if __name__=="__main__":
+    if len(sys.argv)>2 and sys.argv[2]=="ransom": draw_ransom(sys.argv[1])
+    else: draw(sys.argv[1]); draw_ransom(sys.argv[1])
