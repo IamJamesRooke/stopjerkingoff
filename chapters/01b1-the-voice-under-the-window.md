@@ -1,10 +1,10 @@
 # The Voice Under the Window {#the-voice-under-the-window}
 
-Go back to the last tired Tuesday you gave in. It's around midnight. The Little Monster is banging. But banging is only noise. It made you restless. What got you up the stairs was a sentence.
+Think of the last tired Tuesday you gave in. It's around midnight. The Little Monster is banging. But banging is only noise. It made you restless. What got you up the stairs was a sentence.
 
 *Go on. You've earned it. Just tonight.*
 
-Listen to what it promises. The words *you've earned it* say this is a reward. The words *just tonight* say it costs you nothing. That sentence is the rent the pest claims to pay, something good back for every plate. Every time you believed the Little Monster paid his way, it came in a sentence like that one.
+Listen to what it promises. The words *you've earned it* say this is a reward. The words *just tonight* say it costs you nothing. That sentence is the rent the pest is supposed to pay, something good back for every plate. Every time you believed the Little Monster paid his way, it came in a sentence like that one.
 
 It comes in your own voice, so you take it for your own thought. *That's just me. It's what I want.*
 
@@ -21,19 +21,19 @@ Three things keep you climbing those stairs. Two of them are easy to spot.
 - **The flesh** is an old Bible word for your own appetite, wanting what it wants, now. You've met it. It's the Little Monster, banging in the back room.
 - **The world** is everything outside you that sells you reasons to feed him: the ads, the endless scroll on your phone, the buddy who says everybody does it.
 
-The third one wrote those reasons.
+The third one wrote those reasons, and he's standing out in the yard.
 
 ## The Liar in the yard {-}
 
-**The Liar.** He's the devil, the degenerate slob out in the yard, under the window, with orange Cheeto dust on his fingers. The reasons the world sells you, he wrote first.
+**The Liar.** He's the devil, the degenerate slob out in the yard, under the window, with orange Cheeto dust on his fingers. He throws his voice like a ventriloquist, the puppet-show man who talks without moving his lips, so his lines sound like your own thoughts. The reasons the world sells you? He wrote the first draft.
 
 His whole act depends on one thing: you never look out the window. That Tuesday you didn't look. You heard *you've earned it*, took it for your own thought, and got up.
 
-Look once, and you may laugh. The voice sounded so sure of itself. And there he stands, gut hanging out of his shirt, wiping his fingers on it between lines. That's who's been telling you how to live. Catch his lips moving, and that lie is finished. He has to start another.
+Look once, and you may laugh. The voice sounded so sure of itself. And there he stands, gut hanging out of his shirt, wiping his fingers on it between lines. That's who's been telling you how to live. Often one word gives him away. Your own wants say "I." I want this. His lines say "you." You've earned it. You deserve it. Catch that, and the lie is finished. He has to start another.
 
 ![](images/illustrations/voice-caught-at-the-window.png){.illustration width=80%}
 
-If you don't believe in a devil, test the line instead. Did *just tonight* ever stay just tonight?
+A Christian will tell you this Liar has already lost, to Jesus. If you don't believe in a devil, test the line instead. Did *just tonight* ever stay just tonight?
 
 One writer named a cousin of the Liar. In a short book called *The War of Art*, Steven Pressfield writes about the force that keeps us from our real work. He calls it Resistance. Resistance holds you back from the good you meant to do. The Liar pushes you toward the bad. You can hear the family resemblance.
 
@@ -45,7 +45,7 @@ The Liar has to talk you into it every single time. And every single time, you c
 
 ![](images/illustrations/map-pet-devil-plate.png){.illustration width=80%}
 
-So which of the three is strong? Not the itch. The reasons make a small itch sound like an emergency, and the Liar writes them. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. They've held you for years, and they're weaker than they sound.
+So which of the three is strong? None of them. The itch alone only bangs, and it passes. The reasons make it sound like an emergency, and the Liar writes them. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. Those reasons have held you for years. Hold one up to the light, and it falls apart.
 
 ## He moves down the hall {-}
 
@@ -61,7 +61,7 @@ It comes in plenty of versions:
 
 Same pest. New room.
 
-When you hear any of those sentences, smile. That's the pet changing rooms, and the Liar covering for the pet.
+When you hear any of those sentences, smile. That's the pet changing rooms, and the Liar writing the excuse.
 
 You don't have to agree to anything in advance. For now, just look.
 
@@ -94,3 +94,5 @@ SOURCES: John 8:44 is given as sense only ('a liar and the father of lies'); the
 <!-- 2026-12-05 (James: list more examples of the next room: softcore, Instagram, kissing scenes on YouTube, erotic stories, a hookup): five excuses in the reader's voice, no scene detail. -->
 
 <!-- 2026-12-05 REDUNDANCY SWEEP (James): cut what the locked Introduction already says: the opening rent question (The Empty House just asked it), 'father of lies' and its John reference, 'no key, no hands, throws his voice', 'You've added plenty of your own', 'He's your own craving, and the Liar has found a use for him', 'The pet can't talk, and the Liar can't carry', and 'A cat-sized pest goes quiet in time' (The Button says it). Kept on purpose: the refrain, the Tuesday sentence, catching his lips move, the slob's gut. -->
+
+<!-- 2026-12-05 CH4-7 SECOND PASS, round 1: ventriloquist explained in place; the 'you' tell added so the reader can catch the Liar tonight (the full tests stay in Whose Voice Is That?); 'first draft' per canon; one Christian line plus the skeptic test; 'which of the three is strong' now answers 'none of them' without belittling the flesh; pronoun owners fixed ('they've held you', 'the pest claims'). -->

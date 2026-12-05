@@ -18,7 +18,7 @@ One flesh. Two lives joined into one. That's what the drive is for.
 
 ![](images/illustrations/bent-gift-one-flesh.png){.illustration width=80%}
 
-So a high drive should send you toward a woman. Where does this one send you? To a locked room, alone, with the brightness turned down. No family ever started there.
+So a high drive should send you toward a woman. Where does this one send you? To a locked room, alone, with the brightness turned down. To a feed of strangers, or a match you'll never meet. To a night with a woman whose last name you never learned. None of those roads leads home.
 
 That isn't just a strong drive. It's a strong drive with a bend in it.
 
@@ -32,7 +32,7 @@ Christians saw this long ago. Their old teachers made a list called the seven de
 
 - Gluttony is enjoying food, bent. A good dinner with friends turns into the ninth chicken wing you don't even taste.
 - Greed is providing for your family, bent. Saving for their future turns into a pile you can never stop adding to.
-- Wrath is anger at what's wrong, bent. The heat that makes you stand up for a bullied kid turns into a fist through the drywall.
+- Wrath is anger at what's wrong, bent. The heat that makes you stand up for a bullied kid turns into a fist through the wall.
 
 Lust works the same way. Desire says, "She's lovely." Lust says, "I want that, for me, now." Desire sees a person. Lust sees something to use. The drive was built to point outward, at one woman. Lust is the same drive, bent until it points back at you.
 
@@ -46,33 +46,31 @@ The Little Monster, the cat-sized pest in the back room, does one thing. He bang
 
 The loop runs the same way every time.
 
-1. **First, a cue.** You get into bed. You step into the shower. The house goes quiet.
+1. **First, a cue.** You get into bed. You step into the shower. The house goes quiet. Your thumb finds the app.
 2. **Then an urge.** Upstairs, the banging starts.
 3. **Then relief.** The Liar says *go on* from under the window, you carry the plate up, and the banging stops.
 
-Notice who never shows up in those three steps. A real woman. You didn't have to be in the mood, or even paying attention. You stepped into the shower, and he started banging.
+Notice who never shows up in those three steps. A real woman. You didn't have to be in the mood, or even paying attention. You stepped into the shower, and the Little Monster started banging. Even when a real woman does show up, a match or a one-night stand, she isn't the point. The quiet is.
 
 ![](images/illustrations/flesh-the-shower-cue.png){.illustration width=80%}
 
-The Little Monster isn't picky, either. A video feeds him. A memory feeds him. A long look at a stranger on the train feeds him. It all goes to one small belly.
+The Little Monster isn't picky, either. A video feeds him. A swipe feeds him. A memory feeds him. A long look at a stranger on the train feeds him. It all goes to one small belly.
 
 ![](images/illustrations/little-monster-one-small-belly.png){.illustration width=80%}
 
-You aren't picky either, if you're honest. Forty tabs, and an hour later you can't remember one face. You were never after her. You wanted the banging to stop.
+You aren't picky either, if you're honest. Forty tabs or two hundred swipes, and an hour later you can't remember one face. You were never after her. You wanted the banging to stop.
 
-A sex drive wants a woman. The habit wants quiet. One man in the trap said it in eight words:
+A sex drive wants a woman. The Little Monster wants quiet. One man in the trap said it in eight words:
 
 > "I hate it, but I continually feed it."
 
 Here's why nobody sees it. The habit works backward. You feel the empty, fidgety itch when you're *not* doing it, so you never blame the last time. The moment you start, the itch eases, so the habit gets the thanks.
 
-The habit trains the itch, and then gets thanked for scratching it.
+The pest trains the itch, and then gets thanked for scratching it.
 
 ## "A man has to eat" {-}
 
 *A man has to eat.* That's one of the Liar's favorite lines, thrown up from the yard in your own voice. Give it a fair hearing.
-
-![](images/illustrations/little-monster-a-man-has-to-eat.png){.illustration width=80%}
 
 The habit does look like hunger. There's an empty feeling, you act, and you get relief. Set the two side by side.
 
@@ -88,7 +86,7 @@ A man can lick that photo for thirty years. He'll never be fed, and he'll never 
 
 ## Grass grows back {-}
 
-So you aren't built wrong. Your brain isn't broken, and your drive isn't too big. You have a path.
+So you aren't built wrong. Nothing in you is broken, and your drive isn't too big. You have a path.
 
 It's a shortcut across a lawn. The first time, you barely leave a mark. Walk the same line every night for ten years, and you've worn a bare strip of dirt. Your feet know it by heart.
 
@@ -109,3 +107,5 @@ SOURCES: Genesis 2:24 (WEB), part of the verse quoted verbatim: "will join with 
 <!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): Liar ties added: Screwtape now 'The Liar is the same. He can't make a pleasure. He can only sell you a bent one'; the loop's voice is the Liar's; 'A man has to eat' named as one of his lines with new drawing little-monster-a-man-has-to-eat. Watch-as-hammer and its drawing cut (stacked pictures; in PARKING.md). 'One flesh. Two lives joined into one'; 'A real woman'; 'The habit trains the itch'; 'The banging upstairs fades with it' after the lawn. Screwtape is letter 9 (some reviewers said 22; check before print). -->
 
 <!-- 2026-12-05 (James: more examples using the seven deadly sins, all distortions of something good, three bullets): gluttony, greed, wrath (his word, not anger) lead into the lust bend. The list is explained in place. The full six-sins chapter stays parked; only these three lines came back. -->
+
+<!-- 2026-12-05 CH4-7 SECOND PASS, round 1 (James's rule: lust is more than porn and the hand): the 'locked room' destination widened to the feed, the match and the one-night stand ('None of those roads leads home' replaces 'No family ever started there', which read as shaming); the app joins the cues; 'a real woman never shows up' now covers hookups; swipes join the 'isn't picky' line and the forty tabs; 'the habit wants quiet' became the Little Monster (the chapter before calls it a master); the a-man-has-to-eat drawing cut (it sat beside the menu); 'your brain isn't broken' (medical-sounding) softened. -->

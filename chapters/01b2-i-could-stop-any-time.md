@@ -20,7 +20,7 @@ You'll say this is a bigger pleasure than a show. All right. Make it pizza night
 
 ![](images/illustrations/stop-any-time-the-shrug.png){.illustration width=80%}
 
-Most men don't shrug at this one. Most men hear a quick, reasonable voice. It sounds like their own. It's the Liar, throwing his voice from under the window.
+Many men don't shrug at this one. They hear a quick, reasonable voice. It sounds like their own. It's the Liar, throwing his voice from under the window while the Little Monster bangs upstairs.
 
 - "Sure. Just not this month. Work's brutal."
 - "What would that prove?"
@@ -44,19 +44,17 @@ Imagine a friend who told you, "I can go two whole weeks without toast, and it d
 
 ## If it's nothing {-}
 
-So take your own word for it. You say it's nothing. A small pleasure, like dessert.
+So take your own word for it. You say it's nothing. A small pleasure.
 
 If it's nothing, it'll be nothing to drop. By the end of this book, you can set it down like a show that got dull. All you've spent is a few evenings of reading.
 
 And if you find you can't set it down, it wasn't nothing. Then you'll be glad you kept reading.
 
-Plenty of men in this trap have good jobs, good marriages and good lives. The Little Monster doesn't need you miserable. A few evenings a week and a locked door will keep him fed for years. All it takes is that you never look at him closely.
-
-![](images/illustrations/stop-any-time-the-locked-door.png){.illustration width=80%}
+Plenty of men in this trap have good jobs, good marriages and good lives. The Little Monster doesn't need you miserable. A few evenings a week behind a closed door will keep the Little Monster fed for years. All it takes is that you never look at him closely.
 
 ## Don't prove it {-}
 
-Don't try the month, either. Don't grit your teeth through a month to win an argument with yourself. This book asks for no vow, no streak and no cutting down while you read. A month by force proves only that you can hold your breath.
+Don't try the month, either. Don't grit your teeth through a month to win an argument with yourself. This book asks for no vow, no streak and no cutting down while you read. A month by force proves only that you can hold your breath. If you've already stopped, though, stay stopped. Just don't turn it into a contest.
 
 Just keep what you noticed. A reason not to showed up, in your own voice, before the sentence was finished.
 
@@ -70,7 +68,7 @@ Are they? You move to a new house, and for two days your hand slaps the wrong wa
 
 ![](images/illustrations/master-the-light-switch.png){.illustration width=80%}
 
-A habit fades in a few days. This one doesn't. You swear off it on Monday, and by Thursday you're back. So who's in charge?
+A habit like that fades in a few days. This one doesn't. You swear off it on Monday, and by Thursday you're back. So who's in charge?
 
 Jesus had a word for it. He was talking to men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave. Sin means missing the mark, falling short of what you were made for. Jesus said everyone, so he wasn't singling anybody out.
 
@@ -80,7 +78,7 @@ Now look at your own night. It's eleven, and the movie's on. Upstairs, the Littl
 
 Who decided that? Not the man who sat down to watch a movie. The Little Monster banged, the Liar talked, and you carried the plate. Call that a habit if you like. A habit never gave you orders.
 
-So why do you keep obeying? Because of one lie. The Liar tells you the Little Monster takes care of you, that the pest settles you down and takes the edge off a bad day. A slave who thinks his master looks after him never tries to leave.
+So why do you keep obeying? Because of one lie. The Liar tells you the Little Monster takes care of you, that the pest is the one friend who's always there when the day goes bad. A slave who thinks his master looks after him never tries to leave.
 
 A slave can be freed. Jesus said so in the same talk: "If therefore the Son makes you free, you will be free indeed." By "the Son" he meant himself.
 
@@ -103,3 +101,5 @@ He's smaller than you think.
 <!-- 2026-12-05 (James: the month off must name the whole lust range, not only porn and the hand): apps, texting matches, scrolling, old scenes. -->
 
 <!-- 2026-12-05 (James: 'something just doesn't feel readable and flowing' in 'A master, not a habit'): ten reviewers, two rounds (log /mnt/project-files/editorial/ch4-8-5star/master-section/). Rebuilt in one line: habit fades, this doesn't; Jesus's word; one slave picture; one night scene with the pet and the Liar named; the one lie; freedom with a plain reason; the shrink saved for the end. Cut the doubled question, 'Here's what the word means', the second bang, the false ending, 'no voice of his own' (clashed with the Liar's voice), 'Slavery is where you start'. -->
+
+<!-- 2026-12-05 CH4-7 SECOND PASS, round 1: 'Most men' (no source) became 'Many men'; locked-door drawing cut (no picture in the text); 'him' given an owner; the Introduction's guard restated (already stopped, stay stopped); the master section's lie no longer repeats The Empty House word for word. -->
