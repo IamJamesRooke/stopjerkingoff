@@ -38,7 +38,7 @@ Nobody had died. A company had changed a setting, and the grief was real anyway.
 
 Don't laugh at these men. They aren't fools. They're lonely, and somebody found a way to charge them for it.
 
-Ask what you're reaching for at midnight. Often it's the same thing.
+Ask what you're reaching for at midnight. Often it isn't a body. It's someone who seems glad to see you.
 
 Being known is a different hunger, and the Little Monster can't feed it.
 
