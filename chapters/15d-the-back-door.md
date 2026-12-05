@@ -2,11 +2,11 @@
 
 The Liar has a back-door line, and it sounds like you. *Fine. No porn. But the hand on its own is natural.*
 
-Nearly every man has stood here. He quits the screen, and he's proud of it. He keeps the hand.
+Many men have stood here. He quits the screen, and he's pleased with himself. He keeps the hand. He locked the front door and slipped out the back.
 
 A man says it like this. "I'm jerking off, but at least I'm not watching porn."
 
-Listen to that sentence. Nobody says "at least" about a thing he's glad of. He says it about a thing he's defending.
+Listen to that sentence. Nobody says "at least" about a thing he's proud of. He says it about a thing he's defending.
 
 What changed in the back room upstairs? Nothing. The Little Monster, your own craving, got his dinner. The pest can't tell a banquet from a sandwich, and he'll bang just as loud tomorrow.
 
@@ -14,23 +14,17 @@ What changed in the back room upstairs? Nothing. The Little Monster, your own cr
 
 The lie about the hand is different from the lie about the screen. About the screen you were told, "This is exciting." About the hand you were told, "This is nothing." Natural. Free. Maintenance, like trimming your nails.
 
-Don't take this book's word for it. Think back to the last time, and ask what was playing behind your eyes.
+Don't take this book's word for it. Don't replay it. Just ask what the hand needs before it can start.
 
-Almost always, it's a woman. That's a film, and you're the director. Porn is the same film, shot by somebody else and turned up brighter. One plays on a screen. The other plays inside your skull.
+Almost always, it's a picture of a woman: a face from the feed, a stranger from the street, an old scene you keep replaying. That's a film, and you're the director. Porn is the same film, shot by somebody else and turned up brighter. One plays on a screen. The other plays inside your skull.
 
 ![](images/illustrations/worlds-lies-same-film.png){.illustration width=80%}
 
-One smoker rolls his own. Another buys a carton. It's the same tobacco.
+The film is porn you make yourself.
 
-![](images/illustrations/back-door-rolled-and-factory-cigarettes.png){.illustration width=80%}
-
-So the hand is never the whole act. It's the hand plus the film, and the film is porn you make yourself. Has it ever happened with no film at all? You know the answer. You don't need to test it.
-
-Now ask who's in it. Be honest. It's rarely your wife. And on the rare night it is your wife, it's still a picture of her, and the real woman gets none of it.
+Now ask who's in it. Be honest. It's rarely your wife. And if it is your wife, it's still a picture of her, and the real woman gets none of it.
 
 If you're single, it's still a grown man giving his desire and his evening to a woman who doesn't know his name. She'll never give a thing back. It's a bad trade, made alone in the dark.
-
-![](images/illustrations/worlds-lies-simping-alone.png){.illustration width=80%}
 
 ## A fair point {-}
 
@@ -38,15 +32,13 @@ The men who defend the hand have one fair point, and this book grants it. The Bi
 
 Jesus didn't need to name the act. He went behind it. In the Sermon on the Mount, his famous teaching on a hillside, he said that "everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." He put the sin in the look and the thought, and that's where the film plays.
 
-If you don't believe, drop the verse and keep the chain. The hand needs the film. The film is porn. And porn is the very thing you meant to leave.
-
-![](images/illustrations/film-the-chain.png){.illustration width=80%}
+If you don't believe, drop the verse and keep the chain. The hand needs the film. The film is lust. And lust is the very thing you meant to leave.
 
 ## The door he left open {-}
 
-The film is only a memory, and a memory wears thin. So you go shopping for a stronger film, and you know exactly where it's kept.
+The film is only a memory, and a memory wears thin. So you go shopping for a stronger film, and you know exactly where it's kept. The Liar is happy to give directions, pointing one orange, dusty finger at the back door.
 
-That's how the man who quit the screen ends up back at it. He locked up one room and left the next one wide open. Now he's shocked to find himself carrying the same old dinner up the stairs.
+That's how the man who quit the screen ends up back at it. Now he's shocked to find himself carrying the same old dinner up the stairs. Other men find a smaller room: the scroll, the swipe, the story, the late text to a match. Same pest, same plate.
 
 ![](images/illustrations/back-door-wide-open.png){.illustration width=80%}
 
@@ -54,17 +46,17 @@ That's how the man who quit the screen ends up back at it. He locked up one room
 
 "But it's only me now. Nobody else is hurt."
 
-Then look at the one man who is. His evenings go to the hand. His word goes, every time he says "never again".
+Then look at the one man who is. It's one in the morning, the door's locked, and he's promising himself Monday. His evenings go to the hand. His word goes, every time he says "never again".
 
-And look at what the hand teaches. A body learns that desire is something to dump fast, alone, with nobody to answer to. A man practices that for years. Then he marries, and the lesson may come along. The good news is that a body can learn something better, and it starts the day the feeding stops.
+And look at what the hand teaches. A body learns that desire is something to get rid of fast, alone, with nobody to answer to. A man practices that for years. Then he marries, and the habit can follow him into the marriage. The good news is that a body can learn something better, and it starts the day the feeding stops.
 
-The world calls this self-love. It's an odd kind of love that needs the door locked and leaves you feeling worse.
+The world calls this self-love. It's an odd kind of love that needs the door locked and so often leaves you feeling worse.
 
 ## Gift or hit {-}
 
 Here's one test to keep. Ask of anything you do: is this a gift, with a person at the other end? Or is it a hit I'm taking?
 
-A gift is given to someone, and you stay. A hit is taken, and you leave. The hand gives nothing to anyone. A woman on a live cam may be a real person, but you pay and then you log off. That's a hit with a price tag.
+A gift is given to someone, and you stay. Sex was made to be that kind of gift, inside a marriage. Believe that or not, a gift needs someone there to receive it. A hit is taken, and you leave. The hand gives nothing to anyone. A woman on a live cam may be a real person, but you pay and then you log off. That's a hit with a price tag.
 
 ![](images/illustrations/backdoor-gift-or-hit.png){.illustration width=80%}
 
@@ -79,3 +71,9 @@ That's the hand and the film. So why did none of this ever seem strange to you?
 <!-- 2026-12-02 PICTURE PASS: 'shocked to see the same old dinner going up the stairs' became 'shocked to find himself carrying the same old dinner up the stairs' (nothing gets fed without the man; the plate moves only in his hands). -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Part Three loophole (the cam girl against gift or hit) closed: 'A woman on a live cam is a person at the other end, but you pay her and then you log off. That's a hit with a price tag.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-05 CH16-19 FIVE-STAR RUN, round 1: title explained (front door locked, out the back); 'proud of'; no invitation to replay the last time; the film widened (feed, street, old scenes); 'rarely'; 'Has it ever happened with no film?' cut (a test to try tonight); the smoker comparison and three drawings cut (six was too many; 'simping' slang); 'The film is lust'; the Liar gives directions; smaller rooms (scroll, swipe, story, match). Log: /mnt/project-files/editorial/ch16-19-5star/CHANGES.md. -->
+
+<!-- 2026-12-05 CH16-19 round 2: 'Many men'; 'if it is your wife' (no half-step); repeated door picture cut; the gift test closed to sex outside marriage. -->
+
+<!-- 2026-12-05 CH16-19 round 3 polish: 'pleased with himself' (the 'at least' test no longer contradicts it); repeated film line cut; the slob visible at the back door; a one-a.m. scene; a plain reason beside the marriage line; 'so often'. -->

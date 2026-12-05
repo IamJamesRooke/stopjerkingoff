@@ -1,10 +1,10 @@
 # The Dirty House {#the-dirty-house}
 
-*It's normal. Everybody does it. Even my doctor says it's healthy.*
+You've heard it all your life: "It's normal. Everybody does it. Even my doctor says it's healthy."
 
-That's what a man says about the hand and the screen after he's lived with a smell too long.
+The world says it out loud. The Liar repeats it under your window, in your own voice. It covers the hand and the screen, and the swipe, the second look and the scroll too. And it works best on a man who's lived with a smell too long.
 
-In the 1990s Procter & Gamble, the company behind Tide and Pampers, made a spray that wiped out bad smells. It was built to destroy them, not just cover them up. The company was sure it would sell like crazy.
+In the 1990s Procter & Gamble, the company behind Tide and Pampers, made a spray that wiped out bad smells. It was built to destroy them, not just cover them up. The company was sure everyone would buy it.
 
 It didn't sell.
 
@@ -16,13 +16,7 @@ That's why the spray, called Febreze, didn't sell. The people who needed it most
 
 ## The house you live in {-}
 
-Now sniff your own house. Not the one with your name on the mailbox. The one in your head, where the Little Monster lives. He reeks too, and you stopped smelling him years ago. Here's what drifts into it on a normal evening.
-
-- A football halftime show for the whole family that looks like a strip club.
-- An ad for burgers sold by a woman in her underwear.
-- A feed that serves you a stranger in a bikini between your cousin's wedding and the weather.
-
-Your grandfather would have walked out of that house holding his nose. You live in it.
+Now sniff your own house. Not the one with your name on the mailbox. The one this book keeps picturing, your life, with the Little Monster in the back room upstairs. He reeks too, and you stopped smelling him years ago. And the world pipes its own smell in through the windows every evening. The American football halftime show, built to look like a nightclub. A burger ad sold by a woman in her underwear. A feed that serves you a stranger in a bikini between your cousin's wedding and the weather.
 
 You don't smell it. Most of us don't. That's not because the house is clean. It's because you've lived in it your whole life.
 
@@ -30,7 +24,7 @@ You don't smell it. Most of us don't. That's not because the house is clean. It'
 
 You weren't born numb. You were trained, one step at a time, and every step was sold as no big deal.
 
-Somebody puts something shocking on a stage. People gasp. Ten years later it's background, and nobody sees it anymore. So the next act has to go further to get the same gasp. Just notice the size of the gasp.
+Somebody puts something shocking on a stage. People gasp. Ten years later it's background, and nobody sees it anymore. So the next act has to go further to get the same gasp. Each time, the gasp gets smaller and the stage gets bigger.
 
 ![](images/illustrations/dirty-house-the-shock-ladder.png){.illustration width=80%}
 
@@ -38,27 +32,21 @@ Paul, who wrote a good part of the New Testament, had a word for people this hap
 
 ## "Everybody does it" {-}
 
-So take the sentence apart. It's normal. Everybody does it. Even my doctor says it's healthy.
+You say, "Everybody does it." Plenty do. A whole crowd can walk the wrong way. Why follow it?
 
-*Everybody does it.* Plenty do. A crowded trap is still a trap. Since when do you take directions from a crowd that's lost?
-
-![](images/illustrations/worlds-lies-crowded-trap.png){.illustration width=80%}
-
-*It's normal.* Normal only means common. And common is exactly what a nose stops noticing.
+You say, "It's normal." Normal only means common. And common is exactly what a nose stops noticing.
 
 ## "My doctor says it's healthy" {-}
 
 Now the doctor. That part comes with a white coat, so it sounds the most like a fact.
 
-Say your doctor is right that it won't hurt your body. That's his department, and this book won't argue with him.
+Say your doctor is right about your body. That's his field, not this book's.
 
 But the doctor answered a question you never asked. You didn't ask, "Will this damage me?" You asked, "Why can't I stop? And why do I feel like a smaller man afterward?"
 
 A blood test can't answer that. So keep your doctor, and listen to him about your body. Just don't take "it won't harm you" for "it's doing you good".
 
-Some men go further and call it medicine. *It's good for the prostate.* They're quoting one study. In 2016 American researchers reported on about thirty-two thousand men. The ones who ejaculated most often had somewhat less prostate cancer.
-
-But the study counted every kind together: with a wife, in his sleep, by hand. It never asked which. So it shows a link, not a cause. It can't tell you the habit did anything.
+Some men go further and call it medicine. *It's good for the prostate.* They're quoting one study. In 2016 American researchers followed about thirty-two thousand men and found somewhat less prostate cancer in the ones who ejaculated most often. But it counted every kind together: with a wife, in sleep, by hand. It shows a link, not a cause. It can't tell you the habit did anything.
 
 Now try the claim on yourself. What a man does for his health is dull. He takes the pill. He flosses. It's over in two minutes, and he forgets it. Nobody locks the door to floss. Nobody hunts forty minutes for the right vitamin, then clears his history.
 
@@ -76,11 +64,11 @@ Here's the good news, and it's very good.
 
 Picture leaving a smelly house for a weekend, then coming back. The smell hits you at the door. Your nose wasn't broken. It was only asleep.
 
-The same thing happens to a man who stops feeding the Little Monster. Many men who quit are surprised by it. The billboard they never noticed now looks loud and strange. The show they used to have on in the background makes them reach for the remote.
+The same thing happens to a man who stops feeding the Little Monster. Men who quit often say it surprised them. The billboard they never noticed now looks loud and strange. The show they used to have on in the background makes them reach for the remote.
 
 Nobody had to scrub the world for them. They just stopped breathing it in on purpose.
 
-You don't have to hide from the world, and you don't have to fight it. Just do one thing as you go about your week. Sniff. Notice what's on the screen in the restaurant, and the ad that plays before the weather. One sniff is enough. You don't lean in. Ask whether your grandfather would have called it normal.
+You don't have to hide from the world, and you don't have to fight it. Just do one thing as you go about your week. Sniff. Notice what's on the screen in the restaurant, and the ad that plays before the weather. One sniff is enough. Then look back at your plate, and ask whether you'd call it normal if you were seeing it for the first time.
 
 ![](images/illustrations/dirty-house-door-open-fresh-air.png){.illustration width=80%}
 
@@ -105,3 +93,9 @@ SOURCES:
 <!-- 2026-12-02 JAMES'S CALLS: Drawings: the two stacked doctor drawings are now one. Kept worlds-lies-keep-scratching (Dr. Scratchmore and the man with the rash, as the text tells it); removed doctor-scratchmore-bottle (it gives the Little Monster a speech bubble, 'MORE!', and the pet can't talk). Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): "It's healthy" was named in the Introduction as a lie the world sold and then granted here. Added the prostate claim and its answer. FACT (checked 12-03 against the paper, PMC5040619): Rider et al., European Urology 2016, Health Professionals Follow-up Study, 31,925 men, prospective cohort; 21+ ejaculations a month vs 4 to 7, hazard ratio about 0.78 to 0.81; "no information on the specific type of activity leading to ejaculation was requested." The floss test is the picture. -->
+
+<!-- 2026-12-05 CH16-19 FIVE-STAR RUN, round 1: the Liar repeats the world's line in your voice (he was missing); lust range named; the pet's smell and the world's smoke kept apart (in through the windows); bullets turned into spoken sentences, 'halftime show built to look like a nightclub'; grandfather cut (twice); 'the gasp gets smaller'; crowded-trap drawing cut; prostate study (Rider et al. 2016, checked 12-03) in fewer words; 'look back at your plate'. Ephesians 4:19 WEB 'having become callous'. Log: /mnt/project-files/editorial/ch16-19-5star/CHANGES.md. -->
+
+<!-- 2026-12-05 CH16-19 round 2: spoken cue before the opening line (the Liar's words in quotes for the ear); the house is your life, the pet in the back room upstairs (picture canon); 'sell like crazy' and the crowded trap made plain; repeated sentence cut; the doctor line no longer reads as the book's own medical claim; 'Men who quit often say'. -->
+
+<!-- 2026-12-05 CH16-19 round 3 polish: the lines under 'Everybody does it' cued for the ear; the crowd picture made plain; 'American football'. -->
