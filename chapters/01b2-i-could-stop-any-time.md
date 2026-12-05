@@ -10,7 +10,7 @@ You may be right. Finding out won't cost you a thing.
 
 Don't do anything. Only picture it.
 
-Starting tonight, a month off. No porn and no hand for thirty days. After that, you can go back to it.
+Starting tonight, a month off. Thirty days of none of it. No porn and no hand. No swiping on the apps. No texting a girl you don't even like, just because she matched with you. No scrolling for a look at strangers' bodies. No old scenes replayed in your head. After that, you can go back to it.
 
 What did you just feel?
 
@@ -99,3 +99,5 @@ Free of what, though? Go upstairs and take a good look at the Little Monster. He
 <!-- 2026-12-02: 'A master, not a habit' moved here from The Empty House (James approved the untangling plan). It answers the closing question. Edited for this reader: 'you've sworn off' became 'you can take or leave, and somehow you never leave it'; 'the Son makes you free' came with it. -->
 
 <!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): loophole 'Some months really are brutal' turned; 'never been owned' cut; 'By the end of this book, you can set it down' (no test, no overpromise); 'What a pathetic master. No whip, no chain, no voice of his own'; 'sin' glossed; plain reason beside 'free indeed'; 'Nobody dragged you' cut (third telling); 'landed on the calendar'. -->
+
+<!-- 2026-12-05 (James: the month off must name the whole lust range, not only porn and the hand): apps, texting matches, scrolling, old scenes. -->
