@@ -70,25 +70,25 @@ Are they? You move to a new house, and for two days your hand slaps the wrong wa
 
 ![](images/illustrations/master-the-light-switch.png){.illustration width=80%}
 
-This one you can take or leave, and somehow you never leave it. So it's more than a habit. Who's in charge of it?
+A habit fades in a few days. This one doesn't. You swear off it on Monday, and by Thursday you're back. So who's in charge?
 
-Jesus had the word for it. He was arguing with men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave. Sin means missing the mark, falling short of what you were made for.
+Jesus had a word for it. He was talking to men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave. Sin means missing the mark, falling short of what you were made for. Jesus said everyone, so he wasn't singling anybody out.
 
-Here's what the word means. A slave doesn't decide when he goes to bed. Somebody else decides where he goes and what he does with his night. When the master calls, he drops whatever's in his hands and comes.
+A slave doesn't run his own night. When his master calls, he drops whatever's in his hands and goes.
 
-Now look at your own week. A bang from upstairs at eleven, a voice says *go on*, and the movie's paused. A bang during the late news, and you're up the stairs with a plate. You meant to be asleep by midnight, and it's two. Who decided that?
+Now look at your own night. It's eleven, and the movie's on. Upstairs, the Little Monster bangs on the floor. Out under the window, the Liar says, "Go on. You've earned it." You pause the movie and carry up the plate. You meant to be asleep by midnight. It's two.
 
-Call it a habit if you like. Just don't forget it's a master.
+Who decided that? Not the man who sat down to watch a movie. The Little Monster banged, the Liar talked, and you carried the plate. Call that a habit if you like. A habit never gave you orders.
 
-And here's the master's whole grip. The slave thinks his master takes care of him.
+So why do you keep obeying? Because of one lie. The Liar tells you the Little Monster takes care of you, that the pest settles you down and takes the edge off a bad day. A slave who thinks his master looks after him never tries to leave.
 
-What a pathetic master. No whip, no chain, no voice of his own. Take away the lie that the Little Monster takes care of you, and all that's left is a scrawny thing in a back room, banging.
+A slave can be freed. Jesus said so in the same talk: "If therefore the Son makes you free, you will be free indeed." By "the Son" he meant himself.
 
-A slave can be freed. Slavery is where you start. It isn't where you stay. Jesus didn't stop at the word "slave", either. He went on, and by the Son he meant himself: "If therefore the Son makes you free, you will be free indeed."
+You don't have to believe that yet. Here's the part that holds either way. A master who runs on a lie starts losing his grip the moment you see the lie.
 
-If you don't believe, the plain part still holds. A master that runs on a lie loses his grip when the lie goes.
+So what's left when the lie goes? Go upstairs and take a good look at the Little Monster. No whip. No chain. He can't even talk. He's a pest the size of a cat, banging on the floor until somebody brings his dinner.
 
-Free of what, though? Go upstairs and take a good look at the Little Monster. He's smaller than you think.
+He's smaller than you think.
 
 ![](images/illustrations/master-the-pipsqueak-king.png){.illustration width=80%}
 
@@ -101,3 +101,5 @@ Free of what, though? Go upstairs and take a good look at the Little Monster. He
 <!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): loophole 'Some months really are brutal' turned; 'never been owned' cut; 'By the end of this book, you can set it down' (no test, no overpromise); 'What a pathetic master. No whip, no chain, no voice of his own'; 'sin' glossed; plain reason beside 'free indeed'; 'Nobody dragged you' cut (third telling); 'landed on the calendar'. -->
 
 <!-- 2026-12-05 (James: the month off must name the whole lust range, not only porn and the hand): apps, texting matches, scrolling, old scenes. -->
+
+<!-- 2026-12-05 (James: 'something just doesn't feel readable and flowing' in 'A master, not a habit'): ten reviewers, two rounds (log /mnt/project-files/editorial/ch4-8-5star/master-section/). Rebuilt in one line: habit fades, this doesn't; Jesus's word; one slave picture; one night scene with the pet and the Liar named; the one lie; freedom with a plain reason; the shrink saved for the end. Cut the doubled question, 'Here's what the word means', the second bang, the false ending, 'no voice of his own' (clashed with the Liar's voice), 'Slavery is where you start'. -->
