@@ -87,4 +87,4 @@ h1{{position:absolute;top:150px;left:0;right:0;margin:0;text-align:center;font:4
 .sub{{position:absolute;top:905px;left:0;right:0;text-align:center;font:italic 700 104px/1.04 Literata,serif;color:#FFF7E8}}
 </style></head><body><div class="art">{svg}</div>
 <h1>Stop<br>Jerking Off</h1><div class="kick">THE EASY PEASY WAY TO</div><div class="rule"></div><div class="sub">{"<br>".join(SUB_LINES)}</div></body></html>'''
-open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'cover.html'),'w').write(html)
+if __name__=='__main__': open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'cover.html'),'w').write(html)
