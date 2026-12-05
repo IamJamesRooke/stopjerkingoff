@@ -27,7 +27,7 @@ The third one wrote those reasons.
 
 ## The Liar in the yard {-}
 
-**The Liar.** He's the slob out in your yard, under the window, with snack dust on his fingers. In the Gospel of John, one of the four accounts of Jesus's life, Jesus called him a liar and the father of lies. He has no key to your house and no hands in it. So he throws his voice, and it lands in your head sounding like you. The reasons the world sells you, he wrote first. You've added plenty of your own since.
+**The Liar.** He's the devil, the degenerate slob out in the yard, under the window, with orange Cheeto dust on his fingers. In the Gospel of John, one of the four accounts of Jesus's life, Jesus called him a liar and the father of lies. He has no key to your house and no hands in it. So he throws his voice, and it lands in your head sounding like you. The reasons the world sells you, he wrote first. You've added plenty of your own since.
 
 His whole act depends on one thing: you never look out the window. That Tuesday you didn't look. You heard *you've earned it*, took it for your own thought, and got up.
 
@@ -82,3 +82,5 @@ SOURCES: John 8:44 is given as sense only ('a liar and the father of lies'); the
 <!-- 2026-12-03 NEXT-LEVEL PLAN item 3 (James chose items 1 to 3): the Introduction now gives the full Liar (names, ventriloquist, slob, skeptic line, first draft / you sign it, the plate in your hands). This chapter no longer repeats those. It keeps what only it has: the sentence is the rent; the three names; "you never look out the window"; the skeptic's test ("Did just tonight ever stay just tonight?"); Pressfield; "which of the three is strong"; down the hall. Cut here (all still in the Introduction): the ventriloquist definition, John 8:44's setting (The File on You gives it), "The Liar didn't make him... nobody's telling you something lives in you", "He writes the first draft. You sign it", "the plate has only ever moved in your hands... That's good news". -->
 
 <!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): rent restated at the top; 'It made you restless'; italic lines said aloud ('The words you've earned it say'); 'In the Gospel of John, one of the four accounts of Jesus's life'; Pressfield tightened ('You can hear the family resemblance'); 'which of the three is strong' told with a picture; leash drawing devil-walks-his-pet left out (it gave the Liar hands on the pet); new drawing voice-caught-at-the-window; forward pointer 'This book follows the pet room by room' cut. -->
+
+<!-- 2026-12-05 (James): 'He's the devil, the degenerate slob out in the yard... with orange Cheeto dust on his fingers.' James's own wording; his call overrides the no-brand-names rule for this line. -->
