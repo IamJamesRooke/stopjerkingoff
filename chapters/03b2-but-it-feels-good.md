@@ -2,7 +2,7 @@
 
 Yes. It does.
 
-It feels incredible. The lead-up is a thrill, and for a few seconds at the end it's one of the strongest feelings your body can make. The orgasm is real. The high is real, and it's a big one. If it weren't, nobody would be hooked. A trap with bad bait catches nothing.
+It feels incredible. The lead-up is a thrill, and for a few seconds at the end it's one of the strongest feelings your body can make. The orgasm is real. The high is real, and it's a big one. If it weren't, nobody would be hooked.
 
 A book that told you otherwise would be lying, and you'd be right to close it.
 
@@ -22,13 +22,11 @@ A fish would tell you the worm was delicious. The worm was real. It just wasn't 
 
 Maybe you'll grant all that. Then the voice under the window tries another line. "Fine. It's like candy. Every man gets one little vice, one small bad habit, and this one isn't going to hurt me."
 
-Look at how you treat candy. You eat it in front of people. You don't lock the door. You don't hide the wrapper. You've never finished a chocolate bar and stared at the ceiling.
-
-![](images/illustrations/feels-good-candy-and-the-locked-door.png){.illustration width=80%}
+Look at how you treat candy. You eat it in front of people. You don't lock the door. You don't hide the wrapper. You've never felt ashamed after a chocolate bar.
 
 A little vice stays little. One candy bar is one candy bar. This one doesn't hold still. It wants more, and it wants newer, and you've been giving it more for years.
 
-And a little vice is one you could drop on a Tuesday and never think about again. You've tried to drop this one. How many times?
+And a little vice is one you could drop on a Tuesday and never think about again. You've tried to drop this one, maybe more than once. That tells you about the hook, not about you.
 
 It isn't candy. Candy never made you promise anything. One honest word, though: sugar has hooks of its own, so don't swap one habit for another.
 
@@ -38,17 +36,15 @@ There are two things to see in those few seconds. Take them one at a time.
 
 **The first is relief.** The Little Monster stops banging on the floor. This is most of what you feel, and it isn't really pleasure. It's an irritation ending, like yanking off a shoe that pinched all day.
 
-**The second is the rush itself.** This part is real, and it lasts a few seconds. So weigh it like anything you buy. On one side, those seconds. On the other, the hunt before them, for the right video. The hunt feels like a thrill. It's wanting, not having.
+**The second is the rush itself.** This part is real, and it lasts a few seconds. So weigh it like anything you buy. On one side, those seconds. On the other, the hunt before them: the right video, the next profile, one more scroll. The hunt feels like a thrill. It's wanting, not having.
 
-A man will spend forty minutes choosing the video for an ending that's over in seconds. He has picked jobs with less care.
+A man will spend forty minutes scrolling for the right video, or swiping for the right face, for an ending that's over in seconds. He has picked jobs with less care.
 
 Then come the flat ten minutes after, with the screen dark and your mood darker. Then the itch, set going again for tomorrow.
 
 ![](images/illustrations/feels-good-one-evening-diagram.png){.illustration width=80%}
 
-Many men say the rush shrinks, too. Each one is smaller than the last. Over the years the price goes up, and the portion goes down.
-
-![](images/illustrations/feels-good-boom-pop-fizzle.png){.illustration width=80%}
+You may have noticed the rush shrinking, too. Each one is smaller than the last. Over the years the price goes up, and the portion goes down.
 
 
 
@@ -58,19 +54,19 @@ Here's a simple test for a real pleasure. Ask how you feel one minute later.
 
 A minute after a good dinner with friends, you're glad you went. A minute after a swim in the sea, you're glad you went. A man who's made love to a wife he loves is glad a minute later.
 
-A minute after this, you're clearing your browser history.
+A minute after this, you're clearing your history or deleting the chat.
 
-Judge a thing by the whole of it, the bait and the hook together. The few seconds are real, and they're the bait.
+Judge a thing by the whole of it, not the first few seconds.
 
 ## "Why would I ever quit?" {-}
 
-Right at the peak, the Liar throws a question up from the yard, in your own voice. *Why would I ever quit?* It sounds like it has no answer. Notice when it gets asked. At the top of the rush. Never the morning after, when you're late for work and can't look anyone in the eye.
+Right at the peak, the Liar throws a question up from the yard, in your own voice: "Why would I ever quit?" It sounds like it has no answer. Notice when it gets asked. At the top of the rush. Never the morning after, when you're late for work and can't look anyone in the eye.
 
 ![](images/illustrations/feels-good-question-at-the-peak.png){.illustration width=80%}
 
 So answer it straight. Ask what you'd actually lose.
 
-Not the feeling. The habit never made it. Your body did. It'll go on making it after the habit is gone, in marriage, where it was built to go. Nobody's taking the orgasm out of the world.
+Not the feeling. The habit never made it. Your body did. It'll go on making it after the habit is gone, in marriage, with a real woman who loves you back, where it was built to go. Nobody's taking the orgasm out of the world.
 
 What goes is the banging.
 
@@ -82,7 +78,7 @@ You've been paying, night after night, for a taste of what he gets all day for f
 
 That's why you'd quit. Not to give up a pleasure. To stop paying for the quiet.
 
-One more line comes at the peak, in your own voice, and it's the biggest one yet. *This beats the real thing.*
+One more line comes at the peak, in your own voice, and it's the biggest one yet: "This beats the real thing."
 
 <!-- 2026-11-28 SPLIT (James, reading ch 10: 'This might need to split into chapters because the ideas are expanded on'). 'Better than the real thing' moved to the new chapter The Plaster Egg and expanded; 'The naughty part' moved to the new chapter Stolen Water and expanded. -->
 
@@ -121,3 +117,7 @@ One more line comes at the peak, in your own voice, and it's the biggest one yet
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only. 'Your body made it before the habit ever started' (not true for most men) became 'Your body makes it, not the habit'. The candy disclaimer said in plain words. 'Three things are mixed together' became 'three things to see' (the third is a purpose, not a feeling). 'The hour before' no longer fights 'forty minutes' (the drawing says 40 min). Log: editorial/devil-merge/review/r2/a-EDIT.md. -->
 
 <!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): the Liar throws the vice line and the peak question (new drawing feels-good-question-at-the-peak); 'The worm was real. It just wasn't food.'; James's sugar caveat moved to the end of the candy section; cola in the vice section became a candy bar; rush block split; 'Many men say the rush shrinks'; tiny-portion drawing left out (three in a row); 'in marriage'; 'over in seconds'. -->
+
+<!-- 2026-12-05 CH8-11 FIVE-STAR RUN, round 1 (log /mnt/project-files/editorial/ch8-11-5star/): lust range widened (the next profile, one more scroll, swiping, deleting the chat); 'How many times?' softened; 'many men say' became 'you may have noticed'; candy-locked-door and boom-pop-fizzle drawings cut (six was too many; Stolen Water owns the locked door); 'a trap with bad bait' cut (third bait picture); the Liar's lines in quotes, not italics, for the ear; marriage given a plain reason. James's sugar caveat kept. -->
+
+<!-- 2026-12-05 round 2: the last bait line cut (said in Sugar already). -->

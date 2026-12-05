@@ -1,10 +1,12 @@
 # Stolen Water {#stolen-water}
 
-*I'm doing nothing wrong.* You've heard that one in your own voice. It's the Liar's, thrown from under the window.
+You've heard it in your own voice: "I'm doing nothing wrong." It's the Liar's line, thrown from under the window.
 
-Then why the locked door? The ear listening for footsteps. The getting away with it. Where does that rush come from? A man locks the bathroom door to take a shower, and gets no thrill from it. Privacy has no rush. Getting away with something does.
+Then why the locked door? The ear listening for footsteps. The phone turned face down. The chat you delete. The app buried in a folder. The look at a woman, then a glance around to see who saw. Where does that rush come from? A man locks the bathroom door to take a shower, and gets no thrill from it. Privacy has no rush. Getting away with something does.
 
-Nobody gets a thrill from sneaking a glass of orange juice, because nothing in you objects to it. You only hide a thing when part of you has already judged it. This book isn't ruling on you here. It's pointing out that you already have.
+Nobody gets a thrill from sneaking a glass of orange juice, because nothing in you objects to it. You usually hide a thing when part of you has already judged it. That part isn't an accuser. It's your own good sense, still awake.
+
+A Christian will add that you never had to hide from God. He already knows, and like the father in Jesus's story of the runaway son, he still wants you home. If you don't believe, the plain part stands: the hiding tells you what you already think of it.
 
 ![](images/illustrations/feels-good-sneaking-orange-juice.png){.illustration width=80%}
 
@@ -12,15 +14,17 @@ Nobody gets a thrill from sneaking a glass of orange juice, because nothing in y
 
 The Bible's book of Proverbs is well over two thousand years old. In it a foolish woman stands for folly itself. She sits at her door and calls to the men passing by: "Stolen water is sweet." A line later, Proverbs tells what she leaves out: her guests end up among the dead. She sells the sweet part. She keeps quiet about the bill.
 
-Ask what's sweet about it. It isn't the water. It's the stealing. Take the secret away, and it's just water.
+Ask what's sweet about it. It isn't the water. It's the stealing. Take the secret away, and it's just water. That's why the Liar keeps it sneaky. The secret is his whole sales pitch.
 
 ## Why this book forbids nothing {-}
 
 This book doesn't order you to stop.
 
-Forbid a thing and you sweeten it. Lock the cookie jar and a boy thinks about nothing else. If this book had opened with "Stop now and don't you dare", the habit would only taste sweeter.
+Forbid a thing and you sweeten it. If this book had opened with "Stop now and don't you dare", the habit would only taste sweeter.
 
-You can feed the Little Monster if you like. Nobody here is stopping you. That doesn't make it right, and anything that hurts another person stops today. This book only shows you what you're feeding. Try stealing from a fridge that's standing open, and see how sweet it tastes.
+You can feed the Little Monster if you like. Nobody here is stopping you. That doesn't make it right, and anything that hurts another person stops today. This book only shows you what you're feeding. Picture raiding a fridge with the door wide open and everyone watching. See how sweet that tastes. Doing it in the open wouldn't make it clean. It would only take away the thrill, so you can see what's left.
+
+![](images/illustrations/stolen-water-open-fridge.png){.illustration width=80%}
 
 ## Cartoons {-}
 
@@ -32,19 +36,13 @@ Nobody made you quit. You never counted days without cartoons. You didn't fight 
 
 ![](images/illustrations/stolen-cartoons.png){.illustration width=80%}
 
-That's how this ends too. Not with a grown man gripping the couch to keep his eyes off the TV. With a man who glances at it and thinks, "That's for kids." He doesn't get there by waiting. He gets there by seeing the thing for what it is. Cartoons never had a Little Monster banging for them, and this habit does. The way out is still the same.
+That's how this ends too. Not with a man gripping the couch, fighting to keep his eyes off the TV. With a man who glances at it and thinks, "That's for kids." He doesn't get there by waiting. He gets there by seeing the thing for what it is. Cartoons never had a Little Monster banging for them, and this habit does. So you'll need to see it clearly, not only wait to grow out of it.
 
 ## Childish things {-}
 
 Paul, one of the first Christian leaders, once wrote to a church about growing up in love. His point was about love, but the picture fits here too: "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things."
 
-He didn't say he fought them off. He put them away, the way a man boxes up his old toys, because he's outgrown them.
-
-![](images/illustrations/stolen-childish-things.png){.illustration width=80%}
-
-Now picture the habit honestly. A grown man slips out of a locked room like a boy who's been in his dad's wallet.
-
-No man wants that picture of himself. It isn't who you are. It's who the habit makes you, ten minutes at a time.
+He didn't fight them off. He put them away, because he'd outgrown them. You don't have to grit your teeth to get there, either.
 
 Here's who you're growing into. Not a boy who's been told no. A man who's got better things to do.
 
@@ -61,3 +59,7 @@ One question is left. If it's harmless, why does it keep taking you further?
 <!-- 2026-12-01 OUTLINE REBUILD, PART TWO (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE: 'I'm doing nothing wrong.' The opening now names the lie and leads with the lock and the orange juice; Proverbs 9:17 follows under its own heading. 'Crossing the red line' left this chapter and became the next one, The Moving Line. After the Part Two cold readers (ear, skeptic, pastor): 'like a monkey' cut (it mocked the reader, not the habit); the paragraph picturing Jesus on his last night cut and parked (the pastor reader called it irreverent, and 'a man on a mission' shamed the man who has none); 1 Corinthians 13:11 is now labeled as a borrowed line about growing up in love. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): 'Then why the lock?' proved too much (privacy answers it); the evidence is now the kick, with the bathroom door conceded. The lie is 'the old line', no longer pinned on the reader with 'you say'. 'Nobody's forbidding you' narrowed to this book ('Nobody here is stopping you'), with the harm guard beside it; heading changed to match. Proverbs: dating made safe, Folly sits at her door (as the text has it), and 'among the dead' gets a plain meaning. Cartoons: one line says how a man gets there (not by waiting). Paul set-up shortened; 'church basement' glossed as a meeting; 'white-knuckling' made plain. Full log: editorial/devil-merge/review/r1/p2-EDIT.md. -->
+
+<!-- 2026-12-05 CH8-11 FIVE-STAR RUN, round 1 (lowest chapter, 3 stars): lust range widened (phone face down, deleted chat, buried app, the glance around); 'You only hide' became 'usually' and the verdict line became 'your own good sense, still awake'; one grace line with a plain reason (God already knows; the runaway son explained in place); the Liar tied in ('the secret is his whole sales pitch'); cookie jar cut (stacked); open-fridge loophole closed; the dad's-wallet shame picture and the boxed-toys line cut with their drawing; cartoons kept as the keeper picture; Paul kept. -->
+
+<!-- 2026-12-05 round 2: the open-fridge line heard once without a paradox; cartoons now say 'see it clearly, not only wait' (closes 'just wait'); Childish things trimmed so it doesn't repeat Cartoons. Proverbs 9:17 checked against WEB on Bible Hub: 'Stolen water is sweet.' -->

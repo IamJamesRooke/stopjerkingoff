@@ -1,48 +1,48 @@
 # The Plaster Egg {#the-plaster-egg}
 
-*This beats the real thing.* That's the Liar's line. Don't argue with the feeling under it. The feeling is honest. The line is the lie.
+"This beats the real thing." That's the Liar's line. Don't argue with the feeling under it. The feeling is honest. The line is the lie.
 
 Now look at what the feeling is reporting on.
 
 ## The bird and the egg {-}
 
-In the middle of the last century, a Dutch scientist named Niko Tinbergen offered nesting birds plaster eggs. He made them bigger than real eggs, with brighter color and bolder spots. Given the choice, many birds picked the fakes over their own. One fake was so big the bird kept sliding off it, and she climbed back on anyway.
+In the middle of the last century, a Dutch scientist named Niko Tinbergen offered nesting birds fake eggs made of plaster, the hard white stuff of a cast on a broken arm. He made them bigger than real eggs, with brighter color and bolder spots. Given the choice, many birds picked the fakes over their own. One fake was so big the bird kept sliding off it, and she climbed back on anyway.
 
 ![](images/illustrations/feels-good-the-plaster-egg.png){.illustration width=80%}
 
-Nothing was wrong with those birds. Their wiring said "big spotted egg, sit", and somebody built an egg that shouted louder than a real one. Scientists have a name for a fake like that. They call it a supernormal stimulus. That's the real thing turned up past anything nature makes. So it pulls harder than the real thing.
+Nothing was wrong with those birds. Their wiring said, "Big spotted egg: sit." Then somebody built an egg bigger and louder than any real one. Scientists have a name for a fake like that. They call it a supernormal stimulus. That's the real thing turned up past anything nature makes. So it pulls harder than the real thing.
 
 ## Your wiring {-}
 
 You are that bird.
 
-You're built to be drawn to a woman. Her face, her figure, her curves. Nothing's dirty about that. It's wiring.
+You're built to be drawn to a woman. Her face, her shape, the way she moves. Nothing's dirty about that. It's wiring.
 
-Now look at what your phone shows that wiring before breakfast. Bodies a surgeon has reshaped. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that, because almost no woman is. The picture is part surgeon and part software.
+Now look at what your phone shows that wiring before breakfast. Instagram clips. Dating-app photos. Bodies a surgeon has reshaped. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that, because almost no woman is.
 
-The old Greeks told of Helen of Troy, a woman so beautiful that a thousand warships sailed to bring her home. You see a hundred women in ten minutes, each one new, and not one of them can turn you down. Feed a man enough of that, and Helen herself could walk past him, and he might not look up.
+You see a hundred women in ten minutes, each one new, and not one of them can turn you down. Feed a man enough of that, and the real woman across the room starts to look plain.
 
-![](images/illustrations/plaster-egg-helen-is-mid.png){.illustration width=80%}
-
-Nothing in your wiring was built for that. That's the plaster egg: bigger, brighter and bolder than anything real. Feed the Little Monster plaster eggs, and he bangs louder for the next one.
+Nothing in your wiring was built for that. That's the plaster egg: bigger, brighter and bolder than anything real. Feed the Little Monster plaster eggs, and he bangs louder for the next one. Out under the window, the Liar points at the egg: "See? This beats the real thing."
 
 ![](images/illustrations/egg-you-are-that-bird.png){.illustration width=80%}
 
 ## Hours for one picture {-}
 
-Take the photo of a woman who seems to wake up looking like that. Nobody does. Count what went into the one picture you scrolled past in half a second. An hour or two of hair and makeup. A ring light, which is a lamp built to flatter a face. Shot after shot from the same spot: chin up, chin down, hip out, try again. Then the best one goes through filters and editing apps until it's more edit than photo.
+Think of one photo of a woman who seems to wake up looking like that. Nobody does. Count what went into the one picture you scrolled past in half a second. An hour or two of hair and makeup. A ring light, which is a lamp built to flatter a face. Shot after shot from the same spot: chin up, chin down, hip out, try again. Then the best one goes through filters and editing apps until it's more edit than photo.
 
 ![](images/illustrations/egg-take-two-hundred.png){.illustration width=80%}
 
-Advertisers go further. They show two versions of the same picture to different people and keep whichever one gets more clicks. Somebody tweaks the egg, watches whether you sit on it, and tweaks it again.
+And the apps keep tweaking the egg. They track what holds your eyes, then serve you more of it.
 
-## Made to order {-}
+## Made just for you {-}
 
-The screen seems to win on one more count. It's made to order. You pick the woman, the act and the angle. In your head it's you in the picture, and everything goes exactly your way. Nothing real ever goes exactly your way.
+The screen seems to win on one more count. It's made just for you. You pick the woman, the act and the angle, on the screen or in the scene you replay in your head. In your head it's you in the picture, and everything goes exactly your way. Nothing real ever goes exactly your way.
 
-That's the giveaway. Nothing that does just what you want, when you want it, with no will of its own, is a woman. It's a doll, and you're playing with it. You wrote its lines. You're alone in that room, feeling what your body feels when somebody's with you.
+That's the giveaway. A woman has a will of her own. A picture that does just what you want, when you want it, isn't a woman. It's a prop, a fake. You wrote its lines. You're alone in that room, feeling what your body feels when somebody's with you.
 
 A plaster egg never hatches. The bird warms it for nothing.
+
+The answer isn't to chase a real woman and use her the same way. That's the same bird on a different egg.
 
 Your wiring isn't broken. It's being tricked. The bird never finds out it's plaster. You just did.
 
@@ -63,3 +63,7 @@ There's one more part of the rush, and it has nothing to do with the woman on th
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): the opening called the lie 'an honest report' from 'your brain'; now the feeling is honest and the line is the lie, heard in your own voice. Helen passage cut to one sentence (Marlowe, the legends and the ten-year war parked; 'he'd have told the story till he died' sold the egg). 'Some accounts' became 'Advertisers' (the claim holds for them); 'lab rat' cut from the text (one animal). 'Mother bird' became 'the bird' (unverified). 'The screen beats the real thing' became 'seems to win'. Added: 'The bird never finds out it's plaster. You just did.' NOTE: drawing egg-lab-rat is left in place but the text no longer says 'lab rat'; James to keep or drop. Full log: editorial/devil-merge/review/r1/p2-EDIT.md. -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 8: 'She's a puppet, and you're working it' became 'She's a doll, and you're playing with it' (the puppet collided with the ventriloquist). Drawing line egg-lab-rat removed (no lab rat in the text). Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-05 CH8-11 FIVE-STAR RUN, round 1: 'plaster' glossed for the ear; lust range widened (Instagram clips, dating-app photos, the replayed scene); Helen of Troy and its drawing cut (unsupported claim, a second story); 'figure, curves' became 'shape, the way she moves'; advertisers paragraph cut to the tweaked egg; 'doll' became 'prop' (clip risk); the Liar back in the middle with his line; loophole closed: chasing a real woman to use her is the same egg. -->
+
+<!-- 2026-12-05 round 2: the tweaked egg now names the apps (no hidden 'somebody'); 'prop' glossed. -->
