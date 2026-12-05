@@ -2,7 +2,7 @@
 
 You've tried to throw out your Little Monster before.
 
-He's your own craving, that scrawny pest in the back room upstairs. He can't talk. All he does is bang on the floor until you carry his dinner up on a plate.
+He's your own craving, the pest in the back room upstairs who bangs on the floor until you carry his dinner up.
 
 Maybe it went like this. You got scared, or sick of yourself, and this time you meant it. You deleted the apps. You blocked the sites. If you pray, you confessed it, and felt clean for the first time in months.
 
@@ -76,7 +76,7 @@ That isn't weakness. It's the lie at work. You confess, resolve, fail, and do it
 
 ## Nothing to come back to {-}
 
-Now turn it around. If there's nothing good on the plate, there's nothing to give up. No benefits at all means no sacrifice at all. And with no sacrifice, you don't need willpower. You need the truth, the way you only needed one sniff of that milk.
+Now turn it around. No benefits at all means no sacrifice at all. You don't need willpower. You need the truth, the way you only needed one sniff of that milk.
 
 Force never freed you. The truth does. The Gospel of John is another account of Jesus's life. In it, Jesus told people who believed him, "You will know the truth, and the truth will make you free." A Christian will tell you that this truth is a person, Jesus. If you don't believe, the plain part still holds: a lie seen for what it is loses its grip.
 
@@ -112,3 +112,5 @@ SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quote
 <!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (ten reviewers, four rounds; log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): the pest no longer 'knows' or 'bets' (he only bangs); the relapse told in past tense; 'You set him on the front step, and you never really said no' (matches James's step); plate list spoken; John 8:32 added beside 'The truth does', with 'this truth is a person, Jesus' and a plain reason; ending pronouns fixed; drawings swept-and-ready and punt left out. SOURCES: John 8:32 (WEB) 'You will know the truth, and the truth will make you free.' Said to "those Jews who had believed him" (8:31). Wording checked 2026-12-05 against the WEB on Bible Hub (parallel John 8:32): matches. -->
 
 <!-- 2026-12-05 (James: reframe the rent beat as extortion, protection money, negotiating with a tiny terrorist, a ransom picture): 'That isn't rent. It's protection money' passage and new drawing empty-house-protection-money replace the dinner-upstairs drawing here. -->
+
+<!-- 2026-12-05 REDUNDANCY SWEEP (James: 'a lot of the same text repeated from the intro to chapter 5'; keep only intentional repetition): the opening reintroduction cut to one sentence; 'If there's nothing good on the plate, there's nothing to give up' cut (the sour-milk paragraph just said it). -->
