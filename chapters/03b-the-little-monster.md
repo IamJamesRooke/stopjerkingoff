@@ -74,9 +74,7 @@ The pest trains the itch, and then gets thanked for scratching it.
 
 The habit does look like hunger. There's an empty feeling, you act, and you get relief. Set the two side by side.
 
-- **Food feeds you. The habit drains you.** You get up from a meal with more than you sat down with. You get up from this with less.
-
-- **Eating ends hunger. The habit makes its own.** Each time trains the next.
+Food feeds you. The habit drains you. You get up from a meal with more than you sat down with, and you get up from this with less. Eating ends hunger, too. The habit makes its own, because each time trains the next.
 
 "But sex is a real appetite." It is, and that's the point. Making love with your wife is the meal. If you're single, that meal is still ahead of you. The habit is licking the photo of the steak on the menu.
 
@@ -109,3 +107,5 @@ SOURCES: Genesis 2:24 (WEB), part of the verse quoted verbatim: "will join with 
 <!-- 2026-12-05 (James: more examples using the seven deadly sins, all distortions of something good, three bullets): gluttony, greed, wrath (his word, not anger) lead into the lust bend. The list is explained in place. The full six-sins chapter stays parked; only these three lines came back. -->
 
 <!-- 2026-12-05 CH4-7 SECOND PASS, round 1 (James's rule: lust is more than porn and the hand): the 'locked room' destination widened to the feed, the match and the one-night stand ('None of those roads leads home' replaces 'No family ever started there', which read as shaming); the app joins the cues; 'a real woman never shows up' now covers hookups; swipes join the 'isn't picky' line and the forty tabs; 'the habit wants quiet' became the Little Monster (the chapter before calls it a master); the a-man-has-to-eat drawing cut (it sat beside the menu); 'your brain isn't broken' (medical-sounding) softened. -->
+
+<!-- 2026-12-05 FIVE-STAR POLISH: the food-versus-habit bullets became two plain sentences, so two list blocks don't sit close together. -->

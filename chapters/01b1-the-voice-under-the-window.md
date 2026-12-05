@@ -29,7 +29,7 @@ The third one wrote those reasons, and he's standing out in the yard.
 
 His whole act depends on one thing: you never look out the window. That Tuesday you didn't look. You heard *you've earned it*, took it for your own thought, and got up.
 
-Look once, and you may laugh. The voice sounded so sure of itself. And there he stands, gut hanging out of his shirt, wiping his fingers on it between lines. That's who's been telling you how to live. Often one word gives him away. Your own wants say "I." I want this. His lines say "you." You've earned it. You deserve it. Catch that, and the lie is finished. He has to start another.
+Look once, and you may laugh. The voice sounded so sure of itself. And there he stands, gut hanging out of his shirt, wiping his fingers on it between lines. That's who's been telling you how to live. Often one word gives him away. Your own wants say "I." I want this. His lines say "you." You've earned it. You deserve it. Catch that, and the lie is finished. He has to start another. Sometimes the new one even says "I." I need this. Same slob, new line.
 
 ![](images/illustrations/voice-caught-at-the-window.png){.illustration width=80%}
 
@@ -45,7 +45,7 @@ The Liar has to talk you into it every single time. And every single time, you c
 
 ![](images/illustrations/map-pet-devil-plate.png){.illustration width=80%}
 
-So which of the three is strong? None of them. The itch alone only bangs, and it passes. The reasons make it sound like an emergency, and the Liar writes them. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. Those reasons have held you for years. Hold one up to the light, and it falls apart.
+So which of the three is strong? None of them. The itch alone only bangs, and it passes. The reasons make it sound like an emergency, and the Liar writes them. That Tuesday, you didn't climb the stairs for the itch. You climbed for a sentence, and a slob in a stained T-shirt wrote it.
 
 ## He moves down the hall {-}
 
@@ -96,3 +96,5 @@ SOURCES: John 8:44 is given as sense only ('a liar and the father of lies'); the
 <!-- 2026-12-05 REDUNDANCY SWEEP (James): cut what the locked Introduction already says: the opening rent question (The Empty House just asked it), 'father of lies' and its John reference, 'no key, no hands, throws his voice', 'You've added plenty of your own', 'He's your own craving, and the Liar has found a use for him', 'The pet can't talk, and the Liar can't carry', and 'A cat-sized pest goes quiet in time' (The Button says it). Kept on purpose: the refrain, the Tuesday sentence, catching his lips move, the slob's gut. -->
 
 <!-- 2026-12-05 CH4-7 SECOND PASS, round 1: ventriloquist explained in place; the 'you' tell added so the reader can catch the Liar tonight (the full tests stay in Whose Voice Is That?); 'first draft' per canon; one Christian line plus the skeptic test; 'which of the three is strong' now answers 'none of them' without belittling the flesh; pronoun owners fixed ('they've held you', 'the pest claims'). -->
+
+<!-- 2026-12-05 FIVE-STAR POLISH: 'Three of them' now ends on the slob, not an abstraction; the Liar's 'I need this' dodge named so the 'you' tell isn't a loophole. -->
