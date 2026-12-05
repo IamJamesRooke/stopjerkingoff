@@ -32,25 +32,19 @@ You don't have to believe in spirits to know that house. Nobody's telling you an
 
 One detail in the story explains your Tuesday. The house got swept, but nothing new moved in.
 
-![](images/illustrations/empty-house-swept-and-ready.png){.illustration width=80%}
+The Little Monster came back because you never really kicked him out. You set him on the front step, and you never really said no.
 
-The Little Monster came back because you never really kicked him out. You never really said no.
-
-You swept the floors, but you never cleared out his room. Look at it. His name is still on the door. You still collect his mail. All his things are right where he left them. You even left a mug of hot cocoa on his nightstand.
+You swept the floors, but you never cleared out his room. Look at his door. His name is still on it. You still collect his mail. All his things are right where he left them. You even left a mug of hot cocoa on his nightstand.
 
 ![](images/illustrations/empty-house-room-kept-for-him.png){.illustration width=80%}
 
 Why would a man keep a room ready for a pest? Because you stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed him, and you kept his room the way he liked it.
 
-The Little Monster has played this game before. He knows you love him. He knows you're not really mad. So he doesn't go far. He sulks on the front step and bangs on the door. All he needs is patience. Sooner or later you'll want the banging to stop more than you want him gone. Then you'll let him in. It might take a few hours. It might take a few days, or a few weeks. He's betting you'll give in.
+The Little Monster doesn't plan anything. He doesn't have to. He never goes far. He sulks on the front step and bangs on the door, and he keeps banging. Sooner or later, you wanted the banging to stop more than you wanted him gone. So you let him in. It took a few hours, or a few days, or a few weeks. A room kept ready made it easy.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-On the first tired Tuesday you open the door, and he's hungrier than before. In the story, seven worse spirits move in. In your house it's the same pest, and more plates to carry:
-
-- The scroll that always knows your weak spot.
-- The old scenes, rerun in your head.
-- The ex you swore you'd never text again.
+On that tired Tuesday you opened the door, and he banged louder than before. In the story, seven worse spirits move in. In your house it's the same pest, and more plates to carry. One night it's the endless scroll that always finds your weak spot. The next night it's old scenes playing again in your head. Or it's the ex you swore you'd never text again.
 
 ![](images/illustrations/empty-house-stack-of-plates.png){.illustration width=80%}
 
@@ -59,8 +53,6 @@ No wonder it feels unbeatable. No wonder you decided the fault was in you.
 ## It was never your willpower {-}
 
 Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room, with no reach at all.
-
-![](images/illustrations/empty-house-punt.png){.illustration width=80%}
 
 He has never once carried you up those stairs. All he can do is bang on the floor. You did the climbing, and you climbed because you believed he was paying rent.
 
@@ -74,19 +66,21 @@ You don't need willpower to stay away from something you don't want.
 
 Open the fridge and smell milk that went sour three weeks ago. You don't stand there gritting your teeth. You don't count the days since your last glass. You pour it down the sink and forget it. No struggle at all, because you don't want it.
 
-Willpower is what you reach for when part of you still wants the thing. And part of you did. Every time you quit, you believed you were giving something up: a comfort, a reward. So every day without it felt like a day of going without, and your willpower was bound to break.
+Willpower is what you reach for when part of you still wants the thing. And part of you did. Every time you quit, you believed you were giving something up: a comfort, a reward. So every day without it felt like a day of going without, and your willpower was going to break.
 
-That isn't weakness. It's the lie at work. You confess, resolve, fail, and go around again. Confessing was never the mistake. You never ran short of will. You spent it all holding yourself back from a thing you still believed was good.
+That isn't weakness. It's the lie at work. You confess, resolve, fail, and do it all again. Confessing was never the mistake. You never ran short of will. You spent it all holding yourself back from a thing you still believed was good.
 
 ## Nothing to come back to {-}
 
 Now turn it around. If there's nothing good on the plate, there's nothing to give up. No benefits at all means no sacrifice at all. And with no sacrifice, you don't need willpower. You need the truth, the way you only needed one sniff of that milk.
 
-Force never freed you. The truth does. The lie goes out, and the truth takes its place: he never paid a dime of rent. A man who sees that takes the name off the door. He sends the mail back and boxes up the pest's things. The cocoa goes down the sink, right after that milk. Then there's nothing for him to come back to.
+Force never freed you. The truth does. The Gospel of John is another account of Jesus's life. In it, Jesus told people who believed him, "You will know the truth, and the truth will make you free." A Christian will tell you that this truth is a person, Jesus. If you don't believe, the plain part still holds: a lie seen for what it is loses its grip.
 
-A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and he doesn't wait for you to finish sweeping. A believer just asks him in. If you don't believe, the plain part still holds: a room left empty doesn't stay empty. If you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out. Grace never depended on your streak.
+The lie goes out, and the truth takes its place: he never paid you one cent of rent. A man who sees that takes the name off the door. Back goes the mail. The junk goes in a box. The cocoa goes down the sink, right after that milk. Then there's nothing for the pest to come back to.
 
-One question is left. You believed he paid rent. Where did you get that idea?
+A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and he doesn't wait for you to finish sweeping. A believer just asks him in. If you don't believe, the plain part still holds: a room left empty doesn't stay empty. If you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out. His grace never depended on how many days you lasted.
+
+One question is left. You believed the pest paid rent. Where did you get that idea?
 
 Not from the pest. He only bangs. The one who talks is out in the yard, under your window.
 
@@ -110,3 +104,5 @@ SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quote
 <!-- 2026-12-02 UNTANGLED (James: 'something off... confusing with all the analogies'; approved plan 'Fix it'). One move: you threw him out and he came back because you kept his room ready, still believing he paid rent. Cut: 'your pest brings no friends' and the seven-spirits comparison; the 'Jesus stops there' flag (the made-up room is now plainly yours, not the story's). MOVED: 'A master, not a habit' (light switch, bondservant, the slave's week, comforter, pipsqueak king) and 'the Son makes you free' to the end of I Could Stop Any Time, where it answers 'this thing you can take or leave, and never leave'. -->
 
 <!-- 2026-12-04 (Author): James's note: "Why he got back in" renamed "Why the Little Monster came back"; you never really kicked him out (name on the door, his mail, his things, hot cocoa on the nightstand), he sulks on the step and you let him in. Ending now undoes that room. -->
+
+<!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (ten reviewers, four rounds; log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): the pest no longer 'knows' or 'bets' (he only bangs); the relapse told in past tense; 'You set him on the front step, and you never really said no' (matches James's step); plate list spoken; John 8:32 added beside 'The truth does', with 'this truth is a person, Jesus' and a plain reason; ending pronouns fixed; drawings swept-and-ready and punt left out. SOURCES: John 8:32 (WEB) 'You will know the truth, and the truth will make you free.' Said to "those Jews who had believed him" (8:31). Wording checked 2026-12-05 against the WEB on Bible Hub (parallel John 8:32): matches. -->
