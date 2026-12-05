@@ -1,12 +1,10 @@
 # The Voice Under the Window {#the-voice-under-the-window}
 
-You believed the Little Monster paid rent, that he gave you something back for every plate. That idea came from somewhere.
-
 Go back to the last tired Tuesday you gave in. It's around midnight. The Little Monster is banging. But banging is only noise. It made you restless. What got you up the stairs was a sentence.
 
 *Go on. You've earned it. Just tonight.*
 
-Listen to what it promises. The words *you've earned it* say this is a reward. The words *just tonight* say it costs you nothing. That sentence is the rent he claims to pay. Every time you believed the Little Monster paid his way, it came in a sentence like that one.
+Listen to what it promises. The words *you've earned it* say this is a reward. The words *just tonight* say it costs you nothing. That sentence is the rent the pest claims to pay, something good back for every plate. Every time you believed the Little Monster paid his way, it came in a sentence like that one.
 
 It comes in your own voice, so you take it for your own thought. *That's just me. It's what I want.*
 
@@ -27,7 +25,7 @@ The third one wrote those reasons.
 
 ## The Liar in the yard {-}
 
-**The Liar.** He's the devil, the degenerate slob out in the yard, under the window, with orange Cheeto dust on his fingers. In the Gospel of John, one of the four accounts of Jesus's life, Jesus called him a liar and the father of lies. He has no key to your house and no hands in it. So he throws his voice, and it lands in your head sounding like you. The reasons the world sells you, he wrote first. You've added plenty of your own since.
+**The Liar.** He's the devil, the degenerate slob out in the yard, under the window, with orange Cheeto dust on his fingers. The reasons the world sells you, he wrote first.
 
 His whole act depends on one thing: you never look out the window. That Tuesday you didn't look. You heard *you've earned it*, took it for your own thought, and got up.
 
@@ -35,21 +33,19 @@ Look once, and you may laugh. The voice sounded so sure of itself. And there he 
 
 ![](images/illustrations/voice-caught-at-the-window.png){.illustration width=80%}
 
-Don't believe in a devil? You don't have to. Test the line instead. Did *just tonight* ever stay just tonight?
+If you don't believe in a devil, test the line instead. Did *just tonight* ever stay just tonight?
 
 One writer named a cousin of the Liar. In a short book called *The War of Art*, Steven Pressfield writes about the force that keeps us from our real work. He calls it Resistance. Resistance holds you back from the good you meant to do. The Liar pushes you toward the bad. You can hear the family resemblance.
 
 ## His pet, your plate {-}
 
-And the Little Monster? He's your own craving, and the Liar has found a use for him.
-
 The pet bangs. The Liar talks. You carry the plate.
 
-The pet can't talk, and the Liar can't carry. So nobody gets fed without your hands. The Liar has to talk you into it every single time. And every single time, you can look out the window first.
+The Liar has to talk you into it every single time. And every single time, you can look out the window first.
 
 ![](images/illustrations/map-pet-devil-plate.png){.illustration width=80%}
 
-So which of the three is strong? Not the itch. A cat-sized pest goes quiet in time when nobody answers him. The reasons make a small itch sound like an emergency, and the Liar writes them. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. They've held you for years, and they're weaker than they sound.
+So which of the three is strong? Not the itch. The reasons make a small itch sound like an emergency, and the Liar writes them. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. They've held you for years, and they're weaker than they sound.
 
 ## He moves down the hall {-}
 
@@ -96,3 +92,5 @@ SOURCES: John 8:44 is given as sense only ('a liar and the father of lies'); the
 <!-- 2026-12-05 (James): 'He's the devil, the degenerate slob out in the yard... with orange Cheeto dust on his fingers.' James's own wording; his call overrides the no-brand-names rule for this line. -->
 
 <!-- 2026-12-05 (James: list more examples of the next room: softcore, Instagram, kissing scenes on YouTube, erotic stories, a hookup): five excuses in the reader's voice, no scene detail. -->
+
+<!-- 2026-12-05 REDUNDANCY SWEEP (James): cut what the locked Introduction already says: the opening rent question (The Empty House just asked it), 'father of lies' and its John reference, 'no key, no hands, throws his voice', 'You've added plenty of your own', 'He's your own craving, and the Liar has found a use for him', 'The pet can't talk, and the Liar can't carry', and 'A cat-sized pest goes quiet in time' (The Button says it). Kept on purpose: the refrain, the Tuesday sentence, catching his lips move, the slob's gut. -->
