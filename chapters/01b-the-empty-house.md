@@ -52,7 +52,7 @@ No wonder it feels unbeatable. No wonder you decided the fault was in you.
 
 ## It was never your willpower {-}
 
-Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room, with no reach at all.
+Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak sulking in a back room. He can't open his own door, and he can't lay a finger on you.
 
 He has never once carried you up those stairs. All he can do is bang on the floor. You did the climbing, and you climbed because you believed he was paying rent.
 
