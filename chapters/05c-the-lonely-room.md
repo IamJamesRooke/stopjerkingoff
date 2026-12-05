@@ -1,16 +1,16 @@
 # The Lonely Room {#the-lonely-room}
 
-That reason is company. *It feels like somebody's there.*
+That reason is company. The lie says, "It feels like somebody's there."
 
 It comes in two sizes, a small one and a large one.
 
 ## After the date {-}
 
-The small size first. A date went badly, or nowhere. Or you had a fight with your wife and she's gone to bed with her back to you. You've got the sour ache of being rejected. Tonight of all nights, you tell yourself, you're owed something. The ache is real. The debt isn't.
+The small size first. A date went badly, or nowhere. Or you had a fight with your wife and she's gone to bed with her back to you. You've got the sour ache of being rejected. Tonight of all nights, you tell yourself, you're owed something. The ache is real. The debt isn't. That's the Liar's line, from under the window.
 
-What the habit offers is company that can't say no, because nobody is there.
+What the habit offers is company that can't say no, because nobody is there. Or company that says yes to anyone: a match you text at midnight and don't even like, a paid chat, a stranger for one night.
 
-These are the nights you think you'd miss it most. It's the old trap. You quieted the Little Monster on a night when he was loud, which guaranteed he'd be loud on the next one.
+These are the nights you think you'd miss it most. It's the old trap. You quieted the Little Monster on a night when he was loud, which taught him to be loud on the next one.
 
 ## Loneliness {-}
 
@@ -18,29 +18,29 @@ Now the large size. Plain loneliness. It lies under many of the other reasons.
 
 You're alone in an apartment or a hotel room. Nobody to touch, nobody who knows you. And the habit, at least, feels like somebody holding you.
 
-The ache is real, and it's a good ache. You were made for company. "It is not good for the man to be alone" is the first thing God calls not good in the whole Bible, back in Genesis.
+The ache is real, and it's a good ache. People are built for company. "It is not good for the man to be alone" is the first thing God calls not good in the whole Bible, in Genesis, its first book. Even a skeptic can see the point. Prisons use being alone as a punishment.
 
-C.S. Lewis, who wrote the Narnia books, answered a letter about this very habit. He said it "sends the man back into the prison of himself, there to keep a harem of imaginary brides." A harem is a houseful of wives. His are all imaginary.
+C.S. Lewis, who wrote the Narnia children's stories, answered a letter about this very habit. He said it "sends the man back into the prison of himself, there to keep a harem of imaginary brides." A harem is a houseful of wives. His are all in his head.
 
-Every time, you finish more alone than you began, in the same empty room with one more thing nobody knows about you.
+Every time, you finish more alone than you began, in the same empty room with one more thing nobody knows about you. The Little Monster doesn't want company. He wants a plate.
 
-A secret is a wall. You're building it yourself, one evening at a time, between you and everyone who might love you. And a wall can come down.
+A secret is a wall. You're building it yourself, one evening at a time, between you and everyone who might love you. Every plate you carry up lays another brick. And a wall can come down. Some men start by telling one safe person one true thing.
 
 ![](images/illustrations/lonely-the-wall.png){.illustration width=80%}
 
-Loneliness is also what breaks the men who quit by willpower alone. One man set himself a goal of five years and reached day 280. He had, in his own words, "even lost interest in porn". Then he wrote, "I ended up relapsing because I was overwhelmed by extreme loneliness and the feeling that nothing in my life was going right."
+Loneliness has broken men who quit by willpower alone. One man set himself a goal of five years and reached day 280. He had, in his own words, "even lost interest in porn". Then he went back to it. He wrote, "I ended up relapsing because I was overwhelmed by extreme loneliness and the feeling that nothing in my life was going right."
 
-The porn had gone, but one lie was still standing: when a man is lonely enough, this is where he goes. It sounded like his own thought. It was the Liar's line, and the man was still signing it. No number of days will make it go away. It has to be seen through.
+The porn had gone, but one lie was still standing: when a man is lonely enough, this is where he goes. It sounded like his own thought. It was the Liar's line, and the man was still signing it. No number of days will make it go away. It has to be seen through. And one night of going back doesn't erase the days. You learned something on every one of them.
 
 Loneliness is a hunger for people, and the habit feeds it a photograph.
 
 ![](images/illustrations/lonely-a-photograph.png){.illustration width=80%}
 
-If the loneliness has turned dark, and you've thought of ending your life, that's bigger than this book. Tell a doctor or a friend today.
+If the loneliness has turned dark, and you've thought of ending your life, that's bigger than this book, and you deserve real help. Tell a doctor or a friend today, or call your local emergency number.
 
 ## What you were reaching for {-}
 
-A hard day, a bored hour, a sleepless night, a lonely room. In every one you were told the habit helps. In every one it left the real trouble where it was. It only quieted, for a few minutes, the restlessness it had added.
+A hard day, a bored hour, a sleepless night, a lonely room. In every one the habit left the real trouble where it was.
 
 A man who believes he needs the habit to cope will reach for it every time life presses on him. A man who knows he doesn't need it stops reaching for it, and his hands are free for something real.
 
@@ -73,3 +73,9 @@ You've heard everything the habit is supposed to give. Now look at what it charg
 <!-- 2026-12-02 PICTURE PASS: 'in his voice... Call him the Liar' had the man as the nearest 'he'; now 'in the man's own voice... If you'd rather, call the devil the Liar.' -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-05 CH20-23 FIVE-STAR RUN, round 1: spoken cue for the lie; the Liar named at the 'owed something' line; lust range widened (texting a match, paid chat, a stranger for one night); 'guaranteed' softened; Genesis glossed in place with a plain reason a skeptic can weigh; the wall tied to the plate, with one small step; a gentler crisis line (no helpline numbers, evergreen); recap trimmed. Lewis quote is from his 1956 letter to Keith Masson (checked in the source notes). Log: /mnt/project-files/editorial/ch20-23-5star/CHANGES.md. -->
+
+<!-- 2026-12-05 CH20-23 round 2: 'built for company' (the God line stays beside it); 'many' cut; a slip doesn't erase the days; Narnia glossed. -->
+
+<!-- 2026-12-05 CH20-23 round 3 polish: harem gloss tightened; Little Monster line in the loneliness half. -->

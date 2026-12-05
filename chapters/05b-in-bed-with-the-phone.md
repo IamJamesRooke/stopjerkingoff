@@ -1,64 +1,58 @@
 # In Bed with the Phone {#in-bed-with-the-phone}
 
-For a lot of men, the phone is in your hand before your head hits the pillow. No decision was made. It just starts.
+For a lot of men, the phone is in your hand before your head hits the pillow. No decision was made. It just starts. Porn, a dating app, a run of short videos, one more "harmless" picture. The thumb finds whatever the Little Monster wants.
 
 ![](images/illustrations/bed-phone-before-the-pillow.png){.illustration width=80%}
 
-Try to remember each time from last week. You'll recall one or two. The rest have vanished. That's how little they meant.
+Try to remember each time from last week. You'll recall one or two. The rest blur together. Nothing in them was worth keeping.
 
-Ask a man why he does it at that hour, and he has three answers ready. *I'm just bored. It relaxes me. And I can't sleep without it.*
+Ask a man why he does it at that hour, and he has three answers ready. They're one lie said three ways, and the lie is "I need it." *I'm just bored. It relaxes me. And I can't sleep without it.*
 
 ## "I'm just bored" {-}
 
-Give a man a dead engine to rebuild, and he can go for days without one thought of the habit.
-
-![](images/illustrations/bed-engine-never-bored.png){.illustration width=80%}
+Give a man a dead engine to rebuild, and he can go for hours without one thought of the habit.
 
 Now leave him on a bed with nothing to do and a screen in his hand. Nothing stands between him and the Little Monster's banging. He isn't bored and then tempted. The banging was there all along, and with nothing to distract him, the man hears it.
 
-The psychiatrist Alok Kanojia puts boredom at the top of the list. His reason takes one line: "if you've got a gap in your day porn will fill it".
+The psychiatrist Alok Kanojia, who treats men with this habit, puts boredom at the top of the list. His reason takes one line: "if you've got a gap in your day porn will fill it".
 
-And the habit doesn't cure boredom. It breeds it. Afterward you're heavy and dull. You don't call a friend or fix the shelf. You lie there and scroll.
+And the habit doesn't cure boredom. Afterward you're heavy and dull. You don't call a friend or fix the shelf. You lie there and scroll.
 
 Boredom is a signal telling a man to go do something. The habit mutes the signal and keeps the boredom.
 
 ## "It relaxes me" {-}
 
-Does it relax you? You've got a locked door and one ear on the hallway. You clear the history and check the door twice. A relaxed man doesn't behave like that. A burglar does.
+Does it relax you? You've got a locked door and one ear on the hallway. You clear the history and check the door twice. A relaxed man doesn't behave like that. A man hiding something does.
 
 ![](images/illustrations/bed-not-relaxed.png){.illustration width=80%}
 
 Watch the evening before it. A man comes in from work, eats, puts his feet up, and he's content. The man with the habit can't quite be. Another appetite is waiting, and until it's fed he's not fully in the room.
 
-He'll hurry the children's bedtime story. He'll wait for the house to go to bed. Afterward, for a little while, he's as calm as other men are all evening.
+He'll hurry the children's bedtime story. He'll wait for the house to go to bed. Afterward he gets a little of the quiet other men had all evening, and he paid for it.
 
 ## "I can't sleep without it" {-}
 
 For many men this is the last excuse to give way, because the fear feels so practical. "I've got work in the morning. I can't lie awake."
 
-You slept fine as a boy, with no help at all. So who's been keeping you awake since?
+Some men remember sleeping fine before the habit. So who's been keeping you awake since?
 
 The bed became the Little Monster's dinner bell. Lights out is the cue. Every night the Little Monster wakes up just as you lie down, and you can't settle until he's been fed. Then you sleep, and you thank the habit.
 
-![](images/illustrations/bed-phone-cheering-section.png){.illustration width=80%}
-
-The drowsy feeling afterward is only the quiet after the banging stops.
+Much of the drowsy feeling afterward is just the quiet after the banging stops.
 
 It's a poor sleeping pill anyway. It runs long, and the scrolling runs longer. You're wide awake at one with work at eight, and in the morning you blame the mattress.
 
 When you stop, you may get a few nights when the old banging starts and you lie there awhile. Don't dread them. Lie there and smile. You know who's starving.
 
-If you still sleep badly a month later, that's a different problem, and a doctor is the person to see. Some men say they're soon sleeping the way they did as boys.
-
-![](images/illustrations/bed-sleeping-like-a-boy.png){.illustration width=80%}
+If you still sleep badly a month later, that's a different problem, and a doctor is the person to see. Some men who stop say they sleep better.
 
 
 
 The phone will be on the nightstand again tonight. If the pull comes, that's only the Little Monster, banging for his dinner.
 
-If a sentence comes with it at three in the morning, *One more minute, then I'll sleep*, it'll sound like you. It isn't. That's the Liar, out in the yard under the window, and he's whispering because he knows a tired man is the easiest one to sell.
+If a sentence comes with it at three in the morning, "You've had a long day. One more minute," it'll sound like you. It isn't. That's the Liar, out in the yard under the window, and he's whispering because he knows a tired man is the easiest one to sell.
 
-The house was quiet before the Little Monster moved in. It will be again.
+The house gets quiet once the Little Monster stops getting fed.
 
 Under the bad days, the boredom and the sleepless nights sits one more reason, and it's the quietest of all.
 
@@ -69,3 +63,7 @@ Under the bad days, the boredom and the sleepless nights sits one more reason, a
 <!-- 2026-12-03 PROOF LOOP (James: a 3 AM win after stress; 'would really like to see that image: being in your bed, 3am, on your phone, and the devil like a ghost whispering in your ear'). One short paragraph tying it to the voice from the yard. Not quoted back to James. -->
 
 <!-- 2026-12-03: my 3 AM drawing was dropped because the drawings thread added a better one at the same moment (bed-3am-voice-at-your-ear, in Whose Voice Is That?). -->
+
+<!-- 2026-12-05 CH20-23 FIVE-STAR RUN, round 1: lust range widened (app, reels, 'harmless' pictures); the three answers named as one lie ('I need it'); overclaims softened (forgetting, the engine, sleeping as a boy, drowsiness); burglar became 'a man hiding something'; no benefit handed over ('he paid for it'); engine, cheering-section and sleeping-boy drawings cut (five was too many); the Liar's line says 'you' (the I/you tell); 'moved in' fixed (he is your own craving, not a lodger). Log: /mnt/project-files/editorial/ch20-23-5star/CHANGES.md. -->
+
+<!-- 2026-12-05 CH20-23 round 2: the last 'he' given its owner (the Little Monster, not the Liar); 'short videos'; unsourced counts softened. -->
