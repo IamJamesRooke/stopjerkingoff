@@ -14,7 +14,7 @@ Look at where a drive like that is meant to take a man. Out of his room. Across 
 
 Near the start of the Bible is the story of the first man and the first woman. In it is a line about every wedding since. A man "will join with his wife, and they will be one flesh."
 
-One flesh. That's what the drive is for.
+One flesh. Two lives joined into one. That's what the drive is for.
 
 ![](images/illustrations/bent-gift-one-flesh.png){.illustration width=80%}
 
@@ -24,15 +24,11 @@ That isn't just a strong drive. It's a strong drive with a bend in it.
 
 ## Bent, not broken {-}
 
-C.S. Lewis, who wrote the Narnia stories, also wrote a book of letters from an imaginary senior devil named Screwtape, coaching a young devil on how to tempt a man. In one letter Screwtape grumbles about God: "He made the pleasures: all our research so far has not enabled us to produce one."
+C.S. Lewis, who wrote the Narnia stories, also wrote a book of letters from an imaginary senior devil named Screwtape. Screwtape coaches a young devil on how to tempt a man. In one letter Screwtape grumbles about God: "He made the pleasures: all our research so far has not enabled us to produce one."
 
-Hell can't make a pleasure. It can only bend one. Leave hell out of it, and it's still true. The habit invented nothing. Every feeling in it was in your body first.
+The Liar is the same. He can't make a pleasure. He can only sell you a bent one. Leave the Liar out of it, and it's still true. The habit invented nothing. Every feeling in it was in your body first.
 
 Here's the bend. Desire says, "She's lovely." Lust says, "I want that, for me, now." Desire sees a person. Lust sees something to use. The drive was built to point outward, at one woman. Lust is the same drive, bent until it points back at you.
-
-Think of your grandfather's watch, the good one. Now picture it hammering a nail. That's lust.
-
-![](images/illustrations/flesh-watch-as-a-hammer.png){.illustration width=80%}
 
 
 
@@ -40,19 +36,19 @@ Think of your grandfather's watch, the good one. Now picture it hammering a nail
 
 "It's still an appetite," you say. Then go upstairs and watch who's eating.
 
-The Little Monster lives in the back room up there. He's the size of a house cat, and he can't talk. He does one thing. He bangs on the floor until you carry a plate up.
+The Little Monster, the cat-sized pest in the back room, does one thing. He bangs on the floor until you carry a plate up.
 
 The loop runs the same way every time.
 
-1. **A cue.** You get into bed. You step into the shower. The house goes quiet.
-2. **An urge.** Upstairs, the banging starts.
-3. **Relief.** A voice says *go on*, you carry the plate up, and the banging stops.
+1. **First, a cue.** You get into bed. You step into the shower. The house goes quiet.
+2. **Then an urge.** Upstairs, the banging starts.
+3. **Then relief.** The Liar says *go on* from under the window, you carry the plate up, and the banging stops.
 
-Notice what's missing from that list. A woman. You didn't have to be aroused, or in the mood, or even paying attention. You stepped into the shower, and he started banging.
+Notice who never shows up in those three steps. A real woman. You didn't have to be in the mood, or even paying attention. You stepped into the shower, and he started banging.
 
 ![](images/illustrations/flesh-the-shower-cue.png){.illustration width=80%}
 
-He isn't picky, either. A video feeds him. A memory feeds him. A long look at a stranger on the train feeds him. It all goes to one small belly.
+The Little Monster isn't picky, either. A video feeds him. A memory feeds him. A long look at a stranger on the train feeds him. It all goes to one small belly.
 
 ![](images/illustrations/little-monster-one-small-belly.png){.illustration width=80%}
 
@@ -62,11 +58,15 @@ A sex drive wants a woman. The habit wants quiet. One man in the trap said it in
 
 > "I hate it, but I continually feed it."
 
-Here's why nobody sees it. The habit works back to front. You feel the empty, fidgety itch when you're *not* doing it, so you never blame the last time. The moment you start, the itch eases, so the habit gets the thanks.
+Here's why nobody sees it. The habit works backward. You feel the empty, fidgety itch when you're *not* doing it, so you never blame the last time. The moment you start, the itch eases, so the habit gets the thanks.
 
-The habit causes the itch, and then gets thanked for scratching it.
+The habit trains the itch, and then gets thanked for scratching it.
 
 ## "A man has to eat" {-}
+
+*A man has to eat.* That's one of the Liar's favorite lines, thrown up from the yard in your own voice. Give it a fair hearing.
+
+![](images/illustrations/little-monster-a-man-has-to-eat.png){.illustration width=80%}
 
 The habit does look like hunger. There's an empty feeling, you act, and you get relief. Set the two side by side.
 
@@ -88,7 +88,7 @@ It's a shortcut across a lawn. The first time, you barely leave a mark. Walk the
 
 ![](images/illustrations/flesh-path-across-the-lawn.png){.illustration width=80%}
 
-Every night you walk it, you wear it deeper. Stop walking it, and grass grows back.
+Every night you walk it, you wear it deeper. Stop walking it, and grass grows back. The banging upstairs fades with it.
 
 One objection is still standing, and it's the honest one.
 
@@ -99,3 +99,5 @@ Parked: the six other deadly sins with their drawings (James asked for that chap
 SOURCES: Genesis 2:24 (WEB), part of the verse quoted verbatim: "will join with his wife, and they will be one flesh". C.S. Lewis, The Screwtape Letters, letter 9: "He made the pleasures: all our research so far has not enabled us to produce one." "I hate it, but I continually feed it." is from the research files (see the SOURCES note in git history of this file); check against its page before print. Earlier history of this file is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): the Little Monster is now introduced in place under 'Watch who's eating' (the body never named him); 'a chore years ago, all but a few seconds at the end' became 'pays a little less every year' (it contradicted the next chapter); a plain reason sits beside 'Hell can't make a pleasure'; lust is the name of the bend, no longer a third character who picks up the watch; 'So nothing's wrong with you' narrowed to 'you aren't built wrong'; Genesis 2 is no longer called the Bible's first story; Lewis set-up shortened; 'Every night you walk it, you wear it deeper' guards 'grass grows back'. Full log: editorial/devil-merge/review/r1/p2-EDIT.md. -->
+
+<!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): Liar ties added: Screwtape now 'The Liar is the same. He can't make a pleasure. He can only sell you a bent one'; the loop's voice is the Liar's; 'A man has to eat' named as one of his lines with new drawing little-monster-a-man-has-to-eat. Watch-as-hammer and its drawing cut (stacked pictures; in PARKING.md). 'One flesh. Two lives joined into one'; 'A real woman'; 'The habit trains the itch'; 'The banging upstairs fades with it' after the lawn. Screwtape is letter 9 (some reviewers said 22; check before print). -->

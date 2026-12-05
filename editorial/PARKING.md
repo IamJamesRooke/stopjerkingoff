@@ -9508,3 +9508,8 @@ You're free, and you're fit for service. Go in peace.
 ## 2026-12-04 opening-chapters review (Intro to The Empty House)
 - Intro, "Put down the sword": "Even when you do force him out, you leave his room made up. He waits on the front step, and by some tired Tuesday he's back upstairs, hungrier than before." (Cut: it spent the Empty House's cocoa-room idea one chapter early.)
 - The Button: "That a life without emptying yourself into a tissue, over pixels of women who'd never give you the time of day, isn't worth living." (Trimmed to "a life without a screen and a tissue": 40 words aloud, and the women clause was the easiest clip in the opening.)
+
+## 2026-12-05 chapters 4-8 five-star run (round 1)
+- The Little Monster, after "Lust is the same drive, bent until it points back at you.": "Think of your grandfather's watch, the good one. Now picture it hammering a nail. That's lust." Drawing flesh-watch-as-a-hammer (still in images/). Cut: one comparison too many beside the menu and the lawn.
+- The Empty House drawings empty-house-swept-and-ready and empty-house-punt left out of the chapter (files kept).
+- The Voice Under the Window drawing devil-walks-his-pet left out (a leash gives the Liar hands on the pet).

@@ -1,12 +1,12 @@
 # The Voice Under the Window {#the-voice-under-the-window}
 
-You believed the Little Monster paid rent. That idea came from somewhere.
+You believed the Little Monster paid rent, that he gave you something back for every plate. That idea came from somewhere.
 
-Go back to the last tired Tuesday you gave in. It's around midnight. The Little Monster is banging. But banging is only noise, and noise never moved your feet. What got you up the stairs was a sentence.
+Go back to the last tired Tuesday you gave in. It's around midnight. The Little Monster is banging. But banging is only noise. It made you restless. What got you up the stairs was a sentence.
 
 *Go on. You've earned it. Just tonight.*
 
-Listen to what it promises. *You've earned it* says this is a reward. *Just tonight* says it costs you nothing. That sentence is the rent he claims to pay. Every time you believed he pays his way, it came in a sentence like that one.
+Listen to what it promises. The words *you've earned it* say this is a reward. The words *just tonight* say it costs you nothing. That sentence is the rent he claims to pay. Every time you believed the Little Monster paid his way, it came in a sentence like that one.
 
 It comes in your own voice, so you take it for your own thought. *That's just me. It's what I want.*
 
@@ -27,15 +27,17 @@ The third one wrote those reasons.
 
 ## The Liar in the yard {-}
 
-**The Liar.** He's the slob out in your yard, under the window, with snack dust on his fingers. In John's account of his life, Jesus called him a liar and the father of lies. He has no key to your house and no hands in it. So he throws his voice, and it lands in your head sounding like you. The reasons the world sells you, he wrote first. You've added plenty of your own since.
+**The Liar.** He's the slob out in your yard, under the window, with snack dust on his fingers. In the Gospel of John, one of the four accounts of Jesus's life, Jesus called him a liar and the father of lies. He has no key to your house and no hands in it. So he throws his voice, and it lands in your head sounding like you. The reasons the world sells you, he wrote first. You've added plenty of your own since.
 
 His whole act depends on one thing: you never look out the window. That Tuesday you didn't look. You heard *you've earned it*, took it for your own thought, and got up.
 
 Look once, and you may laugh. The voice sounded so sure of itself. And there he stands, gut hanging out of his shirt, wiping his fingers on it between lines. That's who's been telling you how to live. Catch his lips moving, and that lie is finished. He has to start another.
 
+![](images/illustrations/voice-caught-at-the-window.png){.illustration width=80%}
+
 Don't believe in a devil? You don't have to. Test the line instead. Did *just tonight* ever stay just tonight?
 
-One writer named a cousin of the Liar. In a short book called *The War of Art*, Steven Pressfield calls the force that keeps us from our real work Resistance. Resistance keeps you from the good you meant to do. The Liar pushes you toward the bad. Most nights they work as a team.
+One writer named a cousin of the Liar. In a short book called *The War of Art*, Steven Pressfield writes about the force that keeps us from our real work. He calls it Resistance. Resistance holds you back from the good you meant to do. The Liar pushes you toward the bad. You can hear the family resemblance.
 
 ## His pet, your plate {-}
 
@@ -43,13 +45,11 @@ And the Little Monster? He's your own craving, and the Liar has found a use for 
 
 The pet bangs. The Liar talks. You carry the plate.
 
-![](images/illustrations/devil-walks-his-pet.png){.illustration width=80%}
-
 The pet can't talk, and the Liar can't carry. So nobody gets fed without your hands. The Liar has to talk you into it every single time. And every single time, you can look out the window first.
 
 ![](images/illustrations/map-pet-devil-plate.png){.illustration width=80%}
 
-Now look at which of the three is strong. The itch is small. Stop feeding the Little Monster, and he goes quiet in time. The reasons are what make the itch feel urgent, and the Liar writes them. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. They've held you for years, and they're weaker than they sound.
+So which of the three is strong? Not the itch. A cat-sized pest goes quiet in time when nobody answers him. The reasons make a small itch sound like an emergency, and the Liar writes them. That Tuesday, you didn't climb the stairs for the itch. You climbed for the reasons. They've held you for years, and they're weaker than they sound.
 
 ## He moves down the hall {-}
 
@@ -57,7 +57,7 @@ One warning. Porn and the hand are only where the Little Monster starts. Shut th
 
 When you hear that sentence, smile. That's the pet changing rooms, and the Liar covering for the pet.
 
-This book follows the pet room by room. You don't have to agree to anything in advance. Judge each room as you come to it. For now, just look.
+You don't have to agree to anything in advance. For now, just look.
 
 ![](images/illustrations/empty-house-look-first.png){.illustration width=80%}
 
@@ -80,3 +80,5 @@ SOURCES: John 8:44 is given as sense only ('a liar and the father of lies'); the
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
 
 <!-- 2026-12-03 NEXT-LEVEL PLAN item 3 (James chose items 1 to 3): the Introduction now gives the full Liar (names, ventriloquist, slob, skeptic line, first draft / you sign it, the plate in your hands). This chapter no longer repeats those. It keeps what only it has: the sentence is the rent; the three names; "you never look out the window"; the skeptic's test ("Did just tonight ever stay just tonight?"); Pressfield; "which of the three is strong"; down the hall. Cut here (all still in the Introduction): the ventriloquist definition, John 8:44's setting (The File on You gives it), "The Liar didn't make him... nobody's telling you something lives in you", "He writes the first draft. You sign it", "the plate has only ever moved in your hands... That's good news". -->
+
+<!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): rent restated at the top; 'It made you restless'; italic lines said aloud ('The words you've earned it say'); 'In the Gospel of John, one of the four accounts of Jesus's life'; Pressfield tightened ('You can hear the family resemblance'); 'which of the three is strong' told with a picture; leash drawing devil-walks-his-pet left out (it gave the Liar hands on the pet); new drawing voice-caught-at-the-window; forward pointer 'This book follows the pet room by room' cut. -->

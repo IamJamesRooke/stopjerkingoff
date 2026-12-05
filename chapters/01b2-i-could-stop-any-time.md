@@ -1,6 +1,6 @@
 # I Could Stop Any Time {#i-could-stop-any-time}
 
-You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's over in ten minutes, and nobody's the worse for it. Say somebody told you this habit is your master. You'd think one thing.
+You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's over in ten minutes, and nobody's the worse for it. Say somebody told you this habit is your master. You'd think something like this.
 
 *That's not me. I'm fine. I just like it. I could stop if I wanted to.*
 
@@ -10,7 +10,7 @@ You may be right. Finding out won't cost you a thing.
 
 Don't do anything. Only picture it.
 
-Starting tonight, a month off. No porn and no hand for thirty days. Then you carry on as before.
+Starting tonight, a month off. No porn and no hand for thirty days. After that, you can go back to it.
 
 What did you just feel?
 
@@ -26,19 +26,19 @@ Most men don't shrug at this one. Most men hear a quick, reasonable voice. It so
 - "What would that prove?"
 - "I could. I just don't see the point."
 
-A reason isn't always a lie. Some months really are brutal. Just notice how fast the reason came. For the pizza, no reason would come at all.
+Maybe this month really is brutal. Notice how fast the reason came anyway. For the pizza, no reason would come at all.
 
 ## The time he never picks {-}
 
 The man who could stop any time has one odd habit. He never picks a time.
 
-Ask him at twenty, and he'll stop when he's married. Ask him at thirty, with his wife asleep in the next room, and there's no need. Ten years have gone by, and "any time" hasn't once landed on a date.
+Ask him at twenty, and he'll stop when he's married. Ask him at thirty, with his wife asleep in the next room, and he says there's no need to stop. Ten years have gone by, and "any time" hasn't once landed on the calendar.
 
 ![](images/illustrations/stop-any-time-no-date-circled.png){.illustration width=80%}
 
 Another man boasts the other way. "Honestly, I can go two weeks and not even think about it."
 
-Imagine a friend who told you, "I can go two whole weeks without toast, and it doesn't bother me a bit." You'd wonder what was going on between him and toast. Maybe every word is true. Listen to what he's proud of, though. He's proud of going without. Nobody boasts about going without a thing that has no hold on him.
+Imagine a friend who told you, "I can go two whole weeks without toast, and it doesn't bother me a bit." You'd wonder what was going on between him and toast. Maybe every word is true. Listen to what he's proud of, though. He's proud of going without. Few men boast about going without a thing that has no hold on them.
 
 ![](images/illustrations/stop-any-time-two-weeks-without-toast.png){.illustration width=80%}
 
@@ -46,7 +46,7 @@ Imagine a friend who told you, "I can go two whole weeks without toast, and it d
 
 So take your own word for it. You say it's nothing. A small pleasure, like dessert.
 
-If it's nothing, it'll be nothing to drop. You'll finish this book, set the habit down like a show that got dull, and not miss it. All you've lost is a few evenings of reading.
+If it's nothing, it'll be nothing to drop. By the end of this book, you can set it down like a show that got dull. All you've spent is a few evenings of reading.
 
 And if you find you can't set it down, it wasn't nothing. Then you'll be glad you kept reading.
 
@@ -56,9 +56,9 @@ Plenty of men in this trap have good jobs, good marriages and good lives. The Li
 
 ## Don't prove it {-}
 
-Don't take the dare. Don't grit your teeth through a month to win an argument with yourself. This book asks for no vow, no streak and no cutting down while you read. A month by force proves only that you can hold your breath.
+Don't try the month, either. Don't grit your teeth through a month to win an argument with yourself. This book asks for no vow, no streak and no cutting down while you read. A month by force proves only that you can hold your breath.
 
-Just keep what you noticed. Somebody offered you a month off from a thing you can take or leave. And a reason not to showed up, in your own voice, before the sentence was finished.
+Just keep what you noticed. A reason not to showed up, in your own voice, before the sentence was finished.
 
 So what is it, this thing you can take or leave, and never leave?
 
@@ -72,21 +72,21 @@ Are they? You move to a new house, and for two days your hand slaps the wrong wa
 
 This one you can take or leave, and somehow you never leave it. So it's more than a habit. Who's in charge of it?
 
-Jesus had the word for it. He was arguing with men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave.
+Jesus had the word for it. He was arguing with men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave. Sin means missing the mark, falling short of what you were made for.
 
-You've never been owned, so here's what the word means. A slave doesn't decide when he goes to bed. Somebody else decides where he goes and what he does with his night. When the master calls, he drops whatever's in his hands and comes.
+Here's what the word means. A slave doesn't decide when he goes to bed. Somebody else decides where he goes and what he does with his night. When the master calls, he drops whatever's in his hands and comes.
 
 Now look at your own week. A bang from upstairs at eleven, a voice says *go on*, and the movie's paused. A bang during the late news, and you're up the stairs with a plate. You meant to be asleep by midnight, and it's two. Who decided that?
-
-Nobody dragged you. The pet banged, a voice said *go on*, and you carried the plate.
 
 Call it a habit if you like. Just don't forget it's a master.
 
 And here's the master's whole grip. The slave thinks his master takes care of him.
 
-Some master. No whip, no chain, not even a voice. Take away the lie that the Little Monster takes care of you, and all that's left is a scrawny thing in a back room, banging.
+What a pathetic master. No whip, no chain, no voice of his own. Take away the lie that the Little Monster takes care of you, and all that's left is a scrawny thing in a back room, banging.
 
 A slave can be freed. Slavery is where you start. It isn't where you stay. Jesus didn't stop at the word "slave", either. He went on, and by the Son he meant himself: "If therefore the Son makes you free, you will be free indeed."
+
+If you don't believe, the plain part still holds. A master that runs on a lie loses his grip when the lie goes.
 
 Free of what, though? Go upstairs and take a good look at the Little Monster. He's smaller than you think.
 
@@ -97,3 +97,5 @@ Free of what, though? Go upstairs and take a good look at the Little Monster. He
 <!-- 2026-12-02 EDITORIAL REVIEW AFTER THE DEVIL MERGE, round 1 (log in editorial/devil-merge/review/r1/p1-EDIT.md). Four small changes. The first line no longer says 'You've just read' (never send the reader back; the map chapter now sits between). 'A month without' became 'a month off' for the ear. Two light touches of the new map, with no devil named: the quick voice 'sounds like their own', and the reason 'showed up, in your own voice' (was 'something in you found a reason', which blurred who talks). 'A reason isn't always a lie' stays right behind the voice: it is the guard that not every thought is the devil's. -->
 
 <!-- 2026-12-02: 'A master, not a habit' moved here from The Empty House (James approved the untangling plan). It answers the closing question. Edited for this reader: 'you've sworn off' became 'you can take or leave, and somehow you never leave it'; 'the Son makes you free' came with it. -->
+
+<!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): loophole 'Some months really are brutal' turned; 'never been owned' cut; 'By the end of this book, you can set it down' (no test, no overpromise); 'What a pathetic master. No whip, no chain, no voice of his own'; 'sin' glossed; plain reason beside 'free indeed'; 'Nobody dragged you' cut (third telling); 'landed on the calendar'. -->
