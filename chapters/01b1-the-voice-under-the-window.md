@@ -55,7 +55,17 @@ So which of the three is strong? Not the itch. A cat-sized pest goes quiet in ti
 
 One warning. Porn and the hand are only where the Little Monster starts. Shut that room, and he doesn't leave the house. He shuffles down the hall to the next one. Then you'll hear a sentence in your own voice: "Fine, not that. But this one's okay."
 
-When you hear that sentence, smile. That's the pet changing rooms, and the Liar covering for the pet.
+It comes in plenty of versions:
+
+- "No more hardcore. A little softcore never hurt anybody."
+- "I'm not watching porn. I'm just scrolling through girls on Instagram."
+- "It's only a kissing scene on YouTube."
+- "It's a story. It's only words."
+- "It isn't a screen. It's a real woman, and it's only one night."
+
+Same pest. New room.
+
+When you hear any of those sentences, smile. That's the pet changing rooms, and the Liar covering for the pet.
 
 You don't have to agree to anything in advance. For now, just look.
 
@@ -84,3 +94,5 @@ SOURCES: John 8:44 is given as sense only ('a liar and the father of lies'); the
 <!-- 2026-12-05 CHAPTERS 4-8 FIVE-STAR RUN (log /mnt/project-files/editorial/ch4-8-5star/CHANGES.md): rent restated at the top; 'It made you restless'; italic lines said aloud ('The words you've earned it say'); 'In the Gospel of John, one of the four accounts of Jesus's life'; Pressfield tightened ('You can hear the family resemblance'); 'which of the three is strong' told with a picture; leash drawing devil-walks-his-pet left out (it gave the Liar hands on the pet); new drawing voice-caught-at-the-window; forward pointer 'This book follows the pet room by room' cut. -->
 
 <!-- 2026-12-05 (James): 'He's the devil, the degenerate slob out in the yard... with orange Cheeto dust on his fingers.' James's own wording; his call overrides the no-brand-names rule for this line. -->
+
+<!-- 2026-12-05 (James: list more examples of the next room: softcore, Instagram, kissing scenes on YouTube, erotic stories, a hookup): five excuses in the reader's voice, no scene detail. -->
