@@ -54,7 +54,7 @@ Look at what your will was up against. It wasn't the Little Monster. He's a pips
 
 He has never once carried you up those stairs. All he can do is bang on the floor. You did the climbing, and you climbed because you believed he was paying rent.
 
-So add it up. What rent has he ever paid? You'll say he settles you, that he takes the edge off a bad day.
+So add it up. What rent has he ever paid? You'll say he calms you down, that he makes a bad day easier to get through.
 
 Look at the deal again. He bangs until you bring his dinner up, and then he stops. That isn't rent. It's protection money. He's running a racket, and the only thing he protects you from is his own noise.
 
@@ -80,7 +80,11 @@ Force never freed you. The truth does. The Gospel of John is another account of 
 
 The lie goes out, and the truth takes its place: he never paid you one cent of rent. A man who sees that takes the name off the door. The mail goes back to the sender. The junk goes in a box. The cocoa goes down the sink, right after that milk. Then there's nothing for the pest to come back to.
 
-A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and he doesn't wait for you to finish sweeping. A believer just asks him in. If you don't believe, the plain part still holds: a room left empty doesn't stay empty. If you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out. His grace never depended on how many days you lasted. Grace is no reason to carry another plate. It's the reason you can stop carrying them without fear.
+A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and he doesn't wait for you to finish sweeping. A believer just asks him in.
+
+If you don't believe, the point still stands. A room left empty doesn't stay empty.
+
+And if you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out. His grace never depended on how many days you lasted. Grace is no reason to carry another plate. It's the reason you can stop carrying them without fear.
 
 One question is left. You believed the pest paid rent. Where did you get that idea?
 
@@ -114,3 +118,5 @@ SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quote
 <!-- 2026-12-05 REDUNDANCY SWEEP (James: 'a lot of the same text repeated from the intro to chapter 5'; keep only intentional repetition): the opening reintroduction cut to one sentence; 'If there's nothing good on the plate, there's nothing to give up' cut (the sour-milk paragraph just said it). -->
 
 <!-- 2026-12-05 CH4-7 SECOND PASS, round 1 (log /mnt/project-files/editorial/ch4-7-pass2/): pest on the front step after a failed quit kept (James's picture); 'pipsqueak sulking in a back room' became 'the size of a house cat' so his place doesn't jump; 'never ran short of will' contradiction fixed; 'unbeatable' (fight word) became 'hopeless'; stack-of-plates drawing cut (it repeated the step and the racket); grace line guarded against 'a slip is cheap'. -->
+
+<!-- 2026-12-05 FIVE-STAR POLISH (James: 'What would make them a 5 star?'): the long grace paragraph split in three for the ear; 'settles you, takes the edge off' in plain words. -->

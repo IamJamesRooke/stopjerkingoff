@@ -50,13 +50,11 @@ If it's nothing, it'll be nothing to drop. By the end of this book, you can set 
 
 And if you find you can't set it down, it wasn't nothing. Then you'll be glad you kept reading.
 
-Plenty of men in this trap have good jobs, good marriages and good lives. The Little Monster doesn't need you miserable. A few evenings a week behind a closed door will keep the Little Monster fed for years. All it takes is that you never look at him closely.
+Plenty of men in this trap look fine from the outside. Good job, good marriage, good haircut. The Little Monster doesn't need you miserable. He needs a closed door and a few evenings a week. When the neighbors come over for a barbecue, he stays upstairs, and nobody thinks to ask about him. That suits him fine. All he needs is that you never look at him closely.
 
 ## Don't prove it {-}
 
 Don't try the month, either. Don't grit your teeth through a month to win an argument with yourself. This book asks for no vow, no streak and no cutting down while you read. A month by force proves only that you can hold your breath. If you've already stopped, though, stay stopped. Just don't turn it into a contest.
-
-Just keep what you noticed. A reason not to showed up, in your own voice, before the sentence was finished.
 
 So what is it, this thing you can take or leave, and never leave?
 
@@ -103,3 +101,5 @@ He's smaller than you think.
 <!-- 2026-12-05 (James: 'something just doesn't feel readable and flowing' in 'A master, not a habit'): ten reviewers, two rounds (log /mnt/project-files/editorial/ch4-8-5star/master-section/). Rebuilt in one line: habit fades, this doesn't; Jesus's word; one slave picture; one night scene with the pet and the Liar named; the one lie; freedom with a plain reason; the shrink saved for the end. Cut the doubled question, 'Here's what the word means', the second bang, the false ending, 'no voice of his own' (clashed with the Liar's voice), 'Slavery is where you start'. -->
 
 <!-- 2026-12-05 CH4-7 SECOND PASS, round 1: 'Most men' (no source) became 'Many men'; locked-door drawing cut (no picture in the text); 'him' given an owner; the Introduction's guard restated (already stopped, stay stopped); the master section's lie no longer repeats The Empty House word for word. -->
+
+<!-- 2026-12-05 FIVE-STAR POLISH: the 'good jobs' paragraph got a picture (the barbecue he never comes down for); 'Just keep what you noticed' cut (it repeated 'Notice how fast the reason came'); the toast drawing redrawn (trophy and crossed-off calendar) so it no longer looks like the shrug. -->

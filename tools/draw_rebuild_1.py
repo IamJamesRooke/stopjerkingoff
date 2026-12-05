@@ -139,11 +139,17 @@ def draw(OUT):
     s+=standing(180,"flat","#FF8C42")+'<path d="M194,222 L250,200 L280,190"/><path d="M276,196 L300,176" stroke="'+RED+'" stroke-width="8"/><path d="M166,222 L150,290"/>'
     save("stop-any-time-no-date-circled",s)
 
-    # 3. The man proud of two weeks without toast
-    s=floor(head(W,H,"#FFD23F"))
-    s+=table(360,300,260,"#9C6B3C")+'<rect x="420" y="230" width="120" height="70" rx="18" fill="#C9CED6"/><rect x="446" y="222" width="20" height="14" rx="3" fill="#E2A24E"/><rect x="494" y="222" width="20" height="14" rx="3" fill="#E2A24E"/><path d="M540,260 L556,260"/>'
-    s+='<path d="M440,200 q-8,-14 0,-26 M480,196 q-8,-14 0,-26 M520,200 q-8,-14 0,-26" stroke="#fff" stroke-width="4"/>'
-    s+=standing(200,"squeeze","#5C7AEA")+'<path d="M186,222 L214,260 L230,236 M214,222 L186,260 L172,236"/>'+sweat(244,168)
+    # 3. The man proud of two weeks without toast (2026-12-05 redraw: a trophy and a crossed-off calendar, so it no longer looks like the shrug)
+    s=floor(head(W,H,"#9AD0FF"))
+    s+='<rect x="400" y="50" width="220" height="190" rx="10" fill="#fff"/><rect x="400" y="50" width="220" height="40" rx="10" fill="'+RED+'"/>'
+    for i in range(21):
+        r,c=divmod(i,7); x=414+c*29; y=102+r*42
+        s+=f'<rect x="{x}" y="{y}" width="22" height="30" fill="#FFF6E5" stroke-width="2.5"/>'
+        if i<14: s+=f'<path d="M{x+3},{y+4} L{x+19},{y+26} M{x+19},{y+4} L{x+3},{y+26}" stroke="{RED}" stroke-width="4"/>'
+    s+=table(400,330,220,"#9C6B3C")+'<rect x="450" y="270" width="110" height="60" rx="16" fill="#C9CED6"/><rect x="474" y="262" width="20" height="12" rx="3" fill="#E2A24E"/><rect x="516" y="262" width="20" height="12" rx="3" fill="#E2A24E"/>'
+    s+=standing(200,"happy","#5C7AEA")+'<path d="M186,222 L160,280"/><path d="M214,222 L262,170 L270,140"/>'
+    s+='<path d="M246,96 L294,96 Q294,140 270,146 Q246,140 246,96 Z" fill="#FFD23F"/><path d="M246,104 q-18,6 0,24 M294,104 q18,6 0,24" stroke-width="4"/><line x1="270" y1="146" x2="270" y2="158"/><rect x="254" y="156" width="32" height="10" rx="3" fill="#9C6B3C"/>'
+    s+="".join(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#FFD23F" stroke-width="5"/>' for x1,y1,x2,y2 in [(232,90,220,78),(308,90,320,78),(270,80,270,64)])
     save("stop-any-time-two-weeks-without-toast",s)
 
     # 4. A happy man downstairs, and the pest fed behind a locked door
