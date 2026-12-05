@@ -2,7 +2,7 @@
 
 You tell yourself it's you in there. *When I watch, I'm the one in the scene.* So count the people in the video.
 
-There's a woman. And in most of what men watch, there's a man too. He's the one with her. He's the one she's looking at.
+There's a woman. And in a lot of what men watch, there's a man too. He's the one with her. He's the one she's looking at.
 
 So where are you?
 
@@ -10,27 +10,27 @@ You're not in that room. You're in a peep-show booth, alone in the dark, watchin
 
 ![](images/illustrations/other-man-outside-the-window.png){.illustration width=80%}
 
-Say plainly what the habit has trained you to do. It's trained you to get excited watching another man with a woman. Had you ever put it that way?
+Say plainly what the habit has trained you to do. It's trained you to sit in the dark and get your thrill from watching somebody else's night. Had you ever put it that way?
 
-Look at how the camera works. It isn't filming her for you. It keeps cutting back to him. Another man, from every angle, and you've looked right past him.
+Look at how the camera works. It isn't filming her for you. Sometimes it cuts back to him. Other times it sits where his eyes would be, so you can borrow his place for a while. Either way, somebody was in that room, and it wasn't you.
 
 Try telling your buddies. One asks, "What'd you do last night?" You say, "Watched some other guy with a woman for twenty minutes. Loved it." Nobody at that table would call it a great night. And yet that's the evening, word for word.
 
 Ask yourself the honest question. Is this what you want? You never chose it. It crept in one video at a time, while you thought you were looking at her. It says nothing about who you are. It only shows what the habit trained into you.
 
-One man said that single thought helped him quit porn. No sermon did it, and no scare. He just couldn't stop seeing it.
-
 Picture it anywhere else in life. A hungry man goes to a restaurant to watch a stranger eat a steak.
 
 ![](images/illustrations/other-man-watching-a-stranger-eat.png){.illustration width=80%}
 
-You'd say something was wrong with him.
+You'd wonder what he was doing there.
 
-Everything in a man says he should be the one in the story. Porn sits him in a dark booth and tells him the seat is the prize.
+Something in a man says he should be the one in the story. Porn sits him in a dark booth and tells him the seat is the prize.
 
 "Fine," says the Liar, in your voice. "Then I'll just watch something else."
 
-Notice what just happened. You saw the thing clearly for one second, and the first thing you heard was a way to keep it. The Liar offered. You reached. But the seat hasn't changed. Nobody in that room knows you exist. You're still on the dark side of the glass.
+Notice what just happened. You saw the thing clearly for one second, and the first thing you heard was a way to keep it. The Liar offered. You reached. Something else is always on offer: a scroll through the feed, a swipe through faces, a story from a woman you'll never meet, a match you text until two. But the seat hasn't changed. Different screen, same glass.
+
+Upstairs, the Little Monster doesn't care where you sit. He only wants the plate. The Liar is the one who tells you the seat is the prize.
 
 It was never you in the scene. And here's the good part: the seat in that booth was never the prize, so leaving it takes nothing from you. Nobody's going to drag you out of it. You'll just know where you're sitting.
 
@@ -61,3 +61,7 @@ You've told yourself one more thing about that seat. *It isn't cheating.*
 <!-- 2026-12-02 PICTURE PASS: 'outside the window' (twice in text) became 'on the wrong side of the glass': the window is the devil's spot in the yard, and he speaks one line earlier; 'the glass' ties back to the peep-show booth of The One-Way Mirror. Drawing untouched. -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-05 CH12-15 FIVE-STAR RUN, round 1: 'most' became 'a lot of'; the trained-in line said without a clip risk; camera paragraph covers the point-of-view loophole; unverifiable 'one man said' cut; 'something else' widened to the scroll, the swipe, stories and matches; Little Monster line. Log: /mnt/project-files/editorial/ch12-15-5star/CHANGES.md. -->
+
+<!-- 2026-12-05 CH12-15 round 2: 'somebody else's night'; 'sometimes' for the camera; restaurant man not mocked; 'Something in a man'; repeated dark-side lines cut; the Liar 'tells you the seat is the prize'. -->

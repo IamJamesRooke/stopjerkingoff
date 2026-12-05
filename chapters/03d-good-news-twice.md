@@ -4,13 +4,13 @@
 
 **First:** there's nothing in it for you. We carry on because we think there is, and we picture a gap in our lives if the habit went. There is no gap. All you ever got was the bait, a few seconds, and the Little Monster going quiet. Count the whole of it, and the habit gives you nothing. It takes.
 
-**Second:** you're not badly hooked. The hook is small, and it always was. Yes, he bangs sooner than he used to, but sooner isn't bigger. The Little Monster is tiny. The urge, by itself, is so faint you've mistaken it for boredom for half your life.
+**Second:** you're not badly hooked. The hook is small, and it always was. Yes, he bangs sooner than he used to, but sooner isn't bigger. The Little Monster is tiny. The urge, by itself, is so faint you may have mistaken it for boredom.
 
 Then why do so many men find stopping so hard, suffer for months, and still long for it years later? Because the itch isn't the only thing holding a man here. There's the itch, the Little Monster banging. And there are the lies about it. The itch on its own is easy to handle, and your own life proves it.
 
 ## The week away {-}
 
-Think of the week you spent at your parents' place or your in-laws', sleeping in the guest room with the thin walls. The camping trip with your friends. Basic training, where a soldier doesn't get a minute to himself for weeks. Did you suffer? Maybe you hardly thought about it. You went days, and it cost you nothing.
+Think of the week you spent at your parents' place or your in-laws', sleeping in the guest room with the thin walls. The camping trip with your friends. Army basic training, where a new soldier doesn't get a minute to himself for weeks. Did you suffer? Maybe you hardly thought about it. You went days, and it cost you nothing.
 
 "A man needs the release," they say. "The pressure has to go somewhere." Then where did it go that week? Nothing burst. Your body has its own way to let off pressure, in your sleep, and it needs no help from your hand.
 
@@ -18,11 +18,9 @@ Think of the week you spent at your parents' place or your in-laws', sleeping in
 
 Then you got home, shut the bedroom door, and the Little Monster was up and banging before you'd unpacked.
 
-![](images/illustrations/good-news-home-again.png){.illustration width=80%}
-
 What changed? Not your body. Same body in the tent as in the bedroom. The cue came back, and the expectation came with it. The Little Monster stays quiet when no meal can come, and he bangs the moment a meal might come. What you felt wasn't need. It was expectation.
 
-So the itch is easy to live with, even now, while you're still in it. A man who does it only once every two weeks can be every bit as caught as the daily man. A man can go a year clean, have "just one", and be back on the old path within the week. The itch didn't drag him back. A lie did.
+A man who does it only once every two weeks can be every bit as caught as the daily man. A man can go a year without it, have "just one", and be back on the old path within the week. The itch didn't drag him back. A lie did: "One won't hurt."
 
 That doesn't make the damage small. Ask any man who's been at it for twenty years what it's taken from him. But the damage isn't permanent. You may have heard the path is worn in for life. Men walk off it every day, and grass grows back over a path nobody walks.
 
@@ -30,11 +28,11 @@ That doesn't make the damage small. Ask any man who's been at it for twenty year
 
 Once you stop carrying the plate, nothing feeds the Little Monster, and he shrivels fast.
 
-It's never too late. If you've been at this for decades, or several times a day, don't lose heart. It's no harder for you than for the man who does it once a month, and in one way it's better. The further down it's taken you, the bigger the relief.
+It's never too late. If you've been at this for decades, or several times a day, don't lose heart. The further down it's taken you, the more you have to gain.
 
-Never too late is not the same as take your time. Sooner is kinder to you.
+Never too late doesn't mean wait. Sooner is kinder to you.
 
-Men do go from daily to nothing in one step. For many men, the so-called withdrawal is no more than a few restless evenings. A man can even enjoy them, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
+Men do go from daily to nothing in one step. For many men, the withdrawal is a few restless evenings. For some it's a few weeks. It passes. A man can even enjoy those evenings, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
 
 If it turns out harder than that for a while, you aren't lost. Look for a lie that's still standing. And if it stays heavy, talk to a doctor or a counselor.
 
@@ -42,17 +40,17 @@ If it turns out harder than that for a while, you aren't lost. Look for a lie th
 
 You don't have to take any of this on trust. See for yourself.
 
-Next time the Little Monster bangs, don't fight him, and don't go up yet either. Sit down, set a timer for ten minutes, and listen. This isn't quitting, and it isn't a streak. You're promising nothing. When the timer rings, the choice is yours, same as it always was. If you go up, you're still the one carrying the plate.
+Next time the Little Monster bangs, for the old scene, the app, the feed, or the woman you keep scrolling back to, don't fight him, and don't go up yet either. Sit down, set a timer for ten minutes, and listen. This isn't quitting, and it isn't a streak. You're promising nothing. When the timer goes off, the choice is yours, same as it always was. If you go up, you're still the one carrying the plate.
 
 While you wait, notice three things.
 
 - How loud is the banging, really? Give it a number from one to ten.
 - Does the banging hold still, or does it come and go in waves?
-- What are the lies saying while you sit there? They'll come in your own voice. That's the Liar under your window, throwing his voice. See if you can catch his lips moving.
+- What are the lies saying while you sit there? They'll come in your own voice. That's the Liar under your window, throwing his voice. See if you can catch the Liar's lips moving.
 
-You may find the number drops before the timer rings. The banging comes in waves, and every wave passes. The loudest thing in the room isn't the Little Monster. It's the voice saying you can't stand this.
+You may find the number drops before the timer goes off. The banging comes in waves, and every wave passes. The loudest thing in the room isn't the Little Monster. It's the voice saying you can't stand this.
 
-If you do go up afterward, give yourself a number then too. Then ask one question. Do you feel better than the man you were before the banging started? Or are you only back where you started?
+If you do go up afterward, give yourself a number then too. Then ask one question. Do you feel better than the man you were before the banging started? Or are you only back where you started? Either way, come back to the book.
 
 You're not proving you're strong. You're finding out how small the Little Monster is.
 
@@ -62,7 +60,7 @@ You're not proving you're strong. You're finding out how small the Little Monste
 
 The lies paint a picture: a Friday night alone on the couch, with nothing to reach for, and that going on until you're eighty. Here's the real one.
 
-A man comes home tired on a Friday. He eats. He watches the game and texts his brother about it. Around eleven he notices he's sleepy, so he goes to bed. If anything bangs upstairs, it's faint. The man is asleep in ten minutes, and on Saturday he's up before the alarm, with the whole day in front of him.
+A man comes home tired on a Friday. He eats. He watches the game and texts his brother about it. His phone stays on the counter. No swiping, no midnight scroll. Around eleven he notices he's sleepy, so he goes to bed. If anything bangs upstairs, it's faint. The man is asleep in ten minutes, and on Saturday he's up before the alarm, with the whole day in front of him.
 
 Nothing happened. That's the point. It's the evening the man caught in the habit is so afraid of, and it's just an evening, with no hole in the middle of it.
 
@@ -107,3 +105,7 @@ Who told you?
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): 'the flesh' (undefined in this part, and smaller here than Paul's flesh) became 'the itch' in the book's own voice; Paul's word is glossed once, beside his quote. Paul no longer 'saw the same thing' or 'never said' (he says near it elsewhere); he 'agrees on one thing. Fists don't do it.' 'Grows by itself once the lies stop feeding the itch' fixed for doctrine and map (lies send you up with the plate; the plate feeds the pet). The one ventriloquist line now stands on its own feet ('the old liar under your window, throwing his voice') and the pet is named around it. 'Try it tonight / do whatever you like' became 'Time him tonight / the choice is yours, same as it always was' (still no vow, no longer a grant). Unsourced counts softened ('most men', 'many men', 'for a month'); 'long before your hand got involved' cut. Opening leads with the lie; 'a man needs the release' enters once, at the tent. 'Never too late doesn't mean no hurry' added against 'so it can wait'. The fortnightly-man 'that's why' no longer claimed. Full log: editorial/devil-merge/review/r1/p2-EDIT.md. -->
 
 <!-- 2026-12-02 PICTURE PASS: 'Once you stop walking the path, nothing feeds the Little Monster' mixed the lawn path with feeding; now 'Once you stop carrying the plate'. -->
+
+<!-- 2026-12-05 CH12-15 FIVE-STAR RUN, round 1 (ten reviewers): lust range widened at the timer and the Friday night; withdrawal honest ('for some a few weeks; either way it passes'); 'boredom for half your life' and 'bigger the relief' fixed; home-again drawing cut (back to back with the camping trip); 'the Liar's lips'; 'come back to the book'. Log: /mnt/project-files/editorial/ch12-15-5star/CHANGES.md. -->
+
+<!-- 2026-12-05 CH12-15 round 2: 'may have mistaken'; 'Army basic training'; repeated itch-is-easy line cut; the lie named ('One won't hurt'); 'no harder for you' cut (clip risk as a medical claim); 'so-called' dropped. -->

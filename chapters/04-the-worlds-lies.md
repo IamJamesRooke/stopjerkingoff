@@ -18,37 +18,31 @@ He pulls yours. He reads what you looked at last Tuesday at one in the morning. 
 
 So he builds your bait. Not bait for men in general. Bait for you. He picks the spot where you'll walk past it, at the hour you'll be weakest, and he waits.
 
-Now picture him doing that for every man on earth. Billions of files, every night, each one cut to fit. Even the Liar would need help.
+That's a picture. The Liar doesn't know everything, and he doesn't need to. Now picture that work done for every man on earth. Billions of files, every night, each one made for one man. Nobody could do that alone.
 
 ![](images/illustrations/data-scientists-devil-clerk.png){.illustration width=80%}
 
-He's got it. He has a whole industry of helpers.
+He doesn't have to. A whole industry does it for him, and most of the people in it have never thought about him.
 
 ## Somebody has that job {-}
 
 The picture that stops your thumb on the feed isn't there by luck. Neither is the video that starts playing on its own at midnight. Putting it in front of you is a job. Somebody has that job, with a desk and a salary.
 
-The porn site, the dating app and the feed all earn the same way. They earn more the longer you stay. So every extra minute of yours is money to somebody.
+The porn site, the dating app and the feed mostly earn the same way. They earn more the longer you stay. So every extra minute of yours is money to somebody.
 
-In 2017 the head of Netflix told his investors who the real competition was. Sleep.
+In 2017 the head of Netflix, the streaming company, told his investors who the real competition was. Sleep.
 
 He meant it. Your sleep is the last piece of your day nobody's sold yet.
 
-So they keep the file the clerk would have kept. What you click. What you skip. Where your thumb slows down. What hour you show up, and how long you stay.
+They keep a file too. What you click. Where your thumb slows down. What hour you show up, and how long you stay.
 
-In 2019 researchers checked more than twenty thousand porn sites. More than nine in ten were passing data about their visitors to some other company. A private window gave almost no protection.
-
-Then a machine reads the file, tries one thing after another on millions of men, and keeps whatever held them longest.
+In 2019 researchers found that more than nine in ten of twenty thousand porn sites passed their visitors' data to other companies. Software reads files like that and keeps showing men whatever held them longest.
 
 You still choose. But the menu was written for you.
 
-Back in the house, it comes to this. You know the Little Monster's menu. They know it better. They run a whole kitchen across town, cooking for the Little Monster, and they deliver to your door all night.
-
-![](images/illustrations/data-scientists-the-kitchen.png){.illustration width=80%}
-
 ## Who's behind it {-}
 
-The Bible names who's behind the sales pitch. Paul, the early Christian leader, called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says his work is to blind minds.
+The Bible names who's behind the sales pitch. Paul, the early Christian leader, called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says he has "blinded the minds of the unbelieving."
 
 Blind is the word. The Liar doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying.
 
@@ -58,11 +52,9 @@ Jesus had a name for the devil too, and his friend John wrote it down. Some men 
 
 That explains the clerk's last trick. He has no key to your house, and he can't climb your stairs. So he stands in your yard, under your window, with your file open, and throws his voice, the way a ventriloquist makes a puppet seem to talk.
 
-He isn't guessing what to say. He's reading from the file. So the line shows up at your weak hour, about the thing you'd pick, in the words you'd use. That's why it fits so well, and that's why you took it for your own. *It's my own choice.*
+He isn't guessing what to say. He's reading from the file. So the line shows up at your weak hour, about the thing you'd pick, in the words you'd use. That's why it fits so well, and that's why you took it for your own: "It's my own choice."
 
 ![](images/illustrations/file-reads-under-your-window.png){.illustration width=80%}
-
-The Liar treats the Little Monster like his pet, and look how he keeps it. His helpers run the kitchen. He can't carry one plate himself. He still talks you into carrying it up. Some owner.
 
 If you don't believe in a devil, the name still fits. Look at who gets paid. The engineers don't have to believe in him either. They only have to meet their goals, and their numbers go up every time you feed the Little Monster.
 
@@ -70,7 +62,7 @@ If you don't believe in a devil, the name still fits. Look at who gets paid. The
 
 So what does all of this mean for you? Two things.
 
-First, go easy on yourself. You weren't weak. You were outnumbered. You carried the plate, but look who you were up against. On one side, a tired man on his couch. On the other, a building full of clever people paid to beat him.
+First, go easy on yourself. You weren't weak. You were outnumbered. You carried the plate, but look who you were up against. On one side, a tired man on his couch. On the other, a building full of clever people paid to beat him. None of that excuses you. It means the plate was always in your hands, so you can set it down.
 
 ![](images/illustrations/data-scientists-outnumbered.png){.illustration width=80%}
 
@@ -133,3 +125,9 @@ No drawing yet. -->
 <!-- 2026-12-03 (James: describe the devil everywhere as the pathetic degenerate in the new drawing, intro included; the book's own words, not slang): full picture seeded once in the Introduction, short callbacks elsewhere. -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-05 CH12-15 FIVE-STAR RUN, round 1: the clerk is named as a picture (the Liar isn't all-knowing); pronoun fixed at the helpers; 2019 study and the testing line softened to what the sources say; kitchen paragraph and drawing and the 'Some owner' paragraph cut (too many pictures); 2 Corinthians 4:4 quoted (WEB: 'blinded the minds of the unbelieving'); outnumbered is not an excuse. John 8:44 WEB checked 12-05: 'When he speaks a lie, he speaks on his own; for he is a liar, and its father.' Log: /mnt/project-files/editorial/ch12-15-5star/CHANGES.md. -->
+
+<!-- 2026-12-05 CH12-15 round 2: dating apps 'mostly' earn by time; Netflix glossed; file list shortened; the Liar's line in quotes for the ear; 'lets you off' became 'excuses you'. -->
+
+<!-- 2026-12-05 CH12-15 round 3 polish: the 2019 study folded into one sentence (two fact lines in a row); 'cut to fit' and 'given him a thought' made plain. -->
