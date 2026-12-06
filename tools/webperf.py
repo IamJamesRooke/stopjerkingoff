@@ -13,7 +13,7 @@
 
 If Pillow isn't installed, the images are left as PNG and everything else still runs.
 """
-import html, re, shutil, sys
+import hashlib, html, re, shutil, sys
 from pathlib import Path
 
 book = Path(sys.argv[1] if len(sys.argv) > 1 else "_book")
@@ -91,6 +91,13 @@ def webp(rel, max_w, quality=80, dst=None):
     return dst.relative_to(book).as_posix(), w, h
 
 cover = webp("images/cover.png", 880, 82) if Image is not None else None
+# browsers cache images/cover.webp for hours, so tag it with the cover's own hash:
+# a redrawn cover gets a new URL and shows up at once
+def _ver(rel):
+    f = book / rel
+    return "?v=" + hashlib.md5(f.read_bytes()).hexdigest()[:8] if f.exists() else ""
+COVER_V = _ver("images/cover.png")
+SCENE_V = _ver("images/cover-scene.png")
 # small cover beside the phone hero's Start button, so a visitor sees it is a real book
 thumb = webp("images/cover.png", 160, 80, dst=book / "images/cover-thumb.webp") if Image is not None else None
 
@@ -115,13 +122,13 @@ def fix_img(m, state):
         return tag
     path = src.group(1)
     if "hero-thumb" in tag:
-        return tag.replace(src.group(0), f'src="{thumb[0]}"', 1) if thumb else tag
+        return tag.replace(src.group(0), f'src="{thumb[0]}{COVER_V}"', 1) if thumb else tag
     if 'class="home-cover"' in tag or "home-cover" in tag:
         if cover:
-            tag = tag.replace(src.group(0), f'src="{cover[0]}"', 1)
+            tag = tag.replace(src.group(0), f'src="{cover[0]}{COVER_V}"', 1)
             tag = tag.replace("<img", '<img fetchpriority="high"', 1)
         if scene:
-            tag = (f'<picture class="home-cover-pic"><source media="(max-width: 700px)" srcset="{scene[0]}" '
+            tag = (f'<picture class="home-cover-pic"><source media="(max-width: 700px)" srcset="{scene[0]}{SCENE_V}" '
                    f'width="{scene[1]}" height="{scene[2]}" />{tag}</picture>')
         return tag
     name = path.rsplit("/", 1)[-1]
