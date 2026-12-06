@@ -1,6 +1,6 @@
 # Backlinks Kit: *The Liar and the Little Monster*
 
-Ready-to-paste copy for getting links to **https://stopjerkingoff.com** from other sites. Everything is a draft and nothing has been posted. As with the [Launch Kit](LAUNCH-KIT.md), post as **the Stop Jerking Off book** (it has no author name) and use the book email for every account, never your personal name, photo or email.
+Ready-to-paste copy for getting links to **https://nomoremonster.com** from other sites. Everything is a draft and nothing has been posted. As with the [Launch Kit](LAUNCH-KIT.md), post as **the book, The Liar and the Little Monster** (it has no author name) and use the book email for every account, never your personal name, photo or email.
 
 **Honest expectation:** most of the 100 sites on the list are directories for software, AI tools or startups. They would reject a free book, charge for a listing, or give a link nobody clicks. About a dozen are worth doing. The links that will matter most for this book are still the ones in the Launch Kit: the EasyPeasy and NoFap communities, ministries, and the people the book quotes.
 
@@ -18,7 +18,7 @@ Contents
 
 **Done (2026-11-17):**
 
-- The GitHub README now opens with a link to stopjerkingoff.com. Before, it never linked to the site.
+- The GitHub README now opens with a link to nomoremonster.com. Before, it never linked to the site.
 
 **Couldn't do from my side:** the cloud machine I work on is blocked from every site on the list except GitHub, no browser of yours was connected, and every fit needs an account. I also couldn't edit the repo's settings (website field and topics), because my GitHub access covers files only.
 
@@ -32,7 +32,7 @@ Contents
 6. [ ] **HackMD and dev.to or Hashnode (20 min):** post the tech article in [section 5](#5-tech-article).
 7. [ ] **Optional extras** from the "maybe" list, if you have time: Hugging Face, SourceForge, Behance, Product Hunt, AlternativeTo, the free web directories.
 
-Tip: when a site asks for "canonical URL" or "originally published at", give the stopjerkingoff.com page. That tells search engines the book's site is the original.
+Tip: when a site asks for "canonical URL" or "originally published at", give the nomoremonster.com page. That tells search engines the book's site is the original.
 
 ---
 
@@ -93,9 +93,9 @@ Tip: when a site asks for "canonical URL" or "originally published at", give the
 
 **Name:** The Liar and the Little Monster: The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It
 
-**Display name:** Stop Jerking Off (no author name; the book is anonymous)
+**Display name:** The Liar and the Little Monster (no author name; the book is anonymous)
 
-**URL:** https://stopjerkingoff.com
+**URL:** https://nomoremonster.com
 
 **Tagline (under 60 characters):**
 > A free book to conquer lust without willpower or shame
@@ -104,10 +104,10 @@ Tip: when a site asks for "canonical URL" or "originally published at", give the
 > A free book that helps men stop masturbating, quit porn and conquer lust without willpower, streaks or shame. A Christian successor to EasyPeasy.
 
 **Long description:**
-> Stop Jerking Off is a free book for men who want to stop masturbating, quit porn and stop making bad decisions with women. It follows the method of EasyPeasy and Allen Carr: instead of willpower, day counters and shame, it takes apart the beliefs that keep a man going back, until there's nothing left to resist. It's written on a Christian foundation (it calls lust sin, and pairs that with grace) but works for any man who wants out. Read it online or download the PDF or EPUB. No sign-up, no ads, nothing to buy. Shared under CC BY-SA 4.0.
+> The Liar and the Little Monster is a free book for men who want to stop masturbating, quit porn and stop making bad decisions with women. It follows the method of EasyPeasy and Allen Carr: instead of willpower, day counters and shame, it takes apart the beliefs that keep a man going back, until there's nothing left to resist. It's written on a Christian foundation (it calls lust sin, and pairs that with grace) but works for any man who wants out. Read it online or download the PDF or EPUB. No sign-up, no ads, nothing to buy. Shared under CC BY-SA 4.0.
 
 **Bio (for profiles):**
-> Writer of Stop Jerking Off, a free book that helps men conquer lust without willpower or shame. Spiritual successor to EasyPeasy. Free forever: stopjerkingoff.com
+> Writer of The Liar and the Little Monster, a free book that helps men conquer lust without willpower or shame. Spiritual successor to EasyPeasy. Free forever: nomoremonster.com
 
 **Tags / keywords:** quit porn, stop masturbating, NoFap, EasyPeasy, lust, Christian men, self-control, addiction recovery, free book, ebook
 
@@ -122,7 +122,7 @@ Tip: when a site asks for "canonical URL" or "originally published at", give the
 1. Open https://github.com/IamJamesRooke/stopjerkingoff and click the gear icon next to **About** on the right.
 2. **Description:**
    > A free book that helps men stop masturbating, quit porn and conquer lust, without willpower or shame. A Christian successor to EasyPeasy.
-3. **Website:** `https://stopjerkingoff.com` (or tick "Use your GitHub Pages website").
+3. **Website:** `https://nomoremonster.com` (or tick "Use your GitHub Pages website").
 4. **Topics** (paste one at a time):
    `nofap` `easypeasy` `quit-porn` `porn-addiction` `masturbation` `self-help` `christian` `book` `ebook` `free-book` `bookdown` `rmarkdown` `creative-commons` `addiction-recovery`
 5. Save. Optional: Settings → General → Social preview → upload `images/og-image.png`.
@@ -132,17 +132,17 @@ The repo is under your real GitHub account. Nothing to change there now, but don
 ### 4.2 Gravatar (fit)
 
 1. Sign up at https://gravatar.com with the **book email**.
-2. Display name: `Stop Jerking Off`. Photo: `images/logo-512.png`.
+2. Display name: `The Liar and the Little Monster`. Photo: `images/logo-512.png`.
 3. About me: the **Bio** from section 3.
-4. Links / verified accounts: add `https://stopjerkingoff.com` titled "Read the book free", and later your Medium, Substack and GitLab pages.
+4. Links / verified accounts: add `https://nomoremonster.com` titled "Read the book free", and later your Medium, Substack and GitLab pages.
 
 ### 4.3 Link-in-bio pages (fit, pick one)
 
-Linktree (https://linktr.ee), Carrd (https://carrd.co, free tier allows 3 sites), about.me, Taplink or allmyfaves all work the same way. Sign up with the book email, handle `stopjerkingoff` (or `stopjerkingoffbook` if taken), logo as the picture, **Bio** from section 3, and these links:
+Linktree (https://linktr.ee), Carrd (https://carrd.co, free tier allows 3 sites), about.me, Taplink or allmyfaves all work the same way. Sign up with the book email, handle `nomoremonster` (or `nomoremonsterbook` if taken), logo as the picture, **Bio** from section 3, and these links:
 
-1. Read the book free → https://stopjerkingoff.com
-2. Common questions → https://stopjerkingoff.com/faq.html
-3. Why this book exists → https://stopjerkingoff.com/why-this-book.html
+1. Read the book free → https://nomoremonster.com
+2. Common questions → https://nomoremonster.com/faq.html
+3. Why this book exists → https://nomoremonster.com/why-this-book.html
 4. Source on GitHub → https://github.com/IamJamesRooke/stopjerkingoff
 5. (Later) Medium, Substack, the audiobook
 
@@ -152,12 +152,12 @@ Carrd headline if you use it: **The Liar and the Little Monster** / subhead: the
 
 The article is ready in [Launch Kit section 8](LAUNCH-KIT.md#8-article-for-substack-or-medium), with title, subtitle and tags.
 
-- **Medium:** sign up with the book email, display name Stop Jerking Off. Best option: use **Import a story** (from your profile menu → Stories → Import) and paste `https://stopjerkingoff.com/why-this-book.html`. Medium then sets the canonical link to the site for you. Add the tags from the Launch Kit.
-- **Substack:** create a free publication named "Stop Jerking Off" (address `stopjerkingoff.substack.com` if free). About page: the **long description**. Paste the article as the first post and add at the bottom: "This first appeared at stopjerkingoff.com." Substack lets you set the publication's website link in Settings; add the site there too.
+- **Medium:** sign up with the book email, display name The Liar and the Little Monster. Best option: use **Import a story** (from your profile menu → Stories → Import) and paste `https://nomoremonster.com/why-this-book.html`. Medium then sets the canonical link to the site for you. Add the tags from the Launch Kit.
+- **Substack:** create a free publication named "The Liar and the Little Monster" (address `nomoremonster.substack.com` if free). About page: the **long description**. Paste the article as the first post and add at the bottom: "This first appeared at nomoremonster.com." Substack lets you set the publication's website link in Settings; add the site there too.
 
 ### 4.5 GitLab (fit)
 
-1. Sign up at https://gitlab.com with the book email, username `stopjerkingoffbook`.
+1. Sign up at https://gitlab.com with the book email, username `nomoremonsterbook`.
 2. New project → **Import project** → **Repository by URL** → `https://github.com/IamJamesRooke/stopjerkingoff.git`. Project name `stopjerkingoff`, visibility Public.
 3. Settings → General: **Project description** = the **short description**. Add a topic for each GitHub topic above.
 4. Optional, to keep it current: Settings → Repository → **Mirroring repositories** → pull from the GitHub URL (pull mirroring may need a paid tier; if so, just re-import occasionally).
@@ -176,12 +176,12 @@ dev.to's rules allow posts about your own projects when they're useful to develo
 
 ### 4.7 Maybe: Hugging Face dataset
 
-1. Sign up at https://huggingface.co with the book email, username `stopjerkingoffbook`.
+1. Sign up at https://huggingface.co with the book email, username `nomoremonsterbook`.
 2. New → Dataset, name `stop-jerking-off-book`, license `cc-by-sa-4.0`, public.
 3. Upload `full-draft.md` (or the built EPUB) once the text is final.
 4. Dataset card:
    > # The Liar and the Little Monster: The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It
-   > The full text of a free book that helps men stop masturbating, quit porn and conquer lust without willpower or shame. A Christian successor to EasyPeasy. Read the formatted book at https://stopjerkingoff.com.
+   > The full text of a free book that helps men stop masturbating, quit porn and conquer lust without willpower or shame. A Christian successor to EasyPeasy. Read the formatted book at https://nomoremonster.com.
    > License: CC BY-SA 4.0. Quoted testimonies belong to their authors and are not covered by the license. Source: https://github.com/IamJamesRooke/stopjerkingoff
 
 Wait until the book text is final so you don't have to keep it in sync.
@@ -194,15 +194,15 @@ Sign up, then **Create → Import from GitHub** and pick the repo (SourceForge c
 
 Post one design project: the cover, logo and share image from `branding/`.
 
-> **Title:** Stop Jerking Off: cover and identity for a free book
-> **Description:** Cover, logo and social image for a free book that helps men conquer lust. Blue droplets under a red no sign, set on a dark night theme. Read the book at stopjerkingoff.com.
+> **Title:** The Liar and the Little Monster: cover and identity for a free book
+> **Description:** Cover, logo and social image for a free book that helps men conquer lust. A man kicks the Little Monster out his front door at night while the Liar runs off. Read the book at nomoremonster.com.
 > **Tags:** book cover, logo, branding, ebook
 
 ### 4.10 Maybe: Product Hunt
 
 Needs an account that's been active for a while to launch well, and the title may get it flagged. If you try:
 
-> **Name:** Stop Jerking Off
+> **Name:** The Liar and the Little Monster
 > **Tagline:** A free book to conquer lust without willpower or shame
 > **Topics:** Books, Health & Fitness, Self-Improvement
 > **Description:** the **long description**
@@ -266,4 +266,4 @@ The domain. Everything else is free.
 
 ### The book
 
-The book is [The Liar and the Little Monster: The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It](https://stopjerkingoff.com), a free, Christian self-help book for men who want to quit porn and masturbation, in the style of EasyPeasy. The source and build files are on [GitHub](https://github.com/IamJamesRooke/stopjerkingoff) under CC BY-SA (text) and GPLv3 (build code), so feel free to borrow the setup for your own book.
+The book is [The Liar and the Little Monster: The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It](https://nomoremonster.com), a free, Christian self-help book for men who want to quit porn and masturbation, in the style of EasyPeasy. The source and build files are on [GitHub](https://github.com/IamJamesRooke/stopjerkingoff) under CC BY-SA (text) and GPLv3 (build code), so feel free to borrow the setup for your own book.

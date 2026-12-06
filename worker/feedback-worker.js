@@ -1,5 +1,5 @@
 /* Cloudflare Worker: turns "Suggest an improvement" submissions from
-   stopjerkingoff.com into GitHub Issues labelled "reader-feedback".
+   nomoremonster.com into GitHub Issues labelled "reader-feedback".
    Live at https://feedback.stopjerkingoff.com (worker "sjo-feedback").
 
    Secrets and bindings (set in the Cloudflare dashboard, never in this repo):
@@ -9,7 +9,7 @@
      LIMITS            optional KV namespace. When bound, caps suggestions per
                        visitor per hour and for the whole site per day.
 
-   Abuse protection: only stopjerkingoff.com origins, honeypot field, minimum
+   Abuse protection: only nomoremonster.com (and old stopjerkingoff.com) origins, honeypot field, minimum
    time on page, size limits, links and HTML removed, @mentions and #refs
    defanged, rate limits (KV), Turnstile. Visitors' IP addresses are never
    stored: the rate limit keeps only a salted hash for one hour.
