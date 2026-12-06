@@ -100,7 +100,7 @@ for name in ("index.html", "introduction.html"):
     hero = f'''<div class="home-hero">
 <div class="hero-cover">
 <p class="hero-title" aria-hidden="true"><span class="t1">The <span class="liar">Liar</span></span><span class="t-and">and the</span><span class="t2">Little Monster</span></p>
-<p class="hero-kick" aria-hidden="true">The lazy way to kick lust out of your life for good</p>
+<p class="hero-kick" aria-hidden="true">The lazy way to be done with porn and other sexual addictions for good</p>
 {cover.group(0)}
 </div>
 <div class="hero-text">

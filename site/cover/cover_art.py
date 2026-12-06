@@ -1,5 +1,5 @@
 # Builds site/cover/cover.html (the book cover). Run: python3 site/cover/cover_art.py, then node site/cover/shot.js cover.html 1600 2560 images/cover.png
-import sys; import os; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','tools'))
+import sys; import os; import re; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','tools'))
 from draw_devil_v3 import *
 from draw_devil_v3 import soy, monster, PAPER
 W,H=1600,2560; INK="#141414"; Y="#FFD23F"; HOR=2150
@@ -90,7 +90,10 @@ h1 .and{{display:block;font:italic 600 96px/1 Literata,serif;text-transform:none
 h1 .b{{display:block;font:400 222px/.9 Anton,sans-serif;letter-spacing:.012em}}
 .kick{{position:absolute;top:812px;left:0;right:0;text-align:center;font:800 50px Inter,sans-serif;letter-spacing:.32em;padding-left:.32em;color:{Y}}}
 .rule{{position:absolute;top:892px;left:50%;width:120px;margin-left:-60px;height:5px;background:{Y};border-radius:3px}}
-.sub{{position:absolute;top:915px;left:0;right:0;text-align:center;font:italic 700 96px/1.04 Literata,serif;color:#FFF7E8}}
+.sub{{position:absolute;top:915px;left:0;right:0;text-align:center;font:italic 700 90px/1.06 Literata,serif;color:#FFF7E8}}
 </style></head><body><div class="art">{svg}</div>
-<h1><span class="a">The {liar}</span><span class="and">and the</span><span class="b">{mon}</span></h1><div class="kick">THE LAZY WAY TO</div><div class="rule"></div><div class="sub">Kick Lust<br>Out of Your Life<br>For Good</div></body></html>'''
+<h1><span class="a">The {liar}</span><span class="and">and the</span><span class="b">{mon}</span></h1><div class="kick">THE LAZY WAY TO</div><div class="rule"></div><div class="sub">Be Done with Porn and<br>Other Sexual Addictions<br>for Good</div></body></html>'''
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'cover.html'),'w').write(front(True))
+# The same picture with no lettering, for the phone homepage (the title is set in HTML type there).
+_scene=re.sub(r'</div>\n<h1>.*</body>', '</div></body>', front(True), flags=re.S)
+open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'cover-scene.html'),'w').write(_scene)

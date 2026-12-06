@@ -95,17 +95,11 @@ cover = webp("images/cover.png", 880, 82) if Image is not None else None
 # Phones get the cover's picture without its lettering (the title is set in big
 # HTML type above it instead), because the cover's small words can't be read at phone size.
 scene = None
-if Image is not None and (book / "images/cover.png").exists():
-    with Image.open(book / "images/cover.png") as im:
-        W, H = im.size
-        im = im.convert("RGB")
-        top = round(H * 0.44)  # the house's chimney; the cover's last subtitle line sits beside it
-        px = im.load()
-        for y in range(top, round(H * 0.48)):  # paint that line out with the plain sky at the right edge
-            c = px[W - 40, y]
-            for x in range(round(W * 0.19), round(W * 0.8)):
-                px[x, y] = c
-        crop = im.crop((0, top, W, H))
+# site/cover/cover_art.py also draws the cover with no lettering; images/cover-scene.png is that
+# picture from the chimney down (44% of the cover's height), so nothing needs painting out.
+if Image is not None and (book / "images/cover-scene.png").exists():
+    with Image.open(book / "images/cover-scene.png") as im:
+        crop = im.convert("RGB")
         w = 960; h = round(crop.height * w / crop.width)
         crop.resize((w, h), Image.LANCZOS).save(book / "images/hero-scene.webp", "WEBP", quality=80, method=4)
         scene = ("images/hero-scene.webp", w, h)

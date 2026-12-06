@@ -75,7 +75,7 @@
   function shareText() {
     var meta = $(".chapter-meta");
     var t = meta && meta.getAttribute("data-title");
-    return t ? "“" + t + "”, a chapter from " + BOOK + ". No willpower, no shame." : BOOK + ": the lazy way to kick lust out of your life for good. No willpower, no shame.";
+    return t ? "“" + t + "”, a chapter from " + BOOK + ". No willpower, no shame." : BOOK + ": the lazy way to be done with porn and other sexual addictions for good. No willpower, no shame.";
   }
   function share(btn) {
     var url = location.origin + location.pathname, text = shareText();

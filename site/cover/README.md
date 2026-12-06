@@ -2,6 +2,7 @@ Source for the book cover and share image. To re-render after a change (needs No
 
     python3 site/cover/cover_art.py
     node site/cover/shot.js cover.html 1600 2560 images/cover.png
+    node site/cover/shot.js cover-scene.html 1600 2560 /tmp/scene.png   # then keep the part from 44% down as images/cover-scene.png (phone homepage)
     python3 site/cover/og_art.py
     node site/cover/shot.js og.html 1200 630 images/og-image.png
 
