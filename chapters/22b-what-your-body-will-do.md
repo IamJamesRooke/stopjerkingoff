@@ -1,30 +1,34 @@
 # What Your Body Will Do {#what-your-body-will-do}
 
+<!-- 2026-12-06 five-star run (bH-ch52-55, round 1): 'seventy-six days in' (a day count) now 'a couple of months in' (same sourced quote); noticing vs. holding the look; 'Many mornings, depending on your age'; ownerless 'that' and 'His story' fixed; one sentence after 'ends his freedom' (James's Decision 20, kept) so it can't read as back to zero; 'don't test' widened past the screen and the hand; 'body-quiet-phone' drawing cut (it put the pet inside after the No); the dial guess softened. -->
+
+<!-- 2026-12-06 five-star run (bH-ch52-55, round 2, final): 'The man gets scared' and 'His body works' (pronouns clear by ear); a way back for the man who already checked; the U-turn paragraph trimmed; the morning line untangled; the bull claim hedged. -->
+
 *Stopping broke me. I'd better check it still works.*
 
 A man who stops is often startled by his own body. It keeps right on being a man's body. Some of what it does will look, to a nervous man, like something has gone wrong. Nothing has.
 
 ## Four things that are not a slip {-}
 
-**Ordinary desire.** You're a man, and that isn't going to stop. You'll still notice a beautiful woman, and your body will still stir. What goes is the need, the nagging sense that something must be done about it. One man, seventy-six days in, described what's left: "I get urges. But wave them away like annoying flies."
+**Ordinary desire.** You're a man, and that isn't going to stop. You'll still notice a beautiful woman, and your body will still stir. Noticing her isn't the problem. Holding the look is. What goes is the need, the nagging sense that something must be done about it. One man, a couple of months in, described what's left: "I get urges. But wave them away like annoying flies."
 
-**Morning erections.** Most mornings you'll wake up hard, same as before, unless a flat spell pauses it for a while. It's plumbing, just how the body works. Doctors tie it to the cycles of sleep. An erection is not an instruction. Get up, and it goes.
+**Morning erections.** Many mornings, depending on your age, you'll wake up hard, same as before. A flat spell may pause it for a while. It's plumbing, just how the body works. Doctors tie it to the cycles of sleep. An erection is not an instruction. Get up, and it goes.
 
-**Wet dreams.** Sooner or later you'll probably have one. You weren't there to make a decision, so it's not a slip. There's nothing to confess. Strip the sheets and carry on. Just don't lie awake afterward replaying the dream. That part you are awake for.
+**Wet dreams.** Sooner or later you'll probably have one. You weren't there to make a decision, so it's not a slip. There's nothing to confess. Wash the sheets and get on with your day. Just don't lie awake afterward replaying the dream. That part you are awake for.
 
 **A flat spell.** Some men find that desire switches off altogether for a while. It's not a slip, and men who've been through it say it passes. But there's a trap inside it, and the trap has sent men back.
 
 ## The trap in the flat spell {-}
 
-Here's how it goes. A man stops, and for the first days his desire is loud. Then it goes quiet. He stops waking up hard. A beautiful woman walks past, and nothing stirs. He feels unplugged below the waist.
+Here's how it goes. A man stops, and for the first days his desire is loud. Then it goes quiet. He stops waking up hard. A beautiful woman walks past, and nothing stirs. He feels as if something has switched off.
 
-He doesn't know that, and a thought arrives that sounds like his own worry: "Stopping broke you. Better check." Notice the word "you". That's the Liar, throwing his voice from the yard.
+He doesn't know this is common, and a thought arrives that sounds like his own worry: "Stopping broke you. Better check." Notice the word "you". That's the Liar, throwing his voice from the yard.
 
 ![](images/illustrations/body-he-thinks-it-broke-him.png){.illustration width=80%}
 
-He gets scared. One night he decides to check, just to be sure everything still works. It works. And that ends his freedom for a long time. The Little Monster has been fed, and the man comes away sure that stopping is dangerous.
+The man gets scared. One night he decides to check, just to be sure everything still works. His body works. And that ends his freedom for a long time. Not because one plate wiped out his No. The Little Monster has been fed, and the man comes away sure that stopping is dangerous. A man who believes that keeps carrying the plate. If you've already checked, that was a slip, not a new start. Your No still stands. Put the plate down and carry on.
 
-Look at what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. His story has made a full U-turn. His advice hasn't changed at all. A liar doesn't need his story to stay straight. He only needs his pet fed.
+Look at what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. A liar doesn't need his story to stay straight. He only needs his pet fed.
 
 The check can't even tell the man anything. If his body answers, the Liar says, "Good. And now that you've started, why stop?" If it doesn't, the man panics and goes hunting for something stronger. The Little Monster gets fed either way.
 
@@ -32,7 +36,7 @@ That isn't a check. It's the habit in a lab coat.
 
 ## What's really happening {-}
 
-Doctors haven't studied the flat spell well. Here's what men report, and the usual guess at the reason. For years the body was flooded with more stimulation than any man was built for. It coped by turning its own sensitivity down. Take the flood away, and for a while ordinary life isn't loud enough to register. Then the dial comes back up.
+Doctors haven't studied the flat spell well. Here's what men report, and the usual guess at the reason. For years the body was flooded with more stimulation than any man was built for. It likely coped by turning its own sensitivity down. Take the flood away, and for a while ordinary life isn't loud enough to register. Then the dial comes back up.
 
 So the flat spell looks like repair. A man in bed with the flu doesn't run a marathon to prove his legs still work. He rests, and he gets well.
 
@@ -42,9 +46,7 @@ How long does it last? Some men never get one. Men who do often say a week or tw
 
 See it for what it is. The pet has gone quiet, and you're worried about the silence. Enjoy the quiet.
 
-![](images/illustrations/body-quiet-phone.png){.illustration width=80%}
-
-So don't test. Not with a screen, not with your hand, not "just to check". Leave your body alone, and it'll announce its own return, often on some ordinary morning, with no help from you.
+So don't test. Not with a screen, an app, an old scene in your head, or your hand. Not "just to check". Leave your body alone, and it'll announce its own return, often on some ordinary morning, with no help from you.
 
 ## A real check {-}
 
@@ -52,9 +54,9 @@ If low desire or erection trouble lasts more than a few weeks, or just worries y
 
 And if you feel low most of the day for more than two weeks, that's not the Little Monster. See a doctor about that too. It's very treatable.
 
-If you're married and your body is slow to respond to your wife after years of the habit, be patient with it. It looks like the same repair, and nobody can give you a date. Tell her what's going on, because the worst part for her is thinking it's her fault. And none of this means pulling away from her. She isn't the habit.
+If you're married and your body is slow to respond to your wife after years of the habit, be patient with it. The slowness looks like the same repair, and nobody can give you a date. Tell her what's going on, because the worst part for her is thinking it's her fault. And none of this means pulling away from her. She isn't the habit.
 
-One more thing. The internet promises that holding it in will make you as strong as a bull. Nothing you hold in turns into muscle. If you feel better for stopping, as many men say they do, enjoy it as a bonus. You stopped to be free.
+One more thing. The internet promises that holding back will make you as strong as a bull. Don't count on it. If you feel better for stopping, as many men say they do, enjoy it as a bonus. You stopped to be free.
 
 That covers your body. One morning, maybe, you'll notice you're free. Watch what shows up next.
 
