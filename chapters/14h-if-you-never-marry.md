@@ -2,13 +2,17 @@
 
 *The women all went to a few men. I'll never marry. The screen is my share.*
 
+<!-- 2026-12-06 five-star run: Round 1. 'Who's handing it out' and its drawing (world-the-feast) cut; its one line ('happy to sell you a screen, as long as you stay on the couch') folded into the close; 'feast' gone. OkCupid line now says what the site found (11x the messages, source below); '1960s' softened to 'For sixty years now'. The Liar added in the middle ('the Liar under the window called it your share') and the Little Monster in the body (the plate). Widening: 'The swiping and the scrolling. The second look at the woman in line.' 'what the husband has' now 'what a married man has'; 'taught you to lose interest' now 'taught plenty of men'; 'loses his appetite' now 'can lose'; 'Nobody ever knocks' now 'Nobody comes to the door'; a lead-in for the dark-thoughts line; Paul's letter named. Third 'picture' line in The rest of your life cut. -->
+
+<!-- 2026-12-06 five-star run: Round 2 (final). Drawing data-the-empty-feast cut (it drew the banquet table of the parked feast section, not the picture of dinner). Repeats cut: 'It let the evenings pass...' and 'The good thing was never on your table. All the habit ever gave you was a picture.' Paul now 'was unmarried when he wrote to the church in Corinth' (1 Cor 7:8), the gift sentence cut. First road ends 'The evenings still pass, and nobody has been let in.' 'taught plenty of men' now 'can teach a man'. 'the plate you carried up the stairs'. -->
+
 That one doesn't feel like an excuse. It feels like plain honesty. That's why the Liar likes it. He throws it from under the window, it sounds like your own voice, and you sign it fast. So take it apart honestly, and start with the part that's true.
 
 ## The part that's true {-}
 
-On the dating apps, a few men get most of the attention, and most men get very little. One big dating site, OkCupid, published its own numbers in 2009, and they point that way. If you're in the second group, you're not imagining it, and it isn't all your fault.
+On the dating apps, a few men get most of the attention, and most men get very little. One big dating site, OkCupid, checked its own numbers in 2009. The best-looking men got eleven times the messages of the plainest. If you're in the second group, you're not imagining it, and it isn't all your fault.
 
-In the 1960s the world started buying one sentence: sex can cost nothing. Everybody was supposed to win. A few men did. Plenty of women lost too. They gave years to a man who was never going to stay.
+For sixty years now the world has been buying one sentence: sex can cost nothing. Everybody was supposed to win. A few men did. Plenty of women lost too. They gave years to a man who was never going to stay.
 
 The line in this book, no sex outside marriage, does cost you something. If you never marry, it means no sex for the rest of your life. This book won't pretend otherwise. It won't tell you that what a husband and wife have is nothing, either. What they have is a good thing, and you may miss it.
 
@@ -16,29 +20,19 @@ The line in this book, no sex outside marriage, does cost you something. If you 
 
 Now be exact about what you're asked to put down. It isn't that good thing. You don't have it. Look at what's on your table tonight.
 
-The screen. The hand. Maybe a stranger from an app, gone by morning.
+The screen. The hand. The swiping and the scrolling. The second look at the woman in line. Maybe a stranger from an app, gone by morning.
 
 You've had some of these for twenty or thirty years. If they satisfied a man, you'd be satisfied by now. Are you?
 
-They're not a smaller helping of what the husband has. They're a picture of his dinner. A man can stare at pictures of dinner for thirty years and stay hungry.
+They're not a smaller helping of what a married man has. They're a picture of his dinner. A man can stare at pictures of dinner for thirty years and stay hungry.
 
-![](images/illustrations/data-the-empty-feast.png){.illustration width=80%}
-
-Worse, a man who stares at pictures loses his appetite for the real meal.
-
-## Who's handing it out {-}
-
-Look at who gives you your share. It's the same world that took the price off sex and promised you a feast. When the feast went to somebody else, the world didn't apologize. It sold you a screen.
-
-That's not your share. The world doesn't need you to win a woman. It's happy to sell you a picture of one, as long as you stay on the couch.
-
-![](images/illustrations/world-the-feast.png){.illustration width=80%}
+Worse, a man who stares at pictures can lose his appetite for the real meal.
 
 ## What the habit took out {-}
 
 A harder question, and no blaming yourself. Why are you single?
 
-Nobody can answer that for you, and a hundred things go into it. Some of them were never in your hands. But count what the habit took out. Every night it used up the shove that sends a man across a room. It taught you to lose interest in a woman the day after you got what you wanted, even if only in your head. It let the evenings pass without your noticing you'd stopped looking.
+Nobody can answer that for you, and a hundred things go into it. Some of them were never in your hands. But count what the habit took out. Every night the plate you carried up the stairs to the Little Monster used up the push that gets a man across a room to say hello. The habit can teach a man to lose interest in a woman once the itch goes quiet, even if she was only in his head. And the Liar under the window called it your share.
 
 The screen didn't comfort the man who was shut out. It kept him busy while the door he could have walked through stayed shut.
 
@@ -46,7 +40,7 @@ The screen didn't comfort the man who was shut out. It kept him busy while the d
 
 So the choice in front of you was never the screen or a wife. It's between two roads.
 
-Follow the first road to sixty-five. You're still at the screen, on whatever the phone has become. Nobody ever knocks.
+Follow the first road to sixty-five. You're still at the screen, on whatever the phone has become. The evenings still pass, and nobody has been let in.
 
 The other road comes with no guarantee. It's open at fifty as well as at thirty, and it's open to the man whose marriage ended. Nobody can tell you a wife is at the end of it. But it's the only road a wife could be on.
 
@@ -56,19 +50,19 @@ And it's not an empty road, wife or no wife.
 
 First, company. You'll miss being touched. Say so plainly. It's no small thing, and it's not the itch. But the old nights never cured it. What you were short of is people who know you, and those are made in daylight. A brother. Two old friends. A table where you eat every Thursday. A softball team, a church or a club. Kids who call you uncle. The habit ate the evenings those take.
 
-If the loneliness ever turns dark, and you think of ending your life, that's bigger than this book. Tell a doctor, a friend or a crisis line today. You are not a burden to them.
+One more thing, said gently. If the loneliness ever turns dark, and you think of ending your life, that's bigger than this book. Tell a doctor, a friend or a crisis line today. You are not a burden to them.
 
-Second, being of use. A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul, who wrote much of the New Testament, was unmarried when he wrote to the church in Corinth. He said an unmarried man can care for the Lord's work without being pulled two ways. He said each man has his own gift from God, one of one kind and one of another. Believer or not, the point holds. That strength was built to be spent on something, and a screen isn't something.
+Second, being of use. A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul, who wrote much of the New Testament, was unmarried when he wrote to the church in Corinth. He said an unmarried man can care for the Lord's work without being pulled two ways. Believer or not, the point holds. That strength was built to be spent on something, and a screen isn't something.
 
 ## The rest of your life {-}
 
-And the rest of your life with no sex? Count what one day of it costs you. The good thing was never on your table. The pictures were. All the habit ever gave you was a picture.
+And the rest of your life with no sex? Count what one day of it costs you.
 
 The man who's free of the habit doesn't lie awake counting decades. He isn't going hungry. He just doesn't have the itch you quiet for a while.
 
 He may still want a wife. That wanting is good, and it's not the itch. It sends a man across a room. The itch only ever sent him up the stairs with a plate for the Little Monster.
 
-Nobody's forcing you off the couch. The screen will still be there. You'll just know what it is: a picture of food, sold by the world that promised you a meal.
+Nobody's forcing you off the couch. The screen will still be there. The world is happy to sell it to you, as long as you stay on the couch. You'll just know what it is: a picture of food, sold by the world that promised you a meal.
 
 You've seen what to put down. Now, what will you pick up?
 

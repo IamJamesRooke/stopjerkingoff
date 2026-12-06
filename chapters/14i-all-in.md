@@ -2,7 +2,11 @@
 
 *So all you've left me is a list of things I can't have.*
 
-You may be hearing this whole book that way. A list of things you can't have? Most of them you never had. Look at what's on offer.
+<!-- 2026-12-06 five-star run: Round 1. The Liar now opens the chapter (he reads a way out as a list of losses, and you sign it) and sells 'new' in the middle. The Little Monster in the body ('it went up the stairs on a plate'). Bridges quotation kept (author's 12-01 reader call). Cut: the poker picture and its drawing (all-in-the-bet), 'most divorces are started by the wife', 'better than men claim over beers', 'picks his game', 'the one part of him that can't read character' (now 'while he's hungry, and a hungry man can't read character'). Widening: the next tab, the next match, the next face on the street. One grace line with a plain line beside it. 'A witness to your whole life' made plain; 'doesn't know you like that yet' now 'doesn't know all of you yet'. -->
+
+<!-- 2026-12-06 five-star run: Round 2 (final). Cut 'The habit never let you choose with a clear head.' (repeated the line before). 'would bet on' now 'would trust' (idiom; poker is gone). Bridges stays (author's call). -->
+
+You may be hearing this whole book that way. That's the Liar again, from under the window. He takes a way out and reads it to you as a list of losses, and you sign it. So check his list. Most of what's on it you never had. Look at what's on offer instead.
 
 ## Forty books, one chapter each {-}
 
@@ -10,11 +14,11 @@ A man who's slept with forty women thinks he knows a great deal about women. He'
 
 First chapters are all alike. The nerves, the pressed shirt, the performance. He's never reached chapter ten. He doesn't know what a woman is like when she trusts him, because none of them had a reason to.
 
-A man who's been married to one woman for thirty years has read the whole book. He's in it.
+A man who's been married to one woman for thirty years has read the whole book, and he's in it.
 
 ![](images/illustrations/all-in-thirty-years.png){.illustration width=80%}
 
-New is the cheapest thing in the world. The screen taught you that. The forty-first tab was no better than the first. To the habit, a new woman is one more tab.
+New is the cheapest thing in the world, and the Liar sells it all day. The next tab. The next match. The next face on the street. None of them was any better than the last. To the habit, a new woman is one more tab.
 
 Being known is the one thing you can't get new. It takes years. You can't buy it, match it or download it.
 
@@ -24,27 +28,27 @@ Here's what a man can find on the far side of a wedding vow. Someone who knows t
 
 A bed with no performance in it, no clock running, and nobody creeping out before morning.
 
-A witness to your whole life, and a reason to climb out of bed that isn't you.
+Someone who sees your whole life, and a reason to get out of bed that isn't only you.
 
-And somewhere for your desire to go. Everywhere else it went, it was spent. Here it builds something.
+And somewhere for your desire to go. Everywhere else, it went up the stairs on a plate for the Little Monster and was gone by morning. Here it builds something.
 
 Marriage asks the same of you. You're the one who knows her worst and stays.
 
 Jeff Bridges, the American actor, has been married to the same woman since 1977. "What they don't tell you about marriage is that it just keeps getting better on all levels," he told an interviewer. He named three of them: "emotion, sex, intimacy."
 
-## The bet is real {-}
+Christians say God loves a man that way, knowing the worst and staying anyway. Believer or not, you know what one friend like that is worth.
 
-Marriage is an all-in bet, like pushing every chip into the middle in poker. Nobody should tell you otherwise. You put in everything. Your money, your name, your future.
+## The risk is real {-}
 
-![](images/illustrations/all-in-the-bet.png){.illustration width=80%}
+Marriage is all in. Nobody should tell you otherwise. You put in everything. Your money, your name, your future.
 
-Men lose that bet. In America most divorces are started by the wife, and a father can lose his everyday life with his children. A man who's watched it happen to a friend is right to think hard before he bets. The odds are better than men claim over beers, but they aren't safe.
+Some men lose it all, and it hurts. A father can lose his everyday life with his children. A man who's watched it happen to a friend is right to think hard first. It isn't safe.
 
 Skipping the wedding doesn't make it safe, either. It only hides the risk. Have a child with her, and much of the risk comes with the child, wedding or no wedding. And a man who's ready to leave is never fully known, because nobody shows everything to someone who may be leaving.
 
-None of that is an argument against the bet. It's an argument for choosing with clear eyes. A careful man does what he does with any large bet. He learns the odds, he picks his game, and he keeps a clear head.
+None of that is an argument against marriage. It's an argument for choosing with clear eyes. A careful man takes his time, learns what he's getting into, and keeps a clear head.
 
-The habit never let you choose with a clear head. A man ruled by lust picks a wife with the one part of him that can't read character.
+A man ruled by lust picks a wife while he's hungry, and a hungry man can't read character.
 
 And a wedding doesn't clear a man's head. A husband who brings the habit with him still carries the plate up the stairs to the Little Monster.
 
@@ -54,7 +58,7 @@ A free man has two advantages. He isn't hungry, so he can walk away from the wro
 
 Does she want the same life you want, in children, in faith, in money? Can she say sorry? Can you?
 
-She's choosing too. Her risks aren't the same as yours, and they're real. So be the kind of man a woman like that would bet on.
+She's choosing too. Her risks aren't the same as yours, and they're real. So be the kind of man a woman like that would trust.
 
 Some men shouldn't marry, and nobody here will push you. Better no wedding than the wrong one. The line in this book never said "marry or else". It only says no bed without a wedding vow.
 
@@ -64,7 +68,7 @@ A man who keeps his word, wants one woman, and isn't looking over her shoulder i
 
 There'll be hard Tuesdays too, when she's angry and you're wrong. Now picture an ordinary one, years from now. Burnt eggs. Her hair flat on one side. Nothing to gain and nobody to impress. And across the table, somebody who's still there.
 
-Maybe you're married already, and she doesn't know you like that yet. Don't write it off. The habit kept part of you hidden from her. When it's gone, she can start to know you.
+Maybe you're married already, and she doesn't know all of you yet. Don't write it off. The habit kept part of you hidden from her. When it's gone, she can start to know you.
 
 That's what the line leaves room for.
 

@@ -9542,3 +9542,21 @@ Drawings no longer used: willpower-the-cliff.png (The Counter), cutting-down-ope
 **A Scroll Isn't Porn** (pilot light cut to two sentences):
 
 A furnace has a pilot light. It's a tiny flame. It burns all day on almost no gas, so the big burner can fire the instant it's asked. The scroll is your pilot light. The urge at midnight never comes out of nowhere. The flame has been on since breakfast.
+
+## 2026-12-06 five-star run, bE-ch40-43 round 1
+
+From The Screen Is My Share, section "Who's handing it out" (cut: a second food picture beside the picture of dinner; its last line folded into the close). Drawing world-the-feast.png no longer used:
+
+> Look at who gives you your share. It's the same world that took the price off sex and promised you a feast. When the feast went to somebody else, the world didn't apologize. It sold you a screen.
+>
+> That's not your share. The world doesn't need you to win a woman. It's happy to sell you a picture of one, as long as you stay on the couch.
+
+From All In, "What the promise holds" (cut: a celebrity witness that pulled away from the habit; source AARP 2014 still in the chapter's notes):
+
+> Jeff Bridges, the American actor, has been married to the same woman since 1977. "What they don't tell you about marriage is that it just keeps getting better on all levels," he told an interviewer. He named three of them: "emotion, sex, intimacy."
+
+From All In, "The bet is real" (cut: the poker picture beside the forty books, and the divorce claim that read as a jab at wives). Drawing all-in-the-bet.png no longer used:
+
+> Marriage is an all-in bet, like pushing every chip into the middle in poker. ... Men lose that bet. In America most divorces are started by the wife, and a father can lose his everyday life with his children. A man who's watched it happen to a friend is right to think hard before he bets. The odds are better than men claim over beers, but they aren't safe.
+
+Drawings no longer used: locked-door-sentry.png, secret-tell-her-whole.png (The Locked Door), timing-calendar-later.png (The Week That Never Comes).
