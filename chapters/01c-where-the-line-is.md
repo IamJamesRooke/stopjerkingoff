@@ -10,9 +10,9 @@
 
 *A grown man draws his own line.*
 
-All right. When did you last redraw yours?
+You've walked the whole hall now, and looked into every room. So here's the question you've been circling. Where exactly is the line?
 
-Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging. The Liar out under the window read you the new rule in your own voice, and you signed it.
+Think about when you last redrew yours. Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging, and the Liar read you the new rule. It sounded like plain good sense.
 
 Nobody should write his grocery list while he's hungry.
 
@@ -30,18 +30,11 @@ Lust is desire with the promise taken out. It wants the woman without the vow, a
 
 ## Every easier line {-}
 
-You could draw the line somewhere easy. Most men do. Every easier line comes with an excuse, and you've said each one.
-
-- "At least I'm not watching porn."
-- "At least it's only in my head."
-- "At least she's a real woman."
-- "At least I love her."
-
-Four excuses, four doors. Behind each one is a room: the feed and the swipe, the film in your head, the stranger's bed, the bed of the woman you love. Each line shut some rooms and kept one ready. And a room that's kept ready gets used. The Little Monster shuffles down the hall to it. He only needs one.
+You could draw the line somewhere easier. Most men do. Every easier line shuts some rooms and keeps one ready. And a room that's kept ready gets used. The Little Monster shuffles down the hall to it. He only needs one.
 
 ![](images/illustrations/line-rooms-down-the-hall.png){.illustration width=80%}
 
-A man with one room left is nowhere near free. The Little Monster is still fed, through one door.
+A man with one room left is nowhere near free.
 
 ## The line that leaves no room {-}
 
@@ -53,7 +46,7 @@ A gift has a person at the other end and a promise underneath it. A hit has only
 
 ![](images/illustrations/line-gift-or-hit.png){.illustration width=80%}
 
-Think about what sex is. It can make a child, and it ties two people together. It's the most one body can say to another: all of me, to you. With no promise under it, a man's body says all of that, and he doesn't mean it. That may be why it can leave a flat feeling, even when both were willing.
+Think about what sex is. It can make a child, and it ties two people together. It's the most one body can say to another: all of me, to you. With no promise under it, a man's body says all of that, and he doesn't mean it. That may be why it can leave an empty feeling, even when both were willing.
 
 You don't have to take any of that on faith. Put these questions to each easier line, one at a time.
 
@@ -76,13 +69,11 @@ You may be single, past forty, and unsure you'll ever marry. Then the line looks
 
 You may think marriage is a bad bet. It's a real bet, and it can go wrong. So can anything worth having.
 
-And if you've spent years on the wrong side of the line, so have a great many men. The line isn't a verdict on your past. It's a map, and a man can't walk out of a place until he knows where it ends. If you pray, your past can be forgiven. It was paid for before you drew your first line. If you don't, the map still starts where you stand.
+And if you've spent years on the wrong side of the line, so have a great many men. The line isn't a verdict on your past. It's a map, and a man can't walk out of a place until he knows where it ends. Your past can be forgiven. It was paid for before you drew your first line. And the map starts where you stand.
 
-If someone else is being hurt, that stops today. For the rest, don't drag yourself over to the right side tonight by force. Force only wears you out and leaves the Little Monster's room made up. A man walks away from the wrong side when he sees nothing there worth having. Keep reading. That isn't the Liar saying "go on." I only mean fists won't get you there. Seeing will.
+If someone else is being hurt, that stops today. For the rest, don't drag yourself over to the right side tonight by force. Force only wears you out and leaves the Little Monster's room made up. A man walks away from the wrong side when he sees nothing there worth having. Keep reading. Fists won't get you there. Seeing will.
 
 You drew every easier line to keep something. What did the thing you kept ever give you?
-
-The hardest of those lines is still standing. It belongs to the man who's sure he's found the right woman.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'A grown man draws his own line.' Trimmed. Holds the part header, now 'The Last Room'. Gives the plain reason beside the line: every easier line was tested in Part Six and leaked. Parked: the five-ways recap, 'one drug in two strengths', the bridge question 'Does it let you find out who she is?', 'It didn't last three thousand years by being old'. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

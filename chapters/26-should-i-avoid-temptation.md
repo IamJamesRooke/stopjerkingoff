@@ -30,17 +30,17 @@ The large fear is slower. It's the worry that some day will come that you can't 
 
 The opposite is true. The habit never carried one hard night for you. You got up with the same trouble, less sleep, and a secret on top.
 
-That fear wants insurance: a way back, and something to hold in the meantime. The Liar sells both, from under the window, in your voice: "Keep a way back, just in case. You'll need something to hold." Buy neither.
+That fear wants insurance: a way back, and something to hold in the meantime. The Liar sells both. "Keep a way back, just in case. You'll need something to hold." Buy neither.
 
-## No escape hatch {-}
+## No way back {-}
 
 Some men stop but keep a way back. The saved folder labeled "taxes". The account they still follow "for the workouts". A private rule that says, "If it gets really bad, I'm allowed one."
 
-They think the hatch makes them braver. It does the reverse. A hatch is a door left open an inch, and every time the Little Monster bangs, you glance at that door. When a bad moment comes, going back costs nothing, because the excuse was written in advance.
+They think a way back makes them braver. It does the reverse. Every time the Little Monster bangs, you glance at your way back. When a bad moment comes, going back costs nothing, because the excuse was written in advance.
 
-A man with no hatch has nothing to bargain with, and the urge passes.
+A man with no way back has nothing to bargain with, and the urge passes.
 
-So ask what the hatch is for. If you still want one, some lie is still standing. Ask what you think you'd be losing.
+So ask what the way back is for. If you still want one, some lie is still standing. Ask what you think you'd be losing.
 
 ## No substitute {-}
 
@@ -48,7 +48,7 @@ When a man stops, he looks around for something to put in the gap.
 
 Mostly he finds another version of what he left. The scroll. The dating app kept "just to look". The film in his head. None of these is anything new. Each is the same dinner on another plate.
 
-Or he finds the fridge. The restless feeling is a lot like hunger, so some men try to eat it away. But a man who eats all evening ends up full, sick and bored, and that's exactly where the Liar finds him.
+Or he eats. The restless feeling is a lot like hunger. But a man who eats all evening ends up full, sick and bored, and that's exactly where the Liar finds him.
 
 Use none of them. Not one.
 
@@ -56,7 +56,7 @@ Use none of them. Not one.
 
 A substitute doesn't make stopping easier. It makes it harder. Reach for one, and you've agreed to something false: "There's a hole here, and I need to stuff it."
 
-Jesus told a story about a house swept clean and left empty. It didn't stay empty. Worse trouble moved in than had moved out. So don't leave yours to chance. Fill it on purpose, with people, work and long evenings, and none of them is another plate. The habit made the gap. It never filled it.
+A swept house left empty doesn't stay empty, so don't leave yours to chance. Fill it on purpose, with people, work and long evenings, and none of them is another plate. The habit made the gap. It never filled it.
 
 ## The phone in the kitchen {-}
 
@@ -64,15 +64,15 @@ Jesus told a story about a house swept clean and left empty. It didn't stay empt
 
 There are two opposite mistakes.
 
-The first is the fortress. This man bans the internet, avoids the beach, and lives as if every woman were a danger. Every wall tells him the same thing: "I'm in terrible danger, and I've given up a great deal." That's gritting your teeth, with a fence around it.
+The first is the man who bans the internet, avoids the beach, and lives as if every woman were a danger. Every rule tells him the same thing: "I'm in terrible danger, and I've given up a great deal." That's gritting your teeth, with a fence around it.
 
 The second is the dare. This man props the phone on his chest in bed to prove how strong he is.
 
-Between the two sits plain sense. Plain sense isn't the cure either. The No is the cure. This is only housekeeping, and it starts the day you say it. Charge the phone in the kitchen. A man half asleep at two in the morning decides badly. A man on a diet doesn't keep cake on the nightstand. He isn't afraid of cake. The nightstand is just a stupid place for it.
+Between the two sits plain sense. Plain sense isn't the cure either. The No is the cure. This is only housekeeping, and it starts the day you say it. Charge the phone in the kitchen. You're not afraid of it. A man half asleep at two in the morning decides badly, and the nightstand is just a stupid place for it.
 
 ![](images/illustrations/temptation-phone-in-the-kitchen.png){.illustration width=80%}
 
-The same day, unfollow the accounts you followed for one reason. Cancel the subscriptions. Delete the folder, and the numbers you kept for the same reason. If you're married and your wife asks to see your phone whenever she likes, hand it over gladly. That's honesty, and it's no fortress.
+The same day, unfollow the accounts you followed for one reason. Cancel the subscriptions. Delete the folder, and the numbers you kept for the same reason. If you're married and your wife asks to see your phone whenever she likes, hand it over gladly. That's honesty, not a fence.
 
 Beyond that, you don't need to rearrange your life.
 
@@ -82,15 +82,13 @@ Beyond that, you don't need to rearrange your life.
 
 Once you've said your No, don't hide at home for the first weeks. What sent you back to your room in the past was mostly an empty evening. So go out. Go to the wedding, the party, the game, with a friend if you can. Talk to people, women included, and look them in the eye.
 
-Notice one thing while you're out: you don't need anything from any woman in the room. You can talk to her, enjoy the talk, and go home with a clear head.
+While you're out, you'll find you don't need anything from any woman in the room. You can talk to her, enjoy the talk, and go home with a clear head.
 
 Paul wrote to Timothy, a young pastor he had trained, and gave two orders in one breath. Run from the lusts that pull at a young man. Chase what's good, alongside others who want the same. Both orders are plain good sense for anyone. Run from the one thing, and run after the rest.
 
 So go after the good things. A trail. A workbench. A long supper with friends. That isn't a substitute. It's your life, handed back.
 
 The step takes one second. The water's fine.
-
-Before you take the step, look past the water. What is all this freedom for?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'How will I manage the rest of my life? I need something in its place.' Merges Should I Avoid Temptation? and 'Don't swap it for something else' (from Will It Be Harder for Me?). Parked: the epigraph, Joseph and Potiphar's wife, 'near occasion of sin', the roommate line, the antique-teapot man (his drawing is reused), 2 Timothy 2:22 as a quotation (paraphrased in place). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

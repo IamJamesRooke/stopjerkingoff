@@ -2,10 +2,14 @@
 
 # Afterword: For the People Beside Him {- #advice-to-non-users}
 
+<!-- 2026-12-06 FINAL POLISH (Phase 1, group job 9, FIXLIST B2/D): one light Liar tie added after the gray-life dread ('That dread is the Liar's best line. He's been reading it to him for years.'); the epigraph gets a spoken lead-in ('From Ecclesiastes, an old book of wisdom in the Bible:'), its reference line kept; Paul named, not re-introduced, and '1 Corinthians 7' spoken as 'his first letter to the Corinthians'. Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
+
 <!-- 2026-12-06 five-star run: round 1 (bJ-ch60-end). Opening is now a plain map with no 'second half' pointer and no print-only words; the bold leads have owners ('What he did was a betrayal', 'His habit was never about you'); the range widened once (an app, a stranger's messages); 'Most often' now 'Often'; the truth given soon; Paul's line carries its reference; 'Many marriages'; the Little Monster and the Liar glossed once for her; 'Skip it' now 'Let it pass'; 'Corner him' hedged; the friend who got out addressed as a friend; 'no confrontations' limited to the book itself. Log in the run folder's CHANGES.md. -->
 
 <!-- 2026-12-06 five-star run: round 2 final (bJ-ch60-end). 'First, I'm sorry you've carried this.' before the betrayal line; 'no confrontations' fragment made a full sentence. Log in the run folder's CHANGES.md. -->
 
+> From Ecclesiastes, an old book of wisdom in the Bible:
+>
 > "Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn't have another to lift him up."
 >
 > — Ecclesiastes 4:9-10
@@ -28,7 +32,7 @@ This part is for you, whether you're married to him or not. It isn't about how t
 
 **You set the pace.** He may stop in a day. Trust takes much longer, and you don't have to hurry it to reward him. If you want to see his phone, ask, and he should show you. If you don't want that job, don't take it. You're not responsible for whether he stays free, and a fall of his is never your fault.
 
-**Your no is yours.** Sex isn't a medicine you owe him for his habit. Paul, the early church leader who wrote much of the New Testament, says in 1 Corinthians 7 that a husband and wife owe each other affection. He says it to both alike. Nothing in his words allows force or pressure, least of all from a husband who's broken your trust. Your being tired, sick or hurt never gave him a reason to push, and this book tells him so. If closeness comes back, it comes at your speed.
+**Your no is yours.** Sex isn't a medicine you owe him for his habit. Paul says, in his first letter to the Corinthians, that a husband and wife owe each other affection. He says it to both alike. Nothing in his words allows force or pressure, least of all from a husband who's broken your trust. Your being tired, sick or hurt never gave him a reason to push, and this book tells him so. If closeness comes back, it comes at your speed.
 
 **You don't owe him cheerfulness.** If he's short-tempered in the first weeks, that's his to carry. You don't have to praise him, manage his mood or make life pleasant for him. Encourage him if you want to. It's not a duty.
 
@@ -48,7 +52,7 @@ He's known for years, and he's preached that sermon to himself harder than you e
 
 ![](images/illustrations/beside-him-his-own-sermon.png){.illustration width=80%}
 
-Here's what's hard to see from outside. He doesn't keep doing it for the few seconds that feel good, whatever he says. He does it because he believes he can't manage without it. He thinks it calms him down, sends him to sleep and gets him through bad days. Underneath sits a bigger dread: that life without it would be gray.
+Here's what's hard to see from outside. He doesn't keep doing it for the few seconds that feel good, whatever he says. He does it because he believes he can't manage without it. He thinks it calms him down, sends him to sleep and gets him through bad days. Underneath sits a bigger dread: that life without it would be gray. That dread is the Liar's best line. He's been reading it to him for years.
 
 Corner a man about it and he usually digs in. He hides it better, and a hidden habit grows more precious.
 

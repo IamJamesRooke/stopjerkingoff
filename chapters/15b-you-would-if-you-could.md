@@ -48,7 +48,7 @@ Is that the man you want to be? There's another kind. He wouldn't, even if he co
 
 ## "I have nobody to betray" {-}
 
-The single man thinks none of this touches him. Look at what the film teaches him. The woman in it has no say, no needs and no life of her own. A woman he makes up in his head never says no. Next to her, real ones can start to feel like work. Is the film part of why he has nobody? Only he can say.
+The single man thinks none of this touches him. Think what the film teaches him. The woman in it has no say, no needs and no life of her own. A woman he makes up in his head never says no. Next to her, real ones can start to feel like work. Is the film part of why he has nobody? Only he can say.
 
 Here's a test. Say a woman from work is in his film tonight. She never agreed to be in it. Could he look her in the eye at lunch tomorrow, if she knew?
 
@@ -66,21 +66,19 @@ The bird is the first thought. It comes by itself. It's no sin and no failure, a
 
 Watch a nest go up. A man is stopped at a red light, and a woman crosses in front of his car. He thinks, "She's attractive." That's the bird. So far nothing has happened.
 
-Then he starts running the film in his head. Then a line comes, in his own voice. "It's only in my head." The bird came by itself. That line didn't. The Liar wrote it, out under the window, throwing his voice. The man signs it. Upstairs, the Little Monster smells dinner coming and starts banging.
+Then he starts running the film in his head. Then a line comes, in his own voice. "It's only in my head." The bird came by itself. That line didn't. The Liar wrote it, out under the window, throwing his voice. Upstairs, the Little Monster smells dinner coming and starts banging.
 
 Tonight, alone, the choice will feel sudden. It isn't. The man made most of it at the red light, when he started on the nest.
 
 So the easy place to see the lie is the start. Not the bird. The first twig. He isn't fighting the thought. He just doesn't build.
 
-Paul, who wrote many of the letters in the New Testament, wrote about throwing down false ideas raised up against God. He spoke of "bringing every thought into captivity to the obedience of Christ". Captivity means held like a prisoner. Here, the thought to lock up is the line "It's only in my head." That isn't a fight with the bird. It's refusing to sign the line.
-
-Leave the verse out, and the picture still works. Let the bird fly over. Don't build it a nest.
+Paul wrote about throwing down false ideas raised up against God. He spoke of "bringing every thought into captivity to the obedience of Christ". Captivity means held like a prisoner. Here, the thought to lock up is the line "It's only in my head." That isn't a fight with the bird. It's refusing to believe the line. Let the bird fly over. Don't build it a nest.
 
 ## Nowhere to land {-}
 
 Leaving the nest unbuilt is easier than you fear. A man builds it because he believes there's something in it for him. Once he sees there isn't, the bird finds nowhere to land and flies on.
 
-So ask the film one thing, and the old scenes you replay, and the story you read last month. What did they ever pay you, besides a hunger for the next one? To the Little Monster upstairs, a film is just another plate.
+So ask the film one thing, and the old scenes you replay, and the story you read last month. What did they ever pay you, besides a hunger for the next one?
 
 Nobody can vow his way out of a thought, and nobody's asking you to. You only have to see there was never anything in the nest.
 

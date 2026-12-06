@@ -18,7 +18,7 @@ Your cousin's dog. A meme. A guy selling knives. A video that rolls into the nex
 
 Then her. A woman you sort of knew back in high school, posing in a bathroom mirror.
 
-Out under the window, the Liar clears his throat. *Go on. You're only looking. Looking is free.* You sign it, and you know what happens next. The second look. The zoom. Then you carry the plate up to the Little Monster. Or you go to bed proud of yourself and wide awake.
+Out under the window, the Liar clears his throat. *Go on. You're only looking. Looking is free.* And you know what happens next. The second look. The zoom. Then you carry the plate up to the Little Monster. Or you go to bed proud of yourself and wide awake.
 
 ## Crumbs are still a meal {-}
 
@@ -50,7 +50,7 @@ Notice what just happened. A minute ago she was a picture. Now she's a person. "
 
 Now take the pose itself, and give it to the Little Monster.
 
-Picture him in front of the mirror, pouting. Scrawny chest puffed out, then caving right back in. Fur slicked flat with spit. He reeks like cheese left to rot in a car in midsummer.
+There he is in front of the mirror, pouting. Scrawny chest puffed out, then caving right back in. Fur slicked flat with spit. He reeks like cheese left to rot in a car in midsummer.
 
 ![](images/illustrations/why-monster-duck-face-selfie.png){.illustration width=80%}
 
@@ -62,13 +62,11 @@ Jesus drew his line at the look. "Everyone who gazes at a woman to lust after he
 
 He doesn't say that seeing a beautiful woman is a sin. Noticing beauty isn't lust. The difference is in three small words, "to lust after". That's a look with a purpose. For many men it's the second look, the one you go back for.
 
-If you don't pray, the plain version is this. Noticing a pretty woman costs nothing. The second look is a choice, and it's the one that feeds the Little Monster.
-
 One word for the man who can't tell which look he gave. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. When you can't tell, don't put yourself on trial. Just don't go back for another look. Don't confess the same thing twice. That kind of over-checking is common, and a doctor or a counselor can help.
 
 ## The women who are there {-}
 
-That question was for a woman on a screen. For the women in front of you, there's an older rule. Paul, the early Christian leader, gave it in a letter to a young pastor, and it's hard to improve on. Treat "the elder women as mothers; the younger as sisters, in all purity."
+That question was for a woman on a screen. For the women in front of you, there's an older rule. Paul gave it in a letter to a young pastor, and it's hard to improve on. Treat "the elder women as mothers; the younger as sisters, in all purity."
 
 The older ones are mothers. The younger ones are sisters. A man doesn't look his sister over. He's just glad she's there.
 
@@ -81,8 +79,6 @@ The woman on your phone isn't in the room. She's light on a piece of glass.
 Has the scroll ever given you anything but the itch for the next swipe?
 
 You don't have to throw out the phone, but an app that keeps walking you up to your line can go. Next time, ask your one question. You'll see a woman in a bathroom, and the Little Monster in the mirror behind her, pouting.
-
-Take the phone away, and the pictures move inside your head.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'm only looking. Looking is free.' Merges A Scroll Isn't Porn and Why Are You Doing That? The joke lands on the pest, never on her: the fish-kiss and pulled-muscle lines, the captions and the list of things to tell her ('put some clothes on') are parked, with the shirtless man, 'some women do this on purpose' and the pin-up drawing. The scrupulosity paragraph is kept. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

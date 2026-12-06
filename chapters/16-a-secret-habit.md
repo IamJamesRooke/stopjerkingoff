@@ -44,7 +44,7 @@ In the dark this habit looks huge, and it looks like yours alone. In the light i
 
 ![](images/illustrations/locked-door-small-in-the-light.png){.illustration width=80%}
 
-Paul, the apostle, wrote a line about that to the Christians in the city of Ephesus. "All things, when they are reproved, are revealed by the light." To reprove a thing is to expose it, to show it for what it is. That works with or without a prayer.
+Paul wrote a line about that to the Christians in the city of Ephesus. "All things, when they are reproved, are revealed by the light." To reprove a thing is to expose it, to show it for what it is.
 
 Carry it into the light one piece at a time, and it shrinks.
 
@@ -54,7 +54,7 @@ Doug Weiss is an American therapist who was stuck in this habit as a young man. 
 
 So who has to know? Fewer people than you fear, and not before your No.
 
-**Today, tell the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. You can't hide it from him anyway, and you don't come to him to earn forgiveness. The Bible says that was paid for already. If you don't pray, say the plain facts aloud in an empty room. Notice how much smaller they sound.
+**Today, tell the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. You can't hide it from him anyway, and you don't come to him to earn forgiveness. The Bible says that was paid for already. If you don't pray, say the plain facts aloud in an empty room. Hear how much smaller they sound.
 
 **After you've said your No, one friend.** Your No is the one plain No, said out loud, that this whole book builds to. You don't have to tell anyone before then. If a man already knows, keep him. The friend you tell afterward should hear it from a free man who's finished with a secret. Not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
 
@@ -76,7 +76,7 @@ Never bring it as a prize. Say something like this. "I've hidden this from you f
 
 Then she sets the pace. She may be angry, or cold, or want to see your phone, or need time. None of that means she's refusing to forgive. Trust comes back an inch at a time, and you don't get to say when. She doesn't owe you praise for stopping.
 
-She may want a counselor of her own. Help her find one. If there was an affair, or anything that puts her health at risk, see a doctor now, and a counselor or a pastor about how to tell her well.
+She may want a counselor of her own. Help her find one. If there was an affair, or anything that puts her health at risk, see a doctor now. Then talk to a counselor or a pastor about how to tell her well. If you think telling her could turn dangerous for either of you, see the counselor first, and plan it together.
 
 One thing doesn't wait for your No. An affair that's still going, or anything that harms another person or breaks the law, stops today.
 
@@ -86,13 +86,11 @@ A man with this secret lives in dread of being found out, and he takes the dread
 
 And who told you nobody can ever know? The Liar, from under the window. He wrote that line, and you signed it. Said aloud to one safe person, it falls apart.
 
-Nobody has to be told before your No. Until you've said your No, just notice how long you've been standing guard.
+Until you've said your No, just notice how long you've been standing guard.
 
 Men walk out into the light every day. The bolt was always on the inside.
 
 ![](images/illustrations/locked-door-from-inside.png){.illustration width=80%}
-
-So when do you stop?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Nobody can ever know.' Merges The Locked Door and 'Who needs to know' (from Let It Ring), so the question is answered where it comes up. Holds the part header, now 'The Way Out'. Carries the one line for boys under 18 (tell a parent, a school counselor or a doctor). No helplines (evergreen rule). Parked: the epigraph, 'It splits you in two' and the Lewis line, the man at the front of the church, 'Fear is not sorrow' and 2 Corinthians 7:10, the testing advice after an affair (kept in PARKING.md with the old Let It Ring). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

@@ -12,9 +12,9 @@ There's a man you may recognize. He doesn't chase women, and he's never paid for
 
 One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks himself an honest question. "Was that lust? She's the woman I'm going to marry."
 
-That's his "at least": at least I love her. It sounds like his own thought. It's the Liar's line, thrown from under the window.
+That's his "at least": at least I love her. It sounds like his own thought. It's the Liar's line.
 
-Take it seriously. Don't make this about her. Look at what he did with the picture. He took it into a room alone, used it for ten minutes, and felt flat afterward. It was the old habit, with her face on it. He carried the plate up the stairs to the Little Monster, and the banging stopped. For those ten minutes the woman he loves was only something to use.
+Take it seriously. Don't make this about her. Think about what he did with the picture. He took it into a room alone, used it for ten minutes, and felt empty afterward. It was the old habit, with her face on it. He carried the plate up the stairs to the Little Monster, and the banging stopped. For those ten minutes the woman he loves was only something to use.
 
 The habit doesn't care who she is. It uses a stranger on a feed and your future wife the same way.
 
@@ -56,14 +56,6 @@ And the test spoils the result. Once you're sleeping with her, the bed starts do
 
 That's how a man can stay two years with the wrong woman, because the bed was good. It's how he can leave the right one, because the first night was awkward.
 
-## What you need to know {-}
-
-A man has to find out some things before he bets his life on a woman. Can you talk to her for three hours? Does she tell the truth when it costs her? How does she treat a waiter, her mother and your money? What does she do when you say no?
-
-Not one of those is learned in bed. Every one is learned with your clothes on, over a cold dinner and a long drive.
-
-You can even learn about the bed with your clothes on. Talk about it before the wedding, plainly. How often, what each of you hopes for, whether you want children. A couple who can say those things out loud will learn the rest together.
-
 ## What the months are for {-}
 
 She's about to trust one man with the rest of her life. There'll be a year when she's sick in bed, or eight months pregnant, or three thousand miles away. That year she'll need a man whose desire for her doesn't turn into a demand. You can show her now that she's getting one. No ring says it half as well.
@@ -76,21 +68,15 @@ She may laugh. She may be hurt, and hear it as a no to her. So say the other hal
 
 ## If you already share a bed {-}
 
-Maybe you and the woman you love already share a bed. You haven't ruined anything. A wrong turn can be undone. If you pray, ask God to forgive it. Forgiveness is a gift, already paid for. If you don't, the truth you tell her is the same first step. You start from the same place as every other man in these pages.
+Maybe you and the woman you love already share a bed. You haven't ruined anything. A wrong turn can be undone, and forgiveness is a gift, already paid for.
 
-Still, you can't settle this alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her what you've seen about yourself. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
+But you can't settle this alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
 
-After that, the two of you have real choices.
-
-You can marry sooner. If you know her well and you're sure of her, a wedding can be small and soon, with ten guests and a cake. Or you can let the bed wait for the wedding, not as a vow, but because you've seen what it was giving you. She may not want a wedding, or not yet. That's hers to say. Listen to her. Don't preach, and don't make her the problem.
-
-Even if she says no to a wedding, the answer about the bed stays the same. It still has no promise under it, and you still decide what you carry up those stairs.
+You can marry sooner, with ten guests and a cake. Or you can let the bed wait for the wedding, not as a vow, but because you've seen what it was giving you. She may not want a wedding, or not yet. That's hers to say. Don't preach, and don't make her the problem. Either way, you still decide what you carry up those stairs.
 
 ![](images/illustrations/marry-her-small-wedding.png){.illustration width=80%}
 
-Watch for one trap: telling yourself you'll deal with it later and going on as before. Later is one of the Liar's favorite words. He writes it, and you sign it.
-
-One man has shaken his head through all of this. He doesn't expect a wife at all.
+Watch for one trap: telling yourself you'll deal with it later and going on as before. Later is one of the Liar's favorite words.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'This is different. I love her. And nobody buys a car without a test drive.' Merges But I'm Going to Marry Her and The Test Drive. The studies shrink to a line. Parked: who sent or asked for the picture; 'What you compare her to'; the Driscoll line; the 2023 studies in detail; 'No woman will wait', 'How to say it' and 'A smaller field' (parked whole; the divorce-law and dating-field material stays parked by James's call of 12-01). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

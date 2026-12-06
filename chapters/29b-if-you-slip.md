@@ -8,7 +8,7 @@
 
 If you're here because you fell, take a breath. You're not finished. But nobody should plan on needing this chapter. It gives no permission. The rule stands: not once, for any reason.
 
-The grace is real too. If you pray, John's first letter in the Bible makes the promise: confess, and God forgives and makes you clean. That holds the tenth time as surely as the first, because Jesus already paid for it. It's for the morning after, never a reason for tonight. If you don't pray, know this much: shame never fixed anyone.
+The grace is real too. John's first letter in the Bible makes the promise: confess, and God forgives and makes you clean. The letter says Jesus already paid for it, so the promise holds the tenth time as surely as the first. It's for the morning after, never a reason for tonight. And shame never fixed anyone.
 
 ## What isn't a slip {-}
 
@@ -20,7 +20,7 @@ And don't let the fear of slipping become a new master.
 
 No, you're not back to zero. This book never counts days, so there's no zero to go back to. Your freedom was never a number.
 
-Picture a runner on a track with a row of hurdles. He clears hurdle after hurdle, then hits one and stumbles. He doesn't walk back to the start. He keeps running.
+Think of a runner on a track with a row of hurdles. He clears hurdle after hurdle, then hits one and stumbles. He doesn't walk back to the start. He keeps running.
 
 ![](images/illustrations/slip-hurdles-clipped-the-eleventh.png){.illustration width=80%}
 
@@ -30,7 +30,7 @@ If the slip was with a woman, there's one more thing. Sex with a woman who isn't
 
 Whatever it was, do three things, in this order.
 
-**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. A proverb in the Bible says a righteous man "falls seven times, and rises up again". It was written about trouble of every kind, but the point holds. He gets up. If you don't pray, say it plainly to a friend you trust. And if you're married, don't start a new secret. Tell your wife soon, plainly and whole, and let a pastor or counselor help with the rest.
+**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. Tell God, or tell a friend you trust, or both. A proverb in the Bible says a righteous man "falls seven times, and rises up again". It was written about trouble of every kind, but the point holds. He gets up. And if you're married, don't keep a new secret from your wife.
 
 **Then refuse the second one.** The fall is bad enough. What turns it into a month is the thought that shows up an hour later. "Well, I've ruined it now, so I may as well." That's a lie. One fall is a fall. A week of "may as well" is the trap.
 
@@ -44,7 +44,7 @@ Somewhere you started believing again that the habit had something in it for you
 
 Men online call it a relapse. That word turns one stupid act into an identity. What happened is smaller. You slipped.
 
-And now the Liar changes his act. He's where he's always been, out in the yard under your window. The slip was yours, not his. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old slob, new line.
+And now the Liar changes his act. He's where he's always been, out in the yard under your window. The slip was yours, not his. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old act, new line.
 
 ![](images/illustrations/slip-devil-changes-costume.png){.illustration width=80%}
 
@@ -62,9 +62,7 @@ Some men, often religious ones, get one snare all to themselves.
 
 A man follows this method and finds stopping easy. Then he feels guilty that it was easy. After all those years, surely it ought to cost something. So he sets about making it hard. He sulks. He punishes himself. He even half welcomes a fall, so he can feel truly wretched afterward.
 
-That's the same lie, dressed for church. Brooding isn't humility. If you're a Christian, you believe Jesus paid for your sins on the cross. You don't owe misery on top.
-
-The plain version holds for any man. Hating yourself never bought back one hour. Get up.
+That's the same lie, dressed for church. Brooding isn't humility, and it isn't payment. The Bible says the cross already paid, so you don't owe misery on top. Hating yourself never bought back one hour. Get up.
 
 ## If the struggle goes on {-}
 
@@ -73,6 +71,10 @@ Say you've followed all of it, and you're still struggling months later. That do
 If what you feel is darker than a bad day, and you think of harming yourself, put this book down and tell a doctor or a friend today. If you can't reach either one, call a crisis line or your local emergency number. That isn't the Little Monster, and no book is the right tool for it. People get through this, with help.
 
 That's everything you need for yourself. The last job is for somebody else.
+
+<!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST B1/B7): the wife now gets one pointing sentence ('don't keep a new secret from your wife'; The Locked Door holds the guidance); the two pray/don't-pray hinges in step one folded into 'Tell God, or tell a friend you trust, or both'; 'If you're a Christian ... The plain version holds' folded ('isn't payment. The cross already paid'); 'Picture' now 'Think of'. Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
+
+<!-- 2026-12-06 FINAL POLISH (Phase 1, second run): opening 'If you pray ... If you don't pray, know this much' hinges folded (the promise is the letter's, 'And shame never fixed anyone' kept for every reader); 'The cross already paid' now 'The Bible says the cross already paid' (the narrator doesn't speak as a believer); 'Same old slob' now 'Same old act' (B9). -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART NINE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I've ruined it now, so I may as well.' Kept, and absorbs the fear of failing and the 'still struggling' and dark-thoughts lines from Questions Men Ask, which vanishes as a chapter (feedback.html redirects here). One line for the anxious man: a stray thought, a dream or a glance is not a slip. No day counts. Parked: the epigraph, the prodigal's father here, the Catholic penance note, 'And what about sex?' from Questions Men Ask. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

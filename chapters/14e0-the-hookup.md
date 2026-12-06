@@ -34,9 +34,9 @@ A woman in your bed feels like far more than a plate carried up to the pest. So 
 
 **Before.** The app, the messages, the drinks. You spend your money and your charm on a woman you hope won't be there at breakfast.
 
-**During.** Be honest about where your head was. Half the time you were watching yourself. Was it going well? Was she comparing you? You were with a stranger, and you were performing for her.
+**During.** Where was your head? Half the time you were watching yourself. Was it going well? Was she comparing you? You were with a stranger, and you were performing for her.
 
-**The minute after.** That's the test of any pleasure. Where were you a minute after? Be honest. Often you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
+**The minute after.** That's the test of any pleasure. Where were you a minute after? Often you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
 
 **The morning.** One of you is already dressed. Nobody mentions next week. Then comes the gray drive home with the radio off. The phone is out again before lunch.
 
@@ -70,7 +70,7 @@ She may have been lied to as well, and by the same Liar under the window who tol
 
 If you slept with her and left, you may have added to what she's still carrying.
 
-There's forgiveness for that, as there is for any wrong. John, one of Jesus's closest friends, put it plainly: "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." If you pray, ask. If you don't, start here. Tell yourself the truth about those nights, and stop adding to them.
+There's forgiveness for that, as there is for any wrong. Ask for it, and tell yourself the truth about those nights. Then stop adding to them.
 
 ## The man who pays {-}
 
@@ -92,19 +92,13 @@ That one time isn't small. His wife was promised all of him, so once is the whol
 
 ![](images/illustrations/hookup-the-whole-promise.png){.illustration width=80%}
 
-If that's you, and it's still going on, end it today. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth. If you pray, ask God to forgive you. He doesn't turn away a man who admits what he did. If you don't pray, the truth still costs less than the secret.
+If that's you, and it's still going on, end it today. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth. God doesn't turn away a man who admits what he did, and the truth costs less than the secret.
 
-That means you tell your wife. Tell her plainly, and spare her the graphic details. Do it with a counselor or a pastor in the room if you can. Don't put it off.
-
-You tell her because she's owed the truth about her own marriage and her own health. You don't tell her to lighten your own guilt. Answer what she asks. If there was any physical contact, get tested. Then let her set the pace.
-
-If you think it could turn dangerous for either of you, see the counselor first, and plan it together.
+Get tested, and tell your wife the truth soon, with a counselor's help if you can.
 
 ## Tonight {-}
 
 Every night in this chapter had a woman in it. You made a choice about her each time. You can make a different one tonight.
-
-One question is left, and you've been circling it for a long time. Where exactly is the line?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'She's real, so it's not the same thing.' Merges The Hookup and The Collector and the Customer (the collector's buffet moved to The Chase). Parked: 'The old word for it', the test-before-you-sign paragraph (But I'm Going to Marry Her owns the test drive), the 2001 and 2012 studies, Louise Perry, the Thessalonians line, 'A real man gets as many women as he can'. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

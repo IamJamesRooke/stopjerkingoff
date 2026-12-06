@@ -1,5 +1,7 @@
 # Now {#now}
 
+<!-- 2026-12-06 FINAL POLISH (Phase 1, group job 7, FIXLIST E/B1/B8/B9): trimmed about a third. Matthew 6:34 now opens with 'Therefore' (WEB) and its reference is dropped for the ear. Cut: 'if you haven't said it yet, nothing is lost' (the reader has said it), the 'You could, right now' practice paragraph (the I-to-you test, told in full in Whose Voice Is That?), 'Your work gets all of you', the two believer/non-believer paragraphs folded into one with no hinge, 'and look at any woman without taking', 'You'll grow into that one day at a time', the 'What it was for' heading (its lines join 'Where the hours go'). 'One last look' now 'The house', 'Now look back at the house' now 'Think back to the house'; 'how hiding crowds out prayer' and 'You didn't win by force' cut; the house recap shortened. Kept: the couch payoff (phone face up), the phone charging in the kitchen, 'you know whose lips are moving', the blessing, 'Go in peace.' Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
+
 <!-- 2026-12-06 five-star run: round 1 (bJ-ch60-end). 'I could, just now' is now the Liar's 'you' line, widened to a match, a second look, an old scene; 'stay free' now 'be free'; a gentle line for the man who hasn't said his No; 'Spend them well' now 'They're yours to spend'; hours paragraph gets one small scene; a weighable reason beside 'made to know him'; 'a man can stop and still be small' now the cleared ground; 'credit line' (no author name) now 'say where it came from'; the button shortened; drawing now-today cut. Log in the run folder's CHANGES.md. -->
 
 <!-- 2026-12-06 five-star run: round 2 final (bJ-ch60-end). Matthew 6:34 placed with its reference; 'just now' now 'right now'; 'That word, you,' for the ear; 'old book' named as the Bible; 'You found that out when you put lust down' cut (assumed his No); magic button line cut (sent the reader back; parked). Log in the run folder's CHANGES.md. -->
@@ -16,9 +18,9 @@ The habit lived in two places, and neither one is here. It lived in the past: th
 
 A lifetime never arrives in one piece. It comes one ordinary day at a time. No man has ever had to be free on any day but this one.
 
-This isn't counting days. Your No was said once, for good. Only your living comes one day at a time. And if you haven't said it yet, nothing is lost. It's still one word, out loud, and it's still yours to say.
+This isn't counting days. Your No was said once, for good. Only your living comes one day at a time.
 
-Jesus put it this way, in a talk on a hillside about worrying over food and clothes (Matthew 6:34). "Don't be anxious for tomorrow, for tomorrow will be anxious for itself."
+Jesus put it this way, in a talk on a hillside about worrying over food and clothes. "Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself."
 
 Yesterday is over and done.
 
@@ -26,43 +28,31 @@ Tomorrow isn't yours yet.
 
 What you've been given is today.
 
-So practice one thing. Maybe this week a match lights up your phone, or a woman walks past, or an old scene drifts back. A thought comes with it: "You could, right now." A second later you'll catch it. That word, you, is the Liar's old line. You say nothing back. Then comes a small burst of gladness. The thought doesn't give orders anymore.
-
 Right now, this minute, you're free. You're breathing. That's all today asks. Tomorrow you'll stand on the same No.
 
 ## Where the hours go {-}
 
-You've got your hours back. The energy and the attention the habit used to swallow come back too. They're yours to spend.
-
-For any man that means the people in front of you. Your wife deserves the whole of you now, and she may need time. Your children get a father who isn't half elsewhere. When your daughter yells "Watch this!" from the end of the dock, you actually watch. Your friends get a man who calls back. Your work gets all of you, and so does the thing you always meant to build. No wife and no children? The list isn't any shorter. It starts with the friends you let drift.
+You've got your hours back, and the attention the habit used to swallow. Spend them on the people in front of you. Your wife deserves the whole of you now, and she may need time. Your children get a father who isn't half elsewhere. When your daughter yells "Watch this!" from the end of the dock, you actually watch. No wife and no children? The list isn't any shorter. It starts with the friends you let drift.
 
 ![](images/illustrations/now-the-people-in-front-of-you.png){.illustration width=80%}
 
-For a Christian, God comes before all of them. The Bible says you were made to know him. Any man who's hidden something knows how hiding crowds out prayer. A clear head finally has room for it. Pray like a man who's done hiding.
+The Bible puts God before all of them, and says you were made to know him. A clear head finally has room for prayer. Not sure anyone's listening? Read the Gospel of Mark, the shortest account of the life of Jesus. You can read it in an evening. Or pray once: "God, if you're there, show me." You've got nothing to lose.
 
-If you're not a believer, here's one honest suggestion, and then it's dropped. This book has leaned on an old book from start to finish. Parts of that book are nearly three thousand years old, and they describe men like you. Read the Gospel of Mark. It's the shortest of the four accounts of the life of Jesus, and you can read it in an evening. Or pray once, even if you aren't sure anyone's listening. "God, if you're there, show me." You've got nothing to lose.
-
-## What it was for {-}
-
-Stopping was never the whole point. It clears the ground. Something good still has to be built on it.
-
-The point was to become a man who wants the right things in the right order. A man who can love a woman without using her, and look at any woman without taking. A man with his strength back, spending it on something greater than himself. This is what you saved your grit for.
-
-You'll grow into that one day at a time, and you won't do it alone.
+Stopping was never the whole point. It clears the ground. The point was to become a man who wants the right things in the right order. A man who can love a woman without using her. A man with his strength back, spending it on something greater than himself. This is what you saved your grit for.
 
 ## Pass it on {-}
 
-This book is free to share. You may copy it, print it, translate it and hand it around without asking anyone. Just say where it came from, and share it on the same terms. This book grew out of a free online book called EasyPeasy, which was handed around the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
+This book is free to share. You may copy it, print it, translate it and hand it around without asking anyone. Just say where it came from, and share it on the same terms. It grew out of a free online book called EasyPeasy, which was handed around the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
 
 Send one man the book with one line: "This worked for me." The men who need it will read it in the dark, alone, the way you probably did.
 
 ![](images/illustrations/now-tell-one-man.png){.illustration width=80%}
 
-## One last look {-}
+## The house {-}
 
-Now look back at the house, one last time.
+Think back to the house one last time.
 
-The Little Monster never paid a day's rent. He banged, the Liar stood out in the yard and did the talking, and you carried the plate. You didn't win by force. You caught the Liar's lips moving, one lie at a time, and you put the plate down. Then you starved the pet and put him out the front door. He may bang on it and ring the phone for a while. Let it ring.
+The Little Monster never paid a day's rent. He banged, the Liar talked, and you carried the plate. You caught the Liar's lips moving, and you put the plate down. Then you starved the pet and put him out the front door. He may bang on it and ring the phone for a while. Let it ring.
 
 Open the windows. The pet's stink will fade.
 

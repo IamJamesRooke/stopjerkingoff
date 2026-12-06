@@ -12,37 +12,39 @@ You've said your No. Now you live as a free man. The telephone will still ring n
 
 ## The armchair {-}
 
-Picture yourself in an armchair, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate, and out in the yard the Liar is calling, "Go on, you could use one." For years you've jumped up and answered it. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
+Say you're sitting in an armchair, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate. And the Liar's back in the yard. He ran off when you said your No, but he's crept back with a fainter act, and he's still talking: "Go on, you could use one." For years you've jumped up and answered. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
 
 The telephone comes from Maxwell Maltz, a plastic surgeon who wrote a famous self-help book. He had a picture for this: a ringing telephone you don't have to answer.
 
 ![](images/illustrations/let-it-ring-armchair.png){.illustration width=80%}
 
-Notice two things.
+Two things about that.
 
-First, the ringing has no power. A bell is a noise in the air, and a noise can't lift a man out of a chair. It only moved you because you'd gotten in the habit of obeying it.
+First, the ringing has no power. It's a noise in the air, and a noise can't lift a man out of a chair. It only moved you because you'd gotten in the habit of obeying it.
 
 Second, not answering takes no effort. You're not wrestling the telephone. You're doing nothing, and doing it comfortably.
 
-Every cue you'll meet only sets the pet dialing again. The empty apartment. The photo in the feed. The match who texts at midnight. The hotel room on a work trip. The bad day. Let it ring. It will stop, usually sooner than you'd think.
+The old cues will still ring their bell. The empty apartment. The photo in the feed. The match who texts at midnight. The hotel room on a work trip. The bad day. The bell sets the pet off, and he starts dialing again. Let it ring. It will stop, usually sooner than you'd think.
 
 You know your hour. The shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A ring you saw coming is only a ring.
 
 ## Too easy {-}
 
-Some men who've thrown the pet out and lived happily for years let him back in. People assume such a man was still hooked. Not always. Stopping was so easy that he stopped taking the habit seriously. Then a voice drifted in from the yard, sounding just like his own: "You could allow yourself one now and then. If it goes badly, you know the way out." He never noticed the "you". He took it for his own idea.
+Some men throw the pet out, live happily for years, and then let him back in. People assume such a man was still hooked. Not always. Stopping was so easy that he stopped taking the habit seriously. Then one evening a voice drifted in from the yard: "You're so far past this. Have one, just to prove it's dead. If it goes badly, you know the way out." He never noticed the "you". He took it for his own idea.
 
-It doesn't work like that. Just once does not exist.
+Take a man who's been off heroin for a year. He's working, sleeping through the night, laughing again. One evening he thinks, *I could do one and walk away, just to prove it.* Anyone who loved him would grab his arm.
 
-Stopping was easy because you saw the pet had nothing to give. Feed him once, and you've told yourself he has something after all. Now you're a man who wants it again, and that man never found stopping easy.
+Nobody ever proved he was free of heroin by putting the needle back in. The test is the fall.
 
-You know him. You were him for years, with rules like "only on weekends" and "only this once". How long did it ever hold?
+Just once does not exist.
 
-So keep one answer for life, however long you've been free, and it costs no grit: No. Not once, for any reason. Not on a lonely night, not "to help me sleep", not "just to see".
+Stopping was easy because you saw the pet had nothing to give. Feed him once, and you've told yourself he has something after all. He's back in, banging again, and you're a man who wants it. That man never found stopping easy. You know him. You were him for years, with rules like "only on weekends" and "only this once". How long did it ever hold?
 
-Years from now, on some quiet evening while you're drying a dish, an old thought may drift past. Nothing's there. It's only the memory of a call. Notice it, smile, and don't pick up.
+![](images/illustrations/revelation-back-at-the-top-of-the-stairs.png){.illustration width=80%}
 
-![](images/illustrations/ring-drying-dish.png){.illustration width=80%}
+The idea that you're the one man who can have a little is the Liar flattering you. Swallow it, and it's pride. An old proverb from the Bible has it right. "Pride goes before destruction, and an arrogant spirit before a fall." Anyone who's watched it happen to a friend knows it's true.
+
+So keep one answer for life, however long you've been free, and it costs no grit: No. Not once, for any reason. Not on a lonely night, not "to help me sleep", not "just to see if I've beaten it". That isn't a vow you strain to keep. A man who's seen the habit for what it is doesn't need to find out. Neither does a man who still feels a pull some days. A pull isn't a doubt.
 
 ## If you've already picked up {-}
 
@@ -50,27 +52,35 @@ Say you catch yourself halfway in. You're mid-scroll, or mid-swipe, or at the sc
 
 You don't need a fight. Hang up first. Close it, put the phone down, take your hand away, and leave the room. Give it a minute. An itch you don't scratch starts to fade on its own.
 
-And if you went all the way? That was a slip, not a plan. Your No still stands, and you don't start over. If you pray, tell God plainly; he promised to forgive. You carried one plate. Put it down, and don't carry another.
+And if you went all the way? That was a slip, not a plan. Your No still stands, and you don't start over. You carried one plate. Put it down, and don't carry another.
 
-## Already free {-}
+## Don't wait for the feeling {-}
 
-Don't wait to become a free man. Think about the man who never had the habit. He isn't different because he resists. He doesn't want it. You started being him when you saw there was nothing to want, and said your No.
+Some men, a while after they stop, have a moment when they simply know they're free. The morning feels clean. It often comes in one of the old danger spots, a sleepless night or the evening after a fight. They get to the far side and realize the thought never crossed their mind.
 
-Don't make stopping your whole story, either. The habit was a pest in the back room. It was never the story of your life. Whenever the thought of it crosses your mind, tomorrow or in forty years, be glad. You're free.
+That moment has an opposite danger. A man sits waiting for it.
 
-## Now tell them {-}
+Plenty of men never get one. They just notice one day that it's been quiet for a while. For others it comes on like a dawn, by degrees, and they can never name the day. The slow kind is no less free.
 
-One more thing, and it's a kind one. A free man stops hiding.
+So don't sit up nights waiting for a sign. You were free when you said your No, not when the feeling came. The feeling is only the news arriving.
 
-Sometime in the first week or so, tell one person you trust, plainly, as news. "This had me for years. It's over. I wanted one person to know." You're not asking him to watch you.
+Think about the man who never had the habit. He isn't different because he resists. He doesn't want it. You started being him the minute you saw there was nothing to want.
 
-If you have a wife, tell her too, and soon. Tell her yourself, and tell her the whole of it: what it was, and for how long. Spare her the details unless she asks, and answer what she asks. Don't bring it to her as a victory. To her it may be a betrayal, so let her set the pace. Telling her will hurt. It's also the only ground trust can grow back on. If there was another woman, or any risk to your wife's health, see a doctor this week. Then see a pastor or a counselor about how to tell her. How, not whether.
+Don't make stopping your whole story, either. The habit was a pest in the back room, never the story of your life. Years from now, on some quiet evening while you're drying a dish, an old thought may drift past. It's only the memory of a call. Smile, and be glad. You're free.
 
-If you share a bed with a woman you haven't married, tell her today, plainly and kindly. It changes her life as well as yours. The No is to the bed, not to her.
+![](images/illustrations/ring-drying-dish.png){.illustration width=80%}
 
-Nobody else needs to be told, unless you've hurt them.
+## Tell one person {-}
 
-The telephone isn't all you'll hear. Some nights the voice from the yard comes with it, and it sounds exactly like yours.
+One more thing, and it's a kind one. A free man stops hiding. Sometime in the first week or so, tell one person you trust, plainly, as news. "This had me for years. It's over. I wanted one person to know." You're not asking him to watch you.
+
+If you're married, your wife comes first, and she should hear the whole of it from you, soon. If you share a bed with a woman you haven't married, tell her today, plainly and kindly. The No is to the bed, not to her. Nobody else needs to be told, unless you've hurt them.
+
+The telephone isn't all you'll hear. Some nights a voice comes with it, and you'd swear it was your own.
+
+<!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST A2): MERGED with Never Test It (27-the-moment-of-revelation.md, now comments only; its notes stay there). 'Free for years, then just once' is told once, here ('Too easy'), with the Never Test It lie folded into the Liar's line ('Have one, just to prove it's dead'). Kept: the armchair telephone, 'Hang up first', the heroin line, the pride proverb, 'Don't wait for the feeling', the dawn by degrees. Cut: the bird out of the fowler's snare (Psalm 124; the dawn kept instead), the moment-the-broken-snare drawing, the couch-and-phone scene (its payoff lives in Now), the long wife script (one pointing sentence now). The Liar's return to the yard after The Final Step said once in the armchair; the telephone is the pet after the No, the bell is the cue. Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
+
+<!-- 2026-12-06 FINAL POLISH (Phase 1, second run): merge checked and kept; 'You don't need faith to have watched that happen' (hinge) now 'Anyone who's watched it happen to a friend knows it's true'. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART NINE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'One now and then won't hurt. I know the way out.' The first half of the old chapter. Holds the part header 'A Free Man'. 'Who needs to know' moved to The Locked Door and is restated here in a few lines for the day after the No. Parked: the four answers recap, the long wife section (its substance is in The Locked Door), the testing advice after paid sex. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

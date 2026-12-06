@@ -1,5 +1,7 @@
 # Afterword: For Parents, Pastors and Everyone Else {- #afterword-parents-pastors}
 
+<!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST B2/B4/B8/D): 'The apostle Paul ... (Ephesians 6:4)' now 'Paul wrote to fathers:' (named, reference dropped for the ear; verse unchanged); the pest-and-slob portrait (word for word the first Afterword's) now 'with its pest and its Liar'; the prodigal son named in one clause, not retold; the note to women no longer re-glosses the Little Monster and the Liar. Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
+
 <!-- 2026-12-06 five-star run: round 1 (bJ-ch60-end). The ten-minute version now names the pest and the slob; desire given a plain reason; 'most men' now 'many men'; the range widened once (the feed, short videos, the chat with a stranger); 'abandoned' now 'left alone with it'; the FBI sentence split, with a calm line after it; 'so-called girl' for the ear; 'survive the embarrassment' now 'the awkward minute is worth it'; the father running down the road (Luke 15) for the grown son; 'only keeps score'; 'aim past behavior at what he believes it gives him'; the women's comment-thread claim softened; 'the church told them nothing' now 'too many churches'; 'I gave that up' (the book's enemy phrase) now 'I'm done with that'; drawing parents-his-fathers-story cut (it split the list and repeated father-son-talk). Log in the run folder's CHANGES.md. -->
 
 <!-- 2026-12-06 five-star run: round 2 final (bJ-ch60-end). 'Most men' now 'Many men'; Ephesians 6:4 referenced; desire bullet split for the ear; 'Don't spy, and don't explode'; the picture-stranger bullet tightened, deaths no longer the last word before the instruction. Log in the run folder's CHANGES.md. -->
@@ -10,7 +12,7 @@ This part is for the rest of the people beside him: parents, pastors and priests
 
 Many men in the trap fell in as boys, alone, with nobody explaining anything. In a 2022 survey of American teenagers by Common Sense Media, the average age when they first saw porn was twelve, and some were ten or younger. That's the age to think about, earlier than you'd like.
 
-Don't condemn your son. Shame a boy and you teach him two things: that he's disgusting, and that he must hide better. Secrecy and self-loathing are what keep the habit alive. The apostle Paul wrote to fathers (Ephesians 6:4): "You fathers, don't provoke your children to wrath, but nurture them in the discipline and instruction of the Lord." Both halves count. Don't provoke him. Do teach him.
+Don't condemn your son. Shame a boy and you teach him two things: that he's disgusting, and that he must hide better. Secrecy and self-loathing are what keep the habit alive. Paul wrote to fathers: "You fathers, don't provoke your children to wrath, but nurture them in the discipline and instruction of the Lord." Both halves count. Don't provoke him. Do teach him.
 
 The alternative to condemning isn't silence. Silence is how most men got here. The alternative is an explanation, given calmly, by someone who isn't shocked.
 
@@ -19,7 +21,7 @@ The alternative to condemning isn't silence. Silence is how most men got here. T
 Fathers, a few suggestions.
 
 - **Speak before the world does.** Be the first voice your son hears on sex and on porn, before a screen gets to him. If you wait until you've caught him, you're already late, and the first talk turns into a trial.
-- **Tell him the truth about the trap.** Tell him desire is good and God-made, the pull that one day draws a man to a wife. Tell him this habit hijacks it, promises relief and delivers an itch. Tell him many men who talk about it honestly wish they'd never started. This book is the long version: a scrawny pest upstairs who bangs for his dinner, and a slob under the window who does the talking. Give him the ten-minute one.
+- **Tell him the truth about the trap.** Tell him desire is good and God-made, the pull that one day draws a man to a wife. Tell him this habit hijacks it, promises relief and delivers an itch. Tell him many men who talk about it honestly wish they'd never started. This book is the long version, with its pest and its Liar. Give him the ten-minute one.
 - **Tell him your own story,** as much of it as is fitting. Nothing takes the shame out of a boy faster than finding out his father's been there and gotten out.
 - **Don't spy, and don't explode.** If you find something, wait a day. Then talk to him the way you wish someone had talked to you.
 - **Use ordinary sense about screens.** Blocking software alone doesn't free a man. And porn is only one door: the endless feed, the short videos and the chat with a stranger pull the same way. A twelve-year-old alone with a screen behind a shut bedroom door isn't being trusted. He's been left alone with it. Phones out of bedrooms at night is plain parenting, and a good rule for the adults too.
@@ -30,7 +32,7 @@ If you're a mother raising a son without his father, you can say most of this yo
 
 Daughters are caught in this too. Nearly all of it holds for a daughter, and her mother may be the one to say it.
 
-And if your son's already grown and already caught, don't lecture him. He's not a child to be managed. He's a man who needs to hear that a way out exists. Jesus told of a runaway son whose father saw him far off and ran down the road to meet him. Be that father.
+And if your son's already grown and already caught, don't lecture him. He's not a child to be managed. He's a man who needs to hear that a way out exists. Be the prodigal son's father, who saw him far off and ran down the road to meet him.
 
 ## To pastors and priests {-}
 
@@ -52,7 +54,7 @@ This book is no replacement for you. It clears away the lies so a man can hear w
 
 This book is addressed to men, but the trap doesn't check who walks in. Plenty of women write about this struggle too.
 
-If you're a woman reading for yourself, nearly everything in this book applies. The Little Monster, this book's name for the craving, is the same itch. The Liar, the voice that excuses it, tells the same lies, with one or two written for women. The Liar says it's empowering. He says it's self-care. Change the pronouns and read the book from the start. You aren't strange, and the door out is the one men use.
+If you're a woman reading for yourself, nearly everything in this book applies. The Little Monster is the same itch. The Liar tells the same lies, with one or two written for women. The Liar says it's empowering. He says it's self-care. Change the pronouns and read the book from the start. You aren't strange, and the door out is the one men use.
 
 ## Help end the silence {-}
 

@@ -28,7 +28,7 @@ Then when will you stop?
 
 You've been asking that last question since the day you found you couldn't leave it alone. The answer was always some better week.
 
-Stopping won't be easier next year. It'll be the same job, and you'll have paid another year for it. Don't count on waking up one morning to find you've simply lost interest.
+Stopping won't be easier next year. You'll only have paid another year for it. Don't count on waking up one morning to find you've simply lost interest.
 
 ## "Not tonight, anyway" {-}
 
@@ -38,9 +38,9 @@ Some night while you read this book, the Little Monster may start banging and yo
 
 A door-to-door salesman hears "no" and crosses your house off his list. He hears "not today" and writes down when to come back. To him, "not today" is almost as good as a yes.
 
-The Liar works like that salesman, from under your window. He can lose tonight and not mind, so long as the question stays open. He only needs one yes. You'd need a fresh no every night until you die, and that's willpower for life.
+The Liar works like that salesman. He can lose tonight and not mind, so long as the question stays open. He only needs one yes. You'd need a fresh no every night until you die, and that's willpower for life.
 
-Don't try to answer it yet. One plain No, said out loud at the final step, closes the question for good. Until then, when you hear yourself say "not tonight, anyway", listen for who's writing it down.
+Don't try to answer it yet. One plain No, said out loud, closes the question for good. Until then, when you hear yourself say "not tonight, anyway", listen for who's writing it down.
 
 ## No date to pick {-}
 

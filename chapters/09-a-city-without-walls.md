@@ -14,33 +14,23 @@ Three thousand years ago a king thought his roof was private too.
 
 ## The king and his soldier {-}
 
-The king was David of Israel. He'd been a soldier long before he wore a crown. One spring he sent his army to war and stayed home. One evening he walked on the palace roof and saw a woman bathing. He asked who she was.
+The king was David of Israel. One spring he sent his army to war and stayed home. One evening he walked on the palace roof and saw a woman bathing. She was the wife of Uriah, one of his own picked fighters. That night Uriah was at the front, fighting David's war.
 
-The answer should have ended it. She was the wife of Uriah.
+David sent for her anyway and slept with her. She was his subject, and he was the king. Some weeks later she sent word: "I am with child."
 
-David knew that name. Uriah was one of his own picked fighters, on the short list of his best. That night Uriah was at the front, fighting David's war.
-
-David sent for her anyway and slept with her. She was his subject, and he was the king. Some weeks later she sent him a message: "I am with child."
-
-So David called Uriah home. He wanted Uriah to spend a night with his own wife, so the child would pass as Uriah's. Uriah wouldn't go. He slept at the palace door with the servants. The whole army was living in tents, he said. "Shall I then go into my house to eat and to drink, and to lie with my wife? As you live, and as your soul lives, I will not do this thing!"
+So David called Uriah home, hoping the child would pass as his. Uriah wouldn't sleep in his own house while the army slept in tents. He slept at the palace door with the servants.
 
 ![](images/illustrations/city-uriah-at-the-door.png){.illustration width=80%}
 
-In the morning David wrote to his general. Put Uriah where the fighting is hottest, it said, then pull back and leave him there to die. He gave the letter to Uriah to carry. The man walked back to the war carrying the order for his own death.
+So David sent him back to the war with a letter for the general. Put Uriah where the fighting is hottest, it said, and leave him there. Uriah carried the order for his own death. He died under a city wall, and David married the widow.
 
-Uriah died under a city wall, and other soldiers died with him. David married the widow.
+It stayed hidden until a prophet named Nathan told the king a story. A rich man had taken a poor man's one little lamb. David was furious and said the man deserved to die. Nathan answered, "You are the man."
 
-It stayed hidden until a prophet named Nathan came to the king with a story. A rich man with many flocks had taken a poor man's one little lamb and cooked it for a guest. David was furious. He said the man deserved to die. Nathan answered, "You are the man."
-
-David didn't argue. He admitted he'd sinned against God, and Nathan told him God had taken his sin away.
-
-He was forgiven. But the harm was already loose, and it ran on. The Bible says the child died as part of God's judgment on what David did. Nathan warned that the sword would never leave his house. His own sons turned on each other, and on him. Forgiveness didn't put Uriah back. Whatever you make of the judgment, it's no forecast for your family. The plain part holds. A man's secret lands on people who never chose it.
+David didn't argue. He admitted his sin, and Nathan told him God had taken it away. He was forgiven, but the harm ran on. The Bible says the child died as part of God's judgment on what David did. His own sons turned on each other, and on him. Forgiveness didn't put Uriah back. Whatever you make of the judgment, it's no forecast for your family. The plain part holds. A man's secret lands on people who never chose it.
 
 ## The box leaks {-}
 
-Look at what was in David's box. It started with one long look from a roof, a look he didn't turn away from. He'd have told you it touched nothing else.
-
-It touched a marriage, then a soldier's loyalty, then a letter. A soldier trusts his king with his life. David had Uriah killed to keep a secret.
+David's box started with one long look from a roof, a look he didn't turn away from. He'd have told you it touched nothing else. It touched a marriage, a soldier's loyalty, and a letter that killed a man.
 
 Your box leaks too. Every session is practice at getting your own way, at your own speed, answering to nobody. No marriage and no friendship runs on that schedule.
 
@@ -58,7 +48,7 @@ Count your promises.
 
 You meant every one. Meaning it was never the problem.
 
-And look what keeps beating you. Not some huge beast. A Little Monster the size of a house cat, up in the back room. The little pest can't even talk. All he does is bang. Then a voice from under your window says, "Just tonight," and it sounds like you. The Liar wrote that line. You signed it.
+And what keeps beating you? Not some huge beast. A Little Monster the size of a house cat, up in the back room. The little pest can't even talk. All he does is bang. Then a voice from under your window says, "Just tonight," and it sounds like you. The Liar wrote that line. You signed it.
 
 ![](images/illustrations/trusted-cat-sized-monster.png){.illustration width=80%}
 
@@ -113,3 +103,5 @@ You've seen the bill now. So why has no bill ever made you stop?
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): MAP: 'look who did this to you... Be annoyed at the right party' blamed the pet (who only bangs) and, four lines after 'you broke every one', handed the reader an excuse. Now 'look what you've been losing to': the cat-sized pest who can't talk, and the old liar under the window who wrote every 'just this once'; 'He wrote it. You signed it.' keeps the blame guard. This is the chapter's one touch of the ventriloquist, and 'the old liar' serves the skeptic. 'Something inside quietly answers' (a second inner voice the map doesn't have) is now the man's own knowledge: 'You know the man who's talking.' SCRIPTURE FACTS: 'stood beside him for years' is not in the text (2 Samuel 23:39 lists Uriah among David's picked men); 'the next night' and 'slept at the door again' loosened to match 11:12-13; 'a friendship' is now 'a soldier's loyalty'. Pronouns in the Uriah plan named. The child: forgiveness and the harm that ran on are now said apart, so the line serves the leak and not a threat. WALLS trimmed: 'In Solomon's day a city's wall was the city...' and 'Solomon doesn't call that man wicked. He calls him defenseless' parked (the second handed a man 'I can't help it'); the proverb is turned around once for the ear; 'Yours won't go up by straining' sat under Nehemiah's men, who strained, so the contrast is now said ('His men hauled stone. You won't have to... talked down, one lie at a time'). 'Bounced check' explained in place. LEFT FOR JAMES: 'the LORD' against the WEB's 'Yahweh' in 2 Samuel 12:13. Log in editorial/devil-merge/review/r1/p4-EDIT.md. -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 12: the text now says what 2 Samuel 12 says: 'The Bible says the child died as part of the LORD's judgment on what David did.' The plain reason kept beside it for the skeptic: 'Whatever you make of the judgment, the plain part holds. A man's secret lands on people who never chose it.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-06 PHASE 1 (ch24-33 editor): David halved (Uriah's speech, the general's letter detail, the 'sword never leave his house' line and the box-section retelling cut; the child's death per James's Decision 12 kept); 'Look at' x2 cut. Kept: 'There was never a box', the bounced check, 'Walls go back up', and the group's one 'The Liar wrote that line. You signed it.' (FIXLIST B3 keeps ch25). Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
