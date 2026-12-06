@@ -40,6 +40,8 @@ Listen to who asks, "What am I giving up?" It can't be the Little Monster. He on
 
 The words started with the Liar. You've repeated his line so often it feels like your own.
 
+![](images/illustrations/liar-says-its-mine.png){.illustration width=80%}
+
 "Giving up" is the Liar's lie in two words. It sneaks in a sacrifice, and there's no sacrifice here. So this book drops the phrase. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
 
 ## "But I'd be giving up sex" {-}

@@ -66,6 +66,8 @@ Listen for how fast your answer comes. If the answer was no, you knew what the n
 
 She may have been lied to as well, and by the same Liar who told you it was only a little fun. Maybe nobody told her how the morning would feel, or treated her as worth staying for.
 
+![](images/illustrations/liar-says-shes-real.png){.illustration width=80%}
+
 If you slept with her and left, you may have added to what she's still carrying.
 
 There's forgiveness for that, as there is for any wrong. Ask for it. Then tell yourself the truth about those nights, and stop adding to them. A wrong you've owned and turned from stops running your life.

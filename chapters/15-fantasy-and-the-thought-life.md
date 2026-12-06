@@ -20,6 +20,8 @@ Then her. A woman you sort of knew back in high school, posing in a bathroom mir
 
 The Liar clears his throat. *Go on. You're only looking. Looking is free.* And you know what happens next. The second look. The zoom. Then you carry the plate up to the Little Monster. Or you go to bed proud of yourself and wide awake.
 
+![](images/illustrations/liar-says-looking-is-free.png){.illustration width=80%}
+
 ## Crumbs are still a meal {-}
 
 The Little Monster doesn't care where his food comes from. Scraps feed him as well as a banquet.

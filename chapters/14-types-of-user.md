@@ -44,6 +44,8 @@ Every man in the trap is feeding the same Little Monster, and the way out is the
 
 Every "at least" is a room you haven't looked into yet. Shut one room on the Little Monster, and he doesn't leave the house. He picks up his blanket and moves down the hall.
 
+![](images/illustrations/liar-says-at-least-not-him.png){.illustration width=80%}
+
 There's only one way to shut a door. You look inside and see there's nothing in the room you want.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'At least I'm not him.' Trimmed. Holds the part header, now 'Down the Hall'. Parked: the epigraph (the prayer is quoted in place), the three things to keep in view, the toast speech (I Could Stop Any Time owns it), the four brakes (kept as two sentences), five men of the twelve-man line-up, 'One hit, three strengths' and the forum letters PMO and MO. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->

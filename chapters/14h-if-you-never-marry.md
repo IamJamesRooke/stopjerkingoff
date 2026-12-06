@@ -8,6 +8,8 @@
 
 That one doesn't feel like an excuse. It feels like honesty. That's why the Liar likes it best. So take it apart honestly, and start with the part that's true.
 
+![](images/illustrations/liar-says-the-screen-is-your-share.png){.illustration width=80%}
+
 ## The part that's true {-}
 
 On the dating apps, a few men get most of the attention, and most men get very little. One big dating site, OkCupid, checked its own numbers in 2009. The best-looking men got eleven times the messages of the plainest. If you're in the second group, you're not imagining it, and it isn't all your fault.

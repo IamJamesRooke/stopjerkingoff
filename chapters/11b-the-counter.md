@@ -16,6 +16,8 @@ His whole plan fits in one sentence. Hold out long enough, and the wanting stops
 
 How long is long enough?
 
+![](images/illustrations/liar-says-dont-break-the-streak.png){.illustration width=80%}
+
 ## Nobody tells you {-}
 
 Pass a driving test, and you know the moment you've passed. The examiner tells you. When you're holding out, nobody tells you. So the man counts.

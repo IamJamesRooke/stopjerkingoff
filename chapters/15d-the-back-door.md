@@ -8,6 +8,8 @@ A man says it like this. "I'm jerking off, but at least I'm not watching porn."
 
 Listen to that sentence. Nobody says "at least" about a thing he's proud of. He says it about a thing he's defending.
 
+![](images/illustrations/liar-says-the-hand-is-natural.png){.illustration width=80%}
+
 What changed in the back room upstairs? Nothing. The Little Monster, your own craving, got his dinner. The pest can't tell a banquet from a sandwich, and he'll bang just as loud tomorrow.
 
 ## The film {-}

@@ -10,6 +10,8 @@
 
 The women are real. The question is what a man is talking to them for, by text or across a room.
 
+![](images/illustrations/liar-says-real-women-now.png){.illustration width=80%}
+
 ## Shopping {-}
 
 You've seen him at the party. He walks in and goes straight to the women. He buys a round, and every glass goes to a woman. Ask him why, and he says, "I'm only being friendly."

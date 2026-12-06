@@ -36,6 +36,8 @@ You could draw the line somewhere easier. Most men do. Every easier line shuts s
 
 A man with one room left is nowhere near free.
 
+![](images/illustrations/liar-says-draw-your-own-line.png){.illustration width=80%}
+
 ## The line that leaves no room {-}
 
 Only one line leaves the Little Monster no room, and it's very old. You don't have to agree yet. Just hear where the line is. Sex belongs with your wife, the woman you've promised to keep.
