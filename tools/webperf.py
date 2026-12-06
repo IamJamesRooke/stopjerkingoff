@@ -98,18 +98,16 @@ def _ver(rel):
     return "?v=" + hashlib.md5(f.read_bytes()).hexdigest()[:8] if f.exists() else ""
 COVER_V = _ver("images/cover.png")
 SCENE_V = _ver("images/cover-scene.png")
-# small cover beside the phone hero's Start button, so a visitor sees it is a real book
-thumb = webp("images/cover.png", 160, 80, dst=book / "images/cover-thumb.webp") if Image is not None else None
 
-# Phones get the cover's picture without its lettering (the title is set in big
-# HTML type above it instead), because the cover's small words can't be read at phone size.
+# The homepage shows the cover's picture without its lettering: the headline beside it
+# already says the subtitle, and the full cover would say it a second time.
 scene = None
 # site/cover/cover_art.py also draws the cover with no lettering; images/cover-scene.png is that
 # picture from the chimney down (44% of the cover's height), so nothing needs painting out.
 if Image is not None and (book / "images/cover-scene.png").exists():
     with Image.open(book / "images/cover-scene.png") as im:
         crop = im.convert("RGB")
-        w = 960; h = round(crop.height * w / crop.width)
+        w = 1200; h = round(crop.height * w / crop.width)
         crop.resize((w, h), Image.LANCZOS).save(book / "images/hero-scene.webp", "WEBP", quality=80, method=4)
         scene = ("images/hero-scene.webp", w, h)
 
@@ -121,15 +119,15 @@ def fix_img(m, state):
     if not src:
         return tag
     path = src.group(1)
-    if "hero-thumb" in tag:
-        return tag.replace(src.group(0), f'src="{thumb[0]}{COVER_V}"', 1) if thumb else tag
     if 'class="home-cover"' in tag or "home-cover" in tag:
-        if cover:
-            tag = tag.replace(src.group(0), f'src="{cover[0]}{COVER_V}"', 1)
-            tag = tag.replace("<img", '<img fetchpriority="high"', 1)
         if scene:
-            tag = (f'<picture class="home-cover-pic"><source media="(max-width: 700px)" srcset="{scene[0]}{SCENE_V}" '
-                   f'width="{scene[1]}" height="{scene[2]}" />{tag}</picture>')
+            tag = tag.replace(src.group(0), f'src="{scene[0]}{SCENE_V}"', 1)
+            tag = re.sub(r'width="\d+"', f'width="{scene[1]}"', tag, count=1)
+            tag = re.sub(r'height="\d+"', f'height="{scene[2]}"', tag, count=1)
+            tag = re.sub(r'alt="[^"]*"', 'alt="A man kicks the Little Monster out of his front door into the night, while the Liar runs off down the path."', tag, count=1)
+        elif cover:
+            tag = tag.replace(src.group(0), f'src="{cover[0]}{COVER_V}"', 1)
+        tag = tag.replace("<img", '<img fetchpriority="high"', 1)
         return tag
     name = path.rsplit("/", 1)[-1]
     if name in ALT and re.search(r'\balt=""', tag):

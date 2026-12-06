@@ -222,21 +222,18 @@ body:has(.next-card) .pager-next { visibility: hidden; }
 
 /* ---- homepage hero ---- */
 .home-hero { display: flex; align-items: center; justify-content: center; gap: 3em; min-height: calc(100svh - 160px); margin: 12px 0 2em; }
-.hero-cover { flex: 0 0 auto; }
-.hero-cover picture { display: block; }
-.home-hero img.home-cover { display: block; width: min(clamp(280px, 34vw, 460px), calc((100svh - 110px) * 0.625)); height: auto; border-radius: 8px; box-shadow: var(--shadow); }
-.hero-title, .hero-kick { display: none; }
+.hero-cover { flex: 0 1 auto; }
+/* the cover's picture without its lettering: the headline already says the words */
+.home-hero img.home-cover { display: block; width: min(clamp(300px, 40vw, 520px), calc((100svh - 140px) * 1.116)); height: auto; border-radius: 14px; box-shadow: var(--shadow); }
 .hero-text { flex: 0 1 28em; order: -1; }
-.home-hero p.hero-k { font: 800 0.62em var(--ui); letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.9em; }
-.home-hero p.hero-head { font-family: Anton, Impact, "Arial Narrow", sans-serif; text-transform: uppercase; font-size: clamp(2.1em, 4.2vw, 3.3em); line-height: 1.04; letter-spacing: 0.01em; color: var(--head); margin: 0 0 0.45em; }
-.hero-head span { color: #6FA82E; }
-[data-theme="night"] .hero-head span, :root:not([data-theme]) .hero-head span { color: #A8DE4A; }
-.home-hero p.hero-from { font: 0.78em var(--ui); color: var(--muted); margin: 0 0 0.5em; }
-.hero-from .liar { color: #E0483D; font-weight: 700; } .hero-from .mon { color: #5E9A22; font-weight: 700; }
-[data-theme="night"] .hero-from .liar, :root:not([data-theme]) .hero-from .liar { color: #FF5A4E; }
-[data-theme="night"] .hero-from .mon, :root:not([data-theme]) .hero-from .mon { color: #A8DE4A; }
 .home-hero p { text-indent: 0; }
-.home-hero p.hero-line { font-style: italic; font-size: 1.05em; line-height: 1.3; margin: 0 0 0.6em; color: var(--head); }
+.home-hero p.hero-name { font-family: Anton, Impact, "Arial Narrow", sans-serif; text-transform: uppercase; font-size: clamp(2.3em, 4.6vw, 3.6em); line-height: 1.02; letter-spacing: 0.01em; color: var(--head); margin: 0 0 0.35em; }
+.hero-name .and { font: italic 600 0.5em var(--read); text-transform: none; color: var(--accent); }
+.hero-name .liar { color: #E0483D; } .hero-name .mon { display: block; color: #5E9A22; }
+[data-theme="night"] .hero-name .liar, :root:not([data-theme]) .hero-name .liar { color: #FF5A4E; }
+[data-theme="night"] .hero-name .mon, :root:not([data-theme]) .hero-name .mon { color: #A8DE4A; }
+.home-hero p.hero-head { font: 600 1.15em/1.3 var(--read); color: var(--head); margin: 0 0 0.8em; max-width: 22em; }
+.home-hero p.hero-tag { font: 800 0.95em var(--ui); color: var(--head); margin: 0 0 0.9em; }
 .home-hero p.hero-facts { color: var(--muted); font: 0.8em var(--ui); margin: 0 0 1.3em; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.6em; margin: 0 0 1em; }
 .hero-start, .hero-continue { display: inline-block; padding: 0.7em 1.5em; border-radius: 10px; font: 700 0.9em var(--ui); text-decoration: none; }
@@ -244,34 +241,22 @@ body:has(.next-card) .pager-next { visibility: hidden; }
 .hero-continue { border: 1px solid var(--accent); color: var(--accent); }
 .hero-continue[hidden] { display: none; }
 .home-hero p.hero-downloads { color: var(--muted); font: 0.8em/1.5 var(--ui); margin: 0; }
-.home-hero p.hero-tag { font: 800 0.95em var(--ui); color: var(--head); margin: 0 0 0.9em; }
-.hero-book { display: none; }
 .home-hero p.hero-privacy { color: var(--muted); font: 0.72em/1.5 var(--ui); margin: 1.1em 0 0; }
 .forget-place { padding: 0; border: 0; background: none; color: inherit; text-decoration: underline; cursor: pointer; }
 .forget-place[hidden] { display: none; }
 @media (min-width: 1000px) {
-  body.home .page-inner { max-width: 1000px; }
+  body.home .page-inner { max-width: 1060px; }
   body.home .normal > *:not(.home-hero):not(#header) { max-width: 656px; margin-left: auto; margin-right: auto; }
 }
 @media (max-width: 700px) {
-  /* Phones: the cover fills the screen edge to edge, its words set in big type so they can be read. */
-  .home-hero { flex-direction: column; text-align: center; gap: 1.1em; min-height: 0; margin: -4px -18px 0; }
-  .hero-cover { width: 100%; background: linear-gradient(#121937, #1c2753); padding-top: 26px; overflow: hidden; }
-  .hero-cover .hero-title, .hero-cover .hero-kick { display: none; margin: 0; padding: 0 12px; text-indent: 0; color: #FFF7E8; }
-  .hero-title { font-family: Anton, Impact, "Arial Narrow", sans-serif; text-transform: uppercase; line-height: 0.92; text-shadow: 0 3px 0 rgba(0,0,0,.3); letter-spacing: 0.01em; }
-  .hero-title .t1 { display: block; font-size: min(20vw, 96px); }
-  .hero-title .liar { color: #FF5A4E; }
-  .hero-title .t-and { display: block; font: italic 600 min(6.4vw, 30px)/1 var(--read); text-transform: none; color: #FFD23F; margin: 0.3em 0 0.35em; text-shadow: none; }
-  .hero-title .t2 { display: block; font-size: min(14.6vw, 70px); color: #A8DE4A; }
-  .hero-cover .hero-kick { font: italic 600 min(5.6vw, 26px)/1.3 var(--read); margin: 0.75em auto 0; max-width: 17em; color: #FFF7E8; }
-  .home-hero img.home-cover { width: 100%; max-width: none; border-radius: 0; box-shadow: none; margin-top: 6px; -webkit-mask-image: linear-gradient(transparent, #000 4%); mask-image: linear-gradient(transparent, #000 4%); }
+  /* Phones: words first, then the picture edge to edge under them. */
+  .home-hero { flex-direction: column; text-align: center; gap: 1.4em; min-height: 0; margin: -4px -18px 0; }
+  .hero-cover { width: 100%; }
+  .home-hero img.home-cover { width: 100%; border-radius: 0; box-shadow: none; }
   .hero-text { flex: none; padding: 22px 20px 0; }
-  .home-hero p.hero-head { font-size: min(10vw, 2.4em); }
-  .hero-cover { padding-top: 0; }
+  .home-hero p.hero-name { font-size: min(13vw, 3em); }
+  .home-hero p.hero-head { font-size: 1.05em; margin-left: auto; margin-right: auto; }
   .hero-actions { justify-content: center; align-items: center; gap: 0.9em; }
-  .hero-book { display: block; line-height: 0; }
-  .hero-thumb { width: 52px; height: auto; border-radius: 3px; box-shadow: 0 3px 10px rgba(0,0,0,.45); transform: rotate(-4deg); }
-  .home-hero p.hero-line { font-size: 0.86em; line-height: 1.28; margin-bottom: 0.45em; }
   .home-hero p.hero-facts { margin-bottom: 0.9em; }
 }
 

@@ -102,15 +102,14 @@ for name in ("index.html", "introduction.html"):
     s = re.sub(r'<div class="downloads">.*?</div>\s*', "", s, count=1, flags=re.S)
     hero = f'''<div class="home-hero">
 <div class="hero-cover">
-<p class="hero-title" aria-hidden="true"><span class="t1">The <span class="liar">Liar</span></span><span class="t-and">and the</span><span class="t2">Little Monster</span></p>
-<p class="hero-kick" aria-hidden="true">The lazy way to quit porn and the dirty little habits that come with it</p>
 {cover.group(0)}
 </div>
 <div class="hero-text">
-<p class="hero-head">Quit porn and the dirty little habits <span>that come with it.</span></p>
+<p class="hero-name">The <span class="liar">Liar</span> <span class="and">and the</span> <span class="mon">Little Monster</span></p>
+<p class="hero-head">The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It</p>
 <p class="hero-tag">No willpower. No shame.</p>
 <p class="hero-facts">{total}&nbsp;short chapters · about {hours_text.replace(" ", "&nbsp;")} to read</p>
-<p class="hero-actions"><a class="hero-book" href="#introduction" aria-hidden="true" tabindex="-1"><img class="hero-thumb" src="images/cover.png" width="64" height="102" alt=""></a><a class="hero-start" href="#introduction">Start reading</a>
+<p class="hero-actions"><a class="hero-start" href="#introduction">Start reading</a>
 <a class="hero-continue" href="{e(first)}" hidden>Continue</a></p>
 <p class="hero-downloads">Or download the <a href="the-liar-and-the-little-monster.pdf?v={VERSION}">PDF</a> or the <a href="the-liar-and-the-little-monster.epub?v={VERSION}">EPUB</a>.</p>
 <p class="hero-privacy">No account. No ads. No cookies. Your place is saved only on this device. <button type="button" class="forget-place" hidden>Forget my place</button></p>
