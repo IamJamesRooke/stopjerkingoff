@@ -1,18 +1,20 @@
 # Never Test It {#never-test-it}
 
+<!-- 2026-12-06 five-star run, round 2: 'clip' now 'video'; 'Believe it, and it's pride'; 'A pull isn't a doubt'; 'The feeling is only the news arriving'. -->
+
+<!-- 2026-12-06 five-star run: 'many men' softened; 'hard to mistake'; plain words for idioms; range widened in the danger spots and the Liar's test line; hotel-room drawing cut; willpower paragraph trimmed; pride now the Liar's flattery you swallow; the needle line no longer implies wanting means not free. -->
+
 *I'll just see if I've beaten it.*
 
-Some time after they stop, many men have a moment when they simply know they're free.
+Some men, some time after they stop, have a moment when they simply know they're free.
 
-It's hard to describe and impossible to mistake. The morning looks scrubbed clean. Up to then you've been telling yourself you don't need the habit. Now you don't have to tell yourself anything. The last thread has gone.
+It's hard to describe and hard to mistake. The morning feels clean. Up to then you've been telling yourself you don't need the habit. Now you don't have to tell yourself anything. The last thread has gone.
 
-It usually comes in one of the old danger spots. A hotel room on a business trip. A sleepless night. The evening after a fight. You get to the far side and realize the thought never crossed your mind.
-
-![](images/illustrations/moment-hotel-room.png){.illustration width=80%}
+It usually comes in one of the old danger spots. A hotel room on a business trip. A sleepless night. The evening after a fight. A match who texts at midnight. You get to the far side and realize the thought never crossed your mind.
 
 Picture a man who used to hide his phone from his wife. One evening she picks it up to check the time, and nothing in his chest jumps. Only later does he notice he never reached for it.
 
-One of the Psalms, the Bible's old songs, has a picture of it. "Our soul has escaped like a bird out of the fowler's snare." A fowler is a man who traps birds. The bird is out, and the snare lies broken on the ground behind it. The song gives the credit: "Our help is in the LORD's name." If you don't pray, keep just the bird. It's out, and it doesn't fly back in to see if the snare still works.
+One of the Psalms, the Bible's old songs, has a picture of it, a bird out of a hunter's trap. "Our soul has escaped like a bird out of the fowler's snare." A fowler is a man who traps birds. The bird is out, and the snare lies broken on the ground behind it. The song gives the credit: "Our help is in the LORD's name." If you don't pray, keep just the bird. It's out, and it doesn't fly back in to see if the snare still works.
 
 ![](images/illustrations/moment-the-broken-snare.png){.illustration width=80%}
 
@@ -20,21 +22,21 @@ One of the Psalms, the Bible's old songs, has a picture of it. "Our soul has esc
 
 Then comes the Liar's cleverest line. He dresses it as confidence and throws his voice, so it sounds like yours.
 
-"I'm so far past this. I'll try one, just to prove it's dead. If it does nothing for me, I'll know I've beaten it."
+"I'm so far past this. I'll do it once, just to prove it's dead. One video, one swipe, one old scene replayed in my head. If it does nothing for me, I'll know I've beaten it."
 
 Picture a man who's been off heroin for a year. He's working, sleeping through the night, laughing again. One evening he thinks, *I could do one and walk away, just to prove it.* Anyone who loved him would grab his arm.
 
 Nobody ever proved he was free of heroin by putting the needle back in. The test is the fall.
 
-Look at what the test takes for granted. It assumes you can have one and then stop on willpower. That's the old willpower way, gritting your teeth, out on a victory lap. You can't do a little of this.
+The test assumes you can have one and then stop on willpower. You don't run on willpower any more, and you can't do a little of this.
 
-And thinking you're the one man who can is pride. An old proverb from the Bible has it right. "Pride goes before destruction, and an arrogant spirit before a fall." You don't need faith to have watched that happen to somebody.
+The idea that you're the one man who can is the Liar flattering you. Believe it, and it's pride. An old proverb from the Bible has it right. "Pride goes before destruction, and an arrogant spirit before a fall." You don't need faith to have watched that happen to somebody.
 
 That test would also be the Little Monster's first meal since you put him out. He's nearly starved. One plate, and he's back in, banging again.
 
 ![](images/illustrations/revelation-back-at-the-top-of-the-stairs.png){.illustration width=80%}
 
-So never again means never. Just once does not exist, not even to check. Never fall on purpose to run a test. That isn't a vow you strain to keep. A man who's seen the needle for what it is doesn't want it, and he doesn't need to find out.
+So never again means never. Just once does not exist, not even to check. Never fall on purpose to run a test. That isn't a vow you strain to keep. A man who's seen the habit for what it is doesn't need to find out. Neither does a man who still feels a pull some days. A pull isn't a doubt.
 
 ## Don't wait for the feeling {-}
 
@@ -42,7 +44,7 @@ The moment has an opposite danger. A man sits waiting for it.
 
 Plenty of men never get one. They just notice one day that it's been quiet for a while. For others it comes on like a dawn, by degrees, and they can never name the day. The slow kind is no less free.
 
-So don't sit up nights waiting for a sign. You were free when you said your No, not when the weather changed.
+So don't sit up nights waiting for a sign. You were free when you said your No, not when the feeling came. The feeling is only the news arriving.
 
 You stopped carrying the plate the minute you said it. Go and enjoy your life.
 
