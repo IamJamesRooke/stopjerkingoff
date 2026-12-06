@@ -42,6 +42,8 @@ Start with how she got there. Porn is sex for money with a camera rolling. Plent
 
 And say she's one of the others. Healthy, clear-headed, glad to do it. Your click still tells the people who pay her to make more of the same. Her laugh, her mind, the woman she could be at sixty. None of that sells. The market you're part of only wants the one thing that won't last.
 
+So look at her for one second as a person. She's pretty. Maybe she's smart, or funny. She could be teaching a class, or building a business, or raising kids who adore her. Is this the best use anybody could find for her? Ask any man in his right mind, in daylight, with his pants on. Would he call this a good decision, hers or his? Nobody would.
+
 Say she isn't even real. She's drawn, or a machine made her. Then nobody's behind the glass at all, and you're still alone in the booth, still hooked, paying with your hours for nothing.
 
 There's no version where it's harmless.
@@ -77,3 +79,5 @@ There's another man on that screen, and you've looked straight past him for year
 <!-- 2026-12-05 CH12-15 round 3 polish: idioms made plain for second-language readers; 'could have said the same'. -->
 
 <!-- 2026-12-06 FINAL POLISH (James: 'Approve all changes. Going with your judgement on all.'): the cross told plainly after 'The verdict is real, and so is the pardon' (Pastor, round 6: the book said 'Jesus already paid' twice but never told the cross). -->
+
+<!-- 2026-12-06 (Author): proof loop (j). Light touch in a locked chapter, listed for James: one paragraph after "won't last" asking whether this is the best use anyone could find for her, and whether any man in his right mind would call it a good decision. -->
