@@ -2,29 +2,33 @@
 
 # Afterword: For the People Beside Him {- #advice-to-non-users}
 
+<!-- 2026-12-06 five-star run: round 1 (bJ-ch60-end). Opening is now a plain map with no 'second half' pointer and no print-only words; the bold leads have owners ('What he did was a betrayal', 'His habit was never about you'); the range widened once (an app, a stranger's messages); 'Most often' now 'Often'; the truth given soon; Paul's line carries its reference; 'Many marriages'; the Little Monster and the Liar glossed once for her; 'Skip it' now 'Let it pass'; 'Corner him' hedged; the friend who got out addressed as a friend; 'no confrontations' limited to the book itself. Log in the run folder's CHANGES.md. -->
+
+<!-- 2026-12-06 five-star run: round 2 final (bJ-ch60-end). 'First, I'm sorry you've carried this.' before the betrayal line; 'no confrontations' fragment made a full sentence. Log in the run folder's CHANGES.md. -->
+
 > "Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn't have another to lift him up."
 >
 > — Ecclesiastes 4:9-10
 
-The book is finished. The man it was written for may have finished it and be on his way. If he hasn't, the second half of this chapter is about that. These pages aren't for him. They're for the people standing beside him: his wife or the woman he's seeing, his parents, his pastor, his friends. If you're the man himself, read along with them. You'll see how the habit looks from the outside.
+The book is finished. These last words aren't for the man it was written for. They're for the people standing beside him: his wife or the woman he's seeing, his parents, his pastor, his friends. If you're the man himself, listen in. You'll see how the habit looks from the outside.
 
-If you're one of the people beside him, welcome. Wives come first.
+If you're one of the people beside him, welcome. Some of you have waited a long time for this. Wives come first. Then a word for anyone who wants to get the book into his hands.
 
 ## To wives {-}
 
-This part is for you, whether you're married to him or not. It isn't about how to help him.
+This part is for you, whether you're married to him or not. It isn't about how to help him. First, I'm sorry you've carried this.
 
-**It is a betrayal, and you may call it that.** Whatever he calls it, he hid something from you, maybe for years. He gave to a screen, or to his own head, what he promised to you. You're allowed to be hurt, angry or numb, or all three in one afternoon. This book calls the habit a trap, and it says he was lied to. That explains how he got there. It doesn't excuse it or cancel what it cost you. He's the one who did it, and he's the one who can stop.
+**What he did was a betrayal, and you may call it that.** Whatever he calls it, he hid something from you, maybe for years. He gave to a screen, an app, a stranger's messages or his own head what he promised to you. You're allowed to be hurt, angry or numb, or all three in one afternoon. This book calls the habit a trap, and it says he was lied to. That explains how he got there. It doesn't excuse it or cancel what it cost you. He's the one who did it, and he's the one who can stop.
 
-**It was never about you.** Most often he carried it into the marriage from his teens, like a suitcase he never unpacked, before he knew your name. It's no verdict on your looks, your body or how often you say yes. Men married to women they adore are caught in it. Ashley Willis, a wife writing in 2017 to husbands who watch pornography, put the first question in six words: "Am I not enough for him?" She went on, "I felt ugly and unwanted." You were never the measure. If he's seemed far away in the bedroom, the habit may be part of why. It's not your fault.
+**His habit was never about you.** Often he carried it into the marriage from his teens, like a suitcase he never unpacked, before he knew your name. It's no verdict on your looks, your body or how often you say yes. Men married to women they adore are caught in it. Ashley Willis, a wife writing in 2017 to husbands who watch pornography, put the first question in six words: "Am I not enough for him?" She went on, "I felt ugly and unwanted." You were never the measure. If he's seemed far away in the bedroom, the habit may be part of why. It's not your fault.
 
 ![](images/illustrations/beside-him-the-suitcase.png){.illustration width=80%}
 
-**You are owed the truth.** One full, honest account: what, for how long, and whether anyone else was involved. He gives it once and whole, not in pieces. You decide how much detail you want. You may ask questions later, and he answers them.
+**You are owed the truth.** One full, honest account: what, for how long, and whether anyone else was involved. He gives it soon, once and whole, not in pieces. You decide how much detail you want. You may ask questions later, and he answers them.
 
 **You set the pace.** He may stop in a day. Trust takes much longer, and you don't have to hurry it to reward him. If you want to see his phone, ask, and he should show you. If you don't want that job, don't take it. You're not responsible for whether he stays free, and a fall of his is never your fault.
 
-**Your no is yours.** Sex isn't a medicine you owe him for his habit. The apostle Paul wrote much of the New Testament. He does say a husband and wife owe each other affection, and he says it to both alike. Nothing in his words allows force or pressure, least of all from a husband who's broken your trust. Your being tired, sick or hurt never gave him a reason to push, and this book tells him so. If closeness comes back, it comes at your speed.
+**Your no is yours.** Sex isn't a medicine you owe him for his habit. Paul, the early church leader who wrote much of the New Testament, says in 1 Corinthians 7 that a husband and wife owe each other affection. He says it to both alike. Nothing in his words allows force or pressure, least of all from a husband who's broken your trust. Your being tired, sick or hurt never gave him a reason to push, and this book tells him so. If closeness comes back, it comes at your speed.
 
 **You don't owe him cheerfulness.** If he's short-tempered in the first weeks, that's his to carry. You don't have to praise him, manage his mood or make life pleasant for him. Encourage him if you want to. It's not a duty.
 
@@ -32,11 +36,11 @@ This part is for you, whether you're married to him or not. It isn't about how t
 
 **Know when it's bigger than a book.** There may have been an affair, years of lying, anger turned on you, pressure in the bedroom, or something illegal. You may be afraid. Any of that is beyond a book. If you're in danger now, call your local emergency number. Tell someone you trust and get help. If anyone else was involved, see a doctor and ask to be tested. Getting help isn't disloyalty. Your safety and your children's come before his recovery.
 
-Marriages do come through this. Take all the time you need. In time you may want to understand what had hold of him. Read this book yourself, for your own sake. It may answer what you've been asking yourself at night.
+Many marriages do come through this. Take all the time you need. In time you may want to understand what had hold of him. This book calls the craving the Little Monster, a scrawny pest upstairs who bangs for his dinner. It calls the voice that excused it the Liar, a slob under the window who does the talking. The man beside you carried the plate. Read this book yourself, for your own sake. It may answer what you've been asking yourself at night.
 
 ## Getting him to read this book {-}
 
-If you're his wife, none of this is your job. Skip it if you like. Asking him for the truth is never a lecture. If you do want to try, don't hand him the book with a speech about his marriage, his mind or his soul.
+If you're his wife, none of this is your job. Let it pass if you like. Asking him for the truth is never a lecture, and you may ask any day. If you do want to try, don't hand him the book with a speech about his marriage, his mind or his soul.
 
 He knows.
 
@@ -46,13 +50,13 @@ He's known for years, and he's preached that sermon to himself harder than you e
 
 Here's what's hard to see from outside. He doesn't keep doing it for the few seconds that feel good, whatever he says. He does it because he believes he can't manage without it. He thinks it calms him down, sends him to sleep and gets him through bad days. Underneath sits a bigger dread: that life without it would be gray.
 
-Corner him and he'll dig in. Demand that he stop and he'll want it more. He'll hide it better too, and a hidden habit grows more precious.
+Corner a man about it and he usually digs in. He hides it better, and a hidden habit grows more precious.
 
-So work the other way. Don't tell him how bad it is. Show him it can be left. If you're a man who's gotten out, say so. One sentence from someone he respects, "That had me for fifteen years and it's gone," does more than any lecture. If you're not, find him one: a testimony, or an older man with some sense. Be careful where you send him. Some forums run on day counters and gritted teeth, which is the hard way with a crowd watching.
+So work the other way. Don't tell him how bad it is. Show him it can be left. If you're a friend who's gotten out yourself, tell him. One sentence from someone he respects, "That had me for fifteen years and it's gone," does more than any lecture. If you're not, find him one: a testimony, or an older man with some sense. Be careful where you send him. Some forums run on day counters and gritted teeth, which is the hard way with a crowd watching.
 
 He'll be braced for a book full of hellfire or hormone charts. Tell him there's neither. Tell him the book asks him to read first and decide at the end. The one exception is anything that harms another person, and the book tells him that stops today.
 
-No confrontations, no arguments. Even if you win, you lose him. Mention the book once, kindly, and leave it where he'll see it.
+Don't confront him about the book or argue over it. Even if you win, you lose him. Mention the book once, kindly, and leave it where he'll see it.
 
 ![](images/illustrations/book-on-table.png){.illustration width=80%}
 
