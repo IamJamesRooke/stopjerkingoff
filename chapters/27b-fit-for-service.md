@@ -32,11 +32,11 @@ A house, a school, a song. Traded for a couple of hours of nothing.
 
 ## One ordinary Tuesday {-}
 
-Everybody honors the man who dies for what he believes. But Paul, an early leader of the church, asked for something that sounds smaller and lasts longer. Because of God's mercy, he wrote, "present your bodies a living sacrifice." A sacrifice was an animal given to God on an altar, and it died. Paul asks for a life.
+Everybody honors the man who dies for what he believes. But Paul asked for something that sounds smaller and lasts longer. Because of God's mercy, he wrote, "present your bodies a living sacrifice." A sacrifice was an animal given to God on an altar, and it died. Paul asks for a life.
 
 What's asked of you isn't a hero's death. It's one ordinary Tuesday, awake. Then the next one, and it's no fight, because the question is settled.
 
-If you don't pray, you know this already. Any man can be brave for one loud minute. The man people lean on is the one who shows up every day.
+Any man can be brave for one loud minute. The man people lean on is the one who shows up every day.
 
 What goes on the altar is you, awake. The habit was never the gift. It's the Little Monster's dinner, and you're about to stop carrying it up the stairs. That offering costs you nothing you'll miss.
 

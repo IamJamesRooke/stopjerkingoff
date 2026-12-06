@@ -4,31 +4,25 @@
 
 *Just tonight. It'll help me through.*
 
-Picture a man who's been free for years. His father dies. A voice that sounds like his own says, "Go on, just tonight, it'll help you through."
-
-Suppose he does. The habit can't calm him, because he has no itch for it to relieve. He gets five minutes of noise. Nothing in it touches the grief. Then the grief is still there, plus shame, and the Little Monster is back in the house.
-
-Tomorrow night he has a choice he didn't have before: put up with the itch or feed it. That's how free men end up carrying plates again. "Just tonight" is only "just once" with a sad story attached, and just once does not exist.
-
-Even then, a slip doesn't send him back to zero. He sees it for what it was and doesn't carry the next one. But a free man never tests his No.
+That's the voice on the bad night. Suppose you listen. You get five minutes of noise, and nothing in it touches the trouble. Then the trouble is still there, plus shame, and the Little Monster has had his plate. "Just tonight" is only "just once" with a sad story attached, and just once does not exist.
 
 So settle it now. You don't need the habit on the good nights or on the worst night of your life. It was never a crutch to lean on.
 
 ## Name it {-}
 
-Now picture the first weeks after your No. When the leftover itch comes, or the old bell at bedtime, accept it. The feeling isn't bad. What hurts is wanting something and believing you can't have it. So don't mope. Name it:
+In the first weeks after your No, when the leftover itch comes, or the old bell at bedtime, accept it. The feeling isn't bad. What hurts is wanting something and believing you can't have it. So don't mope. Name it:
 
 "I know what this is. It's the Little Monster starving. Men still feeding him live with this every day of their lives. Free men soon stop having it. Isn't it marvelous that I'm nearly rid of it?"
 
 ![](images/illustrations/marvelous-nearly-rid-of-him.png){.illustration width=80%}
 
-For a few weeks there'll be a little banging, and all through those weeks something wonderful is happening. You're starving the Little Monster, and the Liar will try every trick to get his pet fed. One will catch you off guard, when a short video plays by itself, or a woman walks past and you look twice, and for a second you forget you've stopped. Each one you see through is a trick the Liar has lost.
+All through those weeks, something wonderful is happening. You're starving the Little Monster, and the Liar will try every trick to get his pet fed. One will catch you off guard, when a short video plays by itself, or a woman walks past and you look twice, and for a second you forget you've stopped. Each one you see through is a trick the Liar has lost.
 
-Paul, an early leader of the church, wrote two things about these moments to the church in Corinth. "No temptation has taken you except what is common to man." And "God is faithful," he says, and will "make the way of escape." So there's always a way out. Often it's as plain as letting the moment pass, and you can watch that work whether you pray or not.
+Paul wrote two things about these moments to the church in Corinth. "No temptation has taken you except what is common to man." And "God is faithful," he says, and will "make the way of escape." So there's always a way out. Often it's as plain as letting the moment pass.
 
-If you're a Christian, take one more thing to heart. It's not a sin to be tempted. Look at Jesus. The letter to the Hebrews, in the New Testament, says he was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is like weather. It comes and goes, and it's no verdict on you.
+And it's not a sin to be tempted. The letter to the Hebrews, in the New Testament, says Jesus was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is like weather. It comes and goes, and it's no verdict on you.
 
-**Don't fight the thought.** Men who run on willpower spend their days trying to forget the habit. That works about as well as trying to fall asleep by staring at the clock. You can't forget in the first few days anyway. The banging will remind you, and so will every bus-stop ad. And you don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, let it cross, and answer it with a better one: "I'm free." Don't follow the old thought, and don't keep the picture. You'll be surprised how soon you stop thinking of it at all.
+**Don't fight the thought.** Men who run on willpower spend their days trying to forget the habit. That works about as well as trying to fall asleep by staring at the clock. You don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, let it cross, and answer it with a better one: "I'm free." Don't follow the old thought, and don't keep the picture. You'll be surprised how soon you stop thinking of it at all.
 
 ![](images/illustrations/marvelous-staring-at-the-clock.png){.illustration width=80%}
 

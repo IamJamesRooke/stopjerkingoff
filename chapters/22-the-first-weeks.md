@@ -8,7 +8,7 @@ The banging stops. Here's what that looks like for one man, in the first week af
 
 ## One man, week one {-}
 
-Monday he gets into bed and the old cue goes off on schedule, like a bell. He lies there. It's a little like wanting to sneeze. He doesn't argue with it and he doesn't answer it. Twenty minutes later he's asleep.
+Monday he gets into bed and the old cue goes off on schedule, like a bell. He lies there. He doesn't argue with it and he doesn't answer it. Twenty minutes later he's asleep.
 
 ![](images/illustrations/first-weeks-the-bell.png){.illustration width=80%}
 
@@ -20,7 +20,7 @@ Thursday is a bad day at work, the kind he used to carry home and settle behind 
 
 Friday his wife takes the children to her mother's, and the place goes quiet at eight. For fifteen years that quiet was a starting gun, like the shot that starts a race. He puts on a movie. At ten the movie ends, and he gets up to lock the front door. Only then does he notice the gun never went off.
 
-Saturday the bell rings in the shower for a minute or two, fainter, like a doorbell with a dying battery. On Sunday he can't remember whether it rang.
+Saturday the bell rings in the shower for a minute or two, fainter. On Sunday he can't remember whether it rang.
 
 Nothing in that week took grit. A bell rang a few times and nobody got up. Your week won't match his day for day, but it'll be made of the same two things, the leftover itch and the bell. If one of your days is rougher than his, nothing has gone wrong. It's the same bell, and it wears out the same way.
 
@@ -28,9 +28,9 @@ Nothing in that week took grit. A bell rang a few times and nobody got up. Your 
 
 ## The leftover itch {-}
 
-The leftover itch is the Little Monster going hungry. It's what the banging shrinks to once the pest is out of the house and nobody's coming with a plate. It's a faint, empty, restless feeling, a sense that there's something you ought to be doing.
+The leftover itch is what the banging shrinks to once the pest is out of the house and nobody's coming with a plate. It's a faint, empty, restless feeling, a sense that there's something you ought to be doing.
 
-It doesn't hurt. Some days it's louder than others, and louder is still only an itch. In a man who isn't moping, the itch fades fast and soon grows too faint to notice. The Little Monster gives up like a toddler at bedtime. He's loud, then whiny, then quiet.
+It doesn't hurt. Some days it's louder than others, and louder is still only an itch. The Little Monster gives up like a toddler at bedtime. He's loud, then whiny, then quiet.
 
 Men who quit by gritting their teeth get through this part too. The itch isn't what brings them down. The cues do.
 
@@ -46,15 +46,15 @@ Nothing's wrong with you or the car. It's an old groove, and it wears out fast i
 
 A recovery coach found out how little a cue can do when it's left alone. An urge hit him as he walked home from the gym. He didn't argue with it and he didn't obey it, and by the time he got home it had passed. His whole method is to do nothing. The urge, he says, "fades after maybe a minute or two."
 
-Two men make the bell louder. The willpower man thinks he's lost something, so every ring reminds him of it. The man who quit to win a reward, like more energy or confidence, checks himself every morning, so every stray thought looks like failure. Leave the bell alone, and it wears out.
+One man makes the bell louder. He quit to win a reward, like more energy or confidence, so he checks himself every morning, and every stray thought looks like failure. Leave the bell alone, and it wears out.
 
 ## "When does it go for good?" {-}
 
-It takes a few weeks. Nobody can give you the day, and you don't need it. Don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone. The Liar is glad to answer it for him from under the window. "It'll never stop. You'll feel like this forever." That's the whole lie, and the bell itself says otherwise.
+It takes a few weeks. Nobody can give you the day, and you don't need it. Don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone. The Liar is glad to answer it for him. "It'll never stop. You'll feel like this forever." That's the whole lie, and the bell itself says otherwise.
 
-If a twinge comes and you're a praying man, pray. If you're not, let it pass and get on with your day. Each bell is fainter than the last.
+If a twinge comes, let it pass, or pray, and get on with your day. Each bell is fainter than the last.
 
-All but one. That one isn't a bell. It's a voice, and it can come years from now, on the worst night you've had. It sounds perfectly reasonable.
+All but one. That one isn't a bell. It's a voice, and it comes on the worst night you've had. It sounds perfectly reasonable.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'What if the banging never stops?' Kept, with the reader's lie added at the top and the epigraph removed (it is saved in PARKING.md). Takes 'When does the urge go for good?' from Questions Men Ask. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

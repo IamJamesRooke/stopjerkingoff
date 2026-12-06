@@ -10,33 +10,57 @@ If you're hearing this in the car, keep listening. Then say it out loud the firs
 
 The final step is a decision, spoken out loud. For a believer it's a prayer, and for a man who doesn't pray there's a version right after it. Every man ends with the same word: No.
 
+You don't need one last time first. Nobody needs one more time on his way out, and you don't either. Whenever your last time was, it's behind you now.
+
+Already stopped before you got here? Good. Stay stopped, and say your No anyway.
+
+You've promised before, of course, and you broke it every time. The fear of breaking another is the Liar's line: "You'll only break it again."
+
+Jesus told men not to swear oaths at all. He asked for plain speech instead: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean.
+
+So it isn't the old vow. A vow says, "I'll force myself." This says, "I've seen there's nothing there." It's an answer to the Liar, and for a believer it's a plea for help too. That's why you can't fail: none of it rests on your grit. The Liar has had your signature long enough. Today he gets a plain No, and no argument.
+
+"I'm not ready" is the Liar's line too. Ready is a feeling, and it shows up after the No, not before. You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
+
+![](images/illustrations/final-step-same-step.png){.illustration width=80%}
+
 ## One check {-}
 
 Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. Sugar in a glass of bleach doesn't make it a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the Liar talking?
 
 Many men find the same one. *It calmed me down. It helped me sleep. It was mine.* Take it apart. What you felt was the Little Monster going quiet. Ten minutes later you were closing the app and clearing the history, and by the next night he was banging again. Nothing came out of that room with you.
 
-If it still holds, say the doubt out loud and ask what it has ever actually paid you. Look at it again before the day is out. Don't put the words off. "Tomorrow" is one of the Liar's favorite words.
+If it still holds, ask what it has ever actually paid you, and settle it before the day is out. Don't put the words off. "Tomorrow" is one of the Liar's favorite words.
 
-"I'm not ready" is the Liar's line too. Ready is a feeling, and it shows up after the No, not before. You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
+## One thing first {-}
 
-![](images/illustrations/final-step-same-step.png){.illustration width=80%}
+Before you say it, one thing has to be clear, and it isn't a trap. Make sure nothing you're doing breaks the law, and nothing you're doing is harming another person. If something is, you already know what it is. Anything that hurts another person stops today, before you say a word of the No. Don't wait for everything to be sorted. Do both today. If you can't stop it alone, tell one person you trust today. You don't have to do it by yourself. If a child is involved, stop, and go to the police or a lawyer today.
 
-Jesus told men not to swear oaths at all. He asked for plain speech instead: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean.
+## What the No covers {-}
 
-So it isn't the old vow. A vow says, "I'll force myself." This says, "I've seen there's nothing there." It's an answer to the Liar, and for a believer it's a plea for help too. That's why you can't fail: none of it rests on your grit. The Liar has had your signature long enough. Today he gets a plain No, and no argument.
+The No you're about to say covers lust in every form. The screen and the hand. The swipe, the second look held on purpose, the film in your head. And any bed outside marriage. It doesn't cover your wife. Her bed is where the gift of sex belongs.
 
-After that, the plate stays down. No screen, no swiping, no second look held on purpose, no old scene replayed in your head. No room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. The pet has nothing you want. He starves out there, and sooner or later he goes quiet.
+That's the line. If you doubt it, ask who got used, what had to be hidden, and what the other beds have cost you.
+
+If a woman you love is in that bed, this isn't a No to her. It's a No to the bed until the wedding. Wanting her is good. Taking her early is the old plate, and waiting doesn't lose her. All the No takes from you is the cheap way out. She gets the whole man: one who doesn't need to take.
+
+After that, the plate stays down. No room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. The pet has nothing you want. He starves out there, and sooner or later he goes quiet.
+
+## Not too far {-}
+
+Maybe you feel you've failed too often to come back again. Then you're the prodigal son, halfway home with the pigs still on you, and the father is already running to meet you. One man who had felt exactly that told it as his own prayer: "But God, I still smell like yesterday." The answer, as he tells it, is two words: "Just come." And his own line, for every man like him: "You're not too dirty. You're not too far."
+
+The welcome is already running toward you. All that's left is to say your No.
 
 ## The prayer {-}
 
-Here is how.
+Here is how, in five steps.
 
-**1. Go somewhere you can be alone and speak out loud.** If you can't be alone right now, wait for the first minute you can, today, and start here. Kneel if you're able. On your knees, your body tells your mind this is serious.
+First, go somewhere you can be alone and speak out loud. If you can't be alone right now, wait for the first minute you can, today, and start here. Kneel if you're able. On your knees, your body tells your mind this is serious.
 
 ![](images/illustrations/final-step-kneel.png){.illustration width=80%}
 
-**2. Pray this.** Use your own words if you prefer, but keep every line of the No. It leans on a promise from the apostle John, one of Jesus's closest friends: if we confess our sins, God forgives them and makes us clean. It asks God to come and live in this house, meaning your life. Jesus once told of a house swept clean but left empty, and worse trouble moved back in. Near the end you'll ask to be shown one man you can help.
+Second, if you pray, pray this. If you'd rather not pray, skip to the plain version that follows it. Use your own words if you prefer, but keep every line of the No. The prayer leans on John's promise: if we confess our sins, God forgives them and makes us clean. It asks God to come and live in this house, meaning your life, because a house swept clean and left empty doesn't stay empty. Near the end you'll ask to be shown one man you can help. Here is the prayer.
 
 > Father, I confess it.
 >
@@ -58,9 +82,9 @@ Here is how.
 >
 > In Jesus's name. Amen.
 
-If you're Catholic, take this to Confession as well, and soon. The Church asks Catholics to bring sins like this to a priest. Your priest has heard it all before, and he's bound never to repeat a word of it.
+Soon after, tell one person you trust what you've just done.
 
-**3. If you don't pray, say this instead.** Say it out loud, on your feet. The No is for the voice that's sounded like you all these years. If you hold another faith, say it to God in the words your own faith gives you.
+Third, if you don't pray, say this plain version instead. Say it out loud, on your feet. The No is for the voice that's sounded like you all these years. If you hold another faith, say it to God in the words your own faith gives you. Here it is.
 
 > I admit it.
 >
@@ -80,13 +104,11 @@ Add what it cost you, in your own words. Don't cut anything from the No.
 
 That's the decision, and it counts in full. A decision you've only thought is easy to un-think. One you've spoken has been heard, if only by you. If one day you want to pray the other version, it will still be here.
 
-**4. Then answer the voice.** Whichever version you said, turn toward the window, where the Liar stands in the yard. Say one word to him, out loud: "No." Give it no reason. Don't soften it. "Not tonight" is soft. Then put the plate down. Pick up the Little Monster by the back of the neck, the way you'd lift a kitten, carry him out the front door, and kick him off the step. Out in the yard, the Liar takes off running. Go back in and shut the door.
+Fourth, answer the voice. Whichever version you said, turn toward the window, where the Liar stands in the yard. Say one word to him, out loud: "No." Give it no reason. Don't soften it. "Not tonight" is soft. Then put the plate down. Pick up the Little Monster by the back of the neck, the way you'd lift a kitten, carry him out the front door, and kick him off the step. Out in the yard, the Liar takes off running. He'll slink back to the yard soon enough and keep talking, but it's a fainter act now. Go back in and shut the door.
 
 ![](images/illustrations/final-step-off-the-step.png){.illustration width=80%}
 
-**5. Then, on your feet, say:**
-
-**"Yes! I'm free!"**
+Fifth, get on your feet and say it: "Yes! I'm free!"
 
 Shout it if the neighbors can stand it.
 

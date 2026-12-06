@@ -12,11 +12,11 @@ He texts one woman all day. He keeps a few other women writing to him, as backup
 
 He'd tell you he's a man with options. He isn't. Any one of them can ruin his afternoon.
 
-If that's never been you, read on anyway. What drives him can drive any man. His excuse is that the women are real. Ask what he's talking to them for. The Little Monster upstairs doesn't care that the plate is a woman's yes. The Little Monster eats it all the same.
+If that's never been you, read on anyway. What drives him can drive any man. His excuse is that the women are real. Ask what he's talking to them for.
 
 ## Shopping {-}
 
-You've seen him at the party. He walks in and goes straight to the women. He buys a round, and every glass goes to a woman. Ask him why, and he says, "I'm only being friendly." The Liar wrote that line. The man signs it.
+You've seen him at the party. He walks in and goes straight to the women. He buys a round, and every glass goes to a woman. Ask him why, and he says, "I'm only being friendly." The Liar wrote that line.
 
 Try a test. Does he buy the men a drink? A generous man is generous with everybody. This man isn't giving. He's shopping, and he knows what's on the list. It's a hit, a quick little jolt like a dose of a drug, dressed up as a gift.
 
@@ -38,13 +38,13 @@ Stop all contact today. No last message, no apology, no explanation, and no frie
 
 The chase has a pocket version, and it looks respectable. The dating app.
 
-Wanting a wife is good, and plenty of good marriages began on a phone. But be honest about why you open it. A man looking for a wife reads slowly and writes to one woman. A hungry man swipes. Fifty faces in five minutes, each one judged at a glance, all for the little jolt when one matches.
+Wanting a wife is good, and plenty of good marriages began on a phone. But know why you open it. A man looking for a wife reads slowly and writes to one woman. A hungry man swipes. Fifty faces in five minutes, each one judged at a glance, all for the little jolt when one matches.
 
 A slot machine, the kind in a casino, pays a little, now and then, and you never know when. That's what keeps a man sitting at the machine. A match is the same jolt. "Just one more swipe." That's the Liar, under the window, throwing his voice.
 
 ![](images/illustrations/chase-slot-machine.png){.illustration width=80%}
 
-And look at who earns. An app makes its money while you keep looking. A man who finds his wife deletes it.
+And see who earns. An app makes its money while you keep looking. A man who finds his wife deletes it.
 
 So ask yourself plainly. Are you looking for a wife, or looking for a hit?
 
@@ -66,23 +66,17 @@ Each of these men thinks he's the hunter. He has it backward.
 
 The Little Monster bangs, and the man will do almost anything to make it stop. So anyone who can stop it for him can steer him. The advertiser knows it. So does the stranger online who thinks he's wonderful, and then needs his credit card.
 
-One of the oldest stories of a man steered that way is in the Bible. It's about a man named Samson. He was the strongest man in his country. No army could hold him. His weakness was women, and his enemies knew it.
+One of the oldest stories of a man steered that way is in the Bible. Samson was the strongest man in his country, and his weakness was women. His enemies paid a woman named Delilah to find the secret of his strength. Three times he lied to her, and three times she tried it on him and called in his enemies. He must have seen it. He stayed anyway. He wasn't fooled. He just couldn't leave.
 
-He fell in love with a woman named Delilah. His enemies offered her silver to find the secret of his strength. She asked him again and again. Three times he lied, and named something that would make him weak. Each time she did exactly that to him, then shouted that his enemies had come. Twice, armed men were hiding in the next room.
-
-Stop and look at him. Three times this woman has tried to hand him over to men who want him in chains. He must have seen it. He stays anyway. He isn't fooled. He just can't leave.
-
-Then she asked him, "How can you say, 'I love you,' when your heart is not with me?" She pressed him every day until he was worn out, and he told her. He'd been set apart for God from birth, and the sign of that vow was his uncut hair. She had it shaved off while he slept.
+She pressed him every day until he was worn out, and he told her. His uncut hair was the sign of a vow to God. She had it shaved off while he slept.
 
 His enemies put out his eyes. The strongest man in the country ended up blind, grinding grain in a prison.
 
 ![](images/illustrations/led-samson-at-the-mill.png){.illustration width=80%}
 
-Delilah sold him, and that was betrayal. But nobody took his secret. He gave it away.
+Nobody took his secret. He gave it away. The Liar has a line ready for that moment. "Go on. Tell her. She'd never really do it."
 
-The Liar has a line ready for that moment. "Go on. Tell her. She'd never really do it." Samson believed it.
-
-That's not quite the end of him. On his last day, blind and brought out to be laughed at, he prayed. The story says God heard him and gave him his strength back one last time. He died that day. But a ruined man had been heard.
+On his last day, blind and brought out to be laughed at, he prayed, and the story says God heard him. A ruined man had been heard.
 
 ## The free man in the room {-}
 
@@ -92,15 +86,13 @@ He can still see that a woman is beautiful. Her beauty just stops deciding thing
 
 ![](images/illustrations/led-free-at-the-party.png){.illustration width=80%}
 
-Where does a man learn he's worth having? Not from a yes. A yes wears off by Monday. He learns it from promises kept and work finished, and from friends he could call at three in the morning. If you pray, the Bible says God settled it first, before you'd done a thing: "But God commends his own love toward us, in that while we were yet sinners, Christ died for us." If you don't, this much is plain. Worth a stranger can hand you, a stranger can take back.
+Where does a man learn he's worth having? Not from a yes. A yes wears off by Monday. He learns it from promises kept and work finished, and from friends he could call at three in the morning. The Bible says God settled it first, before you'd done a thing: "But God commends his own love toward us, in that while we were yet sinners, Christ died for us." And any man can see this much. Worth a stranger can hand you, a stranger can take back.
 
 A man who knows he's worth having doesn't need a vote every weekend.
 
 One thing doesn't wait. If you're keeping women waiting as backups, they're people. Let them go today, kindly and plainly.
 
 Once you've seen how the steering works, there isn't much left for anyone to grab.
-
-The chase was only ever going to one place.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'm talking to real women now.' Merges The Chase, The Man Led by a Woman and the collector. One Bible story (Samson). Parked: Herod, Ahab and the Driscoll rule; the Pew figures and the 2024 lawsuit; the man who swiped for eight years; 'the one girl'; 'At home' and the husband's lever; most of 'If she has said no' (a short plain version is kept). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

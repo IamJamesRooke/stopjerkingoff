@@ -8,7 +8,7 @@
 
 *It's ten minutes.*
 
-Is it? That's the Liar talking, in your voice. He wants the act to look small, so you never count the rest.
+Is it? That's the Liar's line. He wants the act to look small, so you never count the rest.
 
 This cost needs no doctor, no pastor and no argument about sin. It needs a clock.
 
@@ -53,7 +53,7 @@ No clock can hand back the years already spent. The Bible says God can make up f
 
 Men who've stopped report one surprise. It's how much room there suddenly is. One man wrote on a forum for men who quit, "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
 
-Paul, an early Christian leader, wrote a letter to the church in the city of Ephesus. He told them to be "redeeming the time, because the days are evil." He meant: make the most of every hour. To redeem a thing is to buy it back, like a man getting his watch back from the pawn shop. You've been pawning whole evenings and getting a few seconds back for each. Stop pawning them, and the ones ahead stay yours. That part costs nothing.
+Paul told the church in the city of Ephesus to be "redeeming the time, because the days are evil." He meant: make the most of every hour. To redeem a thing is to buy it back, like a man getting his watch back from the pawn shop. You've been pawning whole evenings and getting a few seconds back for each. Stop pawning them, and the ones ahead stay yours. That part costs nothing.
 
 ![](images/illustrations/time-buying-back-the-watch.png){.illustration width=80%}
 
@@ -61,7 +61,7 @@ So do one small thing today. Pick what you'd do with that extra month. One thing
 
 Promise nothing. Just pick it, and notice what it is.
 
-That's the first line on the bill. The next one doesn't show on a clock. It hides in the part of your life you call private.
+<!-- 2026-12-06 PHASE 1 (ch24-33 editor): window-and-voice tag cut to 'the Liar's line'; Paul named, not introduced; closing hand-off ('the first line on the bill', an order slip after It Costs Me Nothing) cut, so the chapter ends on its best line. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'It's ten minutes.' Trimmed from Getting Your Time Back. Parked: the Ephesians epigraph (the phrase 'redeeming the time' is kept and explained in place); the slavery opening; the nineteen-years quote; the 'just this once' paragraph. New last beat from the outline: pick one thing you'd do with the month. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
