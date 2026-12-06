@@ -230,7 +230,7 @@ body:has(.next-card) .pager-next { visibility: hidden; }
 [data-theme="night"] .hero-from .liar, :root:not([data-theme]) .hero-from .liar { color: #FF5A4E; }
 [data-theme="night"] .hero-from .mon, :root:not([data-theme]) .hero-from .mon { color: #A8DE4A; }
 .home-hero p { text-indent: 0; }
-.home-hero p.hero-line { font-style: italic; font-size: 1.25em; line-height: 1.35; margin: 0 0 0.6em; color: var(--head); }
+.home-hero p.hero-line { font-style: italic; font-size: 1.05em; line-height: 1.3; margin: 0 0 0.6em; color: var(--head); }
 .home-hero p.hero-facts { color: var(--muted); font: 0.8em var(--ui); margin: 0 0 1.3em; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.6em; margin: 0 0 1em; }
 .hero-start, .hero-continue { display: inline-block; padding: 0.7em 1.5em; border-radius: 10px; font: 700 0.9em var(--ui); text-decoration: none; }
@@ -265,7 +265,7 @@ body:has(.next-card) .pager-next { visibility: hidden; }
   .hero-actions { justify-content: center; align-items: center; gap: 0.9em; }
   .hero-book { display: block; line-height: 0; }
   .hero-thumb { width: 52px; height: auto; border-radius: 3px; box-shadow: 0 3px 10px rgba(0,0,0,.45); transform: rotate(-4deg); }
-  .home-hero p.hero-line { font-size: 1.08em; margin-bottom: 0.5em; }
+  .home-hero p.hero-line { font-size: 0.86em; line-height: 1.28; margin-bottom: 0.45em; }
   .home-hero p.hero-facts { margin-bottom: 0.9em; }
 }
 
