@@ -80,6 +80,8 @@ Tell her once, and tell her whole. What it was, for how long, and whether it wen
 
 Never bring it as a prize. Say something like this. "I've hidden this from you for years. I've stopped, and I'll tell you if that ever changes."
 
+![](images/illustrations/secret-telling-her-whole.png){.illustration width=80%}
+
 Then she sets the pace. She may be angry, or cold, or want to see your phone, or need time. None of that means she's refusing to forgive. Trust comes back an inch at a time, and you don't get to say when. She doesn't owe you praise for stopping.
 
 She may want a counselor of her own. Help her find one. If there was an affair, or anything that puts her health at risk, see a doctor now. Then talk to a counselor or a pastor about how to tell her well. If you think telling her could turn dangerous for either of you, see the counselor first, and plan it together.

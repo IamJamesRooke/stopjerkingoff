@@ -42,6 +42,8 @@ The third comes months later: once, to prove he's cured.
 
 A man says afterward that the habit "came back." Nothing came back. He fed the pest himself.
 
+![](images/illustrations/just-once-three-times.png){.illustration width=80%}
+
 If that's your story, it's no verdict on you. It's how the lie works on every man. Now you know the trick.
 
 ## The only size it sells {-}

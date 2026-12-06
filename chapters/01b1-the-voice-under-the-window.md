@@ -8,6 +8,8 @@ Listen to what it promises. The words *you've earned it* say this is a reward. T
 
 It comes in your own voice, so you take it for your own thought. *That's just me. It's what I want.*
 
+![](images/illustrations/voice-sounds-like-you.png){.illustration width=80%}
+
 These days it may even quote this book. *Go on. Even the book said you could keep feeding him.* The book did say that. It said you could keep going up while you read, so you'd watch yourself carry the plate, not so you'd call the plate a reward. The voice kept the permission and dropped the watching.
 
 So who wrote the sentence?
