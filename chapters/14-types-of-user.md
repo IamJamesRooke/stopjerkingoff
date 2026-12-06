@@ -14,15 +14,7 @@ The man who does it once a week looks down on the man who does it every night. T
 
 The envy and the sneer make one mistake. They take these for different kinds of men.
 
-They aren't. "At least I'm not him" is the Liar's line, and a cheap one.
-
-## Don't envy the two-week man {-}
-
-Picture him at a barbecue, bragging that he went two weeks. He counted. What he often means is, "I survived two weeks." And after two weeks of surviving, the next time felt huge. That was relief. It was never pleasure.
-
-He may be no stronger than you, either. Something else holds him back: a wife in the bed, thin walls, a fourteen-hour workday. Take those away, and he might be right where you are.
-
-None of that makes the nightly man safer. He's only fed more often.
+They aren't. It's one kind of man, with a different excuse in each mouth.
 
 ## The line-up {-}
 
@@ -53,8 +45,6 @@ That kind of pointing starts with the Liar, out in the yard. He points at the ne
 Every "at least" is a room you haven't looked into yet. Shut one room on the Little Monster, and he doesn't leave the house. He picks up his blanket and moves down the hall.
 
 There's only one way to shut a door. You look inside and see there's nothing in the room you want.
-
-There's no pressure on this walk. Until your No, you look inside each room from here, on the page. One thing doesn't wait. Anything that hurts another person stops today.
 
 At each door, ask one thing. What has this ever given me?
 
@@ -117,5 +107,7 @@ Porn and the hand are the first two rooms. Behind the next door, a screen is glo
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. Cut the second 'at least' bullet list (it repeated the line-up; all four lenses). The blanket-down-the-hall picture is KEPT on purpose (MAP-RULES lets the pet change rooms; The Voice Under the Window has him shuffle down the hall) but is now said once; the closing repeat became the hook to the phone. 'Shallow end to deep' became 'by how deep they're in' so the line-up and the pit are one picture (the drawing trap-shallow-to-deep shows water; see flags). Guards added: more is not safer; look inside each room from the page; if you've left a room, stay out; harm to another person stops today. 'The plain half holds' became 'the story still holds'. Tax collector explained in place. Hotel line no longer sneers at the two-week man. 'Back room' (the pet's address) became 'rented room'. No devil line added here: the part gets its touches in A Scroll Isn't Porn, Only in My Head and She's Real. -->
 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. the guard 'None of that makes the nightly man safer' moved to the end of its section and 'the two-week man' named (the ear gave the nightly man a wife in the bed); 'a room you haven't looked into yet' (opened, then shut, tripped); 'Say you shut out porn tonight' (the phone is also a screen); 'an hour with a woman in a city' for 'a rented room' (heard as a hotel booking). -->
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'Don't envy the two-week man' section cut (repeats I Could Stop Any Time); generic guard 'There's no pressure on this walk... stops today' cut; opening Liar tag cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Trimmed about a fifth to a quarter: two-week man, line-up tags, Pharisee retelling, room-by-room guards (harm guard kept). In-your-voice and sign line cut; faith hinge cut; 'Notice' cut. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->

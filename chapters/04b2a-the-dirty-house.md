@@ -2,7 +2,7 @@
 
 You've heard it all your life: "It's normal. Everybody does it. Even my doctor says it's healthy."
 
-The world says it out loud. The Liar repeats it under your window. It covers the hand and the screen, and the swipe, the second look and the scroll too. And it works best on a man who's lived with a smell too long.
+The world says it out loud. The Liar repeats it. It covers the hand and the screen, and the swipe, the second look and the scroll too. And it works best on a man who's lived with a smell too long.
 
 In the 1990s Procter & Gamble, the company behind Tide and Pampers, made a spray that wiped out bad smells. It was built to destroy them, not just cover them up. The company was sure everyone would buy it.
 

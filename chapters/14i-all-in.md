@@ -6,7 +6,7 @@
 
 <!-- 2026-12-06 five-star run: Round 2 (final). Cut 'The habit never let you choose with a clear head.' (repeated the line before). 'would bet on' now 'would trust' (idiom; poker is gone). Bridges stays (author's call). -->
 
-You may be hearing this whole book that way. That's the Liar again. He takes a way out and reads it to you as a list of losses. So check his list. Most of what's on it you never had. Then see what's on offer instead.
+You may be hearing this whole book that way. The Liar takes a way out and reads it to you as a list of losses. So check his list. Most of what's on it you never had. Then see what's on offer instead.
 
 ## Forty books, one chapter each {-}
 
@@ -40,17 +40,7 @@ Christians say God loves a man that way, knowing the worst and staying anyway. A
 
 ## The risk is real {-}
 
-Marriage is all in. Nobody should tell you otherwise. You put in everything. Your money, your name, your future.
-
-Some men lose it all, and it hurts. A father can lose his everyday life with his children. A man who's watched it happen to a friend is right to think hard first. It isn't safe.
-
-Skipping the wedding doesn't make it safe, either. It only hides the risk. Have a child with her, and much of the risk comes with the child, wedding or no wedding. And a man who's ready to leave is never fully known, because nobody shows everything to someone who may be leaving.
-
-None of that is an argument against marriage. It's an argument for choosing with clear eyes. A careful man takes his time, learns what he's getting into, and keeps a clear head.
-
-A man ruled by lust picks a wife while he's hungry, and a hungry man can't read character.
-
-And a wedding doesn't clear a man's head. A husband who brings the habit with him still carries the plate up the stairs to the Little Monster.
+Marriage is all in. You put in your money, your name and your future, and some men lose it all. Skipping the wedding doesn't make it safe. It only hides the risk, and a man who's ready to leave is never fully known. So choose with clear eyes. A man ruled by lust picks a wife while he's hungry, and a hungry man can't read character. A wedding won't clear his head, either. A husband who brings the habit with him still carries the plate up the stairs.
 
 ## How a free man chooses {-}
 
@@ -129,3 +119,5 @@ One thing has kept the Little Monster fed since you were a boy, and it was never
 <!-- 2026-12-02 JAMES'S CALLS: Decision 18: one line of hope for the married man who has the wife and not the knowing: 'Maybe you're married already, and she doesn't know you like that yet. Don't write it off. The habit kept a locked room in your marriage. When it's gone, there's nothing left to hide, and she can start to know you.' (The locked room is the same picture as It Costs Me Nothing and The Locked Door; it does not claim the habit was the whole reason.) Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-04 MOVING WINDOW 39 (ten readers): the opening lie now answered in one line ('Most of them you never had'); 'the promise' glossed as a wedding vow; the brick (an unset picture) became 'builds something'; poker glossed once, chips/pot/tilted cut for the second-language ear; the divorce line restated in the sourced form (Rosenfeld: most divorces wanted by wives) without 'the children mostly go with them'; 'It only hides the risk'; 'one hand on the door' made plain; 'Lust is the drink' and its drawing (safe-road-push-away-the-drink) cut, a third picture in one section; 'nobody can promise you a wife' (said one chapter earlier) cut; 'Women notice rare' made plain; 'locked room' (the next chapter's picture) became 'kept part of you hidden'; the hook no longer repeats the next chapter word for word. Bridges kept (AARP 2014, source above). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'The risk is real' cut to one paragraph (R2-FIXLIST 6 names The Screen Is My Share, but the section lives here); opening Liar tag trimmed. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->

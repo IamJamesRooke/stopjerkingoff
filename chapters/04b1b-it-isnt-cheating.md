@@ -1,6 +1,6 @@
 # It Isn't Cheating {#it-isnt-cheating}
 
-No woman was touched. No hotel room, no stranger's lipstick on your shirt. Only a screen, a swipe, a late text to a match, or a picture behind your eyes. So you hear it in your own voice: "It isn't cheating."
+No woman was touched. No hotel room, no stranger's lipstick on your shirt. Only a screen, a swipe, a late text to a match, or a picture behind your eyes. So you tell yourself: "It isn't cheating."
 
 Maybe you're single. Stay for this one anyway. Part of it is for you.
 

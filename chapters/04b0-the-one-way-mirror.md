@@ -1,6 +1,6 @@
 # The One-Way Mirror {#the-one-way-mirror}
 
-*I'm only watching. Nobody gets hurt.* That's the Liar's line, in your own voice.
+*I'm only watching. Nobody gets hurt.*
 
 ![](images/illustrations/one-way-mirror-the-booth.png){.illustration width=80%}
 
@@ -20,7 +20,7 @@ Then, says your gut, they never should have walked in.
 
 You just passed sentence. That isn't to shame you. It shows your conscience works. Now look at your own booth. You can't check either. The only difference is a screen instead of a mirror.
 
-That's what the Bible means when Paul writes that "the wages of sin is death." Sin is the old word for doing wrong. Wages are what a man earns. It's a verdict, and you just reached it yourself, about men doing what you do. Paul says it about every man alive, not only the men in the booths. It isn't a call to punish anybody.
+That's what the Bible means when Paul writes that "the wages of sin is death." Wages are what a man earns. It's a verdict, and you just reached it yourself, about men doing what you do. Paul says it about every man alive, not only the men in the booths. It isn't a call to punish anybody.
 
 Paul doesn't stop at the verdict. His sentence goes on: "but the free gift of God is eternal life in Christ Jesus our Lord." Christ is a title. It means God's chosen king. The verdict is real, and so is the pardon. The pardon has one door. You ask, and it's free. You don't clean up first. But nobody asks for a pardon for something he calls harmless. A man who's still telling himself nobody gets hurt never gets as far as asking.
 

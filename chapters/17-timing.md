@@ -1,12 +1,14 @@
 # The Week That Never Comes {#timing}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): opening tag 'The Liar's line' now 'That line'. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 *Not this week. When things calm down.*
 
 <!-- 2026-12-06 five-star run: Round 1. Drawing timing-calendar-later cut (two in a row). Widening: the app, the late-night scrolling, the second look. The numbered questions now spoken prose. 'The farmer stands' (owner for 'He'). The Little Monster named in the 'not tonight' scene; the Liar's second line spoken ('It goes'). Cut the repeat 'Whatever you do, don't say not now, later'. 'walks straight through' now 'gets through it'. -->
 
 <!-- 2026-12-06 five-star run: Round 2 (final). Opening repeat cut ('So by the Liar's math'); closing repeat in No date to pick cut ('You've carried this thing a long time...'). 'the pest' now 'the Little Monster'. The hard week now named as the week the Little Monster bangs loudest. -->
 
-The Liar's line has one clever twist.
+That line has one clever twist.
 
 When life is hard, it's the wrong time to stop, because you think you need it. When life is calm, there's no hurry, because things aren't so bad. One or the other is always true. So the right week never comes.
 

@@ -1,5 +1,7 @@
 # The Final Step {#the-final-step}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): R2 seams: 'After that, the plate stays down...' cut (it came before step four puts the pest out); 'tell one person you trust' moved after the Fifth step so both versions hear it; one No, said to the voice: 'My answer is No, and I give it gladly' cut from both texts, 'Today I am finished with it' carries them; 'I am not giving anything up' now 'Lust never gave me anything. It is what I am leaving.' (Pastor; true for the single man); skip cue names 'I admit it'; 'The No is for the voice' cut from the plain-version lead-in; two Liar tags thinned. 'Do it now.' and 'takes off running' kept. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 <!-- 2026-12-06 five-star run (bH-ch52-55, round 1): step 4 now matches the Introduction (kick him off the step, the Liar takes off running) and has its own drawing; the vow line gets a plain reason; the prayer preamble cut down; widened once outside the prayers; the duplicate kneeling drawing and the shout drawing cut. Both prayers untouched. -->
 
 <!-- 2026-12-06 five-star run (bH-ch52-55, round 2, final): the prayer lead-in trimmed and the swept-house sentence split; 'answer and plea' said once, with the plea marked as the believer's. Both prayers untouched. -->
@@ -14,19 +16,19 @@ You don't need one last time first. Nobody needs one more time on his way out, a
 
 Already stopped before you got here? Good. Stay stopped, and say your No anyway.
 
-You've promised before, of course, and you broke it every time. The fear of breaking another is the Liar's line: "You'll only break it again."
+You've promised before, of course, and you broke it every time. So the fear says, "You'll only break it again."
 
 Jesus told men not to swear oaths at all. He asked for plain speech instead: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean.
 
 So it isn't the old vow. A vow says, "I'll force myself." This says, "I've seen there's nothing there." It's an answer to the Liar, and for a believer it's a plea for help too. That's why you can't fail: none of it rests on your grit. The Liar has had your signature long enough. Today he gets a plain No, and no argument.
 
-"I'm not ready" is the Liar's line too. Ready is a feeling, and it shows up after the No, not before. You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
+"I'm not ready" is the Liar's line. Ready is a feeling, and it shows up after the No, not before. You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
 
 ![](images/illustrations/final-step-same-step.png){.illustration width=80%}
 
 ## One check {-}
 
-Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. Sugar in a glass of bleach doesn't make it a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the Liar talking?
+Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. Sugar in a glass of bleach doesn't make it a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the old lie talking?
 
 Many men find the same one. *It calmed me down. It helped me sleep. It was mine.* Take it apart. What you felt was the Little Monster going quiet. Ten minutes later you were closing the app and clearing the history, and by the next night he was banging again. Nothing came out of that room with you.
 
@@ -44,8 +46,6 @@ That's the line. If you doubt it, ask who got used, what had to be hidden, and w
 
 If a woman you love is in that bed, this isn't a No to her. It's a No to the bed until the wedding. Wanting her is good. Taking her early is the old plate, and waiting doesn't lose her. All the No takes from you is the cheap way out. She gets the whole man: one who doesn't need to take.
 
-After that, the plate stays down. No room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. The pet has nothing you want. He starves out there, and sooner or later he goes quiet.
-
 ## Not too far {-}
 
 Maybe you feel you've failed too often to come back again. Then you're the prodigal son, halfway home with the pigs still on you, and the father is already running to meet you. One man who had felt exactly that told it as his own prayer: "But God, I still smell like yesterday." The answer, as he tells it, is two words: "Just come." And his own line, for every man like him: "You're not too dirty. You're not too far."
@@ -60,7 +60,7 @@ First, go somewhere you can be alone and speak out loud. If you can't be alone r
 
 ![](images/illustrations/final-step-kneel.png){.illustration width=80%}
 
-Second, if you pray, pray this. If you'd rather not pray, skip to the plain version that follows it. Use your own words if you prefer, but keep every line of the No. The prayer leans on John's promise: if we confess our sins, God forgives them and makes us clean. It asks God to come and live in this house, meaning your life, because a house swept clean and left empty doesn't stay empty. Near the end you'll ask to be shown one man you can help. Here is the prayer.
+Second, if you pray, pray this. If you'd rather not pray, skip ahead to the plain version, the one that begins "I admit it." Use your own words if you prefer, but keep every line of what you're finished with. The prayer leans on John's promise: if we confess our sins, God forgives them and makes us clean. It asks God to come and live in this house, meaning your life, because a house swept clean and left empty doesn't stay empty. Near the end you'll ask to be shown one man you can help. Here is the prayer.
 
 > Father, I confess it.
 >
@@ -68,11 +68,9 @@ Second, if you pray, pray this. If you'd rather not pray, skip to the plain vers
 >
 > Forgive me for Jesus's sake, as you promised you would. Make me clean.
 >
-> It never gave me anything. I am not giving anything up. I am being set free.
+> Lust never gave me anything. It is what I am leaving. I am being set free.
 >
 > Today I am finished with it. I am done with masturbation. I am done with porn. I am done with using a woman, and with any bed outside marriage. I will not feed lust with my eyes, my imagination or the chase.
->
-> My answer is No, and I give it gladly.
 >
 > I can't keep this by my own strength, and I'm not going to try. Keep me. Make me a man who can be trusted, and make me fit for whatever you made me for. Then show me the man I am to go back for.
 >
@@ -82,9 +80,7 @@ Second, if you pray, pray this. If you'd rather not pray, skip to the plain vers
 >
 > In Jesus's name. Amen.
 
-Soon after, tell one person you trust what you've just done.
-
-Third, if you don't pray, say this plain version instead. Say it out loud, on your feet. The No is for the voice that's sounded like you all these years. If you hold another faith, say it to God in the words your own faith gives you. Here it is.
+Third, if you don't pray, say this plain version instead. Say it out loud, on your feet. If you hold another faith, say it to God in the words your own faith gives you. Here it is.
 
 > I admit it.
 >
@@ -92,15 +88,13 @@ Third, if you don't pray, say this plain version instead. Say it out loud, on yo
 >
 > Today I am finished with it. I am done with masturbation. I am done with porn. I am done with using anyone, and with any bed outside marriage. I will not feed it with my eyes, my imagination or the chase.
 >
-> My answer is No, and I give it gladly.
->
 > I won't do this by gritting my teeth. I'll do it by remembering what I now know: a few good seconds, and no benefit at all.
 >
 > I will be a man who can be trusted, and fit for the people and the work that are mine. I'll fill this house with them. And I will go back for one man who is still where I was.
 >
 > I am free.
 
-Add what it cost you, in your own words. Don't cut anything from the No.
+Add what it cost you, in your own words. Don't cut a single thing you're finished with.
 
 That's the decision, and it counts in full. A decision you've only thought is easy to un-think. One you've spoken has been heard, if only by you. If one day you want to pray the other version, it will still be here.
 
@@ -111,6 +105,8 @@ Fourth, answer the voice. Whichever version you said, turn toward the window, wh
 Fifth, get on your feet and say it: "Yes! I'm free!"
 
 Shout it if the neighbors can stand it.
+
+Soon after, tell one person you trust what you've just done.
 
 Don't walk out of that room thinking "I must never do that again" or "I'm not allowed anymore". Those are a prisoner's sentences. Walk out thinking, "Isn't it wonderful? I never have to do that again. I'm free."
 

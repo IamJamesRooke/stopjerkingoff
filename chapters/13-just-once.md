@@ -22,45 +22,33 @@ That picture comes from Gavin de Becker, an American security specialist. He spe
 
 **Do not negotiate.**
 
-## Your caller {-}
+## Your own pest {-}
 
 You have a pursuer of your own.
 
-Right now the Little Monster bangs on the floor upstairs, and every "just once" is you carrying up his plate. Once you've said your No and put him out, he'll try the telephone. He can't say a word into it. All he can do is make yours ring, and he won't accept a No. Every urge will be one more call.
+Right now the Little Monster bangs on the floor upstairs, and every "just once" is you carrying up his plate.
 
-![](images/illustrations/negotiate-let-the-caller-call.png){.illustration width=80%}
+You only meant to quiet him. It doesn't matter. The pest learns the way the stalker learns, and all he learns is this: banging gets fed. Hold out a week and then give in, and you've taught him the price. A week of banging. Next time he knows it pays, and he'll bang for another week.
 
-Plate or phone, it's the same move. Every "just once" is you picking up.
+So "then he'll leave me alone" has it backward. The plate is the one thing that keeps him banging.
 
-You only meant to quiet him. It doesn't matter. The pest learns the way the stalker learns, and all he learns is this: ringing gets fed. Hold out a week and then give in, and you've taught him the price. A week of ringing. Next time he knows it pays, and he'll ring for another week.
+## Three times a man carries the plate {-}
 
-So "then he'll leave me alone" has it backward. Answering is the one thing that keeps the phone ringing.
+A man carries up the plate at three points in his life. The first is the very first time. No boy ever signed up for twenty years. He signed up for once, and the pest has been banging ever since.
 
-## Three times a man picks up {-}
+The second comes in the middle of an attempt. A man is a few days in and it's going fine. Then a rough week hits, or a death in the family, or a lost job, and he goes up once to get through it. Look back at your own attempts. Most of them didn't die over a hundred bad nights. They died on one.
 
-A man picks up at three points in his life. The first is the very first time. No boy ever signed up for twenty years. He signed up for once, and the caller has had his number ever since.
+The third is the man who's been free for months and feeds the pest once, just to prove he's cured.
 
-The second comes in the middle of an attempt. A man is a few days in and it's going fine. Then a rough week hits, or a death in the family, or a lost job, and he picks up once to get through it. Look back at your own attempts. Most of them didn't die over a hundred bad nights. They died on one.
-
-The third is the sneakiest. A man has been free for months, or years. Nobody rings. He dials the number himself, once, to prove he doesn't need it anymore.
-
-A man says afterward that the habit "came back." Nothing came back. He reached for the phone.
-
-![](images/illustrations/just-once-he-picked-up.png){.illustration width=80%}
+A man says afterward that the habit "came back." Nothing came back. He fed the pest himself.
 
 If that's your story, it's no verdict on you. It's how the lie works on every man. Now you know the trick.
 
-## What answering buys {-}
-
-If the Little Monster is still hungry, answering buys a few minutes of quiet. It also teaches the caller how many times to ring.
-
-If the pest has long since gone quiet, there's no itch to relieve. The man gets a few seconds, then ten empty minutes. "See? I'm safe," he thinks. He isn't. He woke the caller, and soon the phone is ringing again.
-
 ## The only size it sells {-}
 
-If answering buys so little, why does anyone answer? Because of what you hear while it rings. The talking is the Liar's, in your own voice. "Go on, pick up. Just this once." The pitch doesn't change.
+The plate buys a few minutes of quiet. It also teaches him how long to bang next time. So why does anyone carry it? Because of the pitch you hear while he bangs. "Go on. Just this once." The pitch doesn't change.
 
-The pitch is always about one special time. The one after a week away on business. The one after the fight. The one text to a match you don't even like. The one last scroll before bed. The one you've "earned".
+It's always about one special time. The one after a week away on business. The one after the fight. The one text to a match you don't even like. The one last scroll before bed. The one you've "earned".
 
 Here's what the Liar never says. "Go back to doing this every night for another twenty years." No man would take that deal. So he offers one night, because one night is the only size he can sell. He's been selling the same night for twenty years.
 
@@ -81,7 +69,9 @@ Put his one rule to work, and it comes to four things. They'll be yours too, on 
 
 The reasons go to God, or to the friend you tell. The No goes to the voice, and it carries none.
 
-Now back to your own phone. The Little Monster rings. The Liar does the arguing. "Only this week" is your door left open an inch. You don't have to win the argument, because there isn't one. A man debating whether tonight is an exception has already picked up the phone.
+Here's where your story meets hers. Once you've said your No and put the pest out, the banging becomes a telephone. He can't say a word into it. All he can do is make yours ring, and he won't accept a No. Every urge is one more call.
+
+The Liar does the arguing. "Only this week" is your door left open an inch. You don't have to win the argument, because there isn't one. A man debating whether tonight is an exception has already picked up the phone.
 
 There's one difference between you and that woman, and it's all in your favor. Her pursuer may be dangerous, and if she's ever afraid of him, she goes to the police. Yours isn't dangerous. He's a pipsqueak. He has to stand on a chair to reach the telephone, and his only weapon is the ring.
 
@@ -93,17 +83,13 @@ The Bible puts it as a promise. James, a leader of the first Christians, wrote: 
 
 A caller who's never answered has nothing to learn. He rings less and less, and in time he stops.
 
-Until your No, there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. One thing doesn't wait. Anything that hurts another person stops today.
-
-When the day comes, the No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once.
-
-Watch for one link in that chain, though. It gets made before you've decided anything at all.
+When the day comes, the No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once. One link in the chain needs watching, though, because it gets made before you've decided anything at all.
 
 ## The first touch {-}
 
 It's morning. Nobody's home, and you have half an hour. You don't decide anything. Your hand drifts. You never said yes. You just never said no. A man only tells himself, *a little, and then I'll stop.*
 
-Your body woke up on its own. That's plumbing. The offer comes from the Liar under the window, talking like a dealer on a street corner. "First one's free. Just a taste." Everybody knows the free one is how a dealer hooks a new customer. The first touch is the free sample.
+Your body woke up on its own. That's plumbing. The offer is the Liar's, and he talks like a dealer on a street corner. "First one's free. Just a taste." Everybody knows the free one is how a dealer hooks a new customer. The first touch is the free sample.
 
 ![](images/illustrations/first-touch-free-sample.png){.illustration width=80%}
 
@@ -116,6 +102,8 @@ Once your No is said, the rule fits on a sticky note. Hands off. Get up. Then go
 ![](images/illustrations/first-touch-make-the-coffee.png){.illustration width=80%}
 
 The Liar has a line ready for the morning after, too, and it sounds almost holy.
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST 2, 5): seam fixed. Before the No, 'just once' is carrying the plate (sections 'Your own pest', 'Three times a man carries the plate', 'The only size it sells'); the telephone arrives once, after the four rules, as what the pest does once he's out. Cut 'Plate or phone, it's the same move', 'Until your No, there's no vow, no counter and no test' with its guard line, the free-man test (now one sentence; Let It Ring tells it), the 'What answering buys' section, the window tag on the dealer, and drawings negotiate-let-the-caller-call and just-once-he-picked-up. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): MERGED The First Touch (chapters/13b-the-first-touch.md) in as this closing section, per FIXLIST A3: 'First one's free', the first-two-seconds rule, 'Hands off. Get up.' and both drawings kept; dealer re-description ('same old slob, same orange dust'), the separate fasting section and the 'wake up hard' line trimmed. The First Touch's own comments stay in 13b. The telephone is now framed as what the pest does once he's out (canon step 3); before the No, 'just once' is carrying the plate. Third pick-up and 'What answering buys' shortened (free-for-years story is told in full in Let It Ring). One in-your-voice tag kept; 'Notice' x2 cut; faith hinge 'The plain version needs no verse' folded. Ends on the hand-off into I'll Be Sorry in the Morning. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
 

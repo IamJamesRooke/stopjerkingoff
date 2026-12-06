@@ -2,6 +2,8 @@
 
 # The Locked Door {#a-secret-habit}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): the opening's 'That secret, more than any desire...' (echo of All In's last line) now 'the Little Monster has eaten behind that lock ever since'; Ephesus not named again (Paul only). Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 *Nobody can ever know.*
 
 <!-- 2026-12-06 five-star run: Round 1. Drawings locked-door-sentry and secret-tell-her-whole cut (six in a row; the sentry repeated the phone). Widening in the phone scene (the tabs, the chat, the dating app) and in telling her (chats, apps, paid sex, another woman). Weiss: the second quotation cut, the roommate kept as plain fact (source below). 'Today, tell the ones who already know'; one grace line beside God; 'your No' restated in place, not pointed forward; a soft line before the wife deadline; 'If she asks you straight out, don't lie.' -->
@@ -12,7 +14,7 @@ The first week you did it, as a boy, you locked the door. Nobody taught you to h
 
 You knew.
 
-Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do. That secret, more than any desire, is what has kept the Little Monster fed since you were a boy.
+Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do, and the Little Monster has eaten behind that lock ever since.
 
 ## The work of hiding {-}
 
@@ -44,7 +46,7 @@ In the dark this habit looks huge, and it looks like yours alone. In the light i
 
 ![](images/illustrations/locked-door-small-in-the-light.png){.illustration width=80%}
 
-Paul wrote a line about that to the Christians in the city of Ephesus. "All things, when they are reproved, are revealed by the light." To reprove a thing is to expose it, to show it for what it is.
+Paul wrote a line about that. "All things, when they are reproved, are revealed by the light." To reprove a thing is to expose it, to show it for what it is.
 
 Carry it into the light one piece at a time, and it shrinks.
 

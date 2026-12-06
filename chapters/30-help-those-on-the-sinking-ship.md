@@ -1,5 +1,7 @@
 # The Men Still on the Ship {#help-those-on-the-sinking-ship}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): 'that's the Liar's line, or your own nerves' cut; Galatia not named again. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 <!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST C6/B1/B2/B9): the Little Monster and the Liar placed 'back at home' and 'in the yard', so neither is on the ship; 'the same slob' now 'the Liar'; 'look at who's still aboard' now 'see'; 'Paul, the apostle' now 'Paul'; 'Believer or not' hinge cut (the plain sentence stands for everyone). Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
 
 <!-- 2026-12-06 five-star run, round 2: 'under his window' (house picture on a ship) now 'keeps calling'; 'Many men'; the early 'man you're meant to go back for' cut so the ending carries it; fence line softened to 'can leave a boy believing'; second ship drawing cut (two close together). -->
@@ -38,9 +40,9 @@ Then hand him this book.
 
 A man who quit by gritting his teeth is often the harshest judge of the men still aboard. He still half believes he gave up a treasure. That makes him shaky, and a shaky man defends himself by attacking.
 
-You don't need that. You gave up nothing, and you know it. If a voice says, "Who are you to talk?", that's the Liar's line, or your own nerves. Go anyway.
+You don't need that. You gave up nothing, and you know it. If a voice asks, "Who are you to talk?", go anyway.
 
-Paul wrote to a group of young churches in a place called Galatia about what to do with a man caught in some fault. They were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
+Paul wrote about a man caught in some fault. The people around him were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
 
 So don't lead with the verdict. Don't call a married man a cheat. Don't tell a teenager he's filthy. Both already say worse to themselves, every time the screen goes dark.
 

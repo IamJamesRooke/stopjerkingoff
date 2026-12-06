@@ -1,5 +1,7 @@
 # Isn't It Marvelous? {#isnt-it-marvelous}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): 'One fear is left' ending cut (The Rules in One Place keeps it); the window-and-voice sentence now 'By now you know whose it is.'; Corinth not named again. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 <!-- 2026-12-06 five-star run: 'A bad movie would've done as well' now 'Nothing in it touches the grief'; one-plate-is-not-zero line added after 'just once does not exist'; widening (short video, the second look); 'way of escape' no longer claims Paul names it; 'Don't fight the thought'; 'enjoy the thought that follows it' now answer it with "I'm free" and don't keep the picture; italics for the ear removed; 'take them down off the shelf' plainer. Round 2: slip line now 'never tests his No'; 'crutch to lean on'; Paul paragraph trimmed; doubt chain cut. Log: /mnt/project-files/editorial/rest-of-book/bF-ch44-47/CHANGES.md. -->
 
 *Just tonight. It'll help me through.*
@@ -18,7 +20,7 @@ In the first weeks after your No, when the leftover itch comes, or the old bell 
 
 All through those weeks, something wonderful is happening. You're starving the Little Monster, and the Liar will try every trick to get his pet fed. One will catch you off guard, when a short video plays by itself, or a woman walks past and you look twice, and for a second you forget you've stopped. Each one you see through is a trick the Liar has lost.
 
-Paul wrote two things about these moments to the church in Corinth. "No temptation has taken you except what is common to man." And "God is faithful," he says, and will "make the way of escape." So there's always a way out. Often it's as plain as letting the moment pass.
+Paul wrote two things about these moments. "No temptation has taken you except what is common to man." And "God is faithful," he says, and will "make the way of escape." So there's always a way out. Often it's as plain as letting the moment pass.
 
 And it's not a sin to be tempted. The letter to the Hebrews, in the New Testament, says Jesus was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is like weather. It comes and goes, and it's no verdict on you.
 
@@ -28,11 +30,7 @@ And it's not a sin to be tempted. The letter to the Hebrews, in the New Testamen
 
 **Don't doubt your decision.** If you catch yourself feeling low, remember how much of the old lowness came with the habit. If the low is heavy, or it stays, that's a different problem, and a doctor is the person to see.
 
-You had strong reasons for stopping, and now's the time to get them out and look at them again. Remember the lost years, the lost hours, the hiding and, if you pray, the distance from God. A voice will tell you they weren't so bad.
-
-That voice is the Liar. It sounds like your own, and it comes from the yard under your window.
-
-One fear is left, and it comes in two sizes: tonight, and the rest of your life.
+You had strong reasons for stopping, and now's the time to get them out and look at them again. Remember the lost years, the lost hours, the hiding and, if you pray, the distance from God. A voice will tell you they weren't so bad. By now you know whose it is.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Just tonight. It'll help me through.' Kept, with the reader's lie added at the top. The nine lines for a hard moment are now six. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

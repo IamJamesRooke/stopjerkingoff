@@ -1,5 +1,7 @@
 # Fit for Service {#fit-for-service}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): 'throws his voice' now 'only talks'. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 *It's my own business what I do alone.*
 
 You're not only being set free from something. You're being set free for something.
@@ -24,7 +26,7 @@ The good news runs the same way. Every hour you stop handing over goes back to t
 
 ## Off the field {-}
 
-Think how cheaply a man gets put out of action. Say he has a wife and kids at home, and work to do. Maybe a house to build, or a school to start, or a song to finish. How would the Liar get him off the field? The Liar has no hands, so he throws his voice: "It's my own business." Then a screen, a swipe or a second look does the rest, and the man walks himself off the field. A couple of hours later the Little Monster is quiet. The man is spent, no use to anybody until morning.
+Think how cheaply a man gets put out of action. Say he has a wife and kids at home, and work to do. Maybe a house to build, or a school to start, or a song to finish. How would the Liar get him off the field? The Liar has no hands, so he only talks: "It's my own business." Then a screen, a swipe or a second look does the rest, and the man walks himself off the field. A couple of hours later the Little Monster is quiet. The man is spent, no use to anybody until morning.
 
 ![](images/illustrations/fit-the-house-and-the-bait.png){.illustration width=80%}
 

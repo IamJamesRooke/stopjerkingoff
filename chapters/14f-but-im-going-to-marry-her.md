@@ -12,7 +12,7 @@ There's a man you may recognize. He doesn't chase women, and he's never paid for
 
 One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks himself an honest question. "Was that lust? She's the woman I'm going to marry."
 
-That's his "at least": at least I love her. It sounds like his own thought. It's the Liar's line.
+That's his "at least": at least I love her.
 
 Take it seriously. Don't make this about her. Think about what he did with the picture. He took it into a room alone, used it for ten minutes, and felt empty afterward. It was the old habit, with her face on it. He carried the plate up the stairs to the Little Monster, and the banging stopped. For those ten minutes the woman he loves was only something to use.
 
@@ -68,7 +68,7 @@ She may laugh. She may be hurt, and hear it as a no to her. So say the other hal
 
 ## If you already share a bed {-}
 
-Maybe you and the woman you love already share a bed. You haven't ruined anything. A wrong turn can be undone, and forgiveness is a gift, already paid for.
+Maybe you and the woman you love already share a bed. You haven't ruined anything. A wrong turn can be undone. Forgiveness is a gift, and the Bible says it's already paid for. Any man who's been forgiven by someone he hurt knows that kind of gift is real.
 
 But you can't settle this alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
 
@@ -141,3 +141,5 @@ Watch for one trap: telling yourself you'll deal with it later and going on as b
 <!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): new section "What the bed gives him". The final check asks for a benefit lust still gives; a man who loves his girlfriend can name one. This answers him in the book's own mode (nothing to want): what is good is hers and survives the wedding; the missing promise adds only the cheap way out. -->
 
 <!-- 2026-12-03 MOVING WINDOW 37 (ten readers): his question now in quotes for the ear; the Liar added as author of 'at least I love her'; 'pest' became the Little Monster on the stairs (first naming in the chapter); 'in front of witnesses' (said one chapter earlier) became 'made in public'; guard against marrying for the bed; 'aren't as good as married, and you know it' softened; 'what does skipping the promise add' now counts the quiet as well as the way out (closes 'I keep the sex'); 'traded you in for a newer model' (women as users) became her verdict 'not bad, but she'll keep looking'; married-couples claim cut to 'watch their faces'; windshield explained ('the bed starts doing your thinking'); 'can stay'/'can leave'; 'sheet cake' and the month-wedding claim hedged; 'yours to decide' (read as permission) became 'nothing about the bed has changed'; 'Only one choice is closed' (pressure) became 'Watch for one trap', with the Liar. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): Liar tag 'It sounds like his own thought. It's the Liar's line.' cut; forgiveness line now carries a plain reason. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->

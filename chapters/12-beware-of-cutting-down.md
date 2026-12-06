@@ -12,7 +12,7 @@ Sooner or later almost every man in the trap sets himself a limit. It usually fo
 
 You may be living on one of these deals now. "Only without porn" is a limit. So is "only the tame videos". So is "only swiping, never meeting anyone". So is "I'll look, but I won't touch myself".
 
-It sounds like the grown-up option. The Liar's best lines always sound like good sense. This one keeps men chained for life.
+It sounds like the grown-up option. It's the deal that keeps men chained for life.
 
 ## What a limit does {-}
 
@@ -56,9 +56,9 @@ The same goes for every half-measure dressed up as progress. Stopping just short
 
 ![](images/illustrations/cutting-down-one-crumb.png){.illustration width=80%}
 
-Paul wrote a line about this to the Christians in Rome. "But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
+Paul wrote a line about this too. "But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
 
-Paul says two things. First, put on Jesus, like a coat. Second, make no provision for the flesh. The flesh is his word for appetite with nobody steering. In this book it has a face, the Little Monster. A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's the pest's plate, set aside every Saturday with his name on it.
+Paul says two things. First, put on Jesus, like a coat. Second, make no provision for the flesh. In this book the flesh has a face, the Little Monster. A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's the pest's plate, set aside every Saturday with his name on it.
 
 Paul doesn't say to make a smaller provision. He says to make none. You can't starve something you keep feeding.
 
@@ -72,7 +72,7 @@ That sounds harder than a limit. It's far easier. The man with a limit has to de
 
 There's no moderating this. That's a relief. You never have to do the math again.
 
-Cutting it out is where you're headed. You don't have to get there tonight, and nobody's counting your portions. One rule, though. If you've already stopped something, stay stopped. If the screen is gone, leave it gone. The pest is the hungry one. You're the grown man.
+Cutting it out is where you're headed. You don't have to get there tonight, and nobody's counting your portions. The pest is the hungry one. You're the grown man.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Never again is too much. Saturdays only.' Trimmed from Beware of Cutting Down. Adds James's heroin rule of 12-01 ('I can take it and moderate it with willpower'; there is no moderation). Parked: the Romans epigraph (the phrase is kept and explained in place); the Lent man; Augustine in the garden; the edging quotation. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -120,5 +120,7 @@ Cutting it out is where you're headed. You don't have to get there tonight, and 
 <!-- 2026-12-02 PICTURE PASS: 'the itch never dies' became 'never dies down' and 'You can't kill something you keep feeding' became 'starve' (the pest is starved, never killed); 'a pest breathing down his neck' became 'banging over his head' (he lives upstairs and bangs on the floor). -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'The flesh is his word for appetite with nobody steering' cut (Good News, Twice keeps it); Rome not re-named; generic guard 'One rule, though... stay stopped' cut; one Liar tag cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Trimmed where it repeated The Counter (willpower-for-life block, heroin line; the heroin line lives in Let It Ring). Paul named only. Two faith hinges cut. Window-and-sign line now 'the Liar has his line ready... He believes it'. Lead-in before the capitals rule. Closing hand-off cut. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->

@@ -12,11 +12,11 @@ He texts one woman all day. He keeps a few other women writing to him, as backup
 
 He'd tell you he's a man with options. He isn't. Any one of them can ruin his afternoon.
 
-If that's never been you, read on anyway. What drives him can drive any man. His excuse is that the women are real. Ask what he's talking to them for.
+What drives him can drive any man. His excuse is that the women are real. Ask what he's talking to them for.
 
 ## Shopping {-}
 
-You've seen him at the party. He walks in and goes straight to the women. He buys a round, and every glass goes to a woman. Ask him why, and he says, "I'm only being friendly." The Liar wrote that line.
+You've seen him at the party. He walks in and goes straight to the women. He buys a round, and every glass goes to a woman. Ask him why, and he says, "I'm only being friendly."
 
 Try a test. Does he buy the men a drink? A generous man is generous with everybody. This man isn't giving. He's shopping, and he knows what's on the list. It's a hit, a quick little jolt like a dose of a drug, dressed up as a gift.
 
@@ -40,7 +40,7 @@ The chase has a pocket version, and it looks respectable. The dating app.
 
 Wanting a wife is good, and plenty of good marriages began on a phone. But know why you open it. A man looking for a wife reads slowly and writes to one woman. A hungry man swipes. Fifty faces in five minutes, each one judged at a glance, all for the little jolt when one matches.
 
-A slot machine, the kind in a casino, pays a little, now and then, and you never know when. That's what keeps a man sitting at the machine. A match is the same jolt. "Just one more swipe." That's the Liar, under the window, throwing his voice.
+A slot machine, the kind in a casino, pays a little, now and then, and you never know when. That's what keeps a man sitting at the machine. A match is the same jolt. "Just one more swipe," the voice says.
 
 ![](images/illustrations/chase-slot-machine.png){.illustration width=80%}
 
@@ -90,7 +90,7 @@ Where does a man learn he's worth having? Not from a yes. A yes wears off by Mon
 
 A man who knows he's worth having doesn't need a vote every weekend.
 
-One thing doesn't wait. If you're keeping women waiting as backups, they're people. Let them go today, kindly and plainly.
+If you're keeping women waiting as backups, they're people. Let them go today, kindly and plainly.
 
 Once you've seen how the steering works, there isn't much left for anyone to grab.
 
@@ -156,3 +156,5 @@ Once you've seen how the steering works, there isn't much left for anyone to gra
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. Samson: the listener now hears what he lied about ('named something that would make him weak'), 'the story has' is gone, the ambush is 'Twice' (Judges 16:9, 16:12), and 'men who want him in chains' replaces 'dead' (Judges 16:5). 'He keeps a count of the women'; 'the fortieth yes ... the first' (fortieth and fourth blurred); the named lie is answered in one line, 'The women were real. What he wanted from them was a yes.'; 'waiting as backups' for 'on a string'. -->
 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 16: one God sentence after 'promises kept and work finished', with a plain reason beside it: 'If you pray, the Bible says God settled it first, before you'd done a thing. If you don't, this much is plain. Worth a stranger can hand you, a stranger can take back.' 'Let them go today' kept. Decision 17: no 'goes through the truth' line or echo in this chapter; nothing to change here. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'read on anyway' aside cut; two of three Liar tags cut; 'One thing doesn't wait' formula cut from the backups line (the specific instruction stays). Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->

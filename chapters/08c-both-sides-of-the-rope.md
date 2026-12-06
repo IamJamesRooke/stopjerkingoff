@@ -24,7 +24,7 @@ A man who never started still has empty evenings and bad days. But he doesn't ha
 
 ## Why the warnings never worked {-}
 
-Think of a man who watches a scary video about this at noon. By ten he's back on the phone. The video added fear to a man who was already afraid of the habit and afraid of life without it. And a frightened man reaches for his comfort. You know what yours is.
+Every warning adds fear to a man who's already afraid, of the habit and of life without it. And a frightened man reaches for his comfort. You know what yours is.
 
 So the sermon and the horror story end the same way. The man goes upstairs.
 
@@ -103,5 +103,7 @@ The best part is the one you won't see arrive. One ordinary afternoon you'll rea
 <!-- CARRIED OVER from chapters/08c-both-sides-of-the-rope.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): FACT ABOUT THE BOOK ITSELF: 'the bill came with no threats. Nothing on it was a warning about someday' was not true as heard after death grip, Uriah and 'can't be trusted'; the chapter now owns it ('So why did this book hand you a bill? Not to scare you. Some lines stung, but none was a threat about someday'), and the one real someday line (the young man's bill, in It Costs Me Nothing) is gone. THE CORE CLAIM gets its distinction: the man who never started has bad days too; what he lacks is this unease on top. LOOPHOLE shut: 'With nothing left to hide' could be heard as 'stop hiding it and carry on'; now 'Stop, and there's nothing left to hide.' TWO CURES for one shadow are named once: guilt goes by forgiveness, hiding goes by stopping, and the non-praying reader keeps the second half. David's secret is named in place (he took a soldier's wife, had him killed and hid it; not 'an affair', since A City Without Walls says nobody asked what she wanted) so the chapter stands alone; 'iniquity' glossed. Third 'one more cost' hinge in a row replaced. 'you've been told' leaves room for the liar without naming him (the part's two named touches are in A City Without Walls and What Am I Giving Up?). Tug-of-war explained in six words. Log in editorial/devil-merge/review/r1/p4-EDIT.md. -->
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'scary video' man cut (repeats The Easy Method's scare videos); the point kept in one sentence. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Dread no longer called 'shadow' (BOOK-MAP item 7: the Liar's shadow is the Introduction's); heading now 'The dread'. David one clause. Window-and-voice line cut. Faith hinge folded into the plain reason. Closing question cut: ends on 'Nothing to hide. Nothing to dread.' Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->

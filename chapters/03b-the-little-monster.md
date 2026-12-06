@@ -48,7 +48,7 @@ The loop runs the same way every time.
 
 1. **First, a cue.** You get into bed. You step into the shower. The house goes quiet. Your thumb finds the app.
 2. **Then an urge.** Upstairs, the banging starts.
-3. **Then relief.** The Liar says *go on* from under the window, you carry the plate up, and the banging stops.
+3. **Then relief.** The Liar says *go on*, you carry the plate up, and the banging stops.
 
 Notice who never shows up in those three steps. A real woman. You didn't have to be in the mood, or even paying attention. You stepped into the shower, and the Little Monster started banging. Even when a real woman does show up, a match or a one-night stand, she isn't the point. The quiet is.
 

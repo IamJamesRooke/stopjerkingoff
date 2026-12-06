@@ -2,7 +2,7 @@
 
 This book is about you. But "no benefits at all" is a big claim, so here's how I know.
 
-I'm not writing as an authority, looking down at you from the top of the hill. I'm writing as a man whose lust wrecked everything that mattered to him. This is the book I wish I'd had as a teenager, before I ever stepped into this minefield. If you're reading it, you're already in the minefield. So here's the map I followed out.
+I'm not writing as an authority, looking down at you from the top of the hill. I'm writing as a man whose lust wrecked everything that mattered to him. This is the book I wish I'd had as a teenager, before I ever stepped into this maze. If you're reading it, you're already in the maze. So here's the map I followed out.
 
 ![](images/illustrations/who-map-through-the-minefield.png){.illustration width=80%}
 

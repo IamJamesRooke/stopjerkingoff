@@ -1,5 +1,7 @@
 # Decide, and Be Glad {#decide-and-be-glad}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): 'One man's last time' is now a different man (parked car at lunch), so Now alone pays off the Introduction's two-in-the-morning man; one Liar tag cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 <!-- 2026-12-06 five-star run: the 'no license to feed the pest' line replaced with the eyes-open method; 'certain and final' (vow-sounding) now 'you won't be hoping... You'll know it'; grace put first in 'Why glad' (the father in Jesus's story); repentance quote now 'One man told his story on video' (sourced below: Ezekiel, We Need to Talk); 'Bible in his hand' now 'church clothes'; heading 'Free from the day of your No'; drawing easy-way-get-up cut. Round 2: 'mope' glossed; 'gave in', 'back at it'; airport rider; the Liar's 'maybe just tonight'; Greek-word line plainer. Log: /mnt/project-files/editorial/rest-of-book/bF-ch44-47/CHANGES.md. -->
 
 *It can't be that simple.*
@@ -32,17 +34,17 @@ The old vow was a promise to go without. This decision comes when you no longer 
 
 ## One man's last time {-}
 
-Take the man in bed at two in the morning, phone in hand, breaking a promise he made an hour ago. Here's how it ends for him.
+Take a man in a parked car at lunch, phone in hand, breaking a promise he made that morning. Here's how it ends for him.
 
 He's spent years in the loop. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old flatness.
 
-One night he sets the phone down, rolls over, and knows it was the last time. It isn't a vow. He's seeing what's true.
+One afternoon he sets the phone down, starts the engine, and knows it was the last time. It isn't a vow. He's seeing what's true.
 
 <!-- 2026-12-06 Phase 1 (final polish, GROUP-JOBS ch45 job 6): the couch scene is cut, so its drawing is parked here for the lead editor: ![](images/illustrations/easy-way-face-down.png){.illustration width=80%} -->
 
 He braces for months of misery. They don't come. What comes is relief, from the first day. The pest still bangs for a while, louder some days than others. The relief stays.
 
-Why so smooth? The terrible cravings he braced for come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work or stuck in an airport, and you barely notice. Nobody's cured in an airport. He just isn't wavering. The misery is in the wavering. It's the Liar's "maybe just tonight", the door left open a crack.
+Why so smooth? The terrible cravings he braced for come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work or stuck in an airport, and you barely notice. Nobody's cured in an airport. He just isn't wavering. The misery is in the wavering, the "maybe just tonight", the door left open a crack.
 
 So when your day comes, you won't be hoping you've stopped. You'll know it.
 

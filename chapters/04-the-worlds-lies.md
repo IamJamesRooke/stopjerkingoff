@@ -48,7 +48,7 @@ Blind is the word. The Liar doesn't drag a man up the stairs. He just makes sure
 
 
 
-Jesus had a name for the devil too, and his friend John wrote it down. Some men wanted Jesus dead, and Jesus told them whose work that was. The devil's. Then Jesus said, "When he speaks a lie, he speaks on his own; for he is a liar, and its father." Lies are his own work.
+Some men wanted Jesus dead, and Jesus told them whose work that was. The devil's. Then Jesus said, "When he speaks a lie, he speaks on his own; for he is a liar, and its father." Lies are his own work.
 
 That explains the clerk's last trick. He has no key to your house, and he can't climb your stairs. So he stands in your yard, under your window, with your file open, and throws his voice.
 

@@ -1,6 +1,6 @@
 # After a Bad Day {#after-a-bad-day}
 
-Some lies come at a set hour of the day. Start with the hour after a bad one. The Liar's line for that hour sounds like you: "It takes the edge off. I need it to function."
+Some lies come at a set hour of the day. Start with the hour after a bad one. The line for that hour goes: "It takes the edge off. I need it to function."
 
 ## What the edge is {-}
 
@@ -40,7 +40,7 @@ Think back to last time. Did the edge come off? Or did a tantrum just stop for a
 
 Some days are worse than stress. The market drops and takes a year of your savings with it. The job goes. The call comes from the hospital.
 
-On that night the Liar under the window doesn't bother with his usual line, *you've earned it*. He has a shorter one. *Who cares now?*
+On that night the Liar doesn't bother with his usual line, *you've earned it*. He has a shorter one. *Who cares now?*
 
 It sounds like despair. It's still a sales pitch. He's asking you to hand over a clear head, on the one night you need it most. And don't carry that night alone. Call a friend, a pastor or a doctor.
 

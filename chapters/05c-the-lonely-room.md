@@ -6,7 +6,7 @@ It comes in two sizes, a small one and a large one.
 
 ## After the date {-}
 
-The small size first. A date went badly, or nowhere. Or you had a fight with your wife and she's gone to bed with her back to you. You've got the sour ache of being rejected. Tonight of all nights, you tell yourself, you're owed something. The ache is real. The debt isn't. That's the Liar's line, from under the window.
+The small size first. A date went badly, or nowhere. Or you had a fight with your wife and she's gone to bed with her back to you. You've got the sour ache of being rejected. Tonight of all nights, you tell yourself, you're owed something. The ache is real. The debt isn't.
 
 What the habit offers is company that can't say no, because nobody is there. Or company that says yes to anyone: a match you text at midnight and don't even like, a paid chat, a stranger for one night.
 
@@ -30,7 +30,7 @@ Every secret is a brick. You lay them yourself, one evening at a time, between y
 
 Loneliness has broken men who quit by willpower alone. One man set himself a goal of five years and reached day 280. He had, in his own words, "even lost interest in porn". Then he went back to it. He wrote, "I ended up relapsing because I was overwhelmed by extreme loneliness and the feeling that nothing in my life was going right."
 
-The porn had gone, but one lie was still standing: when a man is lonely enough, this is where he goes. It sounded like his own thought. It was the Liar's line. No number of days will make it go away. It has to be seen through. And one night of going back doesn't erase the days. You learned something on every one of them.
+The porn had gone, but one lie was still standing: when a man is lonely enough, this is where he goes. It was the Liar's line. No number of days will make it go away. It has to be seen through. And one night of going back doesn't erase the days. You learned something on every one of them.
 
 Loneliness is a hunger for people, and the habit feeds it a photograph.
 
@@ -44,7 +44,7 @@ A hard day, a bored hour, a sleepless night, a lonely room. In every one the hab
 
 A man who believes he needs the habit to cope will reach for it every time life presses on him. A man who knows he doesn't need it stops reaching for it, and his hands are free for something real.
 
-Jesus made an offer to tired men. "Come to me, all you who labor and are heavily burdened, and I will give you rest." Notice the word he chose. Rest. It's better than relief, and you know the difference. Relief is what you've been buying every night for years, and it has never lasted until morning.
+Jesus made an offer to tired men. "Come to me, all you who labor and are heavily burdened, and I will give you rest." Notice the word he chose. Rest. It's better than relief, and you know the difference. Relief is what you've been buying every night for years, and it has never lasted until morning. Whatever you believe, a man with no secret to haul sleeps lighter.
 
 So the next time life presses on you, ask one small thing. Do I need this, or does the Little Monster?
 

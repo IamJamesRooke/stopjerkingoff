@@ -1,5 +1,7 @@
 # The Hard Journey of Not Drinking Bleach {#not-drinking-bleach}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): 'That's the Liar, throwing his voice' tag cut to 'the Liar'. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 *Stopping takes courage.*
 
 Here's the laugh.
@@ -46,7 +48,7 @@ Now try a few bargains of our own, in a forum member's voice.
 
 "I don't drink it. I just scroll through pictures of the glass."
 
-Swap the glass for the app, the second look or the old scene you replay, and the lines don't change. Neither does who wrote them. That's the Liar, throwing his voice. He's the one who says it takes courage, too. A man who thinks he has to be a hero can always find a reason he isn't one tonight.
+Swap the glass for the app, the second look or the old scene you replay, and the lines don't change. Neither does who wrote them: the Liar. He's the one who says it takes courage, too. A man who thinks he has to be a hero can always find a reason he isn't one tonight.
 
 The joke isn't on the men. Every one of them is trying. It's on the idea that this takes heroics.
 

@@ -8,7 +8,7 @@ Most men think they've counted the cost and found it small. Nothing has blown up
 
 Look at the picture inside that thought. It's a landmine, buried somewhere ahead. One day a man might step on it. His wife finds the history, or his boss finds the laptop. Or he might cross the whole field and never touch it. So each morning he checks himself over, finds both legs attached, and says, "So far, so good."
 
-That picture is wrong, and it's the one that keeps you walking. It sounds like your own thought. It's the Liar's line, thrown from under the window, and you've been buying it every morning.
+That picture is wrong, and it's the one that keeps you walking. It's the Liar's line, and you've been buying it every morning.
 
 ## The account {-}
 

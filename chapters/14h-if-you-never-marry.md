@@ -32,7 +32,7 @@ Worse, a man who stares at pictures can lose his appetite for the real meal.
 
 A harder question, and no blaming yourself. Why are you single?
 
-Nobody can answer that for you, and a hundred things go into it. Some of them were never in your hands. But count what the habit took out. Every night, the plate you carried up the stairs used something up. It was the push that gets a man across a room to say hello. The habit can teach a man to lose interest in a woman once the itch goes quiet, even if she was only in his head. And the Liar under the window called it your share.
+Nobody can answer that for you, and a hundred things go into it. Some of them were never in your hands. But count what the habit took out. Every night, the plate you carried up the stairs used something up. It was the push that gets a man across a room to say hello. The habit can teach a man to lose interest in a woman once the itch goes quiet, even if she was only in his head.
 
 The screen didn't comfort the man who was shut out. It kept him busy while the door he could have walked through stayed shut.
 
@@ -52,7 +52,7 @@ First, company. You'll miss being touched. Say so plainly. It's no small thing, 
 
 One more thing, said gently. If the loneliness ever turns dark, and you think of ending your life, that's bigger than this book. Tell a doctor, a friend or a crisis line today. You are not a burden to them.
 
-Second, being of use. A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul, writing to the church in Corinth, said an unmarried man can care for the Lord's work without being pulled two ways. That strength was built to be spent on something, and a screen isn't something.
+Second, being of use. A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul wrote that an unmarried man can care for the Lord's work without being pulled two ways. That strength was built to be spent on something, and a screen isn't something.
 
 ## The rest of your life {-}
 
@@ -128,3 +128,5 @@ Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second vic
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p7-EDIT.md. No devil added: the liar here is the world, which fits the map. The dark-thoughts paragraph moved up under Company (it sat right before 'Nobody's forcing you off the couch') and now names a crisis line, as the Appendix does. Pictures cut so the photograph of dinner stands: the stands and snacks, 'by the month', the second table with its seat (which also promised what the line before said nobody can promise). The apps claim narrowed to the apps and to one site's numbers (OkCupid 2009 per the notes above). 'Thirty years' had no antecedent and 'Nobody lives thirty years. You only ever live today' sounded like one day at a time: the section is now 'The rest of your life' and counts what one day costs. 'Paul, the apostle, never married' became 'had no wife when he wrote it' (1 Corinthians 7:8 says no more) and says who Paul was. 'Use.' became 'Being of use.' 'Their best years' became 'years'. -->
 
 <!-- 2026-12-04 MOVING WINDOW 38 (ten readers): the Liar named as author of the honest-sounding lie; 'everybody would eat... at that table' (a second table beside the dinner picture) became 'Everybody was supposed to win'; 'the line' defined in place (no sex outside marriage); 'fed... full' (the pet's words) became 'satisfied'; 'chew pictures' became 'stare at pictures of dinner'; 'That's the whole point of it' cut (no owner); third 'picture of the feast' became 'a screen'; 'never sex or no sex' (contradicted 'no sex for the rest of your life') became 'never the screen or a wife'; 'no promise' (the vow, in the chapters around it) became 'no guarantee'; 'she' given an owner; bold run-in labels spoken ('First, company'); Paul now unmarried 'when he wrote to the church in Corinth', paraphrase kept close to 1 Cor 7:7 and 7:32-35 without quotation marks; 'tissue' became 'screen'; 'All you go without is a picture' (contradicted 'you may miss it') became 'All the habit ever gave you was a picture'. OkCupid 2009 kept (source below). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): window tag sentence cut; Corinth not re-named. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->

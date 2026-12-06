@@ -1,6 +1,6 @@
 # The Woman Who Says Your Name {#the-woman-who-says-your-name}
 
-The Liar has a line for the man who wants more than a video, and it sounds like your own. *She's not a video. She knows me. She says my name.*
+The Liar has a line for the man who wants more than a video. *She's not a video. She knows me. She says my name.*
 
 A man on a live stream pays a woman to say his name out loud. She says it. Then she says the next man's.
 
