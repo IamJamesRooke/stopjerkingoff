@@ -48,9 +48,7 @@ A minute ago she was a picture. Now she's a person. "Looking is free" can't surv
 
 ## The first look and the second {-}
 
-Jesus drew his line at the look, not at any website. He said a man who gazes at a woman "to lust after her" has already committed adultery in his heart.
-
-He doesn't say that seeing a beautiful woman is a sin. Noticing beauty isn't lust. The difference is in three small words, "to lust after". That's a look with a purpose. For many men it's the second look, the one you go back for.
+Jesus drew his line at the look, not at any website. He doesn't say that seeing a beautiful woman is a sin. Noticing beauty isn't lust. His line is the look that lusts after her, a look with a purpose. For many men it's the second look, the one you go back for.
 
 One word for the man who can't tell which look he gave. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. When you can't tell, don't put yourself on trial. Just don't go back for another look. Don't confess the same thing twice. That kind of over-checking is common, and a doctor or a counselor can help.
 
@@ -68,7 +66,7 @@ The woman on your phone isn't in the room. She's light on a piece of glass.
 
 The scroll has never given you anything but the itch for the next swipe.
 
-You don't have to throw out the phone, but an app that keeps walking you up to your line can go. Next time, ask your one question. You'll see a woman alone in a bathroom, holding a pose for a phone.
+Keep the phone, but an app that keeps walking you up to your line can go. Next time, ask your one question. You'll see a woman alone in a bathroom, holding a pose for a phone.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'm only looking. Looking is free.' Merges A Scroll Isn't Porn and Why Are You Doing That? The joke lands on the pest, never on her: the fish-kiss and pulled-muscle lines, the captions and the list of things to tell her ('put some clothes on') are parked, with the shirtless man, 'some women do this on purpose' and the pin-up drawing. The scrupulosity paragraph is kept. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -147,3 +145,5 @@ You don't have to throw out the phone, but an app that keeps walking you up to y
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Closing question made a statement; 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Picture him trying it' section (pest pouting in the mirror, rotting-cheese line, drawing) cut; closing mirror clause replaced by her own picture. 'Notice' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): Matthew 5:28 no longer quoted here (The Back Door gives it in full); now 'Jesus drew his line at the look' and straight on, 'the look that lusts after her, a look with a purpose'. 'You don't have to throw out the phone' now 'Keep the phone'. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

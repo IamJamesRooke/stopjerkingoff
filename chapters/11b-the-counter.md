@@ -2,7 +2,7 @@
 
 # The Counter {#the-counter}
 
-*If I can just hold out long enough, the wanting will stop.*
+*Day forty-seven. Don't break the streak.*
 
 <!-- 2026-12-06 five-star run: bB-ch28-31 round 3 (final). 'going back made perfect sense' now 'made sense to him. But he was running on false information' (no pardon to lift out). -->
 
@@ -12,7 +12,7 @@
 
 A man picks a date, deletes the dating app, grits his teeth and waits.
 
-His whole plan is that one sentence. Hold out long enough, and the wanting stops.
+His whole plan fits in one sentence. Hold out long enough, and the wanting stops.
 
 How long is long enough?
 
@@ -20,7 +20,7 @@ How long is long enough?
 
 Pass a driving test, and you know the moment you've passed. The examiner tells you. When you're holding out, nobody tells you. So the man counts.
 
-Now there's an app for it. It pings him every morning: Day 47! Badges! Then it asks for Day 48. A climbing number feels like proof.
+There's an app for it now. It pings him every morning: Day 47! Badges! Then it asks for Day 48. A climbing number feels like proof.
 
 A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak can't forget the habit. He's keeping score. No shame in that. It was the best tool anyone handed him.
 
@@ -28,9 +28,9 @@ And who counts days? A man scratching lines on a cell wall. The counter keeps yo
 
 ![](images/illustrations/counter-cell-wall.png){.illustration width=80%}
 
-## Back to zero {-}
+## The reset {-}
 
-Then there's the reset. One slip on day sixty-one, and the app says zero. Sixty-one days, gone! They aren't gone. The days happened. Only the number went blank, and a slip never sends a man back to zero.
+Then there's the reset. One slip on day sixty-one, and the app says zero. Sixty-one days, gone! They aren't gone. The days happened. Only the number went blank.
 
 So what does the man at zero do? Most often he thinks, "Well, it's ruined now." He wastes the whole weekend and starts counting again on Monday. The counter turned one bad night into three.
 
@@ -175,3 +175,5 @@ Ask a man who quit biting his nails how many days it's been. Chances are he can'
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Pastor fix: 'and for the believer the answer is still a Who' before the thesis line; the long capitals line set in sentence case; 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Quitting usually goes like this' paragraph cut to one line; 'Call it the Willpower Method' and its later uses dropped. 'Watch' opener, two plates, two 'plain', one list cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST B, C): opening italic line (The Easy Method's sentence again) now the streak counter's voice, '*Day forty-seven. Don't break the streak.*'; 'that one sentence' now 'fits in one sentence'; 'and a slip never sends a man back to zero' cut and the heading 'Back to zero' now 'The reset' (If You Slip owns it). Opener 'Now there's an app' now 'There's an app for it now'. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

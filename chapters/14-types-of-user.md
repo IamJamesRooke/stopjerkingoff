@@ -36,9 +36,9 @@ The tax collector worked for the Roman rulers, and his own people despised him. 
 
 ![](images/illustrations/every-man-pharisee-and-tax-collector.png){.illustration width=80%}
 
-Every man in the trap is feeding the same Little Monster, and the way out is the same from every depth.
-
 That kind of pointing starts with the Liar, out in the yard. He points at the next man, so you won't look at the plate in your own hands.
+
+Every man in the trap is feeding the same Little Monster, and the way out is the same from every depth.
 
 ## Room by room {-}
 
@@ -111,3 +111,5 @@ There's only one way to shut a door. You look inside and see there's nothing in 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Honestly, I can go two weeks...' (repeats I Could Stop Any Time word for word) now 'the man who boasts he can go two weeks'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Closing 'ask one thing' line and teaser ending ('a screen is glowing') cut; ends on 'nothing in the room you want'. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): the two paragraphs after the Pharisee drawing swapped, so 'That kind of pointing starts with the Liar' follows the Pharisee's pointing. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

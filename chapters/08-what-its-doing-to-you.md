@@ -4,6 +4,8 @@
 
 The lie here is short: "So far, so good. It costs me nothing."
 
+This part of the book isn't here to scare you into stopping. It's the receipt for something that gave you nothing.
+
 Most men think they've counted the cost and found it small. Nothing has blown up. The wife doesn't know. The job is fine. The body works.
 
 Look at the picture inside that thought. It's a landmine, buried somewhere ahead. One day a man might step on it. His wife finds the history, or his boss finds the laptop. Or he might cross the whole field and never touch it. So each morning he checks himself over, finds both legs attached, and says, "So far, so good."

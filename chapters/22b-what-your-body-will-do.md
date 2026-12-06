@@ -40,15 +40,11 @@ That isn't a check. It's the habit in a lab coat.
 
 ## What's really happening {-}
 
-Doctors haven't studied the flat spell well. Men report it, and there's a usual guess at the reason. For years the body was flooded with more stimulation than any man was built for. It likely coped by turning its own sensitivity down. Take the flood away, and for a while ordinary life isn't loud enough to register. Then the dial comes back up.
+Doctors haven't studied the flat spell well, but the usual guess is simple. After years of more stimulation than any man was built for, the body turned its own dial down. Take the flood away, and the dial comes back up in its own time, often in a week or two.
 
 So the flat spell looks like repair. A man in bed with the flu doesn't run a marathon to prove his legs still work. He rests, and he gets well.
 
 ![](images/illustrations/body-flu-no-marathon.png){.illustration width=80%}
-
-How long does it last? Some men never get one. Men who do often say a week or two. For a few it runs much longer. There's no timetable, so don't measure yourself against one.
-
-See it for what it is. The pet has gone quiet, and you're worried about the silence. Enjoy the quiet.
 
 So don't test. Not with a screen, an old scene in your head, or your hand. Not "just to check". Leave your body alone, and it'll announce its own return, often on some ordinary morning, with no help from you.
 
@@ -91,3 +87,5 @@ That's your body, and none of it is a slip. But what if you do slip?
 <!-- 2026-12-04 MOVING WINDOW 53 (ten readers): the Liar now speaks inside the flat-spell story ('Stopping broke you. Better check.' with the I-to-you clue from Whose Voice Is That?), so 'Look at what the Liar just did' has a referent; the flies quote placed ('seventy-six days in', sourced); 'plumbing' glossed; morning erections note the flat-spell pause; 'complaint' now 'story'; 'measured in a lab' now 'Doctors haven't studied ... well'; married sentence untangled; 'bench-press a truck' now 'as strong as a bull'; the hook no longer promises a morning ('maybe') or repeats Never Test It's opening. Kept, against eight readers: 'And that ends his freedom for a long time' (James's Decision 20; FLAGS). -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Notice the word' folded ('That "you" is the Liar'); test list thinned by one item. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): 'What's really happening' cut to the guess, the flu picture and the don't-test line (how-long and enjoy-the-quiet paragraphs folded or cut). 'If you've already checked, stop there' stays one line. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

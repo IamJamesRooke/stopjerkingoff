@@ -24,11 +24,9 @@ Because you've tried deciding before.
 
 You know the loop. You gave in on Saturday. On Sunday you confessed, or you made a vow to the mirror. On Monday you resolved, and you meant it. By some gray Thursday you were back at it.
 
-Confess, resolve, fail. Confess, resolve, fail.
-
 ![](images/illustrations/decide-the-old-loop.png){.illustration width=80%}
 
-It never held, and now you know why. The confessing wasn't the fault. The resolve was. A man can't stay glad about losing something he still treasures. He mopes, the moping turns to craving, and the craving wins.
+It never held, and now you know why. The fault was in the resolve. A man can't stay glad about losing something he still treasures. He mopes, the moping turns to craving, and the craving wins.
 
 That belief in the treasure was the Liar's whole trick. The trick had to be seen through, lie by lie, before a decision like this could hold. You're not giving up a treasure. You're done carrying the plate up the stairs for nothing.
 
@@ -46,7 +44,7 @@ The cravings he'd braced for never came.
 
 <!-- 2026-12-06 Phase 1 (final polish, GROUP-JOBS ch45 job 6): the couch scene is cut, so its drawing is parked here for the lead editor: ![](images/illustrations/easy-way-face-down.png){.illustration width=80%} -->
 
-Why so smooth? Those cravings come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work or stuck in an airport, and you barely notice. Nobody's cured in an airport. He just isn't wavering. The misery is in the wavering, the "maybe just tonight", the door left open a crack.
+Why so smooth? Those cravings come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work, and you barely notice. You're not cured on those days. You just aren't wavering. The misery is in the wavering, the "maybe just tonight", the door left open a crack.
 
 So after your No, you won't be hoping you've stopped. You'll know it.
 
@@ -128,3 +126,5 @@ What makes this decision hold isn't guilt, and it isn't grit. It's that you've s
 <!-- 2026-12-04 MOVING WINDOW 43 (ten readers): decide-now vs No-later untangled: instruction 1 says 'When your day comes'; 'On the day you say your No'; the warning says 'Say it once you've seen through every lie, at the final step'; the tonight paragraph cut to one 'tonight' with a guard ('no license to feed the pest'); the Liar's-not-tonight line added in w42 cut (confused readers). 'done the first one' now 'tried deciding'; 'act' now 'trick'; 'refusing to go back' now the plate and stairs; couch man stays on the couch (cushion, not nightstand); grace glossed; 'moping in religious clothes' now 'with a Bible in his hand'; 'he might' now 'God might'; 'few weeks to starve' left to The First Weeks; hook no longer names the next title. Repentance quote flagged by all ten is sourced (Brother Zeke, notes above). Joins: The First Weeks (no No-yet repeat, couch line cut, 'woken up hard' plain, 'him' fixed, truck sentence split, last line no longer contradicts 'fainter', hook leads to Isn't It Marvelous?); Will It Be Harder for Me? (Corinth placed; thorn not removed, grace to carry it). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): seam fixed before 'Why so smooth?' ('The cravings he'd braced for never came.'); 'when your day comes' x3 now 'At the Final Step', 'after your No', or cut with the teaser ending (chapter ends on 'seen the trap for what it is'); 'Here's' line cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): cut the 'Confess, resolve, fail' chant and 'The confessing wasn't the fault' (The Empty House owns them; now 'The fault was in the resolve'); cut the 'stuck in an airport' scene (Good News, Twice owns the week away). 'The cravings he'd braced for never came' kept. Loop drawing kept. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

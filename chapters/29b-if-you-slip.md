@@ -54,17 +54,8 @@ He'll try other lines too.
 
 - **"I'll never be free."** One slip has become a life sentence. Would you say that to a friend?
 - **"From now on I must be perfect. Up at five, a ten-mile run, an hour of prayer, no sugar."** That's guilt pretending to be discipline. You'll keep it up for four days, collapse, and reach for the phone.
-- **"I shouldn't even feel desire."** Yes, you should. You're a man, not a statue. The trouble was never the noticing. It was the second look, the one you take on purpose.
 
-Every one of those thoughts feels like repentance, and none of them is. Repentance, turning around, is quick, and it faces forward.
-
-## Wanting it to hurt {-}
-
-Some men, often religious ones, get one snare all to themselves.
-
-A man follows this method and finds stopping easy. Then he feels guilty that it was easy. After all those years, surely it ought to cost something. So he sets about making it hard. He sulks. He punishes himself. He even half welcomes a fall, so he can feel truly wretched afterward.
-
-That's the same lie, dressed for church. Brooding isn't humility, and it isn't payment. You don't owe misery on top. Hating yourself never bought back one hour. Get up.
+Both of those thoughts feel like repentance, and neither one is. Repentance, turning around, is quick, and it faces forward.
 
 ## If the struggle goes on {-}
 
@@ -183,3 +174,5 @@ That's everything you need for yourself. The last job is for somebody else.
 <!-- 2026-12-04 MOVING WINDOW 56 (ten readers): the wife's truth now said once only (bed paragraph's copy cut, 'Tell her today' kept); Proverbs 24:16 framed honestly as about trouble, point kept. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): second 'already paid' cut (the first, with John's letter, stays); 'Think of'/'Say you' openers and 'plainly' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): 'Wanting it to hurt' cut (guilt is already answered here and earlier in the book); the 'I shouldn't even feel desire' bullet cut (What isn't a slip already says it). Core kept: not back to zero, the hurdle, three things, the lies after a slip. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

@@ -76,8 +76,6 @@ You can marry sooner, with ten guests and a cake. Or you can let the bed wait fo
 
 ![](images/illustrations/marry-her-small-wedding.png){.illustration width=80%}
 
-Watch for one trap: telling yourself you'll deal with it later and going on as before.
-
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'This is different. I love her. And nobody buys a car without a test drive.' Merges But I'm Going to Marry Her and The Test Drive. The studies shrink to a line. Parked: who sent or asked for the picture; 'What you compare her to'; the Driscoll line; the 2023 studies in detail; 'No woman will wait', 'How to say it' and 'A smaller field' (parked whole; the divorce-law and dating-field material stays parked by James's call of 12-01). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
 <!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md): NEW CHAPTER, the hardest case under the fifth head, Take. The man is an anonymous archetype (STYLE.md, archetypal stories), written at James's direction: keep the biblical view as the ideal. No quotations and no statistics. -->
@@ -147,3 +145,5 @@ Watch for one trap: telling yourself you'll deal with it later and going on as b
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Later is one of the Liar's favorite words.' cut (The Final Step keeps 'Tomorrow'). Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Gracious 'You haven't ruined anything' paragraph moved up to just after 'as good as married'; 'already paid' cut; openers and 'plain' thinned; 'plain good sense' (echo of Where the Line Is) now 'sensible'. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): orphan last line 'Watch for one trap: telling yourself you'll deal with it later and going on as before.' cut; the chapter now ends on 'Either way, you still decide what you carry up those stairs.' and the small-wedding drawing. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

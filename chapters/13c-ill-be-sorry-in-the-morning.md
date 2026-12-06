@@ -30,7 +30,7 @@ And the guilt never paid for anything. It feels like payment because it hurts. B
 
 The Bible says forgiveness was never for sale. It's a gift, and Jesus already paid for it. Think of a friend who forgave you. He didn't wait until you'd suffered enough.
 
-The guilt does one other thing. A man who feels low looks for comfort, and you know where you've trained yourself to find it. By evening the Little Monster is banging on the floor. The guilt isn't the price of last night. It's the first step toward tonight.
+The guilt does one other thing. A man who feels low looks for comfort. By evening the Little Monster is banging on the floor. The guilt isn't the price of last night. It's the first step toward tonight.
 
 Real sorrow is different. It turns a man around. If you're sorry this morning, that's real, and you don't need to feel worse first. The planned guilt only walks a man back up the stairs.
 
@@ -55,3 +55,5 @@ Take away the promise to be sorry, and see what's left. A plate, a pest, and a s
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Second definition of grace cut (The Button keeps it); 'If you don't believe a word of that' hinge cut, the friend who forgave stays. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Range list cut to one item; 'Now ask'/'But ask' openers cut; one general 'plate' cut. 'Already paid' kept here (the book's one). Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): cut 'and you know where you've trained yourself to find it' (The Easy Method's line); 'It's the first step toward tonight' kept. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

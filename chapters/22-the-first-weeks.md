@@ -36,15 +36,11 @@ It doesn't hurt. Some days it's louder than others, and louder is still only an 
 
 Men who quit by gritting their teeth get through this part too. The itch isn't what brings them down. The cues do.
 
-## The turn signal and the wipers {-}
+## The old bell {-}
 
 For years you've answered the itch at set times and in set places. Now the places themselves set the banging off. The bed. The shower. The empty house. The phone in the dark. So does the app you used to open. The bell is the cue. The banging is what the bell sets off. The bell sounds like three plain thoughts. "I'm in bed." "I've just woken up." "Everyone's out."
 
-Your brother lends you his truck. His turn signal sits where your wipers are. You know that perfectly well, and for two weeks you still switch on the wipers at every corner.
-
-![](images/illustrations/first-weeks-wipers.png){.illustration width=80%}
-
-Nothing's wrong with you or the car. It's an old groove, and it wears out fast if you don't treat each misfire as a crisis. When the bell rings in the first days, you'll think, "This is when I'd normally do it." That's all it is. A cue is a reminder, and it can't give you orders. The world will keep ringing the bell too. It doesn't stop selling because you stopped buying.
+Nothing's wrong with you. It's an old groove, and it wears out fast if you don't treat each misfire as a crisis. When the bell rings in the first days, you'll think, "This is when I'd normally do it." That's all it is. A cue is a reminder, and it can't give you orders. The world will keep ringing the bell too. It doesn't stop selling because you stopped buying.
 
 One man makes the bell louder. He quit to win a reward, like more energy or confidence, so he checks himself every morning, and every stray thought looks like failure. Leave the bell alone, and it wears out.
 
@@ -53,12 +49,6 @@ One man makes the bell louder. He quit to win a reward, like more energy or conf
 It takes a few weeks. Nobody can give you the day, and you don't need it. Don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone. The Liar is glad to answer it for him. "It'll never stop. You'll feel like this forever." That's the whole lie, and the bell itself says otherwise.
 
 If a twinge comes, let it pass, or pray, and get on with your day. Each bell is fainter than the last.
-
-All but one. That one isn't a bell. It's a voice, and it comes on the worst night you've had. It sounds perfectly reasonable: "Just tonight. It'll help me through."
-
-Suppose you listen. You get five minutes of noise, and nothing in it touches the trouble. Then the trouble is still there, plus shame, and the Little Monster has had his plate. "Just tonight" is only "just once" with a sad story attached, and just once does not exist.
-
-So settle it now. You don't need the habit on the good nights or on the worst night of your life. It was never a crutch to lean on.
 
 ## Name it {-}
 
@@ -76,7 +66,6 @@ And it's not a sin to be tempted. The letter to the Hebrews, in the New Testamen
 
 **Don't fight the thought.** Men who run on willpower spend their days trying to forget the habit. You don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, let it cross. Don't follow the old thought, and don't keep the picture. You'll be surprised how soon you stop thinking of it at all.
 
-**Don't doubt your decision.** If you catch yourself feeling low, remember how much of the old lowness came with the habit. You had strong reasons for stopping, and the first weeks are the time to get them out and look at them again. Remember the lost years, the lost hours, the hiding and the distance from God. A voice will tell you they weren't so bad. By now you know whose it is.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'What if the banging never stops?' Kept, with the reader's lie added at the top and the epigraph removed (it is saved in PARKING.md). Takes 'When does the urge go for good?' from Questions Men Ask. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -144,3 +133,5 @@ And it's not a sin to be tempted. The letter to the Hebrews, in the New Testamen
 <!-- 2026-12-04 MOVING WINDOW 44 (ten readers): last line now a voice, not a bell ('That one isn't a bell. It's a voice'), so a cue never 'sounds reasonable' and Isn't It Marvelous? opens on that voice; bell defined once as the cue, the banging as what it stirs up; the three bell thoughts are spoken, not a bullet list; long places sentence split; Willpower Method now 'gritting their teeth'; superpowers glossed; 'I'm free' left to Isn't It Marvelous? (here: 'let it ring'); heading 'One man, week one' (he's in bed, not on a couch); 'aroused' cut; 'no history to delete'; starting gun glossed; doorbell. Coach quote kept: sourced above (QuitByHealing). Joins: Decide, and Be Glad lost its 'Don't brace' warning (this chapter answers it) and heading is 'One warning'; 'Waiting isn't a night off'; 'That promise is for the man walking out of the habit'; Isn't It Marvelous? no longer ends 'That's the first weeks'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): recovery coach paragraph, the 'I'm free' answer, the clock simile and its drawing (marvelous-staring-at-the-clock) cut; starting gun kept; teaser ending cut (ends on 'By now you know whose it is'); 'Say you' opener and one list item thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): cut 'All but one. That one isn't a bell. It's a voice' through 'It was never a crutch to lean on.' and the 'Don't doubt your decision' paragraph (Let It Ring and Whose Voice Is That? own both); the wipers cut from the picture stack (truck paragraph and drawing first-weeks-wipers.png); heading now 'The old bell'. Bell and starting gun kept. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

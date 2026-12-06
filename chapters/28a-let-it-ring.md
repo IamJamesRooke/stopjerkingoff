@@ -28,7 +28,7 @@ Second, not answering takes no effort. You're not wrestling the telephone. You'r
 
 The old cues will set the pet off. The empty apartment. The photo in the feed. The hotel room on a work trip. The bad day. The bell is the time and the place. The telephone is the pet, calling from the yard. Let it ring. It will stop, usually sooner than you'd think.
 
-You know your hour. The shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A ring you saw coming is only a ring.
+You know your hour. The shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A ring you saw coming is only a ring. And if you catch yourself halfway in, hang up: close it, put the phone down, and leave the room.
 
 ## Too easy {-}
 
@@ -40,19 +40,11 @@ Nobody ever proved he was free of heroin by putting the needle back in. The test
 
 Just once does not exist.
 
-Stopping was easy because you saw the pet had nothing to give. Feed him once, and you've told yourself he has something after all. He's back in, banging again, and you're a man who wants it. That man never found stopping easy. You know him. You were him for years, with rules like "only on weekends" and "only this once". How long did it ever hold?
-
-![](images/illustrations/revelation-back-at-the-top-of-the-stairs.png){.illustration width=80%}
+Stopping was easy because you saw the pet had nothing to give. Feed him once, and you've told yourself he has something after all. He's up on the step, banging again, and you're a man who wants it. That man never found stopping easy. You know him. You were him for years, with rules like "only on weekends" and "only this once". How long did it ever hold?
 
 The idea that you're the one man who can have a little is the Liar flattering you. Swallow it, and it's pride. An old proverb from the Bible has it right. "Pride goes before destruction, and an arrogant spirit before a fall." Anyone who's watched it happen to a friend knows it's true.
 
 So keep one answer for life, however long you've been free, and it costs no grit: No. Not once, for any reason. Not on a lonely night, not "to help me sleep", not "just to see if I've beaten it". That isn't a vow you strain to keep. A man who's seen the habit for what it is doesn't need to find out. Neither does a man who still feels a pull some days. A pull isn't a doubt.
-
-## If you've already picked up {-}
-
-Maybe you catch yourself halfway in. You're mid-scroll, and it's already begun.
-
-You don't need a fight. Hang up first. Close it, put the phone down, take your hand away, and leave the room. Give it a minute. An itch you don't scratch starts to fade on its own. Even if it went all the way, stop there. Don't carry another plate.
 
 ## Don't wait for the feeling {-}
 
@@ -119,3 +111,5 @@ The telephone isn't all you'll hear. Some nights a voice comes with it, and you'
 <!-- 2026-12-04 MOVING WINDOW 51 (ten readers): Maltz's book named (Psycho-Cybernetics; 'ignore the ringing telephone' is his tranquilizer chapter; check wording before print); the Liar's clause cut from the armchair so the closing voice lands new; cues are 'only the pet dialing again' (bell/phone canon); 'The easy door' (room, door, trap: a new picture after the pet is out) now 'Too easy', told with the pet let back in; 'Often he wasn't' (unproven) now 'Not always'; 'Just once does not exist' added; 'Saturdays' glossed; 'one rule for life' (heard as a vow, against The Final Step's 'prisoner's sentences') now 'one answer for life ... it costs no grit: No'; 'lonely anniversary' now 'lonely night'; the light switch (third picture) cut; full slip: 'a slip, not a plan', grace for the praying man; health risk: see a doctor; the unmarried telling 'plainly and kindly'. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): the Liar's return now a few words (The Final Step tells it); 'tell that one person you trust' cut; 'Say you' x2 and 'Think' openers cut; cue list and halfway-in list thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): 'He's back in' now 'He's up on the step' (after the No he's outside); 'If you've already picked up' cut to one sentence at the end of the armchair section (If You Slip owns the slip). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

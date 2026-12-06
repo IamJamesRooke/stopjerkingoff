@@ -20,7 +20,7 @@ The farmer stands at the edge of his field every morning, looking at the sky. Th
 
 ![](images/illustrations/timing-watching-the-clouds.png){.illustration width=80%}
 
-## Three questions about when {-}
+## Then when? {-}
 
 When you started, did you decide to keep going for life? Of course not.
 
@@ -34,21 +34,13 @@ Stopping won't be easier next year. You'll only have paid another year for it. D
 
 ## "Not tonight, anyway" {-}
 
-The Liar has a second line, and it sounds like a win. "Not tonight, anyway."
-
-A door-to-door salesman hears "not today" and writes down when to come back. The Liar works the same way. He can lose tonight and not mind, so long as the question stays open.
-
-Your No, said out loud, closes it for good. Until then, when you hear "not tonight, anyway", listen for who's writing it down.
+The Liar has a second line, and it sounds like a win: "Not tonight, anyway." Like a door-to-door salesman, he hears "not today" and writes down when to come back. Only your No, said out loud, closes the question.
 
 ## No date to pick {-}
 
 So this book doesn't ask you to pick a good week. You stop at the final step, whatever kind of week that turns out to be. Don't stall on the way there, either. Reading slowly to put it off is the same lie.
 
 Until then, no vow and no count. Keep watching who carries the plate up to the Little Monster, and why.
-
-## See the weeks coming {-}
-
-Do one thing now. Name the hardest week you can see coming after you finish the book. That's the week the Little Monster will bang the loudest. You don't have to wait it out. You only need to see it coming. A man who sees the hard week coming, and knows he's missing nothing in it, gets through it.
 
 "Fine," you say. "But it'll be harder for me."
 
@@ -98,3 +90,5 @@ Do one thing now. Name the hardest week you can see coming after you finish the 
 <!-- 2026-12-04 MOVING WINDOW 40-41 (ten readers): 'never a bad week to keep the habit' (heard as the opposite) now 'by the Liar's math'; the grandfather image cut; 'Later has a small cousin' became 'The Liar has a second line'; 'Nothing's wrong with that night' (praised a half-step) became 'Don't call that night a win'; the salesman is door-to-door and the Liar 'works like' him from under the window (canon: no door); 'Don't fix it yet ... has its day' replaced by one plain No at the final step; 'just notice' (closer used one chapter earlier) became 'listen for'; 'The date is set' (contradicted 'not choosing a date') became 'No date to pick', with a guard against reading slowly to stall; the plate goes 'up to the pest'; the opportunity list (business trip, wife away, empty apartment, hotel room) cut and its drawing timing-the-hotel-room dropped; 'It's a better one' (unproven) became 'The banging is no louder'; sow and reap glossed. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Not tonight, anyway' salesman cut to three short paragraphs; range list in the opening cut to one item. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): heading 'Three questions about when' now 'Then when?' (it collided with The Easy Method's three questions); 'Not tonight, anyway' cut to the line, the salesman and the No; 'See the weeks coming' cut (Let It Ring's 'You know your hour' covers it). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

@@ -48,7 +48,7 @@ A gift has a person at the other end and a promise underneath it. A hit has only
 
 What is sex? It can make a child, and it ties two people together. It's the most one body can say to another: all of me, to you. With no promise under it, a man's body says all of that, and he doesn't mean it. That may be why it can leave an empty feeling, even when both were willing.
 
-You don't have to take any of that on faith. Put these questions to each easier line, one at a time.
+None of that needs taking on faith. Put these questions to each easier line, one at a time.
 
 - **Who gets used?** Behind every easier line, somebody is. It's a woman on a screen, or a woman in your head who never agreed, or a woman in a bed, or you. Inside the promise, nobody has to be used. Two people gave their word first, and both promised to stay.
 - **What has to be hidden?** Every easier line needs a locked door, a wiped history, or a quick "Nothing much" when someone asks about your night.
@@ -119,3 +119,5 @@ SOURCES: Epigraph and body quotation: Proverbs 5:15 (WEB, checked 2026-11-20). "
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'You don't have to agree yet. Just hear where the line is.' added before the rule (rule word for word); two faith hinges folded or cut; 'flat' now 'quick'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'paid for before you drew your first line' cut; 'Think about' x2, 'Here's the test' and 'plain' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): 'You don't have to take any of that on faith' now 'None of that needs taking on faith' (thinning 'You don't have to'). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

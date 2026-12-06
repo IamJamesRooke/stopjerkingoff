@@ -16,19 +16,13 @@ The wanting is yours. The speeches for feeding the pet aren't. The Liar says, "I
 
 You know the "you" test. When "I could use it" turns into "You know you want to", his lips just moved.
 
-You've caught him at the window.
-
-![](images/illustrations/devil-caught-in-the-beam.png){.illustration width=80%}
-
-Once you've seen the lips move, that lie is finished. He'll start another, and you'll catch that one too. Now he's only a slob in your yard with snack dust on his fingers, talking to himself. Don't argue with him. Laugh at him. Thomas More, an English lawyer and statesman five hundred years ago, wrote that the devil is a proud spirit who "cannot endure to be mocked." You don't need More to know it. A lie you're laughing at has quit working.
+You've caught him at the window. Don't argue with him. Laugh at him. Thomas More, an English lawyer and statesman five hundred years ago, wrote that the devil is a proud spirit who "cannot endure to be mocked." You don't need More to know it. A lie you're laughing at has quit working.
 
 Some nights the voice never says "you". Then use a second test. Whoever is talking, this house has one pair of hands, and they're yours. Hold up your hand and wiggle your fingers. Now ask the Liar and the Little Monster to wiggle theirs. They can't. The pet has no hands, and all he can do is bang and ring. The Liar is out in the yard, and all he can do is talk. Neither one can reach the plate, and neither has ever once carried it. They need your hand. The Liar can talk all night, and he can't carry the plate.
 
 ![](images/illustrations/wiggle-pet-and-devil.png){.illustration width=80%}
 
 Hearing the voice doesn't mean you believe the lies again. A man hears "I need it tonight" in his own head and his stomach drops: "The book hasn't worked." One question settles it: *do I actually believe what that voice just said?* If the honest answer is no, your understanding is fine. You've only heard the old act.
-
-Paul knew that wanting too. When he asked who would rescue him, his answer was God, through Jesus.
 
 ## Lines for a hard moment {-}
 
@@ -63,3 +57,5 @@ None of this is a fight. You're keeping the pet starved, and you can be cheerful
 <!-- 2026-12-04 MOVING WINDOW 52 (ten readers): ventriloquist glossed in place; 'He stands' now 'The Liar stands'; the test: 'old' (unsourced) cut, 'Push back' (against 'Don't argue') now 'Stay quiet, and the voice gets pushy', the italic 'you' (eyes only) and 'calling you "you"' (tongue-twister) now 'stops saying "I" and starts saying "you"'; the I-thought loophole closed ('A thought that keeps saying "I" hasn't proved it's yours'); 'The plain reason is as good' now 'You don't need More to know it'; 'done the deed' now 'carried it'; Paul glossed, 'the sin living in him', and Romans 7's rescue added (God, through Jesus; 'Take the help'); lines 'you don't say them to the Liar ... he gets nothing more from you'; a fifth line, a prayer; 'keeping the pet starved' (he is already out); hook reworded. Not taken: 'dust on his fingers' (the Liar's canon look, from the Introduction). -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'flashlight beam' (new prop) now 'caught him at the window'; 'Ask one question' now 'One question settles it'. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): cut 'Once you've seen the lips move, that lie is finished. He'll start another' and the snack-dust slob re-description; cut the orphan Paul line; cut the image devil-caught-in-the-beam.png (the flashlight is gone). Wiggle test kept. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
