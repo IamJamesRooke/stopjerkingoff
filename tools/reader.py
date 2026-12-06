@@ -43,7 +43,7 @@ def number_of(s):
 numbers = {p: number_of(s) for p, s in pages.items()}
 counted = [p for p in order if numbers[p]]
 total = max([n for n in numbers.values() if n] or [0])
-hours = sum(minutes.values()) / 60
+hours = sum(words(s) for s in pages.values()) / WPM / 60
 # say it the way a person would: "4 hours", "4½ hours"
 half = round(hours * 2) / 2
 hours_text = (f"{int(half)}½" if half % 1 else f"{int(half)}") + " hours"
