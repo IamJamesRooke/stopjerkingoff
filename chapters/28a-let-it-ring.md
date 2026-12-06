@@ -2,6 +2,8 @@
 
 # Let It Ring {#let-it-ring}
 
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): 'If you're married, your wife comes first.' cut (The Locked Door's order stands); one clause keeps the pictures apart ('The bell is the time and the place. The telephone is the pet, calling from the yard.'); 'your No still stands' line varied; 'Here's what to do about it' cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
 <!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): R2 seams: 'The bell sets the pet off, and he starts dialing again' cut (bell = cue, telephone = pest), cues now 'set the pet off'; the Maltz credit cut (Further Reading has it); 'Tell one person' section now one line (the script lives in The Locked Door); the slip lines a clause (If You Slip owns slips); the 'you' tag in 'Too easy' cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
 
 <!-- 2026-12-06 five-star run (bH-ch52-55, round 1): opens on the armchair, Maltz credited after (book title dropped); the chapter's lie now comes from the yard in the Liar's 'you'; the slip widened past the screen and the hand; one cue widened (the match); 'ring-already-free' drawing cut; 'Now tell them' bridged, the wife paragraph split, 'plainly' said once. -->
@@ -10,7 +12,7 @@
 
 *One now and then won't hurt. I know the way out.*
 
-You've said your No. Now you live as a free man. The telephone will still ring now and then. Here's what to do about it.
+You've said your No. Now you live as a free man. The telephone will still ring now and then.
 
 ## The armchair {-}
 
@@ -24,7 +26,7 @@ First, the ringing has no power. It's a noise in the air, and a noise can't lift
 
 Second, not answering takes no effort. You're not wrestling the telephone. You're doing nothing, and doing it comfortably.
 
-The old cues will set the pet off. The empty apartment. The photo in the feed. The match who texts at midnight. The hotel room on a work trip. The bad day. Let it ring. It will stop, usually sooner than you'd think.
+The old cues will set the pet off. The empty apartment. The photo in the feed. The match who texts at midnight. The hotel room on a work trip. The bad day. The bell is the time and the place. The telephone is the pet, calling from the yard. Let it ring. It will stop, usually sooner than you'd think.
 
 You know your hour. The shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A ring you saw coming is only a ring.
 
@@ -50,7 +52,7 @@ So keep one answer for life, however long you've been free, and it costs no grit
 
 Say you catch yourself halfway in. You're mid-scroll, or mid-swipe, or at the screen, or replaying an old scene, and it's already begun.
 
-You don't need a fight. Hang up first. Close it, put the phone down, take your hand away, and leave the room. Give it a minute. An itch you don't scratch starts to fade on its own. Even if you went all the way, your No still stands. Just don't carry another plate.
+You don't need a fight. Hang up first. Close it, put the phone down, take your hand away, and leave the room. Give it a minute. An itch you don't scratch starts to fade on its own. Even if it went all the way, stop there. Don't carry another plate.
 
 ## Don't wait for the feeling {-}
 
@@ -68,7 +70,7 @@ Don't make stopping your whole story, either. The habit was a pest in the back r
 
 ![](images/illustrations/ring-drying-dish.png){.illustration width=80%}
 
-One more thing, and it's a kind one. If you haven't yet, tell that one person you trust. If you're married, your wife comes first.
+One more thing, and it's a kind one. If you haven't yet, tell that one person you trust.
 
 The telephone isn't all you'll hear. Some nights a voice comes with it, and you'd swear it was your own.
 

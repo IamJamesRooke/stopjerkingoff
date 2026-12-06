@@ -2,6 +2,8 @@
 
 # Afterword: For the People Beside Him {- #advice-to-non-users}
 
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): '— Ecclesiastes 4:9-10' dropped (the lead-in names the book); the 'stops today' exception cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
 <!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): Corinth not named again (Paul only). Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
 
 <!-- 2026-12-06 FINAL POLISH (Phase 1, group job 9, FIXLIST B2/D): one light Liar tie added after the gray-life dread ('That dread is the Liar's best line. He's been reading it to him for years.'); the epigraph gets a spoken lead-in ('From Ecclesiastes, an old book of wisdom in the Bible:'), its reference line kept; Paul named, not re-introduced, and '1 Corinthians 7' spoken as 'his first letter to the Corinthians'. Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
@@ -13,8 +15,6 @@
 > From Ecclesiastes, an old book of wisdom in the Bible:
 >
 > "Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn't have another to lift him up."
->
-> — Ecclesiastes 4:9-10
 
 The book is finished. These last words aren't for the man it was written for. They're for the people standing beside him: his wife or the woman he's seeing, his parents, his pastor, his friends. If you're the man himself, listen in. You'll see how the habit looks from the outside.
 
@@ -60,7 +60,7 @@ Corner a man about it and he usually digs in. He hides it better, and a hidden h
 
 So work the other way. Don't tell him how bad it is. Show him it can be left. If you're a friend who's gotten out yourself, tell him. One sentence from someone he respects, "That had me for fifteen years and it's gone," does more than any lecture. If you're not, find him one: a testimony, or an older man with some sense. Be careful where you send him. Some forums run on day counters and gritted teeth, which is the hard way with a crowd watching.
 
-He'll be braced for a book full of hellfire or hormone charts. Tell him there's neither. Tell him the book asks him to read first and decide at the end. The one exception is anything that harms another person, and the book tells him that stops today.
+He'll be braced for a book full of hellfire or hormone charts. Tell him there's neither. Tell him the book asks him to read first and decide at the end.
 
 Don't confront him about the book or argue over it. Even if you win, you lose him. Mention the book once, kindly, and leave it where he'll see it.
 

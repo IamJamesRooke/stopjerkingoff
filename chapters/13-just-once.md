@@ -56,7 +56,7 @@ Get this fixed in your mind. **JUST ONCE DOES NOT EXIST.** There's only a chain,
 
 ![](images/illustrations/just-once-the-chain.png){.illustration width=80%}
 
-So never picture the single, harmless time. See the whole chain. Thousands of secret nights, and the flat ten minutes after every one. A secret carried into every room you walk into.
+So never picture the single, harmless time. See the whole chain. Thousands of secret nights, and the dead ten minutes after every one. A secret carried into every room you walk into.
 
 ## Four rules for a pursuer {-}
 
@@ -69,7 +69,7 @@ Put his one rule to work, and it comes to four things. They'll be yours too, on 
 
 The reasons go to God, or to the friend you tell. The No goes to the voice, and it carries none.
 
-Here's where your story meets hers. Once you've said your No and put the pest out, the banging becomes a telephone. He can't say a word into it. All he can do is make yours ring, and he won't accept a No. Every urge is one more call.
+This is where your story meets hers. Once you've said your No and put the pest out, the banging becomes a telephone. He can't say a word into it. All he can do is make yours ring, and he won't accept a No. Every urge is one more call.
 
 The Liar does the arguing. "Only this week" is your door left open an inch. You don't have to win the argument, because there isn't one. A man debating whether tonight is an exception has already picked up the phone.
 
@@ -226,3 +226,5 @@ The Liar has a line ready for the morning after, too, and it sounds almost holy.
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only. 'None of this starts tonight' landed straight after 'Resist the devil'; the guard paragraph now opens 'The four instructions aren't for tonight' and the later repeat is cut. The poisoned cookie and its drawing MOVED out of the tail to the end of 'The only size it sells', and 'the willpower man' (a new, unexplained character) cut from it; both reviewers would cut the whole paragraph, flagged for James because the drawing would go with it. 'The caller got through' (he had dialed himself) became 'The man woke the caller'. 'Call him the Liar' moved beside 'the devil' so 'him' can't be the pet. The pet no longer has a 'trick'. 'Within a day or two' became 'Soon enough'. Log: editorial/devil-merge/review/r2/a-EDIT.md. -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'the flat ten minutes after' now 'the dead ten minutes after'; 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

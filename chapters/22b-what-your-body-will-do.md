@@ -1,5 +1,7 @@
 # What Your Body Will Do {#what-your-body-will-do}
 
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): 'Here's how it goes' cut; the Liar's line now spoken for the ear (He thinks, "Stopping broke you." Notice the word "you."); 'your No still stands' varied; 'Here's what men report' varied. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
 <!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): 'If you've already checked' slip lines now one clause; 'Hear that you?' kept. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
 
 <!-- 2026-12-06 five-star run (bH-ch52-55, round 1): 'seventy-six days in' (a day count) now 'a couple of months in' (same sourced quote); noticing vs. holding the look; 'Many mornings, depending on your age'; ownerless 'that' and 'His story' fixed; one sentence after 'ends his freedom' (James's Decision 20, kept) so it can't read as back to zero; 'don't test' widened past the screen and the hand; 'body-quiet-phone' drawing cut (it put the pet inside after the No); the dial guess softened. -->
@@ -22,13 +24,13 @@ A man who stops is often startled by his own body. It keeps right on being a man
 
 ## The trap in the flat spell {-}
 
-Here's how it goes. A man stops, and for the first days his desire is loud. Then it goes quiet. He stops waking up hard. A beautiful woman walks past, and nothing stirs. He feels as if something has switched off.
+A man stops, and for the first days his desire is loud. Then it goes quiet. He stops waking up hard. A beautiful woman walks past, and nothing stirs. He feels as if something has switched off.
 
-He doesn't know this is common, and a thought arrives that sounds like his own worry: "Stopping broke you. Better check." Hear that "you"? That's the Liar, throwing his voice from the yard.
+He doesn't know this is common. He thinks, "Stopping broke you. Better check." Notice the word "you." That's the Liar, throwing his voice from the yard.
 
 ![](images/illustrations/body-he-thinks-it-broke-him.png){.illustration width=80%}
 
-The man gets scared. One night he decides to check, just to be sure everything still works. His body works. And that ends his freedom for a long time. Not because one plate wiped out his No. The Little Monster has been fed, and the man comes away sure that stopping is dangerous. A man who believes that keeps carrying the plate. If you've already checked, your No still stands.
+The man gets scared. One night he decides to check, just to be sure everything still works. His body works. And that ends his freedom for a long time. Not because one plate wiped out his No. The Little Monster has been fed, and the man comes away sure that stopping is dangerous. A man who believes that keeps carrying the plate. If you've already checked, stop there. You haven't lost your No.
 
 Watch what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. A liar doesn't need his story to stay straight. He only needs his pet fed.
 
@@ -38,7 +40,7 @@ That isn't a check. It's the habit in a lab coat.
 
 ## What's really happening {-}
 
-Doctors haven't studied the flat spell well. Here's what men report, and the usual guess at the reason. For years the body was flooded with more stimulation than any man was built for. It likely coped by turning its own sensitivity down. Take the flood away, and for a while ordinary life isn't loud enough to register. Then the dial comes back up.
+Doctors haven't studied the flat spell well. Men report it, and there's a usual guess at the reason. For years the body was flooded with more stimulation than any man was built for. It likely coped by turning its own sensitivity down. Take the flood away, and for a while ordinary life isn't loud enough to register. Then the dial comes back up.
 
 So the flat spell looks like repair. A man in bed with the flu doesn't run a marathon to prove his legs still work. He rests, and he gets well.
 

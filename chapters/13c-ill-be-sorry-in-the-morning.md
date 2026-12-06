@@ -28,7 +28,7 @@ Now ask who's selling. For years the Liar told you it wasn't wrong. You've stopp
 
 And the guilt never paid for anything. It feels like payment because it hurts. But ask who got paid. Not anyone you've hurt. Not God. Not you. A bad morning buys back nothing.
 
-The Bible says forgiveness was never for sale. It's a gift, and Jesus already paid for it. If you don't believe a word of that, think of a friend who forgave you. He didn't wait until you'd suffered enough.
+The Bible says forgiveness was never for sale. It's a gift, and Jesus already paid for it. Think of a friend who forgave you. He didn't wait until you'd suffered enough.
 
 The guilt does one other thing. A man who feels low looks for comfort, and you know where you've trained yourself to find it. By evening the Little Monster is banging on the floor. The guilt isn't the price of last night. It's the first step toward tonight.
 
@@ -36,7 +36,7 @@ Real sorrow is different. It turns a man around. If you're sorry this morning, t
 
 ## What grace is for {-}
 
-The first Christians heard this line too. Paul taught that God's forgiveness is bigger than any sin. He saw the clever twist coming: sin more, and collect more forgiveness. So he wrote, "Shall we continue in sin, that grace may abound? May it never be!" Grace is kindness you haven't earned. Abound means overflow.
+The first Christians heard this line too. Paul taught that God's forgiveness is bigger than any sin. He saw the clever twist coming: sin more, and collect more forgiveness. So he wrote, "Shall we continue in sin, that grace may abound? May it never be!" Abound means overflow.
 
 Paul doesn't take the forgiveness back. A man who falls and turns around is forgiven, every time. That's exactly why nobody needs to plan the fall. What Paul won't sign is the plan. Forgiveness is the way out of the ditch. It was never a plan to drive back in.
 
@@ -51,3 +51,5 @@ Take away the promise to be sorry, and see what's left. A plate, a pest, and a s
 <!-- 2026-12-03 NEW CHAPTER, NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3). ONE LIE, in the reader's words: "I'll be sorry in the morning. That'll square it." (the praying man's version: "I'll confess it tomorrow. That's what grace is for."). Before this the book had two one-liners against it ("mercy, not permission"; "no pass for the man planning tomorrow night"). ONE PICTURE: the brother who schedules his apology for wrecking your truck. Liar callback in a clause ("Same old slob. Now he offers credit."). Romans 6:1-2 (WEB): "Shall we continue in sin, that grace may abound? May it never be!" VERIFY the WEB wording against ebible.org before print. No drawing yet: the brother on the phone, or the slob holding out a receipt. Guard kept: nobody's telling you to sin; no vow. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Paul named only; one of two faith hinges cut (the friend-who-forgave reason kept); 'Look at' cut; closing hand-off cut, ends on the bill nobody owes. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Second definition of grace cut (The Button keeps it); 'If you don't believe a word of that' hinge cut, the friend who forgave stays. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

@@ -1,5 +1,7 @@
 # The Final Step {#the-final-step}
 
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): 'What the No covers' cut to two sentences (the prayer lists everything); the woman-you-love paragraph cut (But I'm Going to Marry Her covers it); step Second's preview cut to the skip cue and 'Here is the prayer', and the skip cue now works by ear ('If you don't pray, wait. The plain version comes right after.'). 'Do it now' kept. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
 <!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): R2 seams: 'After that, the plate stays down...' cut (it came before step four puts the pest out); 'tell one person you trust' moved after the Fifth step so both versions hear it; one No, said to the voice: 'My answer is No, and I give it gladly' cut from both texts, 'Today I am finished with it' carries them; 'I am not giving anything up' now 'Lust never gave me anything. It is what I am leaving.' (Pastor; true for the single man); skip cue names 'I admit it'; 'The No is for the voice' cut from the plain-version lead-in; two Liar tags thinned. 'Do it now.' and 'takes off running' kept. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
 
 <!-- 2026-12-06 five-star run (bH-ch52-55, round 1): step 4 now matches the Introduction (kick him off the step, the Liar takes off running) and has its own drawing; the vow line gets a plain reason; the prayer preamble cut down; widened once outside the prayers; the duplicate kneeling drawing and the shout drawing cut. Both prayers untouched. -->
@@ -40,11 +42,7 @@ Before you say it, one thing has to be clear, and it isn't a trap. Make sure not
 
 ## What the No covers {-}
 
-The No you're about to say covers lust in every form. The screen and the hand. The swipe, the second look held on purpose, the film in your head. And any bed outside marriage. It doesn't cover your wife. Her bed is where the gift of sex belongs.
-
-That's the line. If you doubt it, ask who got used, what had to be hidden, and what the other beds have cost you.
-
-If a woman you love is in that bed, this isn't a No to her. It's a No to the bed until the wedding. Wanting her is good. Taking her early is the old plate, and waiting doesn't lose her. All the No takes from you is the cheap way out. She gets the whole man: one who doesn't need to take.
+The No you're about to say covers lust in every form, and any bed outside marriage. It doesn't cover your wife, because her bed is where the gift of sex belongs.
 
 ## Not too far {-}
 
@@ -60,7 +58,7 @@ First, go somewhere you can be alone and speak out loud. If you can't be alone r
 
 ![](images/illustrations/final-step-kneel.png){.illustration width=80%}
 
-Second, if you pray, pray this. If you'd rather not pray, skip ahead to the plain version, the one that begins "I admit it." Use your own words if you prefer, but keep every line of what you're finished with. The prayer leans on John's promise: if we confess our sins, God forgives them and makes us clean. It asks God to come and live in this house, meaning your life, because a house swept clean and left empty doesn't stay empty. Near the end you'll ask to be shown one man you can help. Here is the prayer.
+Second, if you pray, pray this. If you don't pray, wait. The plain version comes right after. Here is the prayer.
 
 > Father, I confess it.
 >

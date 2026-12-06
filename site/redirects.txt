@@ -23,7 +23,7 @@ avoid-false-incentives.html the-counter.html
 substitutes.html will-it-be-harder-for-me.html
 who-needs-to-know.html let-it-ring.html
 mothers-sisters-daughters.html only-in-my-head.html
-whose-voice-is-that.html isnt-it-marvelous.html
+# (2026-12-06: real page again) whose-voice-is-that.html isnt-it-marvelous.html
 # (2026-11-30 reorder: chapter again) the-men-who-believed-it.html the-other-man-on-the-screen.html
 # 2026-12-01 outline rebuild, Part One: both merged into The Empty House.
 why-is-it-difficult-to-stop.html the-empty-house.html
@@ -70,3 +70,4 @@ feedback.html if-you-slip.html
 the-first-touch.html just-once.html
 but-ive-promised-this-before.html the-final-step.html
 never-test-it.html let-it-ring.html
+isnt-it-marvelous.html the-first-weeks.html

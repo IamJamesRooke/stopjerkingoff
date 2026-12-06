@@ -8,7 +8,7 @@
 
 <!-- 2026-12-06 five-star run: bC-ch32-35 round 3 (final). Repeat at the red light cut ('It's still his to make tonight. It was only easier at the light.'). The lunch-test paragraph stays; only its drawing was cut in round 1. -->
 
-This room has no screen in it. The film plays behind a man's own eyes.
+This room has no screen in it. It has only the film behind your eyes.
 
 Take a man with a girlfriend he plans to marry. One Friday he's out with friends, and a woman he half knows starts talking to him. She laughs at everything he says. She touches his arm. He can tell that if he made a move, she'd say yes.
 
@@ -50,7 +50,7 @@ Is that the man you want to be? There's another kind. He wouldn't, even if he co
 
 The single man thinks none of this touches him. Think what the film teaches him. The woman in it has no say, no needs and no life of her own. A woman he makes up in his head never says no. Next to her, real ones can start to feel like work. Is the film part of why he has nobody? Only he can say.
 
-Here's a test. Say a woman from work is in his film tonight. She never agreed to be in it. Could he look her in the eye at lunch tomorrow, if she knew?
+Say a woman from work is in his film tonight. She never agreed to be in it. Could he look her in the eye at lunch tomorrow, if she knew?
 
 ## The bird and the nest {-}
 
@@ -78,7 +78,7 @@ Paul wrote about throwing down false ideas raised up against God. He spoke of "b
 
 Leaving the nest unbuilt is easier than you fear. A man builds it because he believes there's something in it for him. Once he sees there isn't, the bird finds nowhere to land and flies on.
 
-So ask the film one thing, and the old scenes you replay, and the story you read last month. What did they ever pay you, besides a hunger for the next one?
+The film never paid you anything. Neither did the old scenes you replay, or the story you read last month. All they left you was a hunger for the next one.
 
 Nobody can vow his way out of a thought, and nobody's asking you to. You only have to see there was never anything in the nest.
 
@@ -137,3 +137,5 @@ So far the wanting has only watched. Now it borrows your thumbs.
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. CUT AND PARKED (text in the log): the section 'The women who are there' (mothers, sisters, daughters; James's idea, flagged for a new home) with its drawing line mothers-holding-the-door, and the private-theater paragraph with its drawing line would-private-theater; 'she never agreed to be in it' now sits in the lunch test. The chapter is now the bar story, then the bird. THE MAP: the bird (first thought) is the man's own flesh and comes by itself; the excuse 'It's only a thought' is the old liar's line, and the man signs it. 2 Corinthians 10:5 is now aimed at the argument, which is what Paul was writing about; the gate picture is cut. Rehearsal now joins the bar story ('a night when it's no bother'); guard added that the film is not as bad as the bed. Lunch test no longer asks him to describe it to her. Two women no longer share one pronoun. Red-light line no longer makes the bird the sin. Chris Rock: 'basically as faithful as his options' (CHECK). Heading 'Nothing in the room' (also used in the chapter before) is now 'Nowhere to land'. -->
 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. the line the old liar writes is now the chapter's own lie, 'It's only in my head', in both places; 'It's still his to make tonight. It was only cheaper at the light' closes 'it was decided at noon'; the reader quote about the first thought CUT (it said refuse the first thought, straight after the bird was called nobody's fault; parked in the report) and replaced by 'Not the bird. The first twig.'; 'it wasn't for his girlfriend's sake'; 'throwing down arguments' to match the WEB verb. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Film named as known ('the film behind your eyes'), not introduced again; closing question made a statement; 'Here's a test' cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

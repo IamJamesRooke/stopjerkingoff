@@ -1,10 +1,12 @@
 # The First Weeks {#the-first-weeks}
 
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): Isn't It Marvelous? merged in after 'It sounds perfectly reasonable' (its lie now the voice's words; 'Name it', Paul, Hebrews, the two 'Don't' rules and the reasons kept; its generic doctor line and one faith hinge cut; its history comments stay in 22a-isnt-it-marvelous.md). Opening now says plainly this is a preview of the weeks after the No. 'A bell rang a few times and nobody got up' and its drawing cut (Let It Ring's armchair). New last line hands off to the fear before the step. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
 <!-- 2026-12-06 five-star run: Wednesday widened (the feed he used to scroll); 'took courage' now 'took grit'; skipped-lunch line now 'louder some days'; bell/banging split into two sentences; superpowers line now 'quit for a promised prize'; the Liar's line 'It'll never stop' added where the chapter's lie lives; drawing questions-is-it-gone-yet cut. Round 2: the prize named (energy or confidence); the world-selling line moved after the wipers; 'gives up like a toddler'. Coach quote kept (sourced below, QuitByHealing). Log: /mnt/project-files/editorial/rest-of-book/bF-ch44-47/CHANGES.md. -->
 
 *What if the banging never stops?*
 
-The banging stops. Here's what that looks like for one man, in the first week after his last time.
+The banging stops. You haven't said your No yet, so take this as a preview. It's what the weeks after your No will be like, starting with one man's first week.
 
 ## One man, week one {-}
 
@@ -22,9 +24,9 @@ Friday his wife takes the children to her mother's, and the place goes quiet at 
 
 Saturday the bell rings in the shower for a minute or two, fainter. On Sunday he can't remember whether it rang.
 
-Nothing in that week took grit. A bell rang a few times and nobody got up. Your week won't match his day for day, but it'll be made of the same two things, the leftover itch and the bell. If one of your days is rougher than his, nothing has gone wrong. It's the same bell, and it wears out the same way.
+Nothing in that week took grit. Your week won't match his day for day, but it'll be made of the same two things, the leftover itch and the bell. If one of your days is rougher than his, nothing has gone wrong. It's the same bell, and it wears out the same way.
 
-![](images/illustrations/first-weeks-nobody-got-up.png){.illustration width=80%}
+<!-- 2026-12-06 R3-FIXLIST: drawing cut (Let It Ring's armchair does the 'nobody gets up' job); parked for the lead editor: ![](images/illustrations/first-weeks-nobody-got-up.png){.illustration width=80%} -->
 
 ## The leftover itch {-}
 
@@ -54,7 +56,33 @@ It takes a few weeks. Nobody can give you the day, and you don't need it. Don't 
 
 If a twinge comes, let it pass, or pray, and get on with your day. Each bell is fainter than the last.
 
-All but one. That one isn't a bell. It's a voice, and it comes on the worst night you've had. It sounds perfectly reasonable.
+All but one. That one isn't a bell. It's a voice, and it comes on the worst night you've had. It sounds perfectly reasonable: "Just tonight. It'll help me through."
+
+Suppose you listen. You get five minutes of noise, and nothing in it touches the trouble. Then the trouble is still there, plus shame, and the Little Monster has had his plate. "Just tonight" is only "just once" with a sad story attached, and just once does not exist.
+
+So settle it now. You don't need the habit on the good nights or on the worst night of your life. It was never a crutch to lean on.
+
+## Name it {-}
+
+In the first weeks after your No, when the leftover itch comes, or the old bell at bedtime, accept it. The feeling isn't bad. What hurts is wanting something and believing you can't have it. So don't mope. Name it:
+
+"I know what this is. It's the Little Monster starving. Men still feeding him live with this every day of their lives. Free men soon stop having it. Isn't it marvelous that I'm nearly rid of it?"
+
+![](images/illustrations/marvelous-nearly-rid-of-him.png){.illustration width=80%}
+
+All through those weeks, something wonderful is happening. You're starving the Little Monster, and the Liar will try every trick to get his pet fed. One will catch you off guard, when a short video plays by itself, or a woman walks past and you look twice, and for a second you forget you've stopped. Each one you see through is a trick the Liar has lost.
+
+Paul wrote two things about these moments. "No temptation has taken you except what is common to man." And "God is faithful," he says, and will "make the way of escape." So there's always a way out. Often it's as plain as letting the moment pass.
+
+And it's not a sin to be tempted. The letter to the Hebrews, in the New Testament, says Jesus was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is like weather. It comes and goes, and it's no verdict on you.
+
+**Don't fight the thought.** Men who run on willpower spend their days trying to forget the habit. That works about as well as trying to fall asleep by staring at the clock. You don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, let it cross, and answer it with a better one: "I'm free." Don't follow the old thought, and don't keep the picture. You'll be surprised how soon you stop thinking of it at all.
+
+![](images/illustrations/marvelous-staring-at-the-clock.png){.illustration width=80%}
+
+**Don't doubt your decision.** If you catch yourself feeling low, remember how much of the old lowness came with the habit. You had strong reasons for stopping, and the first weeks are the time to get them out and look at them again. Remember the lost years, the lost hours, the hiding and the distance from God. A voice will tell you they weren't so bad. By now you know whose it is.
+
+That's the far side of your No. From this side, it can still look a long way off.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'What if the banging never stops?' Kept, with the reader's lie added at the top and the epigraph removed (it is saved in PARKING.md). Takes 'When does the urge go for good?' from Questions Men Ask. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

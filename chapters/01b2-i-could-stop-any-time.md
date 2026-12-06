@@ -74,13 +74,13 @@ A slave doesn't run his own night. When his master calls, he drops whatever's in
 
 Now take your own night. It's eleven, and the movie's on. Upstairs, the Little Monster bangs on the floor. Out in the yard, the Liar says, "Go on. You've earned it." You pause the movie and carry up the plate. You meant to be asleep by midnight. It's two.
 
-Who decided that? Not the man who sat down to watch a movie. The Little Monster banged, the Liar talked, and you carried the plate. Call that a habit if you like. A habit never gave you orders.
+Who decided that? Not the man who sat down to watch a movie. Call that a habit if you like. A habit never gave you orders.
 
 So why do you keep obeying? Because of one lie. The Liar tells you the Little Monster takes care of you, that the pest is the one friend who's always there when the day goes bad. A slave who thinks his master looks after him never tries to leave.
 
 A slave can be freed. Jesus said so in the same talk: "If therefore the Son makes you free, you will be free indeed." By "the Son" he meant himself.
 
-Here's the part that holds whatever you believe. A master who runs on a lie starts losing his grip the moment you see the lie.
+A master who runs on a lie starts losing his grip the moment you see the lie.
 
 So what's left when the lie goes? Go upstairs and take a good look at the Little Monster. No whip. No chain. He can't even talk. He's a pest the size of a cat, banging on the floor until somebody brings his dinner.
 

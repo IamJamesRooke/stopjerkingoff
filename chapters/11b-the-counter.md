@@ -10,7 +10,7 @@
 
 <!-- 2026-12-06 five-star run: bB-ch28-31 round 2. Tank line now his feeling, not a claim about willpower science; 'whether you need to' (a loophole) now 'whether the night has anything in it'. -->
 
-Here's how quitting usually goes. A man picks a date, blocks the sites, deletes the dating app, grits his teeth and waits. Call it the Willpower Method. It's any way of quitting that leaves a man feeling he's sacrificed something.
+Quitting usually goes like this. A man picks a date, blocks the sites, deletes the dating app, grits his teeth and waits. Call it the Willpower Method. It's any way of quitting that leaves a man feeling he's sacrificed something.
 
 Its whole plan is that one sentence. Hold out long enough, and the wanting stops.
 
@@ -76,9 +76,9 @@ The most honest account of that match is two thousand years old. Paul was beaten
 
 Then he cries out, "Who will deliver me out of the body of this death?" He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
 
-Grit didn't end that war, even for Paul. A stronger arm never ends it. Paul's answer was a person. The plain part holds for anyone, and it fits in one line.
+Grit didn't end that war, even for Paul. A stronger arm never ends it. Paul's answer was a person, and for the believer the answer is still a Who. The plain part holds for anyone, and it fits in one line.
 
-**WHAT ENDS IT IS SEEING THAT THE NIGHT HAS NOTHING IN IT.**
+**What ends it is seeing that the night has nothing in it.**
 
 The wish for one more night lives on a single belief, that the night has something to offer. Take that belief away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
 
@@ -171,3 +171,5 @@ Ask a man who quit biting his nails how many days it's been. Chances are he can'
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): Pastor fix: 'Paul's answer was a person. The plain part holds for anyone' now sits before the capitals line, so the line no longer replaces his answer. 'That belief is the Liar's line' and 'The Liar wrote it' trimmed. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Prize/cape section shrunk; cape drawing and willpower-tank drawing cut (crowded chapter, FIXLIST C5). Paul named, not introduced. Faith hinge folded; spoken lead-in before the capitals line. Two signed-line variants cut. Limit hand-off cut: ends on 'That's what free looks like.' Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Pastor fix: 'and for the believer the answer is still a Who' before the thesis line; the long capitals line set in sentence case; 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

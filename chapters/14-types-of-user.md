@@ -10,7 +10,7 @@
 
 <!-- 2026-12-06 five-star run: bC-ch32-35 round 3 (final). Closing section renamed 'Room by room' so the ear doesn't hear the part title 'Down the Hall' twice. -->
 
-The man who does it once a week looks down on the man who does it every night. The nightly man looks down on the one who pays. And all of them envy the man who says, "Honestly, I can go two weeks and not even think about it."
+The man who does it once a week looks down on the man who does it every night. The nightly man looks down on the one who pays. And all of them envy the man who boasts he can go two weeks.
 
 The envy and the sneer make one mistake. They take these for different kinds of men.
 
@@ -111,3 +111,5 @@ Porn and the hand are the first two rooms. Behind the next door, a screen is glo
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'Don't envy the two-week man' section cut (repeats I Could Stop Any Time); generic guard 'There's no pressure on this walk... stops today' cut; opening Liar tag cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Trimmed about a fifth to a quarter: two-week man, line-up tags, Pharisee retelling, room-by-room guards (harm guard kept). In-your-voice and sign line cut; faith hinge cut; 'Notice' cut. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Honestly, I can go two weeks...' (repeats I Could Stop Any Time word for word) now 'the man who boasts he can go two weeks'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

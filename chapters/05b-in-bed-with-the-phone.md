@@ -44,7 +44,7 @@ It's a poor sleeping pill anyway. It runs long, and the scrolling runs longer. Y
 
 When you stop, you may get a few nights when the old banging starts and you lie there awhile. Don't dread them. Lie there and smile. You know who's starving.
 
-If you still sleep badly a month later, that's a different problem, and a doctor is the person to see. Some men who stop say they sleep better.
+Some men who stop say they sleep better.
 
 
 

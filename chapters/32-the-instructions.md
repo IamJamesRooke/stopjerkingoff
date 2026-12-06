@@ -1,5 +1,7 @@
 # The Rules in One Place {- #the-instructions}
 
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): ten rules cut to six (old two, three, five and six repeated the chapters just before); 'Just once does not exist' kept; the slip line in 'Never return' cut; the God rule now carries a plain reason ('lies do their best work on a man who's alone'); 'Here's' opener varied. 'Two lines to keep' unchanged. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
 <!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): Rule ten no longer says 'Pass it on' (now 'Help one man off the ship'); 'Four lines to keep' now two (Romans 6:14, John 8:36), each with a spoken lead-in; 'One fear is left' kept here. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
 
 <!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST C7/D/B1/B3): the numbered list is now 'Rule one ... Rule ten' for the ear (wording kept); 'taken the Final Step' (a chapter name) now 'said his No', and rule five's 'at the Final Step' cut; rule two drops the pastor (church outside its subject: doctor or counselor kept, with James's Decision 21 on moderation); rule nine drops 'find a church' and folds the non-believer hinge into 'And stay close to the people who make you want to be this man'; rule six drops 'in your own voice'; 'If you're not a believer, borrow them anyway' now 'Anyone can borrow them'; verse references dropped from the lead-ins (Psalm fifty-one spoken), Scripture unchanged. Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
@@ -8,29 +10,21 @@
 
 <!-- 2026-12-06 five-star run: rule 2 split and the pastor kept to the soul; rule 4 'feel like relief'; rule 5 names the No; rule 6 'don't give him a reason back'; rule 8 adds the apps and paying for it, 'today, and tell someone'; rule 9 gains its plain reason; rule 10 says which man; each verse now led in by its speaker, with dominion and the throne of grace given plain words. -->
 
-Here's the whole method, to carry in your pocket. Two things: stand on your No, and be glad. These ten rules spell it out. They're for the man who's said his No. If you haven't said it yet, don't start here.
+The whole method fits in your pocket. Two things: stand on your No, and be glad. These six rules spell it out. They're for the man who's said his No. If you haven't said it yet, don't start here.
 
 ![](images/illustrations/pocket-card.png){.illustration width=80%}
 
 **Rule one.** Be glad. You're off the sinking ship, and you lost nothing.
 
-**Rule two.** Ignore the forums and the friends who say to count days or cut down. Listen to your doctor or counselor about your health. If a counselor says to cut down, keep your appointments. Tell him plainly you've chosen never.
+**Rule two.** Know this: the few seconds feel like relief, and you pay for them before and after. The relief was only the Little Monster going quiet. Lust has no benefits at all. You're giving up nothing.
 
-**Rule three.** Refuse every half-step and every substitute.
+**Rule three.** "Just once" does not exist.
 
-**Rule four.** Know this: the few seconds feel like relief, and you pay for them before and after. The relief was only the Little Monster going quiet. Lust has no benefits at all. You're giving up nothing.
+**Rule four.** Never return. Not to the porn, your own hand, the apps or the feed. Not to the second look, the fantasy, chasing women, paying for it, or any bed outside marriage.
 
-**Rule five.** Don't wait for a better day. You've said your No. Nothing is left to wait for.
+**Rule five.** Stay close to God, who set you free, and to the people who make you want to be this man. Pray, and read the Bible. It was never your grit that did this, or it would have worked years ago. And lies do their best work on a man who's alone.
 
-**Rule six.** When the Liar comes back with a reason, don't give him a reason back. Don't soften it, and never answer him. When the Little Monster bangs or rings the phone, let it ring.
-
-**Rule seven.** "Just once" does not exist.
-
-**Rule eight.** Never return. Not to the porn, your own hand, the apps or the feed. Not to the second look, the fantasy, chasing women, paying for it, or any bed outside marriage. If you ever slip, your No still stands. Put the plate down today, and tell someone.
-
-**Rule nine.** Stay close to God. Pray, and read the Bible. You aren't standing guard. It was never your strength that did this. If grit could do it, it would have worked years ago. You're getting to know God, who set you free. And stay close to the people who make you want to be this man.
-
-**Rule ten.** Help one man off the ship.
+**Rule six.** Help one man off the ship.
 
 ## Two lines to keep {-}
 

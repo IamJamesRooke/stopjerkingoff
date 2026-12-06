@@ -2,6 +2,8 @@
 
 # The Locked Door {#a-secret-habit}
 
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): the 'stops today' guard narrowed to the subject ('An affair that's still going ends today'); law and harm stay in The Final Step. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
 <!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): the opening's 'That secret, more than any desire...' (echo of All In's last line) now 'the Little Monster has eaten behind that lock ever since'; Ephesus not named again (Paul only). Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
 
 *Nobody can ever know.*
@@ -80,7 +82,7 @@ Then she sets the pace. She may be angry, or cold, or want to see your phone, or
 
 She may want a counselor of her own. Help her find one. If there was an affair, or anything that puts her health at risk, see a doctor now. Then talk to a counselor or a pastor about how to tell her well. If you think telling her could turn dangerous for either of you, see the counselor first, and plan it together.
 
-One thing doesn't wait for your No. An affair that's still going, or anything that harms another person or breaks the law, stops today.
+One thing doesn't wait for your No. An affair that's still going ends today.
 
 ## The bolt {-}
 

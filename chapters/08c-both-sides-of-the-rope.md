@@ -10,7 +10,7 @@
 
 A man deletes the app on Sunday and puts it back on Tuesday. Half of him wanted it gone.
 
-Here's why no warning ever made you stop. You're picturing the wrong fight.
+No warning ever made you stop, because you're picturing the wrong fight.
 
 You picture a tug-of-war, two teams hauling on one rope. One team is fear. "It's draining me. I hate the secrecy. It's wrong." The other team, you've been told, is pleasure. "It's my comfort and my release."
 
@@ -107,3 +107,5 @@ The best part is the one you won't see arrive. One ordinary afternoon you'll rea
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'scary video' man cut (repeats The Easy Method's scare videos); the point kept in one sentence. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Dread no longer called 'shadow' (BOOK-MAP item 7: the Liar's shadow is the Introduction's); heading now 'The dread'. David one clause. Window-and-voice line cut. Faith hinge folded into the plain reason. Closing question cut: ends on 'Nothing to hide. Nothing to dread.' Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
