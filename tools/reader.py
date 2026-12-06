@@ -109,11 +109,11 @@ for name in ("index.html", "introduction.html"):
 <div class="hero-text">
 <p class="hero-k">Porn · the apps · the chase</p>
 <p class="hero-head">Quit porn and the dirty little habits <span>that come with it.</span></p>
-<p class="hero-line">That craving that bangs for porn at 2 AM? It’s a little monster. Stop feeding him, and he starves. No willpower. No shame.</p>
-<p class="hero-facts">{total} short chapters · about {hours_text} to read</p>
-<p class="hero-actions"><a class="hero-start" href="#introduction">Start reading</a>
+<p class="hero-line">That craving at 2&nbsp;AM? It’s a little monster. Stop feeding him, and he starves.</p>
+<p class="hero-tag">No willpower. No shame.</p>
+<p class="hero-facts">{total}&nbsp;short chapters · about {hours_text.replace(" ", "&nbsp;")} to read</p>
+<p class="hero-actions"><a class="hero-book" href="#introduction" aria-hidden="true" tabindex="-1"><img class="hero-thumb" src="images/cover.png" width="64" height="102" alt=""></a><a class="hero-start" href="#introduction">Start reading</a>
 <a class="hero-continue" href="{e(first)}" hidden>Continue</a></p>
-<p class="hero-from">From the book <span class="liar">The Liar</span> and the <span class="mon">Little Monster</span></p>
 <p class="hero-downloads">Or download the <a href="the-liar-and-the-little-monster.pdf?v={VERSION}">PDF</a> or the <a href="the-liar-and-the-little-monster.epub?v={VERSION}">EPUB</a>.</p>
 <p class="hero-privacy">No account. No ads. No cookies. Your place is saved only on this device. <button type="button" class="forget-place" hidden>Forget my place</button></p>
 </div>

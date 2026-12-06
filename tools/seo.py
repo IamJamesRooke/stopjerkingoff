@@ -21,7 +21,7 @@ SHARE_TITLE = "No More Monster: Quit Porn and the Dirty Little Habits That Come 
 SEARCH_DESC = ("How to stop masturbating and quit porn without willpower or shame. See through the lies lust tells you, "
                "and you stop wanting it, for good.")
 COVER = SITE + "images/cover.png?v=8"
-DESCRIPTION = ('That craving that bangs for porn at 2 AM? It’s a little monster. Stop feeding him, and he starves. No willpower. No shame.')
+DESCRIPTION = ('That craving at 2 AM? It’s a little monster. Stop feeding him, and he starves. No willpower. No shame.')
 IMAGE = SITE + "images/og-image.png?v=13"
 IMAGE_ALT = ("No More Monster: quit porn the lazy way. A man kicks a little green monster out his front door at night "
              "while a red devil runs off down the path.")
