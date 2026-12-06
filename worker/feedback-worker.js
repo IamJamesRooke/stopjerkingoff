@@ -45,7 +45,6 @@ function clean(s) {
     .replace(/\b(?:https?:\/\/|www\.)\S+/gi, "[link removed]")
     .replace(/\b[a-z0-9-]+\.(?:com|net|org|io|ru|xyz|top|info|biz|co|me|ly|gg|app|site|online)(?:\/\S*)?/gi, "[link removed]")
     .replace(/[<>]/g, "")
-    .replace(/[`*_~|\[\]!]/g, (c) => "\\" + c)
     .replace(/@/g, "@​")
     .replace(/#(\d)/g, "#​$1");
 }

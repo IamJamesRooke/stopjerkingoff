@@ -5,7 +5,7 @@
 (function () {
   var FEEDBACK_URL = "https://feedback.stopjerkingoff.com";
   // Cloudflare Turnstile (invisible bot check). Public site key; empty = not used yet.
-  var TURNSTILE_SITEKEY = "";
+  var TURNSTILE_SITEKEY = "0x4AAAAAAGiis5OW-y_r1WFR";
   if (!FEEDBACK_URL) return;
 
   var tsLoading = null;
