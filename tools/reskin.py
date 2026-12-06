@@ -125,8 +125,8 @@ def page(head, body, current, prev, nxt, is_home):
 <ol class="search-results" hidden></ol>
 <p class="drawer-continue" hidden><a href="#"></a></p>
 <ul class="drawer-links">
-<li><a href="stopjerkingoff.pdf?v={V}">Download the PDF</a></li>
-<li><a href="stopjerkingoff.epub?v={V}">Download the EPUB (e-readers)</a></li>
+<li><a href="the-liar-and-the-little-monster.pdf?v={V}">Download the PDF</a></li>
+<li><a href="the-liar-and-the-little-monster.epub?v={V}">Download the EPUB (e-readers)</a></li>
 <li><a href="faq.html">Common questions</a></li>
 <li><a href="for-pastors.html">For pastors and priests</a></li>
 <li><a href="about.html">About the book and contact</a></li>

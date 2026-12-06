@@ -6,8 +6,8 @@ bookdown::gitbook:
       before: |
         <li class="site-logo"><a href="./"><img src="images/logo.svg?v=3" alt="" width="28" height="28"> The Liar and the Little Monster</a></li>
         <li class="visit-count" id="sjo-count" hidden></li>
-        <li><a href="stopjerkingoff.pdf"><i class="fa fa-file-pdf-o"></i> Download the PDF</a></li>
-        <li><a href="stopjerkingoff.epub"><i class="fa fa-book"></i> Download the EPUB (e-readers)</a></li>
+        <li><a href="the-liar-and-the-little-monster.pdf"><i class="fa fa-file-pdf-o"></i> Download the PDF</a></li>
+        <li><a href="the-liar-and-the-little-monster.epub"><i class="fa fa-book"></i> Download the EPUB (e-readers)</a></li>
         <li><a href="faq.html"><i class="fa fa-question-circle"></i> Common questions (FAQ)</a></li>
         <li><a href="about.html"><i class="fa fa-info-circle"></i> Book summary and contact</a></li>
         <li><a href="for-pastors.html"><i class="fa fa-users"></i> For pastors and priests</a></li>

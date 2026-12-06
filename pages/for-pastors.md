@@ -4,7 +4,7 @@ You get handed a lot of books. Here is this one in five minutes: what it teaches
 
 ## What it is {-}
 
-A short book for men caught in lust. Porn and masturbation, yes, but also the dating apps, the second look, the late-night texting and the hookups. It comes in short chapters and takes about four hours to read. Men can read it on this site with no account and no ads, or download the [PDF](stopjerkingoff.pdf) or the [EPUB](stopjerkingoff.epub). It names the habit plainly, but it contains nothing explicit.
+A short book for men caught in lust. Porn and masturbation, yes, but also the dating apps, the second look, the late-night texting and the hookups. It comes in short chapters and takes about four hours to read. Men can read it on this site with no account and no ads, or download the [PDF](the-liar-and-the-little-monster.pdf) or the [EPUB](the-liar-and-the-little-monster.epub). It names the habit plainly, but it contains nothing explicit.
 
 The web address is blunt because that's what a man types into a search box at two in the morning. The book's own title, *The Liar and the Little Monster*, is one you can say from the pulpit.
 

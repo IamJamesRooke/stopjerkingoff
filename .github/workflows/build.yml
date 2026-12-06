@@ -31,7 +31,13 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release download formats --repo "$GITHUB_REPOSITORY" -p 'stopjerkingoff.*' -D _book --clobber
+        run: |
+          gh release download formats --repo "$GITHUB_REPOSITORY" -p 'the-liar-and-the-little-monster.*' -p 'stopjerkingoff.*' -D _book --clobber
+          # The files were renamed for the new title (2026-12-06). Old links keep working: serve both names.
+          for ext in pdf epub; do
+            new=_book/the-liar-and-the-little-monster.$ext; old=_book/stopjerkingoff.$ext
+            if [ -f "$new" ]; then cp "$new" "$old"; elif [ -f "$old" ]; then cp "$old" "$new"; fi
+          done
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _book

@@ -47,7 +47,7 @@ jobs:
         run: |
           gh release view formats >/dev/null 2>&1 || gh release create formats --latest=false \
             --title "PDF and EPUB (latest build)" --notes "Rebuilt by the Build PDF and EPUB workflow. The website serves these files."
-          files=$(ls _book/stopjerkingoff.epub _book/stopjerkingoff.pdf 2>/dev/null)
+          files=$(ls _book/the-liar-and-the-little-monster.epub _book/the-liar-and-the-little-monster.pdf 2>/dev/null)
           gh release upload formats $files --clobber
       - name: Redeploy the site with the new files
         env:

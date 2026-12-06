@@ -13,7 +13,7 @@ The book uses a cognitive approach, in the tradition of Allen Carr's *Easy Way t
 - **Genre:** self-help and personal development, with a Christian point of view. Readers who are not religious can still use it.
 - **Audience:** adult men. It also includes advice for wives, parents and pastors who want to help someone. Pastors and priests have [their own page](for-pastors.html).
 - **Length:** short chapters, about four hours of reading in all.
-- **Formats:** read online on this site, or download the [PDF](stopjerkingoff.pdf) or [EPUB](stopjerkingoff.epub).
+- **Formats:** read online on this site, or download the [PDF](the-liar-and-the-little-monster.pdf) or [EPUB](the-liar-and-the-little-monster.epub).
 - **License:** Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0).
 - **Inspiration:** the structure and method come from [EasyPeasy](https://easypeasymethod.org/), a CC BY-SA book about quitting pornography. See the [attribution page](attribution.html).
 - **Author:** published anonymously, so the focus stays on the reader. He calls himself a self-confessed degenerate who wrote the book for himself first, then saw how many men were in the same boat.

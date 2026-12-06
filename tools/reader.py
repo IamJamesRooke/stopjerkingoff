@@ -108,7 +108,7 @@ for name in ("index.html", "introduction.html"):
 <p class="hero-facts">{total} short chapters · about {hours_text} to read</p>
 <p class="hero-actions"><a class="hero-start" href="#introduction">Start reading</a>
 <a class="hero-continue" href="{e(first)}" hidden>Continue</a></p>
-<p class="hero-downloads">Or download the <a href="stopjerkingoff.pdf?v={VERSION}">PDF</a> or the <a href="stopjerkingoff.epub?v={VERSION}">EPUB</a>.</p>
+<p class="hero-downloads">Or download the <a href="the-liar-and-the-little-monster.pdf?v={VERSION}">PDF</a> or the <a href="the-liar-and-the-little-monster.epub?v={VERSION}">EPUB</a>.</p>
 <p class="hero-privacy">No account. No ads. No cookies. Your place is saved only on this device. <button type="button" class="forget-place" hidden>Forget my place</button></p>
 </div>
 </div>

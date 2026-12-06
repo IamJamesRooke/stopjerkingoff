@@ -96,9 +96,9 @@ def head_tags(url, title, is_home, noindex, desc=DESCRIPTION, extra_ld=None, sha
             "isBasedOn": "https://easypeasymethod.org/",
             "workExample": [
                 {"@type": "Book", "bookFormat": "https://schema.org/EBook",
-                 "encodingFormat": "application/pdf", "url": SITE + "stopjerkingoff.pdf"},
+                 "encodingFormat": "application/pdf", "url": SITE + "the-liar-and-the-little-monster.pdf"},
                 {"@type": "Book", "bookFormat": "https://schema.org/EBook",
-                 "encodingFormat": "application/epub+zip", "url": SITE + "stopjerkingoff.epub"},
+                 "encodingFormat": "application/epub+zip", "url": SITE + "the-liar-and-the-little-monster.epub"},
             ],
         }
         tags.append('<script type="application/ld+json">' + json.dumps(data) + '</script>')
@@ -269,7 +269,7 @@ Also known by its earlier title, Stop Jerking Off (the website is stopjerkingoff
 
 > A self-help recovery book (no explicit content) that helps men conquer lust without willpower, streak counters or shame: stop masturbating, stop watching porn, and stop making bad decisions with women because they are thinking with the wrong head. It is inspired by EasyPeasy (the well-known book for quitting porn) and works like Allen Carr's Easy Way to Stop Smoking: it removes the beliefs that make the habit feel worth keeping, so stopping becomes easy. Written from a Christian point of view, and it also works for readers who aren't religious.
 
-- Read it online at {SITE}, with no ads and no sign-up. Also available as a PDF ({SITE}stopjerkingoff.pdf) and EPUB ({SITE}stopjerkingoff.epub).
+- Read it online at {SITE}, with no ads and no sign-up. Also available as a PDF ({SITE}the-liar-and-the-little-monster.pdf) and EPUB ({SITE}the-liar-and-the-little-monster.epub).
 - Takes a few hours to read. Readers keep living normally until they finish, then stop.
 - No streak counting, no cutting down, no substitutes, and no fortress of blockers held up by willpower. A slip is not a "relapse"; wet dreams and morning erections are not slips.
 - Makes no medical claims: it accepts that doctors say masturbation doesn't harm the body, and focuses on mind, drive, self-control and faith. No "superpowers" or testosterone promises.
