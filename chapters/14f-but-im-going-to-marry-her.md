@@ -1,16 +1,22 @@
 # But I'm Going to Marry Her {#but-im-going-to-marry-her}
 
+<!-- 2026-12-06 five-star run: Round 1. The photograph: 'She did nothing wrong here' (could be clipped as approving it) now 'Don't make this about her. Look at what he did with it.'; 'material' now 'only something to use'; 'chew up' now 'uses', with a stranger on a feed (widening). One 'signed it' cut (four in the batch). The car line now holds up ('does the same thing on the test drive as it will next year'). 'Is the way out worth keeping?' given one owner; 'leave cheap' plain. 'Speech about sin' now 'right and wrong'. 'You haven't ruined anything' gets 'a wrong turn can be undone'. 'Bring the wedding forward' and 'within a month' now 'small and soon, once you're sure of her'. 'Nothing about the bed has changed' now says the answer stays the same. Drawings 'test drive fogged windshield' and 'test drive the long drive' cut. No verse added: Hebrews 13:4 could not be checked against the WEB here. -->
+
+<!-- 2026-12-06 five-star run: Round 2. Grace named for the man who already shares a bed ('If you pray, ask God to forgive it. Forgiveness is a gift, already paid for.'), with a plain line for the man who doesn't. 'Sort out what's hers from what's lust's' now 'pull apart what comes from her and what comes from lust'; 'sort it out later' now 'deal with it later'. -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). 'What the months are for' opens on 'She's about to trust one man' (R1, R7: the lecture-like opener cut); 'move the wedding up' now 'marry sooner' (R9). -->
+
 *This is different. I love her. And nobody buys a car without a test drive.*
 
 There's a man you may recognize. He doesn't chase women, and he's never paid for one. He's found the right woman, and he's thinking about a ring.
 
 One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks himself an honest question. "Was that lust? She's the woman I'm going to marry."
 
-That's his "at least": at least I love her. It sounds like his own thought. It's the Liar's line, thrown from under the window, and he signed it.
+That's his "at least": at least I love her. It sounds like his own thought. It's the Liar's line, thrown from under the window.
 
-Take it seriously, and look at what happened. She did nothing wrong here. She sent him something of herself. He took it into a room alone, used it for ten minutes, and felt flat afterward. It was the old habit, with her face on it. He carried the plate up the stairs to the Little Monster, and the banging stopped. For those ten minutes the woman he loves was material.
+Take it seriously. Don't make this about her. Look at what he did with the picture. He took it into a room alone, used it for ten minutes, and felt flat afterward. It was the old habit, with her face on it. He carried the plate up the stairs to the Little Monster, and the banging stopped. For those ten minutes the woman he loves was only something to use.
 
-The habit doesn't care who she is. It'll chew up a stranger or your future wife, and it chews them the same way.
+The habit doesn't care who she is. It uses a stranger on a feed and your future wife the same way.
 
 ![](images/illustrations/marry-her-the-phone-passed-on.png){.illustration width=80%}
 
@@ -28,11 +34,11 @@ If you really are as good as married, the wedding is good news. It can be small 
 
 Be fair to this man. Ask him to name one good thing these nights give him, and he can. He names her. She's no picture on a screen. She knows him, and he loves her.
 
-So sort out what's hers from what's lust's. Her warmth is hers. Being known is hers. Every bit of it is still there on the far side of a wedding, with nothing taken off.
+So pull apart what comes from her and what comes from lust. Her warmth is hers. Being known is hers. Every bit of it is still there on the far side of a wedding, with nothing taken off.
 
-Then what does skipping the promise add? Two things, and neither one is her. The Little Monster goes quiet, and he keeps a way out. Without the promise he can still leave cheap. That's all he keeps by not waiting.
+Then what does skipping the promise add? Two things, and neither one is her. The Little Monster goes quiet, and he keeps a way out. Without the promise he can still walk away cheaply. That's all he keeps by not waiting.
 
-Is the way out worth keeping? If it is, he isn't sure of her yet. That's worth finding out, gently and soon. If it isn't, he's named no benefit at all. He's only named her, and nobody's asking him to give her up.
+Does he want to keep that way out? If he does, he isn't sure of her yet. That's worth finding out, gently and soon. If it isn't, he's named no benefit at all. He's only named her, and nobody's asking him to give her up.
 
 ## She isn't a car {-}
 
@@ -44,11 +50,9 @@ Now notice who never gets tested in that picture. You. Turn it around. Suppose s
 
 ![](images/illustrations/test-drive-the-car.png){.illustration width=80%}
 
-A car is the same on the first day as on the thousandth. That's why a test drive works. Sex isn't like that. Two people learn it together, over years. Ask a couple married twenty years whether their first night was the sample, and watch their faces.
+A car does the same thing on the test drive as it will next year. That's why a test drive works. Sex isn't like that. Two people learn it together, over years. Ask a couple married twenty years whether their first night was the sample, and watch their faces.
 
 And the test spoils the result. Once you're sleeping with her, the bed starts doing your thinking. It fogs the windshield before you've seen the road.
-
-![](images/illustrations/test-drive-fogged-windshield.png){.illustration width=80%}
 
 That's how a man can stay two years with the wrong woman, because the bed was good. It's how he can leave the right one, because the first night was awkward.
 
@@ -58,37 +62,33 @@ A man has to find out some things before he bets his life on a woman. Can you ta
 
 Not one of those is learned in bed. Every one is learned with your clothes on, over a cold dinner and a long drive.
 
-![](images/illustrations/test-drive-the-long-drive.png){.illustration width=80%}
-
 You can even learn about the bed with your clothes on. Talk about it before the wedding, plainly. How often, what each of you hopes for, whether you want children. A couple who can say those things out loud will learn the rest together.
 
 ## What the months are for {-}
-
-You may think this is a lot of fuss over a few months of waiting. Look at what the waiting shows her.
 
 She's about to trust one man with the rest of her life. There'll be a year when she's sick in bed, or eight months pregnant, or three thousand miles away. That year she'll need a man whose desire for her doesn't turn into a demand. You can show her now that she's getting one. No ring says it half as well.
 
 ![](images/illustrations/marry-her-the-sick-year.png){.illustration width=80%}
 
-So tell her. Don't make a speech about sin. Say something closer to this: "I want you more than I can say, and I'm glad to keep it for our wedding."
+So tell her. Don't make a speech about right and wrong. Say something closer to this: "I want you more than I can say, and I'm glad to keep it for our wedding."
 
 She may laugh. She may be hurt, and hear it as a no to her. So say the other half plainly. You don't want her less. Waiting is something the two of you give each other, and you work out together how to keep it.
 
 ## If you already share a bed {-}
 
-Maybe you and the woman you love already share a bed. You haven't ruined anything. You start from the same place as every other man in these pages.
+Maybe you and the woman you love already share a bed. You haven't ruined anything. A wrong turn can be undone. If you pray, ask God to forgive it. Forgiveness is a gift, already paid for. If you don't, the truth you tell her is the same first step. You start from the same place as every other man in these pages.
 
 Still, you can't settle this alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her what you've seen about yourself. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
 
 After that, the two of you have real choices.
 
-You can bring the wedding forward. If you already know her well, a wedding can come within a month, with ten guests and a cake. Or you can let the bed wait for the wedding, not as a vow, but because you've seen what it was giving you. She may not want a wedding, or not yet. That's hers to say. Listen to her. Don't preach, and don't make her the problem.
+You can marry sooner. If you know her well and you're sure of her, a wedding can be small and soon, with ten guests and a cake. Or you can let the bed wait for the wedding, not as a vow, but because you've seen what it was giving you. She may not want a wedding, or not yet. That's hers to say. Listen to her. Don't preach, and don't make her the problem.
 
-Even if she says no to a wedding, nothing about the bed has changed. It still has no promise under it, and you still decide what you carry up those stairs.
+Even if she says no to a wedding, the answer about the bed stays the same. It still has no promise under it, and you still decide what you carry up those stairs.
 
 ![](images/illustrations/marry-her-small-wedding.png){.illustration width=80%}
 
-Watch for one trap: telling yourself you'll sort it out later and going on as before. Later is one of the Liar's favorite words. He writes it, and you sign it.
+Watch for one trap: telling yourself you'll deal with it later and going on as before. Later is one of the Liar's favorite words. He writes it, and you sign it.
 
 One man has shaken his head through all of this. He doesn't expect a wife at all.
 

@@ -1,10 +1,16 @@
 # She's Real {#shes-real}
 
+<!-- 2026-12-06 five-star run: Round 1. 'Most men' and 'Most nights' now 'Plenty of men' and a test the reader runs himself; 'seducers' and 'conqueror' plain. The two-year girlfriend gets a lead-in. 'Hit, with a witness' now 'with company'. 'You may have been one of the men who did that to her' softened, and grace shown, not only named: 1 John 1:9 (WEB, as quoted in full and checked in The Easy Way to Stop) with a plain line for the man who doesn't pray. 'Hollow thud' now 'empty minute after'; 'One man buys it' now 'The man who pays'; 'Once isn't small' now 'That one time'; 'owns' now 'admits'. The married-man section is the home of the settled rule (tell her plainly, for her sake, with a counselor if possible) and stays. Drawing 'hookup lonelier beside her' cut. -->
+
+<!-- 2026-12-06 five-star run: Round 2. 'The one who was different' no longer tells a man what his good night meant; it now names what he was after ('someone who was staying'), which also shuts 'mine was different'. 'He can't know her age' gets its reason. 'The app, the messages, the drinks'; 'to lighten your own guilt'. Drawing 'hookup would you keep her' cut (five in the chapter; it drew a thought). -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). 'no smooth talkers' now 'aren't smooth talkers at all' (R9, R10); 'comparing you'; the promise test opens on a face at the breakfast table (R2); the wife's 'at least' line reads aloud without nested quotes (R10). -->
+
 *She's real, so it's not the same thing.*
 
 The last stop is a man's bed.
 
-Most men who've gone home with a woman for a night are no great seducers. The chance came, and they took it. Ask one the next morning. He doesn't look like a conqueror. He's hunting for his car keys.
+Plenty of men who've gone home with a woman for a night aren't smooth talkers at all. The chance came, and they took it. Ask one the next morning. He doesn't look like a winner. He's hunting for his car keys.
 
 ![](images/illustrations/hookup-hunting-for-keys.png){.illustration width=80%}
 
@@ -18,7 +24,7 @@ She is real, and that's the trouble. The screen used a picture. The hand used a 
 
 "But she wanted it too." Maybe she did. Then where were the two of you going? If nowhere, each of you gave one night and kept the rest back. Two people each took a hit off the other, and nobody got a gift.
 
-Two years with a girlfriend you won't marry can be one long night. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used. If it is yours, then marry her, or wait.
+Some men don't stop at one night. They spend two years with a girlfriend they won't marry, and it can be one long night, stretched out. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used. If it is yours, then marry her, or wait.
 
 ![](images/illustrations/hookup-one-long-night.png){.illustration width=80%}
 
@@ -26,21 +32,19 @@ Two years with a girlfriend you won't marry can be one long night. Ask her what 
 
 A woman in your bed feels like far more than a plate carried up to the pest. So take the night apart, hour by hour.
 
-**Before.** The match, the messages, the drinks. You spend your money and your charm on a woman you hope won't be there at breakfast.
+**Before.** The app, the messages, the drinks. You spend your money and your charm on a woman you hope won't be there at breakfast.
 
-**During.** Be honest about where your head was. Half the time you were watching yourself. Was it going well? Was she comparing? You were with a stranger, and you were performing for her.
+**During.** Be honest about where your head was. Half the time you were watching yourself. Was it going well? Was she comparing you? You were with a stranger, and you were performing for her.
 
-**The minute after.** That's the test of any pleasure. Where were you a minute after? Most nights you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
+**The minute after.** That's the test of any pleasure. Where were you a minute after? Be honest. Often you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
 
 **The morning.** One of you is already dressed. Nobody mentions next week. Then comes the gray drive home with the radio off. The phone is out again before lunch.
 
 ![](images/illustrations/hookup-gray-drive-home.png){.illustration width=80%}
 
-Add it up. For one night you had her body and nothing else of her, and she had yours. Within days you wanted the next one. That's no feast. It's the hit, with a witness. The pest upstairs went quiet, and you called it closeness.
+Add it up. For one night you had her body and nothing else of her, and she had yours. Within days you wanted the next one. That's no feast. It's the same hit, with company. The pest upstairs went quiet, and you called it closeness.
 
 "But she was warm, and I wasn't alone." You may never have been more alone than in that minute after. A man can be lonelier beside a stranger than by himself.
-
-![](images/illustrations/hookup-lonelier-beside-her.png){.illustration width=80%}
 
 ## The one who was different {-}
 
@@ -48,15 +52,13 @@ Maybe one of those nights was different. You liked her. A minute later you were 
 
 Say all of that is true. What made that night good? Not the few seconds. It was that she knew you, and for a while you both acted as if you were staying. The good part was the part that looked like a promise. And nobody had made one.
 
-So that night is no exception. It shows what you were after the whole time.
+So that night is no exception. It shows what you were really after: someone who was staying.
 
 ## Would you have kept her? {-}
 
-Try something. Suppose every one of those nights came with a promise to stay. Sleep with her, and she's yours for life. You'll spend far more years talking with her, eating with her and sitting through her bad days than in bed with her. And one part is no supposing. If a child comes, that child is yours to raise.
+Try something. Picture her across the breakfast table, saying, "So you're staying, right? For good." Suppose every one of those nights came with that promise. Sleep with her, and she's yours for life. You'll spend far more years talking with her, eating with her and sitting through her bad days than in bed with her. And one part is no supposing. If a child comes, that child is yours to raise.
 
 Would you still have gone home with her?
-
-![](images/illustrations/hookup-would-you-keep-her.png){.illustration width=80%}
 
 Listen for how fast your answer comes. If the answer was no, you knew what the night was. She was never someone you wanted. You wanted the hit. If the answer was yes, she was worth a promise first. A night without one is still a hit.
 
@@ -64,19 +66,19 @@ Listen for how fast your answer comes. If the answer was no, you knew what the n
 
 "It's only a little fun. She knew what it was." Did she? Did anybody ask her?
 
-She may have been lied to as well, and by the same Liar under the window who told you it was only a little fun. Often nobody told her how the morning would feel, and nobody treated her as worth staying for.
+She may have been lied to as well, and by the same Liar under the window who told you it was only a little fun. Maybe nobody told her how the morning would feel, or treated her as worth staying for.
 
-If you slept with her and left, you may have been one of the men who did that to her.
+If you slept with her and left, you may have added to what she's still carrying.
 
-There's forgiveness for that, as there is for any wrong. If you pray, ask for it. If you don't, start here. Tell yourself the truth about those nights, and stop adding to them.
+There's forgiveness for that, as there is for any wrong. John, one of Jesus's closest friends, put it plainly: "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." If you pray, ask. If you don't, start here. Tell yourself the truth about those nights, and stop adding to them.
 
 ## The man who pays {-}
 
-One man buys it outright, and his "at least" is that it's honest. A fair price, he says, between two adults.
+The man who pays buys it outright, and his "at least" is that it's honest. A fair price, he says, between two adults.
 
-He buys the same ten minutes and the same hollow thud afterward, at a higher price. That's the least of it.
+He buys the same ten minutes and the same empty minute after, at a higher price. And the price is the least of it.
 
-He can't know whether she chose this. Some women in this trade are held there by a debt, a threat, or a passport someone else is keeping. He can't know her age.
+He can't know whether she chose this. Some women in this trade are held there by a debt, a threat, or a passport someone else is keeping. He can't know her age either, and nobody there is going to tell him.
 
 So this one can't wait. If you're paying for it, stop today. If you can't stop, get help from a doctor or a counselor now.
 
@@ -84,17 +86,17 @@ The man who watches porn is already a customer. This one just pays in person.
 
 ## The man with a wife {-}
 
-One more man belongs here. He has a wife, and he took a woman who wasn't her. His "at least" is usually "it only happened once".
+One more man belongs here. He has a wife, and he took a woman who wasn't her. His "at least" is usually this: it only happened once.
 
-Once isn't small here. His wife was promised all of him, so once is the whole promise broken.
+That one time isn't small. His wife was promised all of him, so once is the whole promise broken.
 
 ![](images/illustrations/hookup-the-whole-promise.png){.illustration width=80%}
 
-If that's you, and it's still going on, end it today. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth. If you pray, ask God to forgive you. He doesn't turn away a man who owns what he did. If you don't pray, the truth still costs less than the secret.
+If that's you, and it's still going on, end it today. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth. If you pray, ask God to forgive you. He doesn't turn away a man who admits what he did. If you don't pray, the truth still costs less than the secret.
 
 That means you tell your wife. Tell her plainly, and spare her the graphic details. Do it with a counselor or a pastor in the room if you can. Don't put it off.
 
-You tell her because she's owed the truth about her own marriage and her own health. You don't tell her to unload your guilt. Answer what she asks. If there was any physical contact, get tested. Then let her set the pace.
+You tell her because she's owed the truth about her own marriage and her own health. You don't tell her to lighten your own guilt. Answer what she asks. If there was any physical contact, get tested. Then let her set the pace.
 
 If you think it could turn dangerous for either of you, see the counselor first, and plan it together.
 
