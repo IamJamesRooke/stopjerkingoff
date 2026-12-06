@@ -42,14 +42,45 @@ if alt_file.exists():
             name, text = line.split("\t", 1)
             ALT[name.strip()] = text.strip()
 
-def webp(rel, max_w, quality=80):
+def _bg_like(c):
+    return (len(c) > 3 and c[3] < 40) or (c[0] > 232 and c[1] > 232 and c[2] > 232)
+
+def square_corners(im):
+    """The drawings have rounded corners on white or transparent. On the dark page,
+    and edge to edge on phones, those corners show as white wedges. Fill each corner
+    with the drawing's own background so the picture is a clean rectangle (CSS rounds
+    it again where wanted)."""
+    im = im.convert("RGBA")
+    W, H = im.size
+    px = im.load()
+    if not all(_bg_like(px[x, y]) for x, y in ((0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1))):
+        return im
+    k = W / 720.0
+    d = 0
+    while d < W // 6 and _bg_like(px[d, d]):
+        d += 1
+    r = max(4, int(d * 3.42) + 2)  # radius from where the diagonal meets the curve
+    inner = max(2, r - 8 * k)
+    import math
+    for cx, cy, sx, sy in ((r, r, 0, 0), (W - 1 - r, r, W - r, 0), (r, H - 1 - r, 0, H - r), (W - 1 - r, H - 1 - r, W - r, H - r)):
+        for y in range(sy, sy + r):
+            for x in range(sx, sx + r):
+                dx, dy = x - cx, y - cy
+                dist = math.hypot(dx, dy)
+                if dist > r - 2.5 and dist > 0:
+                    px[x, y] = px[int(cx + dx / dist * inner), int(cy + dy / dist * inner)]
+    return im.convert("RGB")
+
+def webp(rel, max_w, quality=80, dst=None):
     src = book / rel
     if not src.exists():
         return None
     if Image is None:
         return None
-    dst = src.with_suffix(".webp")
+    dst = dst or src.with_suffix(".webp")
     with Image.open(src) as im:
+        if rel.startswith("images/illustrations/"):
+            im = square_corners(im)
         w, h = im.size
         if w > max_w:
             h = round(h * max_w / w); w = max_w
@@ -102,6 +133,8 @@ def fix_img(m, state):
         tag = tag.replace("<img", '<img alt="' + html.escape(ALT[name], quote=True) + '"', 1)
     if path.startswith("images/illustrations/") and path.endswith(".png") and path not in sizes:
         sizes[path] = webp(path, 960)  # only drawings the pages use
+        # a full-size copy for the tap-to-zoom viewer (site/app.js looks for name.full.webp)
+        webp(path, 4000, 82, dst=(book / path).with_suffix(".full.webp"))
     if sizes.get(path):
         new, w, h = sizes[path]
         tag = tag.replace(src.group(0), f'src="{new}"', 1)
