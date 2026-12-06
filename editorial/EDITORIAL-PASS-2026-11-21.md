@@ -127,7 +127,7 @@ One change is not shown as before/after: in The Ladder, the thirteen men were re
 
 > Like EasyPeasy, this book is shared under the Creative Commons Attribution-ShareAlike license. You may copy it, share it and adapt it, as long as you give credit and keep the same license. The full text and its history are open to anyone, in a [public repository on GitHub](https://github.com/IamJamesRooke/stopjerkingoff).
 > 
-> If you want to write to me, with a correction, a question or your own story, the address is [hello@stopjerkingoff.com](mailto:hello@stopjerkingoff.com). I read what comes in.
+> If you want to write to me, with a correction, a question or your own story, the address is [hello@nomoremonster.com](mailto:hello@nomoremonster.com). I read what comes in.
 > 
 > So I have one request. If this book helps you, pass it on. Most men have never been told there is an easy way out.
 > 
@@ -1364,6 +1364,6 @@ One change is not shown as before/after: in The Ladder, the thirteen men were re
 > 
 > ## Write to me {-}
 > 
-> If you want to write to me, with a correction, a question or your own story, the address is [hello@stopjerkingoff.com](mailto:hello@stopjerkingoff.com). I read what comes in.
+> If you want to write to me, with a correction, a question or your own story, the address is [hello@nomoremonster.com](mailto:hello@nomoremonster.com). I read what comes in.
 
 ---
