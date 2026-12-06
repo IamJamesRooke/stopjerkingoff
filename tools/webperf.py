@@ -8,10 +8,12 @@
   with width and height so the text doesn't jump. The PNGs stay for the PDF/EPUB.
 - Cover: a WebP copy for the homepage, loaded first.
 - Homepage tab: shows only the book's name, not the search title.
+- Alt text for the drawings from site/alt-text.tsv (website only; the PDF/EPUB keep
+  empty alt so the audiobook skips them).
 
 If Pillow isn't installed, the images are left as PNG and everything else still runs.
 """
-import re, shutil, sys
+import html, re, shutil, sys
 from pathlib import Path
 
 book = Path(sys.argv[1] if len(sys.argv) > 1 else "_book")
@@ -30,6 +32,15 @@ except ImportError:
     print("webperf: Pillow not installed; drawings stay PNG")
 
 sizes = {}  # "images/x.png" -> (webp path or None, width, height)
+
+# Alt text for the drawings, website only (site/alt-text.tsv).
+ALT = {}
+alt_file = root / "site" / "alt-text.tsv"
+if alt_file.exists():
+    for line in alt_file.read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith("#") and "\t" in line:
+            name, text = line.split("\t", 1)
+            ALT[name.strip()] = text.strip()
 
 def webp(rel, max_w, quality=80):
     src = book / rel
@@ -63,6 +74,11 @@ def fix_img(m, state):
             tag = tag.replace(src.group(0), f'src="{cover[0]}"', 1)
             tag = tag.replace("<img", '<img fetchpriority="high"', 1)
         return tag
+    name = path.rsplit("/", 1)[-1]
+    if name in ALT and re.search(r'\balt=""', tag):
+        tag = tag.replace('alt=""', 'alt="' + html.escape(ALT[name], quote=True) + '"', 1)
+    elif name in ALT and " alt=" not in tag:
+        tag = tag.replace("<img", '<img alt="' + html.escape(ALT[name], quote=True) + '"', 1)
     if path.startswith("images/illustrations/") and path.endswith(".png") and path not in sizes:
         sizes[path] = webp(path, 960)  # only drawings the pages use
     if sizes.get(path):
