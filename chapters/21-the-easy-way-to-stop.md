@@ -10,6 +10,8 @@
 
 It is. The whole method is two instructions.
 
+![](images/illustrations/liar-says-cant-be-that-simple.png){.illustration width=80%}
+
 First: **decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. At the Final Step, you'll say it as one No, out loud.**
 
 Second: **don't mope about it. Be glad.**

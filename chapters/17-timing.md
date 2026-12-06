@@ -36,6 +36,8 @@ Stopping won't be easier next year. You'll only have paid another year for it. D
 
 The Liar has a second line, and it sounds like a win: "Not tonight, anyway." Like a door-to-door salesman, he hears "not today" and writes down when to come back. Only your No, said out loud, closes the question.
 
+![](images/illustrations/liar-says-not-tonight-anyway.png){.illustration width=80%}
+
 ## No date to pick {-}
 
 So this book doesn't ask you to pick a good week. You stop at the final step, whatever kind of week that turns out to be. Don't stall on the way there, either. Reading slowly to put it off is the same lie.

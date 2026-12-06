@@ -30,6 +30,8 @@ Plenty of men have jumped before you. The water's deep enough.
 
 Fear wants insurance: a way back, and something to hold in the meantime. The Liar sells both. "Keep a way back, just in case. You'll need something to hold." Buy neither.
 
+![](images/illustrations/liar-says-keep-a-way-back.png){.illustration width=80%}
+
 Some men stop but keep a way back. The saved folder labeled "taxes". The account they still follow "for the workouts". A private rule that says, "If it gets really bad, I'm allowed one."
 
 They think a way back makes them braver. It does the reverse. Every time the Little Monster bangs, you glance at your way back. When a bad moment comes, going back costs nothing, because the excuse was written in advance.

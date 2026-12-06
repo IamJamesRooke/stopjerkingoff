@@ -34,6 +34,8 @@ You know your hour. The shower, the parked car, a Sunday afternoon with nothing 
 
 Some men throw the pet out, live happily for years, and then let him back in. People assume such a man was still hooked. Not always. Stopping was so easy that he stopped taking the habit seriously. Then one evening a voice drifted in from the yard: "You're so far past this. Have one, just to prove it's dead. If it goes badly, you know the way out." He took it for his own idea.
 
+![](images/illustrations/liar-says-one-now-and-then.png){.illustration width=80%}
+
 Take a man who's been off heroin for a year. He's working, sleeping through the night, laughing again. One evening he thinks, *I could do one and walk away, just to prove it.* Anyone who loved him would grab his arm.
 
 Nobody ever proved he was free of heroin by putting the needle back in. The test is the fall.

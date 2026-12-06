@@ -64,6 +64,8 @@ Paul wrote two things about these moments. "No temptation has taken you except w
 
 And it's not a sin to be tempted. The letter to the Hebrews, in the New Testament, says Jesus was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is like weather. It comes and goes, and it's no verdict on you.
 
+![](images/illustrations/liar-says-banging-never-stops.png){.illustration width=80%}
+
 **Don't fight the thought.** Men who run on willpower spend their days trying to forget the habit. You don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, let it cross. Don't follow the old thought, and don't keep the picture. You'll be surprised how soon you stop thinking of it at all.
 
 

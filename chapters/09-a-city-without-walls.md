@@ -50,6 +50,8 @@ You meant every one. Meaning it was never the problem.
 
 And what keeps beating you? A banging from the back room upstairs, and then a voice saying, "Just tonight." The Liar wrote that line.
 
+![](images/illustrations/liar-says-just-tonight.png){.illustration width=80%}
+
 Break your word to yourself often enough, and you stop believing it. Then you say, "I'll get my money in order." Or "I'll get fit." Or "I'll be a better husband." And you don't believe a word of it. You know the man who's talking.
 
 That's the deepest cost on the bill. Your word, in your own ears, is a bounced check, the kind the bank sends back unpaid.

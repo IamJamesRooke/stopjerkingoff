@@ -34,6 +34,8 @@ A thorn is something done to you. A plate is something you carry. Nobody carries
 
 Nobody is born needing the habit. The trap catches a man later. Then the Liar hands him a line to explain it. "I'm just built this way."
 
+![](images/illustrations/liar-says-built-this-way.png){.illustration width=80%}
+
 A strong drive is real. It doesn't need the habit. A loud craving is still only a craving, and it goes quiet the same way.
 
 Set that belief down. A man who thinks he's got a life sentence keeps acting like a prisoner after he's been let out.
