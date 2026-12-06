@@ -1,3 +1,8 @@
+/* Fonts served from this site (site/fonts, SIL Open Font License), so no page calls Google. */
+@font-face { font-family: "Literata"; font-style: normal; font-display: swap; font-weight: 200 900; src: url("fonts/literata-latin-wght-normal.woff2") format("woff2-variations"), url("fonts/literata-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Literata"; font-style: italic; font-display: swap; font-weight: 200 900; src: url("fonts/literata-latin-wght-italic.woff2") format("woff2-variations"), url("fonts/literata-latin-wght-italic.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-display: swap; font-weight: 100 900; src: url("fonts/inter-latin-wght-normal.woff2") format("woff2-variations"), url("fonts/inter-latin-wght-normal.woff2") format("woff2"); }
+
 p.caption {
   color: #777;
   margin-top: 10px;
@@ -478,3 +483,17 @@ img.illustration {
 @media (max-width: 700px) {
   .book .book-body .page-wrapper .page-inner section.normal .home-hero img.home-cover { width: min(340px, 82vw); }
 }
+
+/* Phone homepage: the line and the Start button fit on the first screen with the cover. */
+@media (max-width: 700px) {
+  .book .book-body .page-inner section.normal .home-hero { margin-top: 48px; gap: 0.9em; }
+  .book .book-body .page-wrapper .page-inner section.normal .home-hero img.home-cover {
+    width: max(140px, min(230px, 58vw, calc((100svh - 400px) * 0.625)));
+  }
+  .book .book-body .page-inner section.normal .home-hero p.hero-line { font-size: 1.15em; margin-bottom: 0.5em; }
+  .book .book-body .page-inner section.normal .home-hero p.hero-facts { margin-bottom: 0.9em; }
+}
+/* The privacy line under the homepage buttons. */
+.book .book-body .page-inner section.normal .home-hero p.hero-privacy { font-family: Inter, system-ui, sans-serif; font-size: 0.78em; line-height: 1.5; color: var(--sjo-muted, #6b6b6b); margin: 1.2em 0 0; }
+.home-hero button.forget-place { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+.home-hero button.forget-place[hidden] { display: none; }

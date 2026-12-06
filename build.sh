@@ -22,5 +22,6 @@ cp site/*.txt _book/  # IndexNow key file
 python3 tools/seo.py _book
 python3 tools/reader.py _book
 python3 tools/redirects.py _book
+python3 tools/webperf.py _book  # WebP drawings, own fonts, no CDNs
 echo "stopjerkingoff.com" > _book/CNAME
 touch _book/.nojekyll

@@ -37,6 +37,20 @@
         summary.insertBefore(li, logo ? logo.nextSibling : summary.firstChild);
       }
     }
+    // "Forget my place" on the homepage clears the saved chapter from this device
+    var forget = document.querySelector(".forget-place");
+    if (forget && last) {
+      forget.hidden = false;
+      forget.addEventListener("click", function () {
+        try { localStorage.removeItem(KEY); } catch (e) {}
+        var c = document.querySelector(".hero-continue");
+        if (c) c.hidden = true;
+        var li = document.querySelector("li.continue-reading");
+        if (li) li.remove();
+        forget.textContent = "Done. Nothing is saved.";
+        forget.disabled = true;
+      });
+    }
     // progress bar for chapter pages
     if (!meta) return;
     var bar = document.createElement("div");
