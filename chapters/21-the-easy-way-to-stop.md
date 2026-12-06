@@ -6,8 +6,9 @@
 
 It is. The whole method is two instructions.
 
-1. **Decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. When your day comes, you'll say it as one No, out loud.**
-2. **Don't mope about it. Be glad.**
+First: **decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. When your day comes, you'll say it as one No, out loud.**
+
+Second: **don't mope about it. Be glad.**
 
 Thinking means the movie you choose to run in your head. A thought that turns up uninvited isn't on the list. Moping means sulking over something you think you've lost.
 
@@ -31,13 +32,13 @@ The old vow was a promise to go without. This decision comes when you no longer 
 
 ## One man's last time {-}
 
-Take a man on a couch, his phone face down on the cushion. Here's how it ends for him.
+Take the man in bed at two in the morning, phone in hand, breaking a promise he made an hour ago. Here's how it ends for him.
 
 He's spent years in the loop. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old flatness.
 
-One night he leaves the phone face down on the cushion, gets up, and knows it was the last time. It isn't a vow. He's seeing what's true.
+One night he sets the phone down, rolls over, and knows it was the last time. It isn't a vow. He's seeing what's true.
 
-![](images/illustrations/easy-way-face-down.png){.illustration width=80%}
+<!-- 2026-12-06 Phase 1 (final polish, GROUP-JOBS ch45 job 6): the couch scene is cut, so its drawing is parked here for the lead editor: ![](images/illustrations/easy-way-face-down.png){.illustration width=80%} -->
 
 He braces for months of misery. They don't come. What comes is relief, from the first day. The pest still bangs for a while, louder some days than others. The relief stays.
 
@@ -55,15 +56,15 @@ So don't wait for the itch to fade before you let yourself be happy. Go outside.
 
 ## Why glad {-}
 
-The Bible has older names for the two instructions, and it puts the gift first. In Jesus's story of the runaway son, the father runs down the road to meet him. The boy hasn't even finished his speech. Being glad is receiving that grace, a welcome you didn't earn. Deciding is repentance, and repentance doesn't mean feeling terrible. It means a change of mind. You turn around and walk back toward God. A forgiven man acts like a forgiven man.
+The Bible has older names for the two instructions, and it puts the gift first. In the story of the prodigal son, the father runs down the road to meet him before the boy has finished his speech. Being glad is receiving that grace, a welcome you didn't earn. Deciding is repentance, and repentance doesn't mean feeling terrible. It means a change of mind. You turn around and walk back toward God. A forgiven man acts like a forgiven man.
 
 Guilt sets up the next fall. The man who decides, then spends three weeks feeling filthy, is still moping. He's just doing it in church clothes. He ends up back in the trap.
 
-The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say God might. That promise is for the man walking out of the habit. It isn't permission for the man planning tomorrow night.
+The Christian has an answer to guilt, if he'll take it. John wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say God might. That promise is for the man walking out of the habit. It isn't permission for the man planning tomorrow night.
 
 One man told his story on video. He'd spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. He turned it around in one sentence. "Our motive for repentance is the fact that God is good. Not the fact that you are bad."
 
-If you don't pray, the plain part still holds. Drop the self-hatred. It never helped you once. The years are spent either way, and hating yourself buys none of them back. What's still yours is the years ahead.
+Drop the self-hatred. It never helped you once. The years are spent either way, and hating yourself buys none of them back. What's still yours is the years ahead.
 
 And you can't order yourself to feel glad about losing something you value. You don't have to. You aren't losing anything. Once you know that, the gladness comes by itself.
 

@@ -28,7 +28,7 @@ He doesn't know this is common, and a thought arrives that sounds like his own w
 
 The man gets scared. One night he decides to check, just to be sure everything still works. His body works. And that ends his freedom for a long time. Not because one plate wiped out his No. The Little Monster has been fed, and the man comes away sure that stopping is dangerous. A man who believes that keeps carrying the plate. If you've already checked, that was a slip, not a new start. Your No still stands. Put the plate down and carry on.
 
-Look at what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. A liar doesn't need his story to stay straight. He only needs his pet fed.
+Watch what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. A liar doesn't need his story to stay straight. He only needs his pet fed.
 
 The check can't even tell the man anything. If his body answers, the Liar says, "Good. And now that you've started, why stop?" If it doesn't, the man panics and goes hunting for something stronger. The Little Monster gets fed either way.
 
@@ -61,6 +61,8 @@ One more thing. The internet promises that holding back will make you as strong 
 That's your body, and none of it is a slip. But what if you do slip?
 
 <!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST A2): Never Test It is merged into Let It Ring, so this chapter now hands off to If You Slip ('But what if you do slip?'); the old hook pointed at the moment you know. 'Notice the word' now 'Hear that' (stock word, and it's a sound). Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
+
+<!-- 2026-12-06 FINAL POLISH (Phase 1, second run): 'Look at what the Liar just did' now 'Watch what' (B9 stock word). 'Flat spell' kept: it is the chapter's term, not the stock adjective. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Stopping broke me. I'd better check it still works.' Trimmed. Parked: the epigraph, the libido quotation, the timetable testimonies for men whose body doesn't work with their wife, the sex-therapist paragraph, most of 'Nothing to store up'. No day counts. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

@@ -4,7 +4,7 @@
 
 *Thirty years in. I've failed with three books already.*
 
-No two men come to this book from the same place. One's nineteen and one's sixty. One's married, and one has never been kissed. Nearly every one of them thinks his case is the hard one. That's the Liar under the window again: "Yours is different. You're the hard case." It feels true, but it isn't.
+No two men come to this book from the same place. One's nineteen and one's sixty. One's married, and one has never been kissed. Nearly every one of them thinks his case is the hard one. That's the Liar again: "Yours is different. You're the hard case." It feels true, but it isn't.
 
 ## The man who's been at it for decades {-}
 
@@ -26,7 +26,7 @@ Look at what failed. Each time he tried to go without something he still wanted.
 
 "I've got an unusually high drive." "I've got an addictive personality." Some believers have their own version. "This is my thorn. I'll carry it to the grave."
 
-The man with the thorn is borrowing from Paul, an early leader of the church. In a letter to the church in Corinth, a city in Greece, Paul wrote of "a thorn in the flesh." He meant a lasting pain, and he never says what it was. He calls it a messenger from Satan, sent to beat on him. Paul begged the Lord three times to take it away. The Lord answered, "My grace is sufficient for you." The thorn stayed, and grace came to carry it. Nothing in the passage calls the thorn a sin he was told to keep.
+The man with the thorn is borrowing from Paul. In a letter to the church in Corinth, a city in Greece, Paul wrote of "a thorn in the flesh." He meant a lasting pain, and he never says what it was. He calls it a messenger from Satan, sent to beat on him. Paul begged the Lord three times to take it away. The Lord answered, "My grace is sufficient for you." The thorn stayed, and grace came to carry it. Nothing in the passage calls the thorn a sin he was told to keep.
 
 A thorn is something done to you. A plate is something you carry. Nobody carries a thorn by feeding it.
 
@@ -56,7 +56,7 @@ You'll have good days and bad days whether you keep the habit or not. They come 
 
 ![](images/illustrations/harder-good-day-bad-day.png){.illustration width=80%}
 
-The willpower man spends his bad day pacing the kitchen, eyeing the stairs, while the Liar under the window says, "You've earned it." The free man just has a bad day.
+The willpower man spends his bad day pacing the kitchen, eyeing the stairs, while the Liar says, "You've earned it." The free man just has a bad day.
 
 So when a hard day lands on you, say it plainly. "Today is awful. Feeding the pet won't fix it. Days like this pass. And today I've got one problem, not two."
 
@@ -67,8 +67,6 @@ No.
 It's the same way out for every one of them. If you carry more, get more help now, beside the No and never in place of it. More help isn't a harder way out.
 
 One thing does grow with the years in the trap. It isn't the difficulty. It's the gladness of getting out.
-
-You know the trap now, and every wrong way out. Here is the right one.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Thirty years in. I've failed with three books already. It'll be harder for me.' Trimmed and moved before Decide, and Be Glad. 'Don't swap it for something else' and 'Pursue' moved to Off the Diving Board. Adds the man who has failed before and the man who carries more (from Questions Men Ask: what was done to a boy was not his sin). Parked: the epigraph, the student and the single man, the commenter's arithmetic. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

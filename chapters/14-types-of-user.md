@@ -12,55 +12,49 @@
 
 The man who does it once a week looks down on the man who does it every night. The nightly man looks down on the one who pays. And all of them envy the man who says, "Honestly, I can go two weeks and not even think about it."
 
-The envy and the sneer are the same mistake. Both rest on one belief, that these are different kinds of men.
+The envy and the sneer make one mistake. They take these for different kinds of men.
 
-They aren't. "At least I'm not him" is the Liar's line, said in your voice. You sign it every time you think it.
+They aren't. "At least I'm not him" is the Liar's line, and a cheap one.
 
 ## Don't envy the two-week man {-}
 
-Picture him at a barbecue, bragging that he went two weeks. Notice that he counted. What he often means is, "I survived two weeks." And if two weeks took survival, imagine how big the relief felt the next time. That was relief. It was never pleasure.
+Picture him at a barbecue, bragging that he went two weeks. He counted. What he often means is, "I survived two weeks." And after two weeks of surviving, the next time felt huge. That was relief. It was never pleasure.
 
-So the man who does it rarely isn't free. Chances are the relief only feels bigger to him, because he waited longer. He has less reason to quit, too. It eats less of his week. When the gray mood comes, he blames his job, his sleep or his age.
-
-The two-week man may be no stronger than you, either. Something is holding him back, and it isn't strength. It's a wife in the bed, or thin walls, or a fourteen-hour workday, or a tired body. Take away the wife, the thin walls and the long hours, and he might be right where you are.
+He may be no stronger than you, either. Something else holds him back: a wife in the bed, thin walls, a fourteen-hour workday. Take those away, and he might be right where you are.
 
 None of that makes the nightly man safer. He's only fed more often.
 
 ## The line-up {-}
 
-Here are five of the usual men. You may see yourself in more than one. Listen for the reason each one gives that he's not as bad as the next.
+Here are five of the usual men. Listen for each one's "at least".
 
 ![](images/illustrations/trap-shallow-to-deep.png){.illustration width=80%}
 
-- **The nightly man.** Once a day, in bed, lights off. He calls it his sleeping pill. At least, he says, it's only once a day.
-- **The man who quit porn and kept the hand.** At least, he says, he doesn't watch anything.
-- **The man who keeps it all in his head.** At least, he says, nothing's on a screen.
-- **The man who chases.** He swipes, flirts, pays for dinner and waits. At least, he says, he isn't hiding behind a screen.
-- **The man who pays.** A monthly fee for one woman's pictures, or a woman he pays for an hour. At least, he says, it's honest.
+- **The nightly man.** Once a day, in bed, lights off. He calls it his sleeping pill. At least it's only once a day.
+- **The man who quit porn and kept the hand.** At least he doesn't watch anything.
+- **The man who keeps it all in his head.** At least nothing's on a screen.
+- **The man who chases.** He swipes, flirts, pays for dinner and waits. At least he isn't hiding behind a screen.
+- **The man who pays.** A monthly fee for one woman's pictures, or a woman he pays for an hour. At least it's honest.
 
 ## One trap {-}
 
-Jesus told a story about two men who went up to the temple in Jerusalem to pray. The first was a Pharisee, one of the strictest religious men of that day. He stood and prayed, "God, I thank you, that I am not like the rest of men." Then he named a few kinds of sinners, and pointed out a man standing nearby.
+Jesus told a story about two men who went up to the temple to pray. The first was a Pharisee, one of the strictest religious men of that day. He prayed, "God, I thank you, that I am not like the rest of men." Then he pointed out a tax collector standing nearby. Every man in the trap says a version of that prayer.
 
-Every man in the trap says a version of that prayer.
-
-The man he pointed at was a tax collector. He took his own people's money for the Roman rulers, and most people despised him. He compared himself with nobody. He only said, "God, be merciful to me, a sinner!" He had nothing to offer. Jesus said he was the one who went home right with God that day. He wasn't better. He was honest, and he asked for mercy.
+The tax collector worked for the Roman rulers, and his own people despised him. He compared himself with nobody. He only said, "God, be merciful to me, a sinner!" Jesus said he was the one who went home right with God that day. He wasn't better. He was honest, and he asked for mercy.
 
 ![](images/illustrations/every-man-pharisee-and-tax-collector.png){.illustration width=80%}
 
-Even if you've never prayed, the story holds. Every man in the trap is feeding the same Little Monster, and the way out is the same from every depth.
+Every man in the trap is feeding the same Little Monster, and the way out is the same from every depth.
 
-That kind of pointing starts with the Liar, out in the yard. The slob points at the next man, so you won't look at the plate in your own hands.
+That kind of pointing starts with the Liar, out in the yard. He points at the next man, so you won't look at the plate in your own hands.
 
 ## Room by room {-}
 
-Every "at least" is a room you haven't looked into yet.
+Every "at least" is a room you haven't looked into yet. Shut one room on the Little Monster, and he doesn't leave the house. He picks up his blanket and moves down the hall.
 
-Shut one room on the Little Monster, and he doesn't leave the house. He picks up his blanket and moves down the hall.
+There's only one way to shut a door. You look inside and see there's nothing in the room you want.
 
-There's only one way to shut a door. You look inside, and you see there's nothing in the room you want.
-
-So there's no pressure on this walk. You're doing it right just by reading. The No comes once, out loud. Until then, you look inside each room from right here, on the page. Two things don't wait, though. If you've already left a room, stay out of it. And anything that hurts another person stops today.
+There's no pressure on this walk. Until your No, you look inside each room from here, on the page. One thing doesn't wait. Anything that hurts another person stops today.
 
 At each door, ask one thing. What has this ever given me?
 
@@ -123,3 +117,5 @@ Porn and the hand are the first two rooms. Behind the next door, a screen is glo
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p6-EDIT.md. Cut the second 'at least' bullet list (it repeated the line-up; all four lenses). The blanket-down-the-hall picture is KEPT on purpose (MAP-RULES lets the pet change rooms; The Voice Under the Window has him shuffle down the hall) but is now said once; the closing repeat became the hook to the phone. 'Shallow end to deep' became 'by how deep they're in' so the line-up and the pit are one picture (the drawing trap-shallow-to-deep shows water; see flags). Guards added: more is not safer; look inside each room from the page; if you've left a room, stay out; harm to another person stops today. 'The plain half holds' became 'the story still holds'. Tax collector explained in place. Hotel line no longer sneers at the two-week man. 'Back room' (the pet's address) became 'rented room'. No devil line added here: the part gets its touches in A Scroll Isn't Porn, Only in My Head and She's Real. -->
 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. the guard 'None of that makes the nightly man safer' moved to the end of its section and 'the two-week man' named (the ear gave the nightly man a wife in the bed); 'a room you haven't looked into yet' (opened, then shut, tripped); 'Say you shut out porn tonight' (the phone is also a screen); 'an hour with a woman in a city' for 'a rented room' (heard as a hotel booking). -->
+
+<!-- 2026-12-06 PHASE 1 (ch24-33 editor): Trimmed about a fifth to a quarter: two-week man, line-up tags, Pharisee retelling, room-by-room guards (harm guard kept). In-your-voice and sign line cut; faith hinge cut; 'Notice' cut. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->

@@ -14,7 +14,7 @@ Here's why no warning ever made you stop. You're picturing the wrong fight.
 
 You picture a tug-of-war, two teams hauling on one rope. One team is fear. "It's draining me. I hate the secrecy. It's wrong." The other team, you've been told, is pleasure. "It's my comfort and my release."
 
-Look at that second team again. Who told you it was pleasure? The Liar, from under the window, in a voice like yours.
+Who told you that second team was pleasure? The Liar did, and you took his word for it.
 
 A few seconds of it feels like pleasure. Much of that is the Little Monster going quiet. And the wanting that sends you up the stairs isn't pleasure at all. A good part of it is fear: of the evening without it, the bad day without it, the life without it. Mostly, you don't enjoy the habit. You feel the itch when it's missing.
 
@@ -30,11 +30,11 @@ So the sermon and the horror story end the same way. The man goes upstairs.
 
 The list of costs in this book wasn't meant to scare you. Some lines stung, but none was a threat about someday. It was a receipt. It showed what you're already paying for those few seconds.
 
-## The shadow {-}
+## The dread {-}
 
-Fear on both teams leaves a shadow. You'll be glad to lose it.
+Fear on both teams leaves a steady dread. You'll be glad to lose it.
 
-Many men with this habit describe a shadow at the back of the mind. Most days a man doesn't look at it. He jokes and works and plays with his kids. The shadow goes wherever he goes.
+Many men with this habit describe it as a weight at the back of the mind. Most days a man doesn't look at it. He jokes and works and plays with his kids. The weight goes wherever he goes.
 
 ![](images/illustrations/rope-the-shadow.png){.illustration width=80%}
 
@@ -42,13 +42,11 @@ It's the jolt when the talk turns to porn or hookup apps, or someone mentions a 
 
 Often the day didn't cause it.
 
-King David knew it well. He took another man's wife, had the man killed and hid it for a long while. A psalm credited to him, one of the Bible's songs, is often tied to that cover-up. It says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long."
+David knew it well, after he hid what he'd done to Uriah. A psalm credited to him, one of the Bible's songs, is often tied to that cover-up. It says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long."
 
 Then the psalm says what lifted it. "I acknowledged my sin to you. I didn't hide my iniquity." And God, he wrote, "forgave the iniquity of my sin." Iniquity is an old word for wrongdoing.
 
-Guilt can leave you the same way. God is already willing to forgive. You tell him the truth, and he does. The hiding goes when you tell the truth.
-
-If you don't pray, that second half still holds. A shadow needs something hidden. Stop, and there's nothing left to hide. It has nowhere to stand.
+Guilt can leave you the same way. God is already willing to forgive. You tell him the truth, and he does. The dread goes when the hiding stops, because it needs something hidden. Stop, and there's nothing left to hide.
 
 ## One afternoon {-}
 
@@ -56,11 +54,9 @@ There's no good team on the other end of that rope. There's fear, and a few seco
 
 When that's seen, the rope goes slack. Nobody is pulling.
 
-The best part is the one you won't see arrive. One ordinary afternoon you'll realize the shadow is gone, and has been for days. Nothing to hide. Nothing to dread.
+The best part is the one you won't see arrive. One ordinary afternoon you'll realize the dread is gone, and has been for days. Nothing to hide. Nothing to dread.
 
 ![](images/illustrations/rope-shadow-gone.png){.illustration width=80%}
-
-One question is still standing. Then what, exactly, would you be giving up?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Half of me wants out. Half of me loves it.' Trimmed and moved later in the part. 'Can you be trusted?' moved to A City Without Walls. Parked: the two excuses ('It's my life', 'I'm single. Who am I hurting?'). New section 'Why the lists never worked'. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -107,3 +103,5 @@ One question is still standing. Then what, exactly, would you be giving up?
 <!-- CARRIED OVER from chapters/08c-both-sides-of-the-rope.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): FACT ABOUT THE BOOK ITSELF: 'the bill came with no threats. Nothing on it was a warning about someday' was not true as heard after death grip, Uriah and 'can't be trusted'; the chapter now owns it ('So why did this book hand you a bill? Not to scare you. Some lines stung, but none was a threat about someday'), and the one real someday line (the young man's bill, in It Costs Me Nothing) is gone. THE CORE CLAIM gets its distinction: the man who never started has bad days too; what he lacks is this unease on top. LOOPHOLE shut: 'With nothing left to hide' could be heard as 'stop hiding it and carry on'; now 'Stop, and there's nothing left to hide.' TWO CURES for one shadow are named once: guilt goes by forgiveness, hiding goes by stopping, and the non-praying reader keeps the second half. David's secret is named in place (he took a soldier's wife, had him killed and hid it; not 'an affair', since A City Without Walls says nobody asked what she wanted) so the chapter stands alone; 'iniquity' glossed. Third 'one more cost' hinge in a row replaced. 'you've been told' leaves room for the liar without naming him (the part's two named touches are in A City Without Walls and What Am I Giving Up?). Tug-of-war explained in six words. Log in editorial/devil-merge/review/r1/p4-EDIT.md. -->
+
+<!-- 2026-12-06 PHASE 1 (ch24-33 editor): Dread no longer called 'shadow' (BOOK-MAP item 7: the Liar's shadow is the Introduction's); heading now 'The dread'. David one clause. Window-and-voice line cut. Faith hinge folded into the plain reason. Closing question cut: ends on 'Nothing to hide. Nothing to dread.' Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->

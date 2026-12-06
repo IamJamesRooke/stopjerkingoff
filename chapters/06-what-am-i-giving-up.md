@@ -28,7 +28,7 @@ Now ask the question. When you throw that tube away, what are you giving up?
 
 The rash isn't the guilt, the bleary mornings or the distance from your wife. Those are extras. The rash is the itch itself, that restless, hollow feeling that says *I need it*. It's the Little Monster's banging, felt from the inside. It's the same itch whether it sends you to a video, a dating app, a stranger's photos or an old scene in your head.
 
-Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the itch on top of it.
+Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the itch on top of it. Here it is in one line.
 
 **THE CREAM DOESN'T CURE THE ITCH. IT FEEDS IT.**
 
@@ -38,7 +38,7 @@ You've got the proof in your own years. Year by year you get less out of it and 
 
 Listen to who asks, "What am I giving up?" It can't be the Little Monster. He only bangs.
 
-The words started with the Liar, in your voice. You've signed the Liar's line so often it feels like your own.
+The words started with the Liar. You've repeated his line so often it feels like your own.
 
 "Giving up" is the Liar's lie in two words. It sneaks in a sacrifice, and there's no sacrifice here. So this book drops the phrase. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
 
@@ -58,7 +58,7 @@ Much of that good feeling is relief. That's the cream going on. What's left is a
 
 Think of the man with the rash. He loses his cream. He also loses the itch, the scratching, the tube in every coat and the dread of running out. You lose nothing good. You lose a problem and its false cure, both at once.
 
-Picture yourself at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy. He's stuck."
+Say you're at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy. He's stuck."
 
 ![](images/illustrations/giving-up-slipping-upstairs.png){.illustration width=80%}
 
@@ -66,21 +66,13 @@ Picture yourself at a family dinner, slipping upstairs with your phone. If anyon
 
 A fair book gives both sides. You've heard what the habit costs. So here's the other side, complete. The advantages of the habit:
 
-&nbsp;
-
-&nbsp;
-
-&nbsp;
-
-&nbsp;
-
 <!-- AUDIOBOOK: ten seconds of silence here. -->
 
 ![](images/illustrations/advantages-empty-thought.png){.illustration width=80%}
 
-&nbsp;
+Go on. I'll wait.
 
-That was all of them. If you're listening, that silence was the whole list. Take as long as you like to think of one.
+That was all of them. If you're listening, that silence was the whole list.
 
 Feels good? Calms you down? Helps you sleep? That's the itch going quiet for a while, and the habit made the itch. Nothing else is in the tube.
 
@@ -127,3 +119,5 @@ So when do you quit? Most men reach for the calendar.
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): MAP, the part's biggest fix: 'Who's asking' gave the lying voice to 'the part of you that guards the pest's plate... it uses your voice', a fourth party the map doesn't have, and 'It isn't you. It's the part of you' contradicted itself. Now: the Little Monster can't ask (he only bangs); the dread is the man's own flesh; the words are the devil's, thrown to sound like him; 'Call him the Liar if you'd rather' for the skeptic; 'You've repeated his line so often it feels like your own' keeps the blame guard. 'Giving up' is now 'his lie in two words'. One retelling of the thrown voice, the only one in the chapter. THE DISTINCTION: 'You didn't have it at nine years old' proved nothing (a boy of nine lacks it because he's nine); the rash is now set apart from ordinary desire. PROMISE the book can't keep: 'you're about to get it back' (his wife has a say) is now 'Stop, and it comes home'; 'belongs to' is now 'was meant for'. The sugar picture cut (a fourth picture in 110 words, and men who quit sugar do miss it); the cream carries the point. The third-party skeptic cut; his answer stays. 'You give up nothing good' broke the chapter's own rule ('this book drops the phrase'); now 'lose'. The blank page now answers the two advantages every man names in the silence (calm, sleep). HOOK: 'So one day you'll quit' sounded like leave to wait; now 'So when do you quit?' LEFT FOR JAMES: 'you're right' (his 11-22 direction), the capitals line 'FILL A HOLE' read aloud, and the length of the audiobook silence. Log in editorial/devil-merge/review/r1/p4-EDIT.md. -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-06 PHASE 1 (ch24-33 editor): Blank &nbsp; lines replaced by a spoken beat ('Go on. I'll wait.'); empty list and 'that silence was the whole list' kept; AUDIOBOOK comment kept. Spoken lead-in before the capitals line. In-your-voice and signed-line cut; 'Picture' cut. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->

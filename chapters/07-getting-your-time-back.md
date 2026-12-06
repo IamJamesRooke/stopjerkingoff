@@ -51,7 +51,7 @@ You can stop.
 
 No clock can hand back the years already spent. The Bible says God can make up for lost years. Either way, the years ahead are still yours.
 
-Men who've stopped report one surprise. It's how much room there suddenly is. One man wrote on a forum for men who quit, "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
+Men who've stopped report one surprise. It's how much room there suddenly is. One man wrote on a forum for men who quit. "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
 
 Paul told the church in the city of Ephesus to be "redeeming the time, because the days are evil." He meant: make the most of every hour. To redeem a thing is to buy it back, like a man getting his watch back from the pawn shop. You've been pawning whole evenings and getting a few seconds back for each. Stop pawning them, and the ones ahead stay yours. That part costs nothing.
 

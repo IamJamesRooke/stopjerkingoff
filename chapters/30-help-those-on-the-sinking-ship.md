@@ -1,16 +1,18 @@
 # The Men Still on the Ship {#help-those-on-the-sinking-ship}
 
+<!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST C6/B1/B2/B9): the Little Monster and the Liar placed 'back at home' and 'in the yard', so neither is on the ship; 'the same slob' now 'the Liar'; 'look at who's still aboard' now 'see'; 'Paul, the apostle' now 'Paul'; 'Believer or not' hinge cut (the plain sentence stands for everyone). Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
+
 <!-- 2026-12-06 five-star run, round 2: 'under his window' (house picture on a ship) now 'keeps calling'; 'Many men'; the early 'man you're meant to go back for' cut so the ending carries it; fence line softened to 'can leave a boy believing'; second ship drawing cut (two close together). -->
 
 <!-- 2026-12-06 five-star run: the Little Monster and the Liar brought aboard (plates, 'Go on'); range widened (an app at midnight, the feed, 'only looks', the second look); overclaims softened; 'gray in the face/snapping' plain; a two-line scene at the gym; 'the Liar's line, or your own nerves'; Galatia plain; fences trimmed and 'the screen' for 'the hand'; reach-hand drawing cut; 'establish' gloss plain. -->
 
 *If that's freedom, pass me my phone.*
 
-Here's one more picture. The trap is a ship, sitting low in the water, and you're off it. Even if you slipped and stood back up, you're still off it. Before you walk up the beach, turn around and look at who's still aboard.
+Here's one more picture. The trap is a ship, sitting low in the water, and you're off it. Even if you slipped and stood back up, you're still off it. Before you walk up the beach, turn around and see who's still aboard.
 
 ![](images/illustrations/ship-men-still-aboard.png){.illustration width=80%}
 
-Your brother may be on it. So may men you work with, guys at your gym, even your son. Every man aboard tells himself it's fine. One swipes through an app at midnight. One can't put the feed down. One only looks, he says. Each is still carrying plates up to a Little Monster that bangs for more, while the same slob keeps calling, "Go on." From the shore you can see what none of them can. It's going down slowly.
+Your brother may be on it. So may men you work with, guys at your gym, even your son. Every man aboard tells himself it's fine. One swipes through an app at midnight. One can't put the feed down. One only looks, he says. Back at home, each still carries plates up to a Little Monster that bangs for more. The Liar in the yard keeps calling, "Go on." From the shore you can see what none of them can. It's going down slowly.
 
 Few things keep men aboard like the man who quit on willpower alone. He's tense and tired, counting his days, short with his wife, telling anyone who'll listen how hard it is. The men on the ship take one look at him and think, "If that's freedom, pass me my phone."
 
@@ -38,7 +40,7 @@ A man who quit by gritting his teeth is often the harshest judge of the men stil
 
 You don't need that. You gave up nothing, and you know it. If a voice says, "Who are you to talk?", that's the Liar's line, or your own nerves. Go anyway.
 
-Paul, the apostle, wrote to a group of young churches in a place called Galatia about what to do with a man caught in some fault. They were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
+Paul wrote to a group of young churches in a place called Galatia about what to do with a man caught in some fault. They were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
 
 So don't lead with the verdict. Don't call a married man a cheat. Don't tell a teenager he's filthy. Both already say worse to themselves, every time the screen goes dark.
 
@@ -56,7 +58,7 @@ Keep the fence for a child. A young boy's screen belongs in the living room. But
 
 On the night Jesus was arrested, his friend Peter, as Luke's Gospel tells it, said three times that he didn't know him. Jesus saw it coming. He told Peter he had prayed for him, and told him ahead of time what to do afterward. "You, when once you have turned again, establish your brothers." Establish means make them steady again.
 
-Believer or not, a rescued man is the best one to pull out the next.
+A rescued man is the best one to pull out the next.
 
 You're off the ship. Go back for one man.
 

@@ -6,7 +6,7 @@
 
 <!-- 2026-12-06 five-star run: Round 2 (final). Cut 'The habit never let you choose with a clear head.' (repeated the line before). 'would bet on' now 'would trust' (idiom; poker is gone). Bridges stays (author's call). -->
 
-You may be hearing this whole book that way. That's the Liar again, from under the window. He takes a way out and reads it to you as a list of losses, and you sign it. So check his list. Most of what's on it you never had. Look at what's on offer instead.
+You may be hearing this whole book that way. That's the Liar again. He takes a way out and reads it to you as a list of losses. So check his list. Most of what's on it you never had. Then see what's on offer instead.
 
 ## Forty books, one chapter each {-}
 
@@ -36,7 +36,7 @@ Marriage asks the same of you. You're the one who knows her worst and stays.
 
 Jeff Bridges, the American actor, has been married to the same woman since 1977. "What they don't tell you about marriage is that it just keeps getting better on all levels," he told an interviewer. He named three of them: "emotion, sex, intimacy."
 
-Christians say God loves a man that way, knowing the worst and staying anyway. Believer or not, you know what one friend like that is worth.
+Christians say God loves a man that way, knowing the worst and staying anyway. And you know what one friend like that is worth.
 
 ## The risk is real {-}
 
@@ -66,7 +66,7 @@ Some men shouldn't marry, and nobody here will push you. Better no wedding than 
 
 A man who keeps his word, wants one woman, and isn't looking over her shoulder is rare. Women notice a man like that.
 
-There'll be hard Tuesdays too, when she's angry and you're wrong. Now picture an ordinary one, years from now. Burnt eggs. Her hair flat on one side. Nothing to gain and nobody to impress. And across the table, somebody who's still there.
+There'll be hard mornings too, when she's angry and you're wrong. Now take an ordinary one, years from now. Burnt eggs. Her hair squashed on one side. Nothing to gain and nobody to impress. And across the table, somebody who's still there.
 
 Maybe you're married already, and she doesn't know all of you yet. Don't write it off. The habit kept part of you hidden from her. When it's gone, she can start to know you.
 

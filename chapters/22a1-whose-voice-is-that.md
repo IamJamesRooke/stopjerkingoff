@@ -10,7 +10,7 @@ Here's how to tell that voice from your own. This is for the man who has seen th
 
 **The Liar is a ventriloquist,** and the act works only while you don't see his lips move. The Little Monster is only an itch, and an itch can't talk. The wanting is yours. The speeches for feeding the pet aren't. Somebody writes them. If you don't believe in a devil, call them an old sales pitch. The test works the same either way.
 
-The Liar stands out in the yard at night, under your window, and throws his voice. He never says, "This is the father of lies speaking." He says, "I could use it tonight," or "It's only one more swipe," or "I deserve something." It lands as your own thought. Even when it says "I", it's his script. So you take it for your own thought, and for years you've put your name to it.
+The Liar stands out in the yard at night, under your window, and throws his voice. He never says, "This is the father of lies speaking." He says, "I could use it tonight," or "It's only one more swipe," or "I deserve something." It lands as your own thought. Even when it says "I", it's his script, and for years you've put your name to it.
 
 Here's a plain test. Don't argue and don't agree. Let the thought sit for a breath. Don't follow it anywhere. Just listen to what comes next. Sometimes the words change. "I could use it" turns into "Oh, come on. You know you want to." Stay quiet, and the voice gets pushy. That's when the act slips. When the voice stops saying "I" and starts saying "you", somebody else is talking. His lips just moved.
 
@@ -20,7 +20,7 @@ You've caught him, sweating in your flashlight beam out in the yard.
 
 Once you've seen the lips move, that lie is finished. He'll start another, and you'll catch that one too. Now he's only a slob in your yard with snack dust on his fingers, talking to himself. Don't argue with him. Laugh at him. Thomas More, an English lawyer and statesman five hundred years ago, wrote that the devil is a proud spirit who "cannot endure to be mocked." You don't need More to know it. A lie you're laughing at has quit working.
 
-Some nights the voice never says "you". Then use a second test. Whoever is talking, this house has one pair of hands, and they're yours. Hold up your hand and wiggle your fingers. Now ask the Liar and his pet, the Little Monster, to wiggle theirs. They can't. The pet has no hands, and all he can do is bang and ring. The Liar is out in the yard, and all he can do is talk. Neither one can reach the plate, and neither has ever once carried it. They need your hand. The Liar can talk all night, and he can't carry the plate.
+Some nights the voice never says "you". Then use a second test. Whoever is talking, this house has one pair of hands, and they're yours. Hold up your hand and wiggle your fingers. Now ask the Liar and the Little Monster to wiggle theirs. They can't. The pet has no hands, and all he can do is bang and ring. The Liar is out in the yard, and all he can do is talk. Neither one can reach the plate, and neither has ever once carried it. They need your hand. The Liar can talk all night, and he can't carry the plate.
 
 ![](images/illustrations/wiggle-pet-and-devil.png){.illustration width=80%}
 
@@ -42,9 +42,9 @@ Say the last one even if you only half believe it. Asking costs nothing.
 
 None of this is a fight. You're keeping the pet starved, and you can be cheerful while you do.
 
-Your body will do a few things too, and nobody warned you about them.
-
 <!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST B4/C3): opening 'It sounded like you' cut (the hand-off from Let It Ring says it); the ventriloquist's stage definition (the Introduction's) cut to the one clause the test needs; 'sounding exactly like you' (the Introduction's words) now 'It lands as your own thought'; 'orange snack dust' now 'snack dust' (the Introduction's portrait keeps the color); Paul named, not introduced. Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
+
+<!-- 2026-12-06 FINAL POLISH (Phase 1, second run): 'So you take it for your own thought' (said twice in two sentences) folded; 'the Liar and his pet, the Little Monster' now 'the Liar and the Little Monster' (both long introduced); the hand-off line to What Your Body Will Do cut, so the chapter ends on its best line, 'you can be cheerful while you do' (B5). -->
 
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. NEW CHAPTER, split out of chapters/22a-isnt-it-marvelous.md at its heading 'Whose voice is that?'. Reading order: after 22a-isnt-it-marvelous.md, before 22b-what-your-body-will-do.md. ONE LIE, in the reader's words: 'But that was my own thought.' One of the three chapters allowed the full picture (yard, night, window, no key, thrown voice). No new material: the opening line and the reader's line are the only new words. 'Picture the devil' (Jesus was the last male named); 'feeding the pet'; the three-'you' sentence is now 'When the voice starts calling you "you", somebody else is talking'; the heard line is 'I need it tonight' (a claim that can be believed or not; 'I want it' was the wordless wanting); Romans 7:17 is given as sense, not quoted (out of a car speaker 'it is no more I that do it' arrives before its guard), both guard sentences kept (FLAG for James); 'I'll go to sleep' (bed is the book's first cue). SOURCES carried over: the I-to-you test and the hand test come from the essay in EasyPeasy's appendix, which borrows Jack Trimpey's Addictive Voice Recognition Technique (credit on the Attribution page, names kept out of the body). John 8:44 is paraphrased. Thomas More: 'cannot endure to be mocked' is from the epigraph C.S. Lewis put at the front of The Screwtape Letters; check against a printed copy before print. Romans 7:17 (WEB) is no longer quoted. -->
 

@@ -90,8 +90,6 @@ So go after the good things. A trail. A workbench. A long supper with friends. T
 
 The step takes one second. The water's fine.
 
-Before you take the step, look past the water. What is all this freedom for?
-
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'How will I manage the rest of my life? I need something in its place.' Merges Should I Avoid Temptation? and 'Don't swap it for something else' (from Will It Be Harder for Me?). Parked: the epigraph, Joseph and Potiphar's wife, 'near occasion of sin', the roommate line, the antique-teapot man (his drawing is reused), 2 Timothy 2:22 as a quotation (paraphrased in place). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
 <!-- CARRIED OVER from chapters/26-should-i-avoid-temptation.md (some items below are no longer quoted in the body): SOURCES (Chapter 26): every quote below is from the research files; check each against its page before publishing.

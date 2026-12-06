@@ -42,7 +42,7 @@ Stopping was easy because you saw the pet had nothing to give. Feed him once, an
 
 ![](images/illustrations/revelation-back-at-the-top-of-the-stairs.png){.illustration width=80%}
 
-The idea that you're the one man who can have a little is the Liar flattering you. Swallow it, and it's pride. An old proverb from the Bible has it right. "Pride goes before destruction, and an arrogant spirit before a fall." You don't need faith to have watched that happen to somebody.
+The idea that you're the one man who can have a little is the Liar flattering you. Swallow it, and it's pride. An old proverb from the Bible has it right. "Pride goes before destruction, and an arrogant spirit before a fall." Anyone who's watched it happen to a friend knows it's true.
 
 So keep one answer for life, however long you've been free, and it costs no grit: No. Not once, for any reason. Not on a lonely night, not "to help me sleep", not "just to see if I've beaten it". That isn't a vow you strain to keep. A man who's seen the habit for what it is doesn't need to find out. Neither does a man who still feels a pull some days. A pull isn't a doubt.
 
@@ -79,6 +79,8 @@ If you're married, your wife comes first, and she should hear the whole of it fr
 The telephone isn't all you'll hear. Some nights a voice comes with it, and you'd swear it was your own.
 
 <!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST A2): MERGED with Never Test It (27-the-moment-of-revelation.md, now comments only; its notes stay there). 'Free for years, then just once' is told once, here ('Too easy'), with the Never Test It lie folded into the Liar's line ('Have one, just to prove it's dead'). Kept: the armchair telephone, 'Hang up first', the heroin line, the pride proverb, 'Don't wait for the feeling', the dawn by degrees. Cut: the bird out of the fowler's snare (Psalm 124; the dawn kept instead), the moment-the-broken-snare drawing, the couch-and-phone scene (its payoff lives in Now), the long wife script (one pointing sentence now). The Liar's return to the yard after The Final Step said once in the armchair; the telephone is the pet after the No, the bell is the cue. Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
+
+<!-- 2026-12-06 FINAL POLISH (Phase 1, second run): merge checked and kept; 'You don't need faith to have watched that happen' (hinge) now 'Anyone who's watched it happen to a friend knows it's true'. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART NINE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'One now and then won't hurt. I know the way out.' The first half of the old chapter. Holds the part header 'A Free Man'. 'Who needs to know' moved to The Locked Door and is restated here in a few lines for the day after the No. Parked: the four answers recap, the long wife section (its substance is in The Locked Door), the testing advice after paid sex. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

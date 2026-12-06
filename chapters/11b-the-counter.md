@@ -22,7 +22,7 @@ Pass a driving test, and you know the moment you've passed. The examiner tells y
 
 Now there's an app for it. It pings him every morning: Day 47! Badges! Then it asks for Day 48. A climbing number feels like proof.
 
-Look at what it measures. A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak can't forget the habit. He's keeping score. No shame in that. It was the best tool anyone handed him.
+A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak can't forget the habit. He's keeping score. No shame in that. It was the best tool anyone handed him.
 
 And who counts days? A man scratching lines on a cell wall. The counter keeps you staring at that wall. Prisoners count days. Free men lose count.
 
@@ -42,9 +42,7 @@ Watch the method at work. The man who quits by willpower doesn't start out think
 
 He still believes the habit gave him something. So he feels robbed every night, and feeling robbed is a strain all by itself.
 
-Fighting wears him down. Every night he holds out by force, he feels the tank run a little lower.
-
-![](images/illustrations/willpower-tank-runs-low.png){.illustration width=80%}
+Fighting wears him down, a little more every night.
 
 Three days ago he was listing every reason to stop. Now the reasons to start arrive, and every one sounds like his own good sense.
 
@@ -54,21 +52,13 @@ Three days ago he was listing every reason to stop. Now the reasons to start arr
 
 He gives in. Then he draws the obvious conclusion. He's weak.
 
-He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made sense to him. But he was running on false information. The Liar wrote it, the way he does for every man. The man signed it and carried the plate up to the Little Monster.
+He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made sense to him. But he was running on false information. The Liar wrote it, the way he does for every man. The man believed it and carried the plate up to the Little Monster.
 
 ## The prize {-}
 
-A man short of reasons to hold out adds a prize at the end.
+A man short of reasons to hold out adds a prize at the end. "If I make it to the end of the month, I'll buy those sneakers." Hear what the bribe tells him. The month is something to endure, and what he's leaving is worth paying him for.
 
-The plain version is a bribe. "If I make it to the end of the month, I'll buy those sneakers." Hear what the bribe tells him. The month is something to endure, and what he's leaving is worth paying him for.
-
-The internet offers grander prizes. Stop, and you'll get a deeper voice, clear skin and women drawn across the room by forces unknown. Whole websites are built on promises like these.
-
-Then day twelve arrives. He squints into the bathroom mirror, checking for his superhero cape. It's the same face. Then comes the thought: "It isn't working. I gave it up for nothing." He was promised wages, the wages didn't come, and he goes back to the old job.
-
-![](images/illustrations/wrong-reasons-cape-in-mirror.png){.illustration width=80%}
-
-Here's the truth about those superpowers. They're just the qualities a man would have if he weren't hooked.
+The internet offers grander prizes: a deeper voice, clear skin, women drawn across the room by forces unknown. Those are just the qualities a man would have if he weren't hooked. On day twelve the mirror shows the same face. He decides he gave it up for nothing, and goes back.
 
 "I'll quit to get women" is the same bribe with a nicer label. It doesn't evict the Little Monster. It moves him down the hall, from the screen to the chase: the apps, the second look, the hunt for a woman's attention.
 
@@ -82,13 +72,15 @@ But it's all one man. He's arm-wrestling himself, and whichever arm wins, he's t
 
 ![](images/illustrations/two-wills-arm-wrestling.png){.illustration width=80%}
 
-The most honest account of that match is two thousand years old. Paul was one of the first men sent out to spread the news about Jesus. He was beaten, shipwrecked and stoned, and he kept going. If grit were the cure, he had plenty. Yet in his letter to the Romans he wrote this, in the first person. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In plain words: I keep doing the thing I hate.
+The most honest account of that match is two thousand years old. Paul was beaten, shipwrecked and stoned, and he kept going. If grit were the cure, he had plenty. Yet in his letter to the Romans he wrote this, in the first person. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In plain words: I keep doing the thing I hate.
 
-Look at how he ends. He cries out, "Who will deliver me out of the body of this death?" He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
+Then he cries out, "Who will deliver me out of the body of this death?" He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
 
-If you don't pray, the plain point still stands. Grit didn't end that war, even for Paul. A stronger arm never ends it. **WHAT ENDS IT IS SEEING THAT THE NIGHT HAS NOTHING IN IT.**
+Grit didn't end that war, even for Paul. A stronger arm never ends it. Here's what does, in one line.
 
-The wish for one more night lives on a single belief, that the night has something to offer. That belief is the Liar's line, and you signed it. Take it away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
+**WHAT ENDS IT IS SEEING THAT THE NIGHT HAS NOTHING IN IT.**
+
+The wish for one more night lives on a single belief, that the night has something to offer. That belief is the Liar's line. Take it away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
 
 That's this book's one job, a chapter at a time: to show you the night has nothing in it.
 
@@ -99,8 +91,6 @@ So nobody here is asking you to hold out. There's no count in this book and no b
 Next time the banging starts, watch for a picture: the pest upstairs, the voice under the window. If it shows up before you move, that isn't willpower. That's you seeing. What you do next is still your choice.
 
 Ask a man who quit biting his nails how many days it's been. Chances are he can't tell you. That's what free looks like.
-
-Some men hear all this and set a limit instead. It sounds kinder than quitting. It isn't.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'If I can just hold out long enough, the wanting will stop.' Merges The Willpower Method, The Counter and 'Wrong reasons to stop' (that section still sits in Can I Compartmentalize? until its own part is rebuilt). Holds the part header. No day counts are used in praise anywhere in this chapter. Parked: 'Stopping is absurdly easy' and the marathon; the first attempts; 'Meanwhile, on day forty'; the men who do get out on willpower; 'Why he really keeps it', the siege and the watchman (1 Peter); the bargain with God; the pact; Matthew 6:33. The retracted seven-day testosterone study is carried from the old World's Lies chapter ('The opposite lie'); check its source note there before print. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -177,3 +167,5 @@ Some men hear all this and set a limit instead. It sounds kinder than quitting. 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Part Five editor; log in editorial/devil-merge/review/r1/p5-EDIT.md. MAP: one touch added where the three excuses sit ('The devil wrote it, the same old liar who writes it for every man. The man only signed'); 'he hunts for a reason' became 'the reasons arrive'. PRONOUNS: 'When he bangs tonight' names the Little Monster; 'Watch the method at work' names the man. GUARDS: 'The Little Monster may bang a while longer. Banging isn't a will. It's noise' sits beside IT ENDS WHEN ONE OF THEM IS GONE; 'Nothing wrong with the prayer' beside the text to a friend; 'this book's one job... to show you the night has nothing in it' so the book doesn't stand where Paul put his rescuer. SCRIPTURE: Romans 7:25a (WEB) restored after 'Who will deliver me?': 'I thank God through Jesus Christ, our Lord!' (matches the wording already held in the repo; check before print). The forum line 'I do not need a why anymore' moved up to close The prize. Testosterone sentence split for the ear; the reason for the 2021 retraction is still unchecked. -->
 
 <!-- 2026-12-03 (James, for mid-book: 'You were never told you have to stop. But you may have noticed that when you fall back into that cue or bed, that thought of the monster banging and Satan whispering passed through your mind. Your choice to stop, your choice to continue. No pressure here. But be aware.'). One paragraph in 'Lose count', the middle of the book. Not quoted back to James. -->
+
+<!-- 2026-12-06 PHASE 1 (ch24-33 editor): Prize/cape section shrunk; cape drawing and willpower-tank drawing cut (crowded chapter, FIXLIST C5). Paul named, not introduced. Faith hinge folded; spoken lead-in before the capitals line. Two signed-line variants cut. Limit hand-off cut: ends on 'That's what free looks like.' Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
