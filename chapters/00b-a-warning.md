@@ -32,6 +32,8 @@ Here's what gives the trap away. Hardly a man in it wants his son in it.
 
 Ask a man in it if he'd start again. Not a chance. And tonight that same man will do it anyway. Nobody's making him. He'll tell you he just can't stop.
 
+![](images/illustrations/button-not-my-son.png){.illustration width=80%}
+
 ## You already know how to stop {-}
 
 That man is wrong about one thing. Stopping was never the problem.

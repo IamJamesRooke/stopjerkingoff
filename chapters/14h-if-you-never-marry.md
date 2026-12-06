@@ -26,6 +26,8 @@ You've had some of these for twenty or thirty years. If they satisfied a man, yo
 
 They're not a smaller helping of what a married man has. They're not a helping at all. A man can stare at a screen for thirty years and stay hungry.
 
+![](images/illustrations/never-marry-picture-of-dinner.png){.illustration width=80%}
+
 Worse, a man who stares long enough can lose his appetite for the real thing.
 
 The line in this book, no sex outside marriage, does cost you something. If you never marry, it means no sex for the rest of your life. This book won't pretend otherwise. It won't tell you that what a husband and wife have is nothing, either. What they have is a good thing, and you may miss it. But it isn't what you're asked to put down. You don't have it.

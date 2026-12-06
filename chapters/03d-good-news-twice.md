@@ -26,6 +26,8 @@ That doesn't make the damage small. Ask any man who's been at it for twenty year
 
 Once you stop carrying the plate, nothing feeds the Little Monster, and he shrivels fast.
 
+![](images/illustrations/good-news-he-shrivels.png){.illustration width=80%}
+
 It's never too late. If you've been at this for decades, or several times a day, don't lose heart. The further down it's taken you, the more you have to gain.
 
 Never too late doesn't mean wait. Sooner is kinder to you.

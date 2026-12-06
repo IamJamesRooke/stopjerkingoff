@@ -96,6 +96,8 @@ Add what it cost you, in your own words. Don't cut a single thing you're finishe
 
 That's the decision, and it counts in full. A decision you've only thought is easy to un-think. One you've spoken has been heard, if only by you. If one day you want to pray the other version, it will still be here.
 
+![](images/illustrations/final-step-said-out-loud.png){.illustration width=80%}
+
 Third, the No itself. Whichever version you said, turn toward the window, where the Liar stands in the yard. Say one word to him, out loud: "No." Give it no reason. Don't soften it. "Not tonight" is soft.
 
 That was the button on the nightstand. You just pressed it.

@@ -60,6 +60,8 @@ A man who keeps his word, wants one woman, and isn't looking over her shoulder i
 
 There'll be hard mornings too, when she's angry and you're wrong. Now take an ordinary one, years from now. Burnt eggs. Her hair squashed on one side. Nothing to gain and nobody to impress. And across the table, somebody who's still there.
 
+![](images/illustrations/all-in-burnt-eggs.png){.illustration width=80%}
+
 Maybe you're married already, and she doesn't know all of you yet. Don't write it off. The habit kept part of you hidden from her. When it's gone, she can start to know you.
 
 That's what the line leaves room for.
