@@ -4,7 +4,9 @@
 
 Here's the laugh.
 
-It comes from a writer who goes by Guillaco, in a short work called *Meditations of a Porn Addict*. His reasoning: the habit gives you nothing and only hurts you, so wanting it makes about as much sense as wanting to drink bleach. Then he pictured the support forum for it, the kind where men quitting this habit count their days and sign up for monthly challenges. Here is the forum, lightly edited.
+<!-- 2026-12-06 five-star run: the Liar now named as the one who writes the bargains and sells the 'courage' line; the range widened (the scroll, the app, the second look, the replayed scene); the setup sentence untangled ('a support forum for quitting bleach'); Guillaco's '(and always will be)' dropped from the quote (it clashed with the first weeks, when the pest still bangs; within 'lightly edited'); 'a sane man' (could shame the forum men) now 'what any man does once he's seen it'; the bargains marked as ours, not Guillaco's. -->
+
+It comes from a writer who goes by Guillaco, in a short work called *Meditations of a Porn Addict*. His reasoning: the habit gives you nothing and only hurts you, so wanting it makes about as much sense as wanting to drink bleach. Then he pictured a support forum for quitting bleach, run like the real ones where men count their days and sign up for monthly challenges. Here is the forum, lightly edited.
 
 "Hi! We are NoBleach, and we host challenges in which participants, called Bleachstronauts, abstain from drinking bleach for a period of time. Whether you want a monthly challenge, or you want to quit for longer, you will find a supportive community here."
 
@@ -26,7 +28,7 @@ And the last has just wiped his counter back to zero:
 
 "Oh man, it was going so well. Nineteen whole days without doing it. The important thing is to learn from failure! Now I know what to avoid: looking at cleaning products in the supermarket. I'll try to make it to a month. I'm resetting my counter. Wish me luck!"
 
-Guillaco wants you to see "how ridiculously easy it is (and always will be)" to be free. Then he asks: "How often do you allow yourself to drink a glass of bleach? Never? Why? Because it's a horrible thing, that's why!"
+Guillaco wants you to see "how ridiculously easy it is" to be free. Then he asks: "How often do you allow yourself to drink a glass of bleach? Never? Why? Because it's a horrible thing, that's why!"
 
 ## Sugar in the glass {-}
 
@@ -34,7 +36,7 @@ You'll say bleach tastes foul, and the habit feels good for a few seconds. Fine.
 
 ![](images/illustrations/bleach-sugar-in-the-glass.png){.illustration width=80%}
 
-Now say the old bargains in a forum member's voice.
+Now try a few of our own bargains in the same voice.
 
 "I'm drinking bleach, but at least it isn't the strong kind."
 
@@ -42,9 +44,13 @@ Now say the old bargains in a forum member's voice.
 
 "I'm only thinking about bleach. I'm not doing anything about it."
 
+"I don't drink it. I just scroll through pictures of the glass."
+
+Swap the glass for the app, the second look or the old scene you replay, and the lines don't change. Neither does who wrote them. That's the Liar, the slob under the window, throwing his voice so they come out in yours. He's the one who says it takes courage, too. A man who thinks he has to be a hero can always find a reason he isn't one tonight.
+
 The joke isn't on the men. Every one of them is trying. It's on the idea that this takes heroics.
 
-You're smiling because you can see what those men can't. Nobody needs courage, a counter or a monthly challenge to keep from drinking bleach. A man only has to look at what's in the glass. After that, not drinking it isn't an achievement. It's just what a sane man does.
+You're smiling because you can see what those men can't. Nobody needs courage, a counter or a monthly challenge to keep from drinking bleach. A man only has to look at what's in the glass. After that, not drinking it isn't an achievement. It's just what any man does once he's seen it.
 
 That's all your No is. You look, and you say out loud what you see.
 

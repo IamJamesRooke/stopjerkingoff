@@ -4,17 +4,21 @@
 
 What keeps a man in the trap is fear of life outside it.
 
+<!-- 2026-12-06 five-star run: the Liar now sells the insurance in his own voice; 'crack his skull' softened; the step line said twice, not three times ('The rest is easy' cut); 'None of it' now 'plain sense isn't the cure either'; plainer fridge line; Jesus's swept house now a warning to fill the house on purpose; 'Enjoy one thing' now 'Notice one thing'; Paul's 'youthful lusts' glossed; 'another plate' said once; teapot drawing cut (matched nothing in the text). -->
+
+<!-- 2026-12-06 five-star run, round 2: 'glance at the hatch' now 'glance at that door' (the ear loses 'hatch' beside the 'taxes' folder); the plain-sense sentence split in three for the ear. -->
+
 ## Tonight {-}
 
 The small fear is panic. It comes when the evening stretches ahead with nobody in it. It's strongest right before the step, before you've even stopped. Nothing is banging yet. You're only afraid it will.
 
-It's what a boy feels on his first diving board. The board is two feet above the water. From up there it looks like ten. Every instinct tells him he's about to crack his skull.
+It's what a boy feels on his first diving board. The board is two feet above the water. From up there it looks like ten. Every instinct tells him it's a long way down.
 
 He isn't afraid of the water. He's afraid of the step.
 
 Your step is one word, No, said out loud when your day comes.
 
-The step takes one second. The rest is easy, and the boy comes up laughing.
+One step, and the boy comes up laughing.
 
 ![](images/illustrations/temptation-diving-board.png){.illustration width=80%}
 
@@ -26,13 +30,13 @@ The large fear is slower. It's the worry that some day will come that you can't 
 
 The opposite is true. The habit never carried one hard night for you. You got up with the same trouble, less sleep, and a secret on top.
 
-That fear wants insurance: a way back, and something to hold in the meantime. Buy neither.
+That fear wants insurance: a way back, and something to hold in the meantime. The Liar sells both, from under the window, in your voice: "Keep a way back, just in case. You'll need something to hold." Buy neither.
 
 ## No escape hatch {-}
 
 Some men stop but keep a way back. The saved folder labeled "taxes". The account they still follow "for the workouts". A private rule that says, "If it gets really bad, I'm allowed one."
 
-They think the hatch makes them braver. It does the reverse. A hatch is a door left open an inch, and every time the Little Monster bangs, you glance at the hatch. When a bad moment comes, going back costs nothing, because the excuse was written in advance.
+They think the hatch makes them braver. It does the reverse. A hatch is a door left open an inch, and every time the Little Monster bangs, you glance at that door. When a bad moment comes, going back costs nothing, because the excuse was written in advance.
 
 A man with no hatch has nothing to bargain with, and the urge passes.
 
@@ -44,7 +48,7 @@ When a man stops, he looks around for something to put in the gap.
 
 Mostly he finds another version of what he left. The scroll. The dating app kept "just to look". The film in his head. None of these is anything new. Each is the same dinner on another plate.
 
-Or he finds the fridge. The restless feeling is a lot like hunger, so some men try to eat it away. But a stuffed man sits bloated and bored, and that's exactly where the Liar finds him.
+Or he finds the fridge. The restless feeling is a lot like hunger, so some men try to eat it away. But a man who eats all evening ends up full, sick and bored, and that's exactly where the Liar finds him.
 
 Use none of them. Not one.
 
@@ -52,7 +56,7 @@ Use none of them. Not one.
 
 A substitute doesn't make stopping easier. It makes it harder. Reach for one, and you've agreed to something false: "There's a hole here, and I need to stuff it."
 
-Jesus told a story about a house swept clean and left empty. It didn't stay empty. Worse trouble moved in than had moved out. Yours won't stand empty. It fills with people, work and long evenings, and none of them is another plate. The habit made the gap. It never filled it.
+Jesus told a story about a house swept clean and left empty. It didn't stay empty. Worse trouble moved in than had moved out. So don't leave yours to chance. Fill it on purpose, with people, work and long evenings, and none of them is another plate. The habit made the gap. It never filled it.
 
 ## The phone in the kitchen {-}
 
@@ -64,7 +68,7 @@ The first is the fortress. This man bans the internet, avoids the beach, and liv
 
 The second is the dare. This man props the phone on his chest in bed to prove how strong he is.
 
-Between the two sits plain sense. None of it is the cure. The No is the cure, and this is only housekeeping that starts the day you say it. Charge the phone in the kitchen. A man half asleep at two in the morning decides badly. A man on a diet doesn't keep cake on the nightstand. He isn't afraid of cake. The nightstand is just a stupid place for it.
+Between the two sits plain sense. Plain sense isn't the cure either. The No is the cure. This is only housekeeping, and it starts the day you say it. Charge the phone in the kitchen. A man half asleep at two in the morning decides badly. A man on a diet doesn't keep cake on the nightstand. He isn't afraid of cake. The nightstand is just a stupid place for it.
 
 ![](images/illustrations/temptation-phone-in-the-kitchen.png){.illustration width=80%}
 
@@ -76,17 +80,15 @@ Beyond that, you don't need to rearrange your life.
 
 ## Then go live {-}
 
-Once you've said your No, don't hide at home for the first weeks. What sent you back to your room in the past was mostly an empty evening. So go out. Go to the wedding, the party, the game. Talk to people, women included, and look them in the eye.
+Once you've said your No, don't hide at home for the first weeks. What sent you back to your room in the past was mostly an empty evening. So go out. Go to the wedding, the party, the game, with a friend if you can. Talk to people, women included, and look them in the eye.
 
-Enjoy one thing while you're out. You don't need anything from any woman in the room. You can talk to her, enjoy the talk, and go home with a clear head.
+Notice one thing while you're out: you don't need anything from any woman in the room. You can talk to her, enjoy the talk, and go home with a clear head.
 
-Paul wrote to Timothy, a young pastor he had trained, and gave two orders in one breath. Run from youthful lusts. Chase what's good, alongside others who want the same. Both orders are plain good sense for anyone. Run from the one thing, and run after the rest.
+Paul wrote to Timothy, a young pastor he had trained, and gave two orders in one breath. Run from the lusts that pull at a young man. Chase what's good, alongside others who want the same. Both orders are plain good sense for anyone. Run from the one thing, and run after the rest.
 
-So go after it. A trail. A workbench. A long supper with friends. None of these is another plate. It's your life, handed back.
+So go after the good things. A trail. A workbench. A long supper with friends. That isn't a substitute. It's your life, handed back.
 
 The step takes one second. The water's fine.
-
-![](images/illustrations/substitutes-teapot.png){.illustration width=80%}
 
 Before you take the step, look past the water. What is all this freedom for?
 
