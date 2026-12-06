@@ -1,34 +1,36 @@
 # If You Slip {#if-you-slip}
 
+<!-- 2026-12-06 five-star run, round 2: opens with a hand for the man who fell; repeated grace and 'gets up' lines cut; a plain reason beside 'hurts another person too'; 'Maybe' run joined; 'pretending to be discipline'. -->
+
+<!-- 2026-12-06 five-star run: grace line names 1 John and adds 'for the morning after, never a reason for tonight'; stopwatch line for the anxious man; hurdles no longer counted; 'no counter in this book' restated; slip range widened (a scroll); the two 'her' pronouns given owners; wife told 'soon, plainly and whole'; bleach restated; cow-brand simile cut; two drawings cut (falls seven rises, face forward); 'Religious men' softened. -->
+
 *I've ruined it now, so I may as well.*
 
-Nobody should plan on needing this chapter. It gives no permission. The rule stands: not once, for any reason.
+If you're here because you fell, take a breath. You're not finished. But nobody should plan on needing this chapter. It gives no permission. The rule stands: not once, for any reason.
 
-The grace is real too. If you pray, the promise stands: confess, and God forgives and makes you clean, the tenth time as surely as the first. If you don't pray, know this much: shame never fixed anyone.
+The grace is real too. If you pray, John's first letter in the Bible makes the promise: confess, and God forgives and makes you clean. That holds the tenth time as surely as the first, because Jesus already paid for it. It's for the morning after, never a reason for tonight. If you don't pray, know this much: shame never fixed anyone.
 
 ## What isn't a slip {-}
 
-First, a line for the anxious man. A stray thought is not a slip. Neither is a dream, or a glance, or noticing that a woman is beautiful. A slip is something you chose and did. If you kept looking after the first second, you chose.
+First, a line for the anxious man. A stray thought is not a slip. Neither is a dream, or a glance, or noticing that a woman is beautiful. A slip is something you chose and did. A look you held on purpose is a choice. Don't time your glances with a stopwatch, though. You'll know which was which.
 
-And don't let the fear of slipping become a new master. A fall isn't the end of you. A man who falls has carried up one more plate, and he gets up the same day.
+And don't let the fear of slipping become a new master.
 
 ## Am I back to zero? {-}
 
-No, you're not back to zero. There's no counter in this book, so there's no zero to go back to. Your freedom was never a number.
+No, you're not back to zero. This book never counts days, so there's no zero to go back to. Your freedom was never a number.
 
-Picture a runner on a track with a row of hurdles. He clears ten and clips the eleventh. He doesn't walk back to the start. He keeps running.
+Picture a runner on a track with a row of hurdles. He clears hurdle after hurdle, then hits one and stumbles. He doesn't walk back to the start. He keeps running.
 
 ![](images/illustrations/slip-hurdles-clipped-the-eleventh.png){.illustration width=80%}
 
-Don't shrug it off, though. You fed the Little Monster, and your conscience knows it. Porn, the hand, a message to a woman you shouldn't be writing to. They all feed the pet. So expect him to bang again for a few days. That's hunger, and nothing more. He starves and goes out the same way he did before.
+Don't ignore it, though. You fed the Little Monster, and your conscience knows it. Porn, the hand, a message to a woman you shouldn't be writing to, a scroll that turned into more. They all feed the pet. So expect him to bang again for a few days. That's hunger, and nothing more. He starves and goes out the same way he did before.
 
-Sex with a woman who isn't your wife hurts another person too. It ends today. Tell her plainly that it's over, and see a doctor and get tested, for her sake and your own.
+If the slip was with a woman, there's one more thing. Sex with a woman who isn't your wife hurts another person too. She may be hoping for more than you'll ever give her. End it today. Tell that woman plainly that it's over, and see a doctor and get tested, for her sake and your own.
 
 Whatever it was, do three things, in this order.
 
-**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. The promise of forgiveness wasn't only for the first time. A proverb in the Bible says, "a righteous man falls seven times, and rises up again". It was written about trouble of every kind, but the point holds. He gets up. If you don't pray, say it plainly to a friend you trust. And if you're married, don't start a new secret. Tell her today that it happened, and let a pastor or counselor help with the rest.
-
-![](images/illustrations/falls-seven-rises.png){.illustration width=80%}
+**First, tell the truth about it today.** Don't wait until you've punished yourself for a week. If you pray, confess it. A proverb in the Bible says a righteous man "falls seven times, and rises up again". It was written about trouble of every kind, but the point holds. He gets up. If you don't pray, say it plainly to a friend you trust. And if you're married, don't start a new secret. Tell your wife soon, plainly and whole, and let a pastor or counselor help with the rest.
 
 **Then refuse the second one.** The fall is bad enough. What turns it into a month is the thought that shows up an hour later. "Well, I've ruined it now, so I may as well." That's a lie. One fall is a fall. A week of "may as well" is the trap.
 
@@ -36,29 +38,27 @@ Whatever it was, do three things, in this order.
 
 **Last, find the lie that crept back.** The lesson of a slip is never "try harder". A fall doesn't prove you're the one broken man this book can't reach. It proves one lie got back in.
 
-Somewhere you started believing again that the habit had something in it for you. It never did. The habit is a glass of bleach, a poison dressed up as a drink, and nobody mourns a glass of bleach. Maybe you doubted, or you waited. Maybe you kept a substitute, tested yourself, or left a way back. Nothing you learned has been unlearned. Find the gap and close it. Your No still stands. You stepped over it. You didn't erase it. Stand on it again, and be glad again.
+Somewhere you started believing again that the habit had something in it for you. It never did. The habit is still that glass of bleach with sugar in it, a poison dressed up as a drink, and nobody mourns a glass of bleach. Maybe you doubted, tested yourself, or kept a way back. Nothing you learned has been unlearned. Find the gap and close it. Your No still stands. You stepped over it. You didn't erase it. Stand on it again, and be glad again.
 
 ## The lies that follow a slip {-}
 
-Men online call it a relapse. That word sticks like a brand burned into a cow's hide. It turns one stupid act into an identity. What happened is smaller. You slipped.
+Men online call it a relapse. That word turns one stupid act into an identity. What happened is smaller. You slipped.
 
 And now the Liar changes his act. He's where he's always been, out in the yard under your window. The slip was yours, not his. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old slob, new line.
 
 ![](images/illustrations/slip-devil-changes-costume.png){.illustration width=80%}
 
-Here are three more lines he'll try.
+He'll try other lines too.
 
 - **"I'll never be free."** One slip has become a life sentence. Would you say that to a friend?
-- **"From now on I must be perfect. Up at five, a ten-mile run, an hour of prayer, no sugar."** That's guilt posing as discipline. You'll keep it up for four days, collapse, and reach for the phone.
+- **"From now on I must be perfect. Up at five, a ten-mile run, an hour of prayer, no sugar."** That's guilt pretending to be discipline. You'll keep it up for four days, collapse, and reach for the phone.
 - **"I shouldn't even feel desire."** Yes, you should. You're a man, not a statue. The trouble was never the noticing. It was the second look, the one you take on purpose.
 
 Every one of those thoughts feels like repentance, and none of them is. Repentance, turning around, is quick, and it faces forward.
 
-![](images/illustrations/slip-face-forward.png){.illustration width=80%}
-
 ## Wanting it to hurt {-}
 
-Religious men get one snare all to themselves.
+Some men, often religious ones, get one snare all to themselves.
 
 A man follows this method and finds stopping easy. Then he feels guilty that it was easy. After all those years, surely it ought to cost something. So he sets about making it hard. He sulks. He punishes himself. He even half welcomes a fall, so he can feel truly wretched afterward.
 

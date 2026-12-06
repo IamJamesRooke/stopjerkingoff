@@ -1,42 +1,44 @@
 # The Men Still on the Ship {#help-those-on-the-sinking-ship}
 
+<!-- 2026-12-06 five-star run, round 2: 'under his window' (house picture on a ship) now 'keeps calling'; 'Many men'; the early 'man you're meant to go back for' cut so the ending carries it; fence line softened to 'can leave a boy believing'; second ship drawing cut (two close together). -->
+
+<!-- 2026-12-06 five-star run: the Little Monster and the Liar brought aboard (plates, 'Go on'); range widened (an app at midnight, the feed, 'only looks', the second look); overclaims softened; 'gray in the face/snapping' plain; a two-line scene at the gym; 'the Liar's line, or your own nerves'; Galatia plain; fences trimmed and 'the screen' for 'the hand'; reach-hand drawing cut; 'establish' gloss plain. -->
+
 *If that's freedom, pass me my phone.*
 
 Here's one more picture. The trap is a ship, sitting low in the water, and you're off it. Even if you slipped and stood back up, you're still off it. Before you walk up the beach, turn around and look at who's still aboard.
 
 ![](images/illustrations/ship-men-still-aboard.png){.illustration width=80%}
 
-Your brother may be on it. So may men you work with, guys at your gym, even your son. Every man aboard tells himself it's fine. From the shore you can see what none of them can. It's going down slowly.
+Your brother may be on it. So may men you work with, guys at your gym, even your son. Every man aboard tells himself it's fine. One swipes through an app at midnight. One can't put the feed down. One only looks, he says. Each is still carrying plates up to a Little Monster that bangs for more, while the same slob keeps calling, "Go on." From the shore you can see what none of them can. It's going down slowly.
 
-Nothing keeps men aboard like the man who quit on willpower alone. He's gray in the face, counting his days, snapping at his wife, telling anyone who'll listen how hard it is. The men on the ship take one look at him and think, "If that's freedom, pass me my phone."
+Few things keep men aboard like the man who quit on willpower alone. He's tense and tired, counting his days, short with his wife, telling anyone who'll listen how hard it is. The men on the ship take one look at him and think, "If that's freedom, pass me my phone."
 
-His misery is the best advertising the habit ever had. Don't blame him. He was handed the wrong method. His misery shows what gritting your teeth costs. It shows nothing about freedom.
+His misery is great advertising for the habit. Don't blame him. He was handed the wrong method. His misery shows what gritting your teeth costs. It shows nothing about freedom.
 
 You can be better advertising for the shore.
 
 ## Take away the fear {-}
 
-Remember what kept you aboard. It wasn't love of the ship. It was fear. Fear of the long nights. Fear of failing one more time. Fear keeps a man on a sinking ship, and shouting from the beach only adds to it.
+Remember what kept you aboard. It wasn't love of the ship. It was fear. Fear of the long nights, with the Little Monster banging. Fear of failing one more time. Fear keeps a man on a sinking ship, and shouting from the beach only adds to it.
 
 So don't shout. Tell him what the shore is like.
 
-![](images/illustrations/sinking-ship-the-shore.png){.illustration width=80%}
+It can start small. A guy at the gym says, "You look different." You say, "I am. Want to know why?"
 
-Tell him only what's true for you. Maybe it's waking up with a clear head and no dread in your stomach. Maybe it's looking a woman in the face with nothing to hide. Maybe it's only that the fog has lifted, and you miss nothing.
+Tell him only what's true for you. Maybe it's waking up with a clear head and no dread in your stomach. Maybe it's looking a woman in the face with nothing to hide, or walking past a stranger without the second look. Maybe it's only that the fog has lifted, and you miss nothing.
 
-Then tell him the one thing he won't believe. He's not alone. Most men on the ship think they're the only one aboard. It helps to hear otherwise from a man he respects.
+Then tell him the one thing he won't believe. He's not alone. Many men on the ship think they're the only one aboard. It helps to hear otherwise from a man he respects.
 
-Then hand him this book. Think of his name now. He may be the man you're meant to go back for.
+Then hand him this book.
 
 ## Don't look down on him {-}
 
 A man who quit by gritting his teeth is often the harshest judge of the men still aboard. He still half believes he gave up a treasure. That makes him shaky, and a shaky man defends himself by attacking.
 
-You don't need that. You gave up nothing, and you know it. If a voice says, "Who are you to talk?", that's the Liar again. Go anyway.
+You don't need that. You gave up nothing, and you know it. If a voice says, "Who are you to talk?", that's the Liar's line, or your own nerves. Go anyway.
 
-Paul, the apostle, wrote to the young churches of Galatia about what to do with a man caught in some fault. They were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
-
-![](images/illustrations/reach-hand.png){.illustration width=80%}
+Paul, the apostle, wrote to a group of young churches in a place called Galatia about what to do with a man caught in some fault. They were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
 
 So don't lead with the verdict. Don't call a married man a cheat. Don't tell a teenager he's filthy. Both already say worse to themselves, every time the screen goes dark.
 
@@ -44,15 +46,15 @@ So don't lead with the verdict. Don't call a married man a cheat. Don't tell a t
 
 Some well-meant help makes the ship sink faster.
 
-A father finds out and takes his son's phone away for a month. A youth leader gets thirty boys to sign a card pledging to stay pure. Both may stop the hand. Both leave the wanting right where it was.
+A father finds out and takes his son's phone away for a month. A youth leader gets thirty boys to sign a card promising to stay pure. Both may stop the screen for a while. Both leave the wanting right where it was.
 
-A fence can teach a boy two things. The habit must be precious, since everyone works so hard to keep it from him. And he must be helpless, since he can't be trusted alone.
+A fence alone can leave a boy believing two wrong things. The habit must be precious, since everyone works so hard to keep it from him. And he must be helpless, since he can't be trusted alone.
 
 Keep the fence for a child. A young boy's screen belongs in the living room. But a fence alone won't free him. He needs what you've got now, an explanation. He needs a father who can say, "I was caught in that for years. Here's how it works. Here's the way out."
 
 ## Go back for one {-}
 
-On the night Jesus was arrested, his friend Peter, as Luke's Gospel tells it, said three times that he didn't know him. Jesus saw it coming. He told Peter he had prayed for him, and told him ahead of time what to do afterward. "You, when once you have turned again, establish your brothers." Establish means steady them, and put them back on their feet.
+On the night Jesus was arrested, his friend Peter, as Luke's Gospel tells it, said three times that he didn't know him. Jesus saw it coming. He told Peter he had prayed for him, and told him ahead of time what to do afterward. "You, when once you have turned again, establish your brothers." Establish means make them steady again.
 
 Believer or not, a rescued man is the best one to pull out the next.
 

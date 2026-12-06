@@ -1,39 +1,43 @@
 # The Rules in One Place {- #the-instructions}
 
+<!-- 2026-12-06 five-star run, round 2: Hebrews 4:16 comma after 'mercy' restored (WEB); rule 2 counselor clause its own sentence; rule 6 no longer repeats rule 5's No; rule 8 in two breaths with the second look added; rule 9 gains 'If grit could do it, it would have worked years ago.' -->
+
+<!-- 2026-12-06 five-star run: rule 2 split and the pastor kept to the soul; rule 4 'feel like relief'; rule 5 names the No; rule 6 'don't give him a reason back'; rule 8 adds the apps and paying for it, 'today, and tell someone'; rule 9 gains its plain reason; rule 10 says which man; each verse now led in by its speaker, with dominion and the throne of grace given plain words. -->
+
 Here's the whole method, to carry in your pocket. Two things: stand on your No, and be glad. These ten rules spell it out. They're for the man who's taken the Final Step. If you haven't yet, don't try to quit yet, and read the book in order.
 
 ![](images/illustrations/pocket-card.png){.illustration width=80%}
 
 1. Be glad. You're off the sinking ship, and you lost nothing.
-2. Ignore the forums and the friends who say to count days or cut down. Never ignore your doctor, your counselor or your pastor about your health. If a counselor says to cut down, keep your appointments, and tell him plainly you've chosen never.
+2. Ignore the forums and the friends who say to count days or cut down. Listen to your doctor and counselor about your health, and your pastor about your soul. If a counselor says to cut down, keep your appointments. Tell him plainly you've chosen never.
 3. Refuse every half-step and every substitute.
-4. Know this: the few seconds feel good, and you pay for them before and after. The relief was only the Little Monster going quiet. Lust has no benefits at all. You're giving up nothing.
-5. Don't wait for a better day. You stopped at the Final Step. Nothing is left to wait for.
-6. You said your plain No, once and outright. When the Liar comes back with a reason in your own voice, give none back. Don't soften it, and never answer him. When the Little Monster bangs or rings the phone, let it ring.
+4. Know this: the few seconds feel like relief, and you pay for them before and after. The relief was only the Little Monster going quiet. Lust has no benefits at all. You're giving up nothing.
+5. Don't wait for a better day. You said your No at the Final Step. Nothing is left to wait for.
+6. When the Liar comes back with a reason in your own voice, don't give him a reason back. Don't soften it, and never answer him. When the Little Monster bangs or rings the phone, let it ring.
 7. "Just once" does not exist.
-8. Never return. Not to the porn, your own hand, the feed or the fantasy, and not to chasing women or any bed outside marriage. If you ever slip, your No still stands. Put the plate down.
-9. Stay close to God. Pray, read the Bible, and find a church. You aren't standing guard. You're getting to know God, who set you free. If you're not a believer, stay close to the people who make you want to be this man.
-10. Pass it on. You know the man.
+8. Never return. Not to the porn, your own hand, the apps or the feed. Not to the second look, the fantasy, chasing women, paying for it, or any bed outside marriage. If you ever slip, your No still stands. Put the plate down today, and tell someone.
+9. Stay close to God. Pray, read the Bible, and find a church. You aren't standing guard. It was never your strength that did this. If grit could do it, it would have worked years ago. You're getting to know God, who set you free. If you're not a believer, stay close to the people who make you want to be this man.
+10. Pass it on. Think of the man you'd go back for.
 
 ## Four lines to keep {-}
 
 Here are four old lines from the Bible. Learn one or two by heart. They're not for arguing with the Liar. He gets no answer. They're for you, on any ordinary day, at a red light or the sink, to remember who you belong to. If you're not a believer, borrow them anyway. They'll serve you better than a slogan on a coffee mug.
 
+> Paul, writing to the Christians in Rome, about sin losing its rule over you (Romans 6:14):
+>
 > "For sin will not have dominion over you, for you are not under law, but under grace."
->
-> Paul, writing to the Christians in Rome (Romans 6:14)
 
+> King David, praying after his worst sin (Psalm 51:10):
+>
 > "Create in me a clean heart, O God. Renew a right spirit within me."
->
-> King David, praying after his worst sin (Psalm 51:10)
 
-> "Let's therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need."
+> From the letter to the Hebrews, on coming to God for kindness, not a trial (Hebrews 4:16):
 >
-> From the letter to the Hebrews (Hebrews 4:16)
+> "Let's therefore draw near with boldness to the throne of grace, that we may receive mercy, and may find grace for help in time of need."
 
+> Jesus, in John's Gospel (John 8:36):
+>
 > "If therefore the Son makes you free, you will be free indeed."
->
-> Jesus, in John's Gospel (John 8:36)
 
 That's the list. One fear is left.
 
