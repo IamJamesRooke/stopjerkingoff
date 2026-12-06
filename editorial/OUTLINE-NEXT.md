@@ -1,5 +1,7 @@
 # The outline (draft 3, 2026-12-01)
 
+> **Historical (noted 2026-12-06).** This outline shows an old chapter order. The current order and each chapter's job are in `editorial/BOOK-MAP.md`.
+
 Read this top to bottom like a story. Each card is one chapter. Each chapter kills one lie.
 
 A card opens with the lie in the reader's own words. Then comes what breaks it, and the picture he keeps. **He leaves with** is what he carries out of the chapter. **Next** is the question that pulls him into the next one. The `Status` line under each card is for the editors. Skip it when you read.

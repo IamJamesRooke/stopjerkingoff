@@ -1,4 +1,6 @@
-# Book bible: *Stop Jerking Off: The Easy Peasy Way to Conquer Lust*
+# Book bible: *The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good*
+
+> **Current as of 2026-12-06.** The title changed on 2026-12-05 (the old one was *Stop Jerking Off*). The chapter order, and what each chapter does, now lives in `editorial/BOOK-MAP.md`, built from `_bookdown.yml`. The one review method is `REVIEW-PROCEDURE.md` in the project files. Sections 0 to 4 and 6 to the end were written before the 2026-12-01 rebuild and the 12-02 devil merge, so trust them for voice rules only. Check terms and pictures against the map and the picture canon.
 
 Written 2026-11-17 from a full read of main (commit 3416cf4). Updated the same day after the coherence fix pass (three batches). Read this instead of the book when editing. Update it after each batch. For problems, see `ISSUES.md`.
 
@@ -102,83 +104,7 @@ Never tell the reader to go and find something: no "read the verse at the head o
 
 ## 5. Chapter map
 
-**Intro** (index.Rmd). Promise: you will stop lust, no shame, no grit. Drunk soldier. Self-test list. Three faces, lust vs desire. Faith note. Terms. "Do not skip chapters." *Sets up*: carry on as normal; Ch 1 explains; the soldier returns "near the end".
-
-**1 The Easy Method.** Aim: change how you think. "Carry on as normal" explained. Pascal's bet. Why willpower fails (stopping is not the problem; guilt loads the gun; reasons make it harder). Three questions: what does lust do for me? *Promises*: reasons come off the shelf later (Ch 22); experiment in first weeks; final step is a prayer.
-
-**2 Why Is It Difficult to Stop?** Millions do it, none would start again. Explanations fail. "It's just a habit" is false: it's a master (John 8:34). The trap's design. Two causes. *Sets up*: Ch 3 the flesh, Ch 4 the lies.
-
-**3 The Flesh.** Nothing wrong with the drive. Lust vs desire, three doors. Cue-urge-relief loop. The Little Monster, the alarm, food vs habit, red line, "thinking with the wrong head". Smoker on the plane: the flesh is easy. Self-control as fruit. *Sets up*: Ch 4 lies; Ch 8 "comes back" to the lever.
-
-**4 The World's Lies.** Big Monster. "Natural, harmless, everyone does it" answered fairly (critics granted, doctors on "death grip"). Lies about porn and women. The quiet pulpit, Dobson. The opposite lie (superpowers). "Giving up." *Sets up*: Ch 5.
-
-**5 The Times We Reach for It.** Stress, bed, concentration, relaxation, sleep, energy, dates, loneliness. Each occasion is a lie. David's idle evening. *Promises*: Ch 23/26b finish David.
-
-**6 What Am I Giving Up?** Nothing. The cream and the rash; the void. Paul's ledger. Overlaps Ch 4 "Giving up".
-
-**7 Getting Your Time Back.** The clock: 30 minutes a day sums, the hunt, the chase, the job offer. Parcel of years. *Sets up*: "no farewell session, only a prayer".
-
-**8 What It's Doing to You.** (The bus conversation and the skyscraper joke were cut 2026-11-17; the last cost section is now "The fuse"; Nehemiah's armed builders tie the wall to the soldier.) Costs already being paid: drive (the coach's "weak man", turned to grace), focus, confidence, standing before God, marriage, the way you see women, death grip. Walls (Proverbs 25:28), then the full David, Bathsheba and Uriah story ("The king and his soldier"), then "Your own word". "Nobody's lever", with Samson and Delilah and Ahab and Jezebel each told to the end (Samson heard at the last; Ahab sorry for a while: "Being sorry is not the same as turning around"), then "Take the thirst away". Shadows. The costs are h3 headings under "What it has been taking". *Sets up*: Ch 10 joke; the lever returns in 15, 33.
-
-**9 A City Without Walls.** (2026-11-19, later: now David only, with "Your own word" and "Take the thirst away". Samson, and a shortened Ahab, moved to Ch 14 "The man led by a woman".) (New chapter 2026-11-19: James split the old Chapter 8 in two. Every later chapter moved up by one, and the files were renamed to match. Bare chapter numbers elsewhere in this document were moved up by script; check any that look wrong.) Proverbs 25:28 and Solomon; David, Bathsheba and Uriah ("The king and his soldier"); "Your own word" holds the rationed line "A man who can't control his lust can't be trusted"; "Nobody's lever"; Samson and Delilah and Ahab and Jezebel, each told to the end; "Take the thirst away". Ends by setting up the empty page.
-
-**10 Advantages of Lust.** An empty page.
-
-**11 The Willpower Method.** How a man gets hooked, the first attempts, why willpower fails, the counter, Romans 7, Owen: only the Spirit. Names the willpower pattern for porn and the chase too. Enjoyment never came into it. Self-control as a quiet door, not a siege.
-
-**12 Beware of Cutting Down.** Home of the Saturdays-only man's week ("A week on the ration", moved here from Ch 14). Rations make it precious; "less is not less"; "willpower for life"; edging; retraining; Romans 13:14.
-
-**13 Just Once.** Do not negotiate (de Becker's caller; the Little Monster is the stalker); three doors; what one buys; the special one; see the whole of it; at the door (Genesis 4:7, ending on James 4:7). "Built this way" moved to Ch 24.
-
-**14 Every Man in the Trap** (was "Types of User"; URL kept by heading ID)**.** Ladder also holds (2026-11-19) the collector (body count), the man who pays (subscriptions, streamers, simping), the man with a machine (AI), the man who "only reads" (erotica, hentai). Why all light users are caught. Nightly, married, streak, porn, "porn-free but still doing it", imagination-only, man led by women, church guy, "I'll stop when I'm married" (its home), "Less often is not happier" (a callback to Ch 12's week). Pharisee prayer. "No real types." A word about boys (see Ch 31). (2026-11-19, later: "The man led by a woman" left this chapter.)
-
-**14b The Man Led by a Woman** (printed as Chapter 15; later printed numbers are the file number plus one). Split out 2026-11-19 at James's word. Samson and Delilah, At the mill, The king who sold himself (Ahab), The man who buys the drinks, The lever at home (the couch, "feels like camping": James loves it, keep intact). Epigraph Proverbs 7:22. REWRITTEN 2026-11-19 (James agreed with the Author's critique): spine is the lever, "A man ruled by what he wants ends up ruled by whoever can give it to him." Order: the man who buys the drinks; The man who waits; Whoever knows what he wants; Samson (mill cut short); Ahab retold from 1 Kings 21 (name and seal; Driscoll's "If you tolerate, they will dominate"; the say-no test); The free man in the room; The lever at home (couch, unchanged). Cut material is in editorial/PARKING.md.
-
-**15 Fantasy and the Thought Life.** (2026-11-19: new section "You would if you could" after "Then I'll look and not touch", with the standalone line "Faithful only because nobody offered."; and new section "The app and the girl on your mind" before "Taking thoughts captive": dating apps as the scroll with a chance attached, "a wife or a hit?", and the one girl as "the harem with one face in it".) ("What it comes to" recap cut.) Soft porn and the feed, the harem, "look but don't touch" (Matthew 5:28), the woman in the room, taking thoughts captive. Feed as business: the lever.
-
-**16 The Locked Door** (was "A Secret Habit?"; retitled 2026-11-19, URL kept by heading ID; printed as Chapter 17)**.** Secrecy keeps it going. Forums help but use willpower. Into the light. *Promises*: when to tell comes later (Ch 29).
-
-**17 Timing.** Stop when you finish; don't wait; "NOW" vs "carry on"; the sticking plaster; "my life is stressful". Three questions. Augustine: "Why not now?"
-
-**18 Will I Miss It?** No. Don't envy men still in the trap. Pity, pray, hand him the book.
-
-**19 Can I Compartmentalise?** Two rooms are one. What you rehearse. Lewis "medium of self-adoration". One man, no double life.
-
-**20 Wrong Reasons to Stop** (was "Avoid False Incentives")**.** Bribes, superpowers, "to get women", the 90-day badge and pact, "when I'm married". Seek first the Kingdom. Don't announce; hand the book on quietly.
-
-**21 The Easy Way to Stop.** The two instructions: decide you are finished with lust (porn, hand, chase), and rejoice (repent and receive). Draws the line between the old willpower vow and this decision. The sober soldier on the wall. One man's last time. Five things. Free the moment you decide. Shame vs motive. Chalmers. If you feel gloomy. Two warnings: don't decide before the end; "first weeks" is not three weeks of pain.
-
-**22 The First Weeks.** Leftover itch and cue triggers (indicator and wipers). Do nothing with an urge. Not a sugar pill. Not a relapse: desire, morning erections, wet dreams, flat spell. Try-it-and-see (retention, honestly). Pass the book to a mate.
-
-**23 Just One Little Look.** The little look feeds both monsters. Job's covenant.
-
-**24 Will It Be Harder for Me?** Church leader, decades of use, student and single man. Two causes of failure: outside trigger, bad day.
-
-**25 Don't Swap It for Something Else** (was "Substitutes")**.** Edging, touching, porn "instead", scroll, food, a woman "instead". Near-beer of lust. Pursue (2 Timothy 2:22).
-
-**26 Should I Avoid Temptation?** Phase One panic, Phase Two future. No "way back". Phone in the bedroom: no fortress, no dare. Joseph vs Samson. Go out and be social.
-
-**27 The Moment You Know** (was "The Moment of Revelation")**.** What it is; days not weeks; the three-week trap; don't wait for it.
-
-**27b Fit for Service** (numbered since 2026-11-20). Out of the fight (David, enemy, Nehemiah). Drunk on duty (Uriah, Ai, sober first, grace trains). "Here I am. Send me!" *Pays off*: Intro soldier. *Sets up*: Ch 28.
-
-**28 The Final Step.** Two essentials; vow vs yes-yes; no last session (the one place we leave EasyPeasy's path); the prayer (porn, hand, women, "show me the man I am to go back for"); let it ring (Maltz); you are already free; final warning, "not once".
-
-**29 Questions Men Ask** (was "Feedback")**.** The man who goes back in; the cellar door. Fears; the misreadings (a short "I fell" pointing to If You Slip; tell your wife or pastor, its only home); more questions (wet dream pointer, body with wife, sleep, porn, sex); the checklist of seven closes the chapter.
-
-**29b If You Slip** (new 2026-11-17; numbered since 2026-11-20). The one home for slip guidance: am I back to zero (confess, refuse the second one, find the instruction), the lies that follow a slip, wanting it to hurt, the bully, the pebble parody (Guillaco credited).
-
-**30 The Men Still on the Ship** (was "Help Those on the Sinking Ship")**.** Pity, don't envy; how to help; don't kick; fences don't free; your son needs an explanation.
-
-**31 For the People Beside Him** (was "Advice to Non-users"; URL kept by heading ID)**.** Only for the people around him: getting him to read, wives, parents, pastors, a note on women, help end the silence. (The user's own sections moved out 2026-11-17: slipping to 28b, porn and sex to Ch 29, leaving EasyPeasy's path to Ch 28.)
-
-**32 The Rules in One Place** (was "The Instructions")**.** Labelled as the page for after the prayer; says it spells out Ch 21's two lines. Eleven lines, verses, "YES! I'M FREE!".
-
-**33 Now.** Today only. Where to now: the cleared room, nobody's lever, back in the fight. The soldier closes here ("sober as well ... a place on the wall"). Pass it on. Blessing (Numbers 6). Last line: "Report for duty, and bring somebody with you."
-
-**34 Appendix.** Crisis and abuse help (988, RAINN), ordinary help, reading list, coping lines, "Whose voice is that?" (Trimpey, retold).
-
-**FAQ / Why This Book Exists / Attribution.** Web-only pages restating the pitch. FAQ quotes Romans 8:1 as "for those"; WEB says "to those".
+Moved to `editorial/BOOK-MAP.md` (2026-12-06), which lists all 59 chapters plus the Introduction, afterwords and back matter in reading order, each with its lie, keeper picture, length and drawings. The old 2026-11-17 map (61 chapters, before the rebuild) is in git history before that date.
 
 ## 6. Promises the book makes (check they are kept)
 

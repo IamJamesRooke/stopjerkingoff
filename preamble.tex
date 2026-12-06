@@ -107,6 +107,11 @@
 \setlength{\cftchapnumwidth}{1.8em}
 \cftsetpnumwidth{1.8em}
 \cftsetrmarg{2.6em}
+% Part names: small capitals with a little air above, no bold.
+\renewcommand{\cftpartfont}{\normalfont\scshape}
+\renewcommand{\cftpartpagefont}{\normalfont}
+\renewcommand{\cftpartleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforepartskip}{0.9em}
 \setcounter{tocdepth}{0}
 
 % ---- Front matter: cover, half title, title page, copyright page ----
