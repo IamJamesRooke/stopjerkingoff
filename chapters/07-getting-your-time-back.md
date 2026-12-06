@@ -1,5 +1,11 @@
 # Ten Minutes {#ten-minutes}
 
+<!-- 2026-12-06 five-star run: Round 1. Little Monster line added after the four costs ('only bangs for a minute... carrying the plate'). Hunt bullet widened (swipe, scroll). 'If you get ten' made clear. One total cut from the math. Scale paragraph and drawing cut, and the drawer drawing cut (four drawings was too many). Heading 'The month' now 'Buying it back'. Pawned-watch logic repaired, Ephesians 5:16 phrase now carries its WEB reason 'because the days are evil'. The forum quote stays: it is sourced below (YBOP). -->
+
+<!-- 2026-12-06 five-star run: Round 2. Time units made consistent ('bangs until he's fed'; 'pawning whole evenings and getting a few seconds back for each'). Reader puts his own number on the list before 'thirty minutes'. 'Every man with a drawer' now 'Any man'. -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). 'Nobody can hand back the years' now 'No clock can...', with God making up lost years (Joel 2:25, paraphrased, not quoted) and 'Either way' for the skeptic. -->
+
 *It's ten minutes.*
 
 Is it? That's the Liar talking, in your voice. He wants the act to look small, so you never count the rest.
@@ -10,24 +16,24 @@ This cost needs no doctor, no pastor and no argument about sin. It needs a clock
 
 The act is the smallest part of it. Count the rest.
 
-- **The hunt.** Tab after tab after tab, searching for the one video that will do. If the screen is gone, the hunt has only moved. Now it's a slow dig through your memory for a scene that still works.
-- **The slump.** The half hour afterward, when you lie there like a dropped coat. Sometimes it's the whole gray evening.
+- **The hunt.** Tab after tab, swipe after swipe, scroll after scroll, searching for the one that will do. If the screen is gone, the hunt has only moved. Now it's a slow dig through your memory for a scene that still works.
+- **The slump.** The half hour afterward, when you lie there like a coat dropped on the floor. Sometimes it's the whole gray evening.
 - **The night and the morning.** Eleven o'clock turns into one. The next morning is gone before it starts.
 - **The hours in your head.** No clock catches these. They're the minutes at your desk, at dinner and on the train when you're already planning tonight.
+
+The Little Monster upstairs only bangs until he's fed. You're the one who spends the evening carrying the plate.
 
 ![](images/illustrations/time-the-dropped-coat.png){.illustration width=80%}
 
 ## Do the math {-}
 
-Call it thirty minutes a day for everything on that list. You know that's low. If you get ten, you're counting only the act.
+Put your own number on everything in that list. If you said ten minutes, you counted only the act. Call it thirty minutes a day, and you know that's low.
 
-That's nearly a full working day every two weeks. Over a year it's a month of working days. Keep it up for forty years, and you've spent three and a half working years on it.
+Over a year that's a month of working days. Keep it up for forty years, and you've spent three and a half working years on it.
 
 What did you make in that time? Who did you get to know?
 
-Then add the things that never happened. The business you've talked about for five years. The language, the guitar, the friend you never called back. Every man with a drawer full of half-started projects knows the feeling.
-
-![](images/illustrations/time-drawer-of-projects.png){.illustration width=80%}
+Then add the things that never happened. The business you've talked about for five years. The language, the guitar, the friend you never called back. Any man with a drawer full of half-started projects knows the feeling.
 
 ## The job offer {-}
 
@@ -37,19 +43,17 @@ You'd sign before he finished the sentence. Your only problem would be where to 
 
 A man caught in this habit turns that offer down every year. Why?
 
-The man weighs every other choice in his life. Not this one. If he did, the scale would crash down on one side, and he knows it. So he keeps his eyes off the scale. He never decided to carry on. He carries on because he believes he can't stop.
-
-![](images/illustrations/time-eyes-off-the-scales.png){.illustration width=80%}
+He never does the math. He keeps his eyes off the clock. He never decided to carry on. He carries on because he believes he can't stop.
 
 You can stop.
 
-## The month {-}
+## Buying it back {-}
 
-Nobody can hand back the years already spent. The years ahead are still yours.
+No clock can hand back the years already spent. The Bible says God can make up for lost years. Either way, the years ahead are still yours.
 
 Men who've stopped report one surprise. It's how much room there suddenly is. One man wrote on a forum for men who quit, "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
 
-Paul, an early Christian leader, wrote a letter to the church in the city of Ephesus. He told them to be "redeeming the time." He meant: make the most of every hour. To redeem a thing is to buy it back, the way a man buys back a watch he pawned for a loan. Here the price is nothing. The hours ahead are already yours, and nobody charges you to take them back.
+Paul, an early Christian leader, wrote a letter to the church in the city of Ephesus. He told them to be "redeeming the time, because the days are evil." He meant: make the most of every hour. To redeem a thing is to buy it back, like a man getting his watch back from the pawn shop. You've been pawning whole evenings and getting a few seconds back for each. Stop pawning them, and the ones ahead stay yours. That part costs nothing.
 
 ![](images/illustrations/time-buying-back-the-watch.png){.illustration width=80%}
 

@@ -1,5 +1,11 @@
 # What Am I Giving Up? {#what-am-i-giving-up}
 
+<!-- 2026-12-06 five-star run: Round 1. 'The rash doesn't flare up' fought the canon (he bangs for a while after the No); now 'may itch for a while. Then it fades', and the cream story says the same. Doubled 'patch shrink' line cut. One widening line in 'What the rash is' (a video, a dating app, a stranger's photos, an old scene). 'it comes home' hedged to 'can come home'. The single man's stand-in line names the habit and no longer reads as a verdict on him. -->
+
+<!-- 2026-12-06 five-star run: Round 2. One tangled line untangled: 'spending alone what was meant for you both.' -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). 'edgy' now 'restless'; 'Be straight' now 'Be honest'. -->
+
 *I'd be giving up the one thing that's mine. I'll miss it.*
 
 ## The itch and the cream {-}
@@ -14,19 +20,19 @@ Then one day you read that the cause has been found. The cream doesn't cure the 
 
 Would you use the cream again?
 
-Would you need willpower to leave the tube in the drawer? Would you count the days? You might be nervous the first week, in case the article was wrong. Then you'd see the patch shrinking. You'd watch the patch shrink, and by the second month you'd stop checking.
+Would you need willpower to leave the tube in the drawer? Would you count the days? You might be nervous the first week, in case the article was wrong, and the patch might still itch. Then you'd watch it shrink, and by the second month you'd stop checking.
 
 Now ask the question. When you throw that tube away, what are you giving up?
 
 ## What the rash is {-}
 
-The rash isn't the guilt, the bleary mornings or the distance from your wife. Those are extras. The rash is the itch itself, that edgy, hollow feeling that says *I need it*. It's the Little Monster's banging, felt from the inside.
+The rash isn't the guilt, the bleary mornings or the distance from your wife. Those are extras. The rash is the itch itself, that restless, hollow feeling that says *I need it*. It's the Little Monster's banging, felt from the inside. It's the same itch whether it sends you to a video, a dating app, a stranger's photos or an old scene in your head.
 
 Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the itch on top of it.
 
 **THE CREAM DOESN'T CURE THE ITCH. IT FEEDS IT.**
 
-You've got the proof in your own years. Year by year you get less out of it and want it more. When you stop, the rash doesn't flare up. It fades.
+You've got the proof in your own years. Year by year you get less out of it and want it more. When you stop, the rash may itch for a while. Then it fades.
 
 ## Who's asking {-}
 
@@ -38,15 +44,15 @@ The words started with the Liar, in your voice. You've signed the Liar's line so
 
 ## "But I'd be giving up sex" {-}
 
-No. If you're married, the habit has been spending, alone, what was meant for the two of you. Stop, and it comes home.
+No. If you're married, the habit has been spending alone what was meant for you both. Stop, and it can come home.
 
 ![](images/illustrations/giving-up-get-it-back.png){.illustration width=80%}
 
-"But I'm single. It's all I've got." Then it's a stand-in. Every night it takes the edge off the loneliness that might have sent you looking for a wife.
+"But I'm single. It's all I've got." Then the habit is a stand-in, and a poor one. It takes the edge off the very loneliness that might have sent you out to find real friends, and maybe a wife.
 
 ## "I'll miss it" {-}
 
-Be straight about the one thing you might miss. It's those few seconds. They feel good.
+Be honest about the one thing you might miss. It's those few seconds. They feel good.
 
 Much of that good feeling is relief. That's the cream going on. What's left is a few seconds, and you pay for them before and after.
 

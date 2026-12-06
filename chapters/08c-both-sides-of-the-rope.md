@@ -1,6 +1,14 @@
 # Both Sides of the Rope {#both-sides-of-the-rope}
 
+<!-- 2026-12-06 five-star run: Round 1. Opens on one man and the app he deletes and reinstalls (a person first, and the range widened). 'Both ends of the rope' said plainly for the ear. 'Statistics' dropped (the book cut them). 'Most men' now 'Many men'. The shadow jolt widened to hookup apps. David's double 'hid' fixed and his secret restated in place. Grace before the telling. 'Performing for nobody' cut. -->
+
+<!-- 2026-12-06 five-star run: Round 2. 'Most of that... The rest is fear too' rewritten so the logic holds and matches 'much of that' elsewhere. A person put into the warnings paragraph (the noon video, back on the phone by ten). 'Never started' line, 'describe a shadow', shadow jolt widened (a woman he's been messaging). Restating 'drop the picture of the tug-of-war' cut. -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). 'It's fear' now 'A good part of it is fear'; 'so much as' line split for the ear. -->
+
 *Half of me wants out. Half of me loves it.*
+
+A man deletes the app on Sunday and puts it back on Tuesday. Half of him wanted it gone.
 
 Here's why no warning ever made you stop. You're picturing the wrong fight.
 
@@ -8,47 +16,45 @@ You picture a tug-of-war, two teams hauling on one rope. One team is fear. "It's
 
 Look at that second team again. Who told you it was pleasure? The Liar, from under the window, in a voice like yours.
 
-A few seconds of it feels like pleasure, and most of that is the Little Monster going quiet. The rest is fear too. It's the fear of the evening without it, the bad day without it, the life without it. You don't enjoy the habit so much as feel the itch without it.
+A few seconds of it feels like pleasure. Much of that is the Little Monster going quiet. And the wanting that sends you up the stairs isn't pleasure at all. A good part of it is fear: of the evening without it, the bad day without it, the life without it. Mostly, you don't enjoy the habit. You feel the itch when it's missing.
 
-The man who never started has empty evenings and bad days too. He doesn't have this itch on top of them. The habit doesn't soothe that itch. It makes it. Check it yourself. In the minutes before you climb the stairs, are you calm, or itchy?
+A man who never started still has empty evenings and bad days. But he doesn't have this itch on top of them. The habit doesn't soothe that itch. It makes it. Check it yourself. In the minutes before you climb the stairs, are you calm, or itchy?
 
 ![](images/illustrations/rope-fear-on-both-teams.png){.illustration width=80%}
 
 ## Why the warnings never worked {-}
 
-Now you can see what a scary warning does. It adds fear to a man who's already afraid on both ends of the rope. And a frightened man reaches for his comfort. You know what yours is.
+Think of a man who watches a scary video about this at noon. By ten he's back on the phone. The video added fear to a man who was already afraid of the habit and afraid of life without it. And a frightened man reaches for his comfort. You know what yours is.
 
-So the sermon, the statistics and the horror story all end the same way. The man goes upstairs.
+So the sermon and the horror story end the same way. The man goes upstairs.
 
 The list of costs in this book wasn't meant to scare you. Some lines stung, but none was a threat about someday. It was a receipt. It showed what you're already paying for those few seconds.
 
 ## The shadow {-}
 
-Fear on both ends of the rope leaves a shadow. You'll be glad to lose it.
+Fear on both teams leaves a shadow. You'll be glad to lose it.
 
-Most men with this habit carry a shadow at the back of the mind. Most days a man doesn't look at it. He jokes and works and plays with his kids. The shadow goes wherever he goes.
+Many men with this habit describe a shadow at the back of the mind. Most days a man doesn't look at it. He jokes and works and plays with his kids. The shadow goes wherever he goes.
 
 ![](images/illustrations/rope-the-shadow.png){.illustration width=80%}
 
-It's the jolt when the talk turns to porn. It's the half second of dread when someone borrows his phone. It's the low hum of unease at bedtime, which he's always blamed on the day.
+It's the jolt when the talk turns to porn or hookup apps, or someone mentions a woman he's been messaging. It's the half second of dread when someone borrows his phone. It's the low hum of unease at bedtime, which he's always blamed on the day.
 
 Often the day didn't cause it.
 
-King David, who once hid his sin with another man's wife, knew it well. He hid his own sin for a long while. A psalm credited to him, one of the Bible's songs, is often tied to that cover-up. It says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long."
+King David knew it well. He took another man's wife, had the man killed and hid it for a long while. A psalm credited to him, one of the Bible's songs, is often tied to that cover-up. It says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long."
 
 Then the psalm says what lifted it. "I acknowledged my sin to you. I didn't hide my iniquity." And God, he wrote, "forgave the iniquity of my sin." Iniquity is an old word for wrongdoing.
 
-The guilt goes that way for you. You tell God the truth, and he forgives. The hiding goes when you tell the truth.
+Guilt can leave you the same way. God is already willing to forgive. You tell him the truth, and he does. The hiding goes when you tell the truth.
 
 If you don't pray, that second half still holds. A shadow needs something hidden. Stop, and there's nothing left to hide. It has nowhere to stand.
 
 ## One afternoon {-}
 
-So drop the picture of the tug-of-war. There's no good team on the other end. There's fear, and a few seconds, and a Little Monster banging on the floor.
+There's no good team on the other end of that rope. There's fear, and a few seconds, and a Little Monster banging on the floor.
 
 When that's seen, the rope goes slack. Nobody is pulling.
-
-And you're done with the whole silly business of performing for nobody.
 
 The best part is the one you won't see arrive. One ordinary afternoon you'll realize the shadow is gone, and has been for days. Nothing to hide. Nothing to dread.
 
