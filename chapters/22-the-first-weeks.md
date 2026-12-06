@@ -34,6 +34,8 @@ The leftover itch is what the banging shrinks to once the pest is out of the hou
 
 It doesn't hurt. Some days it's louder than others, and louder is still only an itch. The Little Monster gives up like a toddler at bedtime. He's loud, then whiny, then quiet.
 
+![](images/illustrations/first-weeks-loud-whiny-quiet.png){.illustration width=80%}
+
 Men who quit by gritting their teeth get through this part too. The itch isn't what brings them down. The cues do.
 
 ## The old bell {-}

@@ -40,6 +40,8 @@ This part is for you, whether you're married to him or not. It isn't about how t
 
 **Get support of your own.** Two people were hurt here, and only one of them did it. Find someone wise who's yours and not his: a friend who can keep a confidence, a pastor, a counselor. Some counselors work especially with wives after a discovery like this. They call it betrayal trauma. Ask for that by name. Seeing a counselor together can help too, when you're ready and only if you're safe.
 
+![](images/illustrations/wife-coffee-with-a-friend.png){.illustration width=80%}
+
 **Know when it's bigger than a book.** There may have been an affair, years of lying, anger turned on you, pressure in the bedroom, or something illegal. You may be afraid. Any of that is beyond a book. If you're in danger now, call your local emergency number. Tell someone you trust and get help. If anyone else was involved, see a doctor and ask to be tested. Getting help isn't disloyalty. Your safety and your children's come before his recovery.
 
 Many marriages do come through this. Take all the time you need. In time you may want to understand what had hold of him. This book calls the craving the Little Monster, a scrawny pest upstairs who bangs for his dinner. It calls the voice that excused it the Liar, a slob under the window who does the talking. The man beside you carried the plate. Read this book yourself, for your own sake. It may answer what you've been asking yourself at night.

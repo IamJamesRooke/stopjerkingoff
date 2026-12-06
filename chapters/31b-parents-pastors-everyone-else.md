@@ -28,6 +28,8 @@ Fathers, a few suggestions.
 - **Warn him about the stranger who asks for a picture.** A stranger pretending to be a pretty girl may write to your son and ask for a picture. If he sends one, the so-called girl turns out to be a criminal who demands money and threatens to show it to everyone the boy knows. In 2024 the FBI reported at least twelve thousand six hundred young victims in about a year and a half, most of them boys of fourteen to seventeen. Some, ashamed and cornered, took their own lives. A boy who knows the trick in advance is far harder to catch, so tell him before it happens. And tell him that if it ever does, he can come straight to you and he won't be shamed.
 - **When he's old enough, give him this book.** You're the judge of when.
 
+![](images/illustrations/parents-hook-in-the-phone.png){.illustration width=80%}
+
 If you're a mother raising a son without his father, you can say most of this yourself, and the awkward minute is worth it. If you can't, find a man you trust, a grandfather or uncle or youth leader, and ask him to.
 
 Daughters are caught in this too. Nearly all of it holds for a daughter, and her mother may be the one to say it.

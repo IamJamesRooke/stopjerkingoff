@@ -34,6 +34,8 @@ In 2020 a New York Times report found videos of rape and of underage girls on on
 
 Ordinary men watched those videos. Few of them thought they were watching a crime. But the man who watches isn't a bystander. He's the customer. The video was made to be sold to him, and his visits are part of the reason the next one gets made.
 
+![](images/illustrations/mirror-the-customer.png){.illustration width=80%}
+
 ## "But she wants to be there" {-}
 
 Say you know she's willing. She smiles, she signed the papers, she says she loves it. Fine. Follow it through.
