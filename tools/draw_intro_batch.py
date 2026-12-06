@@ -74,16 +74,20 @@ def draw(OUT):
     # 4. The Easy Method: the Liar's lies on a long list, crossed out one at a time, plenty still to go
     s=floor(head(W,H,"#7FD8BE"))
     lies=["It feels good.","I've earned it.","I could stop any time.","Nobody gets hurt.","Just once.","It's only in my head.","It relaxes me.","I'll be sorry in the morning."]
-    s+='<path d="M210,40 L560,40 L560,370 C560,394 530,396 510,380 L510,404 C470,420 410,410 380,404 L220,404 C210,404 210,394 210,380 Z" fill="#fff" stroke-width="4"/>'
-    s+='<path d="M510,380 C530,396 560,394 560,370 C550,356 510,360 510,380 Z" fill="#E8E2D0" stroke-width="3"/>'
+    from PIL import ImageFont
+    import glob as _g
+    _f=ImageFont.truetype(_g.glob("/usr/share/fonts/**/LiberationSans-Bold.ttf",recursive=True)[0],27)
+    s+='<path d="M196,28 L604,28 L604,374 C604,398 574,400 554,384 L554,412 C514,424 454,416 424,410 L206,410 C196,410 196,400 196,386 Z" fill="#fff" stroke-width="4"/>'
+    s+='<path d="M554,384 C574,400 604,398 604,374 C594,360 554,364 554,384 Z" fill="#E8E2D0" stroke-width="3"/>'
     for i,l in enumerate(lies):
-        y=80+i*36
-        s+=txt(234,y,l,19,anchor="start")
-        if i<3: s+=f'<path d="M226,{y-6} Q{320+i*10},{y-14} {236+len(l)*10.6},{y-8}" stroke="#FF3B30" stroke-width="5"/>'
-        if i==3: s+=f'<path d="M226,{y-6} Q262,{y-12} 296,{y-8}" stroke="#FF3B30" stroke-width="5"/>'
-    s+=person(130,170,0.9,"#FF8C42","happy",legs_=((-4,0,-18,86),(14,0,32,86)),arms=((14,44,150,10),(-14,44,-34,120)))
-    s+='<path d="M292,182 L330,140 L342,150 L302,192 Z" fill="#FF3B30" stroke-width="3"/><path d="M292,182 L288,196 L302,192 Z" fill="#141414" stroke-width="2"/>'
-    s+=soy(620,410,0.85,"sulk","down",crumb=True)
+        y=70+i*42
+        s+=txt(214,y,l,27,anchor="start")
+        w=_f.getlength(l)
+        if i<3: s+=f'<path d="M206,{y-9} Q{214+w/2},{y-18} {222+w},{y-11}" stroke="#FF3B30" stroke-width="5"/>'
+        if i==3: s+=f'<path d="M206,{y-9} Q250,{y-15} 296,{y-11}" stroke="#FF3B30" stroke-width="5"/>'
+    s+=person(110,186,0.9,"#FF8C42","happy",legs_=((-4,0,-18,86),(14,0,32,86)),arms=((14,44,169,-58),(-14,44,-34,120)))
+    s+='<path d="M294,176 L258,138 L268,128 L304,166 Z" fill="#FF3B30" stroke-width="3"/><path d="M294,176 L308,182 L304,166 Z" fill="#141414" stroke-width="2"/>'
+    s+=soy(642,410,0.6,"sulk","down",crumb=True)
     save(OUT,"easy-method-lies-crossed-out",s)
 
     # 5. Who Is Telling You This: a man with a hand-drawn map leads another man through a minefield
@@ -106,8 +110,8 @@ def draw(OUT):
     s+='<path d="M80,376 Q210,346 340,380 Q470,346 600,376 L600,392 Q470,362 340,396 Q210,362 80,392 Z" fill="#9C6B3C" stroke-width="4"/>'
     for i in range(9): s+=f'<line x1="110" y1="{130+i*26}" x2="{310-(i%3)*30}" y2="{130+i*26}" stroke="#C9C9C9" stroke-width="4"/>'
     for i,l in enumerate(["There is","therefore now","no condemnation","to those who are","in Christ Jesus."]):
-        s+=txt(470,150+i*36,l,24)
-    s+=txt(470,346,"Romans 8:1",18,col="#7B3FBF")
+        s+=txt(470,140+i*40,l,28)
+    s+=txt(470,352,"Romans 8:1",28,col="#7B3FBF")
     s+='<path d="M60,410 L96,398 L104,420 L70,428 Z M610,408 L640,394 L650,416 L620,426 Z M560,420 L590,412 L594,428 Z" fill="#DDD" stroke-width="3"/>'
     save(OUT,"who-romans-8-1",s)
 
