@@ -52,7 +52,7 @@ Paul wrote a line about that. "All things, when they are reproved, are revealed 
 
 Carry it into the light one piece at a time, and it shrinks.
 
-Doug Weiss is an American therapist who was stuck in this habit as a young man. His rule fits in one sentence: "Masturbation is a secret and as long as it stays a secret, you will probably not get better." He says his own way out began the day he told his roommate at school.
+Doug Weiss is an American therapist who was stuck in this habit as a young man. His rule fits in one sentence: as long as the habit stays a secret, a man will probably not get better. He says his own way out began the day he told his roommate at school.
 
 ## Who needs to know {-}
 
@@ -133,3 +133,5 @@ Men walk out into the light every day. The bolt was always on the inside.
 <!-- 2026-12-04 MOVING WINDOW 40 (ten readers): the opening answers the last chapter's hook (the secret, more than desire, fed the pest); the concealment checklist cut to 'Every hiding place, twice'; 'sentry ... pulls that shift' made plain ('stands guard'); 'can't be fully known' (said in All In) cut; 'reprove' glossed as 'expose'; the God claim framed ('The Bible says'); 'your No' defined at first use; the 27-word friend sentence split; 'cop' and 'did you or didn't you' softened; 'within weeks, not years'; 'That hurt is real, and hurt can heal'; idioms (dump in her lap, splinter) made plain; 'good news' (clashed with 'giving news') became 'a prize'; health risk now sends him to a doctor; 'Mostly it isn't one' (dismissed conscience) became 'Some of it may be'; the Liar named as author of 'Nobody can ever know'. Weiss quotes kept (source below). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): opening now names the secret first ('It started with a secret.'), picking up All In's new last line; 'paid for already' cut (grace line kept); 'Here's' opener, 'plain' x2 and one list item thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 FACT CHECK (final-polish/FACT-CHECK.md): the Weiss line came from YouTube auto-captions (Vmlk6YdWLuY) and couldn't be confirmed against a transcript, so it is now a paraphrase, not a quotation. Confirm by ear before restoring quote marks. -->
