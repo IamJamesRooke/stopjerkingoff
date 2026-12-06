@@ -24,7 +24,7 @@ for line in src.read_text(encoding="utf-8").splitlines():
     e = html.escape(new, quote=True)
     (book / old).write_text(f"""<!DOCTYPE html>
 <html lang="en-US"><head><meta charset="utf-8">
-<title>Moved | Stop Jerking Off</title>
+<title>Moved | The Liar and the Little Monster</title>
 <meta name="robots" content="noindex">
 <link rel="canonical" href="{SITE}{e}">
 <meta http-equiv="refresh" content="0; url={e}">

@@ -76,15 +76,21 @@ def art():
     b+=''.join(curl(x,y,r) for x,y,r in [(860,2290,20),(810,2335,-30),(770,2385,60),(845,2380,-10),(730,2440,15),(900,2320,80)])
     return b
 svg=head(W,H,"url(#sky)").replace('rx="28"','rx="0"',1).replace('<g filter="url(#r)"',PAPER+'<g filter="url(#r)"',1)+art()+TAIL
-SUB_LINES=["Kick Lust","Out of Your Life","For Good"]
-html=f'''<!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Literata:ital,opsz,wght@1,7..72,500;1,7..72,600&family=Inter:wght@700;800&display=block" rel="stylesheet"><style>
+# Title: The Liar and the Little Monster (2026-12-06). The two names carry the characters' colors.
+FONTS='<link href="https://fonts.googleapis.com/css2?family=Anton&family=Literata:ital,opsz,wght@0,7..72,500;1,7..72,500;1,7..72,600;1,7..72,700&family=Inter:wght@500;700;800&display=block" rel="stylesheet">'
+def front(colored):
+    liar='<span style="color:#FF5A4E">Liar</span>' if colored else 'Liar'
+    mon='<span style="color:#A8DE4A">Little Monster</span>' if colored else 'Little Monster'
+    return f'''<!doctype html><html><head><meta charset="utf-8">{FONTS}<style>
 html,body{{margin:0}}body{{width:{W}px;height:{H}px;position:relative;overflow:hidden;background:#121937}}
 .art{{position:absolute;inset:0}}
-h1{{position:absolute;top:150px;left:0;right:0;margin:0;text-align:center;font:400 300px/.9 Anton,sans-serif;letter-spacing:.012em;color:#FFF7E8;text-transform:uppercase;text-shadow:0 6px 0 rgba(0,0,0,.28)}}
-.kick{{position:absolute;top:790px;left:0;right:0;text-align:center;font:800 54px Inter,sans-serif;letter-spacing:.32em;padding-left:.32em;color:{Y}}}
-.rule{{position:absolute;top:878px;left:50%;width:120px;margin-left:-60px;height:5px;background:{Y};border-radius:3px}}
-.sub{{position:absolute;top:905px;left:0;right:0;text-align:center;font:italic 700 104px/1.04 Literata,serif;color:#FFF7E8}}
+h1{{position:absolute;top:110px;left:0;right:0;margin:0;text-align:center;color:#FFF7E8;text-transform:uppercase;text-shadow:0 6px 0 rgba(0,0,0,.28)}}
+h1 .a{{display:block;font:400 290px/.9 Anton,sans-serif;letter-spacing:.012em}}
+h1 .and{{display:block;font:italic 600 96px/1 Literata,serif;text-transform:none;color:{Y};margin:18px 0 22px}}
+h1 .b{{display:block;font:400 222px/.9 Anton,sans-serif;letter-spacing:.012em}}
+.kick{{position:absolute;top:812px;left:0;right:0;text-align:center;font:800 50px Inter,sans-serif;letter-spacing:.32em;padding-left:.32em;color:{Y}}}
+.rule{{position:absolute;top:892px;left:50%;width:120px;margin-left:-60px;height:5px;background:{Y};border-radius:3px}}
+.sub{{position:absolute;top:915px;left:0;right:0;text-align:center;font:italic 700 96px/1.04 Literata,serif;color:#FFF7E8}}
 </style></head><body><div class="art">{svg}</div>
-<h1>Stop<br>Jerking Off</h1><div class="kick">THE EASY PEASY WAY TO</div><div class="rule"></div><div class="sub">{"<br>".join(SUB_LINES)}</div></body></html>'''
-if __name__=='__main__': open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'cover.html'),'w').write(html)
+<h1><span class="a">The {liar}</span><span class="and">and the</span><span class="b">{mon}</span></h1><div class="kick">THE LAZY WAY TO</div><div class="rule"></div><div class="sub">Kick Lust<br>Out of Your Life<br>For Good</div></body></html>'''
+open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'cover.html'),'w').write(front(True))

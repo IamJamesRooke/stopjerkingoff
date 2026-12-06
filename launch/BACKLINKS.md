@@ -1,4 +1,4 @@
-# Backlinks Kit: *Stop Jerking Off*
+# Backlinks Kit: *The Liar and the Little Monster*
 
 Ready-to-paste copy for getting links to **https://stopjerkingoff.com** from other sites. Everything is a draft and nothing has been posted. As with the [Launch Kit](LAUNCH-KIT.md), post as **the Stop Jerking Off book** (it has no author name) and use the book email for every account, never your personal name, photo or email.
 
@@ -91,7 +91,7 @@ Tip: when a site asks for "canonical URL" or "originally published at", give the
 
 ## 3. Copy you'll reuse everywhere
 
-**Name:** Stop Jerking Off: The Easy Peasy Way to Conquer Lust
+**Name:** The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good
 
 **Display name:** Stop Jerking Off (no author name; the book is anonymous)
 
@@ -146,7 +146,7 @@ Linktree (https://linktr.ee), Carrd (https://carrd.co, free tier allows 3 sites)
 4. Source on GitHub → https://github.com/IamJamesRooke/stopjerkingoff
 5. (Later) Medium, Substack, the audiobook
 
-Carrd headline if you use it: **Stop Jerking Off** / subhead: the **tagline** / button: "Read it free".
+Carrd headline if you use it: **The Liar and the Little Monster** / subhead: the **tagline** / button: "Read it free".
 
 ### 4.4 Medium and Substack (fit)
 
@@ -180,7 +180,7 @@ dev.to's rules allow posts about your own projects when they're useful to develo
 2. New → Dataset, name `stop-jerking-off-book`, license `cc-by-sa-4.0`, public.
 3. Upload `full-draft.md` (or the built EPUB) once the text is final.
 4. Dataset card:
-   > # Stop Jerking Off: The Easy Peasy Way to Conquer Lust
+   > # The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good
    > The full text of a free book that helps men stop masturbating, quit porn and conquer lust without willpower or shame. A Christian successor to EasyPeasy. Read the formatted book at https://stopjerkingoff.com.
    > License: CC BY-SA 4.0. Quoted testimonies belong to their authors and are not covered by the license. Source: https://github.com/IamJamesRooke/stopjerkingoff
 
@@ -266,4 +266,4 @@ The domain. Everything else is free.
 
 ### The book
 
-The book is [Stop Jerking Off: The Easy Peasy Way to Conquer Lust](https://stopjerkingoff.com), a free, Christian self-help book for men who want to quit porn and masturbation, in the style of EasyPeasy. The source and build files are on [GitHub](https://github.com/IamJamesRooke/stopjerkingoff) under CC BY-SA (text) and GPLv3 (build code), so feel free to borrow the setup for your own book.
+The book is [The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good](https://stopjerkingoff.com), a free, Christian self-help book for men who want to quit porn and masturbation, in the style of EasyPeasy. The source and build files are on [GitHub](https://github.com/IamJamesRooke/stopjerkingoff) under CC BY-SA (text) and GPLv3 (build code), so feel free to borrow the setup for your own book.

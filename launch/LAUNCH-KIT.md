@@ -1,4 +1,4 @@
-# Launch Kit: *Stop Jerking Off*
+# Launch Kit: *The Liar and the Little Monster*
 
 Everything here is a **draft**. Nothing has been posted anywhere. Post as **the Stop Jerking Off book** only. The book is anonymous: there is no author name. Never use a personal name, photo or account.
 
@@ -55,7 +55,7 @@ The book is free, honest and useful, so the job isn't "marketing". It's putting 
 1. **Book email.** Create a mailbox on the domain, e.g. `hello@stopjerkingoff.com`, in Hostinger (Emails section). Use it for every account below and for the outreach emails. Templates below say `[book email]`.
 2. **The book's accounts.** Reddit (`u/StopJerkingOffBook` or similar), X, and optionally TikTok/YouTube/Instagram under the same handle, all signed up with the book email. Don't link them to your personal phone contacts or Facebook.
 3. **Profile text** (use everywhere):
-   > Writer of *Stop Jerking Off*, a free book that helps men quit masturbation without willpower or shame. A spiritual successor to EasyPeasy. Free forever: stopjerkingoff.com
+   > Writer of *The Liar and the Little Monster*, a free book that helps men quit masturbation without willpower or shame. A spiritual successor to EasyPeasy. Free forever: stopjerkingoff.com
 4. **Contact route in the book.** Add one line to `attribution.Rmd` under "please say so": "Write to [book email]."
 5. **Facebook** has no real option for an account in the book's name. Either share from your own profile as "a free book I found helpful" (doesn't reveal authorship), or create a Facebook Page for the book, which can be run without your name showing.
 6. **LinkedIn:** skip it. It only works under your real name, and the topic doesn't fit the platform.
@@ -98,7 +98,7 @@ Platform note: Instagram, TikTok and YouTube Shorts can down-rank posts that say
 >
 > A lot of us quit porn and thought we'd won. But the habit underneath (the late nights, the shower, the memories) didn't go anywhere. For Christian men it comes with a weight of shame and broken promises to God.
 >
-> There's a free book called *Stop Jerking Off: The Easy Peasy Way to Kick Lust Out of Your Life for Good*. It follows the method of EasyPeasy, the free book that's helped huge numbers of men quit porn, and applies it to masturbation and lust. It calls it sin honestly, and then it pairs that with grace instead of grit. No streaks, no willpower, no shaming.
+> There's a free book called *The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good*. It follows the method of EasyPeasy, the free book that's helped huge numbers of men quit porn, and applies it to masturbation and lust. It calls it sin honestly, and then it pairs that with grace instead of grit. No streaks, no willpower, no shaming.
 >
 > It's completely free to read or download: https://stopjerkingoff.com
 >
@@ -143,7 +143,7 @@ Format that works with no face: text on screen over plain B-roll (walking, a roa
 > Day 47. Reset. Again.
 > A streak counter tells your brain you're giving something up and holding your breath until you can't.
 > Men who actually get free don't count. They stop wanting it, because they see it gave them nothing.
-> That's the whole idea of a free book called Stop Jerking Off. Link in bio.
+> That's the whole idea of a free book called The Liar and the Little Monster. Link in bio.
 
 **Script 3: "Don't stop yet"**
 > The strangest advice for quitting: don't stop yet.
@@ -169,13 +169,13 @@ A 10–15 minute narrated "the first chapter" video or the full audiobook (plann
 ### 3.6 Men's and church group chats (WhatsApp, Signal, text)
 
 **For a chat of friends:**
-> Guys, something a bit personal but I think it matters. There's a free book out called *Stop Jerking Off*. It's a Christian follow-up to EasyPeasy (the quit-porn book) and it's about getting free from masturbation and lust without the usual willpower and shame cycle. I've been reading it and it's solid. stopjerkingoff.com. No pressure, just passing it on in case it's useful to anyone, or to someone you know.
+> Guys, something a bit personal but I think it matters. There's a free book out called *The Liar and the Little Monster*. It's a Christian follow-up to EasyPeasy (the quit-porn book) and it's about getting free from masturbation and lust without the usual willpower and shame cycle. I've been reading it and it's solid. stopjerkingoff.com. No pressure, just passing it on in case it's useful to anyone, or to someone you know.
 
 **For a men's group / Bible study chat:**
 > Brothers, sharing a free resource for anyone fighting the battle with lust. It's a book on conquering lust (masturbation, porn and the rest), built on Scripture (Matt 5:28, Rom 6:14) and grace rather than grit, written in the style of EasyPeasy. Free online or as PDF/EPUB, no signup: stopjerkingoff.com. Could be worth reading together, or just quietly on your own.
 
 **For your pastor or a group leader:**
-> Pastor, I wanted to pass on a free book that could help the men in our church: *Stop Jerking Off: The Easy Peasy Way to Kick Lust Out of Your Life for Good* (stopjerkingoff.com). It calls the habit sin honestly and leans hard on grace, without the shame spiral. Chapter 30 is written for pastors, parents and wives on how to help. I'd value your opinion on it.
+> Pastor, I wanted to pass on a free book that could help the men in our church: *The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good* (stopjerkingoff.com). It calls the habit sin honestly and leans hard on grace, without the shame spiral. Chapter 30 is written for pastors, parents and wives on how to help. I'd value your opinion on it.
 
 (These are written so you can send them as a reader. You don't have to say you wrote it.)
 
@@ -205,7 +205,7 @@ A 10–15 minute narrated "the first chapter" video or the full audiobook (plann
 >
 > Hi mods,
 >
-> I've written a free book, *Stop Jerking Off: The Easy Peasy Way to Kick Lust Out of Your Life for Good* (stopjerkingoff.com). It's a spiritual successor to EasyPeasy that applies the same method to masturbation and lust. It's free to read and download, has no signup, ads, course or donation ask, and is released under CC BY-SA 4.0, the same licence as EasyPeasy.
+> I've written a free book, *The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good* (stopjerkingoff.com). It's a spiritual successor to EasyPeasy that applies the same method to masturbation and lust. It's free to read and download, has no signup, ads, course or donation ask, and is released under CC BY-SA 4.0, the same licence as EasyPeasy.
 >
 > Would you be OK with me making one post about it here? I'm happy to follow any format you prefer, or to skip posting if it doesn't fit the sub.
 >
@@ -280,7 +280,7 @@ Short, respectful, and asks for nothing they have to do. Send from `[book email]
 >
 > Hi [name],
 >
-> I wanted to let you know that [your video "TITLE" / your article "TITLE"] is quoted briefly in a free book I've written, *Stop Jerking Off: The Easy Peasy Way to Kick Lust Out of Your Life for Good*. [One sentence on how it's used, e.g. "Your advice on noticing an urge and doing nothing with it shaped the chapter on the first weeks."]
+> I wanted to let you know that [your video "TITLE" / your article "TITLE"] is quoted briefly in a free book I've written, *The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good*. [One sentence on how it's used, e.g. "Your advice on noticing an urge and doing nothing with it shaped the chapter on the first weeks."]
 >
 > The book is completely free (no ads, signup or sales), released under CC BY-SA, and you're credited by name on the Attribution page and in the Further Reading list: https://stopjerkingoff.com/attribution.html. It doesn't claim you endorse it.
 >
@@ -385,7 +385,7 @@ Pitch as the book, not as a person (audio-only shows suit an anonymous guest). V
 >
 > Hi [name],
 >
-> I'm writing on behalf of *Stop Jerking Off: The Easy Peasy Way to Kick Lust Out of Your Life for Good*, a free book for men who've tried to stop and keep failing. It's a spiritual successor to EasyPeasy, the free book many men have used to quit porn, and applies the same approach to masturbation and lust on a Christian foundation.
+> I'm writing on behalf of *The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good*, a free book for men who've tried to stop and keep failing. It's a spiritual successor to EasyPeasy, the free book many men have used to quit porn, and applies the same approach to masturbation and lust on a Christian foundation.
 >
 > What makes it different:
 > - It calls the habit sin plainly, and then leans on grace (Rom 8:1, 6:14) rather than shame or white-knuckle willpower.
