@@ -79,7 +79,7 @@ def make_cards(book, root):
         return 0
     outdir = book / "images" / "cards"
     outdir.mkdir(parents=True, exist_ok=True)
-    site = "https://stopjerkingoff.com/"
+    site = "https://nomoremonster.com/"
     n = 0
     for f in sorted(book.glob("*.html")):
         s = f.read_text(encoding="utf-8")

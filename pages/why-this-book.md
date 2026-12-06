@@ -8,7 +8,7 @@ Some of them are still doing it to memories. Some have moved the whole thing int
 
 And there is a third room. Plenty of men who never touch porn still let lust make their decisions about women. They chase the wrong one, stay with the wrong one, or wreck a marriage over one. They are thinking with the wrong head.
 
-[The Liar and the Little Monster](https://stopjerkingoff.com/) was written for all of them. It is about conquering lust: the porn, the hand, and the bad decisions with women.
+[The Liar and the Little Monster](https://nomoremonster.com/) was written for all of them. It is about conquering lust: the porn, the hand, and the bad decisions with women.
 
 ## The way most men try to quit {-}
 
@@ -44,7 +44,7 @@ This isn't only about you. The people around you need good men: your wife or the
 
 ## Read it and pass it on {-}
 
-The whole book is at [stopjerkingoff.com](https://stopjerkingoff.com/), to read online or to download as a PDF or EPUB. There's no sign-up. It takes a few evenings to read. It's shared under a Creative Commons license, so you can copy it and pass it on.
+The whole book is at [nomoremonster.com](https://nomoremonster.com/), to read online or to download as a PDF or EPUB. There's no sign-up. It takes a few evenings to read. It's shared under a Creative Commons license, so you can copy it and pass it on.
 
 This book was inspired by [EasyPeasy](https://easypeasymethod.org/). It borrows that book's structure and method, and goes further, to lust itself. Porn is fully covered here.
 
@@ -54,7 +54,7 @@ And if you're the one who's been stuck, you have nothing to lose. If you read ev
 
 And when it works, pass it on. Send the link to one man. Lust has been made normal, and most men have never heard there's an easy way out.
 
-**[Start reading](https://stopjerkingoff.com/)** · [Frequently asked questions](faq.html)
+**[Start reading](https://nomoremonster.com/)** · [Frequently asked questions](faq.html)
 
 ---
 

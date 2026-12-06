@@ -7,7 +7,7 @@ readers and search engines on at once (meta refresh, canonical link, and a scrip
 import html, sys
 from pathlib import Path
 
-SITE = "https://stopjerkingoff.com/"
+SITE = "https://nomoremonster.com/"
 book = Path(sys.argv[1] if len(sys.argv) > 1 else "_book")
 src = Path(__file__).resolve().parent.parent / "site" / "redirects.txt"
 n = 0
