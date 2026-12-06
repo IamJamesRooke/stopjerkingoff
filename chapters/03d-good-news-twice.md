@@ -24,8 +24,6 @@ A man who does it only once every two weeks can be every bit as caught as the da
 
 That doesn't make the damage small. Ask any man who's been at it for twenty years what it's taken from him. But the damage isn't permanent. You may have heard the path is worn in for life. Men walk off it every day, and grass grows back over a path nobody walks.
 
-![](images/illustrations/good-news-grass-grows-back.png){.illustration width=80%}
-
 Once you stop carrying the plate, nothing feeds the Little Monster, and he shrivels fast.
 
 It's never too late. If you've been at this for decades, or several times a day, don't lose heart. The further down it's taken you, the more you have to gain.

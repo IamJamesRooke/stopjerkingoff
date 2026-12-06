@@ -20,7 +20,7 @@ You'll say this is a bigger pleasure than a show. All right. Make it pizza night
 
 ![](images/illustrations/stop-any-time-the-shrug.png){.illustration width=80%}
 
-Many men don't shrug at this one. They hear a quick, reasonable voice. It sounds like their own. It's the Liar, throwing his voice from under the window while the Little Monster bangs upstairs.
+Many men don't shrug at this one. They hear a quick, reasonable voice. It's the Liar, talking while the Little Monster bangs upstairs.
 
 - "Sure. Just not this month. Work's brutal."
 - "What would that prove?"
@@ -54,7 +54,7 @@ Plenty of men in this trap look fine from the outside. Good job, good marriage, 
 
 ## Don't prove it {-}
 
-Don't try the month, either. Don't grit your teeth through a month to win an argument with yourself. This book asks for no vow, no streak and no cutting down while you read. A month by force proves only that you can hold your breath. If you've already stopped, though, stay stopped. Just don't turn it into a contest.
+Don't try the month, either. Don't grit your teeth through a month to win an argument with yourself. This book asks for no vow, no streak and no cutting down while you read. A month by force proves only that you can hold your breath.
 
 So what is it, this thing you can take or leave, and never leave?
 
@@ -68,7 +68,7 @@ Are they? You move to a new house, and for two days your hand slaps the wrong wa
 
 A habit like that fades in a few days. This one doesn't. You swear off it on Monday, and by Thursday you're back. So who's in charge?
 
-Jesus had a word for it. He was talking to men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave. Sin means missing the mark, falling short of what you were made for. Jesus said everyone, so he wasn't singling anybody out.
+Jesus had a word for it. He was talking to men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave. Jesus said everyone, so he wasn't singling anybody out.
 
 A slave doesn't run his own night. When his master calls, he drops whatever's in his hands and goes.
 

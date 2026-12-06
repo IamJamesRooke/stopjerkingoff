@@ -14,8 +14,6 @@ Plenty of men who've gone home with a woman for a night aren't smooth talkers at
 
 ![](images/illustrations/hookup-hunting-for-keys.png){.illustration width=80%}
 
-Not your story? Stay anyway. This night comes apart too.
-
 ## That's the trouble {-}
 
 His excuse starts with "at least." "I'm not jerking off. At least I'm with a real woman."
@@ -66,11 +64,11 @@ Listen for how fast your answer comes. If the answer was no, you knew what the n
 
 "It's only a little fun. She knew what it was." Did she? Did anybody ask her?
 
-She may have been lied to as well, and by the same Liar under the window who told you it was only a little fun. Maybe nobody told her how the morning would feel, or treated her as worth staying for.
+She may have been lied to as well, and by the same Liar who told you it was only a little fun. Maybe nobody told her how the morning would feel, or treated her as worth staying for.
 
 If you slept with her and left, you may have added to what she's still carrying.
 
-There's forgiveness for that, as there is for any wrong. Ask for it, and tell yourself the truth about those nights. Then stop adding to them.
+There's forgiveness for that, as there is for any wrong. Ask for it. Then tell yourself the truth about those nights, and stop adding to them. A wrong you've owned and turned from stops running your life, whatever you believe.
 
 ## The man who pays {-}
 
@@ -155,3 +153,5 @@ Every night in this chapter had a woman in it. You made a choice about her each 
 <!-- 2026-12-02 JAMES'S CALLS: Decision 16: the two-year couple whose answers match: 'If it is yours, love that's real can wait for the wedding, so marry her or wait.' Decision 17: 'it goes through the truth' now says what it means: he tells his wife, plainly, without graphic detail, with a counselor or pastor in the room if he can; for her sake (her marriage, her health), not to unload guilt; he answers what she asks, gets tested if there was physical contact, lets her set the pace; if it could turn dangerous, the counselor comes first. Matches The Locked Door and If You Slip. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-03 MOVING WINDOW 35 (ten readers): 'at least' explained in place; the yes argument (The Chase owns it) replaced in 'Before'; the sock joke (twice 'hunting') became 'already dressed'; the pest tied to the hit ('went quiet, and you called it closeness'); a yes to 'would you have kept her' no longer reads as a license; 'Many women are told' and 'Men like to complain' cut (speaking for women, clippable); trafficking line softened to 'Some women'; forward reference and 'everything else in this book' cut; 'register' became 'pays in person'; grace added to the wife section; closing section retitled 'Tonight' so 'her' has one owner, and 'One room is left' became 'One question'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'Stay anyway' aside cut; forgiveness line now carries a plain reason; window tag cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->

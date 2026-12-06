@@ -2,6 +2,8 @@
 
 # Let It Ring {#let-it-ring}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): R2 seams: 'The bell sets the pet off, and he starts dialing again' cut (bell = cue, telephone = pest), cues now 'set the pet off'; the Maltz credit cut (Further Reading has it); 'Tell one person' section now one line (the script lives in The Locked Door); the slip lines a clause (If You Slip owns slips); the 'you' tag in 'Too easy' cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 <!-- 2026-12-06 five-star run (bH-ch52-55, round 1): opens on the armchair, Maltz credited after (book title dropped); the chapter's lie now comes from the yard in the Liar's 'you'; the slip widened past the screen and the hand; one cue widened (the match); 'ring-already-free' drawing cut; 'Now tell them' bridged, the wife paragraph split, 'plainly' said once. -->
 
 <!-- 2026-12-06 five-star run (bH-ch52-55, round 2, final): the Liar now calls from the yard in the armchair picture; 'Now tell them' tightened (wife paragraphs merged, one repeated line cut). -->
@@ -14,8 +16,6 @@ You've said your No. Now you live as a free man. The telephone will still ring n
 
 Say you're sitting in an armchair, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate. And the Liar's back in the yard. He ran off when you said your No, but he's crept back with a fainter act, and he's still talking: "Go on, you could use one." For years you've jumped up and answered. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
 
-The telephone comes from Maxwell Maltz, a plastic surgeon who wrote a famous self-help book. He had a picture for this: a ringing telephone you don't have to answer.
-
 ![](images/illustrations/let-it-ring-armchair.png){.illustration width=80%}
 
 Two things about that.
@@ -24,13 +24,13 @@ First, the ringing has no power. It's a noise in the air, and a noise can't lift
 
 Second, not answering takes no effort. You're not wrestling the telephone. You're doing nothing, and doing it comfortably.
 
-The old cues will still ring their bell. The empty apartment. The photo in the feed. The match who texts at midnight. The hotel room on a work trip. The bad day. The bell sets the pet off, and he starts dialing again. Let it ring. It will stop, usually sooner than you'd think.
+The old cues will set the pet off. The empty apartment. The photo in the feed. The match who texts at midnight. The hotel room on a work trip. The bad day. Let it ring. It will stop, usually sooner than you'd think.
 
 You know your hour. The shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A ring you saw coming is only a ring.
 
 ## Too easy {-}
 
-Some men throw the pet out, live happily for years, and then let him back in. People assume such a man was still hooked. Not always. Stopping was so easy that he stopped taking the habit seriously. Then one evening a voice drifted in from the yard: "You're so far past this. Have one, just to prove it's dead. If it goes badly, you know the way out." He never noticed the "you". He took it for his own idea.
+Some men throw the pet out, live happily for years, and then let him back in. People assume such a man was still hooked. Not always. Stopping was so easy that he stopped taking the habit seriously. Then one evening a voice drifted in from the yard: "You're so far past this. Have one, just to prove it's dead. If it goes badly, you know the way out." He took it for his own idea.
 
 Take a man who's been off heroin for a year. He's working, sleeping through the night, laughing again. One evening he thinks, *I could do one and walk away, just to prove it.* Anyone who loved him would grab his arm.
 
@@ -50,9 +50,7 @@ So keep one answer for life, however long you've been free, and it costs no grit
 
 Say you catch yourself halfway in. You're mid-scroll, or mid-swipe, or at the screen, or replaying an old scene, and it's already begun.
 
-You don't need a fight. Hang up first. Close it, put the phone down, take your hand away, and leave the room. Give it a minute. An itch you don't scratch starts to fade on its own.
-
-And if you went all the way? That was a slip, not a plan. Your No still stands, and you don't start over. You carried one plate. Put it down, and don't carry another.
+You don't need a fight. Hang up first. Close it, put the phone down, take your hand away, and leave the room. Give it a minute. An itch you don't scratch starts to fade on its own. Even if you went all the way, your No still stands. Just don't carry another plate.
 
 ## Don't wait for the feeling {-}
 
@@ -70,11 +68,7 @@ Don't make stopping your whole story, either. The habit was a pest in the back r
 
 ![](images/illustrations/ring-drying-dish.png){.illustration width=80%}
 
-## Tell one person {-}
-
-One more thing, and it's a kind one. A free man stops hiding. Sometime in the first week or so, tell one person you trust, plainly, as news. "This had me for years. It's over. I wanted one person to know." You're not asking him to watch you.
-
-If you're married, your wife comes first, and she should hear the whole of it from you, soon. If you share a bed with a woman you haven't married, tell her today, plainly and kindly. The No is to the bed, not to her. Nobody else needs to be told, unless you've hurt them.
+One more thing, and it's a kind one. If you haven't yet, tell that one person you trust. If you're married, your wife comes first.
 
 The telephone isn't all you'll hear. Some nights a voice comes with it, and you'd swear it was your own.
 

@@ -1,6 +1,8 @@
 # Off the Diving Board {#off-the-diving-board}
 
-*How will I manage the rest of my life? I need something in its place.*
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): opening lie is only 'I need something in its place' (Now owns the lifetime fear); 'The rest of my life' section cut, its insurance lines open 'No way back'; 'The No is the cure' now 'The No is the step' (Pastor). Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
+*I need something in its place.*
 
 What keeps a man in the trap is fear of life outside it.
 
@@ -10,7 +12,7 @@ What keeps a man in the trap is fear of life outside it.
 
 ## Tonight {-}
 
-The small fear is panic. It comes when the evening stretches ahead with nobody in it. It's strongest right before the step, before you've even stopped. Nothing is banging yet. You're only afraid it will.
+That fear is mostly panic. It comes when the evening stretches ahead with nobody in it. It's strongest right before the step, before you've even stopped. Nothing is banging yet. You're only afraid it will.
 
 It's what a boy feels on his first diving board. The board is two feet above the water. From up there it looks like ten. Every instinct tells him it's a long way down.
 
@@ -24,15 +26,9 @@ One step, and the boy comes up laughing.
 
 Plenty of men have jumped before you. The water's deep enough.
 
-## The rest of my life {-}
-
-The large fear is slower. It's the worry that some day will come that you can't bear without the habit. The lonely Christmas. The months when your wife is sick. The week you lose your job.
-
-The opposite is true. The habit never carried one hard night for you. You got up with the same trouble, less sleep, and a secret on top.
-
-That fear wants insurance: a way back, and something to hold in the meantime. The Liar sells both. "Keep a way back, just in case. You'll need something to hold." Buy neither.
-
 ## No way back {-}
+
+Fear wants insurance: a way back, and something to hold in the meantime. The Liar sells both. "Keep a way back, just in case. You'll need something to hold." Buy neither.
 
 Some men stop but keep a way back. The saved folder labeled "taxes". The account they still follow "for the workouts". A private rule that says, "If it gets really bad, I'm allowed one."
 
@@ -68,7 +64,7 @@ The first is the man who bans the internet, avoids the beach, and lives as if ev
 
 The second is the dare. This man props the phone on his chest in bed to prove how strong he is.
 
-Between the two sits plain sense. Plain sense isn't the cure either. The No is the cure. This is only housekeeping, and it starts the day you say it. Charge the phone in the kitchen. You're not afraid of it. A man half asleep at two in the morning decides badly, and the nightstand is just a stupid place for it.
+Between the two sits plain sense. Plain sense isn't the step, though. The No is the step. This is only housekeeping, and it starts the day you say it. Charge the phone in the kitchen. You're not afraid of it. A man half asleep at two in the morning decides badly, and the nightstand is just a stupid place for it.
 
 ![](images/illustrations/temptation-phone-in-the-kitchen.png){.illustration width=80%}
 

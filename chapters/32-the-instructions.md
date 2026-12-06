@@ -1,5 +1,7 @@
 # The Rules in One Place {- #the-instructions}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): Rule ten no longer says 'Pass it on' (now 'Help one man off the ship'); 'Four lines to keep' now two (Romans 6:14, John 8:36), each with a spoken lead-in; 'One fear is left' kept here. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 <!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST C7/D/B1/B3): the numbered list is now 'Rule one ... Rule ten' for the ear (wording kept); 'taken the Final Step' (a chapter name) now 'said his No', and rule five's 'at the Final Step' cut; rule two drops the pastor (church outside its subject: doctor or counselor kept, with James's Decision 21 on moderation); rule nine drops 'find a church' and folds the non-believer hinge into 'And stay close to the people who make you want to be this man'; rule six drops 'in your own voice'; 'If you're not a believer, borrow them anyway' now 'Anyone can borrow them'; verse references dropped from the lead-ins (Psalm fifty-one spoken), Scripture unchanged. Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
 
 <!-- 2026-12-06 five-star run, round 2: Hebrews 4:16 comma after 'mercy' restored (WEB); rule 2 counselor clause its own sentence; rule 6 no longer repeats rule 5's No; rule 8 in two breaths with the second look added; rule 9 gains 'If grit could do it, it would have worked years ago.' -->
@@ -28,26 +30,18 @@ Here's the whole method, to carry in your pocket. Two things: stand on your No, 
 
 **Rule nine.** Stay close to God. Pray, and read the Bible. You aren't standing guard. It was never your strength that did this. If grit could do it, it would have worked years ago. You're getting to know God, who set you free. And stay close to the people who make you want to be this man.
 
-**Rule ten.** Pass it on. Think of the man you'd go back for.
+**Rule ten.** Help one man off the ship.
 
-## Four lines to keep {-}
+## Two lines to keep {-}
 
-Here are four old lines from the Bible. Learn one or two by heart. They're not for arguing with the Liar. He gets no answer. They're for you, on any ordinary day, at a red light or the sink, to remember who you belong to. Anyone can borrow them. They'll serve you better than a slogan on a coffee mug.
+Here are two old lines from the Bible. Learn them by heart. They're not for arguing with the Liar. He gets no answer. They're for you, on any ordinary day, at a red light or the sink, to remember who you belong to. Anyone can borrow them. They'll serve you better than a slogan on a coffee mug.
 
-> Paul, writing to the Christians in Rome, about sin losing its rule over you:
->
+The first is from Paul, on sin losing its rule over you. He wrote:
+
 > "For sin will not have dominion over you, for you are not under law, but under grace."
 
-> King David, praying after his worst sin, in Psalm fifty-one:
->
-> "Create in me a clean heart, O God. Renew a right spirit within me."
+The second is from Jesus, in John's Gospel. He said:
 
-> From the letter to the Hebrews, on coming to God for kindness, not a trial:
->
-> "Let's therefore draw near with boldness to the throne of grace, that we may receive mercy, and may find grace for help in time of need."
-
-> Jesus, in John's Gospel:
->
 > "If therefore the Son makes you free, you will be free indeed."
 
 That's the list. One fear is left.

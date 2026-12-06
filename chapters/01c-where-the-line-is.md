@@ -10,7 +10,7 @@
 
 *A grown man draws his own line.*
 
-You've walked the whole hall now, and looked into every room. So here's the question you've been circling. Where exactly is the line?
+You've walked the whole hall now, and looked into every room. Same pest, last room. So here's the question you've been circling. Where exactly is the line?
 
 Think about when you last redrew yours. Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging, and the Liar read you the new rule. It sounded like plain good sense.
 
@@ -69,9 +69,9 @@ You may be single, past forty, and unsure you'll ever marry. Then the line looks
 
 You may think marriage is a bad bet. It's a real bet, and it can go wrong. So can anything worth having.
 
-And if you've spent years on the wrong side of the line, so have a great many men. The line isn't a verdict on your past. It's a map, and a man can't walk out of a place until he knows where it ends. Your past can be forgiven. It was paid for before you drew your first line. And the map starts where you stand.
+And if you've spent years on the wrong side of the line, so have a great many men. The line isn't a verdict on your past. It's a map, and a man can't walk out of a place until he knows where it ends. Your past can be forgiven. The Bible says it was paid for before you drew your first line. If you don't pray, think of a friend who forgave you without making you earn it. And the map starts where you stand.
 
-If someone else is being hurt, that stops today. For the rest, don't drag yourself over to the right side tonight by force. Force only wears you out and leaves the Little Monster's room made up. A man walks away from the wrong side when he sees nothing there worth having. Keep reading. Fists won't get you there. Seeing will.
+Don't drag yourself over to the right side tonight by force. Force only wears you out and leaves the Little Monster's room made up. A man walks away from the wrong side when he sees nothing there worth having. Keep reading. Fists won't get you there. Seeing will.
 
 You drew every easier line to keep something. What did the thing you kept ever give you?
 
@@ -113,3 +113,5 @@ SOURCES: Epigraph and body quotation: Proverbs 5:15 (WEB, checked 2026-11-20). "
 <!-- 2026-12-02 PICTURE PASS: grocery list 'while he's starving' became 'hungry' (starving is what happens to the pest, painlessly; the book's trapped man is 'hungry'). -->
 
 <!-- 2026-12-03 MOVING WINDOW 36 (ten readers): 'the old liar' named as the Liar under the window; rooms now match the four lines (the fourth is the bed of the woman you love); the pet 'still fed', not 'fed in full' (canon); the test's promise is made 'out loud and in front of witnesses' (closes the private-promise loophole); 'hit' glossed as a dose; 'can leave' a flat feeling; the bridge test is three questions (the desire bullet repeated 'desire with the promise taken out' and named a tissue); 'Quiet' became 'Nothing much' from 'someone'; 'license on the door' plain; the repeated gift/hit pair cut; marriage bet line no longer dismisses men's fear; 'a great many men'; 'One thing can't wait' (third in the window) trimmed; hook no longer says 'best one in the house' (the next chapter opens on it). Proverbs 5:15 matches the WEB per three readers. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'Same pest, last room.' added near the top; forgiveness line now carries a plain reason (a friend who forgave you); generic guard 'If someone else is being hurt' cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->

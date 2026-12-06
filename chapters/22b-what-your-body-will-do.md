@@ -1,5 +1,7 @@
 # What Your Body Will Do {#what-your-body-will-do}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): 'If you've already checked' slip lines now one clause; 'Hear that you?' kept. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 <!-- 2026-12-06 five-star run (bH-ch52-55, round 1): 'seventy-six days in' (a day count) now 'a couple of months in' (same sourced quote); noticing vs. holding the look; 'Many mornings, depending on your age'; ownerless 'that' and 'His story' fixed; one sentence after 'ends his freedom' (James's Decision 20, kept) so it can't read as back to zero; 'don't test' widened past the screen and the hand; 'body-quiet-phone' drawing cut (it put the pet inside after the No); the dial guess softened. -->
 
 <!-- 2026-12-06 five-star run (bH-ch52-55, round 2, final): 'The man gets scared' and 'His body works' (pronouns clear by ear); a way back for the man who already checked; the U-turn paragraph trimmed; the morning line untangled; the bull claim hedged. -->
@@ -26,7 +28,7 @@ He doesn't know this is common, and a thought arrives that sounds like his own w
 
 ![](images/illustrations/body-he-thinks-it-broke-him.png){.illustration width=80%}
 
-The man gets scared. One night he decides to check, just to be sure everything still works. His body works. And that ends his freedom for a long time. Not because one plate wiped out his No. The Little Monster has been fed, and the man comes away sure that stopping is dangerous. A man who believes that keeps carrying the plate. If you've already checked, that was a slip, not a new start. Your No still stands. Put the plate down and carry on.
+The man gets scared. One night he decides to check, just to be sure everything still works. His body works. And that ends his freedom for a long time. Not because one plate wiped out his No. The Little Monster has been fed, and the man comes away sure that stopping is dangerous. A man who believes that keeps carrying the plate. If you've already checked, your No still stands.
 
 Watch what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. A liar doesn't need his story to stay straight. He only needs his pet fed.
 

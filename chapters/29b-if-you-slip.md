@@ -1,5 +1,7 @@
 # If You Slip {#if-you-slip}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): 'under your window' tag trimmed. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 <!-- 2026-12-06 five-star run, round 2: opens with a hand for the man who fell; repeated grace and 'gets up' lines cut; a plain reason beside 'hurts another person too'; 'Maybe' run joined; 'pretending to be discipline'. -->
 
 <!-- 2026-12-06 five-star run: grace line names 1 John and adds 'for the morning after, never a reason for tonight'; stopwatch line for the anxious man; hurdles no longer counted; 'no counter in this book' restated; slip range widened (a scroll); the two 'her' pronouns given owners; wife told 'soon, plainly and whole'; bleach restated; cow-brand simile cut; two drawings cut (falls seven rises, face forward); 'Religious men' softened. -->
@@ -44,7 +46,7 @@ Somewhere you started believing again that the habit had something in it for you
 
 Men online call it a relapse. That word turns one stupid act into an identity. What happened is smaller. You slipped.
 
-And now the Liar changes his act. He's where he's always been, out in the yard under your window. The slip was yours, not his. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old act, new line.
+And now the Liar changes his act. He's where he's always been, out in the yard. The slip was yours, not his. Yesterday that voice said once wouldn't hurt. Today it says you've ruined everything, so you may as well. Same old act, new line.
 
 ![](images/illustrations/slip-devil-changes-costume.png){.illustration width=80%}
 

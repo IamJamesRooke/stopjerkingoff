@@ -8,7 +8,7 @@
 
 *It's ten minutes.*
 
-Is it? That's the Liar's line. He wants the act to look small, so you never count the rest.
+Is it? The Liar wants the act to look small, so you never count the rest.
 
 This cost needs no doctor, no pastor and no argument about sin. It needs a clock.
 
@@ -53,13 +53,15 @@ No clock can hand back the years already spent. The Bible says God can make up f
 
 Men who've stopped report one surprise. It's how much room there suddenly is. One man wrote on a forum for men who quit. "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
 
-Paul told the church in the city of Ephesus to be "redeeming the time, because the days are evil." He meant: make the most of every hour. To redeem a thing is to buy it back, like a man getting his watch back from the pawn shop. You've been pawning whole evenings and getting a few seconds back for each. Stop pawning them, and the ones ahead stay yours. That part costs nothing.
+Paul urged his readers to be "redeeming the time, because the days are evil." He meant: make the most of every hour. To redeem a thing is to buy it back, like a man getting his watch back from the pawn shop. You've been pawning whole evenings and getting a few seconds back for each. Stop pawning them, and the ones ahead stay yours. That part costs nothing.
 
 ![](images/illustrations/time-buying-back-the-watch.png){.illustration width=80%}
 
 So do one small thing today. Pick what you'd do with that extra month. One thing. The engine in the garage, the book, the kid who wants you at his games.
 
 Promise nothing. Just pick it, and notice what it is.
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): Liar tag after the opening lie trimmed ('That's the Liar's line' cut, Liar kept as subject); Ephesus not re-named (Paul named once per letter). Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): window-and-voice tag cut to 'the Liar's line'; Paul named, not introduced; closing hand-off ('the first line on the bill', an order slip after It Costs Me Nothing) cut, so the chapter ends on its best line. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
 

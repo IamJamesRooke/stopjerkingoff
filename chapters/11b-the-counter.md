@@ -52,7 +52,7 @@ Three days ago he was listing every reason to stop. Now the reasons to start arr
 
 He gives in. Then he draws the obvious conclusion. He's weak.
 
-He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made sense to him. But he was running on false information. The Liar wrote it, the way he does for every man. The man believed it and carried the plate up to the Little Monster.
+He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made sense to him. But he was running on false information, the kind the Liar feeds every man. He believed it and carried the plate up to the Little Monster.
 
 ## The prize {-}
 
@@ -76,11 +76,11 @@ The most honest account of that match is two thousand years old. Paul was beaten
 
 Then he cries out, "Who will deliver me out of the body of this death?" He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
 
-Grit didn't end that war, even for Paul. A stronger arm never ends it. Here's what does, in one line.
+Grit didn't end that war, even for Paul. A stronger arm never ends it. Paul's answer was a person. The plain part holds for anyone, and it fits in one line.
 
 **WHAT ENDS IT IS SEEING THAT THE NIGHT HAS NOTHING IN IT.**
 
-The wish for one more night lives on a single belief, that the night has something to offer. That belief is the Liar's line. Take it away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
+The wish for one more night lives on a single belief, that the night has something to offer. Take that belief away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
 
 That's this book's one job, a chapter at a time: to show you the night has nothing in it.
 
@@ -167,5 +167,7 @@ Ask a man who quit biting his nails how many days it's been. Chances are he can'
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Part Five editor; log in editorial/devil-merge/review/r1/p5-EDIT.md. MAP: one touch added where the three excuses sit ('The devil wrote it, the same old liar who writes it for every man. The man only signed'); 'he hunts for a reason' became 'the reasons arrive'. PRONOUNS: 'When he bangs tonight' names the Little Monster; 'Watch the method at work' names the man. GUARDS: 'The Little Monster may bang a while longer. Banging isn't a will. It's noise' sits beside IT ENDS WHEN ONE OF THEM IS GONE; 'Nothing wrong with the prayer' beside the text to a friend; 'this book's one job... to show you the night has nothing in it' so the book doesn't stand where Paul put his rescuer. SCRIPTURE: Romans 7:25a (WEB) restored after 'Who will deliver me?': 'I thank God through Jesus Christ, our Lord!' (matches the wording already held in the repo; check before print). The forum line 'I do not need a why anymore' moved up to close The prize. Testosterone sentence split for the ear; the reason for the 2021 retraction is still unchecked. -->
 
 <!-- 2026-12-03 (James, for mid-book: 'You were never told you have to stop. But you may have noticed that when you fall back into that cue or bed, that thought of the monster banging and Satan whispering passed through your mind. Your choice to stop, your choice to continue. No pressure here. But be aware.'). One paragraph in 'Lose count', the middle of the book. Not quoted back to James. -->
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): Pastor fix: 'Paul's answer was a person. The plain part holds for anyone' now sits before the capitals line, so the line no longer replaces his answer. 'That belief is the Liar's line' and 'The Liar wrote it' trimmed. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Prize/cape section shrunk; cape drawing and willpower-tank drawing cut (crowded chapter, FIXLIST C5). Paul named, not introduced. Faith hinge folded; spoken lead-in before the capitals line. Two signed-line variants cut. Limit hand-off cut: ends on 'That's what free looks like.' Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->

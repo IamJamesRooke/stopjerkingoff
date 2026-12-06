@@ -1,6 +1,6 @@
 # The Back Door {#the-back-door}
 
-The Liar has a back-door line, and it sounds like you. *Fine. No porn. But the hand on its own is natural.*
+*Fine. No porn. But the hand on its own is natural.*
 
 Many men have stood here. He quits the screen, and he's pleased with himself. He keeps the hand. He locked the front door and slipped out the back.
 
@@ -52,13 +52,7 @@ And think what the hand teaches. A body learns that desire is something to get r
 
 The world calls this self-love. It's an odd kind of love that needs the door locked and so often leaves you feeling worse.
 
-## Gift or hit {-}
-
-Here's one test to keep. Ask of anything you do: is this a gift, with a person at the other end? Or is it a hit I'm taking?
-
-A gift is given to someone, and you stay. Sex was made to be that kind of gift, inside a marriage. And any gift needs someone there to receive it. A hit is taken, and you leave. The hand gives nothing to anyone. A woman on a live cam may be a real person, but you pay and then you log off. That's a hit with a price tag.
-
-![](images/illustrations/backdoor-gift-or-hit.png){.illustration width=80%}
+Ask it plainly: is this a gift, with a person at the other end, or a hit I'm taking? The hand gives nothing to anyone.
 
 No vow tonight, and no count. Just one question. Has the hand ever paid you anything but relief from its own itch?
 

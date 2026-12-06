@@ -1,6 +1,6 @@
 # Stolen Water {#stolen-water}
 
-You've heard it in your head: "I'm doing nothing wrong." It's the Liar's line.
+You've heard it in your head: "I'm doing nothing wrong."
 
 Then why the locked door? The ear listening for footsteps. The phone turned face down. The chat you delete. The app buried in a folder. The look at a woman, then a glance around to see who saw. Where does that rush come from? A man locks the bathroom door to take a shower, and gets no thrill from it. Privacy has no rush. Getting away with something does.
 

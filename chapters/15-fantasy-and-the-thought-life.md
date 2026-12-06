@@ -18,7 +18,7 @@ Your cousin's dog. A meme. A guy selling knives. A video that rolls into the nex
 
 Then her. A woman you sort of knew back in high school, posing in a bathroom mirror.
 
-Out under the window, the Liar clears his throat. *Go on. You're only looking. Looking is free.* And you know what happens next. The second look. The zoom. Then you carry the plate up to the Little Monster. Or you go to bed proud of yourself and wide awake.
+The Liar clears his throat. *Go on. You're only looking. Looking is free.* And you know what happens next. The second look. The zoom. Then you carry the plate up to the Little Monster. Or you go to bed proud of yourself and wide awake.
 
 ## Crumbs are still a meal {-}
 
@@ -58,7 +58,7 @@ That's the hunger with the mask off.
 
 ## The first look and the second {-}
 
-Jesus drew his line at the look. "Everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." In this verse he draws it at the gaze, not at any website.
+Jesus drew his line at the look, not at any website. He said a man who gazes at a woman "to lust after her" has already committed adultery in his heart.
 
 He doesn't say that seeing a beautiful woman is a sin. Noticing beauty isn't lust. The difference is in three small words, "to lust after". That's a look with a purpose. For many men it's the second look, the one you go back for.
 
@@ -151,3 +151,5 @@ You don't have to throw out the phone, but an app that keeps walking you up to y
 <!-- 2026-12-02 PICTURE PASS: 'Scraps keep him alive' became 'Scraps feed him' (he is starved, never killed). -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-06 ROUND 2 (R2-FIXLIST): Matthew 5:28 now a clause (quoted in full in The Back Door); 'Out under the window' cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->

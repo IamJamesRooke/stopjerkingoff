@@ -1,5 +1,7 @@
 # Will It Be Harder for Me? {#will-it-be-harder-for-me}
 
+<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): 'The man who leads the church' cut to three sentences; two Liar voice tags thinned; Corinth not named again (Paul only). Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
+
 <!-- 2026-12-06 five-star run: Liar's "You're the hard case" in the opening; widening via apps, swiping, second look; pull-door drawing added; thorn tightened (the Lord, plate vs thorn); 'born needing the habit'; outside-church reason; the Liar on the bad day; closing list cut. Round 2: the fifty-year-old at midnight; 'He carries the shame alone.' Log: /mnt/project-files/editorial/rest-of-book/bF-ch44-47/CHANGES.md. -->
 
 *Thirty years in. I've failed with three books already.*
@@ -8,7 +10,7 @@ No two men come to this book from the same place. One's nineteen and one's sixty
 
 ## The man who's been at it for decades {-}
 
-He's sure thirty years of the habit must be harder to break than three. He's fifty now, scrolling at midnight with his glasses pushed up on his head. The Liar's line is the one he heard at twenty.
+He's sure thirty years of the habit must be harder to break than three. He's fifty now, scrolling at midnight with his glasses pushed up on his head.
 
 It's the same. The habit gives you nothing at fifty, the same nothing it gave you at twenty. The Little Monster, the pest, is still only the size of a house cat, and the lies are the same lies. A lie seen through stays seen through. More years inside don't change the way out.
 
@@ -26,11 +28,11 @@ Look at what failed. Each time he tried to go without something he still wanted.
 
 "I've got an unusually high drive." "I've got an addictive personality." Some believers have their own version. "This is my thorn. I'll carry it to the grave."
 
-The man with the thorn is borrowing from Paul. In a letter to the church in Corinth, a city in Greece, Paul wrote of "a thorn in the flesh." He meant a lasting pain, and he never says what it was. He calls it a messenger from Satan, sent to beat on him. Paul begged the Lord three times to take it away. The Lord answered, "My grace is sufficient for you." The thorn stayed, and grace came to carry it. Nothing in the passage calls the thorn a sin he was told to keep.
+The man with the thorn is borrowing from Paul, who wrote of "a thorn in the flesh." He meant a lasting pain, and he never says what it was. He calls it a messenger from Satan, sent to beat on him. Paul begged the Lord three times to take it away. The Lord answered, "My grace is sufficient for you." The thorn stayed, and grace came to carry it. Nothing in the passage calls the thorn a sin he was told to keep.
 
 A thorn is something done to you. A plate is something you carry. Nobody carries a thorn by feeding it.
 
-Nobody is born needing the habit. The trap catches a man later. Then the Liar gives him a line to explain it, and it sounds like his own thought. "I'm just built this way."
+Nobody is born needing the habit. The trap catches a man later. Then the Liar hands him a line to explain it. "I'm just built this way."
 
 A strong drive is real. It doesn't need the habit. A loud craving is still only a craving, and it goes quiet the same way.
 
@@ -38,9 +40,7 @@ Set that belief down. A man who thinks he's got a life sentence keeps acting lik
 
 ## The man who leads the church {-}
 
-You'd think it would be easiest for the pastor, the elder or the worship leader. Not so. He has more reasons to stop than anyone, and reasons were never the problem. He carries the shame alone. He fears being found out, and fear sends a man up the stairs with the plate. He may have no pastor of his own.
-
-If that's you, you're in an ordinary trap, and it opens the ordinary way. Sooner or later, you'll want one person to know. Make it someone outside your own church, a man who doesn't need you to be his pastor. You've spent years carrying other men's secrets. You're allowed to put this one down.
+You'd think it would be easiest for the pastor, the elder or the worship leader. It isn't, because he carries the shame alone, and fear sends a man up the stairs with the plate. If that's you, it's an ordinary trap, so tell one person outside your own church, and put this secret down.
 
 ## The man who carries more {-}
 

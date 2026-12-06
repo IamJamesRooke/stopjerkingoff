@@ -1,6 +1,6 @@
 # The Plaster Egg {#the-plaster-egg}
 
-"This beats the real thing." That's the Liar's line. Don't argue with the feeling under it. The feeling is honest. The line is the lie.
+"This beats the real thing." Don't argue with the feeling under it. The feeling is honest. The line is the lie.
 
 Now look at what the feeling is reporting on.
 

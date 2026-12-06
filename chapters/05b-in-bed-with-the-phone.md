@@ -50,7 +50,7 @@ If you still sleep badly a month later, that's a different problem, and a doctor
 
 The phone will be on the nightstand again tonight. If the pull comes, that's only the Little Monster, banging for his dinner.
 
-If a sentence comes with it at three in the morning, "You've had a long day. One more minute," it'll sound like you. It isn't. That's the Liar, out in the yard under the window, and he's whispering because he knows a tired man is the easiest one to sell.
+If a sentence comes with it at three in the morning, "You've had a long day. One more minute," it'll sound like you. It isn't. That's the Liar, and he's whispering because he knows a tired man is the easiest one to sell.
 
 The house gets quiet once the Little Monster stops getting fed.
 
