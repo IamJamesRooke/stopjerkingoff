@@ -144,3 +144,11 @@ nav#toc ol { list-style: none; }
 img.illustration { display: block; max-width: 100%; height: auto; margin: 1.2em auto; }
 p:has(> img.illustration) { text-indent: 0; text-align: center; }
 p:has(> img.illustration) + p { text-indent: 0; }
+
+/* Part pages: bookdown drops them from the EPUB; tools/epub.lua puts them back */
+h1.part {
+  font-style: normal;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  margin-top: 35%;
+}

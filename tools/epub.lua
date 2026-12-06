@@ -68,7 +68,58 @@ local function opening(para)
   return pandoc.Div({ para }, pandoc.Attr("", {"opening"}))
 end
 
+-- bookdown drops "# (PART*) Title" headings from the EPUB. Read them back from the chapter files:
+-- each part heading is the first line of a file, and the file's next "# " heading is its first chapter.
+local function part_map()
+  local map, files, in_epub = {}, {}, false
+  local yml = io.open("_bookdown.yml")
+  if not yml then return map end
+  for line in yml:lines() do
+    if line:match("^  epub:") then in_epub = true
+    elseif line:match("^  %a+:") then in_epub = false
+    elseif in_epub then
+      local f = line:match('^%s*%-%s*"?([^"]+%.md)"?')
+      if f then files[#files + 1] = f end
+    end
+  end
+  yml:close()
+  for _, f in ipairs(files) do
+    local h = io.open(f)
+    if h then
+      local part
+      for line in h:lines() do
+        if not part then
+          part = line:match("^# %(PART\\?%*%)%s*(.-)%s*{%-}%s*$")
+          if not part then break end
+        elseif line:match("^# ") then
+          map[(line:gsub("^# ", ""):gsub("%s*{.*}%s*$", ""))] = part
+          break
+        end
+      end
+      h:close()
+    end
+  end
+  return map
+end
+
+local function add_parts(blocks)
+  local map, out, n = part_map(), {}, 0
+  for _, b in ipairs(blocks) do
+    if b.t == "Header" and b.level == 1 then
+      local part = map[pandoc.utils.stringify(b.content)]
+      if part then
+        n = n + 1
+        out[#out + 1] = pandoc.Header(1, part,
+          pandoc.Attr("part-" .. n, {"unnumbered", "part"}, {{"epub:type", "part"}}))
+      end
+    end
+    out[#out + 1] = b
+  end
+  return out
+end
+
 function Pandoc(doc)
+  doc.blocks = add_parts(doc.blocks)
   doc.meta.date = pandoc.MetaString(os.date("%Y-%m-%d"))
   local out = title_page(doc.meta)
   for _, b in ipairs(copyright_page()) do out[#out + 1] = b end
