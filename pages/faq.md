@@ -84,7 +84,7 @@ There's no single rule, because it depends on your life. Avoid two opposite mist
 
 ## How long does the book take to read? {-}
 
-It takes a few evenings. You can read it here, or download it as a [PDF](stopjerkingoff.pdf) or [EPUB](stopjerkingoff.epub). There is no sign-up. It's shared under a Creative Commons license (CC BY-SA 4.0), so you can copy it and pass it on.
+It takes a few evenings. You can read it here, or download it as a [PDF](the-liar-and-the-little-monster.pdf) or [EPUB](the-liar-and-the-little-monster.epub). There is no sign-up. It's shared under a Creative Commons license (CC BY-SA 4.0), so you can copy it and pass it on.
 
 ## Who wrote it? {-}
 
