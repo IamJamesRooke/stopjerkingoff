@@ -2,27 +2,31 @@
 
 *I'm only looking. Looking is free.*
 
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 1. The Liar back in the chapter ('Go on. You're only looking. Looking is free.' under the window, and you sign it); 'Then the bathroom' became 'Then the plate goes up the stairs'; filter line made plain; one widening beat (the video that rolls into the next); pilot light cut to two sentences and its drawing cut; 'parking you' made plain; 'ask it once, and move on' (no answer needed); the exercise is now 'Try it on the woman in the bathroom mirror'; 'the Little Monster in the mirror' named at the close; the pest in the mirror lost the Liar's belly and grease (scrawny chest, fur slicked with spit; the canon cheese smell kept); 'goes to bed hungry' now 'puts nothing on his plate'; drawing why-scroll-on cut; 'For many men'; 'The younger ones are sisters' (matches 1 Tim 5:2); over-checking line plainer; one guard on apps. Log: /mnt/project-files/editorial/rest-of-book/bC-ch32-35/CHANGES.md. -->
+
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 2. Second-look repeats cut (after the mirror pest, 'So be honest about the scroll', the close); 'you carry the plate up to the Little Monster'; 'look his sister over'. -->
+
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 3 (final). The phone and app lines at the close joined into one sentence. -->
+
 This room has no porn in it. It has a phone.
 
-Take a man who's quit porn, and means it. He's drawn a red line, and he stays on the safe side of it. Trouble is, the safe side of that line holds every app a phone can open. Not one picture in it sets off a filter.
+Take a man who's quit porn, and means it. He's drawn a red line, and he stays on the safe side of it. But the safe side of that line still holds every app on his phone. No filter would flag a single picture in them.
 
 You know how the evening goes. "I won't look at porn. I'll just scroll for a bit."
 
-Your cousin's dog. A meme. A guy selling knives.
+Your cousin's dog. A meme. A guy selling knives. A video that rolls into the next one.
 
 Then her. A woman you sort of knew back in high school, posing in a bathroom mirror.
 
-You know what happens next. The second look. The zoom. Then the bathroom. Or you go to bed proud of yourself and wide awake.
+Out under the window, the Liar clears his throat. *Go on. You're only looking. Looking is free.* You sign it, and you know what happens next. The second look. The zoom. Then you carry the plate up to the Little Monster. Or you go to bed proud of yourself and wide awake.
 
 ## Crumbs are still a meal {-}
 
 The Little Monster doesn't care where his food comes from. Scraps feed him as well as a banquet.
 
-A furnace has a pilot light. It's a tiny flame. It burns all day on almost no gas, so the big burner can fire the instant it's asked. The scroll is your pilot light. The urge at midnight never comes out of nowhere. The flame has been on since breakfast.
+The scroll works like the pilot light in a furnace, the tiny flame that burns all day. The urge at midnight never comes out of nowhere. The flame has been on since breakfast.
 
-![](images/illustrations/scroll-pilot-light.png){.illustration width=80%}
-
-And the app learns. Linger on one photo, and it tends to bring you more like it. It's a machine for finding your red line and parking you next to it.
+And the app learns. Linger on one photo, and it tends to bring you more like it. It's built to find your red line and keep you standing right next to it.
 
 So the second look was never free. It was always a meal for the pet.
 
@@ -30,11 +34,11 @@ So the second look was never free. It was always a meal for the pet.
 
 ## One question {-}
 
-Here's a different reaction, for next time, before the second look. Ask the woman in the picture one question, in your head, and ask it kindly.
+Here's a different reaction, for next time, before the second look. Ask the woman in the picture one question, in your head, and ask it kindly. You don't need an answer. Ask it once, and move on.
 
 **Why are you doing that?**
 
-Go back to the woman in the bathroom mirror. This time look at her, not at the body. What is she doing?
+Try it on the woman in the bathroom mirror. Think about her, not the body. What is she doing?
 
 She's standing in a bathroom, alone, holding a pose for a phone. She's somebody's daughter, with a phone and a bathroom light. You can't know why she posted it. You do know she's a person.
 
@@ -46,33 +50,27 @@ Notice what just happened. A minute ago she was a picture. Now she's a person. "
 
 Now take the pose itself, and give it to the Little Monster.
 
-Picture him in front of the mirror, pouting. Belly sucked in, then popping right back out. Hair slicked flat with bacon grease. He reeks like cheese left to rot in a car in midsummer.
+Picture him in front of the mirror, pouting. Scrawny chest puffed out, then caving right back in. Fur slicked flat with spit. He reeks like cheese left to rot in a car in midsummer.
 
 ![](images/illustrations/why-monster-duck-face-selfie.png){.illustration width=80%}
 
 That's the hunger with the mask off.
 
-A second look feeds him. Seeing a person doesn't. Ask the question, and he goes to bed hungry.
-
-![](images/illustrations/why-scroll-on.png){.illustration width=80%}
-
 ## The first look and the second {-}
 
 Jesus drew his line at the look. "Everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." In this verse he draws it at the gaze, not at any website.
 
-He doesn't say that seeing a beautiful woman is a sin. Noticing beauty isn't lust. The difference is in three small words, "to lust after". That's a look with a purpose. For most men it's the second look, the one you go back for.
+He doesn't say that seeing a beautiful woman is a sin. Noticing beauty isn't lust. The difference is in three small words, "to lust after". That's a look with a purpose. For many men it's the second look, the one you go back for.
 
 If you don't pray, the plain version is this. Noticing a pretty woman costs nothing. The second look is a choice, and it's the one that feeds the Little Monster.
 
-So be honest about the scroll. It's the second look, pretending to be an accident.
-
-One word for the man who can't tell which look he gave. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. When you can't tell, don't put yourself on trial. Just don't go back for another look. Don't confess the same thing twice. Over-checking like that is a known struggle, and a doctor or a counselor can help.
+One word for the man who can't tell which look he gave. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. When you can't tell, don't put yourself on trial. Just don't go back for another look. Don't confess the same thing twice. That kind of over-checking is common, and a doctor or a counselor can help.
 
 ## The women who are there {-}
 
 That question was for a woman on a screen. For the women in front of you, there's an older rule. Paul, the early Christian leader, gave it in a letter to a young pastor, and it's hard to improve on. Treat "the elder women as mothers; the younger as sisters, in all purity."
 
-The older ones are mothers. The ones your age are sisters. A man doesn't size up his sister. He's just glad she's there.
+The older ones are mothers. The younger ones are sisters. A man doesn't look his sister over. He's just glad she's there.
 
 ![](images/illustrations/mothers-holding-the-door.png){.illustration width=80%}
 
@@ -82,7 +80,7 @@ The woman on your phone isn't in the room. She's light on a piece of glass.
 
 Has the scroll ever given you anything but the itch for the next swipe?
 
-You don't have to throw out the phone. Before the second look, ask her why she's doing that. Then put the phone down. You'll see a woman in a bathroom, and a pest in the mirror behind her, pouting.
+You don't have to throw out the phone, but an app that keeps walking you up to your line can go. Next time, ask your one question. You'll see a woman in a bathroom, and the Little Monster in the mirror behind her, pouting.
 
 Take the phone away, and the pictures move inside your head.
 

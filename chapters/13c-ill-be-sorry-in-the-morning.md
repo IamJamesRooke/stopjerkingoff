@@ -2,7 +2,13 @@
 
 *I'll be sorry in the morning. That'll make it even.*
 
-Sometimes the morning is planned before the evening even starts. Tonight, the habit. Tomorrow, the guilt. A man who prays hears a holier version, from the same voice. *Go on. You can confess it tomorrow. That's what grace is for.*
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 1. One widening clause in the opening; 'He's selling on credit.' and the credit drawing cut; new drawing sorry-hide-the-keys (tools/draw_bC-ch32-35.py) under the brother story; the Little Monster bangs by evening; real sorrow set apart from this guilt; grace named as a gift Jesus paid for; Paul's lead-in shortened; 'receipt' became 'bill'. Log: /mnt/project-files/editorial/rest-of-book/bC-ch32-35/CHANGES.md. -->
+
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 2. Forgiveness line now 'The Bible says' with a plain reason beside it (the truck still in the ditch); 'Real sorrow' keeps the reader who is sorry this morning; repeats cut in 'Nothing paid' and 'Guilt you plan on'. -->
+
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 3 (final). The skeptic's reason beside the forgiveness line is now plain heard once ('think of a friend who forgave you. He didn't wait until you'd suffered enough.'; was the truck not pulled out of the ditch, which repeated the point before it); 'you're even. Nothing owed.' glosses the idiom. -->
+
+Sometimes the morning is planned before the evening even starts. Tonight, the habit, or the apps, or the old scene you replay. Tomorrow, the guilt. A man who prays hears a holier version, from the same voice. *Go on. You can confess it tomorrow. That's what grace is for.*
 
 Hear how reasonable it sounds. You're not saying it's fine. You've even arranged to pay.
 
@@ -12,31 +18,35 @@ Try it from the other side. Your brother calls on Thursday. "I'm taking your tru
 
 Would you call Saturday an apology? You'd call it part of the plan. And you'd hide the keys.
 
+![](images/illustrations/sorry-hide-the-keys.png){.illustration width=80%}
+
 Sorry means you wish you hadn't done it. You can't wish that about something you're on your way to do.
 
 ## Who sells the guilt {-}
 
-Look at who's selling. For years the Liar told you it wasn't wrong. You've stopped buying that. So now he grants that it's wrong, and he sells you the guilt along with it, as the price. Pay in the morning, and you're even. He's selling on credit.
-
-![](images/illustrations/sorry-guilt-on-credit.png){.illustration width=80%}
+Look at who's selling. For years the Liar told you it wasn't wrong. You've stopped buying that. So now he grants that it's wrong, and he sells you the guilt along with it, as the price. Pay in the morning, and you're even. Nothing owed.
 
 And the guilt never paid for anything. It feels like payment because it hurts. But ask who got paid. Not anyone you've hurt. Not God. Not you. A bad morning buys back nothing.
 
-It does one other thing. A man who feels low looks for comfort, and you know where you've trained yourself to find it. The guilt isn't the price of last night. It's the first step toward tonight.
+The Bible says forgiveness was never for sale. It's a gift, and Jesus already paid for it. If you don't believe a word of that, think of a friend who forgave you. He didn't wait until you'd suffered enough.
+
+The guilt does one other thing. A man who feels low looks for comfort, and you know where you've trained yourself to find it. By evening the Little Monster is banging on the floor. The guilt isn't the price of last night. It's the first step toward tonight.
+
+Real sorrow is different. It turns a man around. If you're sorry this morning, that's real, and you don't need to feel worse first. The planned guilt only walks a man back up the stairs with another plate.
 
 ## What grace is for {-}
 
-The first Christians heard this line too. Paul, one of the first men sent out to spread the news about Jesus, taught that God's forgiveness is bigger than any sin. He saw the clever conclusion coming: sin more, and collect more forgiveness. So he wrote, "Shall we continue in sin, that grace may abound? May it never be!" Grace is kindness you haven't earned, and to abound is to overflow.
+The first Christians heard this line too. Paul, one of the first men sent out to spread the news about Jesus, taught that God's forgiveness is bigger than any sin. He saw the clever twist coming: sin more, and collect more forgiveness. So he wrote, "Shall we continue in sin, that grace may abound? May it never be!" Grace is kindness you haven't earned. Abound means overflow.
 
 Paul doesn't take the forgiveness back. A man who falls and turns around is forgiven, every time. That's exactly why nobody needs to plan the fall. What Paul won't sign is the plan. Forgiveness is the way out of the ditch. It was never a plan to drive back in.
 
-Leave God out of it, and the point stands by itself. An apology you schedule isn't one. Guilt you plan on is only part of the evening.
+Leave God out of it, and the point stands by itself. An apology you schedule isn't one.
 
 ## Nothing paid {-}
 
-If the Little Monster bangs tonight, notice who carries the plate up to him. You do. Don't call tomorrow's guilt a price. It pays nothing.
+If the Little Monster bangs tonight, notice who carries the plate up to him. You do. No guilt in the morning pays for it.
 
-Then watch what the evening looks like with that line gone. It's a plate, a pest, and a slob in the yard waving a receipt nobody owes.
+Take away the promise to be sorry, and see what's left. A plate, a pest, and a slob in the yard waving a bill nobody owes.
 
 The Liar has one more move. He nods at another man.
 

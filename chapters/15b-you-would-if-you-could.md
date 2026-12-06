@@ -2,11 +2,17 @@
 
 *It's only in my head. I'd never actually do it.*
 
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 1. 'a girlfriend he plans to marry'; 'proud of himself' for 'chest out'; mind-reading softened ('Chances are'); 'works like a rehearsal'; 'never once rehearsed saying no' became a question; 'The film isn't the bed...' cut; 'His girlfriend deserves that man'; the single man's section softened ('Look at what the film teaches him', 'a woman he makes up', 'can start'); drawings only-in-my-head-cheering-section and would-lunch-test cut; the Little Monster hears the plate at the red light; 'the easy place to see the lie'; pronouns at the light; Paul's tag varied and the captivity gloss plainer; 'the picture still works'; widening (old scenes, a story reread); ending no longer repeats 'Don't build'. Log: /mnt/project-files/editorial/rest-of-book/bC-ch32-35/CHANGES.md. -->
+
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 2. 'running the film in his head' (plainer for the ear). -->
+
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 3 (final). Repeat at the red light cut ('It's still his to make tonight. It was only easier at the light.'). The lunch-test paragraph stays; only its drawing was cut in round 1. -->
+
 This room has no screen in it. The film plays behind a man's own eyes.
 
-Take a man with a girlfriend, and it's getting serious. One Friday he's out with friends, and a woman he half knows starts talking to him. She laughs at everything he says. She touches his arm. He can tell that if he made a move, she'd say yes.
+Take a man with a girlfriend he plans to marry. One Friday he's out with friends, and a woman he half knows starts talking to him. She laughs at everything he says. She touches his arm. He can tell that if he made a move, she'd say yes.
 
-He doesn't make one. He walks home with his chest out. "See? I'm a faithful man."
+He doesn't make one. He walks home proud of himself. "See? I'm a faithful man."
 
 ![](images/illustrations/would-faithful-man.png){.illustration width=80%}
 
@@ -14,7 +20,7 @@ That night he lies down in the dark and thinks of the woman from the bar. In his
 
 ## Why he walked home {-}
 
-He knows why he left the bar, and it wasn't for his girlfriend's sake. It was the effort. The drinks to buy, the talk to keep going for another hour. Then the morning, and the messages, and the lies to keep straight.
+Ask him honestly why he left the bar. Chances are it wasn't for his girlfriend's sake. It was the effort. The drinks to buy, the talk to keep going for another hour. Then the morning, and the messages, and the lies to keep straight.
 
 He wanted to use the woman at the bar, and using her was too much trouble. So he took the cheap way.
 
@@ -34,25 +40,17 @@ That isn't who he has to stay.
 
 ## A rehearsal {-}
 
-What is a fantasy? It's a rehearsal. In his head he's already said yes. All that's missing is a night when it's no bother. When that night comes, he's had a hundred practice runs, and what a man repeats gets easier.
+What is a fantasy? It works like a rehearsal. In his head he's already said yes. All that's missing is a night when it's no bother. When that night comes, he's had a hundred practice runs, and what a man repeats gets easier.
 
-In all those runs, he has never once rehearsed saying no.
+In all those runs, how often has he rehearsed saying no?
 
-![](images/illustrations/only-in-my-head-cheering-section.png){.illustration width=80%}
-
-The film isn't the bed. It's the road there.
-
-Is that the man you want to be? There's another kind. He wouldn't, even if he could, and he isn't gritting his teeth. He's stopped wanting it, so the offer just doesn't work on him anymore. A woman deserves that man.
+Is that the man you want to be? There's another kind. He wouldn't, even if he could, and he isn't gritting his teeth. He's stopped wanting it, so the offer just doesn't work on him anymore. His girlfriend deserves that man.
 
 ## "I have nobody to betray" {-}
 
-The single man thinks none of this touches him. Look at what he's practicing.
-
-Night after night he takes a woman who has no say, no needs and no life of her own. A woman made of memory never says no. Next to her, real ones start to feel like work. Is the film part of why he has nobody? Only he can say.
+The single man thinks none of this touches him. Look at what the film teaches him. The woman in it has no say, no needs and no life of her own. A woman he makes up in his head never says no. Next to her, real ones can start to feel like work. Is the film part of why he has nobody? Only he can say.
 
 Here's a test. Say a woman from work is in his film tonight. She never agreed to be in it. Could he look her in the eye at lunch tomorrow, if she knew?
-
-![](images/illustrations/would-lunch-test.png){.illustration width=80%}
 
 ## The bird and the nest {-}
 
@@ -68,23 +66,23 @@ The bird is the first thought. It comes by itself. It's no sin and no failure, a
 
 Watch a nest go up. A man is stopped at a red light, and a woman crosses in front of his car. He thinks, "She's attractive." That's the bird. So far nothing has happened.
 
-Then he starts running the film. Then a line comes, in his own voice. "It's only in my head." The bird came by itself. That line didn't. The Liar wrote it, out under the window, throwing his voice. The man signs it.
+Then he starts running the film in his head. Then a line comes, in his own voice. "It's only in my head." The bird came by itself. That line didn't. The Liar wrote it, out under the window, throwing his voice. The man signs it. Upstairs, the Little Monster smells dinner coming and starts banging.
 
-Tonight, alone, the choice will feel sudden. It isn't. He made most of it in the minute after the red light, when he started on the nest. It's still his to make tonight. It was only easier at the light.
+Tonight, alone, the choice will feel sudden. It isn't. The man made most of it at the red light, when he started on the nest.
 
-So the easy place to act is the start. Not the bird. The first twig. He isn't fighting the thought. He just doesn't build.
+So the easy place to see the lie is the start. Not the bird. The first twig. He isn't fighting the thought. He just doesn't build.
 
-Paul, the early Christian leader, wrote about throwing down false ideas raised up against God. He spoke of "bringing every thought into captivity to the obedience of Christ". Captivity means held like a prisoner. The idea to take prisoner here is "It's only in my head." That isn't a fight with the bird. It's refusing to sign the line.
+Paul, who wrote many of the letters in the New Testament, wrote about throwing down false ideas raised up against God. He spoke of "bringing every thought into captivity to the obedience of Christ". Captivity means held like a prisoner. Here, the thought to lock up is the line "It's only in my head." That isn't a fight with the bird. It's refusing to sign the line.
 
-Leave the verse out, and the bird will do. Let it fly over. Don't build it a nest.
+Leave the verse out, and the picture still works. Let the bird fly over. Don't build it a nest.
 
 ## Nowhere to land {-}
 
 Leaving the nest unbuilt is easier than you fear. A man builds it because he believes there's something in it for him. Once he sees there isn't, the bird finds nowhere to land and flies on.
 
-So ask the film one thing. What did it ever pay you, besides a hunger for the next one? The Little Monster upstairs doesn't care that the plate is a film. He eats it all the same.
+So ask the film one thing, and the old scenes you replay, and the story you read last month. What did they ever pay you, besides a hunger for the next one? To the Little Monster upstairs, a film is just another plate.
 
-Nobody can vow his way out of a thought, and nobody's asking you to. Let the bird fly over. Don't build.
+Nobody can vow his way out of a thought, and nobody's asking you to. You only have to see there was never anything in the nest.
 
 So far the wanting has only watched. Now it borrows your thumbs.
 
