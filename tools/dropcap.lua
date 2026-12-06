@@ -42,7 +42,14 @@ function Pandoc(doc)
     end
     if block.t == "Header" and block.level == 1 then
       local title = esc(pandoc.utils.stringify(block.content))
-      if block.classes:includes("unnumbered") then
+      local part = title:match("^%(PART%*?%)%s*(.+)$")
+      if part then
+        -- a part page: a real \part* with a part-level contents line, so the contents page
+        -- shows the part's name and not bookdown's "(PART*)" marker
+        out[#out + 1] = pandoc.RawBlock("latex",
+          "\\part*{" .. part .. "}\\addcontentsline{toc}{part}{" .. part .. "}")
+        title = part
+      elseif block.classes:includes("unnumbered") then
         -- unnumbered chapters line up with the numbered ones in the contents
         out[#out + 1] = pandoc.RawBlock("latex",
           "\\hypertarget{" .. block.identifier .. "}{%\n\\chapter*{" .. title .. "}\\label{" .. block.identifier .. "}}\n" ..
