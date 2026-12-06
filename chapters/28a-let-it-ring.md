@@ -12,7 +12,7 @@
 
 *One now and then won't hurt. I know the way out.*
 
-You've said your No. Now you live as a free man. The telephone will still ring now and then.
+You've said your No. If you're hearing this somewhere you couldn't say it, say it the first moment you're alone, then come back. Now you live as a free man. The telephone will still ring now and then.
 
 ## The armchair {-}
 
@@ -40,7 +40,9 @@ Nobody ever proved he was free of heroin by putting the needle back in. The test
 
 Just once does not exist.
 
-Stopping was easy because you saw the pet had nothing to give. Feed him once, and you've told yourself he has something after all. He's up on the step, banging again, and you're a man who wants it. That man never found stopping easy. You know him. You were him for years, with rules like "only on weekends" and "only this once". How long did it ever hold?
+Stopping was easy because you saw the pet had nothing to give. Feed him once, and you've told yourself he has something after all. He's back in, banging again, and you're a man who wants it. That man never found stopping easy. You know him. You were him for years, with rules like "only on weekends" and "only this once". How long did it ever hold?
+
+![](images/illustrations/revelation-back-at-the-top-of-the-stairs.png){.illustration width=80%}
 
 The idea that you're the one man who can have a little is the Liar flattering you. Swallow it, and it's pride. An old proverb from the Bible has it right. "Pride goes before destruction, and an arrogant spirit before a fall." Anyone who's watched it happen to a friend knows it's true.
 
