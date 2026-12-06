@@ -43,6 +43,8 @@ def number_of(s):
 numbers = {p: number_of(s) for p, s in pages.items()}
 counted = [p for p in order if numbers[p]]
 total = max([n for n in numbers.values() if n] or [0])
+# Back matter (after the last numbered chapter) is not a reading place: Continue never points there.
+back = set(order[order.index(counted[-1]) + 1:]) if counted else set()
 hours = sum(words(s) for s in pages.values()) / WPM / 60
 # say it the way a person would: "4 hours", "4½ hours"
 half = round(hours * 2) / 2
@@ -51,7 +53,8 @@ e = lambda t: html.escape(t, quote=True)
 
 def meta_line(p):
     n = f"Chapter {numbers[p]} of {total} · " if numbers[p] else ""
-    return (f'<p class="chapter-meta" data-path="{e(p)}" data-title="{e(titles[p])}">'
+    keep = ' data-noplace="1"' if p in back else ""
+    return (f'<p class="chapter-meta" data-path="{e(p)}" data-title="{e(titles[p])}"{keep}>'
             f'{n}about {minutes[p]} min</p>')
 
 def next_card(p):

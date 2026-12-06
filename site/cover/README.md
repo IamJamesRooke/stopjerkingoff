@@ -12,4 +12,4 @@ The title changed on 2026-12-06 to The Liar and the Little Monster (names in red
 
 Old branding (droplet logo, charcoal cover, 2026-11-14 to 2026-11-17) is kept in archive/cover/2026-11-17/ and archive/images/2026-11-17-old-branding/ (the unused share-image drafts og-A and og-B are in archive/cover/og-drafts/).
 
-The share image (2026-12-06) is the front cover, centered over a blurred copy of itself, so it survives the square crop WhatsApp and other apps apply. The earlier hook-led share image is in archive/cover/2026-12-06-hook-share-image/.
+The share image (2026-12-06, nomoremonster.com) is the kick-out scene (images/cover-scene.png) with "No More Monster" in big type, everything inside the middle square so it survives the square crop WhatsApp and other apps apply. The earlier hook-led share image is in archive/cover/2026-12-06-hook-share-image/.
