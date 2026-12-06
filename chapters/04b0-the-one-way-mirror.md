@@ -22,7 +22,7 @@ You just passed sentence. That isn't to shame you. It shows your conscience work
 
 That's what the Bible means when Paul writes that "the wages of sin is death." Wages are what a man earns. It's a verdict, and you just reached it yourself, about men doing what you do. Paul says it about every man alive, not only the men in the booths. It isn't a call to punish anybody.
 
-Paul doesn't stop at the verdict. His sentence goes on: "but the free gift of God is eternal life in Christ Jesus our Lord." Christ is a title. It means God's chosen king. The verdict is real, and so is the pardon. The pardon has one door. You ask, and it's free. You don't clean up first. But nobody asks for a pardon for something he calls harmless. A man who's still telling himself nobody gets hurt never gets as far as asking.
+Paul doesn't stop at the verdict. His sentence goes on: "but the free gift of God is eternal life in Christ Jesus our Lord." Christ is a title. It means God's chosen king. The verdict is real, and so is the pardon. Why would a pardon be free? Because someone else paid. The Bible says Jesus took those wages himself. He died on a Roman cross, carrying the sentence, and three days later he rose. The pardon has one door. You ask, and it's free. You don't clean up first. But nobody asks for a pardon for something he calls harmless. A man who's still telling himself nobody gets hurt never gets as far as asking.
 
 No man stops doing what he won't admit is wrong.
 
@@ -75,3 +75,5 @@ There's another man on that screen, and you've looked straight past him for year
 <!-- 2026-12-05 CH12-15 round 2: 'sin' and 'Christ' glossed; 'within two weeks' (NYT 4 Dec 2020, purge 14 Dec); California case cut (two news items in a row; facts stay in the source notes); 'few of them'; 'part of the reason'; the 2003 study said plainly to be about prostitution, not porn; 'Every man in those booths said the same'; last line ends on hope. -->
 
 <!-- 2026-12-05 CH12-15 round 3 polish: idioms made plain for second-language readers; 'could have said the same'. -->
+
+<!-- 2026-12-06 FINAL POLISH (James: 'Approve all changes. Going with your judgement on all.'): the cross told plainly after 'The verdict is real, and so is the pardon' (Pastor, round 6: the book said 'Jesus already paid' twice but never told the cross). -->
