@@ -50,6 +50,13 @@ items = [i for i in items if not (i[0] == "chapter" and i[1] in WEB_ONLY)]
 while items and items[-1][0] == "part":
     items.pop()
 titles = {i[1]: i[3] for i in items if i[0] == "chapter"}
+# reading time per page, from the "about N min" line reader.py wrote under each title
+MINS = {}
+for i in items:
+    if i[0] == "chapter" and (book / i[1]).exists():
+        m = re.search(r'class="chapter-meta"[^>]*>[^<]*?about (\d+) min', (book / i[1]).read_text(encoding="utf-8"))
+        if m:
+            MINS[i[1]] = m.group(1)
 
 def contents(current):
     out, open_ul = [], False
@@ -63,9 +70,11 @@ def contents(current):
         if not open_ul:
             out.append('<ol class="toc-list">'); open_ul = True
         _, path, num, text = it
-        cur = ' aria-current="page"' if path == current else ""
-        n = f'<span class="toc-num">{num}</span>' if num else '<span class="toc-num"></span>'
-        out.append(f'<li><a href="{e(path)}"{cur}>{n}<span class="toc-title">{e(text)}</span></a></li>')
+        cur = ' aria-current="page"' if path == current and num else ""
+        n = f'<span class="toc-num">{num}</span>' if num else ""
+        mins = f'<span class="toc-min">{MINS[path]} min</span>' if path in MINS else ""
+        plain = "" if num else ' class="toc-plain"'
+        out.append(f'<li><a href="{e(path)}"{cur}{plain}>{n}<span class="toc-title">{e(text)}</span>{mins}</a></li>')
     if open_ul:
         out.append("</ol>")
     return "\n".join(out)
@@ -124,6 +133,8 @@ def page(head, body, current, prev, nxt, is_home):
 <label class="search"><span class="sr-only">Search the book</span><input type="search" placeholder="Search the book" autocomplete="off" /></label>
 <ol class="search-results" hidden></ol>
 <p class="drawer-continue" hidden><a href="#"></a></p>
+<div class="toc-progress" hidden><p></p><div class="toc-bar"><span></span></div></div>
+{contents(current)}
 <ul class="drawer-links">
 <li><a href="the-liar-and-the-little-monster.pdf?v={V}">Download the PDF</a></li>
 <li><a href="the-liar-and-the-little-monster.epub?v={V}">Download the EPUB (e-readers)</a></li>
@@ -131,8 +142,6 @@ def page(head, body, current, prev, nxt, is_home):
 <li><a href="for-pastors.html">For pastors and priests</a></li>
 <li><a href="about.html">About the book and contact</a></li>
 </ul>
-<p class="visit-count" id="sjo-count" hidden></p>
-{contents(current)}
 <p class="drawer-foot"><a href="about.html#privacy">Privacy</a> · Nothing here tracks you by name.</p>
 </nav>
 <div id="settings" class="popover" role="dialog" aria-label="Text size and colors" hidden>

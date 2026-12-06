@@ -145,6 +145,17 @@
   }
   // tick the chapters you've finished
   $$(".toc-list a").forEach(function (a) { if (read.indexOf(a.getAttribute("href")) >= 0) a.classList.add("read"); });
+  // "3 of 55 chapters read" with a thin bar, at the top of the Contents panel (numbered chapters only)
+  function progress() {
+    var box = $(".toc-progress");
+    if (!box) return;
+    var all = $$(".toc-list a").filter(function (a) { return $(".toc-num", a); });
+    var done = all.filter(function (a) { return a.classList.contains("read"); }).length;
+    box.hidden = !done;
+    $("p", box).textContent = done + " of " + all.length + " chapters read";
+    $(".toc-bar span", box).style.width = (100 * done / (all.length || 1)) + "%";
+  }
+  progress();
 
   // forget my place
   var forget = $(".forget-place");
@@ -155,6 +166,7 @@
       var c = $(".hero-continue"); if (c) c.hidden = true;
       var d = $(".drawer-continue"); if (d) d.hidden = true;
       $$(".toc-list a.read").forEach(function (a) { a.classList.remove("read"); });
+      progress();
       forget.textContent = "Done. Nothing is saved.";
       forget.disabled = true;
     });

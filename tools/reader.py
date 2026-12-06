@@ -105,6 +105,7 @@ for name in ("index.html", "introduction.html"):
 {cover.group(0)}
 </div>
 <div class="hero-text">
+<p class="hero-count" id="sjo-count" hidden></p>
 <p class="hero-name">The <span class="liar">Liar</span> <span class="and">and the</span> <span class="mon">Little Monster</span></p>
 <p class="hero-head">The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It</p>
 <p class="hero-tag">No willpower. No shame.</p>
