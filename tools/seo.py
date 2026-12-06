@@ -125,6 +125,8 @@ PAGE_DESC = {
     "advantages-of-lust.html": "The chapter on the advantages of the habit. The page is blank on purpose, because there are none.",
     "faq.html": ("How do I stop masturbating? Can I quit without willpower? Is it harmful, or a sin? "
                  "Plain answers to the questions men ask most, from the book The Liar and the Little Monster."),
+    "for-pastors.html": ("For pastors and priests: what The Liar and the Little Monster teaches about lust, where it stands on faith, "
+                         "which chapters to read first, and how to recommend it to the men in your church."),
     "why-this-book.html": ("Why willpower, streaks and NoFap counters keep failing, and how a book inspired "
                            "by EasyPeasy helps men conquer lust and stop masturbating for good."),
 }
@@ -259,7 +261,7 @@ robots += f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n"
 # llms.txt (llmstxt.org): a plain summary for AI assistants, with every page listed.
 def section(names):
     return "".join(f"- [{t}]({u}): {d}\n" for _, t, u, d in entries if u.rsplit("/", 1)[-1] in names)
-special = {"about.html", "faq.html", "why-this-book.html", "attribution.html"}
+special = {"about.html", "faq.html", "why-this-book.html", "for-pastors.html", "attribution.html"}
 chapters = "".join(f"- [{t}]({u}): {d}\n" for _, t, u, d in sorted(entries) if u.rsplit("/", 1)[-1] not in special)
 llms = f"""# {FULL_TITLE}
 
@@ -278,7 +280,7 @@ Also known by its earlier title, Stop Jerking Off (the website is stopjerkingoff
 ## Start here
 
 - [Home and Introduction]({SITE}): what the book is and how to read it.
-{section({"about.html", "faq.html", "why-this-book.html"})}
+{section({"about.html", "faq.html", "why-this-book.html", "for-pastors.html"})}
 ## Chapters
 
 {chapters}

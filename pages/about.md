@@ -11,8 +11,8 @@ The book uses a cognitive approach, in the tradition of Allen Carr's *Easy Way t
 ## Key facts {-}
 
 - **Genre:** self-help and personal development, with a Christian point of view. Readers who are not religious can still use it.
-- **Audience:** adult men. It also includes advice for wives, parents and pastors who want to help someone.
-- **Length:** 55 short chapters, a few hours of reading.
+- **Audience:** adult men. It also includes advice for wives, parents and pastors who want to help someone. Pastors and priests have [their own page](for-pastors.html).
+- **Length:** short chapters, about four hours of reading in all.
 - **Formats:** read online on this site, or download the [PDF](stopjerkingoff.pdf) or [EPUB](stopjerkingoff.epub).
 - **License:** Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0).
 - **Inspiration:** the structure and method come from [EasyPeasy](https://easypeasymethod.org/), a CC BY-SA book about quitting pornography. See the [attribution page](attribution.html).
@@ -32,7 +32,7 @@ Questions, corrections or stories: email [hello@stopjerkingoff.com](mailto:hello
 
 ## Privacy {#privacy -}
 
-This site sets no cookies and shows no ads. It counts visits with GoatCounter, which records only totals, such as how many people read each page, and nothing that identifies you. If you email us, your address is used only to reply.
+This site sets no cookies and shows no ads. It counts visits with GoatCounter, which records only totals, such as how many people read each page, and nothing that identifies you. The fonts and scripts all come from this site, so no other company sees your visit. The chapter you were reading is remembered only in your own browser, and the "Forget my place" button on the homepage clears it. If you email us, your address is used only to reply.
 
 ## Where to start {-}
 

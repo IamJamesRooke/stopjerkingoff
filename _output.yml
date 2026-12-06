@@ -10,6 +10,7 @@ bookdown::gitbook:
         <li><a href="stopjerkingoff.epub"><i class="fa fa-book"></i> Download the EPUB (e-readers)</a></li>
         <li><a href="faq.html"><i class="fa fa-question-circle"></i> Common questions (FAQ)</a></li>
         <li><a href="about.html"><i class="fa fa-info-circle"></i> Book summary and contact</a></li>
+        <li><a href="for-pastors.html"><i class="fa fa-users"></i> For pastors and priests</a></li>
         <li class="divider"></li>
       after: |
         <li><a href="about.html#privacy">Privacy</a></li>
