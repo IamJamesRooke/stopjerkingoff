@@ -8,7 +8,7 @@ Some of them are still doing it to memories. Some have moved the whole thing int
 
 And there is a third room. Plenty of men who never touch porn still let lust make their decisions about women. They chase the wrong one, stay with the wrong one, or wreck a marriage over one. They are thinking with the wrong head.
 
-[Stop Jerking Off](https://stopjerkingoff.com/) was written for all of them. It is about conquering lust: the porn, the hand, and the bad decisions with women.
+[The Liar and the Little Monster](https://stopjerkingoff.com/) was written for all of them. It is about conquering lust: the porn, the hand, and the bad decisions with women.
 
 ## The way most men try to quit {-}
 
@@ -58,6 +58,6 @@ And when it works, pass it on. Send the link to one man. Lust has been made norm
 
 ---
 
-*Stop Jerking Off is published anonymously. It was inspired by EasyPeasy and Allen Carr's Easy Way to Stop Smoking, and is shared under CC BY-SA 4.0.*
+*The Liar and the Little Monster is published anonymously. It was inspired by EasyPeasy and Allen Carr's Easy Way to Stop Smoking, and is shared under CC BY-SA 4.0.*
 
 <!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->

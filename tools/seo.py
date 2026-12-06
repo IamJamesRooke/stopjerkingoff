@@ -11,8 +11,14 @@ import time
 from pathlib import Path
 
 SITE = "https://stopjerkingoff.com/"
-TITLE = "Stop Jerking Off"
-FULL_TITLE = "Stop Jerking Off: The Easy Peasy Way to Kick Lust Out of Your Life for Good"
+TITLE = "The Liar and the Little Monster"
+FULL_TITLE = "The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good"
+# The home page's <title> leads with what people search for; shares (og/twitter) show the book's name.
+HOME_TITLE = "How to Stop Jerking Off and Quit Porn | The Liar and the Little Monster"
+# Search snippet for the home page (shares keep the hook in DESCRIPTION).
+SEARCH_DESC = ("How to stop masturbating and quit porn without willpower or shame. See through the lies lust tells you, "
+               "and you stop wanting it, for good.")
+COVER = SITE + "images/cover.png?v=7"
 DESCRIPTION = ('Porn, masturbation, the second look, the chase. See through the lies lust tells you, and you stop wanting it. No willpower. No shame.')
 IMAGE = SITE + "images/og-image.png?v=9"
 IMAGE_ALT = ("You've said \"never again\" a hundred times. This time, kick lust out for good. No willpower. No shame. "
@@ -31,7 +37,7 @@ STRIP = re.compile(
     r'\s*<meta\s+(?:name="(?:description|twitter:[^"]*)"|property="og:[^"]*")[^>]*>'
     r'|\s*<link\s+rel="(?:canonical|icon|shortcut icon|apple-touch-icon)"[^>]*>', re.I)
 
-def head_tags(url, title, is_home, noindex, desc=DESCRIPTION, extra_ld=None):
+def head_tags(url, title, is_home, noindex, desc=DESCRIPTION, extra_ld=None, share_title=None, share_desc=None):
     e = lambda s: html.escape(s, quote=True)
     tags = [
         f'<meta name="description" content="{e(desc)}" />',
@@ -47,16 +53,16 @@ def head_tags(url, title, is_home, noindex, desc=DESCRIPTION, extra_ld=None):
         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" />',
         f'<meta property="og:site_name" content="{TITLE}" />',
         f'<meta property="og:type" content="{"book" if is_home else "article"}" />',
-        f'<meta property="og:title" content="{e(title)}" />',
-        f'<meta property="og:description" content="{e(desc)}" />',
+        f'<meta property="og:title" content="{e(share_title or title)}" />',
+        f'<meta property="og:description" content="{e(share_desc or desc)}" />',
         f'<meta property="og:url" content="{e(url)}" />',
         f'<meta property="og:image" content="{IMAGE}" />',
         '<meta property="og:image:width" content="1200" />',
         '<meta property="og:image:height" content="630" />',
         f'<meta property="og:image:alt" content="{e(IMAGE_ALT)}" />',
         '<meta name="twitter:card" content="summary_large_image" />',
-        f'<meta name="twitter:title" content="{e(title)}" />',
-        f'<meta name="twitter:description" content="{e(desc)}" />',
+        f'<meta name="twitter:title" content="{e(share_title or title)}" />',
+        f'<meta name="twitter:description" content="{e(share_desc or desc)}" />',
         f'<meta name="twitter:image" content="{IMAGE}" />',
     ]
     if is_home and GOOGLE_VERIFY:
@@ -77,13 +83,14 @@ def head_tags(url, title, is_home, noindex, desc=DESCRIPTION, extra_ld=None):
         data = {
             "@context": "https://schema.org", "@type": "Book", "@id": BOOK_ID,
             "name": TITLE,
-            "alternativeHeadline": "The Easy Peasy Way to Kick Lust Out of Your Life for Good",
-            "description": DESCRIPTION, "url": SITE, "image": IMAGE,
+            "alternateName": "Stop Jerking Off",
+            "alternativeHeadline": "The Lazy Way to Kick Lust Out of Your Life for Good",
+            "description": SEARCH_DESC, "url": SITE, "image": COVER,
             "publisher": PUBLISHER,
             "inLanguage": "en-US",
             "genre": ["Self-help", "Addiction recovery", "Christian living"],
             "about": ["Pornography addiction", "Compulsive sexual behavior", "Masturbation", "Habit change", "Self-control"],
-            "keywords": "quit porn, stop masturbating, NoFap, porn addiction recovery, lust, self-control, EasyPeasy",
+            "keywords": "stop jerking off, quit porn, stop masturbating, NoFap, porn addiction recovery, lust, self-control, EasyPeasy",
             "audience": {"@type": "PeopleAudience", "audienceType": "Adult men", "suggestedMinAge": 18},
             "contentRating": "No explicit content",
             "abstract": "A self-help recovery book for men who want to stop compulsive pornography use and masturbation without relying on willpower.",
@@ -115,11 +122,11 @@ SOURCES = {}
 
 # Website-only pages: their own descriptions and structured data.
 PAGE_DESC = {
-    "about.html": ("A plain summary of Stop Jerking Off: a self-help recovery book for men who want to stop compulsive "
+    "about.html": ("A plain summary of The Liar and the Little Monster, the stop jerking off book: a self-help recovery book for men who want to stop compulsive "
                    "porn use and masturbation, using a cognitive, no-willpower approach inspired by EasyPeasy."),
     "advantages-of-lust.html": "The chapter on the advantages of the habit. The page is blank on purpose, because there are none.",
     "faq.html": ("How do I stop masturbating? Can I quit without willpower? Is it harmful, or a sin? "
-                 "Plain answers to the questions men ask most, from the book Stop Jerking Off."),
+                 "Plain answers to the questions men ask most, from the book The Liar and the Little Monster."),
     "why-this-book.html": ("Why willpower, streaks and NoFap counters keep failing, and how a book inspired "
                            "by EasyPeasy helps men conquer lust and stop masturbating for good."),
 }
@@ -190,7 +197,7 @@ for p in pages:
     m = re.search(r"<title>(.*?)</title>", s, re.S)
     page_title = html.unescape(m.group(1).strip()) if m else TITLE
     if is_home:
-        title = FULL_TITLE
+        title = HOME_TITLE
     elif name == "404.html":
         title = "Page not found | " + TITLE
     else:
@@ -212,8 +219,9 @@ for p in pages:
             s = s.replace(anchor, m.group(1) + "\n" + anchor, 1)
         else:
             s = re.sub(r'(<section class="normal"[^>]*>)', lambda x: x.group(1) + "\n" + m.group(1), s, count=1)
-    desc = PAGE_DESC.get(name) or (DESCRIPTION if is_home or noindex else chapter_desc(s))
-    short = title.split(" | ")[0]
+    desc = PAGE_DESC.get(name) or (SEARCH_DESC if is_home else DESCRIPTION if noindex else chapter_desc(s))
+    share_title, share_desc = (FULL_TITLE, DESCRIPTION) if is_home else (None, None)
+    short = TITLE if is_home else title.split(" | ")[0]
     if name == "faq.html":
         extra = faq_ld(s)
     elif name == "why-this-book.html":
@@ -225,7 +233,7 @@ for p in pages:
     # Skip link for keyboard and screen-reader users, straight to the reading area (gitbook's main landmark).
     s = s.replace('<div class="page-wrapper" tabindex="-1" role="main">', '<div class="page-wrapper" id="main-content" tabindex="-1" role="main">', 1)
     s = re.sub(r'(<body[^>]*>)', r'\1\n<a class="skip-link" href="#main-content">Skip to the text</a>', s, count=1)
-    s = s.replace("</head>", head_tags(url, title, is_home, noindex, desc, extra) + "</head>", 1)
+    s = s.replace("</head>", head_tags(url, title, is_home, noindex, desc, extra, share_title, share_desc) + "</head>", 1)
     # Cache-bust our own files so readers get new styles and scripts right after a deploy.
     s = re.sub(r'(href|src)="(style\.css|feedback\.js|counter\.js|share\.js)"', lambda m: f'{m.group(1)}="{m.group(2)}?v={VERSION}"', s)
     # The PDF and EPUB keep their names, so a version stamp stops browsers serving an old download.
@@ -256,6 +264,8 @@ def section(names):
 special = {"about.html", "faq.html", "why-this-book.html", "attribution.html"}
 chapters = "".join(f"- [{t}]({u}): {d}\n" for _, t, u, d in sorted(entries) if u.rsplit("/", 1)[-1] not in special)
 llms = f"""# {FULL_TITLE}
+
+Also known by its earlier title, Stop Jerking Off (the website is stopjerkingoff.com).
 
 > A self-help recovery book (no explicit content) that helps men conquer lust without willpower, streak counters or shame: stop masturbating, stop watching porn, and stop making bad decisions with women because they are thinking with the wrong head. It is inspired by EasyPeasy (the well-known book for quitting porn) and works like Allen Carr's Easy Way to Stop Smoking: it removes the beliefs that make the habit feel worth keeping, so stopping becomes easy. Written from a Christian point of view, and it also works for readers who aren't religious.
 
