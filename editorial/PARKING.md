@@ -9560,3 +9560,9 @@ From All In, "The bet is real" (cut: the poker picture beside the forty books, a
 > Marriage is an all-in bet, like pushing every chip into the middle in poker. ... Men lose that bet. In America most divorces are started by the wife, and a father can lose his everyday life with his children. A man who's watched it happen to a friend is right to think hard before he bets. The odds are better than men claim over beers, but they aren't safe.
 
 Drawings no longer used: locked-door-sentry.png, secret-tell-her-whole.png (The Locked Door), timing-calendar-later.png (The Week That Never Comes).
+
+## 2026-12-06 five-star run, bJ-ch60-end round 2 final
+
+From Now, "One last look" (cut: reviewers could not place the button this late; it broke the run of pictures):
+
+> And the magic button you once wished for, the one that would have made you a man who never started? You never needed it.
