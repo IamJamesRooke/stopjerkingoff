@@ -8,7 +8,7 @@ Here's a picture from before the internet: the peep show. It was a row of small 
 
 Now suppose you find out she wasn't there by choice. Somebody forced her. Every man in those booths was paying to watch a crime.
 
-What should happen to those men? Your gut answers before you can stop it. It says men like that deserve to die. That's your gut talking, not this book.
+What should happen to those men? Your gut answers before you can stop it. It says men like that deserve to die. That's your gut talking, not this book. Nobody should hurt those men, and you shouldn't hurt yourself. There's a pardon, for them and for you.
 
 "But they didn't know," you say.
 
@@ -20,7 +20,7 @@ Then, says your gut, they never should have walked in.
 
 You just passed sentence. That isn't to shame you. It shows your conscience works. Now look at your own booth. You can't check either. The only difference is a screen instead of a mirror.
 
-That's what the Bible means when Paul, the early Christian leader, writes that "the wages of sin is death." Sin is the old word for doing wrong. Wages are what a man earns. It's a verdict, and you just reached it yourself, about men doing what you do. Paul says it about every man alive, not only the men in the booths. It isn't a call to punish anybody. Nobody should hurt those men, and you shouldn't hurt yourself.
+That's what the Bible means when Paul writes that "the wages of sin is death." Sin is the old word for doing wrong. Wages are what a man earns. It's a verdict, and you just reached it yourself, about men doing what you do. Paul says it about every man alive, not only the men in the booths. It isn't a call to punish anybody.
 
 Paul doesn't stop at the verdict. His sentence goes on: "but the free gift of God is eternal life in Christ Jesus our Lord." Christ is a title. It means God's chosen king. The verdict is real, and so is the pardon. The pardon has one door. You ask, and it's free. You don't clean up first. But nobody asks for a pardon for something he calls harmless. A man who's still telling himself nobody gets hurt never gets as far as asking.
 
@@ -50,7 +50,7 @@ And the booth has more than one door. The cam site. The paid chat. The strip clu
 
 The Little Monster upstairs doesn't care who's behind the glass. He only wants his plate. It's the Liar who tells you nobody gets hurt.
 
-*I'm only watching,* says the voice that sounds like yours. Every man in those booths could have said the same.
+*I'm only watching,* says the voice. Every man in those booths could have said the same.
 
 ![A cartoon man steps smiling out of an open booth door toward daylight, under the words "The door was never locked."](images/illustrations/one-way-mirror-door-open.png){.illustration width=80%}
 

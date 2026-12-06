@@ -16,7 +16,7 @@ The memory that got you through last month doesn't work this month. The clip tha
 
 Porn is built on this. So is every endless-scroll app that serves a new face with each swipe. None of them runs out of new. A man can chase "a bit more" for hours, tab after tab, swipe after swipe, and finish emptier than he started.
 
-In C.S. Lewis's book *The Screwtape Letters*, an old devil named Screwtape writes to his nephew, a junior devil, and hands him the recipe: "An ever increasing craving for an ever diminishing pleasure is the formula." Screwtape didn't invent the wearing out. He just counts on it.
+Lewis's Screwtape hands the young devil the recipe: "An ever increasing craving for an ever diminishing pleasure is the formula." Screwtape didn't invent the wearing out. He just counts on it.
 
 So the line creeps. It starts as a daydream you barely notice. Then it's a memory, then a woman you actually know, then a clip on your phone, then a harder one. Or it goes from the apps to the texting to a stranger's bed. Your road may look different. For most men the direction is the same.
 
@@ -26,7 +26,7 @@ Each step was small. Each one felt like as far as you'd ever go.
 
 You'd think a man crosses his line because he's found something he likes better. Look at what the man will actually use. A swimsuit ad. The woman on a box of hair dye.
 
-Look at when, too. Men reach for it when they're sick. They reach for it when they're so tired they can't see straight. They reach for it when they're sad, and when they aren't remotely in the mood.
+Think about when, too. Men reach for it when they're sick. They reach for it when they're so tired they can't see straight. They reach for it when they're sad, and when they aren't remotely in the mood.
 
 Does that sound like a man enjoying himself? It sounds like a man feeding the Little Monster.
 

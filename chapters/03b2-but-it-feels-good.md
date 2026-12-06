@@ -8,25 +8,19 @@ A book that told you otherwise would be lying, and you'd be right to close it.
 
 So how can this book say the habit gives you nothing?
 
-## Sugar {-}
-
-A can of cola tastes great. Nobody denies it. Drink six a day for twenty years, then ask what the taste was worth. The taste was real every time. It was also the bait.
+## Two different sentences {-}
 
 "It feels good" and "it does me good" are two different sentences. The whole trap lives in the gap between them. Almost every drug that hooks a man feels good for a moment. Nobody counts that as a point in its favor. That moment is how the drug works.
 
-A fish would tell you the worm was delicious. The worm was real. It just wasn't food.
-
-![](images/illustrations/feels-good-fish-and-worm.png){.illustration width=80%}
-
 ## "One little vice" {-}
 
-Maybe you'll grant all that. Then the voice under the window tries another line. "Fine. It's like candy. Every man gets one little vice, one small bad habit, and this one isn't going to hurt me."
+Maybe you'll grant all that. Then the Liar tries another line. "Fine. It's like candy. Every man gets one little vice, one small bad habit, and this one isn't going to hurt me."
 
-Look at how you treat candy. You eat it in front of people. You don't lock the door. You don't hide the wrapper. You've never felt ashamed after a chocolate bar.
+Think how you treat candy. You eat it in front of people. You don't lock the door. You don't hide the wrapper. You've never felt ashamed after a chocolate bar.
 
 A little vice stays little. One candy bar is one candy bar. This one doesn't hold still. It wants more, and it wants newer, and you've been giving it more for years.
 
-And a little vice is one you could drop on a Tuesday and never think about again. You've tried to drop this one, maybe more than once. That tells you about the hook, not about you.
+And a little vice is one you could drop any day and never think about again. You've tried to drop this one, maybe more than once. That tells you about the hook, not about you.
 
 It isn't candy. Candy never made you promise anything. One honest word, though: sugar has hooks of its own, so don't swap one habit for another.
 
@@ -78,7 +72,7 @@ You've been paying, night after night, for a taste of what he gets all day for f
 
 That's why you'd quit. Not to give up a pleasure. To stop paying for the quiet.
 
-One more line comes at the peak, in your own voice, and it's the biggest one yet: "This beats the real thing."
+One more line comes at the peak, and it's the biggest one yet: "This beats the real thing."
 
 <!-- 2026-11-28 SPLIT (James, reading ch 10: 'This might need to split into chapters because the ideas are expanded on'). 'Better than the real thing' moved to the new chapter The Plaster Egg and expanded; 'The naughty part' moved to the new chapter Stolen Water and expanded. -->
 

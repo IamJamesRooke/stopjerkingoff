@@ -18,11 +18,11 @@ You are that bird.
 
 You're built to be drawn to a woman. Her face, her shape, the way she moves. Nothing's dirty about that. It's wiring.
 
-Now look at what your phone shows that wiring before breakfast. Instagram clips. Dating-app photos. Bodies a surgeon has reshaped. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that, because almost no woman is.
+Now see what your phone shows that wiring before breakfast. Instagram clips. Dating-app photos. Bodies a surgeon has reshaped. Skin an app has smoothed. Lighting set up by a professional. Waists pulled in with a slider. Your great-grandfather could have lived to ninety and never seen one woman shaped like that, because almost no woman is.
 
 You see a hundred women in ten minutes, each one new, and not one of them can turn you down. Feed a man enough of that, and the real woman across the room starts to look plain.
 
-Nothing in your wiring was built for that. That's the plaster egg: bigger, brighter and bolder than anything real. Feed the Little Monster plaster eggs, and he bangs louder for the next one. Out under the window, the Liar points at the egg: "See? This beats the real thing."
+Nothing in your wiring was built for that. That's the plaster egg: bigger, brighter and bolder than anything real. Feed the Little Monster plaster eggs, and he bangs louder for the next one. Out in the yard, the Liar points at the egg: "See? This beats the real thing."
 
 ![](images/illustrations/egg-you-are-that-bird.png){.illustration width=80%}
 
@@ -36,7 +36,7 @@ And the apps keep tweaking the egg. They track what holds your eyes, then serve 
 
 ## Made just for you {-}
 
-The screen seems to win on one more count. It's made just for you. You pick the woman, the act and the angle, on the screen or in the scene you replay in your head. In your head it's you in the picture, and everything goes exactly your way. Nothing real ever goes exactly your way.
+The screen seems to win on one more count. It's made just for you. You pick the woman, the act and the angle, on the screen or in the scene you replay in your head. In your head it even feels like you're in the picture, and everything goes exactly your way. Nothing real ever goes exactly your way.
 
 That's the giveaway. A woman has a will of her own. A picture that does just what you want, when you want it, isn't a woman. It's a prop, a fake. You wrote its lines. You're alone in that room, feeling what your body feels when somebody's with you.
 
@@ -45,8 +45,6 @@ A plaster egg never hatches. The bird warms it for nothing.
 The answer isn't to chase a real woman and use her the same way. That's the same bird on a different egg.
 
 Your wiring isn't broken. It's being tricked. The bird never finds out it's plaster. You just did.
-
-There's one more part of the rush, and it has nothing to do with the woman on the screen. It's the locked door.
 
 <!-- 2026-11-28 NEW CHAPTER, split from But It Feels Good (James, reading ch 10: 'I think we need some sort of spelled out, YOU are that bird!!! With a diagram. You're attracted to breasts but those on the screen are super stimuli. Nothing in nature produces that. Those Instagram models. It's all filtered and edited. The woman spends hours getting that perfect shot, professionals might do split A/B testing to see which one works on you the best. You are being fooled with the super egg. Need drawings that show this without being too crude but really indicate the ridiculousness of it all.'). The Tinbergen passage and 'made to order' are moved unchanged from But It Feels Good. New: 'supernormal stimulus' named, 'You are that bird', 'Hours for one picture' (A/B testing hedged to 'some accounts'; platform-level testing is left to The Devil's Data Scientists), and the jewel beetle (Gwynne and Rentz, 1983, Journal of the Australian Entomological Society, 'Beetles on the bottle'; Ig Nobel Prize in biology 2011; males of Julodimorpha bakewelli attempted to mate with brown 'stubby' beer bottles whose dimpled base resembled the female's wing cases; ants of the genus Iridomyrmex attacked and killed some males on the bottles). Breasts kept to 'figure' and 'curves' per the no-tempting-specifics rule. -->
 

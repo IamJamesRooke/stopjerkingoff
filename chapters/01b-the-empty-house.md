@@ -30,7 +30,7 @@ You don't have to believe in spirits to know that house. Nobody's telling you an
 
 ## Why the Little Monster came back {-}
 
-One detail in the story explains your Tuesday. The house got swept, but nothing new moved in.
+One detail in the story explains that night. The house got swept, but nothing new moved in.
 
 The Little Monster came back because you never really kicked him out. You set him on the front step, and you never really said no.
 
@@ -44,21 +44,21 @@ The Little Monster doesn't plan anything. He doesn't have to. He never goes far.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-On that tired Tuesday you opened the door, and he banged louder than before. In the story, seven worse spirits move in. In your house it's the same pest, and more plates to carry. One night it's the endless scroll that always finds your weak spot. The next night it's old scenes playing again in your head. Or it's the ex you swore you'd never text again.
+The night you opened the door, he banged louder than before. In the story, seven worse spirits move in. In your house it's the same pest, and more plates to carry. One night it's the endless scroll that always finds your weak spot. The next night it's old scenes playing again in your head. Or it's the ex you swore you'd never text again.
 
 No wonder it felt hopeless. No wonder you decided the fault was in you.
 
 ## It was never your willpower {-}
 
-Look at what your will was up against. It wasn't the Little Monster. He's a pipsqueak the size of a house cat. He can't open a door, and he can't lay a finger on you.
+Think what your will was up against. It wasn't the Little Monster. He's a pipsqueak the size of a house cat. He can't open a door, and he can't lay a finger on you.
 
 He has never once carried you up those stairs. All he can do is bang on the floor. You did the climbing, and you climbed because you believed he was paying rent.
 
 So add it up. What rent has he ever paid? You'll say he calms you down, that he makes a bad day easier to get through.
 
-Look at the deal again. He bangs until you bring his dinner up, and then he stops. That isn't rent. It's protection money. He's running a racket, and the only thing he protects you from is his own noise.
+Look at the deal again. He bangs until you bring his dinner up, and then he stops. That isn't rent. It's a payoff, and the only thing it buys you is the end of his own noise.
 
-Picture who you're paying off. A snot-nosed little gangster the size of a house cat, stamping his feet and wailing until the payment comes up the stairs. Every plate is another envelope of cash. You've been negotiating with a terrorist in a diaper.
+Picture who you're paying off. A snot-nosed little brat the size of a house cat, stamping his feet and wailing until the payment comes up the stairs. Every plate is another envelope of cash. You've been negotiating with a terrorist in a diaper.
 
 ![](images/illustrations/empty-house-protection-money.png){.illustration width=80%}
 
@@ -76,15 +76,15 @@ That isn't weakness. It's the lie at work. You confess, resolve, fail, and do it
 
 Now turn it around. No benefits at all means no sacrifice at all. You don't need willpower. You need the truth, the way you only needed one sniff of that milk.
 
-Force never freed you. The truth does. The Gospel of John is another account of Jesus's life. In it, Jesus told people who believed him, "You will know the truth, and the truth will make you free." A Christian will tell you that this truth is a person, Jesus. If you don't believe, the plain part still holds: a lie seen for what it is loses its grip.
+Force never freed you. The truth does. The Gospel of John is another account of Jesus's life. In it, Jesus told people who believed him, "You will know the truth, and the truth will make you free." A Christian will tell you that this truth is a person, Jesus. The plain part holds for anyone: a lie seen for what it is loses its grip.
 
 The lie goes out, and the truth takes its place: he never paid you one cent of rent. A man who sees that takes the name off the door. The mail goes back to the sender. The junk goes in a box. The cocoa goes down the sink, right after that milk. Then there's nothing for the pest to come back to.
 
 A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and he doesn't wait for you to finish sweeping. A believer just asks him in.
 
-If you don't believe, the point still stands. A room left empty doesn't stay empty.
+Either way, a room left empty doesn't stay empty.
 
-And if you asked God in long ago and still fell on that Tuesday, a Christian will tell you God didn't move out. His grace never depended on how many days you lasted. Grace is no reason to carry another plate. It's the reason you can stop carrying them without fear.
+And if you asked God in long ago and still fell, he didn't move out. His grace never depended on how many days you lasted. Grace is no reason to carry another plate. It's the reason you can stop carrying them without fear.
 
 One question is left. You believed the pest paid rent. Where did you get that idea?
 

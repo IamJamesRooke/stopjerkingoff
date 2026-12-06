@@ -8,7 +8,7 @@ The edge is the tight, scratchy feeling a hard day leaves in you.
 
 It's not life's disasters that send you upstairs. It's the ordinary stress of a day. The boss's email lands at ten to five. Then the bill you forgot, the argument in the kitchen, the kids screaming in the back of the car.
 
-Somewhere in the afternoon a thought arrives, in your own voice: "Tonight, when everyone's in bed." It may be porn. It may be the dating app, an hour of short videos, a text to a match you don't even like. Any plate will do. You haven't decided anything, and already you're counting on it.
+Somewhere in the afternoon a thought arrives: "Tonight, when everyone's in bed." It may be porn. It may be the dating app, an hour of short videos, a text to a match you don't even like. Any plate will do. You haven't decided anything, and already you're counting on it.
 
 One man caught himself reaching for porn and saw what he was really after. He wasn't aroused, he said. He was sad. He wrote it down online, in one plain sentence: "I don't know how to handle being sad".
 
@@ -32,7 +32,7 @@ But look at what lifted. You were carrying two loads all day. One was the day's 
 
 ![](images/illustrations/times-two-loads.png){.illustration width=80%}
 
-Now add the flat, empty ten minutes afterward, the short night and the same old shame. You end the night with more to carry than you started with.
+Now add the empty ten minutes afterward, the short night and the same old shame. You end the night with more to carry than you started with.
 
 Think back to last time. Did the edge come off? Or did a tantrum just stop for an hour?
 
@@ -42,7 +42,7 @@ Some days are worse than stress. The market drops and takes a year of your savin
 
 On that night the Liar under the window doesn't bother with his usual line, *you've earned it*. He has a shorter one. *Who cares now?*
 
-It sounds like despair. It's still a sales pitch. Look at what he's asking you to hand over: a clear head, on the one night you need it most. And don't carry that night alone. Call a friend, a pastor or a doctor.
+It sounds like despair. It's still a sales pitch. He's asking you to hand over a clear head, on the one night you need it most. And don't carry that night alone. Call a friend, a pastor or a doctor.
 
 Tomorrow there'll be decisions to make, and you'll make them on whatever sleep you got. Go upstairs, and you meet the morning with the same disaster and a worse head.
 
@@ -56,13 +56,11 @@ Try a test. You expected the place to yourself for an evening, and then the plan
 
 A man without the habit might be a little let down by a canceled evening. That flash was the Little Monster hearing his dinner would be late.
 
-The habit doesn't steady your nerves. It keeps them on edge. And all the while the Liar, under the window, says in your voice that it's the only thing holding you together.
+The habit doesn't steady your nerves. It keeps them on edge. And all the while the Liar says it's the only thing holding you together.
 
 A calm evening doesn't have to be bought.
 
 If the Little Monster bangs after tomorrow's bad day, don't argue with him. Just ask one question before you climb the stairs. Last time, did the edge come off?
-
-Those are the bad days. Most of the habit happens on the ordinary ones, in the last hour before sleep.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). This file was The Times We Reach For It. It is now After a Bad Day. ONE LIE, in the reader's words: 'It takes the edge off. I need it to function.' This is James's own two-in-the-morning lie from the proof loop (11-24: 'trying to get the edge off, I know it's a lie'); his question 'did you take the edge off, or give in to a tantrum?' has its home here. 'It clears my head' moved in from In Bed with the Phone as 'I need it to function' (a cold reader of the outline asked for that lie). Previous text is saved whole in editorial/PARKING.md. Parked: the Matthew 11:28 epigraph and paragraph (The Lonely Room keeps 'Come to me' at the end of the part); the opening pile-of-lies paragraph; 'I've earned it' with the coach's line (The Easy Method owns that lie); 'pining a year later'. The source notes of the old file are carried over below; check every quotation against its page before print. -->
 

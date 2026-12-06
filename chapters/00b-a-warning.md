@@ -40,7 +40,7 @@ You stop every time you finish. For the next sixty seconds you're the most commi
 
 If stopping were the hard part, you'd be done. You've stopped a thousand times.
 
-The trouble comes later. Day three. Day thirty. Day three hundred. You're exhausted, or the house is empty for the weekend. Upstairs, the banging starts. Then a voice from out under the window speaks up, sounding just like you. "Just this once." Once becomes twice, and you're staring at the ceiling again.
+The trouble comes later. Day three. Day thirty. Day three hundred. You're exhausted, or the house is empty for the weekend. Upstairs, the banging starts. Then a voice speaks up, sounding just like you. "Just this once." Once becomes twice, and you're staring at the ceiling again.
 
 Some men don't make it to day three. A nineteen-year-old from a strict Christian home wrote about it. In his words: "I vowed never to do that again, only to find myself searching for a secret place after a couple of hours."
 
@@ -98,7 +98,7 @@ So read on, and question everything, this book included. Start with one question
 
 Here's the worst that can happen. You finish the book, shrug, and go on as before. You're out five hours.
 
-The fear may grow for a chapter or two. Some men put the book down halfway, because they sense that if they keep reading, they'll have to stop. Don't be one of them. That flutter is only false evidence. Out under the window, the Liar is getting nervous, because somebody's finally checking his story.
+The fear may grow for a chapter or two. Some men put the book down halfway, because they sense that if they keep reading, they'll have to stop. Don't be one of them. That flutter is only false evidence. Out in the yard, the Liar is getting nervous, because somebody's finally checking his story.
 
 So go back to the man in the bed, with the button an arm's length away. How does he get to press it? It starts with the strangest promise anyone has made you about this.
 

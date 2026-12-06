@@ -2,7 +2,7 @@
 
 You've heard it all your life: "It's normal. Everybody does it. Even my doctor says it's healthy."
 
-The world says it out loud. The Liar repeats it under your window, in your own voice. It covers the hand and the screen, and the swipe, the second look and the scroll too. And it works best on a man who's lived with a smell too long.
+The world says it out loud. The Liar repeats it under your window. It covers the hand and the screen, and the swipe, the second look and the scroll too. And it works best on a man who's lived with a smell too long.
 
 In the 1990s Procter & Gamble, the company behind Tide and Pampers, made a spray that wiped out bad smells. It was built to destroy them, not just cover them up. The company was sure everyone would buy it.
 
@@ -28,7 +28,7 @@ Somebody puts something shocking on a stage. People gasp. Ten years later it's b
 
 ![](images/illustrations/dirty-house-the-shock-ladder.png){.illustration width=80%}
 
-Paul, who wrote a good part of the New Testament, had a word for people this happens to. In his letter to the church at Ephesus, he wrote of the people around them, who had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
+Paul had a word for people this happens to. In his letter to the church at Ephesus, he wrote of the people around them, who had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
 
 ## "Everybody does it" {-}
 
@@ -52,9 +52,7 @@ Now try the claim on yourself. What a man does for his health is dull. He takes 
 
 If you did this for your prostate, it would look like that. It never does.
 
-The world goes a lot further than your doctor ever did. Picture a man with a rash. He goes to a doctor. Call him Dr. Scratchmore. The doctor leans in and says, "Keep scratching. Harder. Harder!"
-
-You'd walk out and find another doctor. That's the world's whole medical advice for this itch, and you've been taking it for years.
+The world goes a lot further than your doctor ever did. It plays Dr. Scratchmore, telling a man with a rash, "Keep scratching. Harder!"
 
 ![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
 

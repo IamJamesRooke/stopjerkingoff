@@ -68,11 +68,11 @@ Nothing happened. That's the point. It's the evening the man caught in the habit
 
 ## Fruit, not fists {-}
 
-Paul, the early Christian leader, knew fists don't do it. He told the Christians in Galatia, a region in what is now Turkey, "walk by the Spirit, and you won't fulfill the lust of the flesh." The flesh is his word for appetite with nobody steering. Notice what he doesn't say here. Nothing about a harder jaw or a tighter fist.
+Paul knew fists don't do it. He told the Christians in Galatia, a region in what is now Turkey, "walk by the Spirit, and you won't fulfill the lust of the flesh." The flesh is his word for appetite with nobody steering. Notice what he doesn't say here. Nothing about a harder jaw or a tighter fist.
 
 A few lines on, he lists what grows in a man who walks that way. The last item on the list is self-control. He calls it a fruit, and fruit grows on a tree. Nobody ever got an apple by clenching his teeth.
 
-A Christian says God's Spirit grows that fruit, as a gift. If you don't pray, the point still holds. Self-control is something that grows, not something you clench. It grows once the lies stop sending you upstairs with a plate.
+A Christian says God's Spirit grows that fruit, as a gift. Either way, self-control is something that grows, not something you clench. It grows once the lies stop sending you upstairs with a plate.
 
 ![](images/illustrations/good-news-clenched-teeth-no-apple.png){.illustration width=80%}
 

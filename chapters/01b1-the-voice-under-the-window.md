@@ -25,15 +25,15 @@ The third one wrote those reasons, and he's standing out in the yard.
 
 ## The Liar in the yard {-}
 
-**The Liar.** He's the devil, the degenerate slob out in the yard, under the window, with orange Cheeto dust on his fingers. He throws his voice like a ventriloquist, the puppet-show man who talks without moving his lips, so his lines sound like your own thoughts. The reasons the world sells you? He wrote the first draft.
+**The Liar.** He's the devil, out in the yard under the window. He throws his voice, so his lines sound like your own thoughts. The reasons the world sells you? He wrote the first draft.
 
-His whole act depends on one thing: you never look out the window. That Tuesday you didn't look. You heard *you've earned it*, took it for your own thought, and got up.
+His whole act depends on one thing: you never look out the window. That night you didn't look. You heard *you've earned it*, took it for your own thought, and got up.
 
-Look once, and you may laugh. The voice sounded so sure of itself. And there he stands, gut hanging out of his shirt, wiping his fingers on it between lines. That's who's been telling you how to live. Often one word gives him away. Your own wants say "I." I want this. His lines say "you." You've earned it. You deserve it. Catch that, and the lie is finished. He has to start another. Sometimes the new one even says "I." I need this. Same slob, new line.
+Look once, and you may laugh. The voice sounded so sure of itself. And there he stands, wiping his fingers on his shirt between lines. That's who's been telling you how to live. Often one word gives him away. Your own wants say "I." I want this. His lines say "you." You've earned it. You deserve it. Catch that, and the lie is finished. He has to start another. Sometimes the new one even says "I." I need this. Same slob, new line.
 
 ![](images/illustrations/voice-caught-at-the-window.png){.illustration width=80%}
 
-A Christian will tell you this Liar has already lost, to Jesus. If you don't believe in a devil, test the line instead. Did *just tonight* ever stay just tonight?
+Christians say this Liar has already lost, to Jesus. Anyone can test his line. Did *just tonight* ever stay just tonight?
 
 One writer named a cousin of the Liar. In a short book called *The War of Art*, Steven Pressfield writes about the force that keeps us from our real work. He calls it Resistance. Resistance holds you back from the good you meant to do. The Liar pushes you toward the bad. You can hear the family resemblance.
 
@@ -45,11 +45,11 @@ The Liar has to talk you into it every single time. And every single time, you c
 
 ![](images/illustrations/map-pet-devil-plate.png){.illustration width=80%}
 
-So which of the three is strong? None of them. The itch alone only bangs, and it passes. The reasons make it sound like an emergency, and the Liar writes them. That Tuesday, you didn't climb the stairs for the itch. You climbed for a sentence, and a slob in a stained T-shirt wrote it.
+So which of the three is strong? None of them. The itch alone only bangs, and it passes. The reasons make it sound like an emergency, and the Liar writes them. That night, you didn't climb the stairs for the itch. You climbed for a sentence, and a slob in a stained T-shirt wrote it.
 
 ## He moves down the hall {-}
 
-One warning. Porn and the hand are only where the Little Monster starts. Shut that room, and he doesn't leave the house. He shuffles down the hall to the next one. Then you'll hear a sentence in your own voice: "Fine, not that. But this one's okay."
+One warning. Porn and the hand are only where the Little Monster starts. Shut that room, and he doesn't leave the house. He shuffles down the hall to the next one. Then you'll hear a new sentence: "Fine, not that. But this one's okay."
 
 It comes in plenty of versions:
 

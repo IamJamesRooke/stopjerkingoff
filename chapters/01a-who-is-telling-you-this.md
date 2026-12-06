@@ -28,7 +28,7 @@ I never got what I thought I was buying.
 
 ## Men are sedated {-}
 
-What was I really buying? A way to go numb. Lust was my sedative, the thing I took to feel nothing. It never gave me calm. It quieted the Little Monster's banging for ten minutes, and I came back to the same life. Lust wasn't my only sedative. Look at one ordinary evening.
+What was I really buying? A way to go numb. Lust was my sedative, the thing I took to feel nothing. It never gave me calm. It quieted the Little Monster's banging for ten minutes, and I came back to the same life. Lust wasn't my only sedative. Take one ordinary evening.
 
 A man comes home tired and pours a drink to take the edge off. He eats a whole pack of cookies. He games till his eyes sting. He scrolls in bed for an hour. He finishes on a porn site.
 
@@ -57,8 +57,6 @@ The best pictures of this trap are in the Bible, so this book quotes it. If you 
 If you're a Christian, hold on to one verse from Romans, a letter in the New Testament: "There is therefore now no condemnation to those who are in Christ Jesus." The Liar is the accuser. God isn't out to crush a man who trusts Jesus. When this book says "sin", it means missing the mark, falling short of what you were made for. It's telling you the truth, not beating you.
 
 ![](images/illustrations/who-romans-8-1.png){.illustration width=80%}
-
-One question before you go on. If the Little Monster does nothing for you, why has every try at throwing him out failed?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART ONE (James: outline first, 'nothing is sacred', 'If we can cut stuff about me, BETTER'; he approved the outline in editorial/OUTLINE-NEXT.md and trusted the calls). Trimmed from about 900 words to about 520. Kept: the short record that earns 'no benefits at all', 'You pay her to leave' (She's Real calls back to it), 'Men are sedated' as the engine, why the book was made, the Carr credit in one line, the note for believers and non-believers. Cut to editorial/PARKING.md with the whole previous text: the school dance, 'several times a day', the swiping and sexting, 'paying seemed more honest' and 'cheaper, too, and faster' (never confirmed by James), the weed pen and the betting app, the 'rigged against him' line, the long method-credit section, Romans 12:2. STILL UNCONFIRMED by James: whether 'three relationships, an engagement and a marriage' is five things or three. The book must not say or imply the narrator is already free, or a Christian. Scripture (World English Bible): Romans 8:1 (first half). Earlier history of this file is in git. -->
 
