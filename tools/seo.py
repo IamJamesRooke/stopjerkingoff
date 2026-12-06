@@ -20,9 +20,9 @@ SEARCH_DESC = ("How to stop masturbating and quit porn without willpower or sham
                "and you stop wanting it, for good.")
 COVER = SITE + "images/cover.png?v=7"
 DESCRIPTION = ('Porn, masturbation, the second look, the chase. See through the lies lust tells you, and you stop wanting it. No willpower. No shame.')
-IMAGE = SITE + "images/og-image.png?v=9"
-IMAGE_ALT = ("You've said \"never again\" a hundred times. This time, kick lust out for good. No willpower. No shame. "
-             "A drawing of a house at night: a man kicks a little monster out the front door while a red devil runs off down the path.")
+IMAGE = SITE + "images/og-image.png?v=10"
+IMAGE_ALT = ("The book cover of The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good. "
+             "A man kicks a little green monster out his front door at night while a red devil runs off down the path.")
 PUBLISHER = {"@type": "Organization", "@id": SITE + "#org", "name": TITLE, "url": SITE, "logo": SITE + "images/logo-512.png", "email": "hello@stopjerkingoff.com"}
 BOOK_ID = SITE + "#book"  # the book is anonymous
 # Search-engine ownership checks: paste the code from Google Search Console / Bing Webmaster Tools here.
