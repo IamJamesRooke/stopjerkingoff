@@ -16,7 +16,7 @@ The whole method fits in your pocket. Two things: stand on your No, and be glad.
 
 **Rule one.** Be glad. You're off the sinking ship, and you lost nothing.
 
-**Rule two.** Know this: the few seconds feel like relief, and you pay for them before and after. The relief was only the Little Monster going quiet. Lust has no benefits at all. You're giving up nothing.
+**Rule two.** Know this: the few seconds feel like relief, and you pay for them before and after. The relief was only the Little Monster going quiet. Lust has no benefits at all. You're giving up nothing the habit ever gave you.
 
 **Rule three.** "Just once" does not exist.
 
@@ -28,7 +28,7 @@ The whole method fits in your pocket. Two things: stand on your No, and be glad.
 
 ## Two lines to keep {-}
 
-Here are two old lines from the Bible. Learn them by heart. They're not for arguing with the Liar. He gets no answer. They're for you, on any ordinary day, at a red light or the sink, to remember who you belong to. Anyone can borrow them. They'll serve you better than a slogan on a coffee mug.
+Learn two old lines from the Bible by heart. They're not for arguing with the Liar. He gets no answer. They're for you, on any ordinary day, at a red light or the sink, to remember who you belong to. Anyone can borrow them. They'll serve you better than a slogan on a coffee mug.
 
 The first is from Paul, on sin losing its rule over you. He wrote:
 
@@ -37,8 +37,6 @@ The first is from Paul, on sin losing its rule over you. He wrote:
 The second is from Jesus, in John's Gospel. He said:
 
 > "If therefore the Son makes you free, you will be free indeed."
-
-That's the list. One fear is left.
 
 <!-- SOURCES (Chapter 32): no quotations other than Scripture.
 - The first ten instructions follow EasyPeasy's list in order, reworded for this book. The eleventh (go back for one man) is ours, added in the 2026-11-17 editorial pass. Instruction 8 swaps the bare decision in EasyPeasy's eighth instruction for the prayer and vow of Chapter 28.
@@ -69,3 +67,5 @@ That's the list. One fear is left.
 <!-- 2026-12-04 MOVING WINDOW 57 (ten readers): bridge from the ship chapter ('You've got a man to go back for. First...'); 'stand on your No' (the No is already said); rule 1 names the sinking ship, 'mope' cut; rule 2 shorter and plainer, counselor line no longer reads as defiance; 'stopgap' now 'half-step'; 'Get it straight' now 'Know this'; rule 6 gains the after-No picture (let the phone ring); rule 8 'your own hand' and slip hope ('your No still stands. Put the plate down.'); rule 10 cut to 'Pass it on. You know the man.' (third repeat of the rescue ask); 'the old lie. It' now 'the Liar. He'; em-dashes dropped from the four attributions. -->
 
 <!-- 2026-12-04 MOVING WINDOW 58: the W57 bridge 'You've got a man to go back for' read as a puzzle to most readers; cut. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Rule two now 'You're giving up nothing the habit ever gave you.'; 'Here are' opener folded; teaser 'One fear is left.' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

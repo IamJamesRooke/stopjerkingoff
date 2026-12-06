@@ -8,7 +8,7 @@
 
 A man coaches his kid's team on Saturday morning. He's patient with the slow kid. He brings the orange slices. By midnight the house is dark, and the phone is out.
 
-Ask him, and he'll say those two men never meet. *It's my private side. I keep it in a box. It touches nothing else.*
+He'll tell you those two men never meet. *It's my private side. I keep it in a box. It touches nothing else.*
 
 Three thousand years ago a king thought his roof was private too.
 
@@ -48,9 +48,7 @@ Count your promises.
 
 You meant every one. Meaning it was never the problem.
 
-And what keeps beating you? Not some huge beast. A Little Monster the size of a house cat, up in the back room. The little pest can't even talk. All he does is bang. Then a voice says, "Just tonight." The Liar wrote that line.
-
-![](images/illustrations/trusted-cat-sized-monster.png){.illustration width=80%}
+And what keeps beating you? A banging from the back room upstairs, and then a voice saying, "Just tonight." The Liar wrote that line.
 
 Break your word to yourself often enough, and you stop believing it. Then you say, "I'll get my money in order." Or "I'll get fit." Or "I'll be a better husband." And you don't believe a word of it. You know the man who's talking.
 
@@ -66,7 +64,7 @@ It's where he stands today, and a man can change where he stands.
 
 David's son, King Solomon, wrote a proverb that could be a portrait of his father. "Like a city that is broken down and without walls is a man whose spirit is without restraint." Turn it around and it's simple. A man with no restraint is a city with no walls.
 
-A city like that belongs to whoever shows up. A mood walks in. A bad day walks in. A match on an app walks in. A second look on the street walks in. A stranger on a screen walks in and pulls up a chair.
+A city like that belongs to whoever shows up. A mood walks in. A bad day walks in. A match on an app walks in. A stranger on a screen walks in and pulls up a chair.
 
 ![](images/illustrations/city-without-walls.png){.illustration width=80%}
 
@@ -109,3 +107,5 @@ You've seen the bill now. So why has no bill ever made you stop?
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): David halved (Uriah's speech, the general's letter detail, the 'sword never leave his house' line and the box-section retelling cut; the child's death per James's Decision 12 kept); 'Look at' x2 cut. Kept: 'There was never a box', the bounced check, 'Walls go back up', and the group's one 'The Liar wrote that line. You signed it.' (FIXLIST B3 keeps ch25). Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'You signed it' cut (now 'The Liar wrote that line.'); faith hinge 'Whatever you make of the judgment... The plain part holds' folded. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Pest re-description ('Not some huge beast... size of a house cat') and its drawing cut; Liar tie kept in one line. 'Ask him' opener and 'second look' list item cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

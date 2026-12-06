@@ -22,13 +22,7 @@ A man who never started still has empty evenings and bad days. But he doesn't ha
 
 ![](images/illustrations/rope-fear-on-both-teams.png){.illustration width=80%}
 
-## Why the warnings never worked {-}
-
-Every warning adds fear to a man who's already afraid, of the habit and of life without it. And a frightened man reaches for his comfort. You know what yours is.
-
-So the sermon and the horror story end the same way. The man goes upstairs.
-
-The list of costs in this book wasn't meant to scare you. Some lines stung, but none was a threat about someday. It was a receipt. It showed what you're already paying for those few seconds.
+The costs in this book were never a threat about someday. They were a receipt.
 
 ## The dread {-}
 
@@ -38,7 +32,7 @@ Many men with this habit describe it as a weight at the back of the mind. Most d
 
 ![](images/illustrations/rope-the-shadow.png){.illustration width=80%}
 
-It's the jolt when the talk turns to porn or hookup apps, or someone mentions a woman he's been messaging. It's the half second of dread when someone borrows his phone. It's the low hum of unease at bedtime, which he's always blamed on the day.
+It's the jolt when the talk turns to porn, or someone mentions a woman he's been messaging. It's the half second of dread when someone borrows his phone. It's the low hum of unease at bedtime, which he's always blamed on the day.
 
 Often the day didn't cause it.
 
@@ -109,3 +103,5 @@ The best part is the one you won't see arrive. One ordinary afternoon you'll rea
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Dread no longer called 'shadow' (BOOK-MAP item 7: the Liar's shadow is the Introduction's); heading now 'The dread'. David one clause. Window-and-voice line cut. Faith hinge folded into the plain reason. Closing question cut: ends on 'Nothing to hide. Nothing to dread.' Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Why the warnings never worked' cut to two sentences ending on the receipt (The Button owns the warnings point). 'hookup apps' list item cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

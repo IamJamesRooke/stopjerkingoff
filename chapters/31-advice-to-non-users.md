@@ -30,7 +30,7 @@ This part is for you, whether you're married to him or not. It isn't about how t
 
 ![](images/illustrations/beside-him-the-suitcase.png){.illustration width=80%}
 
-**You are owed the truth.** One full, honest account: what, for how long, and whether anyone else was involved. He gives it soon, once and whole, not in pieces. You decide how much detail you want. You may ask questions later, and he answers them.
+**You are owed the truth.** One full, honest account, given soon: what, for how long, and whether anyone else was involved. You decide how much detail you want. You may ask questions later, and he answers them.
 
 **You set the pace.** He may stop in a day. Trust takes much longer, and you don't have to hurry it to reward him. If you want to see his phone, ask, and he should show you. If you don't want that job, don't take it. You're not responsible for whether he stays free, and a fall of his is never your fault.
 
@@ -54,7 +54,7 @@ He's known for years, and he's preached that sermon to himself harder than you e
 
 ![](images/illustrations/beside-him-his-own-sermon.png){.illustration width=80%}
 
-Here's what's hard to see from outside. He doesn't keep doing it for the few seconds that feel good, whatever he says. He does it because he believes he can't manage without it. He thinks it calms him down, sends him to sleep and gets him through bad days. Underneath sits a bigger dread: that life without it would be gray. That dread is the Liar's best line. He's been reading it to him for years.
+From outside, one thing is hard to see. He doesn't keep doing it for the few seconds that feel good, whatever he says. He does it because he believes he can't manage without it. He thinks it calms him down, sends him to sleep and gets him through bad days. Underneath sits a bigger dread: that life without it would be gray. That dread is the Liar's best line. He's been reading it to him for years.
 
 Corner a man about it and he usually digs in. He hides it better, and a hidden habit grows more precious.
 
@@ -110,3 +110,5 @@ Don't confront him about the book or argue over it. Even if you win, you lose hi
 <!-- 2026-12-04 MOVING WINDOW 59 (ten readers): 'read over their shoulders' and 'come straight here' cut; 'He's the one who did it, and he's the one who can stop'; bedroom distance 'may be part of why' (was 'likeliest reason', an overclaim); trust line plain; Paul sentence split; 'licenses' now 'allows'; tired/sick line clarified ('never gave him a reason to push'); hope added for wives ('Marriages do come through this. Take all the time you need.'); 'Getting him to read' opening untangled; 'Win one and you've lost him' now 'Even if you win, you lose him'. Ashley Willis kept (sourced in SOURCES; wording still to verify). -->
 
 <!-- 2026-12-04 SOURCE CHECKED: Ashley Willis, "To the Husband Who Watches Porn: A Wife's Perspective", ChurchLeaders, Dec 12 2017. Both quotes are word for word ("Am I not enough for him?"; "I felt ugly and unwanted."). The page does not call her a pastor's wife, so that label is gone: 'a wife writing in 2017'. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'once and whole, not in pieces' cut (The Locked Door owns it); 'Here's' opener reworded. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

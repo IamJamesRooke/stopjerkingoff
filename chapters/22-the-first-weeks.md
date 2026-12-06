@@ -38,15 +38,13 @@ Men who quit by gritting their teeth get through this part too. The itch isn't w
 
 ## The turn signal and the wipers {-}
 
-For years you've answered the itch at set times and in set places. Now the places themselves set the banging off. The bed. The shower. The empty house. The phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The bell is the cue. The banging is what the bell sets off. The bell sounds like three plain thoughts. "I'm in bed." "I've just woken up." "Everyone's out."
+For years you've answered the itch at set times and in set places. Now the places themselves set the banging off. The bed. The shower. The empty house. The phone in the dark. So does the app you used to open. The bell is the cue. The banging is what the bell sets off. The bell sounds like three plain thoughts. "I'm in bed." "I've just woken up." "Everyone's out."
 
-Say you borrow your brother's truck. His turn signal sits where your wipers are. You know that perfectly well, and for two weeks you still switch on the wipers at every corner.
+Your brother lends you his truck. His turn signal sits where your wipers are. You know that perfectly well, and for two weeks you still switch on the wipers at every corner.
 
 ![](images/illustrations/first-weeks-wipers.png){.illustration width=80%}
 
 Nothing's wrong with you or the car. It's an old groove, and it wears out fast if you don't treat each misfire as a crisis. When the bell rings in the first days, you'll think, "This is when I'd normally do it." That's all it is. A cue is a reminder, and it can't give you orders. The world will keep ringing the bell too. It doesn't stop selling because you stopped buying.
-
-A recovery coach found out how little a cue can do when it's left alone. An urge hit him as he walked home from the gym. He didn't argue with it and he didn't obey it, and by the time he got home it had passed. His whole method is to do nothing. The urge, he says, "fades after maybe a minute or two."
 
 One man makes the bell louder. He quit to win a reward, like more energy or confidence, so he checks himself every morning, and every stray thought looks like failure. Leave the bell alone, and it wears out.
 
@@ -76,13 +74,9 @@ Paul wrote two things about these moments. "No temptation has taken you except w
 
 And it's not a sin to be tempted. The letter to the Hebrews, in the New Testament, says Jesus was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is like weather. It comes and goes, and it's no verdict on you.
 
-**Don't fight the thought.** Men who run on willpower spend their days trying to forget the habit. That works about as well as trying to fall asleep by staring at the clock. You don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, let it cross, and answer it with a better one: "I'm free." Don't follow the old thought, and don't keep the picture. You'll be surprised how soon you stop thinking of it at all.
-
-![](images/illustrations/marvelous-staring-at-the-clock.png){.illustration width=80%}
+**Don't fight the thought.** Men who run on willpower spend their days trying to forget the habit. You don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, let it cross. Don't follow the old thought, and don't keep the picture. You'll be surprised how soon you stop thinking of it at all.
 
 **Don't doubt your decision.** If you catch yourself feeling low, remember how much of the old lowness came with the habit. You had strong reasons for stopping, and the first weeks are the time to get them out and look at them again. Remember the lost years, the lost hours, the hiding and the distance from God. A voice will tell you they weren't so bad. By now you know whose it is.
-
-That's the far side of your No. From this side, it can still look a long way off.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'What if the banging never stops?' Kept, with the reader's lie added at the top and the epigraph removed (it is saved in PARKING.md). Takes 'When does the urge go for good?' from Questions Men Ask. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -148,3 +142,5 @@ That's the far side of your No. From this side, it can still look a long way off
 <!-- 2026-12-02 PICTURE PASS: The bell is the pet's telephone (Just Once, Let It Ring: the pet rings). 'the places themselves now ring the bell' became 'set the pet ringing'; 'The world will keep ringing it' became 'setting him off'. 'doesn't feed it' (a bell) became 'doesn't answer it'. The leftover itch is now the banging once 'he's out of the house and nobody's coming with a plate', matching the timeline in The Final Step. -->
 
 <!-- 2026-12-04 MOVING WINDOW 44 (ten readers): last line now a voice, not a bell ('That one isn't a bell. It's a voice'), so a cue never 'sounds reasonable' and Isn't It Marvelous? opens on that voice; bell defined once as the cue, the banging as what it stirs up; the three bell thoughts are spoken, not a bullet list; long places sentence split; Willpower Method now 'gritting their teeth'; superpowers glossed; 'I'm free' left to Isn't It Marvelous? (here: 'let it ring'); heading 'One man, week one' (he's in bed, not on a couch); 'aroused' cut; 'no history to delete'; starting gun glossed; doorbell. Coach quote kept: sourced above (QuitByHealing). Joins: Decide, and Be Glad lost its 'Don't brace' warning (this chapter answers it) and heading is 'One warning'; 'Waiting isn't a night off'; 'That promise is for the man walking out of the habit'; Isn't It Marvelous? no longer ends 'That's the first weeks'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): recovery coach paragraph, the 'I'm free' answer, the clock simile and its drawing (marvelous-staring-at-the-clock) cut; starting gun kept; teaser ending cut (ends on 'By now you know whose it is'); 'Say you' opener and one list item thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

@@ -44,7 +44,7 @@ Stopping was never the whole point. It clears the ground. The point was to becom
 
 ## Pass it on {-}
 
-This book is free to share. You may copy it, print it, translate it and hand it around without asking anyone. Just say where it came from, and share it on the same terms. It grew out of a free online book called EasyPeasy, which was handed around the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
+This book is free to share. It grew out of a free online book called EasyPeasy, which was handed around the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
 
 Send one man the book with one line: "This worked for me." The men who need it will read it in the dark, alone, the way you probably did.
 
@@ -52,7 +52,7 @@ Send one man the book with one line: "This worked for me." The men who need it w
 
 ## The house {-}
 
-Think back to the house one last time. Open the windows. The pet's stink will fade.
+One last time, the house. Open the windows. The pet's stink will fade.
 
 ![](images/illustrations/open-windows.png){.illustration width=80%}
 
@@ -60,7 +60,7 @@ And the man who used to sit on the couch beside his wife with his phone face dow
 
 ![](images/illustrations/now-phone-face-up.png){.illustration width=80%}
 
-And the man who used to lie in bed at two in the morning, scrolling in the dark? He's asleep. His phone is charging in the kitchen.
+And the man who used to lie in bed at two in the morning, scrolling in the dark? He's asleep. He pressed the button, and his phone is charging in the kitchen.
 
 And the Liar? He's still out in the yard, throwing his voice up at an open window. He'll have a new line tomorrow. Let him. Nobody in this house has to carry a plate, and you know whose lips are moving.
 
@@ -122,3 +122,5 @@ You're free, and you're ready to be useful. Go in peace.
 <!-- 2026-12-04 MOVING WINDOW 57 (ten readers): 'Only your living'; 'confessed' (church word, narrator isn't a believer) now 'over and done'; wife 'deserves', not 'owed'; guard line cut (said in the rules); EasyPeasy named as the free book this one grew out of; 'carried the pet' (clashed with carrying the plate) now 'starved the pet and put him out'; dragon line cut (no dragon in the canon); the couch man, the bed man and the button restated in place; 'the old liar' now 'the Liar'; 'fit for service' (sounds earned) now 'ready to be useful'. -->
 
 <!-- 2026-12-04 MOVING WINDOW 58 (ten readers): 'start again from there tomorrow' (sounded like zero) now 'That's all today asks. Tomorrow you'll stand on the same No.'; the practice line names the Liar and gives no answer back (rule 6); Matthew 6:34 placed honestly (hillside, worry over food and clothes); 'made to enjoy' (God-only, insider) now 'The old book says you were made to know him, and a clear head finally has room for that'; 'three thousand years' made defensible; 'for the rest of your life' (brought back the lifetime) now 'one day at a time, and you won't do it alone'; EasyPeasy introduced plainly; after the pet is put out, 'Let it ring' (matches rule 6); the smell explained as the pet's stink; 'carries a plate anymore' now 'has to carry a plate'; 'whose voice' now 'whose lips are moving'. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): license terms cut (Attribution has them); button echo in 'The house' ('He pressed the button'); 'Think back' now 'One last time, the house.' Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

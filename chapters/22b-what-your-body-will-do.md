@@ -26,7 +26,7 @@ A man who stops is often startled by his own body. It keeps right on being a man
 
 A man stops, and for the first days his desire is loud. Then it goes quiet. He stops waking up hard. A beautiful woman walks past, and nothing stirs. He feels as if something has switched off.
 
-He doesn't know this is common. He thinks, "Stopping broke you. Better check." Notice the word "you." That's the Liar, throwing his voice from the yard.
+He doesn't know this is common. He thinks, "Stopping broke you. Better check." That "you" is the Liar, throwing his voice from the yard.
 
 ![](images/illustrations/body-he-thinks-it-broke-him.png){.illustration width=80%}
 
@@ -50,7 +50,7 @@ How long does it last? Some men never get one. Men who do often say a week or tw
 
 See it for what it is. The pet has gone quiet, and you're worried about the silence. Enjoy the quiet.
 
-So don't test. Not with a screen, an app, an old scene in your head, or your hand. Not "just to check". Leave your body alone, and it'll announce its own return, often on some ordinary morning, with no help from you.
+So don't test. Not with a screen, an old scene in your head, or your hand. Not "just to check". Leave your body alone, and it'll announce its own return, often on some ordinary morning, with no help from you.
 
 ## A real check {-}
 
@@ -89,3 +89,5 @@ That's your body, and none of it is a slip. But what if you do slip?
 <!-- 2026-12-04 MOVING WINDOW 52 (ten readers): 'the old liar'/'the liar' now 'the Liar'; 'a great many men' (uncounted) now 'men'; the phone (the pet's, after the No) now 'The pet has gone quiet'; the closing flu repeat and 'like a grown man' cut (the doctor advice already stands above). Kept: 'And that ends his freedom for a long time' (James's Decision 20); the 'annoying flies' quote (sourced: research/round2/sources-log.md, a 76-day man). -->
 
 <!-- 2026-12-04 MOVING WINDOW 53 (ten readers): the Liar now speaks inside the flat-spell story ('Stopping broke you. Better check.' with the I-to-you clue from Whose Voice Is That?), so 'Look at what the Liar just did' has a referent; the flies quote placed ('seventy-six days in', sourced); 'plumbing' glossed; morning erections note the flat-spell pause; 'complaint' now 'story'; 'measured in a lab' now 'Doctors haven't studied ... well'; married sentence untangled; 'bench-press a truck' now 'as strong as a bull'; the hook no longer promises a morning ('maybe') or repeats Never Test It's opening. Kept, against eight readers: 'And that ends his freedom for a long time' (James's Decision 20; FLAGS). -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Notice the word' folded ('That "you" is the Liar'); test list thinned by one item. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

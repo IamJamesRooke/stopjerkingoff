@@ -44,17 +44,7 @@ She's standing in a bathroom, alone, holding a pose for a phone. She's somebody'
 
 Don't blame her for the picture. She grew up in the same world you did, and it taught her what gets attention.
 
-Notice what just happened. A minute ago she was a picture. Now she's a person. "Looking is free" can't survive that switch. It only works while she's a picture.
-
-## Picture him trying it {-}
-
-Now take the pose itself, and give it to the Little Monster.
-
-There he is in front of the mirror, pouting. Scrawny chest puffed out, then caving right back in. Fur slicked flat with spit. He reeks like cheese left to rot in a car in midsummer.
-
-![](images/illustrations/why-monster-duck-face-selfie.png){.illustration width=80%}
-
-That's the hunger with the mask off.
+A minute ago she was a picture. Now she's a person. "Looking is free" can't survive that switch. It only works while she's a picture.
 
 ## The first look and the second {-}
 
@@ -78,7 +68,7 @@ The woman on your phone isn't in the room. She's light on a piece of glass.
 
 The scroll has never given you anything but the itch for the next swipe.
 
-You don't have to throw out the phone, but an app that keeps walking you up to your line can go. Next time, ask your one question. You'll see a woman in a bathroom, and the Little Monster in the mirror behind her, pouting.
+You don't have to throw out the phone, but an app that keeps walking you up to your line can go. Next time, ask your one question. You'll see a woman alone in a bathroom, holding a pose for a phone.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'm only looking. Looking is free.' Merges A Scroll Isn't Porn and Why Are You Doing That? The joke lands on the pest, never on her: the fish-kiss and pulled-muscle lines, the captions and the list of things to tell her ('put some clothes on') are parked, with the shirtless man, 'some women do this on purpose' and the pin-up drawing. The scrupulosity paragraph is kept. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -155,3 +145,5 @@ You don't have to throw out the phone, but an app that keeps walking you up to y
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): Matthew 5:28 now a clause (quoted in full in The Back Door); 'Out under the window' cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Closing question made a statement; 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Picture him trying it' section (pest pouting in the mirror, rotting-cheese line, drawing) cut; closing mirror clause replaced by her own picture. 'Notice' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

@@ -8,7 +8,7 @@
 
 *I'm talking to real women now.*
 
-The women are real. Ask what a man is talking to them for, by text or across a room.
+The women are real. The question is what a man is talking to them for, by text or across a room.
 
 ## Shopping {-}
 
@@ -42,7 +42,7 @@ A slot machine, the kind in a casino, pays a little, now and then, and you never
 
 And see who earns. An app makes its money while you keep looking. A man who finds his wife deletes it.
 
-So ask yourself plainly. Are you looking for a wife, or looking for a hit?
+So which is it? Are you looking for a wife, or looking for a hit?
 
 ## The man who wins {-}
 
@@ -78,7 +78,7 @@ On his last day, blind and brought out to be laughed at, he prayed, and the stor
 
 Now put a man nobody can steer in a room full of women.
 
-He can still see that a woman is beautiful. Her beauty just stops deciding things. He doesn't buy the drink or laugh at the joke that wasn't funny. He treats her the way he treats everyone, which is fairly. He can like a woman, tell her so plainly, and go on with his day and wait for her answer.
+He can still see that a woman is beautiful. Her beauty just stops deciding things. He doesn't buy the drink or laugh at the joke that wasn't funny. He treats her the way he treats everyone, which is fairly. He can like a woman, tell her so, and go on with his day and wait for her answer.
 
 ![](images/illustrations/led-free-at-the-party.png){.illustration width=80%}
 
@@ -86,7 +86,7 @@ Where does a man learn he's worth having? Not from a yes. A yes wears off by Mon
 
 A man who knows he's worth having doesn't need a vote every weekend.
 
-If you're keeping women waiting as backups, they're people. Let them go today, kindly and plainly.
+If you're keeping women waiting as backups, they're people. Let them go today, and kindly.
 
 Once you've seen how the steering works, there isn't much left for anyone to grab.
 
@@ -156,3 +156,5 @@ Once you've seen how the steering works, there isn't much left for anyone to gra
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'read on anyway' aside cut; two of three Liar tags cut; 'One thing doesn't wait' formula cut from the backups line (the specific instruction stays). Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Opening texter with backups cut (echoed Who Is Telling You This); one line bridges to 'Shopping'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Ask what' opener, 'ask yourself plainly', two more 'plainly' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

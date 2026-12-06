@@ -18,7 +18,7 @@ It's what a boy feels on his first diving board. The board is two feet above the
 
 He isn't afraid of the water. He's afraid of the step.
 
-Your step is one word, No, said out loud when your day comes.
+Your step is one word, No, said out loud at the Final Step.
 
 One step, and the boy comes up laughing.
 
@@ -36,7 +36,7 @@ They think a way back makes them braver. It does the reverse. Every time the Lit
 
 A man with no way back has nothing to bargain with, and the urge passes.
 
-So ask what the way back is for. If you still want one, some lie is still standing. Ask what you think you'd be losing.
+So what's the way back for? If you still want one, some lie is still standing.
 
 ## No substitute {-}
 
@@ -64,7 +64,7 @@ The first is the man who bans the internet, avoids the beach, and lives as if ev
 
 The second is the dare. This man props the phone on his chest in bed to prove how strong he is.
 
-Between the two sits plain sense. Plain sense isn't the step, though. The No is the step. This is only housekeeping, and it starts the day you say it. Charge the phone in the kitchen. You're not afraid of it. A man half asleep at two in the morning decides badly, and the nightstand is just a stupid place for it.
+Between the two sits common sense. Common sense isn't the step, though. The No is the step. This is only housekeeping, and it starts the day you say it. Charge the phone in the kitchen. You're not afraid of it. A man half asleep at two in the morning decides badly, and the nightstand is just a stupid place for it.
 
 ![](images/illustrations/temptation-phone-in-the-kitchen.png){.illustration width=80%}
 
@@ -80,7 +80,7 @@ Once you've said your No, don't hide at home for the first weeks. What sent you 
 
 While you're out, you'll find you don't need anything from any woman in the room. You can talk to her, enjoy the talk, and go home with a clear head.
 
-Paul wrote to Timothy, a young pastor he had trained, and gave two orders in one breath. Run from the lusts that pull at a young man. Chase what's good, alongside others who want the same. Both orders are plain good sense for anyone. Run from the one thing, and run after the rest.
+Paul wrote to Timothy, a young pastor he had trained, and gave two orders in one breath. Run from the lusts that pull at a young man. Chase what's good, alongside others who want the same. Both orders are good sense for anyone. Run from the one thing, and run after the rest.
 
 So go after the good things. A trail. A workbench. A long supper with friends. That isn't a substitute. It's your life, handed back.
 
@@ -119,3 +119,5 @@ The step takes one second. The water's fine.
 <!-- 2026-12-02 PICTURE PASS: 'the same drink in another glass' became 'the same dinner on another plate' (the plate is the book's picture for each feeding; the glass belongs to the bleach chapter). 'some men feed it' (eating to quiet the restless feeling) became 'try to eat it away', so feeding means only the act. -->
 
 <!-- 2026-12-04 MOVING WINDOW 46 (ten readers): 'two sizes' no longer said twice (Isn't It Marvelous? now ends on it); the step named in place ('one word, No, said out loud when your day comes') so the board and The Final Step agree; grief example (repeated the father story) now losing your job; the hatch, not 'it'; Jesus's swept house told without a spirit coming back ('Worse trouble moved in than had moved out'; Matt 12:43-45 paraphrase); capitals gone (audio); Willpower Method now 'gritting your teeth'; 'The No is the cure, and this is only housekeeping'; Paul to Timothy split into short sentences; 'plain good sense for anyone'; first weeks advice tied to after the No. Joins: Isn't It Marvelous? 'Now picture the first weeks after your No', 'Men who run on willpower', 'five minutes of noise' (no benefit), 'a little banging'; Fit for Service: the sober men's saying now 'will tell you this'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'when your day comes' now 'at the Final Step'; two 'Ask' openers folded into one question; 'plain' x3 thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

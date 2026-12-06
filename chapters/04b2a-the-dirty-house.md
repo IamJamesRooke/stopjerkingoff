@@ -52,7 +52,7 @@ Now try the claim on yourself. What a man does for his health is dull. He takes 
 
 If you did this for your prostate, it would look like that. It never does.
 
-The world goes a lot further than your doctor ever did. It plays Dr. Scratchmore, telling a man with a rash, "Keep scratching. Harder!"
+The world goes a lot further than your doctor ever did. It plays a quack, Dr. Scratchmore, telling a man with a rash, "Keep scratching. Harder!"
 
 ![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
 

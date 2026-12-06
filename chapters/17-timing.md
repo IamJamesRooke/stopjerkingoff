@@ -12,7 +12,7 @@ That line has one clever twist.
 
 When life is hard, it's the wrong time to stop, because you think you need it. When life is calm, there's no hurry, because things aren't so bad. One or the other is always true. So the right week never comes.
 
-Every week is a fine week to keep the habit, the app, the late-night scrolling and the second look.
+Every week is a fine week to keep the habit, and the late-night scrolling with it.
 
 The book of Ecclesiastes, in the Bible, has a line for the farmer who waits for perfect weather. "He who observes the wind won't sow; and he who regards the clouds won't reap." To sow is to plant. To reap is to harvest.
 
@@ -34,15 +34,11 @@ Stopping won't be easier next year. You'll only have paid another year for it. D
 
 ## "Not tonight, anyway" {-}
 
-The Liar has a second line, and it sounds like a win. It goes, "Not tonight, anyway."
+The Liar has a second line, and it sounds like a win. "Not tonight, anyway."
 
-Some night while you read this book, the Little Monster may start banging and you won't go up. Nobody forced you. Don't call that night a win. Listen to the words. Not tonight.
+A door-to-door salesman hears "not today" and writes down when to come back. The Liar works the same way. He can lose tonight and not mind, so long as the question stays open.
 
-A door-to-door salesman hears "no" and crosses your house off his list. He hears "not today" and writes down when to come back. To him, "not today" is almost as good as a yes.
-
-The Liar works like that salesman. He can lose tonight and not mind, so long as the question stays open. He only needs one yes. You'd need a fresh no every night until you die, and that's willpower for life.
-
-Don't try to answer it yet. One plain No, said out loud, closes the question for good. Until then, when you hear yourself say "not tonight, anyway", listen for who's writing it down.
+Your No, said out loud, closes it for good. Until then, when you hear "not tonight, anyway", listen for who's writing it down.
 
 ## No date to pick {-}
 
@@ -100,3 +96,5 @@ Do one thing now. Name the hardest week you can see coming after you finish the 
 <!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): new section "Not tonight, anyway" (James's own 3 AM line, 12-03). A no for tonight keeps the question open; never praised as a step, never turned into a vow. Picture: the salesman who writes down when to come back. -->
 
 <!-- 2026-12-04 MOVING WINDOW 40-41 (ten readers): 'never a bad week to keep the habit' (heard as the opposite) now 'by the Liar's math'; the grandfather image cut; 'Later has a small cousin' became 'The Liar has a second line'; 'Nothing's wrong with that night' (praised a half-step) became 'Don't call that night a win'; the salesman is door-to-door and the Liar 'works like' him from under the window (canon: no door); 'Don't fix it yet ... has its day' replaced by one plain No at the final step; 'just notice' (closer used one chapter earlier) became 'listen for'; 'The date is set' (contradicted 'not choosing a date') became 'No date to pick', with a guard against reading slowly to stall; the plate goes 'up to the pest'; the opportunity list (business trip, wife away, empty apartment, hotel room) cut and its drawing timing-the-hotel-room dropped; 'It's a better one' (unproven) became 'The banging is no louder'; sow and reap glossed. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Not tonight, anyway' salesman cut to three short paragraphs; range list in the opening cut to one item. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

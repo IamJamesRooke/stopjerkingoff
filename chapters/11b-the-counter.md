@@ -10,15 +10,15 @@
 
 <!-- 2026-12-06 five-star run: bB-ch28-31 round 2. Tank line now his feeling, not a claim about willpower science; 'whether you need to' (a loophole) now 'whether the night has anything in it'. -->
 
-Quitting usually goes like this. A man picks a date, blocks the sites, deletes the dating app, grits his teeth and waits. Call it the Willpower Method. It's any way of quitting that leaves a man feeling he's sacrificed something.
+A man picks a date, deletes the dating app, grits his teeth and waits.
 
-Its whole plan is that one sentence. Hold out long enough, and the wanting stops.
+His whole plan is that one sentence. Hold out long enough, and the wanting stops.
 
 How long is long enough?
 
 ## Nobody tells you {-}
 
-Pass a driving test, and you know the moment you've passed. The examiner tells you. On the Willpower Method nobody tells you. So the man counts.
+Pass a driving test, and you know the moment you've passed. The examiner tells you. When you're holding out, nobody tells you. So the man counts.
 
 Now there's an app for it. It pings him every morning: Day 47! Badges! Then it asks for Day 48. A climbing number feels like proof.
 
@@ -38,7 +38,7 @@ So what does the man at zero do? Most often he thinks, "Well, it's ruined now." 
 
 ## Why holding out is misery {-}
 
-Watch the method at work. The man who quits by willpower doesn't start out thinking, "Wonderful! I never have to do this again!" He starts in dread. He texts a friend: "Pray for me. This month is going to be rough." Nothing wrong with the prayer. Listen to the forecast.
+The man who quits by willpower doesn't start out thinking, "Wonderful! I never have to do this again!" He starts in dread. He texts a friend: "Pray for me. This month is going to be rough." Nothing wrong with the prayer. Listen to the forecast.
 
 He still believes the habit gave him something. So he feels robbed every night, and feeling robbed is a strain all by itself.
 
@@ -52,7 +52,7 @@ Three days ago he was listing every reason to stop. Now the reasons to start arr
 
 He gives in. Then he draws the obvious conclusion. He's weak.
 
-He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made sense to him. But he was running on false information, the kind the Liar feeds every man. He believed it and carried the plate up to the Little Monster.
+He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made sense to him. But he was running on false information, the kind the Liar feeds every man. He believed it, and he climbed the stairs.
 
 ## The prize {-}
 
@@ -60,23 +60,23 @@ A man short of reasons to hold out adds a prize at the end. "If I make it to the
 
 The internet offers grander prizes: a deeper voice, clear skin, women drawn across the room by forces unknown. Those are just the qualities a man would have if he weren't hooked. On day twelve the mirror shows the same face. He decides he gave it up for nothing, and goes back.
 
-"I'll quit to get women" is the same bribe with a nicer label. It doesn't evict the Little Monster. It moves him down the hall, from the screen to the chase: the apps, the second look, the hunt for a woman's attention.
+"I'll quit to get women" is the same bribe with a nicer label. It doesn't evict the Little Monster. It moves him down the hall, from the screen to the chase, the hunt for a woman's attention.
 
 A prize ties stopping to a payment. If the payment doesn't come, he feels cheated. If it comes, the reason has expired.
 
 ## Arm-wrestling yourself {-}
 
-It feels like two wills in that man. One wants to be free. The other wants one more night. The Willpower Method sends the first to beat the second, every day.
+It feels like two wills in that man. One wants to be free. The other wants one more night. Willpower sends the first to beat the second, every day.
 
 But it's all one man. He's arm-wrestling himself, and whichever arm wins, he's the one who's tired.
 
 ![](images/illustrations/two-wills-arm-wrestling.png){.illustration width=80%}
 
-The most honest account of that match is two thousand years old. Paul was beaten, shipwrecked and stoned, and he kept going. If grit were the cure, he had plenty. Yet in his letter to the Romans he wrote this, in the first person. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In plain words: I keep doing the thing I hate.
+The most honest account of that match is two thousand years old. Paul was beaten, shipwrecked and stoned, and he kept going. If grit were the cure, he had plenty. Yet in his letter to the Romans he wrote this, in the first person. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In other words: I keep doing the thing I hate.
 
 Then he cries out, "Who will deliver me out of the body of this death?" He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
 
-Grit didn't end that war, even for Paul. A stronger arm never ends it. Paul's answer was a person, and for the believer the answer is still a Who. The plain part holds for anyone, and it fits in one line.
+Grit didn't end that war, even for Paul. A stronger arm never ends it. Paul's answer was a person, and for the believer the answer is still a Who. The part anyone can weigh fits in one line.
 
 **What ends it is seeing that the night has nothing in it.**
 
@@ -86,7 +86,7 @@ That's this book's one job, a chapter at a time: to show you the night has nothi
 
 ## Lose count {-}
 
-So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can carry the plate up, eyes open. The only question worth asking is whether the night has anything in it.
+So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can feed him with your eyes open. The only question worth asking is whether the night has anything in it.
 
 Next time the banging starts, watch for a picture: the pest upstairs, the voice under the window. If it shows up before you move, that isn't willpower. That's you seeing. What you do next is still your choice.
 
@@ -173,3 +173,5 @@ Ask a man who quit biting his nails how many days it's been. Chances are he can'
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Prize/cape section shrunk; cape drawing and willpower-tank drawing cut (crowded chapter, FIXLIST C5). Paul named, not introduced. Faith hinge folded; spoken lead-in before the capitals line. Two signed-line variants cut. Limit hand-off cut: ends on 'That's what free looks like.' Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Pastor fix: 'and for the believer the answer is still a Who' before the thesis line; the long capitals line set in sentence case; 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Quitting usually goes like this' paragraph cut to one line; 'Call it the Willpower Method' and its later uses dropped. 'Watch' opener, two plates, two 'plain', one list cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

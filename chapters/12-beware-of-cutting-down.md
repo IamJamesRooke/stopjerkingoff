@@ -26,7 +26,7 @@ Stay with that third thing, the special Saturday. The whole trick is in it.
 
 The relief was never in the act. It's the itch ending. The longer the itch nags, the bigger the relief, and the surer he is that he's enjoying something. He's turned a dull routine into a treat by making himself suffer for it first.
 
-By Saturday night the Liar has his line ready: "You waited all week. You've earned this." He believes it, and up goes the plate.
+By Saturday night the Liar has his line ready: "You waited all week. You've earned this." He believes it, and up he goes.
 
 The man set out to shrink the habit. He's made it the center of his calendar.
 
@@ -64,7 +64,7 @@ Paul doesn't say to make a smaller provision. He says to make none. You can't st
 
 ## The relief {-}
 
-Here's the whole rule.
+The whole rule fits in one line.
 
 **DON'T CUT IT DOWN. CUT IT OUT.**
 
@@ -126,3 +126,5 @@ Cutting it out is where you're headed. You don't have to get there tonight, and 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Trimmed where it repeated The Counter (willpower-for-life block, heroin line; the heroin line lives in Let It Ring). Paul named only. Two faith hinges cut. Window-and-sign line now 'the Liar has his line ready... He believes it'. Lead-in before the capitals rule. Closing hand-off cut. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Flat' tic now 'Dull'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): One general 'plate' cut; 'Here's' lead-in to the capitals line reworded. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

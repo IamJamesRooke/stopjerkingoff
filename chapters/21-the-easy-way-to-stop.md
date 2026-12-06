@@ -10,7 +10,7 @@
 
 It is. The whole method is two instructions.
 
-First: **decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. When your day comes, you'll say it as one No, out loud.**
+First: **decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. At the Final Step, you'll say it as one No, out loud.**
 
 Second: **don't mope about it. Be glad.**
 
@@ -36,17 +36,19 @@ The old vow was a promise to go without. This decision comes when you no longer 
 
 ## One man's last time {-}
 
-Take a man in a parked car at lunch, phone in hand, breaking a promise he made that morning. Here's how it ends for him.
+Take a man in a parked car at lunch, phone in hand, breaking a promise he made that morning.
 
 He's spent years in the loop. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old emptiness.
 
 One afternoon he sets the phone down, starts the engine, and knows it was the last time. It isn't a vow. He's seeing what's true.
 
+The cravings he'd braced for never came.
+
 <!-- 2026-12-06 Phase 1 (final polish, GROUP-JOBS ch45 job 6): the couch scene is cut, so its drawing is parked here for the lead editor: ![](images/illustrations/easy-way-face-down.png){.illustration width=80%} -->
 
-Why so smooth? The terrible cravings a man braces for come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work or stuck in an airport, and you barely notice. Nobody's cured in an airport. He just isn't wavering. The misery is in the wavering, the "maybe just tonight", the door left open a crack.
+Why so smooth? Those cravings come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work or stuck in an airport, and you barely notice. Nobody's cured in an airport. He just isn't wavering. The misery is in the wavering, the "maybe just tonight", the door left open a crack.
 
-So when your day comes, you won't be hoping you've stopped. You'll know it.
+So after your No, you won't be hoping you've stopped. You'll know it.
 
 ## Free from the day of your No {-}
 
@@ -77,8 +79,6 @@ And you can't order yourself to feel glad about losing something you value. You 
 Waiting isn't a night off from seeing. Turn around tonight in your mind. Confess it now. Forgiveness never has to wait. If you've already stopped, stay stopped. Only the spoken No waits for its day. Until then, if you carry a plate, carry it with your eyes open, and notice whose voice talked you into it.
 
 What makes this decision hold isn't guilt, and it isn't grit. It's that you've seen the trap for what it is.
-
-So what will it feel like when your day comes, and the plate stops going up?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'It can't be that simple.' Retitled from The Easy Way to Stop, which sounded like chapter 2 by ear. Names the confess, resolve, fail loop. Parked: the epigraph (the verse is quoted in place), 'A man who can be trusted' and Chalmers (A City Without Walls owns the hard sentence), Romans 8:1, 'JESUS DID IT!', the Kanojia guilt line, the recovery writer's identity line. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -126,3 +126,5 @@ So what will it feel like when your day comes, and the plate stops going up?
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
 
 <!-- 2026-12-04 MOVING WINDOW 43 (ten readers): decide-now vs No-later untangled: instruction 1 says 'When your day comes'; 'On the day you say your No'; the warning says 'Say it once you've seen through every lie, at the final step'; the tonight paragraph cut to one 'tonight' with a guard ('no license to feed the pest'); the Liar's-not-tonight line added in w42 cut (confused readers). 'done the first one' now 'tried deciding'; 'act' now 'trick'; 'refusing to go back' now the plate and stairs; couch man stays on the couch (cushion, not nightstand); grace glossed; 'moping in religious clothes' now 'with a Bible in his hand'; 'he might' now 'God might'; 'few weeks to starve' left to The First Weeks; hook no longer names the next title. Repentance quote flagged by all ten is sourced (Brother Zeke, notes above). Joins: The First Weeks (no No-yet repeat, couch line cut, 'woken up hard' plain, 'him' fixed, truck sentence split, last line no longer contradicts 'fainter', hook leads to Isn't It Marvelous?); Will It Be Harder for Me? (Corinth placed; thorn not removed, grace to carry it). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): seam fixed before 'Why so smooth?' ('The cravings he'd braced for never came.'); 'when your day comes' x3 now 'At the Final Step', 'after your No', or cut with the teaser ending (chapter ends on 'seen the trap for what it is'); 'Here's' line cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

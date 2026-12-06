@@ -12,7 +12,7 @@
 
 You've walked the whole hall now, and looked into every room. Same pest, last room. So here's the question you've been circling. Where exactly is the line?
 
-Think about when you last redrew yours. Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging, and the Liar read you the new rule. It sounded like plain good sense.
+When did you last redraw yours? Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging, and the Liar read you the new rule. It sounded like good sense.
 
 Nobody should write his grocery list while he's hungry.
 
@@ -40,13 +40,13 @@ A man with one room left is nowhere near free.
 
 Only one line leaves the Little Monster no room, and it's very old. You don't have to agree yet. Just hear where the line is. Sex belongs with your wife, the woman you've promised to keep.
 
-Here's the test, in full. Is this a gift, given inside a promise I've already made, out loud and in front of witnesses? Or is it a hit I'm taking, like a dose of a drug?
+The test is simple. Is this a gift, given inside a promise I've already made, out loud and in front of witnesses? Or is it a hit I'm taking, like a dose of a drug?
 
 A gift has a person at the other end and a promise underneath it. A hit has only you.
 
 ![](images/illustrations/line-gift-or-hit.png){.illustration width=80%}
 
-Think about what sex is. It can make a child, and it ties two people together. It's the most one body can say to another: all of me, to you. With no promise under it, a man's body says all of that, and he doesn't mean it. That may be why it can leave an empty feeling, even when both were willing.
+What is sex? It can make a child, and it ties two people together. It's the most one body can say to another: all of me, to you. With no promise under it, a man's body says all of that, and he doesn't mean it. That may be why it can leave an empty feeling, even when both were willing.
 
 You don't have to take any of that on faith. Put these questions to each easier line, one at a time.
 
@@ -69,7 +69,7 @@ You may be single, past forty, and unsure you'll ever marry. Then the line looks
 
 You may think marriage is a bad bet. It's a real bet, and it can go wrong. So can anything worth having.
 
-And if you've spent years on the wrong side of the line, so have a great many men. The line isn't a verdict on your past. It's a map, and a man can't walk out of a place until he knows where it ends. Your past can be forgiven. The Bible says it was paid for before you drew your first line. And the map starts where you stand.
+And if you've spent years on the wrong side of the line, so have a great many men. The line isn't a verdict on your past. It's a map, and a man can't walk out of a place until he knows where it ends. Your past can be forgiven. And the map starts where you stand.
 
 Don't drag yourself over to the right side tonight by force. Force only wears you out and leaves the Little Monster's room made up. A man walks away from the wrong side when he sees nothing there worth having. Keep reading. Fists won't get you there. Seeing will.
 
@@ -117,3 +117,5 @@ SOURCES: Epigraph and body quotation: Proverbs 5:15 (WEB, checked 2026-11-20). "
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'Same pest, last room.' added near the top; forgiveness line now carries a plain reason (a friend who forgave you); generic guard 'If someone else is being hurt' cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'You don't have to agree yet. Just hear where the line is.' added before the rule (rule word for word); two faith hinges folded or cut; 'flat' now 'quick'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'paid for before you drew your first line' cut; 'Think about' x2, 'Here's the test' and 'plain' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

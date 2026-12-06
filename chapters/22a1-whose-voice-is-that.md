@@ -16,7 +16,7 @@ The wanting is yours. The speeches for feeding the pet aren't. The Liar says, "I
 
 You know the "you" test. When "I could use it" turns into "You know you want to", his lips just moved.
 
-You've caught him, sweating in your flashlight beam out in the yard.
+You've caught him at the window.
 
 ![](images/illustrations/devil-caught-in-the-beam.png){.illustration width=80%}
 
@@ -26,7 +26,7 @@ Some nights the voice never says "you". Then use a second test. Whoever is talki
 
 ![](images/illustrations/wiggle-pet-and-devil.png){.illustration width=80%}
 
-Hearing the voice doesn't mean you believe the lies again. A man hears "I need it tonight" in his own head and his stomach drops: "The book hasn't worked." Ask one question: *do I actually believe what that voice just said?* If the honest answer is no, your understanding is fine. You've only heard the old act.
+Hearing the voice doesn't mean you believe the lies again. A man hears "I need it tonight" in his own head and his stomach drops: "The book hasn't worked." One question settles it: *do I actually believe what that voice just said?* If the honest answer is no, your understanding is fine. You've only heard the old act.
 
 Paul knew that wanting too. When he asked who would rescue him, his answer was God, through Jesus.
 
@@ -61,3 +61,5 @@ None of this is a fight. You're keeping the pet starved, and you can be cheerful
 <!-- 2026-12-04 MOVING WINDOW 51 (ten readers): the test's unsourced provenance ('from addiction recovery, and pastors teach the same') now 'an old, plain test'; the pet 'can bang and ring' (he rings the phone after the No); Paul placed (Romans: 'did the very things he hated'), 'That isn't an excuse'; 'It gets none' (against the one spoken No) now 'After your one No, it gets nothing more'. -->
 
 <!-- 2026-12-04 MOVING WINDOW 52 (ten readers): ventriloquist glossed in place; 'He stands' now 'The Liar stands'; the test: 'old' (unsourced) cut, 'Push back' (against 'Don't argue') now 'Stay quiet, and the voice gets pushy', the italic 'you' (eyes only) and 'calling you "you"' (tongue-twister) now 'stops saying "I" and starts saying "you"'; the I-thought loophole closed ('A thought that keeps saying "I" hasn't proved it's yours'); 'The plain reason is as good' now 'You don't need More to know it'; 'done the deed' now 'carried it'; Paul glossed, 'the sin living in him', and Romans 7's rescue added (God, through Jesus; 'Take the help'); lines 'you don't say them to the Liar ... he gets nothing more from you'; a fifth line, a prayer; 'keeping the pet starved' (he is already out); hook reworded. Not taken: 'dust on his fingers' (the Liar's canon look, from the Introduction). -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'flashlight beam' (new prop) now 'caught him at the window'; 'Ask one question' now 'One question settles it'. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

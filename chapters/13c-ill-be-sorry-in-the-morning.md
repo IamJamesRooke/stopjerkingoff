@@ -8,7 +8,7 @@
 
 <!-- 2026-12-06 five-star run: bC-ch32-35 round 3 (final). The skeptic's reason beside the forgiveness line is now plain heard once ('think of a friend who forgave you. He didn't wait until you'd suffered enough.'; was the truck not pulled out of the ditch, which repeated the point before it); 'you're even. Nothing owed.' glosses the idiom. -->
 
-Sometimes the morning is planned before the evening even starts. Tonight, the habit, or the apps, or the old scene you replay. Tomorrow, the guilt. A man who prays hears a holier version, from the same voice. *Go on. You can confess it tomorrow. That's what grace is for.*
+Sometimes the morning is planned before the evening even starts. Tonight, the habit, or the apps. Tomorrow, the guilt. A man who prays hears a holier version, from the same voice. *Go on. You can confess it tomorrow. That's what grace is for.*
 
 Hear how reasonable it sounds. You're not saying it's fine. You've even arranged to pay.
 
@@ -24,15 +24,15 @@ Sorry means you wish you hadn't done it. You can't wish that about something you
 
 ## Who sells the guilt {-}
 
-Now ask who's selling. For years the Liar told you it wasn't wrong. You've stopped buying that. So now he grants that it's wrong, and he sells you the guilt along with it, as the price. Pay in the morning, and you're even. Nothing owed.
+So who's selling? For years the Liar told you it wasn't wrong. You've stopped buying that. So now he grants that it's wrong, and he sells you the guilt along with it, as the price. Pay in the morning, and you're even. Nothing owed.
 
-And the guilt never paid for anything. It feels like payment because it hurts. But ask who got paid. Not anyone you've hurt. Not God. Not you. A bad morning buys back nothing.
+And the guilt never paid for anything. It feels like payment because it hurts. But who got paid? Not anyone you've hurt. Not God. Not you. A bad morning buys back nothing.
 
 The Bible says forgiveness was never for sale. It's a gift, and Jesus already paid for it. Think of a friend who forgave you. He didn't wait until you'd suffered enough.
 
 The guilt does one other thing. A man who feels low looks for comfort, and you know where you've trained yourself to find it. By evening the Little Monster is banging on the floor. The guilt isn't the price of last night. It's the first step toward tonight.
 
-Real sorrow is different. It turns a man around. If you're sorry this morning, that's real, and you don't need to feel worse first. The planned guilt only walks a man back up the stairs with another plate.
+Real sorrow is different. It turns a man around. If you're sorry this morning, that's real, and you don't need to feel worse first. The planned guilt only walks a man back up the stairs.
 
 ## What grace is for {-}
 
@@ -53,3 +53,5 @@ Take away the promise to be sorry, and see what's left. A plate, a pest, and a s
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Paul named only; one of two faith hinges cut (the friend-who-forgave reason kept); 'Look at' cut; closing hand-off cut, ends on the bill nobody owes. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Second definition of grace cut (The Button keeps it); 'If you don't believe a word of that' hinge cut, the friend who forgave stays. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Range list cut to one item; 'Now ask'/'But ask' openers cut; one general 'plate' cut. 'Already paid' kept here (the book's one). Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

@@ -22,7 +22,7 @@ You've promised before, of course, and you broke it every time. So the fear says
 
 Jesus told men not to swear oaths at all. He asked for plain speech instead: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean.
 
-So it isn't the old vow. A vow says, "I'll force myself." This says, "I've seen there's nothing there." It's an answer to the Liar, and for a believer it's a plea for help too. That's why you can't fail: none of it rests on your grit. The Liar has had your signature long enough. Today he gets a plain No, and no argument.
+So it isn't the old vow. A vow says, "I'll force myself." This says, "I've seen there's nothing there." It's an answer to the Liar, and for a believer it's a plea for help too. That's why you can't fail: none of it rests on your grit. The Liar has had your signature long enough. Today he gets a No, and no argument.
 
 "I'm not ready" is the Liar's line. Ready is a feeling, and it shows up after the No, not before. You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
 
@@ -96,7 +96,11 @@ Add what it cost you, in your own words. Don't cut a single thing you're finishe
 
 That's the decision, and it counts in full. A decision you've only thought is easy to un-think. One you've spoken has been heard, if only by you. If one day you want to pray the other version, it will still be here.
 
-Fourth, answer the voice. Whichever version you said, turn toward the window, where the Liar stands in the yard. Say one word to him, out loud: "No." Give it no reason. Don't soften it. "Not tonight" is soft. Then put the plate down. Pick up the Little Monster by the back of the neck, the way you'd lift a kitten, carry him out the front door, and kick him off the step. Out in the yard, the Liar takes off running. He'll slink back to the yard soon enough and keep talking, but it's a fainter act now. Go back in and shut the door.
+Fourth, answer the voice. Whichever version you said, turn toward the window, where the Liar stands in the yard. Say one word to him, out loud: "No." Give it no reason. Don't soften it. "Not tonight" is soft.
+
+That was the button on the nightstand. You just pressed it.
+
+Then put the plate down. Pick up the Little Monster by the back of the neck, the way you'd lift a kitten, carry him out the front door, and kick him off the step. Out in the yard, the Liar takes off running. He'll slink back to the yard soon enough and keep talking, but it's a fainter act now. Go back in and shut the door.
 
 ![](images/illustrations/final-step-off-the-step.png){.illustration width=80%}
 
@@ -173,3 +177,5 @@ Do it now.
 <!-- 2026-12-04 MOVING WINDOW 49 (ten readers): 'Sleep on it, and take the step tomorrow' (a nightly loophole) now 'don't put them off either ... "Tomorrow" is the old lie's favorite word'; the duplicate carry-out (step 4 has it) cut from the plate paragraph; 'keep it' now 'keep your answer'; 'one man to go back for' (idiom) now 'one man you can help later'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-04 MOVING WINDOW 50 (ten readers): the title lie is now answered in place ('"I'm not ready" is the Liar's line too. Ready is a feeling, and it shows up after the No, not before'); the vow definition (now in But I've Promised This Before) cut here; 'You say it once' (heard as clashing with the Nos in the prayer and step 4) now 'It's one plain No'; the plate paragraph is a look-ahead ('After that') so step 4 owns putting it down; 'the way you've learned to' (send-back) cut; the prayer preamble rebuilt: 1 John named, the swept house told in place, 'stopgap' gone, 'go back for' explained; step 4 places the Liar in the yard; the shout lowercased for audio. The two prayers are untouched (word for word as James approved). Not taken: the reviewers' wish to turn 'I will not feed' into 'I am done feeding' (prayer wording is James's). -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): button payoff added after the No ('That was the button on the nightstand. You just pressed it.'); one 'plain' cut. Prayer wording untouched. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

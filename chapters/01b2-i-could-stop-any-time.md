@@ -82,7 +82,7 @@ A slave can be freed. Jesus said so in the same talk: "If therefore the Son make
 
 A master who runs on a lie starts losing his grip the moment you see the lie.
 
-So what's left when the lie goes? Go upstairs and take a good look at the Little Monster. No whip. No chain. He can't even talk. He's a pest the size of a cat, banging on the floor until somebody brings his dinner.
+So what's left when the lie goes? Go upstairs and take a good look at the Little Monster. No whip. No chain. He can't even talk. He's a pest, banging on the floor until somebody brings his dinner.
 
 He's smaller than you think.
 
