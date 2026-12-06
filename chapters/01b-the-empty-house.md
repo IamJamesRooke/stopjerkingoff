@@ -76,13 +76,13 @@ That isn't weakness. It's the lie at work. You confess, resolve, fail, and do it
 
 Now turn it around. No benefits at all means no sacrifice at all. You don't need willpower. You need the truth, the way you only needed one sniff of that milk.
 
-Force never freed you. The truth does. The Gospel of John is another account of Jesus's life. In it, Jesus told people who believed him, "You will know the truth, and the truth will make you free." A Christian will tell you that this truth is a person, Jesus. The plain part holds for anyone: a lie seen for what it is loses its grip.
+Force never freed you. The truth does. The Gospel of John is another account of Jesus's life. In it, Jesus told people who believed him, "You will know the truth, and the truth will make you free." A Christian will tell you that this truth is a person, Jesus. A lie seen for what it is loses its grip.
 
 The lie goes out, and the truth takes its place: he never paid you one cent of rent. A man who sees that takes the name off the door. The mail goes back to the sender. The junk goes in a box. The cocoa goes down the sink, right after that milk. Then there's nothing for the pest to come back to.
 
 A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and he doesn't wait for you to finish sweeping. A believer just asks him in.
 
-Either way, a room left empty doesn't stay empty.
+A room left empty doesn't stay empty.
 
 And if you asked God in long ago and still fell, he didn't move out. His grace never depended on how many days you lasted. Grace is no reason to carry another plate. It's the reason you can stop carrying them without fear.
 

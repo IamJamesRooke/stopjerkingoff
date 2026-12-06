@@ -76,7 +76,7 @@ You can marry sooner, with ten guests and a cake. Or you can let the bed wait fo
 
 ![](images/illustrations/marry-her-small-wedding.png){.illustration width=80%}
 
-Watch for one trap: telling yourself you'll deal with it later and going on as before. Later is one of the Liar's favorite words.
+Watch for one trap: telling yourself you'll deal with it later and going on as before.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'This is different. I love her. And nobody buys a car without a test drive.' Merges But I'm Going to Marry Her and The Test Drive. The studies shrink to a line. Parked: who sent or asked for the picture; 'What you compare her to'; the Driscoll line; the 2023 studies in detail; 'No woman will wait', 'How to say it' and 'A smaller field' (parked whole; the divorce-law and dating-field material stays parked by James's call of 12-01). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -143,3 +143,5 @@ Watch for one trap: telling yourself you'll deal with it later and going on as b
 <!-- 2026-12-03 MOVING WINDOW 37 (ten readers): his question now in quotes for the ear; the Liar added as author of 'at least I love her'; 'pest' became the Little Monster on the stairs (first naming in the chapter); 'in front of witnesses' (said one chapter earlier) became 'made in public'; guard against marrying for the bed; 'aren't as good as married, and you know it' softened; 'what does skipping the promise add' now counts the quiet as well as the way out (closes 'I keep the sex'); 'traded you in for a newer model' (women as users) became her verdict 'not bad, but she'll keep looking'; married-couples claim cut to 'watch their faces'; windshield explained ('the bed starts doing your thinking'); 'can stay'/'can leave'; 'sheet cake' and the month-wedding claim hedged; 'yours to decide' (read as permission) became 'nothing about the bed has changed'; 'Only one choice is closed' (pressure) became 'Watch for one trap', with the Liar. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): Liar tag 'It sounds like his own thought. It's the Liar's line.' cut; forgiveness line now carries a plain reason. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Later is one of the Liar's favorite words.' cut (The Final Step keeps 'Tomorrow'). Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

@@ -1,5 +1,7 @@
 # The Men Still on the Ship {#help-those-on-the-sinking-ship}
 
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): 'Here's one more picture' now 'One more picture'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
 <!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): 'that's the Liar's line, or your own nerves' cut; Galatia not named again. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
 
 <!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST C6/B1/B2/B9): the Little Monster and the Liar placed 'back at home' and 'in the yard', so neither is on the ship; 'the same slob' now 'the Liar'; 'look at who's still aboard' now 'see'; 'Paul, the apostle' now 'Paul'; 'Believer or not' hinge cut (the plain sentence stands for everyone). Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
@@ -10,7 +12,7 @@
 
 *If that's freedom, pass me my phone.*
 
-Here's one more picture. The trap is a ship, sitting low in the water, and you're off it. Even if you slipped and stood back up, you're still off it. Before you walk up the beach, turn around and see who's still aboard.
+One more picture. The trap is a ship, sitting low in the water, and you're off it. Even if you slipped and stood back up, you're still off it. Before you walk up the beach, turn around and see who's still aboard.
 
 ![](images/illustrations/ship-men-still-aboard.png){.illustration width=80%}
 

@@ -1,5 +1,7 @@
 # Whose Voice Is That? {#whose-voice-is-that}
 
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): the 'I' to 'you' test now one line as known ('You know the "you" test'); wiggle-your-fingers test and the believe question kept; 'A pull isn't an order' cut; 'either way' hinge folded; two 'Here's' openers gone. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
 <!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): ventriloquist re-teach cut to three sentences; Paul's 'the very things he hated' now one sentence (his answer a person); pushy-voice test, wiggle test and 'Lines for a hard moment' kept. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
 
 <!-- 2026-12-06 five-star run (bH-ch52-55, round 1): sample lines widened (the swipe); a plain line for the reader who doesn't believe in a devil; the 3 a.m. drawing cut (it put the Liar inside the bedroom); the beam named in the text; the second test now rests on the hands, not on doubting every 'I'; Paul shortened; 'Don't argue' replaces 'Don't answer' (the No is already said); a skeptic's reason beside the last line. -->
@@ -8,11 +10,11 @@
 
 *But that was my own thought.*
 
-Here's how to tell that voice from your own. This is for the man who has seen through the lies and still gets fooled now and then.
+This is for the man who has seen through the lies and still gets fooled now and then.
 
-The wanting is yours. The speeches for feeding the pet aren't. The Liar says, "I could use it tonight," or "It's only one more swipe," and it lands as your own thought. If you don't believe in a devil, call it an old sales pitch. The tests work the same either way.
+The wanting is yours. The speeches for feeding the pet aren't. The Liar says, "I could use it tonight," or "It's only one more swipe," and it lands as your own thought. Call it the Liar, or call it an old sales pitch. The tests work the same.
 
-Here's a plain test. Don't argue and don't agree. Let the thought sit for a breath. Don't follow it anywhere. Just listen to what comes next. Sometimes the words change. "I could use it" turns into "Oh, come on. You know you want to." Stay quiet, and the voice gets pushy. That's when the act slips. When the voice stops saying "I" and starts saying "you", somebody else is talking. His lips just moved.
+You know the "you" test. When "I could use it" turns into "You know you want to", his lips just moved.
 
 You've caught him, sweating in your flashlight beam out in the yard.
 
@@ -26,7 +28,7 @@ Some nights the voice never says "you". Then use a second test. Whoever is talki
 
 Hearing the voice doesn't mean you believe the lies again. A man hears "I need it tonight" in his own head and his stomach drops: "The book hasn't worked." Ask one question: *do I actually believe what that voice just said?* If the honest answer is no, your understanding is fine. You've only heard the old act.
 
-A pull isn't an order. Paul felt it too, and when he asked who would rescue him, his answer was God, through Jesus.
+Paul knew that wanting too. When he asked who would rescue him, his answer was God, through Jesus.
 
 ## Lines for a hard moment {-}
 

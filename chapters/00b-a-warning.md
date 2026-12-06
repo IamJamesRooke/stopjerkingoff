@@ -96,7 +96,7 @@ One caution, and it's not a scare. A book isn't a doctor, and nobody has tested 
 
 So read on, and question everything, this book included. Start with one question. If you enjoy it so much, why does your stomach tighten at the words "never again"?
 
-Here's the worst that can happen. You finish the book, shrug, and go on as before. You're out five hours.
+Here's the worst that can happen. You finish the book, shrug, and go on as before. You're out a few evenings.
 
 The fear may grow for a chapter or two. Some men put the book down halfway, because they sense that if they keep reading, they'll have to stop. Don't be one of them. That flutter is only false evidence. Out in the yard, the Liar is getting nervous, because somebody's finally checking his story.
 

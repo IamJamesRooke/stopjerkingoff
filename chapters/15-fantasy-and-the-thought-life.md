@@ -34,7 +34,7 @@ So the second look was never free. It was always a meal for the pet.
 
 ## One question {-}
 
-Here's a different reaction, for next time, before the second look. Ask the woman in the picture one question, in your head, and ask it kindly. You don't need an answer. Ask it once, and move on.
+Try a different reaction next time, before the second look. Ask the woman in the picture one question, in your head, and ask it kindly. You don't need an answer. Ask it once, and move on.
 
 **Why are you doing that?**
 
@@ -76,7 +76,7 @@ The older ones are mothers. The younger ones are sisters. A man doesn't look his
 
 The woman on your phone isn't in the room. She's light on a piece of glass.
 
-Has the scroll ever given you anything but the itch for the next swipe?
+The scroll has never given you anything but the itch for the next swipe.
 
 You don't have to throw out the phone, but an app that keeps walking you up to your line can go. Next time, ask your one question. You'll see a woman in a bathroom, and the Little Monster in the mirror behind her, pouting.
 
@@ -153,3 +153,5 @@ You don't have to throw out the phone, but an app that keeps walking you up to y
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
 
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): Matthew 5:28 now a clause (quoted in full in The Back Door); 'Out under the window' cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Closing question made a statement; 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

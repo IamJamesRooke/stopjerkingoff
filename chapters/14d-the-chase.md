@@ -8,11 +8,7 @@
 
 *I'm talking to real women now.*
 
-He texts one woman all day. He keeps a few other women writing to him, as backups. He checks his phone every ten minutes.
-
-He'd tell you he's a man with options. He isn't. Any one of them can ruin his afternoon.
-
-What drives him can drive any man. His excuse is that the women are real. Ask what he's talking to them for.
+The women are real. Ask what a man is talking to them for, by text or across a room.
 
 ## Shopping {-}
 
@@ -158,3 +154,5 @@ Once you've seen how the steering works, there isn't much left for anyone to gra
 <!-- 2026-12-02 JAMES'S CALLS: Decision 16: one God sentence after 'promises kept and work finished', with a plain reason beside it: 'If you pray, the Bible says God settled it first, before you'd done a thing. If you don't, this much is plain. Worth a stranger can hand you, a stranger can take back.' 'Let them go today' kept. Decision 17: no 'goes through the truth' line or echo in this chapter; nothing to change here. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'read on anyway' aside cut; two of three Liar tags cut; 'One thing doesn't wait' formula cut from the backups line (the specific instruction stays). Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Opening texter with backups cut (echoed Who Is Telling You This); one line bridges to 'Shopping'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

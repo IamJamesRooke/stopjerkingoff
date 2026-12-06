@@ -24,7 +24,7 @@ That's what the Bible means when Paul writes that "the wages of sin is death." W
 
 Paul doesn't stop at the verdict. His sentence goes on: "but the free gift of God is eternal life in Christ Jesus our Lord." Christ is a title. It means God's chosen king. The verdict is real, and so is the pardon. The pardon has one door. You ask, and it's free. You don't clean up first. But nobody asks for a pardon for something he calls harmless. A man who's still telling himself nobody gets hurt never gets as far as asking.
 
-If you don't believe, the plain version holds. No man stops doing what he won't admit is wrong.
+No man stops doing what he won't admit is wrong.
 
 ## You can't check {-}
 

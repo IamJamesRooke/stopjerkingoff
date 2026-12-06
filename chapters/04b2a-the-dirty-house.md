@@ -58,7 +58,7 @@ The world goes a lot further than your doctor ever did. It plays Dr. Scratchmore
 
 ## Fresh air {-}
 
-Here's the good news, and it's very good.
+Now the good news.
 
 Picture leaving a smelly house for a weekend, then coming back. The smell hits you at the door. Your nose wasn't broken. It was only asleep.
 

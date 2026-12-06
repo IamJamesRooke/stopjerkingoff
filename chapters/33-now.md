@@ -1,5 +1,7 @@
 # Now {#now}
 
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): 'The house' recap paragraph (rent, plate, starved, let it ring) cut; the open windows, the face-up phone, the sleeper and the Liar's lips kept. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
 <!-- 2026-12-06 FINAL POLISH (Phase 1, group job 7, FIXLIST E/B1/B8/B9): trimmed about a third. Matthew 6:34 now opens with 'Therefore' (WEB) and its reference is dropped for the ear. Cut: 'if you haven't said it yet, nothing is lost' (the reader has said it), the 'You could, right now' practice paragraph (the I-to-you test, told in full in Whose Voice Is That?), 'Your work gets all of you', the two believer/non-believer paragraphs folded into one with no hinge, 'and look at any woman without taking', 'You'll grow into that one day at a time', the 'What it was for' heading (its lines join 'Where the hours go'). 'One last look' now 'The house', 'Now look back at the house' now 'Think back to the house'; 'how hiding crowds out prayer' and 'You didn't win by force' cut; the house recap shortened. Kept: the couch payoff (phone face up), the phone charging in the kitchen, 'you know whose lips are moving', the blessing, 'Go in peace.' Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
 
 <!-- 2026-12-06 five-star run: round 1 (bJ-ch60-end). 'I could, just now' is now the Liar's 'you' line, widened to a match, a second look, an old scene; 'stay free' now 'be free'; a gentle line for the man who hasn't said his No; 'Spend them well' now 'They're yours to spend'; hours paragraph gets one small scene; a weighable reason beside 'made to know him'; 'a man can stop and still be small' now the cleared ground; 'credit line' (no author name) now 'say where it came from'; the button shortened; drawing now-today cut. Log in the run folder's CHANGES.md. -->
@@ -50,11 +52,7 @@ Send one man the book with one line: "This worked for me." The men who need it w
 
 ## The house {-}
 
-Think back to the house one last time.
-
-The Little Monster never paid a day's rent. He banged, the Liar talked, and you carried the plate. You caught the Liar's lips moving, and you put the plate down. Then you starved the pet and put him out the front door. He may bang on it and ring the phone for a while. Let it ring.
-
-Open the windows. The pet's stink will fade.
+Think back to the house one last time. Open the windows. The pet's stink will fade.
 
 ![](images/illustrations/open-windows.png){.illustration width=80%}
 

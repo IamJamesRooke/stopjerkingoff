@@ -26,7 +26,7 @@ So David sent him back to the war with a letter for the general. Put Uriah where
 
 It stayed hidden until a prophet named Nathan told the king a story. A rich man had taken a poor man's one little lamb. David was furious and said the man deserved to die. Nathan answered, "You are the man."
 
-David didn't argue. He admitted his sin, and Nathan told him God had taken it away. He was forgiven, but the harm ran on. The Bible says the child died as part of God's judgment on what David did. His own sons turned on each other, and on him. Forgiveness didn't put Uriah back. Whatever you make of the judgment, it's no forecast for your family. The plain part holds. A man's secret lands on people who never chose it.
+David didn't argue. He admitted his sin, and Nathan told him God had taken it away. He was forgiven, but the harm ran on. The Bible says the child died as part of God's judgment on what David did. His own sons turned on each other, and on him. Forgiveness didn't put Uriah back. That judgment is no forecast for your family. But a man's secret lands on people who never chose it.
 
 ## The box leaks {-}
 
@@ -48,7 +48,7 @@ Count your promises.
 
 You meant every one. Meaning it was never the problem.
 
-And what keeps beating you? Not some huge beast. A Little Monster the size of a house cat, up in the back room. The little pest can't even talk. All he does is bang. Then a voice says, "Just tonight." The Liar wrote that line. You signed it.
+And what keeps beating you? Not some huge beast. A Little Monster the size of a house cat, up in the back room. The little pest can't even talk. All he does is bang. Then a voice says, "Just tonight." The Liar wrote that line.
 
 ![](images/illustrations/trusted-cat-sized-monster.png){.illustration width=80%}
 
@@ -107,3 +107,5 @@ You've seen the bill now. So why has no bill ever made you stop?
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): window-and-voice clause cut from 'Just tonight'; the group's one 'The Liar wrote that line. You signed it.' kept here. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): David halved (Uriah's speech, the general's letter detail, the 'sword never leave his house' line and the box-section retelling cut; the child's death per James's Decision 12 kept); 'Look at' x2 cut. Kept: 'There was never a box', the bounced check, 'Walls go back up', and the group's one 'The Liar wrote that line. You signed it.' (FIXLIST B3 keeps ch25). Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'You signed it' cut (now 'The Liar wrote that line.'); faith hinge 'Whatever you make of the judgment... The plain part holds' folded. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

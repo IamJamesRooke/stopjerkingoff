@@ -4,7 +4,7 @@ Most men have a line they swear they'll never cross. One says, "I only use my im
 
 ![](images/illustrations/red-line-toes-on-the-line.png){.illustration width=80%}
 
-Each one is your own voice saying, "I'll only go this far." The Liar drafts that promise, and you sign it.
+Each one is your own voice saying, "I'll only go this far." The Liar wrote that line.
 
 A man says it at twenty, and he means it. At twenty-five he's watching exactly that, at one in the morning, phone close to his face. He never sat down and decided to. So what moved?
 

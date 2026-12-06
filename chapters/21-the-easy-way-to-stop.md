@@ -1,5 +1,7 @@
 # Decide, and Be Glad {#decide-and-be-glad}
 
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): the parked-car man's week cut ('He braces' to 'The relief stays'; The First Weeks tells week one), 'Why so smooth?' kept; the running father cut (The Final Step has him running), grace kept; one faith hinge and the 'stops today' guard cut from the warning; 'Here's' opener and 'flatness' varied; last line now points to the day of the No. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
 <!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): 'One man's last time' is now a different man (parked car at lunch), so Now alone pays off the Introduction's two-in-the-morning man; one Liar tag cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
 
 <!-- 2026-12-06 five-star run: the 'no license to feed the pest' line replaced with the eyes-open method; 'certain and final' (vow-sounding) now 'you won't be hoping... You'll know it'; grace put first in 'Why glad' (the father in Jesus's story); repentance quote now 'One man told his story on video' (sourced below: Ezekiel, We Need to Talk); 'Bible in his hand' now 'church clothes'; heading 'Free from the day of your No'; drawing easy-way-get-up cut. Round 2: 'mope' glossed; 'gave in', 'back at it'; airport rider; the Liar's 'maybe just tonight'; Greek-word line plainer. Log: /mnt/project-files/editorial/rest-of-book/bF-ch44-47/CHANGES.md. -->
@@ -36,15 +38,13 @@ The old vow was a promise to go without. This decision comes when you no longer 
 
 Take a man in a parked car at lunch, phone in hand, breaking a promise he made that morning. Here's how it ends for him.
 
-He's spent years in the loop. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old flatness.
+He's spent years in the loop. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old emptiness.
 
 One afternoon he sets the phone down, starts the engine, and knows it was the last time. It isn't a vow. He's seeing what's true.
 
 <!-- 2026-12-06 Phase 1 (final polish, GROUP-JOBS ch45 job 6): the couch scene is cut, so its drawing is parked here for the lead editor: ![](images/illustrations/easy-way-face-down.png){.illustration width=80%} -->
 
-He braces for months of misery. They don't come. What comes is relief, from the first day. The pest still bangs for a while, louder some days than others. The relief stays.
-
-Why so smooth? The terrible cravings he braced for come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work or stuck in an airport, and you barely notice. Nobody's cured in an airport. He just isn't wavering. The misery is in the wavering, the "maybe just tonight", the door left open a crack.
+Why so smooth? The terrible cravings a man braces for come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work or stuck in an airport, and you barely notice. Nobody's cured in an airport. He just isn't wavering. The misery is in the wavering, the "maybe just tonight", the door left open a crack.
 
 So when your day comes, you won't be hoping you've stopped. You'll know it.
 
@@ -58,7 +58,7 @@ So don't wait for the itch to fade before you let yourself be happy. Go outside.
 
 ## Why glad {-}
 
-The Bible has older names for the two instructions, and it puts the gift first. In the story of the prodigal son, the father runs down the road to meet him before the boy has finished his speech. Being glad is receiving that grace, a welcome you didn't earn. Deciding is repentance, and repentance doesn't mean feeling terrible. It means a change of mind. You turn around and walk back toward God. A forgiven man acts like a forgiven man.
+The Bible has older names for the two instructions, and it puts the gift first. Being glad is receiving grace, a welcome you didn't earn. Deciding is repentance, and repentance doesn't mean feeling terrible. It means a change of mind. You turn around and walk back toward God. A forgiven man acts like a forgiven man.
 
 Guilt sets up the next fall. The man who decides, then spends three weeks feeling filthy, is still moping. He's just doing it in church clothes. He ends up back in the trap.
 
@@ -74,11 +74,11 @@ And you can't order yourself to feel glad about losing something you value. You 
 
 **Don't say your No yet.** Say it once you've seen through every lie, at the final step. A vow made on the strength of one good chapter is how the old vows were made.
 
-Waiting isn't a night off from seeing. Turn around tonight in your mind. If you pray, confess and be forgiven now. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that hurts another person stops today. Only the spoken No waits for its day. Until then, if you carry a plate, carry it with your eyes open, and notice whose voice talked you into it.
+Waiting isn't a night off from seeing. Turn around tonight in your mind. Confess it now. Forgiveness never has to wait. If you've already stopped, stay stopped. Only the spoken No waits for its day. Until then, if you carry a plate, carry it with your eyes open, and notice whose voice talked you into it.
 
-Here's what makes this decision hold. It isn't guilt, and it isn't grit. It's that you've seen the trap for what it is.
+What makes this decision hold isn't guilt, and it isn't grit. It's that you've seen the trap for what it is.
 
-So what does it feel like once the plate stops going up?
+So what will it feel like when your day comes, and the plate stops going up?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'It can't be that simple.' Retitled from The Easy Way to Stop, which sounded like chapter 2 by ear. Names the confess, resolve, fail loop. Parked: the epigraph (the verse is quoted in place), 'A man who can be trusted' and Chalmers (A City Without Walls owns the hard sentence), Romans 8:1, 'JESUS DID IT!', the Kanojia guilt line, the recovery writer's identity line. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

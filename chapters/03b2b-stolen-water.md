@@ -6,7 +6,7 @@ Then why the locked door? The ear listening for footsteps. The phone turned face
 
 Nobody gets a thrill from sneaking a glass of orange juice, because nothing in you objects to it. You usually hide a thing when part of you has already judged it. That part isn't an accuser. It's your own good sense, still awake.
 
-A Christian will add that you never had to hide from God. He already knows, and like the father in Jesus's story of the runaway son, he still wants you home. Either way, the hiding tells you what you already think of it.
+A Christian will add that you never had to hide from God. He already knows, and like the father in Jesus's story of the runaway son, he still wants you home. And the hiding tells you what you already think of it.
 
 ![](images/illustrations/feels-good-sneaking-orange-juice.png){.illustration width=80%}
 

@@ -34,7 +34,7 @@ There are two things to see in those few seconds. Take them one at a time.
 
 A man will spend forty minutes scrolling for the right video, or swiping for the right face, for an ending that's over in seconds. He has picked jobs with less care.
 
-Then come the flat ten minutes after, with the screen dark and your mood darker. Then the itch, set going again for tomorrow.
+Then come the ten minutes after, with the screen dark and your mood darker. Then the itch, set going again for tomorrow.
 
 ![](images/illustrations/feels-good-one-evening-diagram.png){.illustration width=80%}
 

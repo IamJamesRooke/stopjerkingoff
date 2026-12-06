@@ -24,7 +24,7 @@ Being known is the one thing you can't get new. It takes years. You can't buy it
 
 ## What the promise holds {-}
 
-Here's what a man can find on the far side of a wedding vow. Someone who knows the worst of you and stays.
+What can a man find on the far side of a wedding vow? Someone who knows the worst of you and stays.
 
 A bed with no performance in it, no clock running, and nobody creeping out before morning.
 
@@ -36,7 +36,7 @@ Marriage asks the same of you. You're the one who knows her worst and stays.
 
 Jeff Bridges, the American actor, has been married to the same woman since 1977. "What they don't tell you about marriage is that it just keeps getting better on all levels," he told an interviewer. He named three of them: "emotion, sex, intimacy."
 
-Christians say God loves a man that way, knowing the worst and staying anyway. And you know what one friend like that is worth.
+The Bible says God loves a man that way, knowing the worst and staying anyway. And you know what one friend like that is worth.
 
 ## The risk is real {-}
 
@@ -121,3 +121,5 @@ One thing has kept the Little Monster fed since you were a boy, and it was never
 <!-- 2026-12-04 MOVING WINDOW 39 (ten readers): the opening lie now answered in one line ('Most of them you never had'); 'the promise' glossed as a wedding vow; the brick (an unset picture) became 'builds something'; poker glossed once, chips/pot/tilted cut for the second-language ear; the divorce line restated in the sourced form (Rosenfeld: most divorces wanted by wives) without 'the children mostly go with them'; 'It only hides the risk'; 'one hand on the door' made plain; 'Lust is the drink' and its drawing (safe-road-push-away-the-drink) cut, a third picture in one section; 'nobody can promise you a wife' (said one chapter earlier) cut; 'Women notice rare' made plain; 'locked room' (the next chapter's picture) became 'kept part of you hidden'; the hook no longer repeats the next chapter word for word. Bridges kept (AARP 2014, source above). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'The risk is real' cut to one paragraph (R2-FIXLIST 6 names The Screen Is My Share, but the section lives here); opening Liar tag trimmed. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Here's' opener now a question; 'Christians say' hinge now 'The Bible says'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

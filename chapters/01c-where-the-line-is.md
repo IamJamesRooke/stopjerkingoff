@@ -24,7 +24,7 @@ You've moved your own line a hundred times. It always crept the same way. So the
 
 Start with what no honest line condemns.
 
-Noticing a beautiful woman isn't lust. The second look, held on purpose, is where it starts. Wanting a wife isn't lust. Wanting your own wife certainly isn't. Desire isn't the enemy. If you believe in God, it was his idea. If you don't, it's still how every one of us got here. It's strong on purpose, strong enough to pull a man out of his father's house and into a promise.
+Noticing a beautiful woman isn't lust. The second look, held on purpose, is where it starts. Wanting a wife isn't lust. Wanting your own wife certainly isn't. Desire isn't the enemy. The Bible says it was God's idea, and it's how every one of us got here. It's strong on purpose, strong enough to pull a man out of his father's house and into a promise.
 
 Lust is desire with the promise taken out. It wants the woman without the vow, and the pleasure without the person.
 
@@ -38,7 +38,7 @@ A man with one room left is nowhere near free.
 
 ## The line that leaves no room {-}
 
-Only one line leaves the Little Monster no room, and it's very old. Sex belongs with your wife, the woman you've promised to keep.
+Only one line leaves the Little Monster no room, and it's very old. You don't have to agree yet. Just hear where the line is. Sex belongs with your wife, the woman you've promised to keep.
 
 Here's the test, in full. Is this a gift, given inside a promise I've already made, out loud and in front of witnesses? Or is it a hit I'm taking, like a dose of a drug?
 
@@ -51,7 +51,7 @@ Think about what sex is. It can make a child, and it ties two people together. I
 You don't have to take any of that on faith. Put these questions to each easier line, one at a time.
 
 - **Who gets used?** Behind every easier line, somebody is. It's a woman on a screen, or a woman in your head who never agreed, or a woman in a bed, or you. Inside the promise, nobody has to be used. Two people gave their word first, and both promised to stay.
-- **What has to be hidden?** Every easier line needs a locked door, a wiped history, or a flat "Nothing much" when someone asks about your night.
+- **What has to be hidden?** Every easier line needs a locked door, a wiped history, or a quick "Nothing much" when someone asks about your night.
 - **Would you hand it on?** Would you teach your easier line to your son? Would you accept it from the man who dates your daughter? Which man do you want for her, the one who takes first and may stay, or the one who gives his word first?
 - **What has it cost you?** Suppose you'd lived by the old rule, sex only with the woman you've promised to keep. Would you have made better decisions, or worse? Count the costs, not the scenes, and answer honestly.
 
@@ -69,7 +69,7 @@ You may be single, past forty, and unsure you'll ever marry. Then the line looks
 
 You may think marriage is a bad bet. It's a real bet, and it can go wrong. So can anything worth having.
 
-And if you've spent years on the wrong side of the line, so have a great many men. The line isn't a verdict on your past. It's a map, and a man can't walk out of a place until he knows where it ends. Your past can be forgiven. The Bible says it was paid for before you drew your first line. If you don't pray, think of a friend who forgave you without making you earn it. And the map starts where you stand.
+And if you've spent years on the wrong side of the line, so have a great many men. The line isn't a verdict on your past. It's a map, and a man can't walk out of a place until he knows where it ends. Your past can be forgiven. The Bible says it was paid for before you drew your first line. And the map starts where you stand.
 
 Don't drag yourself over to the right side tonight by force. Force only wears you out and leaves the Little Monster's room made up. A man walks away from the wrong side when he sees nothing there worth having. Keep reading. Fists won't get you there. Seeing will.
 
@@ -115,3 +115,5 @@ SOURCES: Epigraph and body quotation: Proverbs 5:15 (WEB, checked 2026-11-20). "
 <!-- 2026-12-03 MOVING WINDOW 36 (ten readers): 'the old liar' named as the Liar under the window; rooms now match the four lines (the fourth is the bed of the woman you love); the pet 'still fed', not 'fed in full' (canon); the test's promise is made 'out loud and in front of witnesses' (closes the private-promise loophole); 'hit' glossed as a dose; 'can leave' a flat feeling; the bridge test is three questions (the desire bullet repeated 'desire with the promise taken out' and named a tissue); 'Quiet' became 'Nothing much' from 'someone'; 'license on the door' plain; the repeated gift/hit pair cut; marriage bet line no longer dismisses men's fear; 'a great many men'; 'One thing can't wait' (third in the window) trimmed; hook no longer says 'best one in the house' (the next chapter opens on it). Proverbs 5:15 matches the WEB per three readers. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'Same pest, last room.' added near the top; forgiveness line now carries a plain reason (a friend who forgave you); generic guard 'If someone else is being hurt' cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'You don't have to agree yet. Just hear where the line is.' added before the rule (rule word for word); two faith hinges folded or cut; 'flat' now 'quick'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

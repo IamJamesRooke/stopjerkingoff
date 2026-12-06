@@ -32,7 +32,7 @@ Never too late doesn't mean wait. Sooner is kinder to you.
 
 Men do go from daily to nothing in one step. For many men, the withdrawal is a few restless evenings. For some it's a few weeks. It passes. A man can even enjoy those evenings, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
 
-If it turns out harder than that for a while, you aren't lost. Look for a lie that's still standing. And if it stays heavy, talk to a doctor or a counselor.
+If it turns out harder than that for a while, you aren't lost. Look for a lie that's still standing.
 
 ## Time him tonight {-}
 
@@ -70,7 +70,7 @@ Paul knew fists don't do it. He told the Christians in Galatia, a region in what
 
 A few lines on, he lists what grows in a man who walks that way. The last item on the list is self-control. He calls it a fruit, and fruit grows on a tree. Nobody ever got an apple by clenching his teeth.
 
-A Christian says God's Spirit grows that fruit, as a gift. Either way, self-control is something that grows, not something you clench. It grows once the lies stop sending you upstairs with a plate.
+A Christian says God's Spirit grows that fruit, as a gift. Self-control is something that grows, not something you clench. It grows once the lies stop sending you upstairs with a plate.
 
 ![](images/illustrations/good-news-clenched-teeth-no-apple.png){.illustration width=80%}
 

@@ -34,7 +34,7 @@ The man set out to shrink the habit. He's made it the center of his calendar.
 
 Many men believe that the less they do it, the less they'll want it. As long as a man keeps feeding the pest, the reverse is true.
 
-You can test this without changing a thing. Think back to a day you did it twice. How was the second time? Flat and pointless, more than likely. Now think of a time you'd gone ten days and then gave in. It felt like fireworks.
+You can test this without changing a thing. Think back to a day you did it twice. How was the second time? Dull and pointless, more than likely. Now think of a time you'd gone ten days and then gave in. It felt like fireworks.
 
 Same act. Same hand. The only thing that changed was how long the itch had been nagging.
 
@@ -124,3 +124,5 @@ Cutting it out is where you're headed. You don't have to get there tonight, and 
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'The flesh is his word for appetite with nobody steering' cut (Good News, Twice keeps it); Rome not re-named; generic guard 'One rule, though... stay stopped' cut; one Liar tag cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Trimmed where it repeated The Counter (willpower-for-life block, heroin line; the heroin line lives in Let It Ring). Paul named only. Two faith hinges cut. Window-and-sign line now 'the Liar has his line ready... He believes it'. Lead-in before the capitals rule. Closing hand-off cut. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
+
+<!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Flat' tic now 'Dull'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->

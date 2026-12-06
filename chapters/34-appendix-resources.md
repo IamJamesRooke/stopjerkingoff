@@ -1,8 +1,10 @@
 # Appendix: Resources {-}
 
-> "The LORD is near to those who have a broken heart, and saves those who have a crushed spirit."
+<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): '— Psalm 34:18' replaced by a spoken lead-in ('From the Psalms, in the Bible:'). Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
+
+> From the Psalms, in the Bible:
 >
-> — Psalm 34:18
+> "The LORD is near to those who have a broken heart, and saves those who have a crushed spirit."
 
 ## If you are in crisis {-}
 
