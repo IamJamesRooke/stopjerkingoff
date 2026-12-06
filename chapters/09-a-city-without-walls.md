@@ -1,5 +1,11 @@
 # A City Without Walls {#a-city-without-walls}
 
+<!-- 2026-12-06 five-star run: Round 1. Uriah's letter told, not quoted (rule 8; the WEB wording of 11:15 could not be checked here). The pest and the Liar now arrive right after the broken promises, not bolted on at the end; 'Every last time was the Liar's line' (which fought 'You meant every one') is now 'Just tonight', his line, which you signed; 'If that annoys you, good' cut. 'A wife never runs on that schedule' widened to marriage and friendship. 'Puts her feet on the table' gone; the walls line widened (a match on an app, a second look on the street). 'In no position' softened; the soldier line no longer praises dying; 'that man' named. Pet lamb drawing cut. -->
+
+<!-- 2026-12-06 five-star run: Round 2. 'Hardly in a position to refuse' now 'She was his subject, and he was the king.' 'Put his sin away' now 'taken his sin away'; the sword explained in place (his sons turned on each other, and on him). 'A look he didn't turn away from.' 'Not a dragon' now 'Not some huge beast.' 'our money' now 'my money'. Uriah's exclamation mark checked against research/round5/findings.md (WEB has it). -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). 'and you broke every one' now 'Meaning it was never the problem.' Nehemiah credits his God (Neh 2:20, 6:16), told not quoted. -->
+
 A man coaches his kid's team on Saturday morning. He's patient with the slow kid. He brings the orange slices. By midnight the house is dark, and the phone is out.
 
 Ask him, and he'll say those two men never meet. *It's my private side. I keep it in a box. It touches nothing else.*
@@ -12,33 +18,31 @@ The king was David of Israel. He'd been a soldier long before he wore a crown. O
 
 The answer should have ended it. She was the wife of Uriah.
 
-David knew that name. Uriah was one of David's own picked fighters, on the short list of his best. That night Uriah was at the front, fighting David's war.
+David knew that name. Uriah was one of his own picked fighters, on the short list of his best. That night Uriah was at the front, fighting David's war.
 
-David sent for her anyway and slept with her. She was in no position to refuse a king. He was the king. Some weeks later she sent him a message: "I am with child."
+David sent for her anyway and slept with her. She was his subject, and he was the king. Some weeks later she sent him a message: "I am with child."
 
 So David called Uriah home. He wanted Uriah to spend a night with his own wife, so the child would pass as Uriah's. Uriah wouldn't go. He slept at the palace door with the servants. The whole army was living in tents, he said. "Shall I then go into my house to eat and to drink, and to lie with my wife? As you live, and as your soul lives, I will not do this thing!"
 
 ![](images/illustrations/city-uriah-at-the-door.png){.illustration width=80%}
 
-In the morning David wrote to his general. "Send Uriah to the forefront of the hottest battle, and retreat from him, that he may be struck and die." He gave the letter to Uriah to carry. The man walked back to the war carrying the order for his own death.
+In the morning David wrote to his general. Put Uriah where the fighting is hottest, it said, then pull back and leave him there to die. He gave the letter to Uriah to carry. The man walked back to the war carrying the order for his own death.
 
 Uriah died under a city wall, and other soldiers died with him. David married the widow.
 
 It stayed hidden until a prophet named Nathan came to the king with a story. A rich man with many flocks had taken a poor man's one little lamb and cooked it for a guest. David was furious. He said the man deserved to die. Nathan answered, "You are the man."
 
-![](images/illustrations/city-the-pet-lamb.png){.illustration width=80%}
+David didn't argue. He admitted he'd sinned against God, and Nathan told him God had taken his sin away.
 
-David didn't argue. He admitted he'd sinned against God, and Nathan told him God had put his sin away.
-
-He was forgiven. But the harm was already loose, and it ran on. The Bible says the child died as part of God's judgment on what David did. Nathan warned that the sword would never leave his house, and it didn't. Forgiveness didn't put Uriah back. Whatever you make of the judgment, it's no forecast for your family. The plain part holds. A man's secret lands on people who never chose it.
+He was forgiven. But the harm was already loose, and it ran on. The Bible says the child died as part of God's judgment on what David did. Nathan warned that the sword would never leave his house. His own sons turned on each other, and on him. Forgiveness didn't put Uriah back. Whatever you make of the judgment, it's no forecast for your family. The plain part holds. A man's secret lands on people who never chose it.
 
 ## The box leaks {-}
 
-Look at what was in David's box. One long look from a roof. He'd have told you it touched nothing else.
+Look at what was in David's box. It started with one long look from a roof, a look he didn't turn away from. He'd have told you it touched nothing else.
 
-It touched a marriage, then a soldier's loyalty, then a letter. A soldier is supposed to die before he lets down the man beside him. David had that man killed to keep a secret.
+It touched a marriage, then a soldier's loyalty, then a letter. A soldier trusts his king with his life. David had Uriah killed to keep a secret.
 
-Your box leaks too. Every session is practice at getting your own way, at your own speed, answering to nobody. A wife never runs on that schedule.
+Your box leaks too. Every session is practice at getting your own way, at your own speed, answering to nobody. No marriage and no friendship runs on that schedule.
 
 Nobody decided that on purpose. It seeped out of the box. There was never a box. There's one man, and he walks into every room.
 
@@ -52,9 +56,13 @@ Count your promises.
 - "This is the last time."
 - "Starting Monday."
 
-You meant every one, and you broke every one.
+You meant every one. Meaning it was never the problem.
 
-Break your word to yourself often enough, and you stop believing it. Then you say, "I'll get our money in order." Or "I'll get fit." Or "I'll be a better husband." And you don't believe a word of it. You know the man who's talking.
+And look what keeps beating you. Not some huge beast. A Little Monster the size of a house cat, up in the back room. The little pest can't even talk. All he does is bang. Then a voice from under your window says, "Just tonight," and it sounds like you. The Liar wrote that line. You signed it.
+
+![](images/illustrations/trusted-cat-sized-monster.png){.illustration width=80%}
+
+Break your word to yourself often enough, and you stop believing it. Then you say, "I'll get my money in order." Or "I'll get fit." Or "I'll be a better husband." And you don't believe a word of it. You know the man who's talking.
 
 That's the deepest cost on the bill. Your word, in your own ears, is a bounced check, the kind the bank sends back unpaid.
 
@@ -64,21 +72,17 @@ It comes down to one hard sentence. **A man who can't control his lust can't be 
 
 It's where he stands today, and a man can change where he stands.
 
-And look what you've been losing to. Not a dragon. A Little Monster the size of a house cat, up in the back room. The little pest can't even talk. All he does is bang. Every "last time" was the Liar's line, thrown up from under your window to sound like you. The Liar wrote it. You signed it. If that annoys you, good.
-
-![](images/illustrations/trusted-cat-sized-monster.png){.illustration width=80%}
-
 ## Walls go back up {-}
 
 David's son, King Solomon, wrote a proverb that could be a portrait of his father. "Like a city that is broken down and without walls is a man whose spirit is without restraint." Turn it around and it's simple. A man with no restraint is a city with no walls.
 
-A city like that belongs to whoever shows up. A mood walks in. A bad day walks in. A stranger on a screen walks in and puts her feet on the table.
+A city like that belongs to whoever shows up. A mood walks in. A bad day walks in. A match on an app walks in. A second look on the street walks in. A stranger on a screen walks in and pulls up a chair.
 
 ![](images/illustrations/city-without-walls.png){.illustration width=80%}
 
 Don't take that as a verdict. Walls go back up.
 
-Jerusalem's wall once lay in rubble for well over a hundred years. Then a governor named Nehemiah came to rebuild it, and it was back up in fifty-two days.
+Jerusalem's wall once lay in rubble for well over a hundred years. Then a governor named Nehemiah came to rebuild it, and it was back up in fifty-two days. Nehemiah gave the credit to his God.
 
 ![](images/illustrations/city-walls-rebuilt.png){.illustration width=80%}
 

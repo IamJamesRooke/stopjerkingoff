@@ -9513,3 +9513,9 @@ You're free, and you're fit for service. Go in peace.
 - The Little Monster, after "Lust is the same drive, bent until it points back at you.": "Think of your grandfather's watch, the good one. Now picture it hammering a nail. That's lust." Drawing flesh-watch-as-a-hammer (still in images/). Cut: one comparison too many beside the menu and the lawn.
 - The Empty House drawings empty-house-swept-and-ready and empty-house-punt left out of the chapter (files kept).
 - The Voice Under the Window drawing devil-walks-his-pet left out (a leash gives the Liar hands on the pet).
+
+## 2026-12-06 five-star run, bA-ch24-27 round 1 (Ten Minutes)
+
+From "The job offer", replaced by "He never does the math. He keeps his eyes off the clock." (the scale drawing, time-eyes-off-the-scales.png, was cut with it):
+
+> The man weighs every other choice in his life. Not this one. If he did, the scale would crash down on one side, and he knows it. So he keeps his eyes off the scale. He never decided to carry on. He carries on because he believes he can't stop.
