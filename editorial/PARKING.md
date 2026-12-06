@@ -9519,3 +9519,15 @@ You're free, and you're fit for service. Go in peace.
 From "The job offer", replaced by "He never does the math. He keeps his eyes off the clock." (the scale drawing, time-eyes-off-the-scales.png, was cut with it):
 
 > The man weighs every other choice in his life. Not this one. If he did, the scale would crash down on one side, and he knows it. So he keeps his eyes off the scale. He never decided to carry on. He carries on because he believes he can't stop.
+
+## 2026-12-06 five-star run, bB-ch28-31 round 1 (Just Once, The Counter)
+
+From Just Once, end of "The only size it sells" (cut: a fourth picture after the phone and the chain, porn-only; source note stays in the chapter). Drawing just-once-poisoned-cookie.png no longer used:
+
+> A man who got out called porn "just a poisoned cookie." It looks like a treat, and it's poison. Just once is the same cookie. You know it's poisoned. There's nothing to fight. You just don't eat it.
+
+From The Counter, "The prize" (cut: the study was retracted, and the line ran a stat with no picture):
+
+> One small study in 2003 reported a testosterone peak on the seventh day, and a whole quit-porn movement grew up around it.
+
+Drawings no longer used: willpower-the-cliff.png (The Counter), cutting-down-opening-hours.png (Saturdays Only).
