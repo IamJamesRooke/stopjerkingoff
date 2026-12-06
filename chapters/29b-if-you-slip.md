@@ -14,7 +14,7 @@ The grace is real too. John's first letter in the Bible makes the promise: confe
 
 ## What isn't a slip {-}
 
-First, a line for the anxious man. A stray thought is not a slip. Neither is a dream, or a glance, or noticing that a woman is beautiful. A slip is something you chose and did. A look you held on purpose is a choice. Don't time your glances with a stopwatch, though. You'll know which was which.
+First, a line for the anxious man. A stray thought is not a slip. A slip is something you chose and did. A look you held on purpose is a choice. Don't time your glances with a stopwatch, though. You'll know which was which.
 
 And don't let the fear of slipping become a new master.
 

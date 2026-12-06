@@ -22,8 +22,6 @@ A man who never started still has empty evenings and bad days. But he doesn't ha
 
 ![](images/illustrations/rope-fear-on-both-teams.png){.illustration width=80%}
 
-The costs in this book were never a threat about someday. They were a receipt.
-
 ## The dread {-}
 
 Fear on both teams leaves a steady dread. You'll be glad to lose it.

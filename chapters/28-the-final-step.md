@@ -108,7 +108,7 @@ Fourth, get on your feet and say it: "Yes! I'm free!"
 
 Shout it if the neighbors can stand it.
 
-Soon after, tell one person you trust what you've just done.
+Soon after, tell one person you trust what you've just done. If you're married, telling your wife comes within weeks, with help beside you.
 
 Don't walk out of that room thinking "I must never do that again" or "I'm not allowed anymore". Those are a prisoner's sentences. Walk out thinking, "Isn't it wonderful? I never have to do that again. I'm free."
 
