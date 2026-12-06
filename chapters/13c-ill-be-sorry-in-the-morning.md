@@ -26,6 +26,8 @@ Sorry means you wish you hadn't done it. You can't wish that about something you
 
 So who's selling? For years the Liar told you it wasn't wrong. You've stopped buying that. So now he grants that it's wrong, and he sells you the guilt along with it, as the price. Pay in the morning, and you're even. Nothing owed.
 
+![](images/illustrations/liar-says-sorry-in-the-morning.png){.illustration width=80%}
+
 And the guilt never paid for anything. It feels like payment because it hurts. But who got paid? Not anyone you've hurt. Not God. Not you. A bad morning buys back nothing.
 
 The Bible says forgiveness was never for sale. It's a gift, and Jesus already paid for it. Think of a friend who forgave you. He didn't wait until you'd suffered enough.

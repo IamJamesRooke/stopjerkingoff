@@ -28,6 +28,8 @@ The relief was never in the act. It's the itch ending. The longer the itch nags,
 
 By Saturday night the Liar has his line ready: "You waited all week. You've earned this." He believes it, and up he goes.
 
+![](images/illustrations/liar-says-saturdays-only.png){.illustration width=80%}
+
 The man set out to shrink the habit. He's made it the center of his calendar.
 
 ## Less is not less {-}

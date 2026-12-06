@@ -10,6 +10,8 @@
 
 There's a man you may recognize. He doesn't chase women, and he's never paid for one. He's found the right woman, and he's thinking about a ring.
 
+![](images/illustrations/liar-says-test-drive.png){.illustration width=80%}
+
 One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks himself an honest question. "Was that lust? She's the woman I'm going to marry."
 
 That's his "at least": at least I love her.

@@ -10,6 +10,8 @@
 
 Is it? The Liar wants the act to look small, so you never count the rest.
 
+![](images/illustrations/liar-says-ten-minutes.png){.illustration width=80%}
+
 This cost needs no doctor, no pastor and no argument about sin. It needs a clock.
 
 ## It was never ten minutes {-}
