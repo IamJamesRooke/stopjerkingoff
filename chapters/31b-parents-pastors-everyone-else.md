@@ -1,12 +1,16 @@
 # Afterword: For Parents, Pastors and Everyone Else {- #afterword-parents-pastors}
 
+<!-- 2026-12-06 five-star run: round 1 (bJ-ch60-end). The ten-minute version now names the pest and the slob; desire given a plain reason; 'most men' now 'many men'; the range widened once (the feed, short videos, the chat with a stranger); 'abandoned' now 'left alone with it'; the FBI sentence split, with a calm line after it; 'so-called girl' for the ear; 'survive the embarrassment' now 'the awkward minute is worth it'; the father running down the road (Luke 15) for the grown son; 'only keeps score'; 'aim past behavior at what he believes it gives him'; the women's comment-thread claim softened; 'the church told them nothing' now 'too many churches'; 'I gave that up' (the book's enemy phrase) now 'I'm done with that'; drawing parents-his-fathers-story cut (it split the list and repeated father-son-talk). Log in the run folder's CHANGES.md. -->
+
+<!-- 2026-12-06 five-star run: round 2 final (bJ-ch60-end). 'Most men' now 'Many men'; Ephesians 6:4 referenced; desire bullet split for the ear; 'Don't spy, and don't explode'; the picture-stranger bullet tightened, deaths no longer the last word before the instruction. Log in the run folder's CHANGES.md. -->
+
 This part is for the rest of the people beside him: parents, pastors and priests, and anyone who just wants to help.
 
 ## To parents {-}
 
-Most men in the trap fell in as boys, alone, with nobody explaining anything. In a 2022 survey of American teenagers by Common Sense Media, the average age when they first saw porn was twelve, and some were ten or younger. That's the age to think about, earlier than you'd like.
+Many men in the trap fell in as boys, alone, with nobody explaining anything. In a 2022 survey of American teenagers by Common Sense Media, the average age when they first saw porn was twelve, and some were ten or younger. That's the age to think about, earlier than you'd like.
 
-Don't condemn your son. Shame a boy and you teach him two things: that he's disgusting, and that he must hide better. Secrecy and self-loathing are what keep the habit alive. The apostle Paul wrote to fathers: "You fathers, don't provoke your children to wrath, but nurture them in the discipline and instruction of the Lord." Both halves count. Don't provoke him. Do teach him.
+Don't condemn your son. Shame a boy and you teach him two things: that he's disgusting, and that he must hide better. Secrecy and self-loathing are what keep the habit alive. The apostle Paul wrote to fathers (Ephesians 6:4): "You fathers, don't provoke your children to wrath, but nurture them in the discipline and instruction of the Lord." Both halves count. Don't provoke him. Do teach him.
 
 The alternative to condemning isn't silence. Silence is how most men got here. The alternative is an explanation, given calmly, by someone who isn't shocked.
 
@@ -14,21 +18,19 @@ The alternative to condemning isn't silence. Silence is how most men got here. T
 
 Fathers, a few suggestions.
 
-- **Speak before the world does.** Be the first voice your son hears on sex and on porn, before a screen gets to him. If you wait until you've caught him, you're already late. The conversation starts as a trial.
-- **Tell him the truth about the trap.** Tell him desire is good and God-made. Tell him this habit hijacks it, promises relief and delivers an itch, and that most men who talk about it honestly wish they'd never started. This book is the long version. Give him the ten-minute one.
+- **Speak before the world does.** Be the first voice your son hears on sex and on porn, before a screen gets to him. If you wait until you've caught him, you're already late, and the first talk turns into a trial.
+- **Tell him the truth about the trap.** Tell him desire is good and God-made, the pull that one day draws a man to a wife. Tell him this habit hijacks it, promises relief and delivers an itch. Tell him many men who talk about it honestly wish they'd never started. This book is the long version: a scrawny pest upstairs who bangs for his dinner, and a slob under the window who does the talking. Give him the ten-minute one.
 - **Tell him your own story,** as much of it as is fitting. Nothing takes the shame out of a boy faster than finding out his father's been there and gotten out.
-
-![](images/illustrations/parents-his-fathers-story.png){.illustration width=80%}
-- **Never spy and then explode.** If you find something, wait a day. Then talk to him the way you wish someone had talked to you.
-- **Use ordinary sense about screens.** Blocking software alone doesn't free a man. But a twelve-year-old alone with a screen behind a shut bedroom door isn't being trusted. He's been abandoned to it. Phones out of bedrooms at night is plain parenting, and a good rule for the adults too.
-- **Warn him about the stranger who asks for a picture.** A stranger pretending to be a pretty girl may write to your son and ask for a picture. If the boy sends one, the "girl" turns out to be a criminal. He demands money and threatens to show the picture to everyone the boy knows. In 2024 the FBI reported at least twelve thousand six hundred young victims of this between October 2021 and March 2023. Most were boys of fourteen to seventeen, and at least twenty of them took their own lives. Tell your son before it happens. Tell him that if it ever does, he can come straight to you and he won't be shamed.
+- **Don't spy, and don't explode.** If you find something, wait a day. Then talk to him the way you wish someone had talked to you.
+- **Use ordinary sense about screens.** Blocking software alone doesn't free a man. And porn is only one door: the endless feed, the short videos and the chat with a stranger pull the same way. A twelve-year-old alone with a screen behind a shut bedroom door isn't being trusted. He's been left alone with it. Phones out of bedrooms at night is plain parenting, and a good rule for the adults too.
+- **Warn him about the stranger who asks for a picture.** A stranger pretending to be a pretty girl may write to your son and ask for a picture. If he sends one, the so-called girl turns out to be a criminal who demands money and threatens to show it to everyone the boy knows. In 2024 the FBI reported at least twelve thousand six hundred young victims in about a year and a half, most of them boys of fourteen to seventeen. Some, ashamed and cornered, took their own lives. A boy who knows the trick in advance is far harder to catch, so tell him before it happens. And tell him that if it ever does, he can come straight to you and he won't be shamed.
 - **When he's old enough, give him this book.** You're the judge of when.
 
-If you're a mother raising a son without his father, you can say most of this yourself, and he'll survive the embarrassment. If you can't, find a man you trust, a grandfather or uncle or youth leader, and ask him to.
+If you're a mother raising a son without his father, you can say most of this yourself, and the awkward minute is worth it. If you can't, find a man you trust, a grandfather or uncle or youth leader, and ask him to.
 
 Daughters are caught in this too. Nearly all of it holds for a daughter, and her mother may be the one to say it.
 
-And if your son's already grown and already caught, don't lecture him. He's not a child to be managed. He's a man who needs to hear that a way out exists.
+And if your son's already grown and already caught, don't lecture him. He's not a child to be managed. He's a man who needs to hear that a way out exists. Jesus told of a runaway son whose father saw him far off and ran down the road to meet him. Be that father.
 
 ## To pastors and priests {-}
 
@@ -36,7 +38,7 @@ You know better than I do how many men in your congregation this touches, and ho
 
 Say it calmly. Don't make it the worst sin in the catalog, and don't make it a nervous joke over the pancakes at the men's breakfast. Say something like, "Many of you are caught in this, here is why, and there is a way out." Men have sat under you for years believing they were the only one. One sentence from you ends that.
 
-Lead with hope. Your men are already experts in shame, and shame is what sends a man back to the habit. They already know it's wrong. Be careful with the usual tools. Pledges, streak charts and a weekly report of failures all assume the man wants it and must be stopped. A brother to talk to is a good thing. A brother who keeps score is a jailer. Aim past behavior at belief. A man who no longer wants it doesn't need restraining.
+Lead with hope. Your men are already experts in shame, and shame is what sends a man back to the habit. They already know it's wrong. Be careful with the usual tools. Pledges, streak charts and a weekly report of failures all assume the man wants it and must be stopped. A brother to talk to is a good thing. A brother who only keeps score turns into a jailer. Aim past behavior at what he believes it gives him. A man who sees it gives him nothing doesn't need restraining.
 
 If a man comes to you and confesses, remember what it cost him to knock on your door. Thank him first.
 
@@ -48,13 +50,13 @@ This book is no replacement for you. It clears away the lies so a man can hear w
 
 ## A note on women {-}
 
-This book is addressed to men, but the trap doesn't check who walks in. Read the comment threads on any Christian article about the habit and you'll find women's names all through them.
+This book is addressed to men, but the trap doesn't check who walks in. Plenty of women write about this struggle too.
 
 If you're a woman reading for yourself, nearly everything in this book applies. The Little Monster, this book's name for the craving, is the same itch. The Liar, the voice that excuses it, tells the same lies, with one or two written for women. The Liar says it's empowering. He says it's self-care. Change the pronouns and read the book from the start. You aren't strange, and the door out is the one men use.
 
 ## Help end the silence {-}
 
-The world told men it was healthy, the church told them nothing, and their fathers were too ashamed to speak. If you've gotten out yourself, end that silence for one man. You don't have to become a campaigner. When a friend makes the usual joke, just say, "I gave that up, actually. Best thing I've done."
+The world told men it was healthy, too many churches said nothing, and their fathers were too ashamed to speak. If you've gotten out yourself, end that silence for one man. You don't have to become a campaigner. When a friend makes the usual joke, just say, "I'm done with that, actually. Best thing I've done."
 
 Now and then you'll get a blank look or a laugh. More often than you'd think, you'll get a message a week later that begins, "Can I ask you something?"
 
