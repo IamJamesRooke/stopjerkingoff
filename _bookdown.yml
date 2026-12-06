@@ -72,6 +72,7 @@ rmd_files:
     - "pages/faq.md"
     - "pages/why-this-book.md"
     - "pages/about.md"
+    - "pages/for-pastors.md"
   latex:
     - "index.Rmd"
     - "chapters/00b-a-warning.md"
