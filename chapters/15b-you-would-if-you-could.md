@@ -20,7 +20,7 @@ That night he lies down in the dark and thinks of the woman from the bar. In his
 
 ## Why he walked home {-}
 
-Ask him honestly why he left the bar. Chances are it wasn't for his girlfriend's sake. It was the effort. The drinks to buy, the talk to keep going for another hour. Then the morning, and the messages, and the lies to keep straight.
+Why did he leave the bar? Chances are it wasn't for his girlfriend's sake. It was the effort. The drinks to buy, the talk to keep going for another hour. Then the morning, and the messages, and the lies to keep straight.
 
 He wanted to use the woman at the bar, and using her was too much trouble. So he took the cheap way.
 
@@ -48,7 +48,7 @@ Is that the man you want to be? There's another kind. He wouldn't, even if he co
 
 ## "I have nobody to betray" {-}
 
-The single man thinks none of this touches him. Think what the film teaches him. The woman in it has no say, no needs and no life of her own. A woman he makes up in his head never says no. Next to her, real ones can start to feel like work. Is the film part of why he has nobody? Only he can say.
+The single man thinks none of this touches him. But the film is teaching him. The woman in it has no say, no needs and no life of her own. A woman he makes up in his head never says no. Next to her, real ones can start to feel like work. Is the film part of why he has nobody? Only he can say.
 
 Say a woman from work is in his film tonight. She never agreed to be in it. Could he look her in the eye at lunch tomorrow, if she knew?
 
@@ -139,3 +139,5 @@ So far the wanting has only watched. Now it borrows your thumbs.
 <!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/b-EDIT.md. Polish only, no structure changed, no image line touched. the line the old liar writes is now the chapter's own lie, 'It's only in my head', in both places; 'It's still his to make tonight. It was only cheaper at the light' closes 'it was decided at noon'; the reader quote about the first thought CUT (it said refuse the first thought, straight after the bird was called nobody's fault; parked in the report) and replaced by 'Not the bird. The first twig.'; 'it wasn't for his girlfriend's sake'; 'throwing down arguments' to match the WEB verb. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Film named as known ('the film behind your eyes'), not introduced again; closing question made a statement; 'Here's a test' cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Ask him honestly' and 'Think what' openers cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

@@ -16,7 +16,7 @@ You've said your No. Now you live as a free man. The telephone will still ring n
 
 ## The armchair {-}
 
-Say you're sitting in an armchair, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate. And the Liar's back in the yard. He ran off when you said your No, but he's crept back with a fainter act, and he's still talking: "Go on, you could use one." For years you've jumped up and answered. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
+You're sitting in an armchair, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate. And the Liar's back in the yard, still talking: "Go on, you could use one." For years you've jumped up and answered. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
 
 ![](images/illustrations/let-it-ring-armchair.png){.illustration width=80%}
 
@@ -26,7 +26,7 @@ First, the ringing has no power. It's a noise in the air, and a noise can't lift
 
 Second, not answering takes no effort. You're not wrestling the telephone. You're doing nothing, and doing it comfortably.
 
-The old cues will set the pet off. The empty apartment. The photo in the feed. The match who texts at midnight. The hotel room on a work trip. The bad day. The bell is the time and the place. The telephone is the pet, calling from the yard. Let it ring. It will stop, usually sooner than you'd think.
+The old cues will set the pet off. The empty apartment. The photo in the feed. The hotel room on a work trip. The bad day. The bell is the time and the place. The telephone is the pet, calling from the yard. Let it ring. It will stop, usually sooner than you'd think.
 
 You know your hour. The shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A ring you saw coming is only a ring.
 
@@ -50,7 +50,7 @@ So keep one answer for life, however long you've been free, and it costs no grit
 
 ## If you've already picked up {-}
 
-Say you catch yourself halfway in. You're mid-scroll, or mid-swipe, or at the screen, or replaying an old scene, and it's already begun.
+Maybe you catch yourself halfway in. You're mid-scroll, and it's already begun.
 
 You don't need a fight. Hang up first. Close it, put the phone down, take your hand away, and leave the room. Give it a minute. An itch you don't scratch starts to fade on its own. Even if it went all the way, stop there. Don't carry another plate.
 
@@ -64,13 +64,11 @@ Plenty of men never get one. They just notice one day that it's been quiet for a
 
 So don't sit up nights waiting for a sign. You were free when you said your No, not when the feeling came. The feeling is only the news arriving.
 
-Think about the man who never had the habit. He isn't different because he resists. He doesn't want it. You started being him the minute you saw there was nothing to want.
+The man who never had the habit isn't different because he resists. He doesn't want it. You started being him the minute you saw there was nothing to want.
 
 Don't make stopping your whole story, either. The habit was a pest in the back room, never the story of your life. Years from now, on some quiet evening while you're drying a dish, an old thought may drift past. It's only the memory of a call. Smile, and be glad. You're free.
 
 ![](images/illustrations/ring-drying-dish.png){.illustration width=80%}
-
-One more thing, and it's a kind one. If you haven't yet, tell that one person you trust.
 
 The telephone isn't all you'll hear. Some nights a voice comes with it, and you'd swear it was your own.
 
@@ -119,3 +117,5 @@ The telephone isn't all you'll hear. Some nights a voice comes with it, and you'
 <!-- 2026-12-04 MOVING WINDOW 50 (ten readers): Maltz placed ('a plastic surgeon who wrote a famous self-help book', Psycho-Cybernetics; check the telephone picture against the book before print, FLAGS); 'the old liar' is 'the Liar'; 'Every cue is that telephone' (canon: cues ring, the pet rings the phone) now 'can set that telephone ringing'; a full slip now answered ('Your No still stands. You're not back at zero ... You carried one plate. Don't carry another.'); light-switch sentence simplified; 'hiring a guard' (idiom) now 'asking him to watch you'. -->
 
 <!-- 2026-12-04 MOVING WINDOW 51 (ten readers): Maltz's book named (Psycho-Cybernetics; 'ignore the ringing telephone' is his tranquilizer chapter; check wording before print); the Liar's clause cut from the armchair so the closing voice lands new; cues are 'only the pet dialing again' (bell/phone canon); 'The easy door' (room, door, trap: a new picture after the pet is out) now 'Too easy', told with the pet let back in; 'Often he wasn't' (unproven) now 'Not always'; 'Just once does not exist' added; 'Saturdays' glossed; 'one rule for life' (heard as a vow, against The Final Step's 'prisoner's sentences') now 'one answer for life ... it costs no grit: No'; 'lonely anniversary' now 'lonely night'; the light switch (third picture) cut; full slip: 'a slip, not a plan', grace for the praying man; health risk: see a doctor; the unmarried telling 'plainly and kindly'. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): the Liar's return now a few words (The Final Step tells it); 'tell that one person you trust' cut; 'Say you' x2 and 'Think' openers cut; cue list and halfway-in list thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

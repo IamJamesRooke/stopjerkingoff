@@ -46,10 +46,6 @@ Every "at least" is a room you haven't looked into yet. Shut one room on the Lit
 
 There's only one way to shut a door. You look inside and see there's nothing in the room you want.
 
-At each door, ask one thing. What has this ever given me?
-
-Porn and the hand are the first two rooms. Behind the next door, a screen is glowing.
-
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'At least I'm not him.' Trimmed. Holds the part header, now 'Down the Hall'. Parked: the epigraph (the prayer is quoted in place), the three things to keep in view, the toast speech (I Could Stop Any Time owns it), the four brakes (kept as two sentences), five men of the twelve-man line-up, 'One hit, three strengths' and the forum letters PMO and MO. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
 <!-- CARRIED OVER from chapters/14-types-of-user.md (some items below are no longer quoted in the body): SOURCES (Chapter 14): every quote below is from the research files; check each against its page before publishing.
@@ -113,3 +109,5 @@ Porn and the hand are the first two rooms. Behind the next door, a screen is glo
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Trimmed about a fifth to a quarter: two-week man, line-up tags, Pharisee retelling, room-by-room guards (harm guard kept). In-your-voice and sign line cut; faith hinge cut; 'Notice' cut. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Honestly, I can go two weeks...' (repeats I Could Stop Any Time word for word) now 'the man who boasts he can go two weeks'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Closing 'ask one thing' line and teaser ending ('a screen is glowing') cut; ends on 'nothing in the room you want'. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

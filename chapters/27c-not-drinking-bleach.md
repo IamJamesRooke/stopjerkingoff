@@ -48,13 +48,13 @@ Now try a few bargains of our own, in a forum member's voice.
 
 "I don't drink it. I just scroll through pictures of the glass."
 
-Swap the glass for the app, the second look or the old scene you replay, and the lines don't change. Neither does who wrote them: the Liar. He's the one who says it takes courage, too. A man who thinks he has to be a hero can always find a reason he isn't one tonight.
+Swap the glass for the second look, and the lines don't change. Neither does who wrote them: the Liar. He's the one who says it takes courage, too. A man who thinks he has to be a hero can always find a reason he isn't one tonight.
 
 The joke isn't on the men. Every one of them is trying. It's on the idea that this takes heroics.
 
 You're smiling because you can see what those men can't. Nobody needs courage, a counter or a monthly challenge to keep from drinking bleach. A man only has to look at what's in the glass. After that, not drinking it isn't an achievement. It's just what any man does once he's seen it.
 
-That's all your No is. You look, and you say out loud what you see. One step is left.
+That's all your No is. You look, and you say out loud what you see.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Stopping takes courage.' Kept. One line makes clear who the joke is on. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -67,3 +67,5 @@ That's all your No is. You look, and you say out loud what you see. One step is 
 <!-- 2026-12-02 DEVIL MERGE round 1 (log in editorial/devil-merge/review/r1/p8b-EDIT.md). The four forum posts and 'It's a Tuesday' are untouched. A cold listener who has never seen such a forum now gets one clause saying what is being parodied. The 'not mocking' disclaimer is said once, in the book's own voice ('The joke isn't on the men'). 'At least I'm sharing the glass with a real woman' became 'At least I'm not drinking alone': heard alone, the old line put the woman, and a married man's own bed, in the bleach. The fourth bargain ('the good wine') is cut and parked: the phrase is explained nowhere in the book now, and three bargains land better than four. No devil here on purpose. -->
 
 <!-- 2026-12-04 MOVING WINDOW 48 (ten readers): 'the orgasm feels good' (conceded a benefit, explicit word) now 'the habit feels good for a few seconds ... only the Little Monster going quiet'; NoBleach welcome trimmed to one breath (within 'lightly edited'); 'Here is the forum'; Bleachstronauts said only inside the forum text; bare 'He' now 'A man'; 'It's a Tuesday' (repeated Fit for Service) now 'just what a sane man does'; last line names the No ('You look, and you say out loud what you see'), so 'final step' no longer clashes with the next chapter's 'not a final session'. Guillaco source is in the notes above (flagged by every reader for wording and permission; FLAGS.md). Joins: Fit for Service (living alone line, seraph, 'The Liar has no hands', 'Don't take my word for it'); But I've Promised This Before (recap trimmed; you set down the plate, not carry the pest; prodigal sentence split). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): range list cut to 'the second look'; teaser 'One step is left.' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

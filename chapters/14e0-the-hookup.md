@@ -10,7 +10,7 @@
 
 The last stop is a man's bed.
 
-Plenty of men who've gone home with a woman for a night aren't smooth talkers at all. The chance came, and they took it. Ask one the next morning. He doesn't look like a winner. He's hunting for his car keys.
+Plenty of men who've gone home with a woman for a night aren't smooth talkers at all. The chance came, and they took it. The next morning, a man like that doesn't look like a winner. He's hunting for his car keys.
 
 ![](images/illustrations/hookup-hunting-for-keys.png){.illustration width=80%}
 
@@ -54,7 +54,7 @@ So that night is no exception. It shows what you were really after: someone who 
 
 ## Would you have kept her? {-}
 
-Try something. Picture her across the breakfast table, saying, "So you're staying, right? For good." Suppose every one of those nights came with that promise. Sleep with her, and she's yours for life. You'll spend far more years talking with her, eating with her and sitting through her bad days than in bed with her. And one part is no supposing. If a child comes, that child is yours to raise.
+Picture her across the breakfast table, saying, "So you're staying, right? For good." Suppose every one of those nights came with that promise. Sleep with her, and she's yours for life. You'll spend far more years talking with her, eating with her and sitting through her bad days than in bed with her. And one part is no supposing. If a child comes, that child is yours to raise.
 
 Would you still have gone home with her?
 
@@ -155,3 +155,5 @@ Every night in this chapter had a woman in it. You made a choice about her each 
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'Stay anyway' aside cut; forgiveness line now carries a plain reason; window tag cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'tell your wife the truth soon' dropped (timing lives in The Locked Door); 'get tested' joined to 'end it today'; 'whatever you believe' hinge cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Ask one' and 'Try something' openers cut. Being known already one sentence. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

@@ -12,15 +12,15 @@ No two men come to this book from the same place. One's nineteen and one's sixty
 
 He's sure thirty years of the habit must be harder to break than three. He's fifty now, scrolling at midnight with his glasses pushed up on his head.
 
-It's the same. The habit gives you nothing at fifty, the same nothing it gave you at twenty. The Little Monster, the pest, is still only the size of a house cat, and the lies are the same lies. A lie seen through stays seen through. More years inside don't change the way out.
+It's the same. The habit gives you nothing at fifty, the same nothing it gave you at twenty. The Little Monster is still the same scrawny pest, and the lies are the same lies. A lie seen through stays seen through. More years inside don't change the way out.
 
 ![](images/illustrations/harder-no-bigger.png){.illustration width=80%}
 
 ## The man who's failed before {-}
 
-He's tried the filters, the vows, deleting the apps and three other books. Each failure feels like proof. Besides, a filter blocks a site. It doesn't block the swiping, the second look or the story in his head.
+He's tried the filters, the vows, deleting the apps and three other books. Each failure feels like proof. Besides, a filter blocks a site. It doesn't block the second look.
 
-Look at what failed. Each time he tried to go without something he still wanted. That's the willpower way, gritting your teeth and going without, and it was never going to hold. His failures say nothing about him. A man who pushed on a door marked "pull" for thirty years isn't weak. He was pushing.
+Each time, he tried to go without something he still wanted. That's the willpower way, gritting your teeth and going without, and it was never going to hold. His failures say nothing about him. A man who pushed on a door marked "pull" for thirty years isn't weak. He was pushing.
 
 ![](images/illustrations/harder-pull-door.png){.illustration width=80%}
 
@@ -58,7 +58,7 @@ You'll have good days and bad days whether you keep the habit or not. They come 
 
 The willpower man spends his bad day pacing the kitchen, eyeing the stairs, while the Liar says, "You've earned it." The free man just has a bad day.
 
-So when a hard day lands on you, say it plainly. "Today is awful. Feeding the pet won't fix it. Days like this pass. And today I've got one problem, not two."
+So when a hard day lands on you, say it. "Today is awful. Feeding the pet won't fix it. Days like this pass. And today I've got one problem, not two."
 
 ## So, will it be harder? {-}
 
@@ -137,3 +137,5 @@ One thing does grow with the years in the trap. It isn't the difficulty. It's th
 <!-- 2026-12-02 JAMES'S CALLS: Drawings: harder-the-crib removed (a drawn baby is a clip risk). Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-04 MOVING WINDOW 42 (ten readers): epigraph no longer repeats the last chapter's closing line; 'rut' now 'habit'; 'the same nothing' gives a reason age changes nothing; pest 'still only' house-cat size; Willpower Method now 'the willpower way, gritting your teeth'; Paul glossed (letter to Corinth, thorn defined, begged three times, 'My grace is sufficient for you', 2 Cor 12:9 WEB, check before print); high-drive answer added; 'to get to sleep' cut (echoed The Locked Door); the Liar's line 'sounds like his own thought' (he has no hands); prisoner picture no longer says starved and thrown out; 'comfort' (granted a benefit) now the plate and the stairs; 'Often he has no pastor' hedged; forward 'When the time comes to tell' now 'Sooner or later'; doctor line guards medicine; help 'now, beside the No and never in place of it'; 'rotten' now 'hard/awful'; 'relief' now 'gladness'. Joins: The Week That Never Comes lost its hard-week line and 'stay stopped'; Decide, and Be Glad: 'Don't say your No yet', 'isn't the Liar's not tonight, anyway', couch man introduced in place, repeated willpower line trimmed, relief no longer promised without the pest's banging. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'size of a house cat' now 'the same scrawny pest'; range list cut to 'the second look'; 'Look at' opener and 'plainly' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

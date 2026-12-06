@@ -40,7 +40,7 @@ The Bible says God loves a man that way, knowing the worst and staying anyway. A
 
 ## The risk is real {-}
 
-Marriage is all in. You put in your money, your name and your future, and some men lose it all. Skipping the wedding doesn't make it safe. It only hides the risk, and a man who's ready to leave is never fully known. So choose with clear eyes. A man ruled by lust picks a wife while he's hungry, and a hungry man can't read character. A wedding won't clear his head, either. A husband who brings the habit with him still carries the plate up the stairs.
+Marriage is all in. You put in your money, your name and your future, and some men lose it all. Skipping the wedding doesn't make it safe. It only hides the risk, and a man who's ready to leave is never fully known. So choose with clear eyes. A man ruled by lust picks a wife while he's hungry, and a hungry man can't read character. A wedding won't clear his head, either. A husband who brings the habit with him still climbs the stairs.
 
 ## How a free man chooses {-}
 
@@ -62,7 +62,7 @@ Maybe you're married already, and she doesn't know all of you yet. Don't write i
 
 That's what the line leaves room for.
 
-One thing has kept the Little Monster fed since you were a boy, and it was never desire.
+One thing has kept the Little Monster's door locked since you were a boy, and it was never desire. It was the secret.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'So all you've left me is a list of things I can't have.' Keeps All In and takes one paragraph each from The Rigged Game and The Safe Road, which are parked whole (James's call of 12-01: the divorce-law chapters stay parked; the anonymous 'man who lost the bet' is in PARKING.md with them). Parked from All In: Hugh Grant, the 2022 survey and the Harvard study. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -123,3 +123,5 @@ One thing has kept the Little Monster fed since you were a boy, and it was never
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): 'The risk is real' cut to one paragraph (R2-FIXLIST 6 names The Screen Is My Share, but the section lives here); opening Liar tag trimmed. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Here's' opener now a question; 'Christians say' hinge now 'The Bible says'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Last line now 'the Little Monster's door locked... It was the secret.' One general plate cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

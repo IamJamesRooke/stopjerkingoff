@@ -58,7 +58,7 @@ If you're a woman reading for yourself, nearly everything in this book applies. 
 
 ## Help end the silence {-}
 
-The world told men it was healthy, too many churches said nothing, and their fathers were too ashamed to speak. If you've gotten out yourself, end that silence for one man. You don't have to become a campaigner. When a friend makes the usual joke, just say, "I'm done with that, actually. Best thing I've done."
+The world told men it was healthy, too many churches said nothing, and their fathers were too ashamed to speak. If you've gotten out yourself, help end that silence. You don't have to become a campaigner. When a friend makes the usual joke, just say, "I'm done with that, actually. Best thing I've done."
 
 Now and then you'll get a blank look or a laugh. More often than you'd think, you'll get a message a week later that begins, "Can I ask you something?"
 
@@ -73,3 +73,5 @@ Now and then you'll get a blank look or a laugh. More often than you'd think, yo
 <!-- 2026-12-04 MOVING WINDOW 59 (ten readers, last window): the 'once, kindly, leave the book' line cut here (said word for word in the previous afterword); 'nearly every man who starts' softened; 'Fences' now 'Blocking software alone'; absolution and penance glossed; the Little Monster and the Liar glossed in place for readers who skipped ahead, 'He says' now 'The Liar says'; repeated 'Most men got here through silence' cut (said in the parents section); 'break it' now 'end that silence'. -->
 
 <!-- 2026-12-04 SOURCES SETTLED (coordinator, James's decide-every-call rule): average age twelve = Common Sense Media, "Teens and Pornography", survey of 1,358 US teens 13-17, Sept 12-21 2022, released Jan 10 2023 ("The average age reported for first viewing pornography is 12"; 15% at 10 or younger). FBI = press release "Sextortion: A Growing Threat Targeting Minors", Jan 16 2024: Oct 2021-Mar 2023, at least 12,600 victims, primarily boys, typically 14-17, at least 20 suicides (FBI and HSI reports). The criminal sentence split for the ear. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'end that silence for one man' now 'help end that silence' (help-one-man tail kept only in the ship chapter, Rule six and Now). Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

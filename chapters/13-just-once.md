@@ -30,13 +30,13 @@ Right now the Little Monster bangs on the floor upstairs, and every "just once" 
 
 You only meant to quiet him. It doesn't matter. The pest learns the way the stalker learns, and all he learns is this: banging gets fed. Hold out a week and then give in, and you've taught him the price. A week of banging. Next time he knows it pays, and he'll bang for another week.
 
-So "then he'll leave me alone" has it backward. The plate is the one thing that keeps him banging.
+So "then he'll leave me alone" has it backward. Feeding him is the one thing that keeps him banging.
 
 ## Three times a man carries the plate {-}
 
-A man carries up the plate at three points in his life. The first is the very first time. No boy ever signed up for twenty years. He signed up for once, and the pest has been banging ever since.
+It happens at three points in a man's life. The first is the very first time. No boy ever signed up for twenty years. He signed up for once, and the pest has been banging ever since.
 
-The second comes in the middle of an attempt. A man is a few days in and it's going fine. Then a rough week hits, or a death in the family, or a lost job, and he goes up once to get through it. Look back at your own attempts. Most of them didn't die over a hundred bad nights. They died on one.
+The second comes in the middle of an attempt. A man is a few days in and it's going fine. Then a rough week hits, or a death in the family, or a lost job, and he goes up once to get through it. Most of your own attempts didn't die over a hundred bad nights. They died on one.
 
 The third is the man who's been free for months and feeds the pest once, just to prove he's cured.
 
@@ -46,11 +46,11 @@ If that's your story, it's no verdict on you. It's how the lie works on every ma
 
 ## The only size it sells {-}
 
-The plate buys a few minutes of quiet. It also teaches him how long to bang next time. So why does anyone carry it? Because of the pitch you hear while he bangs. "Go on. Just this once." The pitch doesn't change.
+Feeding him buys a few minutes of quiet. It also teaches him how long to bang next time. So why does anyone go up? Because of the pitch you hear while he bangs. "Go on. Just this once." The pitch doesn't change.
 
-It's always about one special time. The one after a week away on business. The one after the fight. The one text to a match you don't even like. The one last scroll before bed. The one you've "earned".
+It's always about one special time. The one after a week away on business. The one after the fight. The one last scroll before bed. The one you've "earned".
 
-Here's what the Liar never says. "Go back to doing this every night for another twenty years." No man would take that deal. So he offers one night, because one night is the only size he can sell. He's been selling the same night for twenty years.
+The Liar never says, "Go back to doing this every night for another twenty years." No man would take that deal. So he offers one night, because one night is the only size he can sell. He's been selling the same night for twenty years.
 
 Get this fixed in your mind. **JUST ONCE DOES NOT EXIST.** There's only a chain, and each link is made by the one before.
 
@@ -62,7 +62,7 @@ So never picture the single, harmless time. See the whole chain. Thousands of se
 
 Put his one rule to work, and it comes to four things. They'll be yours too, on the day you say your one No out loud.
 
-- **Say it once, and say it outright.** One plain No, with no hope left in it.
+- **Say it once, and say it outright.** One No, with no hope left in it.
 - **Give no reason.** A reason is something he can argue with. Say you're busy tonight, and he'll call tomorrow.
 - **Don't let him down gently.** "Not right now" is a door left open an inch, and he hears it as hope.
 - **Then never answer again.** Arguing with him is contact. Bargaining with him is contact. Every No after the first is contact. "The way to stop contact," de Becker wrote, "is to stop contact."
@@ -95,7 +95,7 @@ Your body woke up on its own. That's plumbing. The offer is the Liar's, and he t
 
 And "a little, then I'll stop" means stopping at the very moment the pull is strongest. That's dieting: putting the fork down halfway through, with the food still in front of you. Fasting is easier. The man who fasts decides once, before he's hungry.
 
-So the choice sits in the first two seconds, while your head is still clear. There it costs nothing. The same two seconds come with the second look at a woman on the train. And with the first swipe, and the first video that rolls into the next. If you're ever past them, it isn't too late to get up. A slip never sends you back to zero.
+So the choice sits in the first two seconds, while your head is still clear. There it costs nothing. The same two seconds come with the second look at a woman on the train, and with the first swipe. If you're ever past them, it isn't too late to get up. A slip never sends you back to zero.
 
 Once your No is said, the rule fits on a sticky note. Hands off. Get up. Then go make the coffee.
 
@@ -228,3 +228,5 @@ The Liar has a line ready for the morning after, too, and it sounds almost holy.
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'the flat ten minutes after' now 'the dead ten minutes after'; 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Three general 'plate' uses cut (heading and keeper kept); 'Look back' and 'Here's' openers cut; 'plain' cut; 'match you don't even like' and one first-touch item cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

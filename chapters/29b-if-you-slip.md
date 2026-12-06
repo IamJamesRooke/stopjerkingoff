@@ -22,13 +22,13 @@ And don't let the fear of slipping become a new master.
 
 No, you're not back to zero. This book never counts days, so there's no zero to go back to. Your freedom was never a number.
 
-Think of a runner on a track with a row of hurdles. He clears hurdle after hurdle, then hits one and stumbles. He doesn't walk back to the start. He keeps running.
+A runner on a track clears hurdle after hurdle. Then he hits one and stumbles. He doesn't walk back to the start. He keeps running.
 
 ![](images/illustrations/slip-hurdles-clipped-the-eleventh.png){.illustration width=80%}
 
 Don't ignore it, though. You fed the Little Monster, and your conscience knows it. Porn, the hand, a message to a woman you shouldn't be writing to, a scroll that turned into more. They all feed the pet. So expect him to bang again for a few days. That's hunger, and nothing more. He starves and goes out the same way he did before.
 
-If the slip was with a woman, there's one more thing. Sex with a woman who isn't your wife hurts another person too. She may be hoping for more than you'll ever give her. End it today. Tell that woman plainly that it's over, and see a doctor and get tested, for her sake and your own.
+If the slip was with a woman, there's one more thing. Sex with a woman who isn't your wife hurts another person too. She may be hoping for more than you'll ever give her. End it today. Tell that woman it's over, and see a doctor and get tested, for her sake and your own.
 
 Whatever it was, do three things, in this order.
 
@@ -64,11 +64,11 @@ Some men, often religious ones, get one snare all to themselves.
 
 A man follows this method and finds stopping easy. Then he feels guilty that it was easy. After all those years, surely it ought to cost something. So he sets about making it hard. He sulks. He punishes himself. He even half welcomes a fall, so he can feel truly wretched afterward.
 
-That's the same lie, dressed for church. Brooding isn't humility, and it isn't payment. The Bible says the cross already paid, so you don't owe misery on top. Hating yourself never bought back one hour. Get up.
+That's the same lie, dressed for church. Brooding isn't humility, and it isn't payment. You don't owe misery on top. Hating yourself never bought back one hour. Get up.
 
 ## If the struggle goes on {-}
 
-Say you've followed all of it, and you're still struggling months later. That doesn't mean you misread the book. Some men need a counselor as well as a book. That's a smart move, and no defeat.
+Maybe you've followed all of it, and you're still struggling months later. That doesn't mean you misread the book. Some men need a counselor as well as a book. That's a smart move, and no defeat.
 
 If what you feel is darker than a bad day, and you think of harming yourself, put this book down and tell a doctor or a friend today. If you can't reach either one, call a crisis line or your local emergency number. That isn't the Little Monster, and no book is the right tool for it. People get through this, with help.
 
@@ -181,3 +181,5 @@ That's everything you need for yourself. The last job is for somebody else.
 <!-- 2026-12-04 MOVING WINDOW 55 (ten readers): grace now shown, not only named, before the three jobs (confession and cleansing, 1 John 1:9 in sense; a plain line for the man who doesn't pray); 'If you kept looking after the first second, you chose' (closes the half-asleep loophole); 'A fall is a fall' repeat trimmed; the bed paragraph: 'hurts another person too', tell her it's over, see a doctor and get tested; the wife's truth said once, today, with a pastor for the rest; Proverbs 24:16 framed honestly ('about hard falls of every kind'); the long 'find the lie' paragraph split for the ear; bleach glossed ('a poison dressed up as a drink'); 'You broke it' (against 'still stands') now 'You stepped over it. You didn't erase it'; 'relapse' without quote marks, 'cattle brand' plain; repentance glossed; 'next step' (pointer) now 'a smart move'. -->
 
 <!-- 2026-12-04 MOVING WINDOW 56 (ten readers): the wife's truth now said once only (bed paragraph's copy cut, 'Tell her today' kept); Proverbs 24:16 framed honestly as about trouble, point kept. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): second 'already paid' cut (the first, with John's letter, stays); 'Think of'/'Say you' openers and 'plainly' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

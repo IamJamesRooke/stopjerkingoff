@@ -12,13 +12,13 @@ You're not only being set free from something. You're being set free for somethi
 
 ## Drunk on duty {-}
 
-Picture a soldier who shows up drunk for duty. Maybe he's on the right side. Maybe everybody loves him. He's still no use to the man beside him tonight.
+A soldier shows up drunk for duty. Maybe he's on the right side. Maybe everybody loves him. He's still no use to the man beside him tonight.
 
 ![](images/illustrations/trusted-soldier-on-duty-drunk.png){.illustration width=80%}
 
 So it was never only your own business. A man ruled by lust is that soldier. He's loved, he's enlisted, and he's unfit. He can't serve at full strength, and the people leaning on him get a fraction of him.
 
-You know who they are. Your wife, if you have one, got the husband who was half elsewhere. Your kids got the hurried bedtime story. Your friends got the calls you never returned. Your work got what was left of your head. Don't take my word for it. Add up last week's hours, and ask who would've had them.
+You know who they are. Your wife, if you have one, got the husband who was half elsewhere. Your kids got half a game of catch. Your friends got the calls you never returned. Your work got what was left of your head. Don't take my word for it. Add up last week's hours, and ask who would've had them.
 
 None of them filed a complaint. They just got less. And if you live alone, you know who got the leftovers. You did.
 
@@ -26,11 +26,11 @@ The good news runs the same way. Every hour you stop handing over goes back to t
 
 ## Off the field {-}
 
-Think how cheaply a man gets put out of action. Say he has a wife and kids at home, and work to do. Maybe a house to build, or a school to start, or a song to finish. How would the Liar get him off the field? The Liar has no hands, so he only talks: "It's my own business." Then a screen, a swipe or a second look does the rest, and the man walks himself off the field. A couple of hours later the Little Monster is quiet. The man is spent, no use to anybody until morning.
+The Liar has no hands, so he takes a man off the field with one line: "It's my own business." A screen or a second look does the rest.
 
 ![](images/illustrations/fit-the-house-and-the-bait.png){.illustration width=80%}
 
-A house, a school, a song. Traded for a couple of hours of nothing.
+A house to build, a school to start, a song to finish. Traded for a couple of hours of nothing.
 
 ## One ordinary Tuesday {-}
 
@@ -56,9 +56,7 @@ Then God asked, "Whom shall I send, and who will go for us?" The forgiven man an
 
 If you pray, that's your line. "Here I am. Send me."
 
-If you don't, the plain version is just as true. Somebody needs you sober.
-
-The first job will be small. One man you know is still where you were, and he could use a friend who got out.
+If you don't, it's just as true. Somebody needs you sober.
 
 You're about to say your No. But laugh first.
 
@@ -105,3 +103,5 @@ SOURCES (Fit for Service, unnumbered chapter before Chapter 28; added 2026-11-15
 <!-- 2026-12-02 JAMES'S CALLS: Decision 20: 'Think what that says about you. The old liar doesn't waste a line on a man who doesn't matter. You were worth taking off the field.' cut (two reviewers found it confusing); replaced with the round 1 editor's cut version: 'Think what that cost. A house, a school, a song. Traded for a little skin on a screen.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-04 MOVING WINDOW 47 (ten readers): the unnamed 'enemy' is now the Liar, who has no hands and throws his voice ('It's my own business'), and 'a little skin on a screen' (a tempting cue, said twice) is gone; the repeat now 'Traded for twenty minutes'; wife 'if you have one'; Paul placed; the daily sacrifice 'costs you nothing' (no benefits given up) and the Tuesdays are 'easy, because the question is settled'; the pest named as the Little Monster, 'about to turn it down' (No not yet said); the unsourced sober men's saying cut ('Settle the question once'); Isaiah: 'Who will go for us?' (Isa 6:8 WEB, check before print); the first job no longer sends the reader back. Joins: Off the Diving Board 'small fear'/'large fear' (sizes now stand on their own), 'the boy', and from the window-46 leftovers 'It's your life, handed back', 'women included', 'false', 'sits'; Not Drinking Bleach opens 'Here's the laugh' (no double announcement). Guillaco quotes flagged by six readers: source is in that chapter's notes; check at w48. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'first job will be small' cut; 'Off the field' cut to two lines; hurried bedtime story now 'half a game of catch'; 'Picture' opener and 'plain version' thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

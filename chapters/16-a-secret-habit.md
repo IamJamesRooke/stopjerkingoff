@@ -12,7 +12,7 @@
 
 <!-- 2026-12-06 five-star run: Round 2 (final). 'kept the pest fed' now 'kept the Little Monster fed' (the pest had no gloss here). -->
 
-The first week you did it, as a boy, you locked the door. Nobody taught you to hide it.
+It started with a secret. The first week you did it, as a boy, you locked the door. Nobody taught you to hide it.
 
 You knew.
 
@@ -20,13 +20,13 @@ Nobody calls this a social habit. You don't do it at a dinner party. It may be t
 
 ## The work of hiding {-}
 
-Here's what the locked door costs a grown man on an ordinary evening.
+The locked door has a cost, even on an ordinary evening.
 
 He's on the couch beside his wife, and his phone lies face down on the cushion. It's always face down. She reaches across and picks it up to check the time. Something in his chest jumps before he can stop it.
 
 ![](images/illustrations/locked-door-phone-face-down.png){.illustration width=80%}
 
-There's nothing on the screen. The tabs, the chat, the dating app he told himself he'd deleted. He cleared them an hour ago, as he does every night. He runs the checklist in his head anyway. Every hiding place, twice.
+There's nothing on the screen. The tabs, the dating app he told himself he'd deleted. He cleared them an hour ago, as he does every night. He runs the checklist in his head anyway. Every hiding place, twice.
 
 She hands the phone back and says it's nearly ten.
 
@@ -58,9 +58,9 @@ Doug Weiss is an American therapist who was stuck in this habit as a young man. 
 
 So who has to know? Fewer people than you fear, and not before your No.
 
-**Today, tell the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. You can't hide it from him anyway, and you don't come to him to earn forgiveness. The Bible says that was paid for already. If you don't pray, say the plain facts aloud in an empty room. Hear how much smaller they sound.
+**Today, tell the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. You can't hide it from him anyway, and you don't come to him to earn forgiveness. If you don't pray, say the facts aloud in an empty room. Hear how much smaller they sound.
 
-**After you've said your No, one friend.** Your No is the one plain No, said out loud, that this whole book builds to. You don't have to tell anyone before then. If a man already knows, keep him. The friend you tell afterward should hear it from a free man who's finished with a secret. Not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
+**After you've said your No, one friend.** Your No is the one word, said out loud, that this whole book builds to. You don't have to tell anyone before then. If a man already knows, keep him. The friend you tell afterward should hear it from a free man who's finished with a secret. Not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
 
 ![](images/illustrations/tell-one-man.png){.illustration width=80%}
 
@@ -131,3 +131,5 @@ Men walk out into the light every day. The bolt was always on the inside.
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p8a-EDIT.md. No devil added; the chapter works without him. 'After your No' is now 'After you've said your No' (No and know sound alike). 'Not before' on telling a friend softened: nobody is told to hold back from a man who already knows (FLAG for James). Weiss: 'his roommate at school' matches the source note. The picture now leads 'In the light' and the verse follows. Harm guard added once: an affair still going, harm to another person or lawbreaking stops today. 'A conscience wants the thing ended. The dread only wants it hidden.' closes the gap after 'Mostly it isn't one.' Third restatement of the terms cut. -->
 
 <!-- 2026-12-04 MOVING WINDOW 40 (ten readers): the opening answers the last chapter's hook (the secret, more than desire, fed the pest); the concealment checklist cut to 'Every hiding place, twice'; 'sentry ... pulls that shift' made plain ('stands guard'); 'can't be fully known' (said in All In) cut; 'reprove' glossed as 'expose'; the God claim framed ('The Bible says'); 'your No' defined at first use; the 27-word friend sentence split; 'cop' and 'did you or didn't you' softened; 'within weeks, not years'; 'That hurt is real, and hurt can heal'; idioms (dump in her lap, splinter) made plain; 'good news' (clashed with 'giving news') became 'a prize'; health risk now sends him to a doctor; 'Mostly it isn't one' (dismissed conscience) became 'Some of it may be'; the Liar named as author of 'Nobody can ever know'. Weiss quotes kept (source below). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): opening now names the secret first ('It started with a secret.'), picking up All In's new last line; 'paid for already' cut (grace line kept); 'Here's' opener, 'plain' x2 and one list item thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->

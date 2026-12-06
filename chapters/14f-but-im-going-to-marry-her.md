@@ -14,7 +14,7 @@ One afternoon she sends him a photograph meant for his eyes alone. He does with 
 
 That's his "at least": at least I love her.
 
-Take it seriously. Don't make this about her. Think about what he did with the picture. He took it into a room alone, used it for ten minutes, and felt empty afterward. It was the old habit, with her face on it. He carried the plate up the stairs to the Little Monster, and the banging stopped. For those ten minutes the woman he loves was only something to use.
+Take it seriously. Don't make this about her. Make it about what he did with the picture. He took it into a room alone, used it for ten minutes, and felt empty afterward. It was the old habit, with her face on it. He carried the plate up the stairs to the Little Monster, and the banging stopped. For those ten minutes the woman he loves was only something to use.
 
 The habit doesn't care who she is. It uses a stranger on a feed and your future wife the same way.
 
@@ -26,13 +26,15 @@ The photograph is half of it. The other half is the bed.
 
 "We're as good as married," he says. You may have said it yourself. Listen to the words. Everything that makes a marriage is in the part you haven't done yet. It's the promise, made in public, so that breaking it costs you.
 
-Maybe you say the promise is already made in private. Then ask what the private promise leaves open. A way out that's cheap and quiet. She knows that door is there, and so do you.
+Maybe you say the promise is already made in private. Then what does the private promise leave open? A way out that's cheap and quiet. She knows that door is there, and so do you.
 
 If you really are as good as married, the wedding is good news. It can be small and soon. Just don't marry her to get the bed. Marry her because you'd stay when it got hard. If there's a reason you can't marry her yet, then you aren't there yet, and it's all right to say so.
 
+You may already share a bed with the woman you love. You haven't ruined anything. A wrong turn can be undone. Forgiveness is a gift. Any man who's been forgiven by someone he hurt knows that kind of gift is real.
+
 ## What the bed gives him {-}
 
-Be fair to this man. Ask him to name one good thing these nights give him, and he can. He names her. She's no picture on a screen. She knows him, and he loves her.
+Be fair to this man. He can name one good thing these nights give him. He names her. She's no picture on a screen. She knows him, and he loves her.
 
 So pull apart what comes from her and what comes from lust. Her warmth is hers. Being known is hers. Every bit of it is still there on the far side of a wedding, with nothing taken off.
 
@@ -44,9 +46,9 @@ Does he want to keep that way out? If he does, he isn't sure of her yet. That's 
 
 "But how can I marry a woman I've never slept with? Nobody buys a car without a test drive."
 
-It sounds like plain good sense. Start with the picture. A car is a thing. You kick the tires, and if it disappoints, you toss the keys back on the salesman's desk. The car feels nothing.
+It sounds sensible. Start with the picture. A car is a thing. You kick the tires, and if it disappoints, you toss the keys back on the salesman's desk. The car feels nothing.
 
-Now notice who never gets tested in that picture. You. Turn it around. Suppose she tried you out for a few months and gave her verdict: not bad, but she'll keep looking. Want to be the car?
+Who never gets tested in that picture? You. Turn it around. Suppose she tried you out for a few months and gave her verdict: not bad, but she'll keep looking. Want to be the car?
 
 ![](images/illustrations/test-drive-the-car.png){.illustration width=80%}
 
@@ -64,13 +66,11 @@ She's about to trust one man with the rest of her life. There'll be a year when 
 
 So tell her. Don't make a speech about right and wrong. Say something closer to this: "I want you more than I can say, and I'm glad to keep it for our wedding."
 
-She may laugh. She may be hurt, and hear it as a no to her. So say the other half plainly. You don't want her less. Waiting is something the two of you give each other, and you work out together how to keep it.
+She may laugh. She may be hurt, and hear it as a no to her. So say the other half too. You don't want her less. Waiting is something the two of you give each other, and you work out together how to keep it.
 
 ## If you already share a bed {-}
 
-Maybe you and the woman you love already share a bed. You haven't ruined anything. A wrong turn can be undone. Forgiveness is a gift, and the Bible says it's already paid for. Any man who's been forgiven by someone he hurt knows that kind of gift is real.
-
-But you can't settle this alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
+This one you can't settle alone in your head, because she's in it. So talk to her, in daylight, not at bedtime. Tell her it's no judgment on her, and that you're not leaving. Then tell her what you want: to stop taking from her, and to make her a promise.
 
 You can marry sooner, with ten guests and a cake. Or you can let the bed wait for the wedding, not as a vow, but because you've seen what it was giving you. She may not want a wedding, or not yet. That's hers to say. Don't preach, and don't make her the problem. Either way, you still decide what you carry up those stairs.
 
@@ -145,3 +145,5 @@ Watch for one trap: telling yourself you'll deal with it later and going on as b
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): Liar tag 'It sounds like his own thought. It's the Liar's line.' cut; forgiveness line now carries a plain reason. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Later is one of the Liar's favorite words.' cut (The Final Step keeps 'Tomorrow'). Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Gracious 'You haven't ruined anything' paragraph moved up to just after 'as good as married'; 'already paid' cut; openers and 'plain' thinned; 'plain good sense' (echo of Where the Line Is) now 'sensible'. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

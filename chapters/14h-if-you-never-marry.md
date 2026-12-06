@@ -6,7 +6,7 @@
 
 <!-- 2026-12-06 five-star run: Round 2 (final). Drawing data-the-empty-feast cut (it drew the banquet table of the parked feast section, not the picture of dinner). Repeats cut: 'It let the evenings pass...' and 'The good thing was never on your table. All the habit ever gave you was a picture.' Paul now 'was unmarried when he wrote to the church in Corinth' (1 Cor 7:8), the gift sentence cut. First road ends 'The evenings still pass, and nobody has been let in.' 'taught plenty of men' now 'can teach a man'. 'the plate you carried up the stairs'. -->
 
-That one doesn't feel like an excuse. It feels like plain honesty. That's why the Liar likes it best. So take it apart honestly, and start with the part that's true.
+That one doesn't feel like an excuse. It feels like honesty. That's why the Liar likes it best. So take it apart honestly, and start with the part that's true.
 
 ## The part that's true {-}
 
@@ -14,25 +14,25 @@ On the dating apps, a few men get most of the attention, and most men get very l
 
 For sixty years now the world has been buying one sentence: sex can cost nothing. Everybody was supposed to win. A few men did. Plenty of women lost too. They gave years to a man who was never going to stay.
 
-The line in this book, no sex outside marriage, does cost you something. If you never marry, it means no sex for the rest of your life. This book won't pretend otherwise. It won't tell you that what a husband and wife have is nothing, either. What they have is a good thing, and you may miss it.
-
 ## What's on your table {-}
 
-Now be exact about what you're asked to put down. It isn't that good thing. You don't have it. Here's what's on your table tonight.
+Now be exact about what's on your table tonight.
 
 The screen. The hand. The swiping and the scrolling. The second look at the woman in line. Maybe a stranger from an app, gone by morning.
 
 You've had some of these for twenty or thirty years. If they satisfied a man, you'd be satisfied by now. Are you?
 
-They're not a smaller helping of what a married man has. They're a picture of his dinner. A man can stare at pictures of dinner for thirty years and stay hungry.
+They're not a smaller helping of what a married man has. They're not a helping at all. A man can stare at a screen for thirty years and stay hungry.
 
-Worse, a man who stares at pictures can lose his appetite for the real meal.
+Worse, a man who stares long enough can lose his appetite for the real thing.
+
+The line in this book, no sex outside marriage, does cost you something. If you never marry, it means no sex for the rest of your life. This book won't pretend otherwise. It won't tell you that what a husband and wife have is nothing, either. What they have is a good thing, and you may miss it. But it isn't what you're asked to put down. You don't have it.
 
 ## What the habit took out {-}
 
 A harder question, and no blaming yourself. Why are you single?
 
-Nobody can answer that for you, and a hundred things go into it. Some of them were never in your hands. But count what the habit took out. Every night, the plate you carried up the stairs used something up. It was the push that gets a man across a room to say hello. The habit can teach a man to lose interest in a woman once the itch goes quiet, even if she was only in his head.
+Nobody can answer that for you, and a hundred things go into it. Some of them were never in your hands. But count what the habit took out. Every night it used something up. It was the push that gets a man across a room to say hello. The habit can teach a man to lose interest in a woman once the itch goes quiet, even if she was only in his head.
 
 The screen didn't comfort the man who was shut out. It kept him busy while the door he could have walked through stayed shut.
 
@@ -48,7 +48,7 @@ The other road comes with no guarantee. It's open at fifty as well as at thirty,
 
 And it's not an empty road, wife or no wife.
 
-First, company. You'll miss being touched. Say so plainly. It's no small thing, and it's not the itch. But the old nights never cured it. What you were short of is people who know you, and those are made in daylight. A brother. Two old friends. A table where you eat every Thursday, with people you trust. Kids who call you uncle. The habit ate the evenings those take.
+First, company. You'll miss being touched. Say so. It's no small thing, and it's not the itch. But the old nights never cured it. What you were short of is people who know you, and those are made in daylight. A brother. Two old friends. A table where you eat every Thursday, with people you trust. Kids who call you uncle. The habit ate the evenings those take.
 
 One more thing, said gently. If the loneliness ever turns dark, and you think of ending your life, that's bigger than this book. Tell a doctor, a friend or a crisis line today. You are not a burden to them.
 
@@ -62,7 +62,7 @@ The man who's free of the habit doesn't lie awake counting decades. He isn't goi
 
 He may still want a wife. That wanting is good, and it's not the itch. It sends a man across a room. The itch only ever sent him up the stairs with a plate for the Little Monster.
 
-Nobody's forcing you off the couch. The screen will still be there. The world is happy to sell it to you, as long as you stay on the couch. You'll just know what it is: a picture of food, sold by the world that promised you a meal.
+Nobody's forcing you off the couch. The screen will still be there. The world is happy to sell it to you, as long as you stay on the couch. You'll just know what it is: a picture, sold by the world that promised you a meal.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'The women all went to a few men. I'll never marry. The screen is my share.' Merges If You Never Marry and The World It Made. Written with respect for the lonely man; says what is true first; carries the plain line for the man whose thoughts turn dark. Parked: the pill and the Peterson quotation, the OkCupid and Tinder figures (the text says only that the apps' own numbers show it), the 2010 waiting study, the coats-on-a-rack line. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -130,3 +130,5 @@ Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second vic
 <!-- 2026-12-04 MOVING WINDOW 38 (ten readers): the Liar named as author of the honest-sounding lie; 'everybody would eat... at that table' (a second table beside the dinner picture) became 'Everybody was supposed to win'; 'the line' defined in place (no sex outside marriage); 'fed... full' (the pet's words) became 'satisfied'; 'chew pictures' became 'stare at pictures of dinner'; 'That's the whole point of it' cut (no owner); third 'picture of the feast' became 'a screen'; 'never sex or no sex' (contradicted 'no sex for the rest of your life') became 'never the screen or a wife'; 'no promise' (the vow, in the chapters around it) became 'no guarantee'; 'she' given an owner; bold run-in labels spoken ('First, company'); Paul now unmarried 'when he wrote to the church in Corinth', paraphrase kept close to 1 Cor 7:7 and 7:32-35 without quotation marks; 'tissue' became 'screen'; 'All you go without is a picture' (contradicted 'you may miss it') became 'All the habit ever gave you was a picture'. OkCupid 2009 kept (source below). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): window tag sentence cut; Corinth not re-named. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Cost sentence ('no sex for the rest of your life') moved after 'What's on your table'; 'picture of his dinner' (retells the licking-the-menu picture) cut to 'stare at a screen for thirty years and stay hungry'; ending callback matched. 'plain' x2 and one plate cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->

@@ -22,11 +22,11 @@ Would you use the cream again?
 
 Would you need willpower to leave the tube in the drawer? Would you count the days? You might be nervous the first week, in case the article was wrong, and the patch might still itch. Then you'd watch it shrink, and by the second month you'd stop checking.
 
-Now ask the question. When you throw that tube away, what are you giving up?
+So when you throw that tube away, what are you giving up?
 
 ## What the rash is {-}
 
-The rash isn't the guilt, the bleary mornings or the distance from your wife. Those are extras. The rash is the itch itself, that restless, hollow feeling that says *I need it*. It's the Little Monster's banging, felt from the inside. It's the same itch whether it sends you to a video, a dating app, a stranger's photos or an old scene in your head.
+The rash isn't the guilt, the bleary mornings or the distance from your wife. Those are extras. The rash is the itch itself, that restless, hollow feeling that says *I need it*. It's the Little Monster's banging, felt from the inside. It's the same itch whether it sends you to a video or to an old scene in your head.
 
 Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the itch on top of it. Here it is in one line.
 
@@ -52,11 +52,11 @@ No. If you're married, the habit has been spending alone what was meant for you 
 
 ## "I'll miss it" {-}
 
-Be honest about the one thing you might miss. It's those few seconds. They feel good.
+There's one thing you might miss. It's those few seconds. They feel good.
 
-Much of that good feeling is relief. That's the cream going on. What's left is a few seconds, and you pay for them before and after.
+Much of that good feeling is relief, same as taking off tight shoes. That's the cream going on. What's left is a few seconds, and you pay for them before and after.
 
-Think of the man with the rash. He loses his cream. He also loses the itch, the scratching, the tube in every coat and the dread of running out. You lose nothing good. You lose a problem and its false cure, both at once.
+The man with the rash loses his cream. He also loses the itch, the scratching, the tube in every coat and the dread of running out. You lose nothing good. You lose a problem and its false cure, both at once.
 
 Say you're at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy. He's stuck."
 
@@ -77,8 +77,6 @@ That was all of them. If you're listening, that silence was the whole list.
 Feels good? Calms you down? Helps you sleep? That's the itch going quiet for a while, and the habit made the itch. Nothing else is in the tube.
 
 ![](images/illustrations/giving-up-cream-in-the-bin.png){.illustration width=80%}
-
-So when do you quit? Most men reach for the calendar.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'd be giving up the one thing that's mine. I'll miss it.' Now closes the part. Takes 'Who guards the plate' and 'Giving up' from The Best Liar of All, 'Will I miss it?' from Timing (Timing keeps its copy until its own part is rebuilt), and the blank page from Advantages of the Habit as the last beat (advantages-of-lust.html redirects here). Parked: the opening fear list, the Lewis apparatus line, the three biggest gains list, most of the Philippians paragraph. AUDIOBOOK: ten seconds of silence at the marked place. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -121,3 +119,5 @@ So when do you quit? Most men reach for the calendar.
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
 
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Blank &nbsp; lines replaced by a spoken beat ('Go on. I'll wait.'); empty list and 'that silence was the whole list' kept; AUDIOBOOK comment kept. Spoken lead-in before the capitals line. In-your-voice and signed-line cut; 'Picture' cut. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
+
+<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Cream nods once to the tight shoes. Range list cut to two items. 'Now ask', 'Be honest', 'Think of' openers cut. Teaser ending ('Most men reach for the calendar') cut; ends on the cream in the bin. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
