@@ -22,7 +22,7 @@ SEARCH_DESC = ("How to stop masturbating and quit porn without willpower or sham
                "and you stop wanting it, for good.")
 COVER = SITE + "images/cover.png?v=8"
 DESCRIPTION = ('That craving that bangs for porn at 2 AM? It’s a little monster. Stop feeding him, and he starves. No willpower. No shame.')
-IMAGE = SITE + "images/og-image.png?v=12"
+IMAGE = SITE + "images/og-image.png?v=13"
 IMAGE_ALT = ("No More Monster: quit porn the lazy way. A man kicks a little green monster out his front door at night "
              "while a red devil runs off down the path.")
 PUBLISHER = {"@type": "Organization", "@id": SITE + "#org", "name": "No More Monster", "url": SITE, "logo": SITE + "images/logo-512.png", "email": "hello@stopjerkingoff.com"}
