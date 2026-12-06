@@ -44,4 +44,4 @@ If you only have one evening, read these four, in this order.
 
 ## Questions and corrections {-}
 
-If you find a mistake, especially in how the book handles Scripture, please write to [hello@stopjerkingoff.com](mailto:hello@stopjerkingoff.com). Every note is read.
+If you find a mistake, especially in how the book handles Scripture, please write to [hello@nomoremonster.com](mailto:hello@nomoremonster.com). Every note is read.

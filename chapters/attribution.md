@@ -10,7 +10,7 @@ You may copy it, share it, print it, translate it and adapt it, for any purpose,
 
 ## Write to me {-}
 
-If you want to write to me, with a correction, a question or your own story, the address is [hello@stopjerkingoff.com](mailto:hello@stopjerkingoff.com). I read what comes in.
+If you want to write to me, with a correction, a question or your own story, the address is [hello@nomoremonster.com](mailto:hello@nomoremonster.com). I read what comes in.
 
 ## Where the method comes from {-}
 

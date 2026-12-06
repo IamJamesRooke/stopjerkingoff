@@ -52,7 +52,7 @@ The book is free, honest and useful, so the job isn't "marketing". It's putting 
 
 ## 2. Setup before you post
 
-1. **Book email.** Create a mailbox on the domain, e.g. `hello@stopjerkingoff.com`, in Hostinger (Emails section). Use it for every account below and for the outreach emails. Templates below say `[book email]`.
+1. **Book email.** Create a mailbox on the domain, e.g. `hello@nomoremonster.com`, in Hostinger (Emails section). Use it for every account below and for the outreach emails. Templates below say `[book email]`.
 2. **The book's accounts.** Reddit (`u/StopJerkingOffBook` or similar), X, and optionally TikTok/YouTube/Instagram under the same handle, all signed up with the book email. Don't link them to your personal phone contacts or Facebook.
 3. **Profile text** (use everywhere):
    > Writer of *The Liar and the Little Monster*, a free book that helps men quit masturbation without willpower or shame. A spiritual successor to EasyPeasy. Free forever: stopjerkingoff.com

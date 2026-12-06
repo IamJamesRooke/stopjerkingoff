@@ -28,7 +28,7 @@ The book uses a cognitive approach, in the tradition of Allen Carr's *Easy Way t
 
 ## Contact {-}
 
-Questions, corrections or stories: email [hello@stopjerkingoff.com](mailto:hello@stopjerkingoff.com).
+Questions, corrections or stories: email [hello@nomoremonster.com](mailto:hello@nomoremonster.com).
 
 ## Privacy {#privacy -}
 

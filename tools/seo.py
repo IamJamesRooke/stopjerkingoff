@@ -25,7 +25,7 @@ DESCRIPTION = ('That craving that bangs for porn at 2 AM? It’s a little monste
 IMAGE = SITE + "images/og-image.png?v=13"
 IMAGE_ALT = ("No More Monster: quit porn the lazy way. A man kicks a little green monster out his front door at night "
              "while a red devil runs off down the path.")
-PUBLISHER = {"@type": "Organization", "@id": SITE + "#org", "name": "No More Monster", "url": SITE, "logo": SITE + "images/logo-512.png", "email": "hello@stopjerkingoff.com"}
+PUBLISHER = {"@type": "Organization", "@id": SITE + "#org", "name": "No More Monster", "url": SITE, "logo": SITE + "images/logo-512.png", "email": "hello@nomoremonster.com"}
 BOOK_ID = SITE + "#book"  # the book is anonymous
 # Search-engine ownership checks: paste the code from Google Search Console / Bing Webmaster Tools here.
 GOOGLE_VERIFY = ""
