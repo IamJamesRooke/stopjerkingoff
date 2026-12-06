@@ -8,10 +8,10 @@ html=f'''<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Anton;src:url(../fonts/anton-latin-400-normal.woff2)}}
 @font-face{{font-family:Inter;src:url(../fonts/inter-latin-wght-normal.woff2);font-weight:100 900}}
 html,body{{margin:0}}body{{width:{OW}px;height:{OH}px;position:relative;overflow:hidden;background:linear-gradient(#121937,#1E2856)}}
-.bg{{position:absolute;left:365px;top:192px;width:469px;height:420px;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.45)}}
+.bg{{position:absolute;left:325px;top:168px;width:549px;height:492px;border-radius:16px 16px 0 0;box-shadow:0 10px 30px rgba(0,0,0,.45)}}
 .shade{{display:none}}
-.t{{position:absolute;top:18px;left:0;right:0;margin:0;text-align:center;font:400 84px/.98 Anton,sans-serif;text-transform:uppercase;letter-spacing:.01em;color:#FFF7E8;text-shadow:0 4px 0 rgba(0,0,0,.35)}}
-.t .liar{{color:#FF5A4E}} .t .and{{font:italic 600 42px Georgia,serif;text-transform:none;color:#FFD23F;text-shadow:none}}
+.t{{position:absolute;top:10px;left:0;right:0;margin:0;text-align:center;font:400 80px/.96 Anton,sans-serif;text-transform:uppercase;letter-spacing:.01em;color:#FFF7E8;text-shadow:0 4px 0 rgba(0,0,0,.35)}}
+.t .liar{{color:#FF5A4E}} .t .and{{font:italic 600 40px Georgia,serif;text-transform:none;color:#FFD23F;text-shadow:none}}
 .t .mon{{display:block;color:#A8DE4A;margin-top:4px}}
 p{{position:absolute;top:160px;left:0;right:0;margin:0 auto;width:600px;text-align:center;font:700 22px/1.25 Inter,sans-serif;color:#FFF7E8;text-shadow:0 2px 0 rgba(0,0,0,.45)}}
 </style></head><body><img class="bg" src="../../images/cover-scene.png"><div class="shade"></div>
