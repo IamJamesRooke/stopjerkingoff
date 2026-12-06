@@ -91,7 +91,7 @@ Tip: when a site asks for "canonical URL" or "originally published at", give the
 
 ## 3. Copy you'll reuse everywhere
 
-**Name:** The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good
+**Name:** The Liar and the Little Monster: The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It
 
 **Display name:** Stop Jerking Off (no author name; the book is anonymous)
 
@@ -180,7 +180,7 @@ dev.to's rules allow posts about your own projects when they're useful to develo
 2. New → Dataset, name `stop-jerking-off-book`, license `cc-by-sa-4.0`, public.
 3. Upload `full-draft.md` (or the built EPUB) once the text is final.
 4. Dataset card:
-   > # The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good
+   > # The Liar and the Little Monster: The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It
    > The full text of a free book that helps men stop masturbating, quit porn and conquer lust without willpower or shame. A Christian successor to EasyPeasy. Read the formatted book at https://stopjerkingoff.com.
    > License: CC BY-SA 4.0. Quoted testimonies belong to their authors and are not covered by the license. Source: https://github.com/IamJamesRooke/stopjerkingoff
 
@@ -266,4 +266,4 @@ The domain. Everything else is free.
 
 ### The book
 
-The book is [The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good](https://stopjerkingoff.com), a free, Christian self-help book for men who want to quit porn and masturbation, in the style of EasyPeasy. The source and build files are on [GitHub](https://github.com/IamJamesRooke/stopjerkingoff) under CC BY-SA (text) and GPLv3 (build code), so feel free to borrow the setup for your own book.
+The book is [The Liar and the Little Monster: The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It](https://stopjerkingoff.com), a free, Christian self-help book for men who want to quit porn and masturbation, in the style of EasyPeasy. The source and build files are on [GitHub](https://github.com/IamJamesRooke/stopjerkingoff) under CC BY-SA (text) and GPLv3 (build code), so feel free to borrow the setup for your own book.

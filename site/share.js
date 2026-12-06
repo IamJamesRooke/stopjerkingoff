@@ -18,7 +18,7 @@
     var header = document.querySelector(".book-header");
     if (!header || header.querySelector(".sjo-share")) return;
     var url = location.origin + location.pathname;
-    var title = "The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good";
+    var title = "The Liar and the Little Monster: The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It";
     var text = "Stop masturbating, stop watching porn, and stop making bad decisions with women because you're thinking with the wrong head.";
     var u = encodeURIComponent(url), t = encodeURIComponent(text);
     var items = [

@@ -1,4 +1,4 @@
-# The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good
+# The Liar and the Little Monster: The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It
 
 **Read it at [nomoremonster.com](https://nomoremonster.com/)**, online or as a PDF or EPUB.
 

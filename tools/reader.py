@@ -103,13 +103,11 @@ for name in ("index.html", "introduction.html"):
     hero = f'''<div class="home-hero">
 <div class="hero-cover">
 <p class="hero-title" aria-hidden="true"><span class="t1">The <span class="liar">Liar</span></span><span class="t-and">and the</span><span class="t2">Little Monster</span></p>
-<p class="hero-kick" aria-hidden="true">The lazy way to be done with porn and other sexual addictions for good</p>
+<p class="hero-kick" aria-hidden="true">The lazy way to quit porn and the dirty little habits that come with it</p>
 {cover.group(0)}
 </div>
 <div class="hero-text">
-<p class="hero-k">Porn · the apps · the chase</p>
 <p class="hero-head">Quit porn and the dirty little habits <span>that come with it.</span></p>
-<p class="hero-line">That craving at 2&nbsp;AM? It’s a little monster. Stop feeding him, and he starves.</p>
 <p class="hero-tag">No willpower. No shame.</p>
 <p class="hero-facts">{total}&nbsp;short chapters · about {hours_text.replace(" ", "&nbsp;")} to read</p>
 <p class="hero-actions"><a class="hero-book" href="#introduction" aria-hidden="true" tabindex="-1"><img class="hero-thumb" src="images/cover.png" width="64" height="102" alt=""></a><a class="hero-start" href="#introduction">Start reading</a>

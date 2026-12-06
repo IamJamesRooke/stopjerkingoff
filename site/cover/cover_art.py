@@ -92,7 +92,7 @@ h1 .b{{display:block;font:400 222px/.9 Anton,sans-serif;letter-spacing:.012em}}
 .rule{{position:absolute;top:892px;left:50%;width:120px;margin-left:-60px;height:5px;background:{Y};border-radius:3px}}
 .sub{{position:absolute;top:915px;left:0;right:0;text-align:center;font:italic 700 90px/1.06 Literata,serif;color:#FFF7E8}}
 </style></head><body><div class="art">{svg}</div>
-<h1><span class="a">The {liar}</span><span class="and">and the</span><span class="b">{mon}</span></h1><div class="kick">THE LAZY WAY TO</div><div class="rule"></div><div class="sub">Be Done with Porn and<br>Other Sexual Addictions<br>for Good</div></body></html>'''
+<h1><span class="a">The {liar}</span><span class="and">and the</span><span class="b">{mon}</span></h1><div class="kick">THE LAZY WAY TO</div><div class="rule"></div><div class="sub">Quit Porn and the<br>Dirty Little Habits<br>That Come with It</div></body></html>'''
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'cover.html'),'w').write(front(True))
 # The same picture with no lettering, for the phone homepage (the title is set in HTML type there).
 _scene=re.sub(r'</div>\n<h1>.*</body>', '</div></body>', front(True), flags=re.S)
