@@ -119,6 +119,20 @@
     cs.innerHTML = '<button type="button">' + svg("M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1Z") + "Share this chapter</button>";
     card.parentNode.insertBefore(cs, card.nextSibling);
     $("button", cs).addEventListener("click", function () { share(this); });
+    // a small "Previous" link right under the Next card; the bottom pager then has nothing left to show
+    var prev = $(".pager-prev");
+    if (prev && prev.tagName === "A") {
+      var pl = document.createElement("p");
+      pl.className = "prev-link";
+      var pa = document.createElement("a");
+      pa.href = prev.getAttribute("href");
+      pa.rel = "prev";
+      pa.textContent = "← Previous: " + prev.lastChild.textContent;
+      pl.appendChild(pa);
+      card.parentNode.insertBefore(pl, cs);
+    }
+    var pg = $(".pager");
+    if (pg) pg.hidden = true;
   }
 
   // the Continue links (homepage hero and Contents panel)

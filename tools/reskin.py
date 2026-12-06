@@ -148,7 +148,7 @@ def page(head, body, current, prev, nxt, is_home):
 </section>
 {pager}
 </main>
-<footer class="site-footer"><a href="about.html#privacy">Privacy</a> · <a href="mailto:hello@nomoremonster.com">hello@nomoremonster.com</a> · <a href="attribution.html">Free to share (CC BY-SA 4.0)</a></footer>
+<footer class="site-footer"><a class="f-mail" href="mailto:hello@nomoremonster.com">hello@nomoremonster.com</a><a href="about.html#privacy">Privacy</a> · <a href="attribution.html">Free to share (CC BY-SA 4.0)</a></footer>
 </body>
 </html>
 '''
