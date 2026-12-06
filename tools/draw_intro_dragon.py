@@ -1,6 +1,6 @@
 # The Introduction's dragon (James 12-06): "what's imagined is a dragon, but when you peek inside, you see the pipsqueak".
 # Left: outside the back-room door he IMAGINES a huge, angry, fire-breathing dragon. Right: he cracks the door and peeks:
-# the tiny tantrum toddler. Replaces the old intro-the-dragon-in-his-head (same file name).
+# the tiny tantrum toddler. Replaces the old intro-dragon-imagined-vs-pipsqueak (same file name).
 # Usage: python3 tools/draw_intro_dragon.py images/illustrations/
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -52,7 +52,7 @@ def draw(OUT):
     s+='<path d="M534,350 l-0,-0 M612,340 l6,-8 M614,360 l6,0 M540,340 l-6,-8 M538,360 l-6,0" stroke-width="2.5"/>'
     face_meh=dot(-6,-6)+dot(10,-6)+'<path d="M-14,-20 l12,2 M4,-26 q8,-6 16,2" stroke-width="3"/><path d="M-4,14 L10,14" stroke-width="3.5"/>'
     s+=f'<g transform="translate(462,236) rotate(14) scale(0.75)">{person(face_meh)}</g>'
-    save(OUT,"intro-the-dragon-in-his-head",s)
+    save(OUT,"intro-dragon-imagined-vs-pipsqueak",s)
 
 if __name__=="__main__":
     draw(sys.argv[1])

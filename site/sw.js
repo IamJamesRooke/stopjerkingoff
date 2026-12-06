@@ -1,6 +1,6 @@
 /* Offline reading. Pages you open are kept on this device so you can read them
    again with no connection. Nothing is sent anywhere. */
-var CACHE = "sjo-v1";
+var CACHE = "sjo-v2";  // bump to clear every saved copy on the next visit
 self.addEventListener("install", function (e) { self.skipWaiting(); });
 self.addEventListener("activate", function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
@@ -22,11 +22,15 @@ self.addEventListener("fetch", function (e) {
     }));
     return;
   }
-  // fonts, drawings, styles and scripts: the saved copy first (their names change when they do)
-  e.respondWith(caches.match(req).then(function (hit) {
-    return hit || fetch(req).then(function (res) {
-      if (res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); }
-      return res;
+  // fonts, drawings, styles and scripts: show the saved copy at once, and fetch a fresh one in the background
+  // so a redrawn picture with the same name shows up on the next visit
+  e.respondWith(caches.open(CACHE).then(function (c) {
+    return c.match(req).then(function (hit) {
+      var fresh = fetch(req).then(function (res) {
+        if (res.ok) c.put(req, res.clone());
+        return res;
+      }).catch(function () { return hit; });
+      return hit || fresh;
     });
   }));
 });

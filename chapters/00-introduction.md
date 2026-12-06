@@ -22,7 +22,7 @@ This one vice seems so unbeatable that he feels he's fighting a dragon.
 
 There is no dragon.
 
-![](images/illustrations/intro-the-dragon-in-his-head.png){.illustration width=80%}
+![](images/illustrations/intro-dragon-imagined-vs-pipsqueak.png){.illustration width=80%}
 
 ## What you're really fighting {-}
 
