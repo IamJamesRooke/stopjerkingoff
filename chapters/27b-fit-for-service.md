@@ -4,6 +4,10 @@
 
 You're not only being set free from something. You're being set free for something.
 
+<!-- 2026-12-06 five-star run: the range widened ('a screen, a swipe or a second look'); the you/he slide in 'Off the field' now stays on one man; 'twenty minutes' (the book says it's never ten minutes) now 'a couple of hours', with the Little Monster going quiet; a turn of good news after 'You did'; the altar paragraph untangled (the habit is the Little Monster's dinner, you stop carrying it up; 'costs you nothing' now 'nothing you'll miss'); 'pests order' drawing cut; 'Sober first' trimmed to the soldier; Isaiah 6:8 quoted whole in WEB ('Whom shall I send, and who will go for us?'), seraph sentence split, 'didn't hesitate' (not in the verse) now 'answered'. -->
+
+<!-- 2026-12-06 five-star run, round 2: 'Sober first' heading and its soldier lines cut (third telling of 'settled once'); the grit line now closes the altar section; 'it's easy' now 'it's no fight' (no promise a tempter can quote back on a bad Tuesday); 'Off the field' man given a wife and kids; the spent-man sentence split; 'But Paul' (Paul isn't the martyr); 'The seraph touched' (one owner for 'he'). -->
+
 ## Drunk on duty {-}
 
 Picture a soldier who shows up drunk for duty. Maybe he's on the right side. Maybe everybody loves him. He's still no use to the man beside him tonight.
@@ -16,39 +20,35 @@ You know who they are. Your wife, if you have one, got the husband who was half 
 
 None of them filed a complaint. They just got less. And if you live alone, you know who got the leftovers. You did.
 
+The good news runs the same way. Every hour you stop handing over goes back to them, and to you.
+
 ## Off the field {-}
 
-Think how cheaply you were put out of action. Take a man with people to love and work to do. Maybe he has a house to frame, or a school to start, or a song to finish. How would the Liar stop him? The Liar has no hands, so he throws his voice: "It's my own business." Then a screen does the rest, and the man walks himself off the field. Twenty minutes later he's spent, and no use to anybody until morning.
+Think how cheaply a man gets put out of action. Say he has a wife and kids at home, and work to do. Maybe a house to build, or a school to start, or a song to finish. How would the Liar get him off the field? The Liar has no hands, so he throws his voice: "It's my own business." Then a screen, a swipe or a second look does the rest, and the man walks himself off the field. A couple of hours later the Little Monster is quiet. The man is spent, no use to anybody until morning.
 
 ![](images/illustrations/fit-the-house-and-the-bait.png){.illustration width=80%}
 
-A house, a school, a song. Traded for twenty minutes.
+A house, a school, a song. Traded for a couple of hours of nothing.
 
 ## One ordinary Tuesday {-}
 
-Everybody honors the man who dies for what he believes. Paul, an early leader of the church, asked for something that sounds smaller and lasts longer. Because of God's mercy, he wrote, "present your bodies a living sacrifice." A sacrifice was an animal given to God on an altar, and it died. Paul asks for a life.
+Everybody honors the man who dies for what he believes. But Paul, an early leader of the church, asked for something that sounds smaller and lasts longer. Because of God's mercy, he wrote, "present your bodies a living sacrifice." A sacrifice was an animal given to God on an altar, and it died. Paul asks for a life.
 
-What's asked of you isn't a hero's death. It's one ordinary Tuesday, awake. Then the next one, and it's easy, because the question is settled.
+What's asked of you isn't a hero's death. It's one ordinary Tuesday, awake. Then the next one, and it's no fight, because the question is settled.
 
 If you don't pray, you know this already. Any man can be brave for one loud minute. The man people lean on is the one who shows up every day.
 
-And for this one thing, the sacrifice costs you nothing. What goes on the altar is you, awake. The habit isn't the offering. It's the Little Monster's dinner order, and you're about to turn it down.
+What goes on the altar is you, awake. The habit was never the gift. It's the Little Monster's dinner, and you're about to stop carrying it up the stairs. That offering costs you nothing you'll miss.
 
-![](images/illustrations/fit-the-pests-order.png){.illustration width=80%}
-
-## Sober first {-}
-
-Settle the question once. That doesn't mean building your life around it. It means getting it out of the way, so you can get on with everything else. A sober soldier doesn't spend the day thinking about drink. He does his job.
-
-And this question isn't hard to settle. Nobody's sending you on a ten-year campaign. Save your grit for something that deserves it. You'll need it out there.
+Nobody's sending you on a ten-year campaign. Save your grit for something that deserves it. You'll need it out there.
 
 ## "Send me" {-}
 
 Being fit isn't the price of being loved. It's what a loved man is for.
 
-The Bible tells of Isaiah, a prophet, a man who spoke for God. He saw a vision of God on his throne. He cried out in despair. He thought he was done for, because he knew what he was. Then a seraph, one of the angels around God's throne, touched his lips with a coal from the altar and told him his sin was forgiven.
+The Bible tells of Isaiah, a prophet, a man who spoke for God. He saw a vision of God on his throne. Isaiah cried out in despair. He thought he was done for, because he knew what he was. Then a seraph came, one of the angels around God's throne. The seraph touched Isaiah's lips with a coal from the altar and told him his sin was forgiven.
 
-Then God asked, "Who will go for us?" The forgiven man didn't hesitate. He said, "Here I am. Send me!"
+Then God asked, "Whom shall I send, and who will go for us?" The forgiven man answered, "Here I am. Send me!"
 
 ![](images/illustrations/fit-here-am-i.png){.illustration width=80%}
 
