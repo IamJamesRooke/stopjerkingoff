@@ -22,6 +22,8 @@ A little vice stays little. One candy bar is one candy bar. This one doesn't hol
 
 And a little vice is one you could drop any day and never think about again. You've tried to drop this one, maybe more than once. That tells you about the hook, not about you.
 
+![](images/illustrations/feels-good-not-candy.png){.illustration width=80%}
+
 It isn't candy. Candy never made you promise anything. One honest word, though: sugar has hooks of its own, so don't swap one habit for another.
 
 ## Take the few seconds apart {-}
