@@ -1,5 +1,7 @@
 # Decide, and Be Glad {#decide-and-be-glad}
 
+<!-- 2026-12-06 five-star run: the 'no license to feed the pest' line replaced with the eyes-open method; 'certain and final' (vow-sounding) now 'you won't be hoping... You'll know it'; grace put first in 'Why glad' (the father in Jesus's story); repentance quote now 'One man told his story on video' (sourced below: Ezekiel, We Need to Talk); 'Bible in his hand' now 'church clothes'; heading 'Free from the day of your No'; drawing easy-way-get-up cut. Round 2: 'mope' glossed; 'gave in', 'back at it'; airport rider; the Liar's 'maybe just tonight'; Greek-word line plainer. Log: /mnt/project-files/editorial/rest-of-book/bF-ch44-47/CHANGES.md. -->
+
 *It can't be that simple.*
 
 It is. The whole method is two instructions.
@@ -7,7 +9,7 @@ It is. The whole method is two instructions.
 1. **Decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. When your day comes, you'll say it as one No, out loud.**
 2. **Don't mope about it. Be glad.**
 
-Thinking means the movie you choose to run in your head. A thought that turns up uninvited isn't on the list.
+Thinking means the movie you choose to run in your head. A thought that turns up uninvited isn't on the list. Moping means sulking over something you think you've lost.
 
 "Then why all these chapters? Why not say so on page one?"
 
@@ -15,7 +17,7 @@ Because you've tried deciding before.
 
 ## The old loop {-}
 
-You know the loop. You fell on Saturday. On Sunday you confessed, or you made a vow to the mirror. On Monday you resolved, and you meant it. By some gray Thursday you had taken it back.
+You know the loop. You gave in on Saturday. On Sunday you confessed, or you made a vow to the mirror. On Monday you resolved, and you meant it. By some gray Thursday you were back at it.
 
 Confess, resolve, fail. Confess, resolve, fail.
 
@@ -25,7 +27,7 @@ It never held, and now you know why. The confessing wasn't the fault. The resolv
 
 That belief in the treasure was the Liar's whole trick. The trick had to be seen through, lie by lie, before a decision like this could hold. You're not giving up a treasure. You're done carrying the plate up the stairs for nothing.
 
-That's why this book has asked no vow of you. The old vow was a promise to go without. This decision comes when you no longer want what you're leaving.
+The old vow was a promise to go without. This decision comes when you no longer want what you're leaving.
 
 ## One man's last time {-}
 
@@ -37,15 +39,15 @@ One night he leaves the phone face down on the cushion, gets up, and knows it wa
 
 ![](images/illustrations/easy-way-face-down.png){.illustration width=80%}
 
-He braces for months of misery. They don't come. What comes is relief, from the first day. The pest still bangs for a while. The relief stays.
+He braces for months of misery. They don't come. What comes is relief, from the first day. The pest still bangs for a while, louder some days than others. The relief stays.
 
-Why so smooth? The terrible cravings he braced for come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work or stuck in an airport, and you barely notice. The misery is in the wavering. It's the "maybe just tonight", the door left open a crack.
+Why so smooth? The terrible cravings he braced for come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work or stuck in an airport, and you barely notice. Nobody's cured in an airport. He just isn't wavering. The misery is in the wavering. It's the Liar's "maybe just tonight", the door left open a crack.
 
-So when your turn comes, make the decision certain and final. Don't hope you've stopped. Know it.
+So when your day comes, you won't be hoping you've stopped. You'll know it.
 
-## Free from the first day {-}
+## Free from the day of your No {-}
 
-On the day you say your No, you're already a man who doesn't do it. You don't become him later, once the Little Monster has starved quiet. You're him in that moment.
+On the day you say your No, you're already a man who doesn't do it. You don't become him later, once the Little Monster has starved quiet. You're that man in that moment.
 
 So don't wait for the itch to fade before you let yourself be happy. Go outside. Eat a real dinner. Laugh at something.
 
@@ -53,15 +55,13 @@ So don't wait for the itch to fade before you let yourself be happy. Go outside.
 
 ## Why glad {-}
 
-The Bible has older names for the two instructions. Deciding is repentance. The Greek word behind it doesn't mean feeling terrible. It means a change of mind. You turn around and walk the other way, back toward God. Being glad is receiving grace, a gift you didn't earn. A forgiven man acts like a forgiven man.
+The Bible has older names for the two instructions, and it puts the gift first. In Jesus's story of the runaway son, the father runs down the road to meet him. The boy hasn't even finished his speech. Being glad is receiving that grace, a welcome you didn't earn. Deciding is repentance, and repentance doesn't mean feeling terrible. It means a change of mind. You turn around and walk back toward God. A forgiven man acts like a forgiven man.
 
-Guilt sets up the next fall. The man who decides and then spends three weeks feeling filthy is still moping, only with a Bible in his hand, and he ends up back in the trap.
+Guilt sets up the next fall. The man who decides, then spends three weeks feeling filthy, is still moping. He's just doing it in church clothes. He ends up back in the trap.
 
-The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say God might. That promise is for the man walking out of the habit. It's no pass for the man planning tomorrow night.
+The Christian has an answer to guilt, if he'll take it. John, one of Jesus's closest friends, wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say God might. That promise is for the man walking out of the habit. It isn't permission for the man planning tomorrow night.
 
-One man spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. He turned it around in one sentence. "Our motive for repentance is the fact that God is good. Not the fact that you are bad."
-
-![](images/illustrations/easy-way-get-up.png){.illustration width=80%}
+One man told his story on video. He'd spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. He turned it around in one sentence. "Our motive for repentance is the fact that God is good. Not the fact that you are bad."
 
 If you don't pray, the plain part still holds. Drop the self-hatred. It never helped you once. The years are spent either way, and hating yourself buys none of them back. What's still yours is the years ahead.
 
@@ -71,7 +71,7 @@ And you can't order yourself to feel glad about losing something you value. You 
 
 **Don't say your No yet.** Say it once you've seen through every lie, at the final step. A vow made on the strength of one good chapter is how the old vows were made.
 
-Waiting isn't a night off. Turn around tonight. If you pray, confess and be forgiven now. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that hurts another person stops today. Only the spoken No waits for its day, and the wait is no license to feed the pest until then.
+Waiting isn't a night off from seeing. Turn around tonight in your mind. If you pray, confess and be forgiven now. Forgiveness never has to wait. If you've already stopped, stay stopped. Anything that hurts another person stops today. Only the spoken No waits for its day. Until then, if you carry a plate, carry it with your eyes open, and notice whose voice talked you into it.
 
 Here's what makes this decision hold. It isn't guilt, and it isn't grit. It's that you've seen the trap for what it is.
 

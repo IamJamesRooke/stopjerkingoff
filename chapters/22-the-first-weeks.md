@@ -1,5 +1,7 @@
 # The First Weeks {#the-first-weeks}
 
+<!-- 2026-12-06 five-star run: Wednesday widened (the feed he used to scroll); 'took courage' now 'took grit'; skipped-lunch line now 'louder some days'; bell/banging split into two sentences; superpowers line now 'quit for a promised prize'; the Liar's line 'It'll never stop' added where the chapter's lie lives; drawing questions-is-it-gone-yet cut. Round 2: the prize named (energy or confidence); the world-selling line moved after the wipers; 'gives up like a toddler'. Coach quote kept (sourced below, QuitByHealing). Log: /mnt/project-files/editorial/rest-of-book/bF-ch44-47/CHANGES.md. -->
+
 *What if the banging never stops?*
 
 The banging stops. Here's what that looks like for one man, in the first week after his last time.
@@ -12,7 +14,7 @@ Monday he gets into bed and the old cue goes off on schedule, like a bell. He li
 
 Tuesday is nothing at all. He's almost offended.
 
-Wednesday he wakes up and the old thought arrives with the alarm. He gets up and starts the coffee. By the time it's ready, the thought's gone.
+Wednesday he wakes up and the old thought arrives with the alarm. His thumb drifts toward the feed he used to scroll first thing. He gets up and starts the coffee instead. By the time it's ready, the thought's gone.
 
 Thursday is a bad day at work, the kind he used to carry home and settle behind a locked door. He carries it home. At eleven it's still a bad day, and no worse than it would've been. He goes to bed annoyed and wakes up fine, with no history to delete.
 
@@ -20,7 +22,7 @@ Friday his wife takes the children to her mother's, and the place goes quiet at 
 
 Saturday the bell rings in the shower for a minute or two, fainter, like a doorbell with a dying battery. On Sunday he can't remember whether it rang.
 
-Nothing in that week took courage. A bell rang a few times and nobody got up. Your week won't match his day for day, but it'll be made of the same two things, the leftover itch and the bell. If one of your days is rougher than his, nothing has gone wrong. It's the same bell, and it wears out the same way.
+Nothing in that week took grit. A bell rang a few times and nobody got up. Your week won't match his day for day, but it'll be made of the same two things, the leftover itch and the bell. If one of your days is rougher than his, nothing has gone wrong. It's the same bell, and it wears out the same way.
 
 ![](images/illustrations/first-weeks-nobody-got-up.png){.illustration width=80%}
 
@@ -28,29 +30,27 @@ Nothing in that week took courage. A bell rang a few times and nobody got up. Yo
 
 The leftover itch is the Little Monster going hungry. It's what the banging shrinks to once the pest is out of the house and nobody's coming with a plate. It's a faint, empty, restless feeling, a sense that there's something you ought to be doing.
 
-It doesn't hurt. It's milder than a skipped lunch, and your body needs lunch. It doesn't need this. In a man who isn't moping, the itch fades fast and soon grows too faint to notice. The Little Monster has the staying power of a toddler at bedtime. He's loud, then whiny, then quiet.
+It doesn't hurt. Some days it's louder than others, and louder is still only an itch. In a man who isn't moping, the itch fades fast and soon grows too faint to notice. The Little Monster gives up like a toddler at bedtime. He's loud, then whiny, then quiet.
 
 Men who quit by gritting their teeth get through this part too. The itch isn't what brings them down. The cues do.
 
 ## The turn signal and the wipers {-}
 
-For years you've answered the itch at set times and in set places. Now the places themselves set the banging off. The bed. The shower. The empty house. The phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The world will keep setting off the banging too. It doesn't stop selling because you stopped buying. The bell is the cue, and the banging is what it stirs up. The bell sounds like three plain thoughts. "I'm in bed." "I've just woken up." "Everyone's out."
+For years you've answered the itch at set times and in set places. Now the places themselves set the banging off. The bed. The shower. The empty house. The phone in the dark. So does the app you used to open, and a message from a woman you shouldn't be writing to. The bell is the cue. The banging is what the bell sets off. The bell sounds like three plain thoughts. "I'm in bed." "I've just woken up." "Everyone's out."
 
 Say you borrow your brother's truck. His turn signal sits where your wipers are. You know that perfectly well, and for two weeks you still switch on the wipers at every corner.
 
 ![](images/illustrations/first-weeks-wipers.png){.illustration width=80%}
 
-Nothing's wrong with you or the car. It's an old groove, and it wears out fast if you don't treat each misfire as a crisis. When the bell rings in the first days, you'll think, "This is when I'd normally do it." That's all it is. A cue is a reminder, and it can't give you orders.
+Nothing's wrong with you or the car. It's an old groove, and it wears out fast if you don't treat each misfire as a crisis. When the bell rings in the first days, you'll think, "This is when I'd normally do it." That's all it is. A cue is a reminder, and it can't give you orders. The world will keep ringing the bell too. It doesn't stop selling because you stopped buying.
 
 A recovery coach found out how little a cue can do when it's left alone. An urge hit him as he walked home from the gym. He didn't argue with it and he didn't obey it, and by the time he got home it had passed. His whole method is to do nothing. The urge, he says, "fades after maybe a minute or two."
 
-Two men make the bell louder. The willpower man thinks he's lost something, so every ring reminds him of it. The man who quit to get the superpowers some websites promise checks himself every morning, so every stray thought looks like failure. Leave the bell alone, and it wears out.
+Two men make the bell louder. The willpower man thinks he's lost something, so every ring reminds him of it. The man who quit to win a reward, like more energy or confidence, checks himself every morning, so every stray thought looks like failure. Leave the bell alone, and it wears out.
 
 ## "When does it go for good?" {-}
 
-It takes a few weeks. Nobody can give you the day, and you don't need it. Don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone.
-
-![](images/illustrations/questions-is-it-gone-yet.png){.illustration width=80%}
+It takes a few weeks. Nobody can give you the day, and you don't need it. Don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone. The Liar is glad to answer it for him from under the window. "It'll never stop. You'll feel like this forever." That's the whole lie, and the bell itself says otherwise.
 
 If a twinge comes and you're a praying man, pray. If you're not, let it pass and get on with your day. Each bell is fainter than the last.
 

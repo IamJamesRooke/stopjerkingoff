@@ -1,36 +1,40 @@
 # Isn't It Marvelous? {#isnt-it-marvelous}
 
+<!-- 2026-12-06 five-star run: 'A bad movie would've done as well' now 'Nothing in it touches the grief'; one-plate-is-not-zero line added after 'just once does not exist'; widening (short video, the second look); 'way of escape' no longer claims Paul names it; 'Don't fight the thought'; 'enjoy the thought that follows it' now answer it with "I'm free" and don't keep the picture; italics for the ear removed; 'take them down off the shelf' plainer. Round 2: slip line now 'never tests his No'; 'crutch to lean on'; Paul paragraph trimmed; doubt chain cut. Log: /mnt/project-files/editorial/rest-of-book/bF-ch44-47/CHANGES.md. -->
+
 *Just tonight. It'll help me through.*
 
 Picture a man who's been free for years. His father dies. A voice that sounds like his own says, "Go on, just tonight, it'll help you through."
 
-Suppose he does. The habit can't calm him, because he has no itch for it to relieve. He gets five minutes of noise. A bad movie would've done as well. Then the grief is still there, plus shame, and the Little Monster is back in the house.
+Suppose he does. The habit can't calm him, because he has no itch for it to relieve. He gets five minutes of noise. Nothing in it touches the grief. Then the grief is still there, plus shame, and the Little Monster is back in the house.
 
 Tomorrow night he has a choice he didn't have before: put up with the itch or feed it. That's how free men end up carrying plates again. "Just tonight" is only "just once" with a sad story attached, and just once does not exist.
 
-So settle it now. You don't need the habit on the good nights or on the worst night of your life. It was never a crutch.
+Even then, a slip doesn't send him back to zero. He sees it for what it was and doesn't carry the next one. But a free man never tests his No.
+
+So settle it now. You don't need the habit on the good nights or on the worst night of your life. It was never a crutch to lean on.
 
 ## Name it {-}
 
-Now picture the first weeks after your No. When the leftover itch comes, or the old bell at bedtime, accept it. The feeling isn't bad. What hurts is *wanting something and believing you're denied it*. So don't mope. Name it:
+Now picture the first weeks after your No. When the leftover itch comes, or the old bell at bedtime, accept it. The feeling isn't bad. What hurts is wanting something and believing you can't have it. So don't mope. Name it:
 
 "I know what this is. It's the Little Monster starving. Men still feeding him live with this every day of their lives. Free men soon stop having it. Isn't it marvelous that I'm nearly rid of it?"
 
 ![](images/illustrations/marvelous-nearly-rid-of-him.png){.illustration width=80%}
 
-For a few weeks there'll be a little banging, and all through those weeks something wonderful is happening. You're starving the Little Monster, and the Liar will try every trick to get his pet fed. One will catch you off guard, when something flashes up on your screen and for a second you forget you've stopped. Each one you see through is a trick the Liar has lost.
+For a few weeks there'll be a little banging, and all through those weeks something wonderful is happening. You're starving the Little Monster, and the Liar will try every trick to get his pet fed. One will catch you off guard, when a short video plays by itself, or a woman walks past and you look twice, and for a second you forget you've stopped. Each one you see through is a trick the Liar has lost.
 
-Paul, an early leader of the church, wrote two things about these moments to the church in Corinth. "No temptation has taken you except what is common to man," so you're not a special case. And "God is faithful," he says, and will "make the way of escape." So there's always a way out. Usually it's simply to let the moment pass, and that works whether you pray or not.
+Paul, an early leader of the church, wrote two things about these moments to the church in Corinth. "No temptation has taken you except what is common to man." And "God is faithful," he says, and will "make the way of escape." So there's always a way out. Often it's as plain as letting the moment pass, and you can watch that work whether you pray or not.
 
 If you're a Christian, take one more thing to heart. It's not a sin to be tempted. Look at Jesus. The letter to the Hebrews, in the New Testament, says he was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is like weather. It comes and goes, and it's no verdict on you.
 
-**Don't try not to think about it.** Men who run on willpower spend their days trying to forget it. That works about as well as trying to fall asleep by staring at the clock. You can't forget in the first few days anyway. The banging will remind you, and so will every bus-stop ad. And you don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, let it cross, and enjoy the thought that follows it. I'm free. You'll be surprised how soon you stop thinking of it at all.
+**Don't fight the thought.** Men who run on willpower spend their days trying to forget the habit. That works about as well as trying to fall asleep by staring at the clock. You can't forget in the first few days anyway. The banging will remind you, and so will every bus-stop ad. And you don't need to forget, because nothing bad is happening. If the habit crosses your mind a hundred times a day, let it cross, and answer it with a better one: "I'm free." Don't follow the old thought, and don't keep the picture. You'll be surprised how soon you stop thinking of it at all.
 
 ![](images/illustrations/marvelous-staring-at-the-clock.png){.illustration width=80%}
 
-**Don't doubt your decision.** Doubt comes first, then moping, then the slide. If you catch yourself feeling low, remember how much of the old lowness came with the habit. If the low is heavy, or it stays, that's a different problem, and a doctor is the person to see.
+**Don't doubt your decision.** If you catch yourself feeling low, remember how much of the old lowness came with the habit. If the low is heavy, or it stays, that's a different problem, and a doctor is the person to see.
 
-You had strong reasons for stopping, and now's the time to take them down off the shelf. Remember the lost years, the lost hours, the hiding and, if you pray, the distance from God. A voice will tell you they weren't so bad.
+You had strong reasons for stopping, and now's the time to get them out and look at them again. Remember the lost years, the lost hours, the hiding and, if you pray, the distance from God. A voice will tell you they weren't so bad.
 
 That voice is the Liar. It sounds like your own, and it comes from the yard under your window.
 

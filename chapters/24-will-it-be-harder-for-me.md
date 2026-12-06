@@ -1,12 +1,14 @@
 # Will It Be Harder for Me? {#will-it-be-harder-for-me}
 
+<!-- 2026-12-06 five-star run: Liar's "You're the hard case" in the opening; widening via apps, swiping, second look; pull-door drawing added; thorn tightened (the Lord, plate vs thorn); 'born needing the habit'; outside-church reason; the Liar on the bad day; closing list cut. Round 2: the fifty-year-old at midnight; 'He carries the shame alone.' Log: /mnt/project-files/editorial/rest-of-book/bF-ch44-47/CHANGES.md. -->
+
 *Thirty years in. I've failed with three books already.*
 
-No two men come to this book from the same place. One's nineteen and one's sixty. One's married, and one has never been kissed. Nearly every one of them thinks his case is the hard one. It feels that way, but it isn't.
+No two men come to this book from the same place. One's nineteen and one's sixty. One's married, and one has never been kissed. Nearly every one of them thinks his case is the hard one. That's the Liar under the window again: "Yours is different. You're the hard case." It feels true, but it isn't.
 
 ## The man who's been at it for decades {-}
 
-He's sure thirty years in the habit can't be the same as three.
+He's sure thirty years of the habit must be harder to break than three. He's fifty now, scrolling at midnight with his glasses pushed up on his head. The Liar's line is the one he heard at twenty.
 
 It's the same. The habit gives you nothing at fifty, the same nothing it gave you at twenty. The Little Monster, the pest, is still only the size of a house cat, and the lies are the same lies. A lie seen through stays seen through. More years inside don't change the way out.
 
@@ -14,17 +16,21 @@ It's the same. The habit gives you nothing at fifty, the same nothing it gave yo
 
 ## The man who's failed before {-}
 
-He's tried the filters, the vows and three other books. Each failure feels like proof.
+He's tried the filters, the vows, deleting the apps and three other books. Each failure feels like proof. Besides, a filter blocks a site. It doesn't block the swiping, the second look or the story in his head.
 
 Look at what failed. Each time he tried to go without something he still wanted. That's the willpower way, gritting your teeth and going without, and it was never going to hold. His failures say nothing about him. A man who pushed on a door marked "pull" for thirty years isn't weak. He was pushing.
 
+![](images/illustrations/harder-pull-door.png){.illustration width=80%}
+
 ## The man who thinks he's built this way {-}
 
-"I've got an unusually high drive." "I've got an addictive personality." Christians have their own version. "This is my thorn. I'll carry it to the grave."
+"I've got an unusually high drive." "I've got an addictive personality." Some believers have their own version. "This is my thorn. I'll carry it to the grave."
 
-That last man is borrowing from Paul, an early leader of the church. In a letter to the church in Corinth, a city in Greece, Paul wrote of "a thorn in the flesh." A thorn is a sharp spike on a plant. Paul meant a lasting pain, and he never says what it was. He begged God three times to take it away. God answered, "My grace is sufficient for you." God didn't take the thorn away. He gave grace to carry it. Nothing in the passage calls the thorn a sin he was told to keep.
+The man with the thorn is borrowing from Paul, an early leader of the church. In a letter to the church in Corinth, a city in Greece, Paul wrote of "a thorn in the flesh." He meant a lasting pain, and he never says what it was. He calls it a messenger from Satan, sent to beat on him. Paul begged the Lord three times to take it away. The Lord answered, "My grace is sufficient for you." The thorn stayed, and grace came to carry it. Nothing in the passage calls the thorn a sin he was told to keep.
 
-Nobody is born needing this. You weren't lying in your crib plotting it. The trap catches a man. Then the Liar gives him a line to explain it, and it sounds like his own thought. "I'm just built this way."
+A thorn is something done to you. A plate is something you carry. Nobody carries a thorn by feeding it.
+
+Nobody is born needing the habit. The trap catches a man later. Then the Liar gives him a line to explain it, and it sounds like his own thought. "I'm just built this way."
 
 A strong drive is real. It doesn't need the habit. A loud craving is still only a craving, and it goes quiet the same way.
 
@@ -32,25 +38,25 @@ Set that belief down. A man who thinks he's got a life sentence keeps acting lik
 
 ## The man who leads the church {-}
 
-You'd think it would be easiest for the pastor, the elder or the worship leader. Not so. He has more reasons to stop than anyone, and reasons were never the problem. He fears being found out, and fear sends a man up the stairs with the plate. He may have no pastor of his own.
+You'd think it would be easiest for the pastor, the elder or the worship leader. Not so. He has more reasons to stop than anyone, and reasons were never the problem. He carries the shame alone. He fears being found out, and fear sends a man up the stairs with the plate. He may have no pastor of his own.
 
-If that's you, you're in an ordinary trap, and it opens the ordinary way. Sooner or later, you'll want one person to know. Make it someone outside your own church. You've spent years carrying other men's secrets. You're allowed to put this one down.
+If that's you, you're in an ordinary trap, and it opens the ordinary way. Sooner or later, you'll want one person to know. Make it someone outside your own church, a man who doesn't need you to be his pastor. You've spent years carrying other men's secrets. You're allowed to put this one down.
 
 ## The man who carries more {-}
 
-Some men carry more than the habit. A depression. A diagnosis. An old wound, or something that was done to them as children.
+Some men carry more than the habit. A depression. A diagnosis. An old wound, or something that was done to them as children. If something was done to you as a boy, it was not your sin.
 
-If that's you, keep seeing your doctor, and don't stop any medicine without them. Read on. The method still works on the lies. You may need a person's help as well as a book. Get it now. Getting it is no failure. The help is for what you carry. The No is still yours to say. If something was done to you as a boy, it was not your sin. A counselor trained in trauma is the place to take it.
+If that's you, keep seeing your doctor, and don't stop any medicine without them. Read on. The method still works on the lies. You may need a person's help as well as a book. Get it now. Getting it is no failure. The help is for what you carry. The No is still yours to say. For what was done to you, a counselor trained in trauma is the place to take it.
 
 ## The bad day {-}
 
-One thing trips men in every one of these cases, and it's a bad day.
+One thing catches men in every one of these cases, and it's a bad day.
 
 You'll have good days and bad days whether you keep the habit or not. They come to the free man and the man in the trap alike.
 
 ![](images/illustrations/harder-good-day-bad-day.png){.illustration width=80%}
 
-The willpower man spends his bad day pacing the kitchen, eyeing the stairs. The free man just has a bad day.
+The willpower man spends his bad day pacing the kitchen, eyeing the stairs, while the Liar under the window says, "You've earned it." The free man just has a bad day.
 
 So when a hard day lands on you, say it plainly. "Today is awful. Feeding the pet won't fix it. Days like this pass. And today I've got one problem, not two."
 
@@ -58,7 +64,7 @@ So when a hard day lands on you, say it plainly. "Today is awful. Feeding the pe
 
 No.
 
-Young or old, married or single, pastor or plumber, believer or not, it's the same way out. If you carry more, get more help now, beside the No and never in place of it. More help isn't a harder way out.
+It's the same way out for every one of them. If you carry more, get more help now, beside the No and never in place of it. More help isn't a harder way out.
 
 One thing does grow with the years in the trap. It isn't the difficulty. It's the gladness of getting out.
 
