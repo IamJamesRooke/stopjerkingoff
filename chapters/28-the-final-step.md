@@ -30,6 +30,8 @@ So it isn't the old vow. A vow says, "I'll force myself." This says, "I've seen 
 
 ## One check {-}
 
+Put the three questions to the habit once more. What's it actually doing for me? Do I actually enjoy it? Why am I doing this to myself?
+
 Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. Sugar in a glass of bleach doesn't make it a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the old lie talking?
 
 Many men find the same one. *It calmed me down. It helped me sleep. It was mine.* Take it apart. What you felt was the Little Monster going quiet. Ten minutes later you were closing the app and clearing the history, and by the next night he was banging again. Nothing came out of that room with you.
@@ -38,11 +40,9 @@ If it still holds, ask what it has ever actually paid you, and settle it before 
 
 ## One thing first {-}
 
-Before you say it, one thing has to be clear, and it isn't a trap. Make sure nothing you're doing breaks the law, and nothing you're doing is harming another person. If something is, you already know what it is. Anything that hurts another person stops today, before you say a word of the No. Don't wait for everything to be sorted. Do both today. If you can't stop it alone, tell one person you trust today. You don't have to do it by yourself. If a child is involved, stop, and go to the police or a lawyer today.
+Before you say it, one thing has to be clear, and it isn't a trap. Make sure nothing you're doing breaks the law or harms another person. If something does, you already know what it is. Anything that hurts another person stops today, before you say a word of the No. If you can't stop it alone, tell one person you trust today. If a child is involved, stop, and go to the police or a lawyer today.
 
-## What the No covers {-}
-
-The No you're about to say covers lust in every form, and any bed outside marriage. It doesn't cover your wife, because her bed is where the gift of sex belongs.
+The No covers lust in every form, and any bed outside marriage. It doesn't cover your wife. Her bed is where the gift of sex belongs.
 
 ## Not too far {-}
 
@@ -52,13 +52,13 @@ The welcome is already running toward you. All that's left is to say your No.
 
 ## The prayer {-}
 
-Here is how, in five steps.
+Here is how, in four steps.
 
 First, go somewhere you can be alone and speak out loud. If you can't be alone right now, wait for the first minute you can, today, and start here. Kneel if you're able. On your knees, your body tells your mind this is serious.
 
 ![](images/illustrations/final-step-kneel.png){.illustration width=80%}
 
-Second, if you pray, pray this. If you don't pray, wait. The plain version comes right after. Here is the prayer.
+Second, say your decision out loud. If you pray, pray this. If you don't pray, let this one go by; the plain words come next.
 
 > Father, I confess it.
 >
@@ -78,7 +78,7 @@ Second, if you pray, pray this. If you don't pray, wait. The plain version comes
 >
 > In Jesus's name. Amen.
 
-Third, if you don't pray, say this plain version instead. Say it out loud, on your feet. If you hold another faith, say it to God in the words your own faith gives you. Here it is.
+If you don't pray, say this plain version instead. Say it out loud, on your feet. If you hold another faith, say it to God in the words your own faith gives you. Here it is.
 
 > I admit it.
 >
@@ -96,7 +96,7 @@ Add what it cost you, in your own words. Don't cut a single thing you're finishe
 
 That's the decision, and it counts in full. A decision you've only thought is easy to un-think. One you've spoken has been heard, if only by you. If one day you want to pray the other version, it will still be here.
 
-Fourth, answer the voice. Whichever version you said, turn toward the window, where the Liar stands in the yard. Say one word to him, out loud: "No." Give it no reason. Don't soften it. "Not tonight" is soft.
+Third, the No itself. Whichever version you said, turn toward the window, where the Liar stands in the yard. Say one word to him, out loud: "No." Give it no reason. Don't soften it. "Not tonight" is soft.
 
 That was the button on the nightstand. You just pressed it.
 
@@ -104,7 +104,7 @@ Then put the plate down. Pick up the Little Monster by the back of the neck, the
 
 ![](images/illustrations/final-step-off-the-step.png){.illustration width=80%}
 
-Fifth, get on your feet and say it: "Yes! I'm free!"
+Fourth, get on your feet and say it: "Yes! I'm free!"
 
 Shout it if the neighbors can stand it.
 
@@ -179,3 +179,5 @@ Do it now.
 <!-- 2026-12-04 MOVING WINDOW 50 (ten readers): the title lie is now answered in place ('"I'm not ready" is the Liar's line too. Ready is a feeling, and it shows up after the No, not before'); the vow definition (now in But I've Promised This Before) cut here; 'You say it once' (heard as clashing with the Nos in the prayer and step 4) now 'It's one plain No'; the plate paragraph is a look-ahead ('After that') so step 4 owns putting it down; 'the way you've learned to' (send-back) cut; the prayer preamble rebuilt: 1 John named, the swept house told in place, 'stopgap' gone, 'go back for' explained; step 4 places the Liar in the yard; the shout lowercased for audio. The two prayers are untouched (word for word as James approved). Not taken: the reviewers' wish to turn 'I will not feed' into 'I am done feeding' (prayer wording is James's). -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): button payoff added after the No ('That was the button on the nightstand. You just pressed it.'); one 'plain' cut. Prayer wording untouched. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST A): four steps by ear (the prayer and the plain version are one step, with 'let this one go by; the plain words come next'); the No gets its own lead-in ('Third, the No itself'); 'What the No covers' folded into 'One thing first' and that section trimmed; the three questions stated in place at One check. Prayer wording untouched. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

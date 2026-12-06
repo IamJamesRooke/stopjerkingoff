@@ -36,7 +36,7 @@ For many men this is the last excuse to give way, because the fear feels so prac
 
 Some men remember sleeping fine before the habit. So what changed?
 
-The bed became the Little Monster's dinner bell. Lights out is the cue. Every night the Little Monster wakes up just as you lie down, and you can't settle until he's been fed. Then you sleep, and you thank the habit.
+The bed became the cue. Every night the Little Monster wakes up just as you lie down, and you can't settle until he's been fed. Then you sleep, and you thank the habit.
 
 Much of the drowsy feeling afterward is just the quiet after the banging stops.
 

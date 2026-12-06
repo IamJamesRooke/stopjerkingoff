@@ -40,25 +40,13 @@ Set that belief down. A man who thinks he's got a life sentence keeps acting lik
 
 ## The man who leads the church {-}
 
-You'd think it would be easiest for the pastor, the elder or the worship leader. It isn't, because he carries the shame alone, and fear sends a man up the stairs with the plate. If that's you, it's an ordinary trap, so tell one person outside your own church, and put this secret down.
+You'd think it would be easiest for the pastor, the elder or the worship leader. It isn't, because he carries the shame alone, and fear sends a man up the stairs with the plate. If that's you, it's an ordinary trap. After your No, tell one person outside your own church, and put this secret down.
 
 ## The man who carries more {-}
 
 Some men carry more than the habit. A depression. A diagnosis. An old wound, or something that was done to them as children. If something was done to you as a boy, it was not your sin.
 
 If that's you, keep seeing your doctor, and don't stop any medicine without them. Read on. The method still works on the lies. You may need a person's help as well as a book. Get it now. Getting it is no failure. The help is for what you carry. The No is still yours to say. For what was done to you, a counselor trained in trauma is the place to take it.
-
-## The bad day {-}
-
-One thing catches men in every one of these cases, and it's a bad day.
-
-You'll have good days and bad days whether you keep the habit or not. They come to the free man and the man in the trap alike.
-
-![](images/illustrations/harder-good-day-bad-day.png){.illustration width=80%}
-
-The willpower man spends his bad day pacing the kitchen, eyeing the stairs, while the Liar says, "You've earned it." The free man just has a bad day.
-
-So when a hard day lands on you, say it. "Today is awful. Feeding the pet won't fix it. Days like this pass. And today I've got one problem, not two."
 
 ## So, will it be harder? {-}
 
@@ -139,3 +127,5 @@ One thing does grow with the years in the trap. It isn't the difficulty. It's th
 <!-- 2026-12-04 MOVING WINDOW 42 (ten readers): epigraph no longer repeats the last chapter's closing line; 'rut' now 'habit'; 'the same nothing' gives a reason age changes nothing; pest 'still only' house-cat size; Willpower Method now 'the willpower way, gritting your teeth'; Paul glossed (letter to Corinth, thorn defined, begged three times, 'My grace is sufficient for you', 2 Cor 12:9 WEB, check before print); high-drive answer added; 'to get to sleep' cut (echoed The Locked Door); the Liar's line 'sounds like his own thought' (he has no hands); prisoner picture no longer says starved and thrown out; 'comfort' (granted a benefit) now the plate and the stairs; 'Often he has no pastor' hedged; forward 'When the time comes to tell' now 'Sooner or later'; doctor line guards medicine; help 'now, beside the No and never in place of it'; 'rotten' now 'hard/awful'; 'relief' now 'gladness'. Joins: The Week That Never Comes lost its hard-week line and 'stay stopped'; Decide, and Be Glad: 'Don't say your No yet', 'isn't the Liar's not tonight, anyway', couch man introduced in place, repeated willpower line trimmed, relief no longer promised without the pest's banging. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'size of a house cat' now 'the same scrawny pest'; range list cut to 'the second look'; 'Look at' opener and 'plainly' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): 'The man who leads the church' kept (the pastor Afterword speaks to pastors about their men, not to the pastor caught himself) with 'After your No' added to the telling; 'The bad day' section and its drawing cut (After a Bad Day covers it). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

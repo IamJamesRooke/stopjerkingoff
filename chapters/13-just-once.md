@@ -38,7 +38,7 @@ It happens at three points in a man's life. The first is the very first time. No
 
 The second comes in the middle of an attempt. A man is a few days in and it's going fine. Then a rough week hits, or a death in the family, or a lost job, and he goes up once to get through it. Most of your own attempts didn't die over a hundred bad nights. They died on one.
 
-The third is the man who's been free for months and feeds the pest once, just to prove he's cured.
+The third comes months later: once, to prove he's cured.
 
 A man says afterward that the habit "came back." Nothing came back. He fed the pest himself.
 
@@ -93,9 +93,9 @@ Your body woke up on its own. That's plumbing. The offer is the Liar's, and he t
 
 ![](images/illustrations/first-touch-free-sample.png){.illustration width=80%}
 
-And "a little, then I'll stop" means stopping at the very moment the pull is strongest. That's dieting: putting the fork down halfway through, with the food still in front of you. Fasting is easier. The man who fasts decides once, before he's hungry.
+And "a little, then I'll stop" means stopping at the very moment the pull is strongest.
 
-So the choice sits in the first two seconds, while your head is still clear. There it costs nothing. The same two seconds come with the second look at a woman on the train, and with the first swipe. If you're ever past them, it isn't too late to get up. A slip never sends you back to zero.
+So the choice sits in the first two seconds, while your head is still clear. There it costs nothing. The same two seconds come with the second look at a woman on the train, and with the first swipe. If you're ever past them, it isn't too late to get up.
 
 Once your No is said, the rule fits on a sticky note. Hands off. Get up. Then go make the coffee.
 
@@ -230,3 +230,5 @@ The Liar has a line ready for the morning after, too, and it sounds almost holy.
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'the flat ten minutes after' now 'the dead ten minutes after'; 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Three general 'plate' uses cut (heading and keeper kept); 'Look back' and 'Here's' openers cut; 'plain' cut; 'match you don't even like' and one first-touch item cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST B, C): the third plate (feeding once to prove he's cured) shrunk to a clause (Let It Ring owns never testing it); dieting and fasting lines cut (no drawing of their own in the text); 'A slip never sends you back to zero' cut (If You Slip owns it). Pipsqueak on a chair kept. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

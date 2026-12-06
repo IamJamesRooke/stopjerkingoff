@@ -36,7 +36,7 @@ This part is for you, whether you're married to him or not. It isn't about how t
 
 **Your no is yours.** Sex isn't a medicine you owe him for his habit. Paul says that a husband and wife owe each other affection. He says it to both alike. Nothing in his words allows force or pressure, least of all from a husband who's broken your trust. Your being tired, sick or hurt never gave him a reason to push, and this book tells him so. If closeness comes back, it comes at your speed.
 
-**You don't owe him cheerfulness.** If he's short-tempered in the first weeks, that's his to carry. You don't have to praise him, manage his mood or make life pleasant for him. Encourage him if you want to. It's not a duty.
+**You don't owe him cheerfulness.** If he's short-tempered in the first weeks, that's his to carry. Praising him, managing his mood and making life pleasant for him aren't your job. Encourage him if you want to. It's not a duty.
 
 **Get support of your own.** Two people were hurt here, and only one of them did it. Find someone wise who's yours and not his: a friend who can keep a confidence, a pastor, a counselor. Some counselors work especially with wives after a discovery like this. They call it betrayal trauma. Ask for that by name. Seeing a counselor together can help too, when you're ready and only if you're safe.
 
@@ -112,3 +112,5 @@ Don't confront him about the book or argue over it. Even if you win, you lose hi
 <!-- 2026-12-04 SOURCE CHECKED: Ashley Willis, "To the Husband Who Watches Porn: A Wife's Perspective", ChurchLeaders, Dec 12 2017. Both quotes are word for word ("Am I not enough for him?"; "I felt ugly and unwanted."). The page does not call her a pastor's wife, so that label is gone: 'a wife writing in 2017'. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'once and whole, not in pieces' cut (The Locked Door owns it); 'Here's' opener reworded. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): 'You don't have to praise him...' now '...aren't your job' (thinning 'You don't have to'). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

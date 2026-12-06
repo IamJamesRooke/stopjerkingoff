@@ -16,7 +16,7 @@ For sixty years now the world has been buying one sentence: sex can cost nothing
 
 ## What's on your table {-}
 
-Now be exact about what's on your table tonight.
+Be exact about what's on your table tonight.
 
 The screen. The hand. The swiping and the scrolling. The second look at the woman in line. Maybe a stranger from an app, gone by morning.
 
@@ -27,6 +27,10 @@ They're not a smaller helping of what a married man has. They're not a helping a
 Worse, a man who stares long enough can lose his appetite for the real thing.
 
 The line in this book, no sex outside marriage, does cost you something. If you never marry, it means no sex for the rest of your life. This book won't pretend otherwise. It won't tell you that what a husband and wife have is nothing, either. What they have is a good thing, and you may miss it. But it isn't what you're asked to put down. You don't have it.
+
+You'll miss being touched. Say so. It's no small thing, and it's not the itch. But the old nights never cured it. What you were short of is people who know you, and those are made in daylight. A brother. Two old friends. A table where you eat every Thursday, with people you trust. Kids who call you uncle. The habit ate the evenings those take.
+
+One more thing, said gently. If the loneliness ever turns dark, and you think of ending your life, that's bigger than this book. Tell a doctor, a friend or a crisis line today. You are not a burden to them.
 
 ## What the habit took out {-}
 
@@ -46,13 +50,7 @@ The other road comes with no guarantee. It's open at fifty as well as at thirty,
 
 ![](images/illustrations/never-marry-two-roads.png){.illustration width=80%}
 
-And it's not an empty road, wife or no wife.
-
-First, company. You'll miss being touched. Say so. It's no small thing, and it's not the itch. But the old nights never cured it. What you were short of is people who know you, and those are made in daylight. A brother. Two old friends. A table where you eat every Thursday, with people you trust. Kids who call you uncle. The habit ate the evenings those take.
-
-One more thing, said gently. If the loneliness ever turns dark, and you think of ending your life, that's bigger than this book. Tell a doctor, a friend or a crisis line today. You are not a burden to them.
-
-Second, being of use. A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul wrote that an unmarried man can care for the Lord's work without being pulled two ways. That strength was built to be spent on something, and a screen isn't something.
+And it's not an empty road, wife or no wife. A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul wrote that an unmarried man can care for the Lord's work without being pulled two ways. That strength was built to be spent on something, and a screen isn't something.
 
 ## The rest of your life {-}
 
@@ -132,3 +130,5 @@ Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second vic
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): window tag sentence cut; Corinth not re-named. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Cost sentence ('no sex for the rest of your life') moved after 'What's on your table'; 'picture of his dinner' (retells the licking-the-menu picture) cut to 'stare at a screen for thirty years and stay hungry'; ending callback matched. 'plain' x2 and one plate cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C, the stop point): the company paragraph ('You'll miss being touched. Say so.') and its crisis line moved up to follow 'If you never marry, it means no sex for the rest of your life', so the warmth lands before the arithmetic; 'First, company' and 'Second, being of use' labels dropped at the seam in Two roads. Opener 'Now be exact' now 'Be exact'. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

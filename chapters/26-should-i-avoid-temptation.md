@@ -62,7 +62,7 @@ There are two opposite mistakes.
 
 The first is the man who bans the internet, avoids the beach, and lives as if every woman were a danger. Every rule tells him the same thing: "I'm in terrible danger, and I've given up a great deal." That's gritting your teeth, with a fence around it.
 
-The second is the dare. This man props the phone on his chest in bed to prove how strong he is.
+The second is the dare, the phone propped on his chest in bed.
 
 Between the two sits common sense. Common sense isn't the step, though. The No is the step. This is only housekeeping, and it starts the day you say it. Charge the phone in the kitchen. You're not afraid of it. A man half asleep at two in the morning decides badly, and the nightstand is just a stupid place for it.
 
@@ -121,3 +121,5 @@ The step takes one second. The water's fine.
 <!-- 2026-12-04 MOVING WINDOW 46 (ten readers): 'two sizes' no longer said twice (Isn't It Marvelous? now ends on it); the step named in place ('one word, No, said out loud when your day comes') so the board and The Final Step agree; grief example (repeated the father story) now losing your job; the hatch, not 'it'; Jesus's swept house told without a spirit coming back ('Worse trouble moved in than had moved out'; Matt 12:43-45 paraphrase); capitals gone (audio); Willpower Method now 'gritting your teeth'; 'The No is the cure, and this is only housekeeping'; Paul to Timothy split into short sentences; 'plain good sense for anyone'; first weeks advice tied to after the No. Joins: Isn't It Marvelous? 'Now picture the first weeks after your No', 'Men who run on willpower', 'five minutes of noise' (no benefit), 'a little banging'; Fit for Service: the sober men's saying now 'will tell you this'. Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'when your day comes' now 'at the Final Step'; two 'Ask' openers folded into one question; 'plain' x3 thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): the dare man shrunk to a clause ('the phone propped on his chest in bed'); Let It Ring and What Your Body Will Do own 'never test it'. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

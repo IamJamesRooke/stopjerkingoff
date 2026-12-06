@@ -16,7 +16,7 @@ One more picture. The trap is a ship, sitting low in the water, and you're off i
 
 ![](images/illustrations/ship-men-still-aboard.png){.illustration width=80%}
 
-Your brother may be on it. So may men you work with, guys at your gym, even your son. Every man aboard tells himself it's fine. One swipes through an app at midnight. One can't put the feed down. One only looks, he says. Back at home, each still carries plates up to a Little Monster that bangs for more. The Liar in the yard keeps calling, "Go on." From the shore you can see what none of them can. It's going down slowly.
+Your brother may be on it. So may men you work with, guys at your gym, even your son. Every man aboard tells himself it's fine. One swipes through an app at midnight. One can't put the feed down. One only looks, he says. Each of them still has a back room, and a pest in it that bangs for more. From the shore you can see what none of them can. It's going down slowly.
 
 Few things keep men aboard like the man who quit on willpower alone. He's tense and tired, counting his days, short with his wife, telling anyone who'll listen how hard it is. The men on the ship take one look at him and think, "If that's freedom, pass me my phone."
 
@@ -42,7 +42,7 @@ Then hand him this book.
 
 A man who quit by gritting his teeth is often the harshest judge of the men still aboard. He still half believes he gave up a treasure. That makes him shaky, and a shaky man defends himself by attacking.
 
-You don't need that. You gave up nothing, and you know it. If a voice asks, "Who are you to talk?", go anyway.
+You don't need that. You gave up nothing, and you know it. If a voice asks, "Who are you to talk?", that's the Liar. Go anyway.
 
 Paul wrote about a man caught in some fault. The people around him were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
 
@@ -98,3 +98,5 @@ You're off the ship. Go back for one man.
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. No devil here and none needed. The men aboard no longer hold three states at once ('tells himself it's fine'). The willpower quitter is drawn once, not twice, and 'Don't blame him. He was handed the wrong method' keeps the chapter from looking down on the man it says not to look down on. The reader is told to say only what is true for him, not handed a testimony. 'Keep the fence' is said outright before 'a fence alone won't free him'. Galatians went to several churches. Luke 22:32: the half where Jesus says he prayed for Peter is given as sense (CHECK), 'establish' is glossed in place, and 'You've turned again' (which told every reader he had done what Peter did) became 'You're off the ship'. 'Best of all, hand him this book' became 'Then'. -->
 
 <!-- 2026-12-04 MOVING WINDOW 56 (ten readers): the slipped reader told he's still off the ship; invented stats softened ('may be'); 'willpower quitter' spelled out; the lie answered ('His misery shows what gritting your teeth costs. It shows nothing about freedom.'); one Maybe cut; 'every man/only one' contradiction fixed; heading 'Don't kick a drowning man' (mixed picture) now 'Don't look down on him', unsourced 'they say' line rewritten; the Liar named ('Who are you to talk?'); Galatia and Luke named; 'hole in the hull' idiom plain; fence claims softened, fence kept for a child; 'nobody's found a better use' absolute softened; forward pointer to the ten rules cut, chapter ends on 'Go back for one man.' -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): the ship-and-house mix ('Back at home, each still carries plates up... The Liar in the yard keeps calling') now 'Each of them still has a back room, and a pest in it that bangs for more.' To keep the Liar in the chapter, 'Who are you to talk?' is now named as his line. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

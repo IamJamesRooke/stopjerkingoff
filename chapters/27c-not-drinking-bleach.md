@@ -38,7 +38,7 @@ You'll say bleach tastes foul, and the habit feels good for a few seconds. Fine.
 
 ![](images/illustrations/bleach-sugar-in-the-glass.png){.illustration width=80%}
 
-Now try a few bargains of our own, in a forum member's voice.
+Try a few bargains of our own, in a forum member's voice.
 
 "I'm drinking bleach, but at least it isn't the strong kind."
 
@@ -69,3 +69,5 @@ That's all your No is. You look, and you say out loud what you see.
 <!-- 2026-12-04 MOVING WINDOW 48 (ten readers): 'the orgasm feels good' (conceded a benefit, explicit word) now 'the habit feels good for a few seconds ... only the Little Monster going quiet'; NoBleach welcome trimmed to one breath (within 'lightly edited'); 'Here is the forum'; Bleachstronauts said only inside the forum text; bare 'He' now 'A man'; 'It's a Tuesday' (repeated Fit for Service) now 'just what a sane man does'; last line names the No ('You look, and you say out loud what you see'), so 'final step' no longer clashes with the next chapter's 'not a final session'. Guillaco source is in the notes above (flagged by every reader for wording and permission; FLAGS.md). Joins: Fit for Service (living alone line, seraph, 'The Liar has no hands', 'Don't take my word for it'); But I've Promised This Before (recap trimmed; you set down the plate, not carry the pest; prodigal sentence split). Log: /mnt/project-files/editorial/moving-windows/CHANGES.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): range list cut to 'the second look'; teaser 'One step is left.' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): opener 'Now try a few bargains' now 'Try a few bargains' (opener thinning). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->

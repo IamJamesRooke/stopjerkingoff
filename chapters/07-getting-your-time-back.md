@@ -49,7 +49,7 @@ You can stop.
 
 ## Buying it back {-}
 
-No clock can hand back the years already spent. The Bible says God can make up for lost years. And the years ahead are still yours.
+No clock can hand back the years already spent. But after locusts stripped the land bare, the prophet Joel heard God promise, "I will restore to you the years that the swarming locust has eaten." And the years ahead are still yours.
 
 Men who've stopped report one surprise. It's how much room there suddenly is. One man wrote on a forum for men who quit. "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
 
@@ -104,3 +104,5 @@ Promise nothing. Just pick it, and notice what it is.
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Light pass; the cleanest chapter in the part. One figure too many for the ear: 'about a hundred and eighty hours a year' cut (only the month is used again; the sums still hold). The scale paragraph cut from seven sentences to five. The pawned watch: a man who redeems a watch pays, so 'it won't cost you a dime' fought the picture; now 'Here's the difference... nobody's charging you'. 'Keep it where you can see it' (you can't see a pick, and a listener can't write) is now 'tell yourself what it is'. HOOK changed: it promised 'your word', but A City Without Walls opens on the private box; it now points at the box, and 'the deepest cost' is said once, in that chapter. 'all in' (idiom) spelled out. Log in editorial/devil-merge/review/r1/p4-EDIT.md. -->
 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Faith hinge 'Either way' cut; the plain reason stays ('And the years ahead are still yours'). Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
+
+<!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): 'The Bible says God can make up for lost years' now gives its verse with a lead-in for the ear: Joel 2:25, World English Bible, first clause word for word ('I will restore to you the years that the swarming locust has eaten'). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
