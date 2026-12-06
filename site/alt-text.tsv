@@ -1,7 +1,7 @@
 # Website alt text for the drawings, one per line: file<TAB>description.
 # Used only on the website (tools/webperf.py). The PDF/EPUB keep empty alt text so the audiobook skips the drawings.
 # A drawing missing here keeps empty alt text. Add a line when you add a drawing.
-intro-the-dragon-in-his-head.png	A man with a toy sword dreams of slaying a dragon, while the real Little Monster sits at his feet.
+intro-the-dragon-in-his-head.png	Two panels. Left: a man stands frozen outside the closed back-room door, imagining a huge, angry dragon breathing fire. Right: he peeks in through the open door, and it's only the tiny Little Monster having a tantrum.
 intro-back-room.png	A house at night. The man sits on the couch downstairs while the Little Monster stinks up the back room upstairs.
 intro-carry-him-out.png	A man holds the smelly Little Monster at arm's length and carries him toward the open front door.
 intro-voice-under-the-window.png	The Liar stands under the bedroom window at night, calling up "You deserve it" and "Just once."
