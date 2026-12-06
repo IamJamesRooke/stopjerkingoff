@@ -44,6 +44,9 @@ numbers = {p: number_of(s) for p, s in pages.items()}
 counted = [p for p in order if numbers[p]]
 total = max([n for n in numbers.values() if n] or [0])
 hours = sum(minutes.values()) / 60
+# say it the way a person would: "4 hours", "4½ hours"
+half = round(hours * 2) / 2
+hours_text = (f"{int(half)}½" if half % 1 else f"{int(half)}") + " hours"
 e = lambda t: html.escape(t, quote=True)
 
 def meta_line(p):
@@ -95,10 +98,14 @@ for name in ("index.html", "introduction.html"):
     s = s.replace(cover.group(0), "", 1)
     s = re.sub(r'<div class="downloads">.*?</div>\s*', "", s, count=1, flags=re.S)
     hero = f'''<div class="home-hero">
+<div class="hero-cover">
+<p class="hero-title" aria-hidden="true"><span class="t1">The <span class="liar">Liar</span></span><span class="t-and">and the</span><span class="t2">Little Monster</span></p>
+<p class="hero-kick" aria-hidden="true">The lazy way to kick lust out of your life for good</p>
 {cover.group(0)}
+</div>
 <div class="hero-text">
 <p class="hero-line">You’ve said “never again” a hundred times. This time, kick lust out for good, without willpower and without shame.</p>
-<p class="hero-facts">{total} short chapters · about {round(hours)} hours · read here or download</p>
+<p class="hero-facts">{total} short chapters · about {hours_text} to read</p>
 <p class="hero-actions"><a class="hero-start" href="#introduction">Start reading</a>
 <a class="hero-continue" href="{e(first)}" hidden>Continue</a></p>
 <p class="hero-downloads">Or download the <a href="stopjerkingoff.pdf?v={VERSION}">PDF</a> or the <a href="stopjerkingoff.epub?v={VERSION}">EPUB</a>.</p>

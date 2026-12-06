@@ -61,6 +61,24 @@ def webp(rel, max_w, quality=80):
 
 cover = webp("images/cover.png", 880, 82) if Image is not None else None
 
+# Phones get the cover's picture without its lettering (the title is set in big
+# HTML type above it instead), because the cover's small words can't be read at phone size.
+scene = None
+if Image is not None and (book / "images/cover.png").exists():
+    with Image.open(book / "images/cover.png") as im:
+        W, H = im.size
+        im = im.convert("RGB")
+        top = round(H * 0.44)  # the house's chimney; the cover's last subtitle line sits beside it
+        px = im.load()
+        for y in range(top, round(H * 0.48)):  # paint that line out with the plain sky at the right edge
+            c = px[W - 40, y]
+            for x in range(round(W * 0.19), round(W * 0.8)):
+                px[x, y] = c
+        crop = im.crop((0, top, W, H))
+        w = 960; h = round(crop.height * w / crop.width)
+        crop.resize((w, h), Image.LANCZOS).save(book / "images/hero-scene.webp", "WEBP", quality=80, method=4)
+        scene = ("images/hero-scene.webp", w, h)
+
 IMG = re.compile(r'<img\b[^>]*>')
 
 def fix_img(m, state):
@@ -73,6 +91,9 @@ def fix_img(m, state):
         if cover:
             tag = tag.replace(src.group(0), f'src="{cover[0]}"', 1)
             tag = tag.replace("<img", '<img fetchpriority="high"', 1)
+        if scene:
+            tag = (f'<picture class="home-cover-pic"><source media="(max-width: 700px)" srcset="{scene[0]}" '
+                   f'width="{scene[1]}" height="{scene[2]}" />{tag}</picture>')
         return tag
     name = path.rsplit("/", 1)[-1]
     if name in ALT and re.search(r'\balt=""', tag):
