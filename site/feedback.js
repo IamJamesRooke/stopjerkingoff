@@ -2,7 +2,7 @@
    Suggestions go to a small Cloudflare Worker (worker/feedback-worker.js),
    which files each one as a GitHub Issue. Nothing shows until FEEDBACK_URL is set. */
 (function () {
-  var FEEDBACK_URL = ""; // e.g. "https://sjo-feedback.YOURNAME.workers.dev"
+  var FEEDBACK_URL = "https://feedback.stopjerkingoff.com"; // e.g. "https://sjo-feedback.YOURNAME.workers.dev"
   if (!FEEDBACK_URL) return;
 
   function addBox() {
