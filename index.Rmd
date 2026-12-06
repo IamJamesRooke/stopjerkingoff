@@ -11,7 +11,7 @@ output:
         family: serif
         size: 2
 documentclass: book
-description: "Porn, masturbation, the second look, the chase. See through the lies lust tells you, and you stop wanting it. No willpower. No shame."
+description: "That craving that bangs for porn at 2 AM? It’s a little monster. Stop feeding him, and he starves. No willpower. No shame."
 url: "https://nomoremonster.com/"
 lang: en-US
 rights: "CC BY-SA 4.0. Inspired by EasyPeasy (easypeasymethod.org), also CC BY-SA."

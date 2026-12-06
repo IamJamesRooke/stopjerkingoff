@@ -108,6 +108,8 @@
   var last = load("sjo-last", null);
   var read = load("sjo-read", []);
   var path = meta ? meta.getAttribute("data-path") : null;
+  // back matter (Attribution, About the Author...) is not a place to resume
+  var keepPlace = meta && !meta.hasAttribute("data-noplace");
 
   // end-of-chapter share button, right above the Next card
   var card = $(".next-card");
@@ -163,7 +165,7 @@
     // the bar hides while you read down and comes back when you scroll up
     if (!openPanel) topbar.classList.toggle("hide", scrollY > lastY && scrollY > 200);
     lastY = scrollY;
-    if (path && path !== "introduction.html") {
+    if (path && keepPlace && path !== "introduction.html") {
       clearTimeout(saveTimer);
       saveTimer = setTimeout(function () {
         save("sjo-last", { p: path, t: meta.getAttribute("data-title"), y: Math.round(f * 1000) / 1000 });
@@ -171,7 +173,7 @@
       }, 400);
     }
   }
-  if (path && path !== "introduction.html" && !(last && last.p === path)) {
+  if (path && keepPlace && path !== "introduction.html" && !(last && last.p === path)) {
     save("sjo-last", { p: path, t: meta.getAttribute("data-title"), y: 0 });
   }
   addEventListener("scroll", onScroll, { passive: true });

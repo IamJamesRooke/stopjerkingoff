@@ -21,10 +21,10 @@ SHARE_TITLE = "No More Monster: Quit Porn and the Dirty Little Habits That Come 
 SEARCH_DESC = ("How to stop masturbating and quit porn without willpower or shame. See through the lies lust tells you, "
                "and you stop wanting it, for good.")
 COVER = SITE + "images/cover.png?v=8"
-DESCRIPTION = ('Porn, masturbation, the second look, the chase. See through the lies lust tells you, and you stop wanting it. No willpower. No shame.')
-IMAGE = SITE + "images/og-image.png?v=11"
-IMAGE_ALT = ("The book cover of The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good. "
-             "A man kicks a little green monster out his front door at night while a red devil runs off down the path.")
+DESCRIPTION = ('That craving that bangs for porn at 2 AM? It’s a little monster. Stop feeding him, and he starves. No willpower. No shame.')
+IMAGE = SITE + "images/og-image.png?v=12"
+IMAGE_ALT = ("No More Monster: quit porn the lazy way. A man kicks a little green monster out his front door at night "
+             "while a red devil runs off down the path.")
 PUBLISHER = {"@type": "Organization", "@id": SITE + "#org", "name": "No More Monster", "url": SITE, "logo": SITE + "images/logo-512.png", "email": "hello@stopjerkingoff.com"}
 BOOK_ID = SITE + "#book"  # the book is anonymous
 # Search-engine ownership checks: paste the code from Google Search Console / Bing Webmaster Tools here.
