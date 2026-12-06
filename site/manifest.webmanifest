@@ -1,0 +1,14 @@
+{
+  "name": "The Liar and the Little Monster",
+  "short_name": "The Book",
+  "description": "A book to read in private, at your own pace.",
+  "start_url": "./?source=home-screen",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17181b",
+  "theme_color": "#17181b",
+  "icons": [
+    { "src": "images/logo-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "images/logo-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
