@@ -22,7 +22,7 @@ SEARCH_DESC = ("How to stop masturbating and quit porn without willpower or sham
                "and you stop wanting it, for good.")
 COVER = SITE + "images/cover.png?v=9"
 DESCRIPTION = ('A short book that shows you the lie behind every craving, so you stop wanting it. No willpower. No shame.')
-IMAGE = SITE + "images/og-image.png?v=15"
+IMAGE = SITE + "images/og-image.png?v=16"
 IMAGE_ALT = ("The Liar and the Little Monster: the lazy way to quit porn and the dirty little habits that come with it. A man kicks a little green monster out his front door at night "
              "while a red devil runs off down the path.")
 PUBLISHER = {"@type": "Organization", "@id": SITE + "#org", "name": "No More Monster", "url": SITE, "logo": SITE + "images/logo-512.png", "email": "hello@nomoremonster.com"}
