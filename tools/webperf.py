@@ -91,6 +91,8 @@ def webp(rel, max_w, quality=80, dst=None):
     return dst.relative_to(book).as_posix(), w, h
 
 cover = webp("images/cover.png", 880, 82) if Image is not None else None
+# small cover beside the phone hero's Start button, so a visitor sees it is a real book
+thumb = webp("images/cover.png", 160, 80, dst=book / "images/cover-thumb.webp") if Image is not None else None
 
 # Phones get the cover's picture without its lettering (the title is set in big
 # HTML type above it instead), because the cover's small words can't be read at phone size.
@@ -112,6 +114,8 @@ def fix_img(m, state):
     if not src:
         return tag
     path = src.group(1)
+    if "hero-thumb" in tag:
+        return tag.replace(src.group(0), f'src="{thumb[0]}"', 1) if thumb else tag
     if 'class="home-cover"' in tag or "home-cover" in tag:
         if cover:
             tag = tag.replace(src.group(0), f'src="{cover[0]}"', 1)
