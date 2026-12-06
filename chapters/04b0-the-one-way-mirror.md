@@ -44,6 +44,8 @@ And say she's one of the others. Healthy, clear-headed, glad to do it. Your clic
 
 So look at her for one second as a person. She's pretty. Maybe she's smart, or funny. She could be teaching a class, or building a business, or raising kids who adore her. Is this the best use anybody could find for her? Ask any man in his right mind, in daylight, with his pants on. Would he call this a good decision, hers or his? Nobody would.
 
+![](images/illustrations/mirror-a-person-with-a-life.png){.illustration width=80%}
+
 Say she isn't even real. She's drawn, or a machine made her. Then nobody's behind the glass at all, and you're still alone in the booth, still hooked, paying with your hours for nothing.
 
 There's no version where it's harmless.
