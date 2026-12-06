@@ -239,7 +239,7 @@ def draw_scenes(OUT):
     s+=monster(595,248,"bang",0.7)
     s+=scaled(man(0,0,"blank","#FF8C42")+legs(0,152,10),420,322-238*0.55,0.55)+plate(448,276,"#E2A24E")+'<path d="M426,262 L440,274"/>'
     s+=soy(120,410,1.15,"talk","cup",crumb=True)
-    s+=speech(150,150,"Feed him.",150,272)+speech(196,212,"Just once.",None,None,17)
+    s+=speech(150,140,"Feed him.",150,272,27)+speech(176,212,"Just once.",None,None,27)
     save("map-pet-devil-plate",s)
 
     # The slob walks his pet, and turns out his empty pockets
@@ -256,7 +256,7 @@ def draw_scenes(OUT):
     s+='<path d="M440,410 L440,110 L680,110 L680,410 Z" fill="#FFF6E5" stroke="none"/><line x1="440" y1="110" x2="440" y2="410"/><line x1="440" y1="110" x2="680" y2="110"/>'
     s+=window(510,150,110,90,"#FFD23F")
     s+=soy(200,410,1.45,"talk","file",crumb=True)
-    s+=speech(270,96,"You always cave.",236,236,18)+speech(380,180,"Rough day?",None,None,17)
+    s+=speech(230,70,"You always cave.",236,236,27)+speech(300,150,"Rough day?",None,None,27)
     save("file-reads-under-your-window",s)
 
     # Caught in the beam: sweaty, hands up, crumbs everywhere
@@ -310,7 +310,7 @@ def draw_scenes(OUT):
     s+='<rect x="420" y="352" width="120" height="40" rx="8" fill="#5C7AEA"/><circle cx="452" cy="346" r="18" fill="#fff"/>'+dot(446,344,2.6)+dot(456,344,2.6)+'<line x1="446" y1="354" x2="458" y2="354" stroke-width="3"/>'
     s+='</g><rect x="410" y="300" width="130" height="90" fill="none"/>'
     s+=soy(150,410,1.3,"talk","cup",crumb=True)
-    s+=speech(176,170,"You deserve it.",170,262,18)+speech(270,232,"Just once.",None,None,17)
+    s+=speech(150,150,"You deserve it.",170,262,27)+speech(226,226,"Just once.",None,None,27)
     save("intro-voice-under-the-window",s)
 
     # 3 AM in bed with the phone: the slob's voice reaches your ear like a ghost
