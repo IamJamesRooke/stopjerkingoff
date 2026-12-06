@@ -117,3 +117,9 @@ for f in book.glob("*.html"):
 left = [f.name for f in book.glob("*.html") if re.search(r'fonts\.googleapis|cdn\.jsdelivr', f.read_text(encoding="utf-8"))]
 print(f"webperf: {pages} pages updated, {sum(1 for v in sizes.values() if v)} drawings as WebP"
       + (f"; still calling a CDN: {', '.join(left[:5])}" if left else "; no font or script CDN left"))
+
+# A share card for every chapter with a drawing (tools/cards.py).
+if Image is not None:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from cards import make_cards
+    print(f"webperf: {make_cards(book, root)} chapter share cards")
