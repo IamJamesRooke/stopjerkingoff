@@ -37,7 +37,7 @@ If you only have one evening, read these four, in this order.
 ## How to recommend it {-}
 
 - **Say it once, out loud.** Something like: "Many of you are caught in this. There's a way out, and it starts without shame." Men have sat in your pews for years thinking they were the only one. One sentence ends that.
-- **Give them the address.** The book lives at stopjerkingoff.com. Nobody has to sign up, and nobody has to know.
+- **Give them the address.** The book lives at nomoremonster.com. Nobody has to sign up, and nobody has to know.
 - **Print it if you like.** The book is free to copy and share under a Creative Commons license (CC BY-SA 4.0). You can print copies for your church, or put the PDF on your website, without asking, as long as you keep the credits and the license. Some men will never type that web address, but they will take a book off a table.
 - **Give it to fathers.** Many men fell into this as boys. A father who reads it first can talk to his son before the world does.
 - **Thank the man who comes to you.** It cost him a lot to knock on your door.

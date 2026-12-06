@@ -11,7 +11,7 @@ local function copyright_page()
     "The structure and method are inspired by *EasyPeasy* by Hackauthor², also released under CC BY-SA 4.0, which is itself based on Allen Carr's Easyway method. This book is not affiliated with or endorsed by either. Full credits are given in the Attribution at the back of the book.",
     "Bible quotations are from the World English Bible, which is in the public domain. Short quotations from other writers remain the property of their authors.",
     "This book is not medical, psychological or legal advice.",
-    "The latest edition is at stopjerkingoff.com",
+    "The latest edition is at nomoremonster.com",
   }
   local blocks = {}
   for _, md in ipairs(paras) do
@@ -29,7 +29,7 @@ local function title_page(meta)
     pandoc.Attr("title-page", {"unnumbered", "unlisted", "book-title"}, {{"epub:type", "titlepage"}}))
   return { head,
     pandoc.Div({ pandoc.Para({ pandoc.Str(subtitle) }) }, pandoc.Attr("", {"book-subtitle"})),
-    pandoc.Div({ pandoc.Para({ pandoc.Str("stopjerkingoff.com") }) }, pandoc.Attr("", {"book-site"})) }
+    pandoc.Div({ pandoc.Para({ pandoc.Str("nomoremonster.com") }) }, pandoc.Attr("", {"book-site"})) }
 end
 
 -- An in-book contents page; reading systems also get the full navigation file.

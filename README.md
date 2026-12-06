@@ -1,6 +1,6 @@
 # The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good
 
-**Read it at [stopjerkingoff.com](https://stopjerkingoff.com/)**, online or as a PDF or EPUB.
+**Read it at [nomoremonster.com](https://nomoremonster.com/)**, online or as a PDF or EPUB.
 
 A book for men who want to stop masturbating, quit porn and stop making bad decisions about women, without willpower or shame. It is inspired by [EasyPeasy](https://easypeasymethod.org/) and written on a Christian foundation, for anyone who wants out, whatever they believe.
 

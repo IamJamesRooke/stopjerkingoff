@@ -10,11 +10,13 @@ from datetime import date
 import time
 from pathlib import Path
 
-SITE = "https://stopjerkingoff.com/"
+SITE = "https://nomoremonster.com/"
 TITLE = "The Liar and the Little Monster"
 FULL_TITLE = "The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good"
 # The home page's <title> leads with what people search for; shares (og/twitter) show the book's name.
-HOME_TITLE = "How to Stop Jerking Off and Quit Porn | The Liar and the Little Monster"
+HOME_TITLE = "How to Quit Porn and Stop Masturbating | No More Monster"
+# What a shared link of the home page shows (X, WhatsApp, iMessage).
+SHARE_TITLE = "No More Monster: Quit Porn and the Dirty Little Habits That Come with It"
 # Search snippet for the home page (shares keep the hook in DESCRIPTION).
 SEARCH_DESC = ("How to stop masturbating and quit porn without willpower or shame. See through the lies lust tells you, "
                "and you stop wanting it, for good.")
@@ -23,7 +25,7 @@ DESCRIPTION = ('Porn, masturbation, the second look, the chase. See through the 
 IMAGE = SITE + "images/og-image.png?v=11"
 IMAGE_ALT = ("The book cover of The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good. "
              "A man kicks a little green monster out his front door at night while a red devil runs off down the path.")
-PUBLISHER = {"@type": "Organization", "@id": SITE + "#org", "name": TITLE, "url": SITE, "logo": SITE + "images/logo-512.png", "email": "hello@stopjerkingoff.com"}
+PUBLISHER = {"@type": "Organization", "@id": SITE + "#org", "name": "No More Monster", "url": SITE, "logo": SITE + "images/logo-512.png", "email": "hello@stopjerkingoff.com"}
 BOOK_ID = SITE + "#book"  # the book is anonymous
 # Search-engine ownership checks: paste the code from Google Search Console / Bing Webmaster Tools here.
 GOOGLE_VERIFY = ""
@@ -220,7 +222,7 @@ for p in pages:
         else:
             s = re.sub(r'(<section class="normal"[^>]*>)', lambda x: x.group(1) + "\n" + m.group(1), s, count=1)
     desc = PAGE_DESC.get(name) or (SEARCH_DESC if is_home else DESCRIPTION if noindex else chapter_desc(s))
-    share_title, share_desc = (FULL_TITLE, DESCRIPTION) if is_home else (None, None)
+    share_title, share_desc = (SHARE_TITLE, DESCRIPTION) if is_home else (None, None)
     short = TITLE if is_home else title.split(" | ")[0]
     if name == "faq.html":
         extra = faq_ld(s)
@@ -265,7 +267,7 @@ special = {"about.html", "faq.html", "why-this-book.html", "for-pastors.html", "
 chapters = "".join(f"- [{t}]({u}): {d}\n" for _, t, u, d in sorted(entries) if u.rsplit("/", 1)[-1] not in special)
 llms = f"""# {FULL_TITLE}
 
-Also known by its earlier title, Stop Jerking Off (the website is stopjerkingoff.com).
+Also known by its earlier title, Stop Jerking Off (the website is nomoremonster.com).
 
 > A self-help recovery book (no explicit content) that helps men conquer lust without willpower, streak counters or shame: stop masturbating, stop watching porn, and stop making bad decisions with women because they are thinking with the wrong head. It is inspired by EasyPeasy (the well-known book for quitting porn) and works like Allen Carr's Easy Way to Stop Smoking: it removes the beliefs that make the habit feel worth keeping, so stopping becomes easy. Written from a Christian point of view, and it also works for readers who aren't religious.
 

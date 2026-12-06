@@ -59,7 +59,7 @@ jobs:
         continue-on-error: true
         run: |
           sleep 20
-          urls=$(curl -fsS https://stopjerkingoff.com/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -sc .)
+          urls=$(curl -fsS https://nomoremonster.com/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -sc .)
           curl -sS -o /dev/null -w "IndexNow: %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
             -H 'Content-Type: application/json; charset=utf-8' \
-            -d "{\"host\":\"stopjerkingoff.com\",\"key\":\"995610663d437ca10b5831596d87abb4\",\"keyLocation\":\"https://stopjerkingoff.com/995610663d437ca10b5831596d87abb4.txt\",\"urlList\":$urls}"
+            -d "{\"host\":\"nomoremonster.com\",\"key\":\"995610663d437ca10b5831596d87abb4\",\"keyLocation\":\"https://nomoremonster.com/995610663d437ca10b5831596d87abb4.txt\",\"urlList\":$urls}"

@@ -34,7 +34,7 @@ Short quotations from other writers, speakers and forum users remain the propert
 
 The text mostly says "one coach" or "one pastor" so that the reader isn't sent chasing names. The credit belongs here. Among those quoted or drawn on most: Augustine, John Owen, Thomas Chalmers, C.S. Lewis, John Piper, Tim Challies, Jason Evert, Craig Groeschel, Mike Novotny, Mark Driscoll, Ezekiel of We Need to Talk, Dr. Doug Weiss, Dr. Alok Kanojia (Dr. K), Dr. Rena Malik, Michael Perelman, Heath Lambert, Louise Perry, Maxwell Maltz, Bismarck Ebiweh (FitXFearless), Captain Sinbad, QuitByHealing, Nick Jones, Phineas 808, and many unnamed men and women on the NoFap forum, Reddit, YouTube and the Covenant Eyes blog. Being quoted here doesn't mean any of them endorses this book, and it doesn't mean this book stands behind everything they've said or done.
 
-If you are quoted here and would like your words removed or corrected, please say so through [stopjerkingoff.com](https://stopjerkingoff.com/) and it will be done.
+If you are quoted here and would like your words removed or corrected, please say so through [nomoremonster.com](https://nomoremonster.com/) and it will be done.
 
 <!-- NOTES (Attribution):
 - Matches README.md: CC BY-SA 4.0 for the text; quoted material excluded; WEB public domain; not affiliated with or endorsed by EasyPeasy or Allen Carr's Easyway.
