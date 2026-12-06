@@ -36,7 +36,7 @@ yourself into `FEEDBACK_URL` at the top of `site/feedback.js` and push.
 
 ## Spam protection
 
-The Worker only accepts posts from stopjerkingoff.com. It quietly drops
+The Worker only accepts posts from nomoremonster.com (and the old stopjerkingoff.com). It quietly drops
 anything that fills a hidden honeypot field, arrives within 4 seconds of the
 page loading, or contains more than two links. It also strips @mentions so
 nobody can use it to ping people. If spam still gets through, Cloudflare
