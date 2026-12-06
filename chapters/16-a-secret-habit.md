@@ -4,11 +4,15 @@
 
 *Nobody can ever know.*
 
+<!-- 2026-12-06 five-star run: Round 1. Drawings locked-door-sentry and secret-tell-her-whole cut (six in a row; the sentry repeated the phone). Widening in the phone scene (the tabs, the chat, the dating app) and in telling her (chats, apps, paid sex, another woman). Weiss: the second quotation cut, the roommate kept as plain fact (source below). 'Today, tell the ones who already know'; one grace line beside God; 'your No' restated in place, not pointed forward; a soft line before the wife deadline; 'If she asks you straight out, don't lie.' -->
+
+<!-- 2026-12-06 five-star run: Round 2 (final). 'kept the pest fed' now 'kept the Little Monster fed' (the pest had no gloss here). -->
+
 The first week you did it, as a boy, you locked the door. Nobody taught you to hide it.
 
 You knew.
 
-Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do. That secret, more than any desire, is what has kept the pest fed since you were a boy.
+Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do. That secret, more than any desire, is what has kept the Little Monster fed since you were a boy.
 
 ## The work of hiding {-}
 
@@ -18,13 +22,11 @@ He's on the couch beside his wife, and his phone lies face down on the cushion. 
 
 ![](images/illustrations/locked-door-phone-face-down.png){.illustration width=80%}
 
-There's nothing on the screen. He cleared it an hour ago, as he clears it every night. He runs the checklist in his head anyway. Every hiding place, twice.
+There's nothing on the screen. The tabs, the chat, the dating app he told himself he'd deleted. He cleared them an hour ago, as he does every night. He runs the checklist in his head anyway. Every hiding place, twice.
 
 She hands the phone back and says it's nearly ten.
 
 Nothing happened, and nobody was caught. But for one minute he was a guard on watch in his own living room. He stands guard twenty times a day. He's done it for fifteen years, and he no longer notices it's work.
-
-![](images/illustrations/locked-door-sentry.png){.illustration width=80%}
 
 ## What the secret does {-}
 
@@ -46,15 +48,15 @@ Paul, the apostle, wrote a line about that to the Christians in the city of Ephe
 
 Carry it into the light one piece at a time, and it shrinks.
 
-Doug Weiss is an American therapist who was stuck in this habit as a young man. His rule fits in one sentence: "Masturbation is a secret and as long as it stays a secret, you will probably not get better." His own freedom began the day he told his roommate at school. In his words, "from that moment on, it started to break off my life."
+Doug Weiss is an American therapist who was stuck in this habit as a young man. His rule fits in one sentence: "Masturbation is a secret and as long as it stays a secret, you will probably not get better." He says his own way out began the day he told his roommate at school.
 
 ## Who needs to know {-}
 
 So who has to know? Fewer people than you fear, and not before your No.
 
-**Today, the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. You can't hide it from him anyway. If you don't pray, say the plain facts aloud in an empty room. Notice how much smaller they sound.
+**Today, tell the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. You can't hide it from him anyway, and you don't come to him to earn forgiveness. The Bible says that was paid for already. If you don't pray, say the plain facts aloud in an empty room. Notice how much smaller they sound.
 
-**After you've said your No, one friend.** That's the one No, said out loud at the final step. You don't have to tell anyone before then. If a man already knows, keep him. The friend you tell afterward should hear it from a free man who's finished with a secret. Not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
+**After you've said your No, one friend.** Your No is the one plain No, said out loud, that this whole book builds to. You don't have to tell anyone before then. If a man already knows, keep him. The friend you tell afterward should hear it from a free man who's finished with a secret. Not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
 
 ![](images/illustrations/tell-one-man.png){.illustration width=80%}
 
@@ -64,13 +66,11 @@ Know what you're asking him for. You're not hiring a guard. A friend who only po
 
 ## Do I have to tell my wife? {-}
 
-A marriage is better with no locked rooms. So yes, after you've said your No, within weeks, not years. She may already half know.
+This is the hardest part of the book, and you won't do it tonight or alone. A marriage is better with no locked rooms. So yes, after you've said your No, within weeks, not years. She may already half know. And if she asks you straight out before then, don't lie.
 
 Be clear what this is to her. To you it felt like a private habit. To her it may be a betrayal, and she's entitled to call it that. That hurt is real, and hurt can heal. So tell her for her sake. If you only want to unload your guilt on her so you feel lighter, you're using her again.
 
-Tell her once, and tell her whole. What it was, for how long, and whether there was porn or another woman. Don't make her drag it out of you a piece at a time, for six months. Spare her the details unless she asks, and answer what she asks.
-
-![](images/illustrations/secret-tell-her-whole.png){.illustration width=80%}
+Tell her once, and tell her whole. What it was, for how long, and whether it went past the screen: chats, apps, paid sex, another woman. Don't make her drag it out of you a piece at a time, for six months. Spare her the details unless she asks, and answer what she asks.
 
 Never bring it as a prize. Say something like this. "I've hidden this from you for years. I've stopped, and I'll tell you if that ever changes."
 

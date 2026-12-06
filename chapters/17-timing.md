@@ -2,35 +2,39 @@
 
 *Not this week. When things calm down.*
 
+<!-- 2026-12-06 five-star run: Round 1. Drawing timing-calendar-later cut (two in a row). Widening: the app, the late-night scrolling, the second look. The numbered questions now spoken prose. 'The farmer stands' (owner for 'He'). The Little Monster named in the 'not tonight' scene; the Liar's second line spoken ('It goes'). Cut the repeat 'Whatever you do, don't say not now, later'. 'walks straight through' now 'gets through it'. -->
+
+<!-- 2026-12-06 five-star run: Round 2 (final). Opening repeat cut ('So by the Liar's math'); closing repeat in No date to pick cut ('You've carried this thing a long time...'). 'the pest' now 'the Little Monster'. The hard week now named as the week the Little Monster bangs loudest. -->
+
 The Liar's line has one clever twist.
 
 When life is hard, it's the wrong time to stop, because you think you need it. When life is calm, there's no hurry, because things aren't so bad. One or the other is always true. So the right week never comes.
 
-So by the Liar's math, every week is a fine week to keep the habit.
-
-![](images/illustrations/timing-calendar-later.png){.illustration width=80%}
+Every week is a fine week to keep the habit, the app, the late-night scrolling and the second look.
 
 The book of Ecclesiastes, in the Bible, has a line for the farmer who waits for perfect weather. "He who observes the wind won't sow; and he who regards the clouds won't reap." To sow is to plant. To reap is to harvest.
 
-He stands at the edge of his field every morning, looking at the sky. There's always a cloud somewhere. He never plants.
+The farmer stands at the edge of his field every morning, looking at the sky. There's always a cloud somewhere. He never plants.
 
 ![](images/illustrations/timing-watching-the-clouds.png){.illustration width=80%}
 
 ## Three questions about when {-}
 
-1. When you started, did you decide to keep going for life? Of course not.
-2. Are you going to keep it up until you die? At sixty? At seventy-five? Of course not.
-3. Then when will you stop?
+When you started, did you decide to keep going for life? Of course not.
 
-You've been asking that third question since the day you found you couldn't leave it alone. The answer was always some better week.
+Are you going to keep it up until you die? At sixty? At seventy-five? Of course not.
+
+Then when will you stop?
+
+You've been asking that last question since the day you found you couldn't leave it alone. The answer was always some better week.
 
 Stopping won't be easier next year. It'll be the same job, and you'll have paid another year for it. Don't count on waking up one morning to find you've simply lost interest.
 
 ## "Not tonight, anyway" {-}
 
-The Liar has a second line, and it sounds like a win. *Not tonight, anyway.*
+The Liar has a second line, and it sounds like a win. It goes, "Not tonight, anyway."
 
-Some night while you read this book, the banging may start and you won't go up. Nobody forced you. Don't call that night a win. Listen to the words. Not tonight.
+Some night while you read this book, the Little Monster may start banging and you won't go up. Nobody forced you. Don't call that night a win. Listen to the words. Not tonight.
 
 A door-to-door salesman hears "no" and crosses your house off his list. He hears "not today" and writes down when to come back. To him, "not today" is almost as good as a yes.
 
@@ -42,15 +46,11 @@ Don't try to answer it yet. One plain No, said out loud at the final step, close
 
 So this book doesn't ask you to pick a good week. You stop at the final step, whatever kind of week that turns out to be. Don't stall on the way there, either. Reading slowly to put it off is the same lie.
 
-Until then, no vow and no count. Keep watching who carries the plate up to the pest, and why.
-
-Whatever you do, don't say "not now, later" and put the book in a drawer. That's the Liar winning, with your bookmark in it.
-
-You've carried this thing a long time. Let it end at the final step, not at some better week.
+Until then, no vow and no count. Keep watching who carries the plate up to the Little Monster, and why.
 
 ## See the weeks coming {-}
 
-Do one thing now. Name the hardest week you can see coming after you finish the book. You don't have to wait it out. You only need to see it coming. A man who expects the hard week, and knows he's missing nothing in it, walks straight through.
+Do one thing now. Name the hardest week you can see coming after you finish the book. That's the week the Little Monster will bang the loudest. You don't have to wait it out. You only need to see it coming. A man who sees the hard week coming, and knows he's missing nothing in it, gets through it.
 
 "Fine," you say. "But it'll be harder for me."
 
