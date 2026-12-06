@@ -18,6 +18,8 @@ You knew.
 
 Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do, and the Little Monster has eaten behind that lock ever since.
 
+![](images/illustrations/liar-says-nobody-can-know.png){.illustration width=80%}
+
 ## The work of hiding {-}
 
 The locked door has a cost, even on an ordinary evening.

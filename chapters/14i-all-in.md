@@ -8,6 +8,8 @@
 
 You may be hearing this whole book that way. The Liar takes a way out and reads it to you as a list of losses. So check his list. Most of what's on it you never had. Then see what's on offer instead.
 
+![](images/illustrations/liar-says-list-of-cant-haves.png){.illustration width=80%}
+
 ## Forty books, one chapter each {-}
 
 A man who's slept with forty women thinks he knows a great deal about women. He's read the first chapter of forty books.

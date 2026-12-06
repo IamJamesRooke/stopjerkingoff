@@ -44,6 +44,8 @@ A man who quit by gritting his teeth is often the harshest judge of the men stil
 
 You don't need that. You gave up nothing, and you know it. If a voice asks, "Who are you to talk?", that's the Liar. Go anyway.
 
+![](images/illustrations/liar-says-who-are-you-to-talk.png){.illustration width=80%}
+
 Paul wrote about a man caught in some fault. The people around him were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
 
 So don't lead with the verdict. Don't call a married man a cheat. Don't tell a teenager he's filthy. Both already say worse to themselves, every time the screen goes dark.

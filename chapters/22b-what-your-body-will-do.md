@@ -36,6 +36,8 @@ Watch what the Liar just did. For years he told the man he wanted it too much to
 
 The check can't even tell the man anything. If his body answers, the Liar says, "Good. And now that you've started, why stop?" If it doesn't, the man panics and goes hunting for something stronger. The Little Monster gets fed either way.
 
+![](images/illustrations/liar-says-better-check.png){.illustration width=80%}
+
 That isn't a check. It's the habit in a lab coat.
 
 ## What's really happening {-}

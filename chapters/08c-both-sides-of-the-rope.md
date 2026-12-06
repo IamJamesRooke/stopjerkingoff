@@ -16,6 +16,8 @@ You picture a tug-of-war, two teams hauling on one rope. One team is fear. "It's
 
 Who told you that second team was pleasure? The Liar did, and you took his word for it.
 
+![](images/illustrations/liar-says-half-of-me-loves-it.png){.illustration width=80%}
+
 A few seconds of it feels like pleasure. Much of that is the Little Monster going quiet. And the wanting that sends you up the stairs isn't pleasure at all. A good part of it is fear: of the evening without it, the bad day without it, the life without it. Mostly, you don't enjoy the habit. You feel the itch when it's missing.
 
 A man who never started still has empty evenings and bad days. But he doesn't have this itch on top of them. The habit doesn't soothe that itch. It makes it. Check it yourself. In the minutes before you climb the stairs, are you calm, or itchy?

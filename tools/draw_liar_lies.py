@@ -177,6 +177,181 @@ def liar_says_the_screen_is_your_share(OUT):
     s+=say(24,44,"The screen is my share.",230,200)
     save(OUT,"liar-says-the-screen-is-your-share",s)
 
+# ---- batch 2 ----
+@d
+def liar_says_list_of_cant_haves(OUT):
+    # All In: he unrolls a long scroll of losses down to the grass, sulking
+    s=grass(floor(head(W,H,"#FFE0B5")),"#B5D98A")
+    s+=house(face="blank",win="#FFF3B0")
+    hx,hy=hand(220,410,1.3)
+    s+=f'<path d="M{hx-6},{hy-6} L{hx+34},{hy-6} L{hx+40},400 L{hx+90},404 L{hx+92},412 L{hx-2},412 Z" fill="#fff" stroke-width="3.5"/>'
+    s+="".join(f'<path d="M{hx+4},{y} l22,0" stroke="#8C8C8C" stroke-width="2.5"/><path d="M{hx+0},{y-4} l4,6 M{hx+4},{y-4} l-4,6" stroke="#FF3B30" stroke-width="2"/>' for y in range(int(hy+10),396,16))
+    s+=soy(220,410,1.3,"sulk","point",crumb=True)
+    s+=say(20,36,"So all I get is a list\nof things I can't have.",210,200)
+    save(OUT,"liar-says-list-of-cant-haves",s)
+
+@d
+def liar_says_nobody_can_know(OUT):
+    # A Secret Habit: night, finger to his lips under the window
+    s=grass(floor(head(W,H,"#1F2A5A"),"#fff"),"#3D5A4C")+moon(380,56,16)+stars([(70,60),(300,36),(620,80)])
+    s+=house(face="flat",win="#BFE3FF",cid="nk")
+    s+='<rect x="600" y="300" width="40" height="34" rx="4" fill="#FFD23F"/><path d="M608,300 L608,284 Q620,268 632,284 L632,300" fill="none" stroke-width="5"/>'
+    s+=soy(230,410,1.35,"smug","cup",crumb=True)
+    s+=say(30,40,"Nobody can ever know.",220,196)
+    save(OUT,"liar-says-nobody-can-know",s)
+
+@d
+def liar_says_not_tonight_anyway(OUT):
+    # Timing: a door-to-door salesman with a briefcase, happy to hear "not tonight"
+    s=grass(floor(head(W,H,"#FFB38A")),"#B5D98A")+sun(380,60,18)
+    s+=house(face="blank",win="#FFF3B0")
+    tie='<path d="M-4,-80 L4,-80 L8,-56 L0,-46 L-8,-56 Z" fill="#6BCB77" stroke-width="2.5"/>'
+    s+='<rect x="80" y="352" width="70" height="52" rx="6" fill="#8C5A2B"/><path d="M102,352 L102,340 L128,340 L128,352" fill="none" stroke-width="4"/><line x1="80" y1="372" x2="150" y2="372" stroke-width="3"/>'
+    s+=soy(240,410,1.3,"smug","thumb",crumb=True,extra=tie)
+    s+=say(30,40,"Not tonight, anyway.",230,196)
+    save(OUT,"liar-says-not-tonight-anyway",s)
+
+@d
+def liar_says_built_this_way(OUT):
+    # Will It Be Harder for Me?: he points at a blueprint of a man, as if the habit came factory-fitted
+    s=grass(floor(head(W,H,"#C9E7A7")),"#9BC77A")
+    s+='<path d="M440,400 L470,160 M600,400 L570,160 M520,400 L520,170" stroke="#9C6B3C" stroke-width="6"/>'
+    s+='<rect x="410" y="120" width="220" height="190" fill="#2F6BFF" stroke-width="4"/>'
+    s+='<g stroke="#fff" stroke-width="3" fill="none"><circle cx="520" cy="170" r="22"/><path d="M500,192 L494,260 L546,260 L540,192 Z M494,214 L470,244 M546,214 L570,244 M506,260 L502,296 M534,260 L538,296"/><path d="M424,134 l20,0 M424,134 l0,20 M616,296 l-20,0 M616,296 l0,-20" stroke-dasharray="4 4"/></g>'
+    s+=soy(250,410,1.3,"smug","point",crumb=True)
+    s+=say(30,40,"I'm just built\nthis way.",240,196)
+    save(OUT,"liar-says-built-this-way",s)
+
+@d
+def liar_says_cant_be_that_simple(OUT):
+    # The Easy Way to Stop: hands on hips beside a huge tangled knot he'd rather you untie
+    s=grass(floor(head(W,H,"#9AD0FF")))+sun(600,60,22)
+    import math
+    pts=[(500+90*math.cos(t*0.7)*math.sin(t*0.31)+20*math.sin(t*2.3), 280+80*math.sin(t*0.53)*math.cos(t*0.21)+16*math.cos(t*1.9)) for t in [i*0.35 for i in range(120)]]
+    s+='<path d="M'+" L".join(f"{x:.0f},{y:.0f}" for x,y in pts)+'" fill="none" stroke="#FF8C42" stroke-width="6" stroke-linejoin="round"/>'
+    s+='<path d="M'+" L".join(f"{x:.0f},{y:.0f}" for x,y in pts)+'" fill="none" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>'
+    s+=soy(220,410,1.35,"smug","hips",crumb=True)
+    s+=say(30,40,"It can't be\nthat simple.",216,194)
+    save(OUT,"liar-says-cant-be-that-simple",s)
+
+@d
+def liar_says_banging_never_stops(OUT):
+    # The First Weeks: he cups his mouth up at the house while the pet bangs in the little upstairs window
+    s=grass(floor(head(W,H,"#C3A6FF")),"#9C88D8")
+    s+=house(face="flat",win="#FFF3B0",cid="bn")
+    s+='<path d="M440,110 L560,30 L680,110 Z" fill="#B0563A"/><rect x="520" y="54" width="80" height="50" fill="#FFF3B0"/>'
+    s+='<defs><clipPath id="bnw"><rect x="520" y="54" width="80" height="50"/></clipPath></defs><g clip-path="url(#bnw)">'+monster(560,104,"bang",0.75,stink=False)+'</g><rect x="520" y="54" width="80" height="50" fill="none"/>'
+    s+='<path d="M610,62 l14,-8 M612,80 l16,0 M510,62 l-14,-8 M508,80 l-16,0" stroke-width="3.5"/>'
+    s+=soy(220,410,1.3,"gape","cup",crumb=True)
+    s+=say(24,36,"What if the banging\nnever stops?",214,196)
+    save(OUT,"liar-says-banging-never-stops",s)
+
+@d
+def liar_says_keep_a_way_back(OUT):
+    # Should I Avoid Temptation?: he props a ladder up to the window, just in case
+    s=grass(floor(head(W,H,"#9AD0FF")))+sun(380,56,18)
+    s+=house(face="blank",win="#FFF3B0",cid="kw")
+    s+='<g stroke-width="5"><line x1="330" y1="408" x2="486" y2="246"/><line x1="370" y1="408" x2="520" y2="252"/>'+"".join(f'<line x1="{330+156*t:.0f}" y1="{408-162*t:.0f}" x2="{370+150*t:.0f}" y2="{408-156*t:.0f}"/>' for t in [0.15,0.32,0.49,0.66,0.83])+'</g>'
+    s+=soy(220,410,1.3,"smug","point",crumb=True)
+    s+=say(24,36,"Keep a way back,\njust in case.",210,196)
+    save(OUT,"liar-says-keep-a-way-back",s)
+
+@d
+def liar_says_my_own_business(OUT):
+    # Fit for Service: hands in pockets, whistling, as the man in uniform sits at the window off duty
+    s=grass(floor(head(W,H,"#FFF3B0")),"#B5D98A")
+    s+=house(face="blank",shirt="#5B7F3A",win="#BFE3FF",cid="mb")
+    s+='<path d="M541,166 Q555,138 569,166 Z" fill="#5B7F3A" stroke-width="3"/>'
+    s+=soy(230,410,1.3,"smug","pockets",crumb=True)
+    s+='<path d="M268,232 l12,-6 M272,244 l14,0" stroke-width="3"/><path d="M300,214 q4,-12 10,-4 l0,-14" stroke-width="3" fill="none"/><circle cx="300" cy="216" r="4" fill="#141414"/>'
+    s+=say(24,36,"It's my own business\nwhat I do alone.",220,196)
+    save(OUT,"liar-says-my-own-business",s)
+
+@d
+def liar_says_takes_courage(OUT):
+    # Not Drinking Bleach: he dangles a hero's medal at the window, as if stopping needed one
+    s=grass(floor(head(W,H,"#FFD6A5")),"#B5D98A")
+    s+=house(face="flat",win="#FFF3B0",cid="tc")
+    hx,hy=hand(230,410,1.3)
+    s+=f'<path d="M{hx-4},{hy+2} L{hx+8},{hy+44} L{hx+26},{hy+44} L{hx+12},{hy+2} Z" fill="#FF3B30" stroke-width="2.5"/><circle cx="{hx+17}" cy="{hy+62}" r="20" fill="#FFD23F" stroke-width="3.5"/><path d="M{hx+17},{hy+50} l4,8 l9,1 l-7,6 l2,9 l-8,-5 l-8,5 l2,-9 l-7,-6 l9,-1 Z" fill="#fff" stroke-width="2"/>'
+    s+=soy(230,410,1.3,"smug","point",crumb=True)
+    s+=say(24,36,"Stopping takes\ncourage.",220,196)
+    save(OUT,"liar-says-takes-courage",s)
+
+@d
+def liar_says_one_now_and_then(OUT):
+    # Let It Ring: he holds up a ringing old telephone to the window
+    s=grass(floor(head(W,H,"#FF8FB1")),"#E07AA0")
+    s+=house(face="blank",win="#FFF3B0",cid="rg")
+    hx,hy=hand(220,410,1.3)
+    s+=f'<path d="M{hx-8},{hy-6} L{hx+52},{hy-6} L{hx+46},{hy-40} L{hx-2},{hy-40} Z" fill="#FF3B30" stroke-width="3.5"/><path d="M{hx-10},{hy-44} Q{hx+22},{hy-64} {hx+54},{hy-44} L{hx+48},{hy-36} Q{hx+22},{hy-50} {hx-4},{hy-36} Z" fill="#141414"/><circle cx="{hx+22}" cy="{hy-22}" r="9" fill="#fff" stroke-width="2.5"/>'
+    s+=f'<path d="M{hx+64},{hy-58} l12,-10 M{hx+70},{hy-36} l16,-2 M{hx-20},{hy-58} l-12,-10 M{hx-26},{hy-36} l-16,-2" stroke-width="4"/>'
+    s+=soy(220,410,1.3,"smug","point",crumb=True)
+    s+=say(20,30,"One now and then\nwon't hurt.",200,190)
+    save(OUT,"liar-says-one-now-and-then",s)
+
+@d
+def liar_says_better_check(OUT):
+    # What Your Body Will Do: a fake doctor with a stethoscope and clipboard
+    s=grass(floor(head(W,H,"#BFE3FF")),"#7FD8BE")
+    s+=house(face="squeeze",win="#FFF3B0",cid="bc")
+    coat='<path d="M-44,-46 Q-46,-60 -40,-74 L-12,-82 L0,-50 L12,-82 L40,-74 Q46,-60 44,-46 L30,-30 L-30,-30 Z" fill="#fff" stroke-width="3"/>'
+    s+=soy(230,410,1.3,"smug","file",crumb=True,extra=stetho(0,-120))
+    s+=say(24,36,"Better check it\nstill works.",220,196)
+    save(OUT,"liar-says-better-check",s)
+
+@d
+def liar_says_who_are_you_to_talk(OUT):
+    # Help Those on the Sinking Ship: a man walks a life ring toward the ship; the Liar heckles from behind
+    s=floor(head(W,H,"#BFE3FF"))
+    s+='<rect x="380" y="330" width="300" height="80" fill="#4FA3E0" stroke="none"/><path d="M380,330 q20,-8 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0" fill="none" stroke-width="3"/>'
+    s+='<g transform="rotate(14 560 300)"><path d="M470,300 L650,300 L630,350 L490,350 Z" fill="#8C5A2B"/><rect x="520" y="250" width="70" height="50" fill="#fff"/><rect x="545" y="216" width="18" height="34" fill="#FF3B30"/></g>'
+    s+=''.join(scaled(man(0,0,"squeeze","#8C8C96"),x,y,0.3) for x,y in [(520,258),(570,272)])
+    s+='<rect x="30" y="384" width="350" height="26" fill="#C9A27A" stroke="none"/>'
+    s+=standing(330,"flat","#2F6BFF",y=200,spread=16).replace('<g','<g')
+    s+=f'<circle cx="368" cy="270" r="22" fill="none" stroke="#FF3B30" stroke-width="12"/><circle cx="368" cy="270" r="28" fill="none" stroke-width="2"/><circle cx="368" cy="270" r="16" fill="none" stroke-width="2"/>'
+    s+=soy(130,410,1.2,"smug","point",crumb=True)
+    s+=say(20,40,"Who are you\nto talk?",130,206)
+    save(OUT,"liar-says-who-are-you-to-talk",s)
+
+@d
+def liar_says_whole_lifetime(OUT):
+    # Now: he's still in the yard shouting at an open window, but the couple inside are laughing and not listening
+    s=grass(floor(head(W,H,"#FFE0B5")),"#B5D98A")+sun(380,56,18)
+    s+='<path d="M400,410 L400,110 L680,110 L680,410 Z" fill="#FFF6E5" stroke="none"/><line x1="400" y1="110" x2="400" y2="410"/><line x1="400" y1="110" x2="680" y2="110"/>'
+    s+='<defs><clipPath id="wl"><rect x="430" y="150" width="220" height="120"/></clipPath></defs><rect x="430" y="150" width="220" height="120" fill="#FFF3B0"/>'
+    s+='<g clip-path="url(#wl)">'+scaled(man(0,0,"happy","#2F6BFF"),500,196,0.6)+scaled(woman(0,0,"#FF8FB1",face="happy"),584,196,0.6)+'</g><rect x="430" y="150" width="220" height="120" fill="none"/><line x1="420" y1="270" x2="660" y2="270" stroke-width="8"/>'
+    s+='<path d="M430,150 L400,140 L400,282 L430,270 Z" fill="#BFE3FF"/><path d="M650,150 L680,140 L680,282 L650,270 Z" fill="#BFE3FF"/>'
+    s+='<path d="M528,150 q6,-14 14,-6 M548,140 q8,-10 14,0" stroke-width="3"/>'
+    s+=soy(200,410,1.25,"gape","cup",crumb=True)
+    s+=say(20,36,"How will I manage\na whole lifetime?",196,202)
+    save(OUT,"liar-says-whole-lifetime",s)
+
+@d
+def liar_says_just_tonight(OUT):
+    # A City Without Walls: he holds up one finger beside a wall full of gaps
+    s=grass(floor(head(W,H,"#1F2A5A"),"#fff"),"#3D5A4C")+moon(330,56,16)+stars([(80,60),(250,40),(620,50)])
+    for r in range(8):
+        for c in range(6):
+            x=420+c*44+(22 if r%2 else 0); y=380-r*30
+            if (r,c) in [(3,2),(4,2),(4,3),(5,1),(5,2),(5,3),(6,2),(7,1),(7,2),(7,3),(7,4),(6,4)] or x>660: continue
+            s+=f'<rect x="{x}" y="{y}" width="44" height="30" fill="#C97B5A" stroke-width="3"/>'
+    s+=''.join(f'<rect x="{x}" y="{y}" width="30" height="20" fill="#C97B5A" stroke-width="3" transform="rotate({a} {x+15} {y+10})"/>' for x,y,a in [(380,388,-12),(350,392,20),(400,370,8)])
+    s+=soy(220,410,1.3,"smug","point",crumb=True,hat='<path d="M76,-90 L78,-116" stroke="#141414" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M76,-90 L78,-116" stroke="'+DUST+'" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>')
+    s+=say(30,40,"Just tonight.",200,196)
+    save(OUT,"liar-says-just-tonight",s)
+
+@d
+def liar_says_half_of_me_loves_it(OUT):
+    # Both Sides of the Rope: tug of war through the window, the Liar on one end grinning
+    s=grass(floor(head(W,H,"#9AD0FF")))+sun(380,56,18)
+    s+=house(face="squeeze",win="#FFF3B0",cid="hr")
+    hx,hy=hand(220,410,1.3)
+    s+=f'<path d="M{hx},{hy} Q{(hx+555)/2},{hy+30} 555,232" fill="none" stroke="#C9A27A" stroke-width="9"/><path d="M{hx},{hy} Q{(hx+555)/2},{hy+30} 555,232" fill="none" stroke-width="1.5" stroke-dasharray="6 6"/>'
+    s+=soy(220,410,1.3,"smug","point",crumb=True)
+    s+=say(24,36,"Half of me\nloves it.",210,196)
+    save(OUT,"liar-says-half-of-me-loves-it",s)
+
 if __name__=="__main__":
     only=sys.argv[2:]
     for k,f in D.items():

@@ -6,6 +6,8 @@
 
 You're not only being set free from something. You're being set free for something.
 
+![](images/illustrations/liar-says-my-own-business.png){.illustration width=80%}
+
 <!-- 2026-12-06 five-star run: the range widened ('a screen, a swipe or a second look'); the you/he slide in 'Off the field' now stays on one man; 'twenty minutes' (the book says it's never ten minutes) now 'a couple of hours', with the Little Monster going quiet; a turn of good news after 'You did'; the altar paragraph untangled (the habit is the Little Monster's dinner, you stop carrying it up; 'costs you nothing' now 'nothing you'll miss'); 'pests order' drawing cut; 'Sober first' trimmed to the soldier; Isaiah 6:8 quoted whole in WEB ('Whom shall I send, and who will go for us?'), seraph sentence split, 'didn't hesitate' (not in the verse) now 'answered'. -->
 
 <!-- 2026-12-06 five-star run, round 2: 'Sober first' heading and its soldier lines cut (third telling of 'settled once'); the grit line now closes the altar section; 'it's easy' now 'it's no fight' (no promise a tempter can quote back on a bad Tuesday); 'Off the field' man given a wife and kids; the spent-man sentence split; 'But Paul' (Paul isn't the martyr); 'The seraph touched' (one owner for 'he'). -->

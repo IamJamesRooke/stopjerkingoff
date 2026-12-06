@@ -64,6 +64,8 @@ And the man who used to lie in bed at two in the morning, scrolling in the dark?
 
 And the Liar? He's still out in the yard, throwing his voice up at an open window. He'll have a new line tomorrow. Let him. Nobody in this house has to carry a plate, and you know whose lips are moving.
 
+![](images/illustrations/liar-says-whole-lifetime.png){.illustration width=80%}
+
 ## A blessing {-}
 
 Here is an old blessing from the Bible, the one the priests of Israel spoke over the people. If you don't believe, take it as a stranger wishing you well with his whole heart.

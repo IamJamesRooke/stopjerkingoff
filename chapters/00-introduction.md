@@ -122,6 +122,8 @@ That's why trying harder never worked. Most methods take the pest for a dragon. 
 
 This book hands you no sword. It catches the Liar's lips moving, one lie at a time, until you see the Little Monster has nothing you want. A man who sees that doesn't need willpower. It takes no willpower to walk past a bowl of dog food. That man just stops carrying dinner up the stairs.
 
+![](images/illustrations/intro-walk-past-the-dog-food.png){.illustration width=80%}
+
 Save your grit for something that deserves it. There are things to build and children to raise. This is a pest in a back room. Throw him out, and go build something.
 
 ## While you read {-}
@@ -135,6 +137,8 @@ Until then, two rules.
 **First, don't try to quit.** Make no vows. Start no streaks. Don't cut down. You've done all that before, and here you are. You'll quit once, for good, when you see he has nothing you want. So call off the war.
 
 You don't have to fight him while you read. When he bangs and you go up, go up with your eyes open. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it, and don't call it a reward. You're waiting on a dirty, sulking little freeloader, and he's treating you like his slave. And listen for the sentence that sent you up the stairs. Whose voice was that?
+
+![](images/illustrations/intro-up-the-stairs-eyes-open.png){.illustration width=80%}
 
 That's not an order. One thing can't wait, though. Anything that hurts another person stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law.
 

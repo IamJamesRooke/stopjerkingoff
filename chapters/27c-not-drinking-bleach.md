@@ -50,6 +50,8 @@ Try a few bargains of our own, in a forum member's voice.
 
 Swap the glass for the second look, and the lines don't change. Neither does who wrote them: the Liar. He's the one who says it takes courage, too. A man who thinks he has to be a hero can always find a reason he isn't one tonight.
 
+![](images/illustrations/liar-says-takes-courage.png){.illustration width=80%}
+
 The joke isn't on the men. Every one of them is trying. It's on the idea that this takes heroics.
 
 You're smiling because you can see what those men can't. Nobody needs courage, a counter or a monthly challenge to keep from drinking bleach. A man only has to look at what's in the glass. After that, not drinking it isn't an achievement. It's just what any man does once he's seen it.
