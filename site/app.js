@@ -220,7 +220,7 @@
   var viewer = null;
   function openDrawing(img) {
     var src = img.currentSrc || img.src;
-    var full = src.replace(/\.webp(\?.*)?$/, ".png");  // the full-size original
+    var full = src.replace(/\.webp(\?.*)?$/, ".full.webp");  // full size, square corners (tools/webperf.py)
     if (!viewer) {
       viewer = document.createElement("div");
       viewer.className = "drawing-viewer";
