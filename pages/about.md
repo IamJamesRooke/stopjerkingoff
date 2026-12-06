@@ -4,7 +4,7 @@ This page is a plain summary of the book, for readers, librarians, counselors, s
 
 ## Summary {-}
 
-*The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good* is a self-help book for adult men who want to stop compulsive pornography use and masturbation, and to stop letting sexual impulses drive their decisions about relationships. It is a recovery book. It contains no explicit or sexual material.
+*The Liar and the Little Monster: The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It* is a self-help book for adult men who want to stop compulsive pornography use and masturbation, and to stop letting sexual impulses drive their decisions about relationships. It is a recovery book. It contains no explicit or sexual material.
 
 The book uses a cognitive approach, in the tradition of Allen Carr's *Easy Way to Stop Smoking*. Instead of relying on willpower, it examines the beliefs that make the habit feel rewarding, such as the idea that it relieves stress, helps with sleep or is harmless. Once the reader sees through those beliefs, stopping is meant to feel like relief rather than loss.
 
