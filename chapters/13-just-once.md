@@ -2,6 +2,12 @@
 
 *Just once. Then he'll leave me alone.*
 
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 1. The telephone no longer tied to 'once you've said your No'; widened (the match you don't even like, the last scroll); 'JUST ONCE DOES NOT EXIST' now followed by 'There's only a chain'; the poisoned cookie and its drawing cut (parked; a fourth picture); 'Now back to your own phone' replaces 'put your own caller in her pursuer's place'; flatness line and last line made plain. The de Becker line stays: verified verbatim (note above). Log: /mnt/project-files/editorial/rest-of-book/bB-ch28-31/CHANGES.md. -->
+
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 3 (final). Last line no longer treats a 'just once' as real or as something that slips past (core line: just once does not exist); it now points to the first link of the chain, made before any decision, and says you'll see it coming. -->
+
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 2. 'and then he stops' now 'in time he stops' (the pest bangs a while); last line no longer says 'One once' aloud and ends calmer ('the easiest one to miss'). -->
+
 A woman has a pursuer who won't stop calling. She ignores thirty messages. Then, worn out, she calls him back, only to tell him to leave her alone.
 
 She thinks she's ended it. Now listen to what he hears.
@@ -20,7 +26,7 @@ That picture comes from Gavin de Becker, an American security specialist. He spe
 
 You have a pursuer of your own.
 
-Upstairs the Little Monster bangs on the floor. Now give him a telephone, the way he'll use it once you've said your No. He can't say a word into it. All he can do is make yours ring, and he won't accept a No. Every urge is one more call.
+Upstairs the Little Monster bangs on the floor. Now hand him a telephone. He can't say a word into it. All he can do is make yours ring, and he won't accept a No. Every urge is one more call.
 
 ![](images/illustrations/negotiate-let-the-caller-call.png){.illustration width=80%}
 
@@ -48,27 +54,23 @@ If that's your story, it's no verdict on you. It's how the lie works on every ma
 
 If the Little Monster is still hungry, answering buys a few minutes of quiet. It also teaches the caller how many times to ring.
 
-If the pest has long since gone quiet, there's no itch to relieve. The man gets a few seconds, then ten flat minutes, and feels like a fool. The flatness feels like proof that he's safe.
+If the pest has long since gone quiet, there's no itch to relieve. The man gets a few seconds, then ten flat minutes, and feels like a fool. He thinks, "See? Nothing to it. I'm safe."
 
-It isn't. Soon enough the pull for another one arrives. The man woke the caller, and now the phone is ringing again.
+He isn't. Soon enough the pull for another one arrives. The man woke the caller, and now the phone is ringing again.
 
 ## The only size it sells {-}
 
 If answering buys so little, why does anyone answer? Because of what you hear while it rings. The talking is the Liar's. The Liar talks in your own voice. "Go on, pick up. Just this once." The pitch doesn't change.
 
-The pitch is always about one special time. The one after a week away on business. The one after the fight. The one you've "earned".
+The pitch is always about one special time. The one after a week away on business. The one after the fight. The one text to a match you don't even like. The one last scroll before bed. The one you've "earned".
 
 Notice what the Liar never says. "Go back to doing this every night for another twenty years." No man would take that deal. So he offers one night, because one night is the only size he can sell. He's been selling the same night for twenty years.
 
-Get this fixed in your mind. **JUST ONCE DOES NOT EXIST.** It's a chain, and each link is made by the one before.
+Get this fixed in your mind. **JUST ONCE DOES NOT EXIST.** There's only a chain, and each link is made by the one before.
 
 ![](images/illustrations/just-once-the-chain.png){.illustration width=80%}
 
 So never picture the single, harmless time. See the whole chain. Thousands of secret nights, and the flat ten minutes after every one. A secret carried into every room you walk into.
-
-A man who got out called porn "just a poisoned cookie." It looks like a treat, and it's poison. Just once is the same cookie. You know it's poisoned. There's nothing to fight. You just don't eat it.
-
-![](images/illustrations/just-once-poisoned-cookie.png){.illustration width=80%}
 
 ## Four rules for a pursuer {-}
 
@@ -81,7 +83,7 @@ Put his one rule to work, and it comes to four things. They'll be yours too, on 
 
 The reasons go to God, or to the friend you tell. The No goes to the voice, and it carries none.
 
-Now put your own caller in her pursuer's place. The pet rings. The Liar does the arguing, in your voice. "Only this week" is your door left open an inch. You don't have to win the argument, because there isn't one. A man debating whether tonight is an exception has already picked up the phone.
+Now back to your own phone. The Little Monster rings. The Liar does the arguing, in your voice. "Only this week" is your door left open an inch. You don't have to win the argument, because there isn't one. A man debating whether tonight is an exception has already picked up the phone.
 
 There's one difference between you and that woman, and it's all in your favor. Her pursuer may be dangerous, and if she's ever afraid of him, she goes to the police. Yours isn't dangerous. He's a pipsqueak. He has to stand on a chair to reach the telephone, and his only weapon is the ring.
 
@@ -91,13 +93,13 @@ Men don't go back because the itch is unbearable. The itch is bearable. Men go b
 
 The Bible puts it as a promise. James, a leader of the first Christians, wrote: "Be subject therefore to God. But resist the devil, and he will flee from you." Notice the order. First a man puts himself in God's hands. Then he resists, and to resist here is to stand, not to argue. The devil is the voice telling him to pick up. Leave that voice talking to nobody, and in time it gives up.
 
-The plain version needs no verse. A caller who's never answered has nothing to learn. He rings less and less, and then he stops.
+The plain version needs no verse. A caller who's never answered has nothing to learn. He rings less and less, and in time he stops.
 
 Until that day there's no vow, no counter and no test. When the Little Monster bangs, you're free to go up. One thing doesn't wait. Anything that hurts another person stops today.
 
 On that day, the No won't take grit. A No costs nothing when you don't want what's on the other side. You'll say it once.
 
-One "once" is over before you've decided anything, and it's the one that gets many men.
+Watch for one link in that chain, though. It gets made before you've decided anything at all. Once you know where to look, you'll see it coming.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Just once. Then he'll leave me alone.' Merges Do Not Negotiate and Just Once around the one picture, the caller. Adds James's heroin rule of 12-01 to the third pick-up (no hit to test whether he's cured). Parked: Owen, Luther, Job, 'One little look', Cain at the door, the three-things list, the moved-town line. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

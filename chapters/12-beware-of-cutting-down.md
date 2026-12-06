@@ -2,11 +2,15 @@
 
 *Never again is too much. Saturdays only.*
 
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 1. Widened ('only swiping, never meeting anyone'); the Thursday meeting; the Liar's Saturday line added where the repeated 'Meanwhile' paragraph was; opening-hours drawing cut; heroin paragraph kept as James's rule but without 'Nobody sensible... Everybody knows'; 'any man can use that half' and the permission paragraph untangled. Log: /mnt/project-files/editorial/rest-of-book/bB-ch28-31/CHANGES.md. -->
+
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 2. 'It never asks for less' softened to 'hardly ever' (an absolute nobody can check). -->
+
 Sooner or later almost every man in the trap sets himself a limit. It usually follows a failed attempt to stop outright. He cracks, and the next morning he draws up terms.
 
 "Saturdays only. Or only in the shower. Or only from my own head, with no screen. I can handle it in small doses. I'll keep it on a leash."
 
-You may be living on one of these deals now. "Only without porn" is a limit. So is "only the tame videos". So is "I'll look, but I won't touch myself".
+You may be living on one of these deals now. "Only without porn" is a limit. So is "only the tame videos". So is "only swiping, never meeting anyone". So is "I'll look, but I won't touch myself".
 
 It sounds like the grown-up option. The Liar's best lines always sound like good sense. This one keeps men chained for life.
 
@@ -15,16 +19,14 @@ It sounds like the grown-up option. The Liar's best lines always sound like good
 Three things happen to the man who sets one.
 
 - **He still feeds the Little Monster.** The pest eats every Saturday, so the itch never dies down.
-- **He waits all week.** Before the limit, he gave in when the urge came. Now Sunday to Friday is a corridor he has to walk down. The waiting is what wears on him. He snaps at his wife and kids and can't think why. He's a grown man counting the days until Saturday.
+- **He waits all week.** Before the limit, he gave in when the urge came. Now Sunday to Friday is a corridor he has to walk down. The waiting is what wears on him. He snaps at the people he loves and can't think why. He's a grown man in a Thursday meeting, counting the days until Saturday.
 - **Every time becomes special.** Before, most times were automatic. He barely noticed them. Now he's waited six days, and Saturday night feels like Christmas.
 
 Look hard at that third thing, the special Saturday. The whole trick is in it.
 
 The relief was never in the act. It's the itch ending. The longer the itch nags, the bigger the relief, and the surer he is that he's enjoying something. He's turned a dull routine into a treat by making himself suffer for it first.
 
-Meanwhile the feeding sets the schedule. All week the itch builds toward Saturday, and the Little Monster bangs louder the closer it gets.
-
-![](images/illustrations/cutting-down-opening-hours.png){.illustration width=80%}
+By Saturday night the voice under the window has his line ready: "You waited all week. You've earned this." He signs it, and up goes the plate.
 
 The man set out to shrink the habit. He's made it the center of his calendar.
 
@@ -40,13 +42,13 @@ So the limit doesn't hold up. Either there's something real in the habit or ther
 
 ## Willpower for life {-}
 
-A habit like this one, fed even a little, comes back asking for more. It never asks for less. So to hold the line at once a week, he has to push back against the pull every day until he dies.
+A habit like this one, fed even a little, comes back asking for more. It hardly ever asks for less. So to hold the line at once a week, he has to push back against the pull every day until he dies.
 
 **Cutting down means willpower for life.**
 
 Nobody has that kind of willpower to spare.
 
-Nobody sensible tells a man on heroin to keep it to weekends. Everybody knows how that ends. A man on heroin thinks he can take a little and manage it. The drug has never agreed to those terms, and neither has this one.
+A man on heroin thinks he can take a little and manage it. Ask anyone who has watched a man try. The drug has never agreed to those terms, and neither has this one.
 
 A limit is the habit with a schedule.
 
@@ -58,7 +60,7 @@ The same goes for every half-measure dressed up as progress. Stopping just short
 
 Paul, an early Christian leader who knew that inner fight well, wrote a line about this to the Christians in Rome. "But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
 
-Paul says two things. First, put on Jesus, like a coat. Second, make no provision for the flesh, and any man can use that half. The flesh is his word for appetite with nobody steering. In this book it has a face, the Little Monster. A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's the pest's plate, set aside every Saturday with his name on it.
+Paul says two things. First, put on Jesus, like a coat. Second, make no provision for the flesh. That half works for any man, believer or not. The flesh is his word for appetite with nobody steering. In this book it has a face, the Little Monster. A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's the pest's plate, set aside every Saturday with his name on it.
 
 Paul doesn't say to make a smaller provision. He says to make none.
 
@@ -72,7 +74,7 @@ That sounds harder than a limit. It's far easier. The man with a limit has to de
 
 There's no moderating this. That's a relief. You never have to do the math again.
 
-You don't have to cut it out tonight, and nobody's forcing you. For now, nobody's rationing you either. Only, if you've already stopped something, stay stopped. If the screen is gone, leave it gone. The pest is the hungry one. You're the grown man.
+Cutting it out is where you're headed. You don't have to get there tonight, and nobody's counting your portions. One rule, though. If you've already stopped something, stay stopped. If the screen is gone, leave it gone. The pest is the hungry one. You're the grown man.
 
 One bargain is left, and it sounds like the smallest of all.
 

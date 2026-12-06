@@ -4,7 +4,13 @@
 
 *If I can just hold out long enough, the wanting will stop.*
 
-Here's how quitting usually goes. A man picks a date, blocks the sites, grits his teeth and waits. Call it the Willpower Method. It's any way of quitting that leaves a man feeling he's sacrificed something.
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 3 (final). 'going back made perfect sense' now 'made sense to him. But he was running on false information' (no pardon to lift out). -->
+
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 1. Widened the opening (the dating app); app lines tightened; repeat after the cell wall, the cliff drawing, the 2003 study sentence and the anonymous forum line cut (forum point now in the narrator's voice); capitals line now 'seeing the night has nothing in it'; nails and limit hook softened. Log: /mnt/project-files/editorial/rest-of-book/bB-ch28-31/CHANGES.md. -->
+
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 2. Tank line now his feeling, not a claim about willpower science; 'whether you need to' (a loophole) now 'whether the night has anything in it'. -->
+
+Here's how quitting usually goes. A man picks a date, blocks the sites, deletes the dating app, grits his teeth and waits. Call it the Willpower Method. It's any way of quitting that leaves a man feeling he's sacrificed something.
 
 Its whole plan is that one sentence. Hold out long enough, and the wanting stops.
 
@@ -14,19 +20,17 @@ How long is long enough?
 
 Pass a driving test, and you know the moment you've passed. The examiner tells you. On the Willpower Method nobody tells you. So the man counts.
 
-Now there are phone apps that count the days for you. There are day counters and badges and ninety-day targets. A climbing number feels like proof.
+Now there's an app for it. It pings him every morning: Day 47! Badges! Then it asks for Day 48. A climbing number feels like proof.
 
-Look at what it measures. A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak can't forget the habit. He's keeping score.
+Look at what it measures. A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak can't forget the habit. He's keeping score. No shame in that. It was the best tool anyone handed him.
 
 And who counts days? A man scratching lines on a cell wall. The counter keeps you staring at that wall. Prisoners count days. Free men lose count.
 
 ![](images/illustrations/counter-cell-wall.png){.illustration width=80%}
 
-Whatever the number, the counter says the same thing: another day of doing without. A man doing without has already decided he's losing something.
-
 ## Back to zero {-}
 
-Then there's the reset. One slip on day sixty-one, and the screen says zero. Sixty-one days, gone! They aren't gone. The days happened. Only the number went blank, and a slip never sends a man back to zero.
+Then there's the reset. One slip on day sixty-one, and the app says zero. Sixty-one days, gone! They aren't gone. The days happened. Only the number went blank, and a slip never sends a man back to zero.
 
 So what does the man at zero do? Most often he thinks, "Well, it's ruined now." He wastes the whole weekend and starts counting again on Monday. The counter turned one bad night into three.
 
@@ -36,11 +40,9 @@ So what does the man at zero do? Most often he thinks, "Well, it's ruined now." 
 
 Watch the method at work. The man who quits by willpower doesn't start out thinking, "Wonderful! I never have to do this again!" He starts in dread. He texts a friend: "Pray for me. This month is going to be rough." Nothing wrong with the prayer. Listen to the forecast.
 
-![](images/illustrations/willpower-the-cliff.png){.illustration width=80%}
-
 He still believes the habit gave him something. So he feels robbed every night, and feeling robbed is a strain all by itself.
 
-Fighting wears him down. Every night he holds out by force, the tank runs lower for the next.
+Fighting wears him down. Every night he holds out by force, he feels the tank run a little lower.
 
 ![](images/illustrations/willpower-tank-runs-low.png){.illustration width=80%}
 
@@ -52,7 +54,7 @@ Three days ago he was listing every reason to stop. Now the reasons to start arr
 
 He gives in. Then he draws the obvious conclusion. He's weak.
 
-He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made perfect sense. He was running on false information. The Liar wrote it, the way he does for every man. The man signed it and carried the plate up to the Little Monster.
+He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made sense to him. But he was running on false information. The Liar wrote it, the way he does for every man. The man signed it and carried the plate up to the Little Monster.
 
 ## The prize {-}
 
@@ -60,15 +62,15 @@ A man short of reasons to hold out adds a prize at the end.
 
 The plain version is a bribe. "If I make it to the end of the month, I'll buy those sneakers." Hear what the bribe tells him. The month is something to endure, and what he's leaving is worth paying him for.
 
-The internet offers grander prizes. Stop, and you'll get a deeper voice, clear skin and women drawn across the room by forces unknown. One small study in 2003 reported a testosterone peak on the seventh day, and a whole quit-porn movement grew up around it.
+The internet offers grander prizes. Stop, and you'll get a deeper voice, clear skin and women drawn across the room by forces unknown. Whole websites are built on promises like these.
 
 Then day twelve arrives. He squints into the bathroom mirror, checking for his superhero cape. It's the same face. Then comes the thought: "It isn't working. I gave it up for nothing." He was promised wages, the wages didn't come, and he goes back to the old job.
 
 ![](images/illustrations/wrong-reasons-cape-in-mirror.png){.illustration width=80%}
 
-One man on a quitting forum saw through it. The so-called superpowers, he wrote, are just the qualities a man would have if he weren't hooked.
+Here's the truth about those superpowers. They're just the qualities a man would have if he weren't hooked.
 
-"I'll quit to get women" is the same bribe with a nicer label. It doesn't evict the Little Monster. It moves him down the hall, from the screen to the chase.
+"I'll quit to get women" is the same bribe with a nicer label. It doesn't evict the Little Monster. It moves him down the hall, from the screen to the chase: the apps, the second look, the hunt for a woman's attention.
 
 A prize ties stopping to a payment. If the payment doesn't come, he feels cheated. If it comes, the reason has expired.
 
@@ -80,11 +82,11 @@ But it's all one man. He's arm-wrestling himself, and whichever arm wins, he's t
 
 ![](images/illustrations/two-wills-arm-wrestling.png){.illustration width=80%}
 
-The most honest account of that match is two thousand years old. Paul, one of the first men sent out to spread the news about Jesus, was beaten, shipwrecked and pelted with stones, and he kept going. If grit were the cure, he had plenty. Yet in his letter to the Romans he wrote this, in the first person. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In plain words: I keep doing the thing I hate.
+The most honest account of that match is two thousand years old. Paul was one of the first men sent out to spread the news about Jesus. He was beaten, shipwrecked and stoned, and he kept going. If grit were the cure, he had plenty. Yet in his letter to the Romans he wrote this, in the first person. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In plain words: I keep doing the thing I hate.
 
-Look at how he ends. "Who will deliver me out of the body of this death?" He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
+Look at how he ends. He cries out, "Who will deliver me out of the body of this death?" He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
 
-If you don't pray, the plain point still stands. Grit didn't end that war, even for Paul. A stronger arm never ends it. **WHAT ENDS IT IS NO LONGER WANTING THE NIGHT.**
+If you don't pray, the plain point still stands. Grit didn't end that war, even for Paul. A stronger arm never ends it. **WHAT ENDS IT IS SEEING THAT THE NIGHT HAS NOTHING IN IT.**
 
 The wish for one more night lives on a single belief, that the night has something to offer. That belief is the Liar's line, and you signed it. Take it away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
 
@@ -92,13 +94,13 @@ That's this book's one job, a chapter at a time: to show you the night has nothi
 
 ## Lose count {-}
 
-So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can carry the plate up. The only question worth asking is whether you need to.
+So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can carry the plate up, eyes open. The only question worth asking is whether the night has anything in it.
 
 Next time the banging starts, watch for a picture: the pest upstairs, the voice under the window. If it shows up before you move, that isn't willpower. That's you seeing. What you do next is still your choice.
 
-Ask a man who quit biting his nails how many days it's been. He has no idea. That's what free looks like.
+Ask a man who quit biting his nails how many days it's been. Chances are he can't tell you. That's what free looks like.
 
-Some men hear all this and set a limit instead. That road is the worst of all.
+Some men hear all this and set a limit instead. It sounds kinder than quitting. It isn't.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'If I can just hold out long enough, the wanting will stop.' Merges The Willpower Method, The Counter and 'Wrong reasons to stop' (that section still sits in Can I Compartmentalize? until its own part is rebuilt). Holds the part header. No day counts are used in praise anywhere in this chapter. Parked: 'Stopping is absurdly easy' and the marathon; the first attempts; 'Meanwhile, on day forty'; the men who do get out on willpower; 'Why he really keeps it', the siege and the watchman (1 Peter); the bargain with God; the pact; Matthew 6:33. The retracted seven-day testosterone study is carried from the old World's Lies chapter ('The opposite lie'); check its source note there before print. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
