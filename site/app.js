@@ -216,6 +216,60 @@
   var t = null;
   if (input) input.addEventListener("input", function () { drawer.scrollTop = 0; clearTimeout(t); t = setTimeout(run, 180); });
 
+  /* ---------- drawings: tap to see full screen, pinch or double-tap to zoom ---------- */
+  var viewer = null;
+  function openDrawing(img) {
+    var src = img.currentSrc || img.src;
+    var full = src.replace(/\.webp(\?.*)?$/, ".png");  // the full-size original
+    if (!viewer) {
+      viewer = document.createElement("div");
+      viewer.className = "drawing-viewer";
+      viewer.setAttribute("role", "dialog");
+      viewer.setAttribute("aria-modal", "true");
+      viewer.innerHTML = '<button type="button" class="dv-close" aria-label="Close">&times;</button><div class="dv-stage"><img alt=""></div><p class="dv-hint">Pinch or double-tap to zoom</p>';
+      document.body.appendChild(viewer);
+      var stage = viewer.querySelector(".dv-stage");
+      viewer.querySelector(".dv-close").addEventListener("click", closeDrawing);
+      stage.addEventListener("click", function (ev) { if (ev.target === stage) closeDrawing(); });
+      var last = 0;
+      stage.addEventListener("click", function (ev) {
+        if (ev.target.tagName !== "IMG") return;
+        var now = Date.now();
+        if (now - last < 320) {
+          var im = ev.target, r = im.getBoundingClientRect();
+          var fx = (ev.clientX - r.left) / r.width, fy = (ev.clientY - r.top) / r.height;
+          var zoomed = viewer.classList.toggle("zoomed");
+          setTimeout(function () {
+            if (zoomed) { stage.scrollLeft = im.offsetWidth * fx - stage.clientWidth / 2; stage.scrollTop = im.offsetHeight * fy - stage.clientHeight / 2; }
+          }, 0);
+          last = 0;
+        } else last = now;
+      });
+      document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && viewer.classList.contains("open")) closeDrawing(); });
+    }
+    var big = viewer.querySelector(".dv-stage img");
+    big.src = src;
+    big.alt = img.alt || "";
+    var pre = new Image();
+    pre.onload = function () { if (big.src === src || big.src.indexOf(src) >= 0) big.src = full; };
+    pre.src = full;
+    viewer.classList.remove("zoomed");
+    viewer.classList.add("open");
+    document.documentElement.classList.add("viewer-open");
+    history.pushState({ drawing: 1 }, "");
+  }
+  function closeDrawing(fromPop) {
+    if (!viewer || !viewer.classList.contains("open")) return;
+    viewer.classList.remove("open", "zoomed");
+    document.documentElement.classList.remove("viewer-open");
+    if (fromPop !== true && history.state && history.state.drawing) history.back();
+  }
+  addEventListener("popstate", function () { closeDrawing(true); });
+  document.addEventListener("click", function (ev) {
+    var img = ev.target.closest && ev.target.closest(".normal img.illustration");
+    if (img) { ev.preventDefault(); openDrawing(img); }
+  });
+
   /* ---------- read offline (and add to home screen) ---------- */
   if ("serviceWorker" in navigator && location.protocol === "https:") {
     addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
