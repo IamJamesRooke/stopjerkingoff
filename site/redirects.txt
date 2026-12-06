@@ -64,7 +64,7 @@ the-safe-road.html all-in.html
 can-i-compartmentalise.html a-city-without-walls.html
 the-easy-way-to-stop.html decide-and-be-glad.html
 should-i-avoid-temptation.html off-the-diving-board.html
-the-moment-of-revelation.html never-test-it.html
+the-moment-of-revelation.html let-it-ring.html
 feedback.html if-you-slip.html
 # 2026-12-06 final polish (Phase 1 merges).
 the-first-touch.html just-once.html
