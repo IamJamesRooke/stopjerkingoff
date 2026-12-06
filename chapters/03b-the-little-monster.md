@@ -36,6 +36,8 @@ Christians saw this long ago. Their old teachers made a list called the seven de
 
 Lust works the same way. Desire says, "She's lovely." Lust says, "I want that, for me, now." Desire sees a person. Lust sees something to use. The drive was built to point outward, at one woman. Lust is the same drive, bent until it points back at you.
 
+![](images/illustrations/monster-bent-arrow.png){.illustration width=80%}
+
 
 
 ## Watch who's eating {-}

@@ -22,6 +22,8 @@ This book doesn't order you to stop.
 
 Forbid a thing and you sweeten it. If this book had opened with "Stop now and don't you dare", the habit would only taste sweeter.
 
+![](images/illustrations/feels-good-not-candy.png){.illustration width=80%}
+
 You can feed the Little Monster if you like. Nobody here is stopping you. That doesn't make it right, and anything that hurts another person stops today. This book only shows you what you're feeding. Picture raiding a fridge with the door wide open and everyone watching. See how sweet that tastes. Doing it in the open wouldn't make it clean. It would only take away the thrill, so you can see what's left.
 
 ![](images/illustrations/stolen-water-open-fridge.png){.illustration width=80%}
