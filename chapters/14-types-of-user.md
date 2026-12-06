@@ -4,6 +4,12 @@
 
 *At least I'm not him.*
 
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 1. Two-week man given a face (the barbecue) and softened ('often means', 'Chances are', 'might be'); 'the damage can hide better' cut; line-up cut from seven men to five and announced aloud, each with an 'at least' (the single man and the married man parked); drawing every-man-one-pit cut; the Pharisee points at the tax collector; the Liar points at the next man; the tax collector 'asked for mercy'; 'Neither one is the measure of you' cut. Log: /mnt/project-files/editorial/rest-of-book/bC-ch32-35/CHANGES.md. -->
+
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 2. Repeats of the one-trap point cut ('There aren't really any types...', 'So stop envying... more'); the pointing now starts 'with the Liar, out in the yard'. -->
+
+<!-- 2026-12-06 five-star run: bC-ch32-35 round 3 (final). Closing section renamed 'Room by room' so the ear doesn't hear the part title 'Down the Hall' twice. -->
+
 The man who does it once a week looks down on the man who does it every night. The nightly man looks down on the one who pays. And all of them envy the man who says, "Honestly, I can go two weeks and not even think about it."
 
 The envy and the sneer are the same mistake. Both rest on one belief, that these are different kinds of men.
@@ -12,45 +18,41 @@ They aren't. "At least I'm not him" is the Liar's line, said in your voice. You 
 
 ## Don't envy the two-week man {-}
 
-What the two-week man is really saying is, "I survived two weeks." And if two weeks took survival, imagine how big the relief felt the next time. Relief, not pleasure.
+Picture him at a barbecue, bragging that he went two weeks. Notice that he counted. What he often means is, "I survived two weeks." And if two weeks took survival, imagine how big the relief felt the next time. That was relief. It was never pleasure.
 
-So the man who does it rarely isn't free. The relief only looks bigger to him, because he waited longer. He has less reason to quit, too. It eats less of his week, and the damage can hide better. When the gray mood comes, he blames his job, his sleep or his age.
+So the man who does it rarely isn't free. Chances are the relief only feels bigger to him, because he waited longer. He has less reason to quit, too. It eats less of his week. When the gray mood comes, he blames his job, his sleep or his age.
 
-The two-week man may be no stronger than you, either. Something is holding him back, and it isn't strength. It's a wife in the bed, or thin walls, or a fourteen-hour workday, or a tired body. Take away the wife, the walls and the workday, and he may well be where you are.
+The two-week man may be no stronger than you, either. Something is holding him back, and it isn't strength. It's a wife in the bed, or thin walls, or a fourteen-hour workday, or a tired body. Take away the wife, the thin walls and the long hours, and he might be right where you are.
 
 None of that makes the nightly man safer. He's only fed more often.
 
 ## The line-up {-}
 
-Here are the usual men. You may see yourself in more than one. Notice that nearly every man has a reason he's not as bad as the next one.
+Here are five of the usual men. You may see yourself in more than one. Listen for the reason each one gives that he's not as bad as the next.
 
 ![](images/illustrations/trap-shallow-to-deep.png){.illustration width=80%}
 
-- **The nightly man.** Once a day, in bed, lights off. He calls it his sleeping pill.
-- **The single man who'll stop when he's married.** "When I'm married" is the most comfortable way there is of saying "not yet".
-- **The married man.** He thought the wedding would end it. At least, he says, he's never cheated.
+- **The nightly man.** Once a day, in bed, lights off. He calls it his sleeping pill. At least, he says, it's only once a day.
 - **The man who quit porn and kept the hand.** At least, he says, he doesn't watch anything.
 - **The man who keeps it all in his head.** At least, he says, nothing's on a screen.
-- **The man who chases.** He swipes, flatters, pays for dinner and waits. At least, he says, he isn't hiding behind a screen.
+- **The man who chases.** He swipes, flirts, pays for dinner and waits. At least, he says, he isn't hiding behind a screen.
 - **The man who pays.** A monthly fee for one woman's pictures, or a woman he pays for an hour. At least, he says, it's honest.
-
-![](images/illustrations/every-man-one-pit.png){.illustration width=80%}
 
 ## One trap {-}
 
-Jesus told a story about two men who went up to the temple in Jerusalem to pray. The first was a Pharisee, one of the strictest religious men of that day. He stood and prayed, "God, I thank you, that I am not like the rest of men." Then he named a few of them.
+Jesus told a story about two men who went up to the temple in Jerusalem to pray. The first was a Pharisee, one of the strictest religious men of that day. He stood and prayed, "God, I thank you, that I am not like the rest of men." Then he named a few kinds of sinners, and pointed out a man standing nearby.
 
 Every man in the trap says a version of that prayer.
 
-The second man in the story was a tax collector. He took his own people's money for the Roman rulers, and everyone despised him. He compared himself with nobody. He only said, "God, be merciful to me, a sinner!" He had nothing to offer. Jesus said he was the one who went home right with God that day.
+The man he pointed at was a tax collector. He took his own people's money for the Roman rulers, and most people despised him. He compared himself with nobody. He only said, "God, be merciful to me, a sinner!" He had nothing to offer. Jesus said he was the one who went home right with God that day. He wasn't better. He was honest, and he asked for mercy.
 
 ![](images/illustrations/every-man-pharisee-and-tax-collector.png){.illustration width=80%}
 
-Even if you've never prayed, the story holds. There aren't really any types. There's one trap, and men are caught in it at different depths. Every one of them is feeding the same Little Monster, and the way out is the same from every depth.
+Even if you've never prayed, the story holds. Every man in the trap is feeding the same Little Monster, and the way out is the same from every depth.
 
-So stop envying the man who does it less. Stop sneering at the man who does it more. Neither one is the measure of you.
+That kind of pointing starts with the Liar, out in the yard. The slob points at the next man, so you won't look at the plate in your own hands.
 
-## Down the hall {-}
+## Room by room {-}
 
 Every "at least" is a room you haven't looked into yet.
 

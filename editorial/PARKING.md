@@ -9531,3 +9531,14 @@ From The Counter, "The prize" (cut: the study was retracted, and the line ran a 
 > One small study in 2003 reported a testosterone peak on the seventh day, and a whole quit-porn movement grew up around it.
 
 Drawings no longer used: willpower-the-cliff.png (The Counter), cutting-down-opening-hours.png (Saturdays Only).
+
+## 2026-12-06 five-star run, bC-ch32-35 round 1
+
+**Every Man in the Trap** (line-up cut from seven men to five):
+
+- **The single man who'll stop when he's married.** "When I'm married" is the most comfortable way there is of saying "not yet".
+- **The married man.** He thought the wedding would end it. At least, he says, he's never cheated.
+
+**A Scroll Isn't Porn** (pilot light cut to two sentences):
+
+A furnace has a pilot light. It's a tiny flame. It burns all day on almost no gas, so the big burner can fire the instant it's asked. The scroll is your pilot light. The urge at midnight never comes out of nowhere. The flame has been on since breakfast.
