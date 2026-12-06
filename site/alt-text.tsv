@@ -1,0 +1,187 @@
+# Website alt text for the drawings, one per line: file<TAB>description.
+# Used only on the website (tools/webperf.py). The PDF/EPUB keep empty alt text so the audiobook skips the drawings.
+# A drawing missing here keeps empty alt text. Add a line when you add a drawing.
+intro-the-dragon-in-his-head.png	A man with a toy sword dreams of slaying a dragon, while the real Little Monster sits at his feet.
+intro-back-room.png	A house at night. The man sits on the couch downstairs while the Little Monster stinks up the back room upstairs.
+intro-carry-him-out.png	A man holds the smelly Little Monster at arm's length and carries him toward the open front door.
+intro-voice-under-the-window.png	The Liar stands under the bedroom window at night, calling up "You deserve it" and "Just once."
+button-on-the-nightstand.png	A big red button glows on the nightstand next to a clock reading 2:00 and the phone.
+button-ejection-seat.png	The button launches the Little Monster through the roof on his ejection seat while the man smiles in bed and the Liar panics.
+button-he-would-break-the-nightstand.png	A frightened man slams his fist on the nightstand, scattering the button and the phone.
+button-fear-slide-show.png	The Liar runs a projector that shows the man a gloomy slide of himself alone in the rain.
+button-father-runs.png	In the prodigal son story, the father runs down the road to hug his ragged son coming home.
+easy-method-foot-of-the-mountain.png	A worried man with a heavy backpack stares up a tall mountain with a long zigzag path.
+easy-method-tight-shoes.png	A man on the edge of his bed pulls off a pair of tight red shoes and sighs with relief.
+easy-method-lies-crossed-out.png	A man crosses out the lust lies on a big list one by one while the Liar sulks in the corner.
+easy-method-the-cookie.png	A man strains on tiptoe to reach a cookie on a shelf just out of his reach.
+easy-method-bait-and-hook.png	A fish swims toward a hook with a worm on it.
+who-map-through-the-minefield.png	A man with a map leads a friend safely along a dotted path through a minefield to a flag.
+who-thirteen-ways-to-be-anxious.png	An anxious man with his phone is surrounded by dozens of speech bubbles.
+who-the-ordinary-evening.png	A man stands by the couch on an ordinary evening, with a snack and a drink on the coffee table.
+who-romans-8-1.png	An open Bible reads: "There is therefore now no condemnation to those who are in Christ Jesus." Romans 8:1.
+empty-house-deleting-the-apps.png	A finger deletes the apps on a phone one by one, each marked with a red X.
+empty-house-seven-tough-spirits.png	Seven tough monsters crowd the lawn beside the Little Monster, ready to move back into the empty house.
+empty-house-room-kept-for-him.png	A back room kept ready for the Little Monster: his name on the door, his mail piled up, a warm drink by the bed.
+empty-house-front-step.png	The Little Monster sits on the front step of the house with his suitcase.
+empty-house-protection-money.png	A man hands money to the Little Monster, who holds a sign that says "Pay up or I bang."
+voice-caught-at-the-window.png	The Liar panics under the window when the man smiles down at him instead of listening to "You've earned it."
+map-pet-devil-plate.png	The Liar shouts "Feed him" and "Just once" while the man carries a plate up the stairs to the Little Monster.
+empty-house-look-first.png	A man looks closely at the Little Monster through a magnifying glass.
+stop-any-time-the-shrug.png	A man shrugs happily in front of a TV.
+stop-any-time-no-date-circled.png	A man points at a calendar with no date circled.
+stop-any-time-two-weeks-without-toast.png	A man lifts a trophy beside a calendar full of crossed-off days and a toaster.
+master-the-light-switch.png	A man flips a light switch on and off.
+master-the-pipsqueak-king.png	A nervous man serves a covered dish to the Little Monster, who sits on a throne wearing a crown.
+line-grocery-list-starving.png	A starving man sits at a desk at 2 AM, reading a grocery list.
+line-rooms-down-the-hall.png	A row of closed doors down a hallway, and behind the last open one, the Little Monster waits with his plate.
+line-gift-or-hit.png	Two pictures side by side: a happy couple sharing a gift with rings, and a lone man lit by his phone in the dark.
+line-your-own-well.png	A smiling man draws water from his own well beside his own house.
+bent-gift-one-flesh.png	A husband and wife hold hands in front of their home, with a heart above them.
+flesh-the-shower-cue.png	A man heads for the shower while the Little Monster perks up on the shelf above.
+little-monster-one-small-belly.png	The Little Monster cries over a row of plates. He has only one small belly.
+little-monster-licking-the-menu.png	The Little Monster licks a picture of food on a menu.
+flesh-path-across-the-lawn.png	A man walks the worn dirt path across the lawn to the house.
+feels-good-one-evening-diagram.png	A chart of one evening: the hunt takes 40 minutes, the rush 6 seconds, then flat, then the itch, and again tomorrow.
+feels-good-question-at-the-peak.png	At night the Liar asks "Why would I ever quit?" In the morning only his snack crumbs are left by the door.
+feels-good-quiet-machine.png	A sweating man feeds money into a machine selling 6 seconds of quiet, while a calm man on a couch has quiet free all day.
+feels-good-the-plaster-egg.png	A bird sits on a big spotted plaster egg and ignores its own small eggs in the nest.
+egg-you-are-that-bird.png	Two panels: the bird on the plaster egg while her own eggs go cold, and a man glued to his phone while a real woman says "hi?"
+egg-take-two-hundred.png	A woman poses under a ring light for a cameraman on take 214.
+feels-good-sneaking-orange-juice.png	A man sneaks orange juice from the fridge at night.
+stolen-water-open-fridge.png	A man drinks orange juice in front of an open fridge in daylight.
+stolen-cartoons.png	A man in a suit heads out the door for work, leaving a children's cartoon playing on the TV.
+red-line-toes-on-the-line.png	A man puts his toes right on the red line while the Little Monster watches.
+moving-line-shoves-the-plate.png	The Little Monster shoves his plate along the table toward the man.
+moving-line-same-quiet-water.png	A man fishes off a dock on a sunny day.
+good-news-the-camping-trip.png	A man sleeps soundly outside his tent under the stars.
+good-news-grass-grows-back.png	A worn path across a green hill is growing back over with grass and flowers.
+good-news-try-it-tonight.png	A man sits on the couch with a stopwatch while the Little Monster sulks on the shelf, his wave of noise fading.
+good-news-friday-night-later.png	A man sleeps soundly in bed while the clock reads 2:00.
+good-news-clenched-teeth-no-apple.png	A frustrated man clenches his teeth beside an apple tree.
+data-scientists-devil-clerk.png	The Liar sits behind a desk buried in stacks of files about you.
+file-reads-under-your-window.png	The Liar under the window reads from your file: "You always cave" and "Rough day?"
+data-scientists-outnumbered.png	A man on his couch faces a tall building full of lit windows.
+one-way-mirror-the-booth.png	A man sits alone in a peep-show booth, lit by a small screen.
+one-way-mirror-door-open.png	A man steps out of the booth into the light and says, "The door was never locked."
+other-man-outside-the-window.png	A man outside at night stares up at a stranger in a lit window.
+other-man-watching-a-stranger-eat.png	A hungry man watches a stranger eat a meal.
+lies-the-other-way-around.png	A heartbroken man in the doorway watches his partner lost in her phone on the couch.
+cheating-forged-permission-slip.png	A forged permission slip with a scribbled signature and a red pen.
+cheating-two-backs-cold-bed.png	A husband and wife lie back to back in a cold bed at night.
+believed-the-chatter.png	Two panels: at his midnight he asks "How was your day?" while she, paid $2 an hour, types "Sale #47."
+dirty-house-cat-lady-sniffs.png	A woman with a houseful of cats can't smell the stink, while a visitor holds his nose.
+dirty-house-the-shock-ladder.png	A ladder of shocks: the faces at the bottom gasp, the faces higher up yawn.
+worlds-lies-keep-scratching.png	"Dr. Scratchmore" cheers "More! More!" while a man scratches his raw, itchy skin.
+dirty-house-door-open-fresh-air.png	A man holds his nose as he opens the door of a stinking house to let fresh air in.
+times-tap-into-thunder.png	A man covers his head as lightning strikes from a dark cloud, while the Little Monster lies flat.
+times-two-loads.png	A stressed man carries a heavy box of mail with the Little Monster riding on his head.
+bed-phone-before-the-pillow.png	A man lies in bed at 2 AM with his phone held over his face.
+bed-not-relaxed.png	A tense man stands at a locked door at the top of the stairs, not relaxed at all.
+lonely-the-wall.png	A man builds a brick wall between himself and his wife and child.
+lonely-a-photograph.png	A lonely man sits at a table with empty chairs and looks at a family photograph.
+giving-up-cream-and-rash.png	A man covered in a rash smears on cream, with empty tubes piled at his feet.
+giving-up-get-it-back.png	A smiling husband and wife hold hands in the sun, hearts above them.
+giving-up-slipping-upstairs.png	A man slips upstairs with his phone while his family eats at the table.
+advantages-empty-thought.png	A man scratches his head beside an empty thought bubble.
+giving-up-cream-in-the-bin.png	A happy man tosses the tube of cream in the trash.
+time-the-dropped-coat.png	A man lies on a bed with his coat dropped on the floor.
+time-buying-back-the-watch.png	A man buys back his watch across a shop counter.
+costs-the-bank-account.png	Coins drain out of a piggy bank.
+doing-out-of-the-fog.png	A man steps out of a gray fog into the sunshine.
+doing-a-hundred-miles-away.png	A husband and wife lie in separate beds, a hundred miles apart in the same room.
+doing-adam-hiding.png	Adam hides in a bush beside the fruit tree in the garden of Eden.
+rope-fear-on-both-teams.png	A man pulls a rope with fearful ghosts on both ends. Fear is on both teams.
+rope-the-shadow.png	A dark shadow looms behind a man as he talks with a friend.
+rope-shadow-gone.png	A man raises his arms in the sun, the shadow gone.
+city-uriah-at-the-door.png	Uriah sleeps outside the palace door at night instead of going home.
+trusted-cat-sized-monster.png	A man slumps in a chair while the Little Monster, now cat-sized, cries beside a cat.
+city-bounced-check.png	A man drops a check that bounces off the floor.
+city-without-walls.png	A city with no walls stands open to ghosts walking in.
+city-walls-rebuilt.png	A smiling man rebuilds a wall brick by brick in the sun.
+counter-cell-wall.png	A prisoner marks tally lines on his cell wall.
+counter-back-to-zero.png	A man at the bottom of a long hill sees his day counter reset to zero.
+two-wills-arm-wrestling.png	Two men who look the same arm wrestle across a table, both straining.
+cutting-down-dinner-by-appointment.png	The Little Monster waits at the table with fork and knife for the dinner date circled on the calendar.
+cutting-down-one-crumb.png	The Little Monster peeks over a huge plate holding one crumb.
+negotiate-knocking-on-the-door.png	A man knocks on a door covered in tally marks.
+negotiate-let-the-caller-call.png	A ringing phone sits on a table while a calm man walks past it.
+just-once-he-picked-up.png	A man stands by the phone he just picked up, already thinking of the Little Monster.
+just-once-the-chain.png	A chain of links stretches from a single gold ring.
+negotiate-on-a-chair.png	The Little Monster stands on a chair to reach the phone.
+first-touch-free-sample.png	The Liar stands by a "Free sample" sign and calls out, "First one's free!"
+first-touch-make-the-coffee.png	A cheerful man makes his morning coffee in the sun.
+sorry-hide-the-keys.png	A man on the phone, holding his keys by his truck, says, "Saturday I'll feel terrible!"
+trap-shallow-to-deep.png	A pool where the people get deeper, step by step, from the shallow end to the deep end.
+every-man-pharisee-and-tax-collector.png	In the temple, a proud Pharisee stands tall while a tax collector bows his head in the corner.
+chase-favors-in-the-bank.png	A man drops coins into a piggy bank, saving up favors.
+chase-slot-machine.png	A man pulls the lever of a slot machine showing hearts.
+led-samson-at-the-mill.png	Samson, blinded, pushes the grinding mill in prison.
+led-free-at-the-party.png	A man stands free at a party with friends under string lights.
+hookup-hunting-for-keys.png	A confused man hunts for his keys by the couch.
+hookup-one-long-night.png	A couple sits on a couch late at night while the calendar pages fly by.
+hookup-gray-drive-home.png	A man drives home alone in a gray car under gray clouds.
+hookup-the-whole-promise.png	A broken golden ring, split in two.
+marry-her-the-phone-passed-on.png	A phone passes down a line of people, one to the next.
+test-drive-the-car.png	A man walks away with the key from a sad red car he only test-drove.
+marry-her-the-sick-year.png	A man brings soup to his sick wife in bed.
+marry-her-small-wedding.png	A couple marries at a small wedding with their children and a cake.
+never-marry-two-roads.png	A man stands where the road splits in two.
+all-in-thirty-years.png	An old couple holds hands on a park bench, a heart above them.
+scroll-crumbs-at-the-line.png	A man with his phone stops at a red line, a plate of crumbs on the other side.
+why-monster-duck-face-selfie.png	The Little Monster makes a duck face for a selfie in the mirror.
+mothers-holding-the-door.png	A smiling man holds the door for an old woman while his son waves.
+would-faithful-man.png	A faithful man walks home at night under a street lamp.
+would-nobody-offered.png	A man sits alone at a bar where nobody offered him anything.
+would-bird-not-nest.png	Two men: one walks free while a bird flies by, the other lets a bird build a nest on his head.
+worlds-lies-same-film.png	"Same film. Bigger screen." The picture in your head and the one on the phone both say "Now showing: not your wife."
+back-door-wide-open.png	A house with its front door locked but the back door wide open, the Little Monster sneaking in.
+backdoor-gift-or-hit.png	Two panels: "A gift" shows a man giving his wife flowers; "A hit" shows a man on his phone with the Little Monster running off.
+locked-door-phone-face-down.png	A husband and wife on the couch, her phone face down between them.
+locked-door-small-in-the-light.png	A flashlight beam shrinks the Little Monster's huge shadow down to his real, small size.
+tell-one-man.png	Two friends talk on a park bench in the sun.
+locked-door-from-inside.png	A man opens a door from the inside and steps into the light.
+timing-watching-the-clouds.png	A man with a bag stands on a field, watching the clouds instead of planting.
+decide-the-old-loop.png	A worn-out man runs in a hamster wheel, going in circles.
+easy-way-face-down.png	A man relaxes on the couch with his phone face down, sunshine at the window.
+easy-way-real-dinner.png	Three happy people share a real dinner at the table.
+first-weeks-the-bell.png	A man sleeps peacefully while a bell rings on the nightstand.
+first-weeks-nobody-got-up.png	A man reads calmly in an armchair while a bell rings, and nobody gets up.
+first-weeks-wipers.png	A man drives on while the windshield wipers sweep away the rain.
+marvelous-nearly-rid-of-him.png	A man raises his arms in joy while the Little Monster sits by his empty plate.
+marvelous-staring-at-the-clock.png	A wide-eyed man lies awake staring at a clock that reads 2:00.
+devil-caught-in-the-beam.png	A smiling man catches the Liar in a flashlight beam, and the Liar panics.
+wiggle-pet-and-devil.png	A man waves cheerfully at the Liar in the window and ignores the Little Monster at his feet.
+body-he-thinks-it-broke-him.png	A man under a rain cloud thinks the Little Monster broke him, while the Little Monster hides in the closet.
+body-flu-no-marathon.png	A man rests in bed with the flu. No marathon today.
+harder-no-bigger.png	The Little Monster cries beside a tall measuring stick. He isn't getting bigger.
+harder-pull-door.png	A sweating man strains to push a door marked "Pull."
+harder-good-day-bad-day.png	A man stands between a sunny day and a rainy day.
+temptation-diving-board.png	A nervous man shakes at the end of a diving board over the water.
+harder-use-none-of-them.png	A calm man walks away from a table of things he doesn't need: a phone, a donut, a glass.
+temptation-phone-in-the-kitchen.png	A smiling man goes up to bed and leaves his phone charging in the kitchen.
+trusted-soldier-on-duty-drunk.png	A soldier drinks on duty beside his watchtower.
+fit-the-house-and-the-bait.png	A man holds his phone like bait on a string outside a temple.
+fit-here-am-i.png	One man stands up and raises his hand in a gray crowd: "Here am I."
+bleach-bleachstronaut.png	A man in a space helmet made of bleach, a "bleachstronaut," reaches for a jug of milk.
+bleach-sugar-in-the-glass.png	A spoonful of sugar dissolves in a glass marked with a warning sign.
+final-step-same-step.png	Two men take the same step up onto a low platform.
+final-step-kneel.png	A man kneels in prayer by a dark window at night.
+final-step-off-the-step.png	A smiling man kicks the Little Monster out the front door into the sun while the Liar runs away.
+let-it-ring-armchair.png	A man relaxes in his armchair and lets the phone ring.
+revelation-back-at-the-top-of-the-stairs.png	A man looks up and finds the Little Monster back at the top of the stairs with his plate.
+ring-drying-dish.png	A man dries a dish at the sink, thinking of something else.
+slip-hurdles-clipped-the-eleventh.png	A runner clears the hurdles, clips the eleventh, and keeps running.
+may-as-well.png	The Little Monster holds a sign, "May as well! (You ruined it!)," but the man walks on.
+slip-devil-changes-costume.png	The Liar changes costumes, trying on a new hat to fool you.
+ship-men-still-aboard.png	A man waves from the beach at a ship full of men still aboard.
+beside-him-the-suitcase.png	A man in black stands under a wedding arch with his suitcase.
+beside-him-his-own-sermon.png	A man points at his own reflection, hearing his own sermon.
+book-on-table.png	A book lies open on a table beside a lamp and a warm cup.
+father-son-talk.png	A father sits beside his son on a bench and talks with him.
+pastors-thank-him-first.png	A nervous man shakes his pastor's hand at the church door.
+pocket-card.png	A small card with a check mark sits in a shirt pocket.
+now-the-people-in-front-of-you.png	A man smiles across the dinner table at his wife and children.
+now-tell-one-man.png	A man hands a book to a friend.
+open-windows.png	A house with its windows thrown open to the sunshine and fresh air.
+now-phone-face-up.png	A husband and wife on the couch, his phone face up and nothing to hide.
+author-very-large-boat.png	A very large boat, packed with men.

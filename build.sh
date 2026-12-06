@@ -23,5 +23,6 @@ python3 tools/seo.py _book
 python3 tools/reader.py _book
 python3 tools/redirects.py _book
 python3 tools/webperf.py _book  # WebP drawings, own fonts, no CDNs
+python3 tools/reskin.py _book   # our own phone-first skin instead of gitbook (delete this line to go back)
 echo "stopjerkingoff.com" > _book/CNAME
 touch _book/.nojekyll

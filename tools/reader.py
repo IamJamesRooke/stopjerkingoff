@@ -12,7 +12,7 @@ from pathlib import Path
 
 book = Path(sys.argv[1] if len(sys.argv) > 1 else "_book")
 WPM = 230  # a relaxed adult reading speed
-WEB_ONLY = {"faq.html", "about.html", "why-this-book.html", "index.html", "404.html"}
+WEB_ONLY = {"faq.html", "about.html", "why-this-book.html", "for-pastors.html", "index.html", "404.html"}
 VERSION = str(int(time.time()))
 
 # Reading order = the top-level entries of the sidebar, as bookdown wrote them.
