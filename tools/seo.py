@@ -12,16 +12,16 @@ from pathlib import Path
 
 SITE = "https://stopjerkingoff.com/"
 TITLE = "The Liar and the Little Monster"
-FULL_TITLE = "The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good"
+FULL_TITLE = "The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good"
 # The home page's <title> leads with what people search for; shares (og/twitter) show the book's name.
 HOME_TITLE = "How to Stop Jerking Off and Quit Porn | The Liar and the Little Monster"
 # Search snippet for the home page (shares keep the hook in DESCRIPTION).
 SEARCH_DESC = ("How to stop masturbating and quit porn without willpower or shame. See through the lies lust tells you, "
                "and you stop wanting it, for good.")
-COVER = SITE + "images/cover.png?v=7"
+COVER = SITE + "images/cover.png?v=8"
 DESCRIPTION = ('Porn, masturbation, the second look, the chase. See through the lies lust tells you, and you stop wanting it. No willpower. No shame.')
-IMAGE = SITE + "images/og-image.png?v=10"
-IMAGE_ALT = ("The book cover of The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good. "
+IMAGE = SITE + "images/og-image.png?v=11"
+IMAGE_ALT = ("The book cover of The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good. "
              "A man kicks a little green monster out his front door at night while a red devil runs off down the path.")
 PUBLISHER = {"@type": "Organization", "@id": SITE + "#org", "name": TITLE, "url": SITE, "logo": SITE + "images/logo-512.png", "email": "hello@stopjerkingoff.com"}
 BOOK_ID = SITE + "#book"  # the book is anonymous
@@ -82,7 +82,7 @@ def head_tags(url, title, is_home, noindex, desc=DESCRIPTION, extra_ld=None, sha
             "@context": "https://schema.org", "@type": "Book", "@id": BOOK_ID,
             "name": TITLE,
             "alternateName": "Stop Jerking Off",
-            "alternativeHeadline": "The Lazy Way to Kick Lust Out of Your Life for Good",
+            "alternativeHeadline": "The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good",
             "description": SEARCH_DESC, "url": SITE, "image": COVER,
             "publisher": PUBLISHER,
             "inLanguage": "en-US",

@@ -1,4 +1,4 @@
-# Book bible: *The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good*
+# Book bible: *The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good*
 
 > **Current as of 2026-12-06.** The title changed on 2026-12-05 (the old one was *Stop Jerking Off*). The chapter order, and what each chapter does, now lives in `editorial/BOOK-MAP.md`, built from `_bookdown.yml`. The one review method is `REVIEW-PROCEDURE.md` in the project files. Sections 0 to 4 and 6 to the end were written before the 2026-12-01 rebuild and the 12-02 devil merge, so trust them for voice rules only. Check terms and pictures against the map and the picture canon.
 

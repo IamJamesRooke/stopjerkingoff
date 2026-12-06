@@ -1,6 +1,6 @@
 ---
 title: "The Liar and the Little Monster"
-subtitle: "The Lazy Way to Kick Lust Out of Your Life for Good"
+subtitle: "The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good"
 date: "`r d <- Sys.Date(); n <- as.integer(format(d, '%d')); s <- if (n %in% 11:13) 'th' else switch(as.character(n %% 10), '1' = 'st', '2' = 'nd', '3' = 'rd', 'th'); paste0('Last updated: ', format(d, '%B '), n, s, format(d, ', %Y'))`"
 site: bookdown::bookdown_site
 output:
@@ -24,7 +24,7 @@ rights: "CC BY-SA 4.0. Inspired by EasyPeasy (easypeasymethod.org), also CC BY-S
 
 ```{r downloads, echo=FALSE, results='asis'}
 if (knitr::is_html_output(excludes = "epub")) {
-  cat('<img class="home-cover" src="images/cover.png?v=7" width="1600" height="2560" alt="Book cover: The Liar and the Little Monster, The Lazy Way to Kick Lust Out of Your Life for Good">\n')
+  cat('<img class="home-cover" src="images/cover.png?v=8" width="1600" height="2560" alt="Book cover: The Liar and the Little Monster, The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good">\n')
   cat('<div class="downloads"><strong>Prefer to read offline?</strong> <a class="dl-btn" href="the-liar-and-the-little-monster.pdf">Download the PDF</a> <a class="dl-btn" href="the-liar-and-the-little-monster.epub">Download the EPUB</a></div>')
 }
 ```

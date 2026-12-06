@@ -1,4 +1,4 @@
-# The Liar and the Little Monster: The Lazy Way to Kick Lust Out of Your Life for Good
+# The Liar and the Little Monster: The Lazy Way to Be Done with Porn and Other Sexual Addictions for Good
 
 **Read it at [stopjerkingoff.com](https://stopjerkingoff.com/)**, online or as a PDF or EPUB.
 
