@@ -1,12 +1,12 @@
 # Stolen Water {#stolen-water}
 
-You've heard it in your own voice: "I'm doing nothing wrong." It's the Liar's line, thrown from under the window.
+You've heard it in your head: "I'm doing nothing wrong." It's the Liar's line.
 
 Then why the locked door? The ear listening for footsteps. The phone turned face down. The chat you delete. The app buried in a folder. The look at a woman, then a glance around to see who saw. Where does that rush come from? A man locks the bathroom door to take a shower, and gets no thrill from it. Privacy has no rush. Getting away with something does.
 
 Nobody gets a thrill from sneaking a glass of orange juice, because nothing in you objects to it. You usually hide a thing when part of you has already judged it. That part isn't an accuser. It's your own good sense, still awake.
 
-A Christian will add that you never had to hide from God. He already knows, and like the father in Jesus's story of the runaway son, he still wants you home. If you don't believe, the plain part stands: the hiding tells you what you already think of it.
+A Christian will add that you never had to hide from God. He already knows, and like the father in Jesus's story of the runaway son, he still wants you home. Either way, the hiding tells you what you already think of it.
 
 ![](images/illustrations/feels-good-sneaking-orange-juice.png){.illustration width=80%}
 
@@ -45,8 +45,6 @@ Paul, one of the first Christian leaders, once wrote to a church about growing u
 He didn't fight them off. He put them away, because he'd outgrown them. You don't have to grit your teeth to get there, either.
 
 Here's who you're growing into. Not a boy who's been told no. A man who's got better things to do.
-
-One question is left. If it's harmless, why does it keep taking you further?
 
 <!-- 2026-11-28 NEW CHAPTER, split from But It Feels Good (James, reading ch 10, on 'The naughty part': 'Good section. And we can say that this is part of the reason we don't tell you to cut now. I was told as a kid to not watch so many cartoons, but now that I can, I don't want to. I grew up. I wasn't told to. I just moved on. No shame. No no cartoon streaks. No Anonymous no cartoon meetings. Just stopped because I'm not a [swear] kid anymore. It's time to put away childish things. And jerking off like a monkey hiding away... That's not what a man on a mission does. Could you imagine Jesus saying he needed to rub one out one last time at the last supper before going to the cross?'). The opening three paragraphs and the orange-juice drawing are moved unchanged from But It Feels Good. New: 'Why nobody's forbidding you' (with a 'feed him if you like' reminder), 'Cartoons', and 'Childish things' (1 Cor 13:11, WEB). James's f-word kept out per the swearing cap. The Last Supper line is reworded reverently: it's kept as an image of the absurd, without crude words next to Jesus's name. -->
 

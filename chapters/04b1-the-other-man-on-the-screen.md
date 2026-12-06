@@ -30,11 +30,9 @@ Something in a man says he should be the one in the story. Porn sits him in a da
 
 Notice what just happened. You saw the thing clearly for one second, and the first thing you heard was a way to keep it. The Liar offered. You reached. Something else is always on offer: a scroll through the feed, a swipe through faces, a story from a woman you'll never meet, a match you text until two. But the seat hasn't changed. Different screen, same glass.
 
-Upstairs, the Little Monster doesn't care where you sit. He only wants the plate. The Liar is the one who tells you the seat is the prize.
+The Little Monster can't tell one seat from another. Any plate will do. The Liar is the one who tells you the seat is the prize.
 
 It was never you in the scene. And here's the good part: the seat in that booth was never the prize, so leaving it takes nothing from you. Nobody's going to drag you out of it. You'll just know where you're sitting.
-
-You've told yourself one more thing about that seat. *It isn't cheating.*
 
 <!-- 2026-11-25 PROOF LOOP, new bite-sized chapter (James: a friend got off porn when he realized he was getting off on watching other men with women; 'seems chapter worthy'). The friend appears as an anonymous 'one man'; no quote is given because none was verified. James's phrase 'beta male' rendered as 'the cheap seats' (evergreen rule, no trendy slang). No outside testimony found and verified for this point; if one turns up, add it with its source. -->
 

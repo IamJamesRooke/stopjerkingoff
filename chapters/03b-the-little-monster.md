@@ -8,9 +8,9 @@ Half of that is true. Start with the true half.
 
 ## Nothing's wrong with your drive {-}
 
-There's nothing wrong with your sex drive. A Christian will tell you God made it, and made it strong on purpose. If you don't believe, the point still stands. It's the reason any of us are here.
+There's nothing wrong with your sex drive. A Christian will tell you God made it, and made it strong on purpose. Either way, it's the reason any of us are here.
 
-Look at where a drive like that is meant to take a man. Out of his room. Across the floor at a wedding, to say something stupid to a woman who laughs anyway. Toward a home, a table with too many chairs around it, and now and then a kid with her eyes and his nose.
+Think where a drive like that is meant to take a man. Out of his room. Across the floor at a wedding, to say something stupid to a woman who laughs anyway. Toward a home, a table with too many chairs around it, and now and then a kid with her eyes and his nose.
 
 Near the start of the Bible is the story of the first man and the first woman. In it is a line about every wedding since. A man "will join with his wife, and they will be one flesh."
 
@@ -70,7 +70,7 @@ The pest trains the itch, and then gets thanked for scratching it.
 
 ## "A man has to eat" {-}
 
-*A man has to eat.* That's one of the Liar's favorite lines, thrown up from the yard in your own voice. Give it a fair hearing.
+*A man has to eat.* That's one of the Liar's favorite lines. Give it a fair hearing.
 
 The habit does look like hunger. There's an empty feeling, you act, and you get relief. Set the two side by side.
 

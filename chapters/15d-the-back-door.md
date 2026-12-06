@@ -32,7 +32,7 @@ The men who defend the hand have one fair point, and this book grants it. The Bi
 
 Jesus didn't need to name the act. He went behind it. In the Sermon on the Mount, his famous teaching on a hillside, he said that "everyone who gazes at a woman to lust after her has committed adultery with her already in his heart." He put the sin in the look and the thought, and that's where the film plays.
 
-If you don't believe, drop the verse and keep the chain. The hand needs the film. The film is lust. And lust is the very thing you meant to leave.
+Here's the chain in plain words. The hand needs the film. The film is lust. And lust is the very thing you meant to leave.
 
 ## The door he left open {-}
 
@@ -48,7 +48,7 @@ That's how the man who quit the screen ends up back at it. Now he's shocked to f
 
 Then look at the one man who is. It's one in the morning, the door's locked, and he's promising himself Monday. His evenings go to the hand. His word goes, every time he says "never again".
 
-And look at what the hand teaches. A body learns that desire is something to get rid of fast, alone, with nobody to answer to. A man practices that for years. Then he marries, and the habit can follow him into the marriage. The good news is that a body can learn something better, and it starts the day the feeding stops.
+And think what the hand teaches. A body learns that desire is something to get rid of fast, alone, with nobody to answer to. A man practices that for years. Then he marries, and the habit can follow him into the marriage. The good news is that a body can learn something better, and it starts the day the feeding stops.
 
 The world calls this self-love. It's an odd kind of love that needs the door locked and so often leaves you feeling worse.
 
@@ -56,13 +56,11 @@ The world calls this self-love. It's an odd kind of love that needs the door loc
 
 Here's one test to keep. Ask of anything you do: is this a gift, with a person at the other end? Or is it a hit I'm taking?
 
-A gift is given to someone, and you stay. Sex was made to be that kind of gift, inside a marriage. Believe that or not, a gift needs someone there to receive it. A hit is taken, and you leave. The hand gives nothing to anyone. A woman on a live cam may be a real person, but you pay and then you log off. That's a hit with a price tag.
+A gift is given to someone, and you stay. Sex was made to be that kind of gift, inside a marriage. And any gift needs someone there to receive it. A hit is taken, and you leave. The hand gives nothing to anyone. A woman on a live cam may be a real person, but you pay and then you log off. That's a hit with a price tag.
 
 ![](images/illustrations/backdoor-gift-or-hit.png){.illustration width=80%}
 
 No vow tonight, and no count. Just one question. Has the hand ever paid you anything but relief from its own itch?
-
-That's the hand and the film. So why did none of this ever seem strange to you?
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). This chapter now merges The Film in Your Head and The Back Door, and moves up into Part Three, straight after the screen's lies. ONE LIE, in the reader's words: 'Fine. No porn. But the hand on its own is natural.' It answers James's proof loop (g), 11-29: he was 'still not convinced masturbation itself is bad' and wanted it clear that masturbation is a film in your mind, porn is the same film more vivid, and porn is cheating and simping. Previous text of both files is saved whole in editorial/PARKING.md. Parked: the 1 Corinthians 6:12 epigraph and the Corinth slogan; 'MO'; 'spank bank'; the 2017 study paragraph (nine in ten not compulsive; one in eight in distress); the Catholic teaching sentence; the paycheck paragraph (picture diet: 'relief from its own itch' is one line here); the room-and-door framing ('second room', 'the terms at this door'), which belongs to Part Six. Matthew 5:28 is paraphrased, not quoted. The best-friend test now lives in It Isn't Cheating and is called back in one line. Drawings no longer used here: worlds-lies-her-best-friend, film-hungry-pipsqueak. -->
 

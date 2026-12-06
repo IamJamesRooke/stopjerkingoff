@@ -28,7 +28,7 @@ A lie that only works while you're aroused isn't a belief. It's a permission sli
 
 ![](images/illustrations/cheating-forged-permission-slip.png){.illustration width=80%}
 
-Upstairs, the Little Monster doesn't care what you call it. He only wants the plate.
+The Little Monster has no word for cheating. All he knows is dinner.
 
 ## If you're single {-}
 
@@ -38,7 +38,7 @@ Each time, you practice wanting a woman who asks nothing, says nothing, and vani
 
 ## "She's never in the mood" {-}
 
-The Liar has a backup line, and it sounds like yours. *She's never in the mood. She's tired. She turns away. It's been a month, and a man has to do something.*
+The Liar has a backup line. *She's never in the mood. She's tired. She turns away. It's been a month, and a man has to do something.*
 
 That ache is real, and it hurts. Her no is still hers to give. It was never your excuse.
 
@@ -57,8 +57,6 @@ The screen never warmed a marriage. It only makes a cold one easier to live in.
 Nobody had to argue you out of the lie. You swapped places, and you knew.
 
 None of that is said to make you feel worse. If you're married, she deserves to hear it from you, plainly, for her sake, ideally with a counselor beside you. For now, just stop calling it faithful. That's all this asks, and you can't fail at it.
-
-Some men want more than a screen. They want one that talks back.
 
 <!-- 2026-12-01 NEW CHAPTER, OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). ONE LIE, in the reader's words: 'It isn't cheating.' This was James's own lie from the proof loop (c): 'Watching porn I was cheating.' Built from the 'It isn't cheating' paragraph of The Lies About Porn (the swap, the coworker test, the open-door line) and the best-friend test in The Film in Your Head. NEW MATERIAL: 'She's never in the mood' (a cold reader of the outline asked for it; no chapter answered it). It keeps the book's rule that her no is never his excuse, and blames nobody. 'When the lie works' is from the outline card: the lie only works while the blood is up. Telling a wife is promised for later without sending the reader to find it. Drawing reused: lies-the-other-way-around. The drawings thread may add more (ideas: the permission slip he signed himself; the two backs in a cold bed). Not used: the 2006 to 2014 marriage study from The Lies About Porn (parked; it needs its page checked, and the swap does the work without it). -->
 

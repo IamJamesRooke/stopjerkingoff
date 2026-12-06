@@ -8,7 +8,7 @@ Most men think they've counted the cost and found it small. Nothing has blown up
 
 Look at the picture inside that thought. It's a landmine, buried somewhere ahead. One day a man might step on it. His wife finds the history, or his boss finds the laptop. Or he might cross the whole field and never touch it. So each morning he checks himself over, finds both legs attached, and says, "So far, so good."
 
-That picture is wrong, and it's the one that keeps you walking. It sounds like your own thought. It's the Liar's line, thrown from under the window, and you've been signing it every morning.
+That picture is wrong, and it's the one that keeps you walking. It sounds like your own thought. It's the Liar's line, thrown from under the window, and you've been buying it every morning.
 
 ## The account {-}
 
@@ -16,7 +16,7 @@ A truer picture is a bank account somebody skims every day. The skimmer quietly 
 
 ![](images/illustrations/costs-the-bank-account.png){.illustration width=80%}
 
-That's how the habit charges you. The cost isn't buried up ahead. It's already being paid. You paid some last night. You paid some this morning, getting up a little flat and a little ashamed. Every plate you carried up, you paid for. The Little Monster has never paid a coin.
+That's how the habit charges you. The cost isn't buried up ahead. It's already being paid. You paid some last night. You paid some this morning, getting up a little slow and a little ashamed. Every plate you carried up, you paid for. The Little Monster has never paid a coin.
 
 None of it is big enough to call a disaster. That's why you never see the total.
 
@@ -32,7 +32,7 @@ That's the flat feeling. You've got your coffee, your list and your good intenti
 
 ## Your head {-}
 
-C.S. Lewis, the Christian writer, put it in three words: "indulgence brings fog". He meant a man stops seeing himself straight. There's a plainer fog too. Part of it is tiredness. The bigger part is that the habit takes over a corner of your mind. You're always replaying the last time.
+Lewis put it in three words: "indulgence brings fog". He meant a man stops seeing himself straight. There's a plainer fog too. Part of it is tiredness. The bigger part is that the habit takes over a corner of your mind. You're always replaying the last time.
 
 Another man wrote, "I feel like coming out from a fog that has been around me all this time." He hadn't known he was in it. Nobody does until it lifts.
 
@@ -86,7 +86,7 @@ One of the Bible's first stories shows how that works. Adam, the first man, ate 
 
 God didn't leave. Adam hid. And God came through the garden calling for him, "Where are you?" The way back is still open. He's already calling. All you do is answer, and step out of the trees.
 
-If you don't pray, the story still fits. Nobody sends a man into hiding. His own shame does it, and it's his own conscience he's hiding from.
+The story fits any man. Nobody sends a man into hiding. His own shame does it, and it's his own conscience he's hiding from.
 
 ## The skimming stops {-}
 

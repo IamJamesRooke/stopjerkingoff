@@ -42,7 +42,7 @@ You still choose. But the menu was written for you.
 
 ## Who's behind it {-}
 
-The Bible names who's behind the sales pitch. Paul, the early Christian leader, called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says he has "blinded the minds of the unbelieving."
+The Bible names who's behind the sales pitch. Paul called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says he has "blinded the minds of the unbelieving."
 
 Blind is the word. The Liar doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying.
 
@@ -50,13 +50,13 @@ Blind is the word. The Liar doesn't drag a man up the stairs. He just makes sure
 
 Jesus had a name for the devil too, and his friend John wrote it down. Some men wanted Jesus dead, and Jesus told them whose work that was. The devil's. Then Jesus said, "When he speaks a lie, he speaks on his own; for he is a liar, and its father." Lies are his own work.
 
-That explains the clerk's last trick. He has no key to your house, and he can't climb your stairs. So he stands in your yard, under your window, with your file open, and throws his voice, the way a ventriloquist makes a puppet seem to talk.
+That explains the clerk's last trick. He has no key to your house, and he can't climb your stairs. So he stands in your yard, under your window, with your file open, and throws his voice.
 
 He isn't guessing what to say. He's reading from the file. So the line shows up at your weak hour, about the thing you'd pick, in the words you'd use. That's why it fits so well, and that's why you took it for your own: "It's my own choice."
 
 ![](images/illustrations/file-reads-under-your-window.png){.illustration width=80%}
 
-If you don't believe in a devil, the name still fits. Look at who gets paid. The engineers don't have to believe in him either. They only have to meet their goals, and their numbers go up every time you feed the Little Monster.
+Follow the money, and the Liar's name still fits. The engineers don't have to believe in him. They only have to meet their goals, and their numbers go up every time you feed the Little Monster.
 
 ## What it means {-}
 

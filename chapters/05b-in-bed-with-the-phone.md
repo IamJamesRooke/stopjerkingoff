@@ -34,7 +34,7 @@ He'll hurry the children's bedtime story. He'll wait for the house to go to bed.
 
 For many men this is the last excuse to give way, because the fear feels so practical. "I've got work in the morning. I can't lie awake."
 
-Some men remember sleeping fine before the habit. So who's been keeping you awake since?
+Some men remember sleeping fine before the habit. So what changed?
 
 The bed became the Little Monster's dinner bell. Lights out is the cue. Every night the Little Monster wakes up just as you lie down, and you can't settle until he's been fed. Then you sleep, and you thank the habit.
 

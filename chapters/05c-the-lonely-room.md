@@ -20,17 +20,17 @@ You're alone in an apartment or a hotel room. Nobody to touch, nobody who knows 
 
 The ache is real, and it's a good ache. People are built for company. "It is not good for the man to be alone" is the first thing God calls not good in the whole Bible, in Genesis, its first book. Even a skeptic can see the point. Prisons use being alone as a punishment.
 
-C.S. Lewis, who wrote the Narnia children's stories, answered a letter about this very habit. He said it "sends the man back into the prison of himself, there to keep a harem of imaginary brides." A harem is a houseful of wives. His are all in his head.
+Lewis answered a letter about this very habit. He said it "sends the man back into the prison of himself, there to keep a harem of imaginary brides." A harem is a houseful of wives. His are all in his head.
 
 Every time, you finish more alone than you began, in the same empty room with one more thing nobody knows about you. The Little Monster doesn't want company. He wants a plate.
 
-A secret is a wall. You're building it yourself, one evening at a time, between you and everyone who might love you. Every plate you carry up lays another brick. And a wall can come down. Some men start by telling one safe person one true thing.
+Every secret is a brick. You lay them yourself, one evening at a time, between you and everyone who might love you. Every plate you carry up adds another. And a man can take them down, one brick at a time. Some men start by telling one safe person one true thing.
 
 ![](images/illustrations/lonely-the-wall.png){.illustration width=80%}
 
 Loneliness has broken men who quit by willpower alone. One man set himself a goal of five years and reached day 280. He had, in his own words, "even lost interest in porn". Then he went back to it. He wrote, "I ended up relapsing because I was overwhelmed by extreme loneliness and the feeling that nothing in my life was going right."
 
-The porn had gone, but one lie was still standing: when a man is lonely enough, this is where he goes. It sounded like his own thought. It was the Liar's line, and the man was still signing it. No number of days will make it go away. It has to be seen through. And one night of going back doesn't erase the days. You learned something on every one of them.
+The porn had gone, but one lie was still standing: when a man is lonely enough, this is where he goes. It sounded like his own thought. It was the Liar's line. No number of days will make it go away. It has to be seen through. And one night of going back doesn't erase the days. You learned something on every one of them.
 
 Loneliness is a hunger for people, and the habit feeds it a photograph.
 
@@ -44,11 +44,9 @@ A hard day, a bored hour, a sleepless night, a lonely room. In every one the hab
 
 A man who believes he needs the habit to cope will reach for it every time life presses on him. A man who knows he doesn't need it stops reaching for it, and his hands are free for something real.
 
-Jesus made an offer to tired men. "Come to me, all you who labor and are heavily burdened, and I will give you rest." Believe him or not, notice the word he chose. Rest. It's better than relief, and you know the difference. Relief is what you've been buying every night for years, and it has never lasted until morning.
+Jesus made an offer to tired men. "Come to me, all you who labor and are heavily burdened, and I will give you rest." Notice the word he chose. Rest. It's better than relief, and you know the difference. Relief is what you've been buying every night for years, and it has never lasted until morning.
 
 So the next time life presses on you, ask one small thing. Do I need this, or does the Little Monster?
-
-You've heard everything the habit is supposed to give. Now look at what it charges.
 
 <!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 05-the-times-we-reach-for-it.Rmd; the source notes for everything here are in that file. -->
 
