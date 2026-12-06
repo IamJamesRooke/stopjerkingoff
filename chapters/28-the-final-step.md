@@ -1,5 +1,9 @@
 # The Final Step {#the-final-step}
 
+<!-- 2026-12-06 five-star run (bH-ch52-55, round 1): step 4 now matches the Introduction (kick him off the step, the Liar takes off running) and has its own drawing; the vow line gets a plain reason; the prayer preamble cut down; widened once outside the prayers; the duplicate kneeling drawing and the shout drawing cut. Both prayers untouched. -->
+
+<!-- 2026-12-06 five-star run (bH-ch52-55, round 2, final): the prayer lead-in trimmed and the swept-house sentence split; 'answer and plea' said once, with the plea marked as the believer's. Both prayers untouched. -->
+
 *I'm not ready.*
 
 If you're hearing this in the car, keep listening. Then say it out loud the first time you can be alone, today.
@@ -8,11 +12,11 @@ The final step is a decision, spoken out loud. For a believer it's a prayer, and
 
 ## One check {-}
 
-Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. A spoonful of sugar doesn't turn a glass of bleach into a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the old lie talking?
+Can you name a benefit lust still gives you? A passing doubt doesn't count. Neither do the few good seconds. Sugar in a glass of bleach doesn't make it a drink. If you can name a benefit, say it out loud and look at it hard. Is it a benefit, or only the Liar talking?
 
-Many men find the same one. *It calmed me down. It helped me sleep. It was mine.* Take it apart. What you felt was the Little Monster going quiet. Ten minutes later you were clearing the history, and by the next night he was banging again. Nothing came out of that room with you.
+Many men find the same one. *It calmed me down. It helped me sleep. It was mine.* Take it apart. What you felt was the Little Monster going quiet. Ten minutes later you were closing the app and clearing the history, and by the next night he was banging again. Nothing came out of that room with you.
 
-If it still holds, don't force the words, and don't put them off either. Say the doubt out loud, and look at it again before the day is out. "Tomorrow" is the old lie's favorite word.
+If it still holds, say the doubt out loud and ask what it has ever actually paid you. Look at it again before the day is out. Don't put the words off. "Tomorrow" is one of the Liar's favorite words.
 
 "I'm not ready" is the Liar's line too. Ready is a feeling, and it shows up after the No, not before. You don't have to feel brave, and you don't need a clean record. A man who's failed fifty times takes this step exactly like a man who's never tried.
 
@@ -20,21 +24,19 @@ If it still holds, don't force the words, and don't put them off either. Say the
 
 Jesus told men not to swear oaths at all. He asked for plain speech instead: "But let your 'Yes' be 'Yes' and your 'No' be 'No.'" That's all this step is: a plain No that you mean.
 
-So it isn't the old vow. This is an answer and a plea for help. You answer the Liar, and you ask for help to keep your answer. That's why you can't fail: none of it rests on your grit.
+So it isn't the old vow. A vow says, "I'll force myself." This says, "I've seen there's nothing there." It's an answer to the Liar, and for a believer it's a plea for help too. That's why you can't fail: none of it rests on your grit. The Liar has had your signature long enough. Today he gets a plain No, and no argument.
 
-It's one plain No, your answer to the Liar, the voice that's sounded like your own all these years. He's had your signature long enough. Today he gets a plain No, and no argument.
-
-After that, the plate stays down. No dinner, no room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. The pet has nothing you want. He starves out there, and sooner or later he goes quiet.
+After that, the plate stays down. No screen, no swiping, no second look held on purpose, no old scene replayed in your head. No room kept ready, nothing to come back for. For a while the pet may bang and rattle from outside, and ring the old telephone in the hall. Nobody answers. The pet has nothing you want. He starves out there, and sooner or later he goes quiet.
 
 ## The prayer {-}
 
 Here is how.
 
-**1. Go somewhere you can be alone and speak out loud.** If you can't be alone right now, wait for the first minute you can, today, and start here. Kneel if you're able. A man's knees teach his mind what's going on.
+**1. Go somewhere you can be alone and speak out loud.** If you can't be alone right now, wait for the first minute you can, today, and start here. Kneel if you're able. On your knees, your body tells your mind this is serious.
 
 ![](images/illustrations/final-step-kneel.png){.illustration width=80%}
 
-**2. Pray this.** Use your own words if you prefer, but keep every line of the No, and don't make it long or clever. The prayer leans on a promise in the Bible, from the apostle John: if we confess our sins, God forgives them and makes us clean. It also asks God to come and live in this house, meaning your life. Jesus told of a house swept clean and left empty, and worse trouble moved back in. This time the house gets filled. Near the end you'll also ask to be shown a man to go back for: one man you know who is still where you were, so you can help him.
+**2. Pray this.** Use your own words if you prefer, but keep every line of the No. It leans on a promise from the apostle John, one of Jesus's closest friends: if we confess our sins, God forgives them and makes us clean. It asks God to come and live in this house, meaning your life. Jesus once told of a house swept clean but left empty, and worse trouble moved back in. Near the end you'll ask to be shown one man you can help.
 
 > Father, I confess it.
 >
@@ -56,11 +58,9 @@ Here is how.
 >
 > In Jesus's name. Amen.
 
-![](images/illustrations/final-step-on-his-knees.png){.illustration width=80%}
-
 If you're Catholic, take this to Confession as well, and soon. The Church asks Catholics to bring sins like this to a priest. Your priest has heard it all before, and he's bound never to repeat a word of it.
 
-**3. If you don't pray, say this instead.** Say it out loud, on your feet. The No is for the voice that's been talking in your head, sounding like you. If you hold another faith, say it to God in the words your own faith gives you.
+**3. If you don't pray, say this instead.** Say it out loud, on your feet. The No is for the voice that's sounded like you all these years. If you hold another faith, say it to God in the words your own faith gives you.
 
 > I admit it.
 >
@@ -80,15 +80,15 @@ Add what it cost you, in your own words. Don't cut anything from the No.
 
 That's the decision, and it counts in full. A decision you've only thought is easy to un-think. One you've spoken has been heard, if only by you. If one day you want to pray the other version, it will still be here.
 
-**4. Then answer the voice.** Whichever version you said, turn toward the window, where the Liar stands in the yard. Say one word to him, out loud: "No." Give it no reason. Don't soften it. "Not tonight" is soft. Then put the plate down. Pick up the Little Monster by the back of the neck, the way you'd lift a kitten, carry him out the front door, and shut it behind him.
+**4. Then answer the voice.** Whichever version you said, turn toward the window, where the Liar stands in the yard. Say one word to him, out loud: "No." Give it no reason. Don't soften it. "Not tonight" is soft. Then put the plate down. Pick up the Little Monster by the back of the neck, the way you'd lift a kitten, carry him out the front door, and kick him off the step. Out in the yard, the Liar takes off running. Go back in and shut the door.
+
+![](images/illustrations/final-step-off-the-step.png){.illustration width=80%}
 
 **5. Then, on your feet, say:**
 
 **"Yes! I'm free!"**
 
 Shout it if the neighbors can stand it.
-
-![](images/illustrations/final-step-im-free.png){.illustration width=80%}
 
 Don't walk out of that room thinking "I must never do that again" or "I'm not allowed anymore". Those are a prisoner's sentences. Walk out thinking, "Isn't it wonderful? I never have to do that again. I'm free."
 

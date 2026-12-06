@@ -2,15 +2,19 @@
 
 # Let It Ring {#let-it-ring}
 
+<!-- 2026-12-06 five-star run (bH-ch52-55, round 1): opens on the armchair, Maltz credited after (book title dropped); the chapter's lie now comes from the yard in the Liar's 'you'; the slip widened past the screen and the hand; one cue widened (the match); 'ring-already-free' drawing cut; 'Now tell them' bridged, the wife paragraph split, 'plainly' said once. -->
+
+<!-- 2026-12-06 five-star run (bH-ch52-55, round 2, final): the Liar now calls from the yard in the armchair picture; 'Now tell them' tightened (wife paragraphs merged, one repeated line cut). -->
+
 *One now and then won't hurt. I know the way out.*
 
 You've said your No. Now you live as a free man. The telephone will still ring now and then. Here's what to do about it.
 
 ## The armchair {-}
 
-Maxwell Maltz, a plastic surgeon, wrote a famous self-help book called *Psycho-Cybernetics*. He had a picture for this: a ringing telephone you don't have to answer. Add an armchair.
+Picture yourself in an armchair, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate, and out in the yard the Liar is calling, "Go on, you could use one." For years you've jumped up and answered it. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
 
-You're sitting in it, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate. For years you've jumped up and answered it. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
+The telephone comes from Maxwell Maltz, a plastic surgeon who wrote a famous self-help book. He had a picture for this: a ringing telephone you don't have to answer.
 
 ![](images/illustrations/let-it-ring-armchair.png){.illustration width=80%}
 
@@ -20,31 +24,31 @@ First, the ringing has no power. A bell is a noise in the air, and a noise can't
 
 Second, not answering takes no effort. You're not wrestling the telephone. You're doing nothing, and doing it comfortably.
 
-Every cue you'll meet is only the pet dialing again. The empty apartment. The photo in the feed. The hotel room on a work trip. The bad day. Let it ring. It will stop, usually sooner than you'd think.
+Every cue you'll meet only sets the pet dialing again. The empty apartment. The photo in the feed. The match who texts at midnight. The hotel room on a work trip. The bad day. Let it ring. It will stop, usually sooner than you'd think.
 
 You know your hour. The shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A ring you saw coming is only a ring.
 
 ## Too easy {-}
 
-Men who've thrown the pet out and lived happily for years do let him back in. People assume such a man was still hooked. Not always. Stopping was so easy that he stopped taking the habit seriously. He thought, "I could allow myself one now and then. If it goes badly, I know the way out."
+Some men who've thrown the pet out and lived happily for years let him back in. People assume such a man was still hooked. Not always. Stopping was so easy that he stopped taking the habit seriously. Then a voice drifted in from the yard, sounding just like his own: "You could allow yourself one now and then. If it goes badly, you know the way out." He never noticed the "you". He took it for his own idea.
 
 It doesn't work like that. Just once does not exist.
 
-Stopping was easy because you saw the pet had nothing to give. Let him in for one, and you've told yourself he has something after all. Now you're a man who wants it again, and that man never found stopping easy.
+Stopping was easy because you saw the pet had nothing to give. Feed him once, and you've told yourself he has something after all. Now you're a man who wants it again, and that man never found stopping easy.
 
 You know him. You were him for years, with rules like "only on weekends" and "only this once". How long did it ever hold?
 
 So keep one answer for life, however long you've been free, and it costs no grit: No. Not once, for any reason. Not on a lonely night, not "to help me sleep", not "just to see".
 
-Years from now, on some quiet evening, drying a dish, an old thought may drift past. Nothing's there. It's only the memory of a call. Notice it, smile, and don't pick up.
+Years from now, on some quiet evening while you're drying a dish, an old thought may drift past. Nothing's there. It's only the memory of a call. Notice it, smile, and don't pick up.
 
 ![](images/illustrations/ring-drying-dish.png){.illustration width=80%}
 
 ## If you've already picked up {-}
 
-Say you catch yourself halfway in. You're at the screen, and it's already begun.
+Say you catch yourself halfway in. You're mid-scroll, or mid-swipe, or at the screen, or replaying an old scene, and it's already begun.
 
-You don't need a fight. Hang up first. Shut the screen, take your hand away, and leave the room. Give it a minute. An itch you don't scratch starts to fade on its own.
+You don't need a fight. Hang up first. Close it, put the phone down, take your hand away, and leave the room. Give it a minute. An itch you don't scratch starts to fade on its own.
 
 And if you went all the way? That was a slip, not a plan. Your No still stands, and you don't start over. If you pray, tell God plainly; he promised to forgive. You carried one plate. Put it down, and don't carry another.
 
@@ -52,23 +56,21 @@ And if you went all the way? That was a slip, not a plan. Your No still stands, 
 
 Don't wait to become a free man. Think about the man who never had the habit. He isn't different because he resists. He doesn't want it. You started being him when you saw there was nothing to want, and said your No.
 
-![](images/illustrations/ring-already-free.png){.illustration width=80%}
-
 Don't make stopping your whole story, either. The habit was a pest in the back room. It was never the story of your life. Whenever the thought of it crosses your mind, tomorrow or in forty years, be glad. You're free.
 
 ## Now tell them {-}
 
-One more thing a free man does. He stops hiding.
+One more thing, and it's a kind one. A free man stops hiding.
 
-Sometime in the first week or so, tell one person you trust. Tell him plainly, as news. "This had me for years. It's over. I wanted one person to know." You're not asking him to watch you.
+Sometime in the first week or so, tell one person you trust, plainly, as news. "This had me for years. It's over. I wanted one person to know." You're not asking him to watch you.
 
-If you have a wife, tell her too, and don't wait years. Tell her yourself, and tell her the whole of it: what it was, and for how long. Spare her the details unless she asks, and answer what she asks. Don't bring it to her as a victory. To her it may be a betrayal. Then let her set the pace. If there was another woman, or any risk to your wife's health, see a doctor this week. Then see a pastor or a counselor about how to tell her. How, not whether.
+If you have a wife, tell her too, and soon. Tell her yourself, and tell her the whole of it: what it was, and for how long. Spare her the details unless she asks, and answer what she asks. Don't bring it to her as a victory. To her it may be a betrayal, so let her set the pace. Telling her will hurt. It's also the only ground trust can grow back on. If there was another woman, or any risk to your wife's health, see a doctor this week. Then see a pastor or a counselor about how to tell her. How, not whether.
 
-If you share a bed with a woman you haven't married, tell her today, plainly and kindly. Your No covers that bed too. It changes her life as well as yours, so tell her plainly. The No is to the bed, not to her.
+If you share a bed with a woman you haven't married, tell her today, plainly and kindly. It changes her life as well as yours. The No is to the bed, not to her.
 
 Nobody else needs to be told, unless you've hurt them.
 
-The telephone isn't all you'll hear. Some nights a voice comes with it, and it sounds like yours.
+The telephone isn't all you'll hear. Some nights the voice from the yard comes with it, and it sounds exactly like yours.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART NINE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'One now and then won't hurt. I know the way out.' The first half of the old chapter. Holds the part header 'A Free Man'. 'Who needs to know' moved to The Locked Door and is restated here in a few lines for the day after the No. Parked: the four answers recap, the long wife section (its substance is in The Locked Door), the testing advice after paid sex. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
