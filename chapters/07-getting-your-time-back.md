@@ -23,7 +23,11 @@ The act is the smallest part of it. Count the rest.
 - **The night and the morning.** Eleven o'clock turns into one. The next morning is gone before it starts.
 - **The hours in your head.** No clock catches these. They're the minutes at your desk, at dinner and on the train when you're already planning tonight.
 
-The Little Monster upstairs only bangs until he's fed. You're the one who spends the evening carrying the plate.
+The Little Monster upstairs only bangs until he's fed. You're the one who does all the work.
+
+You shop for his dinner. You cook it. You carry the plate up the stairs. You stand there while he wolfs it down. Then you carry the dirty plate back down and wash the dishes, and you're too worn out to do anything else.
+
+His meal is the fastest part of the night. It's the cooking before and the dishes after that eat your evening, and they keep you from your mission and from everything better you could be doing.
 
 ![](images/illustrations/time-the-dropped-coat.png){.illustration width=80%}
 
@@ -108,3 +112,5 @@ Promise nothing. Just pick it, and notice what it is.
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Faith hinge 'Either way' cut; the plain reason stays ('And the years ahead are still yours'). Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): 'The Bible says God can make up for lost years' now gives its verse with a lead-in for the ear: Joel 2:25, World English Bible, first clause word for word ('I will restore to you the years that the swarming locust has eaten'). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-07 (Author): James on his audio listen: build out carrying the plate into the whole kitchen job (shopping, cooking, carrying, dishes); the eating is the fastest part. -->
