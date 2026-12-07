@@ -66,7 +66,7 @@ A single man shouldn't count on a wedding ring to fix it. Marriage doesn't switc
 
 This book makes no medical claim about the act itself. But the habit can still take its price from the body.
 
-Do the same thing the same way for years, and the body can learn to answer only to that. Some men call it the death grip.
+Do the same thing the same way for years, and the body can learn to answer only to that. A man's own hand grips harder and moves faster than any woman ever would, the same way every time. After enough years, nothing gentler gets through. Men call this the death grip: the body has been trained on a fist, and a real woman feels like nothing at all.
 
 Then a real woman arrives, and for some men the body won't work with her.
 
@@ -197,3 +197,5 @@ One cost wasn't on the statement, because you can count it yourself.
 <!-- 2026-12-05 CH20-23 round 2: 'women who aren't real' (clip risk); 'built'; the pet and your real hunger kept apart; 'you paid for'; the grip line made plain; spoken cue for the prayer section; 'Many men... say'. -->
 
 <!-- 2026-12-05 CH20-23 round 3 polish: 'Your confidence' (plainer than 'nerve'); 'back row at church'. -->
+
+<!-- 2026-12-07 (Author): James on his audio listen: unclear what the death grip is. Explained in place, plainly, no detail beyond grip and speed. -->
