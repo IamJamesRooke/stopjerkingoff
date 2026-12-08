@@ -6,11 +6,11 @@ Now look at what the feeling is reporting on.
 
 ## The bird and the egg {-}
 
-In the middle of the last century, a Dutch scientist named Niko Tinbergen offered nesting birds fake eggs made of plaster, the hard white stuff of a cast on a broken arm. He made them bigger than real eggs, with brighter color and bolder spots. Given the choice, many birds picked the fakes over their own. One fake was so big the bird kept sliding off it, and she climbed back on anyway.
+In the middle of the last century, a Dutch scientist who studied animals, Niko Tinbergen, offered nesting birds fake eggs made of plaster, the hard white stuff of a cast on a broken arm. He made them bigger than real eggs, with brighter color and bolder spots. Given the choice, many birds picked the fakes over their own. One fake was so big the bird kept sliding off it, and she climbed back on anyway.
 
 ![](images/illustrations/feels-good-the-plaster-egg.png){.illustration width=80%}
 
-Nothing was wrong with those birds. Their wiring said, "Big spotted egg: sit." Then somebody built an egg bigger and louder than any real one. Scientists have a name for a fake like that. They call it a supernormal stimulus. That's the real thing turned up past anything nature makes. So it pulls harder than the real thing.
+Nothing was wrong with those birds. Their wiring said, "Big spotted egg: sit." Then somebody built an egg bigger and louder than any real one, and it pulled harder than the real thing. Scientists have a long name for a fake like that, a supernormal stimulus, which only means a signal turned up past anything nature makes. You can forget the name. Remember the bird.
 
 ## Your wiring {-}
 
@@ -28,7 +28,7 @@ Nothing in your wiring was built for that. That's the plaster egg: bigger, brigh
 
 ## Hours for one picture {-}
 
-Think of one photo of a woman who seems to wake up looking like that. Nobody does. Count what went into the one picture you scrolled past in half a second. An hour or two of hair and makeup. A ring light, which is a lamp built to flatter a face. Shot after shot from the same spot: chin up, chin down, hip out, try again. Then the best one goes through filters and editing apps until it's more edit than photo.
+Think of one photo of a woman who seems to wake up looking like that. Nobody does. Count what went into the one picture you scrolled past in half a second. An hour or two of hair and makeup. A ring of bright lamps around the camera, built to flatter a face. Shot after shot from the same spot: chin up, chin down, hip out, try again. Then the best one goes through filters and editing apps until it's more edit than photo.
 
 ![](images/illustrations/egg-take-two-hundred.png){.illustration width=80%}
 
@@ -45,6 +45,8 @@ A plaster egg never hatches. The bird warms it for nothing.
 The answer isn't to chase a real woman and use her the same way. That's the same bird on a different egg.
 
 Your wiring isn't broken. It's being tricked. The bird never finds out it's plaster. You just did.
+
+Those are big claims from a man you've never met. So here's a fair question. Who's telling you this?
 
 <!-- 2026-11-28 NEW CHAPTER, split from But It Feels Good (James, reading ch 10: 'I think we need some sort of spelled out, YOU are that bird!!! With a diagram. You're attracted to breasts but those on the screen are super stimuli. Nothing in nature produces that. Those Instagram models. It's all filtered and edited. The woman spends hours getting that perfect shot, professionals might do split A/B testing to see which one works on you the best. You are being fooled with the super egg. Need drawings that show this without being too crude but really indicate the ridiculousness of it all.'). The Tinbergen passage and 'made to order' are moved unchanged from But It Feels Good. New: 'supernormal stimulus' named, 'You are that bird', 'Hours for one picture' (A/B testing hedged to 'some accounts'; platform-level testing is left to The Devil's Data Scientists), and the jewel beetle (Gwynne and Rentz, 1983, Journal of the Australian Entomological Society, 'Beetles on the bottle'; Ig Nobel Prize in biology 2011; males of Julodimorpha bakewelli attempted to mate with brown 'stubby' beer bottles whose dimpled base resembled the female's wing cases; ants of the genus Iridomyrmex attacked and killed some males on the bottles). Breasts kept to 'figure' and 'curves' per the no-tempting-specifics rule. -->
 
@@ -65,3 +67,7 @@ Your wiring isn't broken. It's being tricked. The bird never finds out it's plas
 <!-- 2026-12-05 CH8-11 FIVE-STAR RUN, round 1: 'plaster' glossed for the ear; lust range widened (Instagram clips, dating-app photos, the replayed scene); Helen of Troy and its drawing cut (unsupported claim, a second story); 'figure, curves' became 'shape, the way she moves'; advertisers paragraph cut to the tweaked egg; 'doll' became 'prop' (clip risk); the Liar back in the middle with his line; loophole closed: chasing a real woman to use her is the same egg. -->
 
 <!-- 2026-12-05 round 2: the tweaked egg now names the apps (no hidden 'somebody'); 'prop' glossed. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): the best-loved chapter, so three small touches only (fix 24): the bird comes first and "supernormal stimulus" second, in one clause, with leave to forget it (22 readers found the term hard and loved the bird); Tinbergen gets "who studied animals"; "ring light" said in plain words. No drawings cut. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): S1: new last paragraph hands to Who Is Telling You This. -->

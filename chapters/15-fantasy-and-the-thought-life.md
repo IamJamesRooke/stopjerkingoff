@@ -1,3 +1,5 @@
+# (PART\*) Down the Hall {-}
+
 # A Scroll Isn't Porn {#fantasy-and-the-thought-life}
 
 *I'm only looking. Looking is free.*
@@ -8,9 +10,38 @@
 
 <!-- 2026-12-06 five-star run: bC-ch32-35 round 3 (final). The phone and app lines at the close joined into one sentence. -->
 
+Before the first room, stand at the top of the hall and look at the men in it.
+
+The man who does it once a week looks down on the man who does it every night. The nightly man looks down on the one who pays. Each of them has an "at least".
+
+![](images/illustrations/trap-shallow-to-deep.png){.illustration width=80%}
+
+- **The nightly man.** Once a day, in bed, lights off. At least it's only once a day.
+- **The man who quit porn and kept the hand.** At least he doesn't watch anything.
+- **The man who keeps it all in his head.** At least nothing's on a screen.
+- **The man who chases.** He swipes, flirts, pays for dinner and waits. At least he isn't hiding behind a screen.
+- **The man who pays.** A monthly fee for one woman's pictures, or a woman he pays for an hour. At least it's honest.
+- **You.** At least you're reading a book about it.
+
+That last one is no safer than the rest. Reading about the plate isn't putting it down.
+
+The Liar, out in the yard, hands every man his "at least". He points at the next man, so you won't look at the plate in your own hands.
+
+![](images/illustrations/liar-says-at-least-not-him.png){.illustration width=80%}
+
+These aren't different kinds of men. It's one kind of man, feeding the same Little Monster, with a different excuse in each mouth.
+
+That doesn't make every room cost the same. The man who pays is hurting somebody else tonight. And a man who says, "I'm no better than he is, so I may as well go where he goes," has only found a new excuse. Deeper costs more. What's the same is the way out, and it's the same from every depth.
+
+Every "at least" is a room you haven't looked into yet. Shut one room on the Little Monster, and he doesn't leave the house. He picks up his blanket and moves down the hall. There's only one way to shut a door for good. You look inside and see there's nothing in the room you want.
+
+So look, one room at a time.
+
+## The first room {-}
+
 This room has no porn in it. It has a phone.
 
-Take a man who's quit porn, and means it. He's drawn a red line, and he stays on the safe side of it. But the safe side of that line still holds every app on his phone. No filter would flag a single picture in them.
+Take a man who's quit porn, and means it. He's drawn a red line, and he stays on the safe side of it. But the safe side still holds every app on his phone. No filter would flag a single picture in them.
 
 You know how the evening goes. "I won't look at porn. I'll just scroll for a bit."
 
@@ -22,43 +53,57 @@ The Liar clears his throat. *Go on. You're only looking. Looking is free.* And y
 
 ![](images/illustrations/liar-says-looking-is-free.png){.illustration width=80%}
 
-## Crumbs are still a meal {-}
+## Small bites still feed him {-}
 
-The Little Monster doesn't care where his food comes from. Scraps feed him as well as a banquet.
+The Little Monster doesn't care where his food comes from. Crumbs, the little bits that fall off the bread, feed him as well as a feast.
 
-The scroll works like the pilot light in a furnace, the tiny flame that burns all day. The urge at midnight never comes out of nowhere. The flame has been on since breakfast.
+Think of a stove with one small flame left on all day. Nothing boils, and nothing cools. That's the scroll. The urge at midnight never comes out of nowhere. The flame has been on since breakfast.
 
 And the app learns. Linger on one photo, and it tends to bring you more like it. It's built to find your red line and keep you standing right next to it.
 
-So the second look was never free. It was always a meal for the pet.
+So the second look was never free. It was always a meal for the pest.
 
 ![](images/illustrations/scroll-crumbs-at-the-line.png){.illustration width=80%}
 
+## The first look and the second {-}
+
+"Looking is just being a man," the Liar says. Half of that is true, and he needs the true half to sell the rest.
+
+Noticing is being a man. A woman walks past you in the grocery store, and you see that she's beautiful. That's the first look. It happened to you. You didn't do it, and there's nothing in it to feel bad about.
+
+The second look is one you do. You turn your head. You find a reason to walk down her aisle. On the phone, you stop the scroll, you zoom, you open her page.
+
+That's the whole rule, and it works anywhere.
+
+**The first look happens to you. The second one you do.**
+
+A man who works among women all day doesn't have to study the floor. He sees them, and he gets on with what he came to do. A man whose job is on the feed lets her picture scroll by like the rest.
+
+Jesus drew his line in the same place. He didn't say that seeing a beautiful woman is a sin. His line was the look that lusts after her, a look with a purpose. You can check that line against your own nights. Did the plate ever go upstairs without a second look first?
+
+One word for the man who can't tell which look he gave. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. Skip the checking. When you can't tell, call it a first look, and don't go back for another. Don't put yourself on trial, and don't confess the same thing twice. That kind of over-checking is common, and a doctor or a counselor can help.
+
 ## One question {-}
 
-Try a different reaction next time, before the second look. Ask the woman in the picture one question, in your head, and ask it kindly. You don't need an answer. Ask it once, and move on.
+Here's something to put where the second look used to go. Ask the woman in the picture one question, in your head, and ask it kindly.
 
 **Why are you doing that?**
 
 Try it on the woman in the bathroom mirror. Think about her, not the body. What is she doing?
 
-She's standing in a bathroom, alone, holding a pose for a phone. She's somebody's daughter, with a phone and a bathroom light. You can't know why she posted it. You do know she's a person.
+She's standing in a bathroom, alone, holding a pose for a phone. She's somebody's daughter. You can't know why she posted it. You do know she's a person.
 
 Don't blame her for the picture. She grew up in the same world you did, and it taught her what gets attention.
 
 A minute ago she was a picture. Now she's a person. "Looking is free" can't survive that switch. It only works while she's a picture.
 
-## The first look and the second {-}
-
-Jesus drew his line at the look, not at any website. He doesn't say that seeing a beautiful woman is a sin. Noticing beauty isn't lust. His line is the look that lusts after her, a look with a purpose. For many men it's the second look, the one you go back for.
-
-One word for the man who can't tell which look he gave. Some men get stuck checking whether a look or a thought was a sin, and go over it for hours. If that's you, read this book differently. When you can't tell, don't put yourself on trial. Just don't go back for another look. Don't confess the same thing twice. That kind of over-checking is common, and a doctor or a counselor can help.
+The question is for you, not for her. Don't send it. Don't write to her at all. "She's a person now, so I'll say hello" is the second look with better manners. Ask it once, in your head, and move on. You don't need an answer.
 
 ## The women who are there {-}
 
-That question was for a woman on a screen. For the women in front of you, there's an older rule. Paul gave it in a letter to a young pastor, and it's hard to improve on. Treat "the elder women as mothers; the younger as sisters, in all purity."
+That question was for a woman on a screen. For the women in front of you, there's an older rule. Paul, one of the first Christian leaders, gave it in a letter to a young pastor. Treat "the elder women as mothers; the younger as sisters, in all purity."
 
-The older ones are mothers. The younger ones are sisters. A man doesn't look his sister over. He's just glad she's there.
+The older ones are mothers. The younger ones are sisters. A man doesn't look his sister over. He's just glad she's there. And you don't need a Bible to see why it works. A sister is a person first, and it's hard to use someone you see that way.
 
 ![](images/illustrations/mothers-holding-the-door.png){.illustration width=80%}
 
@@ -68,7 +113,7 @@ The woman on your phone isn't in the room. She's light on a piece of glass.
 
 The scroll has never given you anything but the itch for the next swipe.
 
-Keep the phone, but an app that keeps walking you up to your line can go. Next time, ask your one question. You'll see a woman alone in a bathroom, holding a pose for a phone.
+Keep the phone. An app that keeps walking you up to your line can go. Next time, ask your one question. You'll see a woman alone in a bathroom, holding a pose for a phone.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'm only looking. Looking is free.' Merges A Scroll Isn't Porn and Why Are You Doing That? The joke lands on the pest, never on her: the fish-kiss and pulled-muscle lines, the captions and the list of things to tell her ('put some clothes on') are parked, with the shirtless man, 'some women do this on purpose' and the pin-up drawing. The scrupulosity paragraph is kept. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -149,3 +194,7 @@ Keep the phone, but an app that keeps walking you up to your line can go. Next t
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Picture him trying it' section (pest pouting in the mirror, rotting-cheese line, drawing) cut; closing mirror clause replaced by her own picture. 'Notice' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): Matthew 5:28 no longer quoted here (The Back Door gives it in full); now 'Jesus drew his line at the look' and straight on, 'the look that lusts after her, a look with a purpose'. 'You don't have to throw out the phone' now 'Keep the phone'. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 18 and S6. Every Man in the Trap is folded in here as the opening of the part (line-up of "at least" men plus the reader's own, guard against "I'm the same as the man who pays", the blanket down the hall); the (PART) header moved here from 14-types-of-user.md. New rule "The first look happens to you. The second one you do" with the grocery store, the man who works among women and the man whose job is the feed; "Looking is just being a man" answered; the one question now ends in moving on, never a message to her; the over-checking paragraph says how to read differently. Fix 24: pilot light became a stove flame, crumbs glossed, "pet" became "pest". -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss ('leaders', was 'teachers'). -->

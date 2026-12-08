@@ -2,7 +2,7 @@
 
 "So I'm hooked. That makes it worse." No. It's the best news you've had in years, for two reasons.
 
-**First:** there's nothing in it for you. We carry on because we think there is, and we picture a gap in our lives if the habit went. There is no gap. All you ever got was the bait, a few seconds, and the Little Monster going quiet. Count the whole of it, and the habit gives you nothing. It takes.
+**First:** there's nothing in it for you. We carry on because we think there is, and we picture a gap in our lives if the habit went. There is no gap. All you ever got was a few good seconds, and no benefit at all. Most of what you felt was the Little Monster going quiet. Ten minutes later, and the next night, you were never once ahead of the man who never went up. Count the whole of it, and the habit pays you nothing. It takes.
 
 **Second:** you're not badly hooked. The hook is small, and it always was. Yes, he bangs sooner than he used to, but sooner isn't bigger. The Little Monster is tiny. The urge, by itself, is so faint you may have mistaken it for boredom.
 
@@ -24,7 +24,7 @@ A man who does it only once every two weeks can be every bit as caught as the da
 
 That doesn't make the damage small. Ask any man who's been at it for twenty years what it's taken from him. But the damage isn't permanent. You may have heard the path is worn in for life. Men walk off it every day, and grass grows back over a path nobody walks.
 
-Once you stop carrying the plate, nothing feeds the Little Monster, and he shrivels fast.
+Once you stop carrying the plate, nothing feeds the Little Monster, and he shrivels.
 
 ![](images/illustrations/good-news-he-shrivels.png){.illustration width=80%}
 
@@ -32,13 +32,13 @@ It's never too late. If you've been at this for decades, or several times a day,
 
 Never too late doesn't mean wait. Sooner is kinder to you.
 
-Men do go from daily to nothing in one step. For many men, the withdrawal is a few restless evenings. For some it's a few weeks. It passes. A man can even enjoy those evenings, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
+Men do go from daily to nothing in one step. Many men report that the withdrawal is a few restless evenings. Some report a few weeks. It passes. A man can even enjoy those evenings, because he knows what he's hearing. It's the Little Monster's stomach, rumbling.
 
 If it turns out harder than that for a while, you aren't lost. Look for a lie that's still standing.
 
 ## Time him tonight {-}
 
-You don't have to take any of this on trust. See for yourself.
+You don't have to take any of this on trust. See for yourself, with a ten-minute timer. You're not resisting him. You're timing him.
 
 Next time the Little Monster bangs, for the old scene, the app, the feed, or the woman you keep scrolling back to, don't fight him, and don't go up yet either. Sit down, set a timer for ten minutes, and listen. This isn't quitting, and it isn't a streak. You're promising nothing. When the timer goes off, the choice is yours, same as it always was. If you go up, you're still the one carrying the plate.
 
@@ -50,7 +50,7 @@ While you wait, notice three things.
 
 You may find the number drops before the timer goes off. The banging comes in waves, and every wave passes. The loudest thing in the room isn't the Little Monster. It's the voice saying you can't stand this.
 
-If you do go up afterward, give yourself a number then too. Then ask one question. Do you feel better than the man you were before the banging started? Or are you only back where you started? Either way, come back to the book.
+If you do go up afterward, give yourself a number then too. Then ask one question. Do you feel better than the man you were before the banging started? Or are you only back where you started? The next evening, ask one more. Is tonight's itch any smaller for last night's plate? Either way, come back to the book.
 
 You're not proving you're strong. You're finding out how small the Little Monster is.
 
@@ -58,17 +58,19 @@ You're not proving you're strong. You're finding out how small the Little Monste
 
 ## A Friday night {-}
 
-The lies paint a picture: a Friday night alone on the couch, with nothing to reach for, and that going on until you're eighty. Here's the real one.
+The lies paint a picture: a Friday night alone on the couch, with nothing to reach for, and that going on until you're eighty. Here's the real one, on some Friday after the banging has died down.
 
 A man comes home tired on a Friday. He eats. He watches the game and texts his brother about it. His phone stays on the counter. No swiping, no midnight scroll. Around eleven he notices he's sleepy, so he goes to bed. If anything bangs upstairs, it's faint. The man is asleep in ten minutes, and on Saturday he's up before the alarm, with the whole day in front of him.
 
 Nothing happened. That's the point. It's the evening the man caught in the habit is so afraid of, and it's just an evening, with no hole in the middle of it.
 
+Maybe your Friday has no brother in it. Four walls and nobody. This book won't tell you the walls are company. But look at what the habit did with that same Friday. The same four walls and the same nobody, with an hour gone and the banging booked for Saturday. An empty room is a real trouble, and it needs a real answer. The plate was never one.
+
 ![](images/illustrations/good-news-friday-night-later.png){.illustration width=80%}
 
 ## Fruit, not fists {-}
 
-Paul knew fists don't do it. He told the Christians in Galatia, a region in what is now Turkey, "walk by the Spirit, and you won't fulfill the lust of the flesh." The flesh is his word for appetite with nobody steering. Notice what he doesn't say here. Nothing about a harder jaw or a tighter fist.
+Paul, one of the first Christian leaders, said the same about fists. He told the Christians in Galatia, a region in what is now Turkey, "walk by the Spirit, and you won't fulfill the lust of the flesh." The flesh is his word for appetite with nobody steering. Notice what he doesn't say here. Nothing about a harder jaw or a tighter fist.
 
 A few lines on, he lists what grows in a man who walks that way. The last item on the list is self-control. He calls it a fruit, and fruit grows on a tree. Nobody ever got an apple by clenching his teeth.
 
@@ -109,3 +111,5 @@ Who told you?
 <!-- 2026-12-05 CH12-15 FIVE-STAR RUN, round 1 (ten reviewers): lust range widened at the timer and the Friday night; withdrawal honest ('for some a few weeks; either way it passes'); 'boredom for half your life' and 'bigger the relief' fixed; home-again drawing cut (back to back with the camping trip); 'the Liar's lips'; 'come back to the book'. Log: /mnt/project-files/editorial/ch12-15-5star/CHANGES.md. -->
 
 <!-- 2026-12-05 CH12-15 round 2: 'may have mistaken'; 'Army basic training'; repeated itch-is-easy line cut; the lie named ('One won't hurt'); 'no harder for you' cut (clip risk as a medical claim); 'so-called' dropped. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): wording sheet item 1 applied ("a few good seconds, and no benefit at all"; "ahead of the man who never went up"; "the bait" gone); the timer is named "a ten-minute timer" and "timing him", with the next-evening question added so it matches But It Feels Good. Audit B row 52: withdrawal is "many men report", and "shrivels fast" lost "fast". The Friday man had a brother who texts back (Liar line 21): one honest paragraph for the man with four walls and nobody, and the Friday is placed after the banging has died down. "Paul knew" became "Paul said" (the narrator is not a Christian yet). No drawings cut. -->

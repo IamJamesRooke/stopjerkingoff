@@ -1,52 +1,10 @@
-# (PART\*) Down the Hall {-}
-
-# Every Man in the Trap {#types-of-user}
-
-*At least I'm not him.*
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 18 and S6. THIS FILE NOW HOLDS NO CHAPTER. Every Man in the Trap (pull 2.41, 27 skimming) is folded into the opening of 15-fantasy-and-the-thought-life.md, which now also carries the (PART) Down the Hall header. Cut: the Pharisee and the tax collector (Luke 18) and its drawing every-man-pharisee-and-tax-collector.png; if it comes back, Audit A wants "standing at a distance" and no comma after "I thank you". Group S: drop this file from _bookdown.yml. The notes below are kept for the record. -->
 
 <!-- 2026-12-06 five-star run: bC-ch32-35 round 1. Two-week man given a face (the barbecue) and softened ('often means', 'Chances are', 'might be'); 'the damage can hide better' cut; line-up cut from seven men to five and announced aloud, each with an 'at least' (the single man and the married man parked); drawing every-man-one-pit cut; the Pharisee points at the tax collector; the Liar points at the next man; the tax collector 'asked for mercy'; 'Neither one is the measure of you' cut. Log: /mnt/project-files/editorial/rest-of-book/bC-ch32-35/CHANGES.md. -->
 
 <!-- 2026-12-06 five-star run: bC-ch32-35 round 2. Repeats of the one-trap point cut ('There aren't really any types...', 'So stop envying... more'); the pointing now starts 'with the Liar, out in the yard'. -->
 
 <!-- 2026-12-06 five-star run: bC-ch32-35 round 3 (final). Closing section renamed 'Room by room' so the ear doesn't hear the part title 'Down the Hall' twice. -->
-
-The man who does it once a week looks down on the man who does it every night. The nightly man looks down on the one who pays. And all of them envy the man who boasts he can go two weeks.
-
-The envy and the sneer make one mistake. They take these for different kinds of men.
-
-They aren't. It's one kind of man, with a different excuse in each mouth.
-
-## The line-up {-}
-
-Here are five of the usual men. Listen for each one's "at least".
-
-![](images/illustrations/trap-shallow-to-deep.png){.illustration width=80%}
-
-- **The nightly man.** Once a day, in bed, lights off. He calls it his sleeping pill. At least it's only once a day.
-- **The man who quit porn and kept the hand.** At least he doesn't watch anything.
-- **The man who keeps it all in his head.** At least nothing's on a screen.
-- **The man who chases.** He swipes, flirts, pays for dinner and waits. At least he isn't hiding behind a screen.
-- **The man who pays.** A monthly fee for one woman's pictures, or a woman he pays for an hour. At least it's honest.
-
-## One trap {-}
-
-Jesus told a story about two men who went up to the temple to pray. The first was a Pharisee, one of the strictest religious men of that day. He prayed, "God, I thank you, that I am not like the rest of men." Then he pointed out a tax collector standing nearby. Every man in the trap says a version of that prayer.
-
-The tax collector worked for the Roman rulers, and his own people despised him. He compared himself with nobody. He only said, "God, be merciful to me, a sinner!" Jesus said he was the one who went home right with God that day. He wasn't better. He was honest, and he asked for mercy.
-
-![](images/illustrations/every-man-pharisee-and-tax-collector.png){.illustration width=80%}
-
-That kind of pointing starts with the Liar, out in the yard. He points at the next man, so you won't look at the plate in your own hands.
-
-Every man in the trap is feeding the same Little Monster, and the way out is the same from every depth.
-
-## Room by room {-}
-
-Every "at least" is a room you haven't looked into yet. Shut one room on the Little Monster, and he doesn't leave the house. He picks up his blanket and moves down the hall.
-
-![](images/illustrations/liar-says-at-least-not-him.png){.illustration width=80%}
-
-There's only one way to shut a door. You look inside and see there's nothing in the room you want.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'At least I'm not him.' Trimmed. Holds the part header, now 'Down the Hall'. Parked: the epigraph (the prayer is quoted in place), the three things to keep in view, the toast speech (I Could Stop Any Time owns it), the four brakes (kept as two sentences), five men of the twelve-man line-up, 'One hit, three strengths' and the forum letters PMO and MO. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 

@@ -1,6 +1,6 @@
 It's two in the morning, and a man is lying in bed with his phone, breaking a promise he made an hour ago.
 
-The brightness is turned all the way down. The sound is off. His thumb hunts from tab to tab, and his face is as blank as a man waiting for a bus. The alarm is set for six.
+The brightness is turned all the way down. The sound is off. His thumb hunts from tab to tab. His face is blank, like the face of a man waiting for a bus. The alarm is set for six.
 
 In four minutes it'll be over. He'll wipe his hand on yesterday's T-shirt, clear his history, and drop the phone face down like it bit him. Then he'll stare at the ceiling and say the two words he said last week, and the week before.
 
@@ -12,7 +12,7 @@ Nothing in him is defective. He's been lied to, and a lie can be seen through.
 
 Everybody tells him it's normal. Nobody tells him why a normal thing leaves him staring at the ceiling.
 
-Maybe your night looks different. A dating app instead of a video. A site you pay by the month. A wife asleep down the hall. Same ceiling.
+Maybe your night looks different. A dating app instead of a video. A site you pay by the month. A wife asleep down the hall. Or no wife and no job yet, only a dorm bed with a roommate snoring six feet away, or your old room at your parents' house, with one ear on the stairs. Same ceiling.
 
 You know this man. Most men do. I've been him for decades.
 
@@ -28,7 +28,7 @@ There is no dragon.
 
 That overwhelming urge when temptation hits? That faint, fidgety itch, that craving? It's no dragon. It's a little monster. He isn't a real creature. He's a picture of that craving, and his name is the Little Monster.
 
-Your head is a house. Up in the back room lurks the Little Monster. A scrawny pipsqueak, the size of a house cat, who reeks like cheese left to rot in a car in midsummer. This pest has never paid a dime of rent. He doesn't even buy his own food, because you're the one who feeds him.
+Your head is a house. Up in the back room lurks the Little Monster. A scrawny pipsqueak, a puny little nobody the size of a house cat, who reeks like cheese left to rot in a car in midsummer. This pest has never paid a dime of rent. He doesn't even buy his own food, because you're the one who feeds him.
 
 ![](images/illustrations/intro-back-room.png){.illustration width=80%}
 
@@ -47,11 +47,11 @@ That's his dinner. All of it.
 
 Then he belches, curls up, and leaves you alone for a while.
 
-The "pleasure" you get is the silence. It's him shutting up. It's a car alarm down the street, finally cutting off.
+Most of the "pleasure" you get is the silence. It's him shutting up. It's a car alarm down the street, finally cutting off.
 
 But the silence never lasts. He got fed, so he got a little fatter, and now he wants more, and louder. He's up there stomping on the floor again.
 
-You know the solution. Stop carrying his dinner up. Throw his ass out the front door, and let the little pest starve outside!
+You know the solution. Stop carrying his dinner up. Pick him up, throw his ass out the front door, and let the little pest starve outside!
 
 ![](images/illustrations/intro-carry-him-out.png){.illustration width=80%}
 
@@ -102,11 +102,11 @@ And he's nothing to look at. He's a soft, flabby slob in a T-shirt two sizes too
 
 ![](images/illustrations/intro-voice-under-the-window.png){.illustration width=80%}
 
-He goes by a few names. The Bible calls him Satan, a Hebrew word that means the accuser. It calls him the devil, from a Greek word for a slanderer. In the Gospel of John, Jesus called him a liar and the father of lies. So this book calls him the Liar.
+He goes by a few names. The Bible calls him Satan, a Hebrew word for an adversary or accuser. It calls him the devil, from a Greek word for a slanderer. In the Gospel of John, Jesus called him a liar and the father of lies. So this book calls him the Liar.
 
 The Liar writes the first draft. You sign it.
 
-Don't believe in a devil? The name still fits. The lies are real either way. Even the ones you added, you heard somewhere first. An ad said it, or a buddy, or a website that gets paid every time you believe it.
+Is he real? Take the Liar as the devil, as Christians do, or as one name for every voice that gains when you believe the lie. The test works the same either way. The lies are real, whoever you think is telling them. Even the ones you added, you heard somewhere first. An ad said it, or a buddy, or a website that gets paid every time you believe it.
 
 Don't be scared of him, either. He's a cheap act. All he can do is talk. Look out the window, and you'll catch his lips moving.
 
@@ -130,19 +130,23 @@ Save your grit for something that deserves it. There are things to build and chi
 
 Not yet, though. He goes out near the end of the book, and not before.
 
-Here's how it'll go. You'll say one plain No, out loud, to that voice under the window. Then you'll put the plate down, pick up the pest, carry him out the front door, and kick him off the step. Out in the yard, the Liar takes off running. The pest can bang on the door and rattle the windows. He can ring the old telephone in the hall. Nobody's answering. With no room to come back to and no dinner coming, he starves.
+Here's how it'll go. You'll say one plain No, out loud, to that voice under the window. Then you'll put the plate down, pick up the pest, carry him out the front door, and kick him off the step. Out in the yard, the Liar takes off running. From out there, all the pest can do is ring the telephone. He can ring it all night. Nobody's answering. With no room to come back to and no dinner coming, he starves.
+
+You should know now where the book ends up, so it doesn't surprise you later. Its line is an old one: sex belongs with your wife, the woman you've promised to keep, and nowhere else. That's the Christian line, and it's a hard one. The plain reason is that sex is the most one body can say to another, and without the promise a man says it and doesn't mean it. You don't have to agree with it to keep reading. You only have to look.
 
 Until then, two rules.
 
 **First, don't try to quit.** Make no vows. Start no streaks. Don't cut down. You've done all that before, and here you are. You'll quit once, for good, when you see he has nothing you want. So call off the war.
 
-You don't have to fight him while you read. When he bangs and you go up, go up with your eyes open. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it, and don't call it a reward. You're waiting on a dirty, sulking little freeloader, and he's treating you like his slave. And listen for the sentence that sent you up the stairs. Whose voice was that?
+You don't have to fight him while you read. When he bangs and you go up, go up with your eyes open. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it, and don't call it a reward. You're waiting on a dirty, sulking little freeloader, a guest who eats and never pays, and he's treating you like his slave. And listen for the sentence that sent you up the stairs. Whose voice was that?
 
 ![](images/illustrations/intro-up-the-stairs-eyes-open.png){.illustration width=80%}
 
 That's not an order. One thing can't wait, though. Anything that hurts another person stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law.
 
-If you're married, that covers every woman who isn't your wife: the flirting, the texts, the meeting up. And don't tell yourself the rest is harmless to her. It isn't. Near the end of this book, you'll tell her, with a counselor's help if you can get it.
+If you're married, that covers every woman who isn't your wife: the flirting, the texts, the meeting up. And don't tell yourself the rest is harmless to her. It isn't. Near the end of this book you'll say your No, then tell one safe person, and then tell her, with a counselor's help if you can get it. If she asks you before then, don't lie.
+
+Don't let that talk be your reason to stop reading. The secret costs her the same whether you finish this book or not. It's her life too, and she's making her choices without knowing what you know. Many marriages come through that talk, and a marriage with no locked room in it beats the one you're guarding now.
 
 Nobody's telling you to sin. If you want to stop tonight, nothing in this book holds you back. If you've already stopped, stay stopped, and if you've deleted something, leave it deleted. If you pray, keep praying. God isn't waiting for you to clean up first.
 
@@ -256,3 +260,7 @@ SOURCES (Introduction): every quote below is from the research files; check each
 <!-- 2026-12-03 INTRO REVIEW (ten cold readers, editorial/plan-2026-12-03/intro-review; James: 'Edit away'): menu cut from nine to six and worded as acts; early hope line; the Liar's names moved after the ventriloquist and the picture; ventriloquist pronouns clarified; 'MORE' and the sleep claim softened; 'pipsqueak can't pin' and a rent repeat cut; rules paragraph split with the harm rule first; 'Delete no apps' becomes 'if you've deleted something, leave it deleted'; one line of grace ('God isn't waiting for you to clean up first') and 'you won't have to do it alone'. -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 6: a young man's night added to "Maybe your night looks different"; the book's destination named in "While you read" (the marriage line, in the wording sheet's words; "you don't have to agree"); "If she asks you before then, don't lie" plus a reason and a hope, so the telling is no motive to stop reading. Findings part 6 / fix 24: pipsqueak and freeloader glossed, the bus simile made plain, "pick him up" before "throw his ass out", the telephone "in the hall" dropped. Is-the-Liar-real answered in the wording sheet's sentence. Fix 25: Satan = "adversary or accuser". The menu and the monster passage are otherwise untouched. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 6: 'The pleasure you get is the silence' now 'Most of the pleasure' (wording sheet). Item 2: after the No the pest can only ring the telephone (was 'bang on the door and rattle the windows'). Item 10: the marriage line's plain reason is given in place (was 'when the book gets there it gives plain reasons'). Item 9: the order is the No, one safe person, then her. -->

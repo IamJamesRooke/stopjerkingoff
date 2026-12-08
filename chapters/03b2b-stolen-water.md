@@ -1,12 +1,18 @@
+# (PART\*) How Small He Is {-}
+
 # Stolen Water {#stolen-water}
 
-You've heard it in your head: "I'm doing nothing wrong."
+You've heard it in your head: "I'm doing nothing wrong." It sounds like you. It's the Liar, out under the window, throwing his voice.
 
-Then why the locked door? The ear listening for footsteps. The phone turned face down. The chat you delete. The app buried in a folder. The look at a woman, then a glance around to see who saw. Where does that rush come from? A man locks the bathroom door to take a shower, and gets no thrill from it. Privacy has no rush. Getting away with something does.
+A locked door proves nothing. A man locks the bathroom door to take a shower. That's privacy, and there's no thrill in it.
+
+This is something else. The ear listening for footsteps. The phone turned face down. The chat you delete. The app buried in a folder. The look at a woman, then a glance around to see who saw. There's a small rush in all of that. Where does it come from? Privacy has no rush. Getting away with something does.
 
 Nobody gets a thrill from sneaking a glass of orange juice, because nothing in you objects to it. You usually hide a thing when part of you has already judged it. That part isn't an accuser. It's your own good sense, still awake.
 
-A Christian will add that you never had to hide from God. He already knows, and like the father in Jesus's story of the runaway son, he still wants you home. And the hiding tells you what you already think of it.
+A Christian will add that you never had to hide from God. He already knows. Jesus told a story about a son who ran off and wasted everything, and a father who ran down the road to meet him when he came back. Christians say God is like that father, and he still wants you home. Believe that or not, the hiding tells you what you already think of it.
+
+Maybe none of this is you. You live alone, and you hide nothing from anybody. Then think back to fourteen, with your parents down the hall. It was sweeter then. That extra sweetness was the sneaking, and it was never in the thing itself.
 
 ![](images/illustrations/feels-good-sneaking-orange-juice.png){.illustration width=80%}
 
@@ -28,9 +34,9 @@ You can feed the Little Monster if you like. Nobody here is stopping you. That d
 
 ## Cartoons {-}
 
-When you were a boy, somebody probably told you to stop watching so many cartoons. Maybe they switched the TV off. Maybe you snuck an extra hour when they weren't looking, and it was the best hour of your week.
+Here's a small picture of how a man leaves a thing without a fight. Think of cartoons, the kind made for six-year-olds. When you were a boy, somebody probably told you to stop watching so many. Maybe they switched the TV off. Maybe you snuck an extra hour when they weren't looking, and it was the best hour of your week.
 
-Now you can watch cartoons all day. Nobody's stopping you. Chances are you don't.
+Now you can watch those cartoons all day. Nobody's stopping you. Chances are you don't.
 
 Nobody made you quit. You never counted days without cartoons. You didn't fight it at all. You grew up, saw them for what they were, and they stopped interesting you. No shame, no streak. You moved on.
 
@@ -61,3 +67,7 @@ Here's who you're growing into. Not a boy who's been told no. A man who's got be
 <!-- 2026-12-05 CH8-11 FIVE-STAR RUN, round 1 (lowest chapter, 3 stars): lust range widened (phone face down, deleted chat, buried app, the glance around); 'You only hide' became 'usually' and the verdict line became 'your own good sense, still awake'; one grace line with a plain reason (God already knows; the runaway son explained in place); the Liar tied in ('the secret is his whole sales pitch'); cookie jar cut (stacked); open-fridge loophole closed; the dad's-wallet shame picture and the boxed-toys line cut with their drawing; cartoons kept as the keeper picture; Paul kept. -->
 
 <!-- 2026-12-05 round 2: the open-fridge line heard once without a paradox; cartoons now say 'see it clearly, not only wait' (closes 'just wait'); Childish things trimmed so it doesn't repeat Cartoons. Proverbs 9:17 checked against WEB on Bible Hub: 'Stolen water is sweet.' -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 24 confusions. The opening now grants the bathroom door first ("A locked door proves nothing") and argues only from the rush of getting away with it (6 readers: "everyone locks the bathroom"). The cartoons section says in one sentence what the comparison is for, and which cartoons. The runaway son is told in a clause, as what Christians say. One paragraph added for the man who hides nothing (FINDINGS lie 3). The Liar is named at the top. No drawings cut. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): S1: this file now opens the part 'How Small He Is'. -->

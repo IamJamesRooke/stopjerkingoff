@@ -8,6 +8,8 @@ That's the normal way. It's a fight from the first day to the last. You crave th
 
 This way starts with relief. Like a man whose doctor just told him he's healthy, and who wants to hug the first stranger he sees.
 
+Easy is a big word, so here's what it means. It doesn't mean nothing will ever bang upstairs again. It means no fight. A fight is a man holding himself back from a thing he wants. This way ends with a man who doesn't want it.
+
 How? It won't make you stronger. It won't make you more disciplined. It changes one thing: how you see the habit.
 
 Don't take my word for it. Pick up one lie and turn it over.
@@ -18,7 +20,7 @@ It does feel like a reward. A rotten day, a locked door, and the knot in your sh
 
 Ask what that knot was. Part of it was the day. Part of it was the Little Monster, the craving upstairs, banging on the floor since lunch.
 
-You fed him, and the banging stopped. That was the whole reward. The day is still there, and so is the email you didn't answer.
+You fed him, and the banging stopped. That was nearly all of the reward. The day is still there, and so is the email you didn't answer.
 
 Picture a man who wears shoes two sizes too small, all day, for the joy of yanking them off at night. Would you call that a benefit of the shoes?
 
@@ -38,7 +40,7 @@ The normal way never looks. It makes a list. You write down what the habit costs
 
 "If I can just hold out long enough, the urge will die, and then I'll be happy."
 
-It sounds sensible. A few men do get free this way. Most end up where one man on a Christian forum did. He wrote that everything that depended on his own effort failed him sooner or later.
+It sounds sensible. A few men do get free this way. Most end up where one man did, who wrote about it online. He said everything that depended on his own effort failed him sooner or later.
 
 It fails for two reasons.
 
@@ -64,31 +66,38 @@ Second, **do I actually enjoy it?**
 
 Third, **why am I doing this to myself?**
 
-Start with the first question. What's the habit doing for you? Nothing. The porn does nothing. The hand does nothing. Judge it by your own nights. Once the answer is nothing, the other two answer fast. Do you enjoy it? Ask yourself ten minutes after. Why do it? Because you believed a lie.
+Start with the first question. What's the habit doing for you? This book's answer is nothing. The porn does nothing for you. The hand does nothing for you. That's a big claim, so don't take it on trust. Judge it by your own nights. Once the answer is nothing, the other two answer fast. Do you enjoy it? Ask yourself ten minutes after. Why do it? Because you believed a lie.
 
 Get that exactly right. This isn't the old line that the costs are bigger than the benefits. Most men know that already, and it has never helped them. There are no benefits.
 
 Not one.
 
-Yes, the finish feels good. Bait always does. You'll see the hook under it.
+"But it feels good." Yes, it feels good. Most of what you feel is the banging stopping, and the rest is real: a rush of a few seconds, and a body that goes calm and sleepy after. But "it feels good" and "it does me good" are two different sentences. A benefit is something you're better off for having had. So don't ask, "Did it feel good?" Ask, "Ten minutes later, and tomorrow night, am I ahead of the man who never went up?"
+
+You're not. You're back where you started, with tomorrow's itch already set. That's a few good seconds, and no benefit at all.
+
+Bait feels good too, if you're the fish. The good taste is what gets the hook in.
 
 ![](images/illustrations/easy-method-bait-and-hook.png){.illustration width=80%}
 
-Then there's everything else it's supposed to give you: the relaxation, the so-called release, the thrill of something new, the feeling of being wanted. Each one is a tight shoe. The relief is only the pinch stopping. This book takes them apart one at a time, along with the bargains, the "at least it's not porn" kind, and lust itself, the bigger appetite behind the habit.
+Then there's everything else it's supposed to give you: the relaxation, the so-called release, the thrill of something new, the feeling of being wanted. Each one is a tight shoe. Most of the relief is the pinch stopping. This book takes them apart one at a time, along with the bargains, the "at least it's not porn" kind, and lust itself, the bigger appetite behind the habit.
 
 ## What to do tonight {-}
 
-Tonight, do three things. None of them is "try harder".
+Tonight, do four things. None of them is "try harder".
 
 1. **Call off the war.** And tonight, stop hating yourself. It never helped once.
-2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life. And if he bangs tonight and you go up, notice whose hand carried the plate, and keep reading.
-3. **Keep reading, in order.** The length costs you nothing, because nobody asks you to stop before the end. An hour a night finishes it in under a week, but a chapter or two a day is plenty.
+2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life.
+3. **Time him.** If the Little Monster bangs tonight, don't fight him, and don't go up yet. Look at the clock and give him ten minutes. Call it the ten-minute timer. While it runs, give the banging a number from one to ten, and listen for the sentence that comes with it. This is watching, not resisting, and you're promising nothing. When the ten minutes are up, the choice is yours, same as it always was. If you go up, notice whose hand carried the plate. Ten minutes after, ask the question: am I ahead of the man who never went up?
+4. **Keep reading, in order.** The length costs you nothing, because nobody asks you to stop before the end. An hour a night finishes it in under a week, but a chapter or two a day is plenty.
 
 However often he bangs, keep reading.
 
-The stopping comes once, near the end, with a plain No you'll be glad to say. It's not the old vow. The old vow was a promise made on your own strength, before you understood the trap. This one you'll say with your eyes open. If you pray, you'll say it leaning on God. Read in order, say that No, never test it, and you can't fail.
+The stopping comes once, near the end, with a plain No you'll be glad to say. It's not the old vow. Every old vow was made the morning after, against a thing you still wanted. It was a bet that tomorrow night you'd be stronger than the wanting. This No comes after you've looked at each lie, one at a time, and it bets nothing on tomorrow's strength. If you pray, you'll say it leaning on God.
 
-Before any of that, a fair question. Who's telling you this?
+That's why you can't fail. There's nothing here to pass or fail. No count, no test, no zero to go back to. A man can still fall. A fall isn't the No failing, and it isn't a verdict on him.
+
+Before any of that, go upstairs and look at the one doing the banging. Start with the answer most men give for him.
 
 <!-- SOURCES (Chapter 1): every quote below is from the research files; check each against its page before publishing.
 - PARAPHRASED, not quoted (2026-11-17): the two lines from the man on a Christian forum (his own effort failed him; trying not to think about porn made it the centre of his thoughts). The post could not be opened to check the wording, so the body gives the sense only. Source: u/Red-Curious, r/TrueChristian, "How I overcame porn permanently" (original post), https://www.reddit.com/r/TrueChristian/comments/larhm7/
@@ -155,3 +164,7 @@ Before any of that, a fair question. Who's telling you this?
 
 <!-- 2026-12-02 ONE GESTALT (James lifted the lock): 'part of you goes on believing' became 'you go on believing' (no second liar inside); the No is now said to the old liar under the window, matching the Introduction and The Final Step; 'at the end' became 'near the end'. -->
 <!-- 2026-12-02 SERMON-NOTES PANEL (four cold lenses: Boss/Performer, Steady One/Pastor/Children, Analyst/Skeptic/Second-Language, Listener/Accuser; reports in /mnt/project-files/editorial/gestalt/review/). Fixes applied where two or more lenses agreed or the Pastor or Accuser flagged; see CHANGES in that folder. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 6: a fourth thing to do tonight, the ten-minute timer ("Time him"), framed as watching, not resisting; the fuller version stays in Good News, Twice. Right after "Not one." the wording sheet's account of the good seconds (grants the rush and the bodily calm, then "ahead of the man who never went up?"), so the skeptic isn't left with a contradiction (19 nearly quit here). "Easy" is defined (no fight, not no banging). "You can't fail" kept and said in the wording sheet's words, with "a man can still fall" in the same breath; the old vow is told apart from the No. Fix 25: "a Christian forum" became "online". "Bait always does" (James's 12-02 line) is now two plain sentences about the fish, for the non-native reader. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): S1: last line now hands to The Little Monster (was 'Who's telling you this?'). -->

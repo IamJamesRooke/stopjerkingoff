@@ -2,21 +2,17 @@
 
 You've heard it all your life: "It's normal. Everybody does it. Even my doctor says it's healthy."
 
-The world says it out loud. The Liar repeats it. It covers the hand and the screen, and the swipe, the second look and the scroll too. And it works best on a man who's lived with a smell too long.
+The world says it out loud, and the Liar repeats it in your voice. It covers the hand and the screen, and the swipe, the second look and the scroll too. And it works best on a man who's lived with a smell too long.
 
-In the 1990s Procter & Gamble, the company behind Tide and Pampers, made a spray that wiped out bad smells. It was built to destroy them, not just cover them up. The company was sure everyone would buy it.
+In the 1990s an American company made a spray that killed bad smells. It didn't sell, so the company sent people into homes to find out why. One woman's house stank of her cats so badly that the visitors could barely breathe. She couldn't smell a thing. She'd lived in it so long that her nose had quit reporting it.
 
-It didn't sell.
-
-So the company sent people into homes to find out why. One woman's house stank of her cats. The visitors could barely breathe in the living room. She couldn't smell a thing. She'd lived in it so long that her nose had quit reporting it.
-
-That's why the spray, called Febreze, didn't sell. The people who needed it most couldn't smell what they needed it for.
+The people who needed the spray most couldn't smell what they needed it for.
 
 ![](images/illustrations/dirty-house-cat-lady-sniffs.png){.illustration width=80%}
 
 ## The house you live in {-}
 
-Now sniff your own house. Not the one with your name on the mailbox. The one this book keeps picturing, your life, with the Little Monster in the back room upstairs. He reeks too, and you stopped smelling him years ago. And the world pipes its own smell in through the windows every evening. The American football halftime show, built to look like a nightclub. A burger ad sold by a woman in her underwear. A feed that serves you a stranger in a bikini between your cousin's wedding and the weather.
+Now sniff your own house. Not the one with your name on the mailbox. The house in this book is your life, and the Little Monster in the back room upstairs reeks too. You stopped smelling him years ago. And the world pipes its own smell in through the windows every evening. A billboard over the highway. A burger ad sold by a woman in her underwear. A music video playing over the tables in a restaurant. A feed that serves you a stranger in a bikini between your cousin's wedding and the weather.
 
 You don't smell it. Most of us don't. That's not because the house is clean. It's because you've lived in it your whole life.
 
@@ -28,7 +24,7 @@ Somebody puts something shocking on a stage. People gasp. Ten years later it's b
 
 ![](images/illustrations/dirty-house-the-shock-ladder.png){.illustration width=80%}
 
-Paul had a word for people this happens to. In his letter to the church at Ephesus, he wrote of the people around them, who had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
+Paul, one of the first Christian leaders, had a word for people this happens to. In his letter to the church in the city of Ephesus, he wrote of the people around them, who had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
 
 ## "Everybody does it" {-}
 
@@ -40,21 +36,33 @@ You say, "It's normal." Normal only means common. And common is exactly what a n
 
 Now the doctor. That part comes with a white coat, so it sounds the most like a fact.
 
-Say your doctor is right about your body. That's his field, not this book's.
+Take your doctor seriously. Somebody asked him, "Will this harm my body?" He said no. The body is his field, and this book won't argue with him.
 
-But the doctor answered a question you never asked. You didn't ask, "Will this damage me?" You asked, "Why can't I stop? And why do I feel like a smaller man afterward?"
+Then watch what the Liar did with the answer. The doctor said, "It won't harm you." The Liar passed it on as, "It's good for you." Those are two different sentences. Plenty of things won't harm your body and still pay you nothing.
 
-A blood test can't answer that. So keep your doctor, and listen to him about your body. Just don't take "it won't harm you" for "it's doing you good".
+And nobody asked the doctor the questions this book asks. If it's nothing, why does it keep wanting more? Why is a month off so hard to finish? What has it ever paid you? A blood test can't answer those. Your own nights can.
 
-Some men go further and call it medicine. *It's good for the prostate.* They're quoting one study. In 2016 American researchers followed about thirty-two thousand men and found somewhat less prostate cancer in the ones who ejaculated most often. But it counted every kind together: with a wife, in sleep, by hand. It shows a link, not a cause. It can't tell you the habit did anything.
+The world goes a lot further than your doctor ever did. Picture a made-up quack, a fake doctor called Dr. Scratchmore, with a patient who has a rash. "Keep scratching," he says. "Harder!" No real doctor talks like that. The world does, every day.
+
+![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
+
+Some men go further and call it medicine. *It's good for the prostate.* The prostate is a small gland near a man's bladder, and they're quoting one study. A 2016 American study followed about thirty-two thousand men and found somewhat less prostate cancer in the ones who ejaculated most often. But it counted every kind together: with a wife, in sleep, by hand. It shows a link, not a cause. It can't tell you the habit did anything.
 
 Now try the claim on yourself. What a man does for his health is dull. He takes the pill. He flosses. It's over in two minutes, and he forgets it. Nobody locks the door to floss. Nobody hunts forty minutes for the right vitamin, then clears his history.
 
 If you did this for your prostate, it would look like that. It never does.
 
-The world goes a lot further than your doctor ever did. It plays a quack, Dr. Scratchmore, telling a man with a rash, "Keep scratching. Harder!"
+## "It's only the guilt I was raised on" {-}
 
-![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
+The Liar has one more line here, and it's a clever one. *You only feel bad afterward because of how you were raised. Drop the guilt, keep the habit, and the problem's gone.*
+
+Part of that may be true. If somebody taught you to hate yourself over this, drop that part tonight. This book adds no shame, and none of its case rests on shame.
+
+Then look at what guilt can't explain. Plenty of men were raised with no church and no rule against any of it. They describe the same itch. The same line that creeps a little further every year. The same month off that they couldn't finish. Nobody taught those men to feel guilty.
+
+So run the test with the guilt taken out. Say you feel no shame at all. Ten minutes later, and tomorrow night, are you ahead of the man who never went up? You're not. You're back where you started, with tomorrow's itch already set.
+
+Guilt doesn't bang on the floor. The Little Monster does, and he bangs just as loud for a man who feels no guilt at all.
 
 ## Fresh air {-}
 
@@ -97,3 +105,5 @@ SOURCES:
 <!-- 2026-12-05 CH16-19 round 2: spoken cue before the opening line (the Liar's words in quotes for the ear); the house is your life, the pet in the back room upstairs (picture canon); 'sell like crazy' and the crowded trap made plain; repeated sentence cut; the doctor line no longer reads as the book's own medical claim; 'Men who quit often say'. -->
 
 <!-- 2026-12-05 CH16-19 round 3 polish: the lines under 'Everybody does it' cued for the ear; the crowd picture made plain; 'American football'. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fixes 12, 24, 25 (51 confused, the most in the book; Liar line 37). The spray story told in about half the words with no brand names (Febreze, Procter & Gamble, Tide, Pampers gone; sources stay in the note above). The halftime show became a billboard and a music video in a restaurant (seen anywhere). The doctor is taken seriously: he was asked about harm to the body and the book won't argue; the Liar turned "won't harm" into "good for you"; the old line "why do I feel like a smaller man" cut (a man with no shame never asked it). Dr. Scratchmore kept with his drawing, set up as a made-up quack. NEW "It's only the guilt I was raised on": drop the taught shame, then the sheet's test with the guilt taken out. Audit B row 24: "A 2016 American study followed". Paul and the prostate glossed in place. -->

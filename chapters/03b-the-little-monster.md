@@ -1,8 +1,6 @@
-# (PART\*) How Small He Is {-}
-
 # The Little Monster {#the-little-monster}
 
-Most men have an answer ready. *I've just got a high sex drive. It's an appetite, and a man has to eat.*
+Ask a man why he does it, and he has an answer ready. *I've just got a high sex drive. It's an appetite, and a man has to eat.*
 
 Half of that is true. Start with the true half.
 
@@ -14,7 +12,7 @@ Think where a drive like that is meant to take a man. Out of his room. Across th
 
 Near the start of the Bible is the story of the first man and the first woman. In it is a line about every wedding since. A man "will join with his wife, and they will be one flesh."
 
-One flesh. Two lives joined into one. That's what the drive is for.
+One flesh means one body: two lives joined into one. That's what the drive is for.
 
 ![](images/illustrations/bent-gift-one-flesh.png){.illustration width=80%}
 
@@ -24,11 +22,11 @@ That isn't just a strong drive. It's a strong drive with a bend in it.
 
 ## Bent, not broken {-}
 
-C.S. Lewis, who wrote the Narnia stories, also wrote a book of letters from an imaginary senior devil named Screwtape. Screwtape coaches a young devil on how to tempt a man. In one letter Screwtape grumbles about God: "He made the pleasures: all our research so far has not enabled us to produce one."
+C.S. Lewis was an English writer and a Christian, best known for the Narnia stories for children. He also wrote a book of letters from an imaginary senior devil named Screwtape. Screwtape coaches a young devil on how to tempt a man. In one letter Screwtape grumbles about God: "He made the pleasures: all our research so far has not enabled us to produce one."
 
-The Liar is the same. He can't make a pleasure. He can only sell you a bent one. Leave the Liar out of it, and it's still true. The habit invented nothing. Every feeling in it was in your body first.
+The Liar, the voice under your window, is the same. He can't make a pleasure. He can only sell you a bent one. Leave the Liar out of it, and it's still true. The habit invented nothing. Every feeling in it was in your body first.
 
-Christians saw this long ago. Their old teachers made a list called the seven deadly sins: pride, greed, envy, wrath, gluttony, sloth and lust. They called them deadly because each one breeds a crowd of other wrongs. Look closely, and every one of them is something good, bent.
+Christians saw this long ago. Their old teachers made a list called the seven deadly sins: pride, greed, envy, wrath, gluttony, sloth and lust. They're also called the capital sins, the head sins, because each one breeds a crowd of other wrongs. Look closely, and every one of them is something good, bent.
 
 - Gluttony is enjoying food, bent. A good dinner with friends turns into the ninth chicken wing you don't even taste.
 - Greed is providing for your family, bent. Saving for their future turns into a pile you can never stop adding to.
@@ -78,11 +76,13 @@ The habit does look like hunger. There's an empty feeling, you act, and you get 
 
 Food feeds you. The habit drains you. You get up from a meal with more than you sat down with, and you get up from this with less. Eating ends hunger, too. The habit makes its own, because each time trains the next.
 
-"But sex is a real appetite." It is, and that's the point. Making love with your wife is the meal. If you're single, that meal is still ahead of you. The habit is licking the photo of the steak on the menu.
+"But sex is a real appetite." It is, and that's the point. Making love with your wife is the meal. The habit is licking the photo of the steak on the menu.
+
+Maybe you have no wife. Maybe you have one, and the kitchen has been closed for two years. Then you're hungry, and the hunger is real. This book won't call it nothing, and it can't promise you a meal. But the Liar's next line is, *Then the photo is all you've got.* Look at what the photo does for a hungry man. It doesn't feed him. It keeps him hungry and standing at the menu.
 
 ![](images/illustrations/little-monster-licking-the-menu.png){.illustration width=80%}
 
-A man can lick that photo for thirty years. He'll never be fed, and he'll never stop being hungry.
+A man can lick that photo for thirty years. He'll never be fed, and he'll never stop being hungry. A few good seconds each time, and no benefit at all.
 
 ## Grass grows back {-}
 
@@ -111,3 +111,7 @@ SOURCES: Genesis 2:24 (WEB), part of the verse quoted verbatim: "will join with 
 <!-- 2026-12-05 CH4-7 SECOND PASS, round 1 (James's rule: lust is more than porn and the hand): the 'locked room' destination widened to the feed, the match and the one-night stand ('None of those roads leads home' replaces 'No family ever started there', which read as shaming); the app joins the cues; 'a real woman never shows up' now covers hookups; swipes join the 'isn't picky' line and the forty tabs; 'the habit wants quiet' became the Little Monster (the chapter before calls it a master); the a-man-has-to-eat drawing cut (it sat beside the menu); 'your brain isn't broken' (medical-sounding) softened. -->
 
 <!-- 2026-12-05 FIVE-STAR POLISH: the food-versus-habit bullets became two plain sentences, so two list blocks don't sit close together. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): audit B row 3 fixed (the sins are "capital", the head sins, because each breeds others; "deadly" was the wrong reason). "The meal is still ahead of you" promised a wife; replaced with an honest paragraph for the man with no wife or a closed kitchen (Liar line 2: "the photo is all I've got"). Fix 24: Lewis explained in a clause, "one flesh" glossed, the Liar re-introduced in place. Opening now stands alone, since structural move S1 puts this chapter right after The Easy Method. No drawings cut. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): S1: chapter moved up to follow The Easy Method; the part header 'How Small He Is' left this file for 03b2b-stolen-water.md. -->

@@ -12,11 +12,11 @@
 
 *One now and then won't hurt. I know the way out.*
 
-You've said your No. If you're hearing this somewhere you couldn't say it, say it the first moment you're alone, then come back. Now you live as a free man. The telephone will still ring now and then.
+You've said your No. If you haven't yet, because you had nowhere to say it out loud, say it the first moment you're alone. Now you live as a free man. The telephone will still ring now and then.
 
 ## The armchair {-}
 
-You're sitting in an armchair, and the telephone rings. It's the same call as always. The pet's outside now, ringing for his plate. And the Liar's back in the yard, still talking: "Go on, you could use one." For years you've jumped up and answered. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
+You're sitting in an armchair, and the telephone rings. Here's who's who. You're the man in the chair. The ring is the urge. The caller is the pest. He's outside now, so he can't bang on your floor anymore, and ringing for his plate is all he has left. The Liar's back in the yard, doing the talking: "Go on, you could use one." For years you've jumped up and answered. Today you stay put. You hear it fine. You're not pretending it isn't ringing, and you're not gripping the armrests. You just don't get up.
 
 ![](images/illustrations/let-it-ring-armchair.png){.illustration width=80%}
 
@@ -24,15 +24,27 @@ Two things about that.
 
 First, the ringing has no power. It's a noise in the air, and a noise can't lift a man out of a chair. It only moved you because you'd gotten in the habit of obeying it.
 
-Second, not answering takes no effort. You're not wrestling the telephone. You're doing nothing, and doing it comfortably.
+Second, not answering isn't a fight. You're not wrestling the telephone. You're doing nothing, and most evenings you'll do it comfortably.
 
-The old cues will set the pet off. The empty apartment. The photo in the feed. The hotel room on a work trip. The bad day. The bell is the time and the place. The telephone is the pet, calling from the yard. Let it ring. It will stop, usually sooner than you'd think.
+The old cues will set the pest off. The empty apartment. The photo in the feed. The hotel room on a work trip. The bad day. The bell is the time and the place. The telephone is the pest, calling from outside. Let it ring. It will stop, usually sooner than you'd think.
 
-You know your hour. The shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A ring you saw coming is only a ring. And if you catch yourself halfway in, hang up: close it, put the phone down, and leave the room.
+You know your hour. The shower, the parked car, a Sunday afternoon with nothing planned. Expect it. A ring you saw coming is only a ring. And if you catch yourself halfway in, hang up: close it, put the phone down, and leave the room. It isn't too late to get up. Finishing feeds him more.
+
+## The long ring {-}
+
+Some nights it doesn't stop soon. It rings for two hours, and by the end you're worn out. Don't pretend that night was comfortable. It took something out of you.
+
+Look at what did the taking, though. The ring is only noise. What wears a man out is sitting beside the phone asking, every minute, "Should I?" That question is closed. You closed it out loud, and you don't owe it a fresh answer every ring.
+
+So on that night, do one thing. Get out of the chair. Stand up, turn the light on, and go to another room or out the front door. Time him with the ten-minute timer. Message one person. Two words will do: "Rough night." You're not running from the ring, and you're not fighting it. A man can let a phone ring from the porch as well as from the armchair.
+
+And hear this plainly. Your No is good while the wanting is still loud. Wanting is the pest being hungry. It tells you nothing about what you saw. A man who has seen the room is empty can still hear the phone for a while.
+
+A loud night after a quiet year means nothing new, either. Grief will do it. So will an illness, or one bad month. It's the same old call on a night when you're tired. Let it ring.
 
 ## Too easy {-}
 
-Some men throw the pet out, live happily for years, and then let him back in. People assume such a man was still hooked. Not always. Stopping was so easy that he stopped taking the habit seriously. Then one evening a voice drifted in from the yard: "You're so far past this. Have one, just to prove it's dead. If it goes badly, you know the way out." He took it for his own idea.
+Some men throw the pest out, live happily for years, and then let him back in. People assume such a man was still hooked. Not always. Stopping was so easy that he stopped taking the habit seriously. Then one evening a voice drifted in from the yard: "You're so far past this. Have one, just to prove it's dead. If it goes badly, you know the way out." He took it for his own idea.
 
 ![](images/illustrations/liar-says-one-now-and-then.png){.illustration width=80%}
 
@@ -42,13 +54,13 @@ Nobody ever proved he was free of heroin by putting the needle back in. The test
 
 Just once does not exist.
 
-Stopping was easy because you saw the pet had nothing to give. Feed him once, and you've told yourself he has something after all. He's back in, banging again, and you're a man who wants it. That man never found stopping easy. You know him. You were him for years, with rules like "only on weekends" and "only this once". How long did it ever hold?
+Stopping was easy because you saw the pest had nothing to give. Feed him once, and you've told yourself he has something after all. He's back in, banging again, and you're a man who wants it. That man never found stopping easy. You know him. You were him for years, with rules like "only on weekends" and "only this once". How long did it ever hold?
 
 ![](images/illustrations/revelation-back-at-the-top-of-the-stairs.png){.illustration width=80%}
 
 The idea that you're the one man who can have a little is the Liar flattering you. Swallow it, and it's pride. An old proverb from the Bible has it right. "Pride goes before destruction, and an arrogant spirit before a fall." Anyone who's watched it happen to a friend knows it's true.
 
-So keep one answer for life, however long you've been free, and it costs no grit: No. Not once, for any reason. Not on a lonely night, not "to help me sleep", not "just to see if I've beaten it". That isn't a vow you strain to keep. A man who's seen the habit for what it is doesn't need to find out. Neither does a man who still feels a pull some days. A pull isn't a doubt.
+So keep one answer for life, however long you've been free, and it costs no grit: No. Not once, for any reason. Not on a lonely night, not "to help me sleep", not "just to see if I've beaten it". That isn't a vow you strain to keep. A vow says, "I'll hold out." The No says, "There's nothing there to go back for." A man who's seen that doesn't need to find out. Neither does a man who still feels a pull some days. A pull isn't a doubt.
 
 ## Don't wait for the feeling {-}
 
@@ -117,3 +129,7 @@ The telephone isn't all you'll hear. Some nights a voice comes with it, and you'
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): the Liar's return now a few words (The Final Step tells it); 'tell that one person you trust' cut; 'Say you' x2 and 'Think' openers cut; cue list and halfway-in list thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): 'He's back in' now 'He's up on the step' (after the No he's outside); 'If you've already picked up' cut to one sentence at the end of the armchair section (If You Slip owns the slip). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 17, 24. The armchair now says who is who in one place (man, ring, pet, Liar; finding: ch 50 confusion). "Not answering takes no effort" is now "isn't a fight", and a new section, The long ring, answers the two-hour night, "I still want it, so my No was never real" and the loud ring after a quiet year (Liar lines 11 and 16). Halfway-in line and vow/No line use the wording sheet. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 3: 'pet' -> 'pest' (7). Item 2: 'the banging at the door' -> 'the phone'. Item 8: the long-ring steps now match The First Weeks (ten-minute timer, message one person: 'Rough night'). -->

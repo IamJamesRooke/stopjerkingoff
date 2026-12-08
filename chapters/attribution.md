@@ -14,15 +14,15 @@ If you want to write to me, with a correction, a question or your own story, the
 
 ## Where the method comes from {-}
 
-I did not invent the method in this book.
+I did not invent the method in this book. I borrowed it, and this is where the debt gets paid.
 
 - It grew out of [***EasyPeasy***](https://easypeasymethod.org/) by **Hackauthor²** (CC BY-SA 4.0), the free online book on quitting pornography. The method, the Little Monster and the core of the chapter plan are inherited from it. So is its Big Monster, its name for the lies a man believes about the habit. This book keeps the lies and names who tells them: the devil, the father of lies, called here the Liar. The wording here is new, and so are the chapters that go past porn.
-- The bleach forum in "The Hard Journey of Not Drinking Bleach" is by **Guillaco**, from *Meditations of a Porn Addict*, as quoted in EasyPeasy (CC BY-SA 4.0). It is lightly edited here.
-- EasyPeasy is in turn based on **Allen Carr's Easyway** method, first set out in *The Easy Way to Stop Smoking*.
+- The bleach forum in "The Hard Journey of Not Drinking Bleach" is by **Guillaco**, from *Meditations of a Porn Addict*, as quoted in *EasyPeasy* (CC BY-SA 4.0). It is lightly edited here.
+- *EasyPeasy* is in turn based on **Allen Carr's Easyway** method, first set out in *The Easy Way to Stop Smoking*. Carr was an Englishman who taught smokers to quit without a fight.
 
 The credit for the method belongs to them. The mistakes in applying it to this habit are mine.
 
-**This book is not affiliated with, authorized by or endorsed by EasyPeasy, Hackauthor², Allen Carr's Easyway or any organization connected with them.** "Easyway" is their name and I make no claim on it.
+**This book is not affiliated with, authorized by or endorsed by *EasyPeasy*, Hackauthor², Allen Carr's Easyway or any organization connected with them.** "Easyway" is their name and I make no claim on it.
 
 ## Scripture {-}
 
@@ -54,3 +54,5 @@ If you are quoted here and would like your words removed or corrected, please sa
 <!-- 2026-12-02 JAMES'S CALLS: Decision 22: 'published anonymously' became 'The book carries no author name.' Decision 27: the Scripture line now says the quotes follow the World English Bible with 'the LORD' for God's name. Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
 
 <!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fixes 8, 22 and 25. This page now receives the EasyPeasy and Allen Carr credit moved out of the author's-story chapter: 'I borrowed it, and this is where the debt gets paid', and Carr glossed in one clause. One title everywhere, *EasyPeasy*, in italics (audit B row 4). BEFORE PRINT: someone must find the long Guillaco passage in its source (audit B could not open it). A notes page (sources by chapter) is proposed in the run report, not created. -->

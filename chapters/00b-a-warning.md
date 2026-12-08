@@ -20,7 +20,7 @@ Now ask why. Would you press a button to have never tasted steak? To have never 
 
 So part of you already knows. The pest doesn't belong up there.
 
-Here's the good news. You have a button. It's one plain No, said out loud to the voice under the window, near the end of this book. Say it, and you'll carry him out the front door and kick him off the step, with nothing left to come back for. It does the same job as any spring, and you'll be glad to press it.
+Here's the good news. You have a button. It's one plain No, said out loud to the Liar, the voice under the window, near the end of this book. Say it, and you'll carry the pest out the front door and kick him off the step, with nothing left to come back for. It does the same job as any spring, and you'll be glad to press it.
 
 ## A trap, not a choice {-}
 
@@ -70,21 +70,15 @@ That's the false evidence. The Liar painted that picture and hung it on your wal
 
 If you've tried and failed a hundred times, the picture looks proven. One man wrote that he had failed so often he sometimes wondered whether God's grace for him had run out. Grace means kindness you haven't earned.
 
-It hasn't run out. Jesus told a story about a man who failed that badly. It's in the book of Luke, in the Bible. People call it the prodigal son, which means the son who threw everything away. You don't have to believe to follow it.
+The Bible says it hasn't. Jesus told a short story about a son who failed that badly. People call him the prodigal son, the son who threw everything away, and you don't have to believe to follow it.
 
-A young man went to his father and asked for his share of the family money early, a shocking thing to ask of a living father. His father gave it to him. The son went off to a far country and wasted every cent on wild living.
-
-Then a famine hit, and food ran out across the land. The only work he could find was feeding a farmer's pigs, and he got so hungry he wanted to eat the pigs' food. Nobody gave him any.
-
-In that pigsty, he finally saw the truth. He thought, *My father's hired men eat better than this.* So he got up and started home, rehearsing a speech on the way. *I'm not fit to be called your son. Take me on as a hired hand.*
-
-While he was still a long way off, his father saw him and was filled with compassion. The old man ran down the road, threw his arms around him and kissed him. The son started his speech, but his father never let him get to the part about the hired hand. He called for the best robe, a ring for his finger, sandals for his feet and a feast. This son of mine was dead, he said, and he's alive again. He was lost, and now he's found.
+The son took his share of the family money early, wasted every cent in a far country, and ended up feeding a farmer's pigs, so hungry he wanted their food. He worked out a speech, *take me on as a hired hand*, and started home. His father saw him while he was still a long way off, ran down the road, threw his arms around him, and never let him finish the speech.
 
 ![](images/illustrations/button-father-runs.png){.illustration width=80%}
 
 That son was feeding pigs. You've been feeding a pest. Same road home.
 
-You're not a hopeless case. Every streak you ever held, three days or ninety, shows you can stop. Losing it shows stopping was never the problem. The voice's lie was the problem, and so was the fear it planted.
+Leave God out of it, and the plain half still stands. You're not a hopeless case. Every streak you ever held, three days or ninety, shows you can stop. Losing it shows stopping was never the problem. The voice's lie was the problem, and so was the fear it planted.
 
 ## No scares, no superpowers {-}
 
@@ -93,6 +87,8 @@ Fear is what keeps you here, so this book won't add any. No horror stories about
 Nobody's selling superpowers either. No deeper voice, no glowing skin, no women turning their heads. You get something plainer. You get your evenings back, and your attention, and your self-respect.
 
 One caution, and it's not a scare. A book isn't a doctor, and nobody has tested this method in a clinic. If you have thoughts of harming yourself, if this began with something done to you as a child, or if your urges frighten you or pull you toward anything illegal, see a doctor or a counselor now, and read this book with their help. You're not beyond help.
+
+One more word, for one kind of reader. Some men check every look and every thought for sin, and go over it for hours. If that's you, read this book gently. It isn't putting you on trial, and a thought that turns up uninvited is never a charge against you. That kind of over-checking is common, and a doctor or a counselor can help with it.
 
 ## Nothing to lose {-}
 
@@ -140,3 +136,5 @@ It will be easy.
 <!-- 2026-12-02 SERMON-NOTES PANEL (four cold lenses: Boss/Performer, Steady One/Pastor/Children, Analyst/Skeptic/Second-Language, Listener/Accuser; reports in /mnt/project-files/editorial/gestalt/review/). Fixes applied where two or more lenses agreed or the Pastor or Accuser flagged; see CHANGES in that folder. -->
 
 <!-- 2026-12-04 (Author): James's notes applied. Button rewritten as an ejection seat that launches the Little Monster; the real button is the No near the end, which carries him out the front door. FEAR = False Evidence Appearing Real added ("an old saying", origin unknown, so not attributed). New section "It hasn't run out" retells the prodigal son (Luke 15:11-32) in paraphrase, no quote marks. "your word" changed to "your self-respect". Ending ties back to the man in bed. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 9: the prodigal son cut from four paragraphs to three sentences (8 readers nearly quit on the first long Bible story); "It hasn't run out" is now "The Bible says it hasn't", with the plain half marked. Fix 6: the kindness for the man who over-checks every thought (scrupulosity) is copied into the caution here, so he hears it in chapter 1. Fix 25: "rehearsing a speech on the way" became "worked out a speech ... and started home" (Luke 15:17-20). -->

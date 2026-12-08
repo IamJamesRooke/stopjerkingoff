@@ -80,7 +80,7 @@ No. You can't miss something that never gave you anything. What you'll notice is
 
 ## Should I block my phone and avoid temptation? {-}
 
-There's no single rule, because it depends on your life. Avoid two opposite mistakes. One is the fortress, where you ban the internet and look at your shoes, which only tells you you've given up something great. The other is the dare, like lying in bed at midnight with the phone on your chest to prove you're strong. Charge the phone in the kitchen because bed is a stupid place for it, not because you're in danger. Flee what's stupid and live the rest normally. See [Off the Diving Board](off-the-diving-board.html) and [The phone in the bedroom](should-i-avoid-temptation.html#the-phone-in-the-bedroom).
+There's no single rule, because it depends on your life. Avoid two opposite mistakes. One is the fortress, where you ban the internet and look at your shoes, which only tells you you've given up something great. The other is the dare, like lying in bed at midnight with the phone on your chest to prove you're strong. Charge the phone in the kitchen because bed is a stupid place for it, not because you're in danger. Flee what's stupid and live the rest normally. See [Off the Diving Board](off-the-diving-board.html) and [The phone in the bedroom](off-the-diving-board.html#the-phone-in-the-kitchen).
 
 ## How long does the book take to read? {-}
 

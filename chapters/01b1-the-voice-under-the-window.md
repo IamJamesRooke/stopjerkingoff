@@ -16,7 +16,7 @@ So who wrote the sentence?
 
 ## Three of them {-}
 
-Three things keep you climbing those stairs. Two of them are easy to spot.
+Three things keep you climbing those stairs. Each has an old name, and you already know two of them.
 
 **THE FLESH SUPPLIES THE ITCH. THE WORLD SUPPLIES THE REASONS TO SCRATCH IT.**
 
@@ -25,19 +25,31 @@ Three things keep you climbing those stairs. Two of them are easy to spot.
 
 The third one wrote those reasons, and he's standing out in the yard.
 
-## The Liar in the yard {-}
+## The one who wrote them {-}
 
-**The Liar.** He's the devil, out in the yard under the window. He throws his voice, so his lines sound like your own thoughts. The reasons the world sells you? He wrote the first draft.
+**The Liar.** He stands in the yard, under the window, and throws his voice, so his lines sound like your own thoughts. The reasons the world sells you? He wrote the first draft.
+
+Who is he? The Bible's name for him is the devil. Take the Liar as the devil, as Christians do, or as one name for every voice that gains when you believe the lie. The test works the same either way.
 
 His whole act depends on one thing: you never look out the window. That night you didn't look. You heard *you've earned it*, took it for your own thought, and got up.
 
-Look once, and you may laugh. The voice sounded so sure of itself. And there he stands, wiping his fingers on his shirt between lines. That's who's been telling you how to live. Often one word gives him away. Your own wants say "I." I want this. His lines say "you." You've earned it. You deserve it. Catch that, and the lie is finished. He has to start another. Sometimes the new one even says "I." I need this. Same slob, new line.
+Look once, and you may laugh. The voice sounded so sure of itself. And there he stands, wiping his fingers on his shirt between lines. That's who's been telling you how to live.
 
 ![](images/illustrations/voice-caught-at-the-window.png){.illustration width=80%}
 
-Christians say this Liar has already lost, to Jesus. Anyone can test his line. Did *just tonight* ever stay just tonight?
+## Two questions {-}
 
-One writer named a cousin of the Liar. In a short book called *The War of Art*, Steven Pressfield writes about the force that keeps us from our real work. He calls it Resistance. Resistance holds you back from the good you meant to do. The Liar pushes you toward the bad. You can hear the family resemblance.
+Looking out the window takes two questions. Put them to any sentence that sends you toward the stairs.
+
+**Does it promise a payoff?** *You've earned it. It'll help you sleep. Just tonight.* Every one of his lines says you'll get something, or that it'll cost you nothing. A real want doesn't make a sales pitch. Hunger never told you that you'd earned a sandwich.
+
+**Would I say it at noon?** Try the sentence in daylight, out loud, to a friend, with a straight face. A line that only sounds like sense at midnight, with the pest banging, isn't yours.
+
+Don't hang it on one word. Some nights the line says "you": *you deserve it.* Some nights it says "I": *I need this.* Same slob, either way. Catch one line, and that lie is finished. He has to start another.
+
+Some nights there's no sentence at all. Your thumb is on the app before a word is said. That's the cue at work, the old signal: the bed, the shower, the empty house, the phone already in your hand. The pest bangs at the cue, and your body moves on a sentence you signed years ago. The Liar doesn't have to say it twice. So ask for it. Stop where you are and say, *What am I expecting to get?* The old line comes out where you can look at it.
+
+Christians say this Liar has already lost, to Jesus. Anyone can test his line. Did *just tonight* ever stay just tonight?
 
 ## His pet, your plate {-}
 
@@ -63,7 +75,7 @@ It comes in plenty of versions:
 
 Same pest. New room.
 
-When you hear any of those sentences, smile. That's the pet changing rooms, and the Liar writing the excuse.
+When you hear any of those sentences, smile. That's the pest changing rooms, and the Liar writing the excuse.
 
 You don't have to agree to anything in advance. For now, just look.
 
@@ -100,3 +112,7 @@ SOURCES: John 8:44 is given as sense only ('a liar and the father of lies'); the
 <!-- 2026-12-05 CH4-7 SECOND PASS, round 1: ventriloquist explained in place; the 'you' tell added so the reader can catch the Liar tonight (the full tests stay in Whose Voice Is That?); 'first draft' per canon; one Christian line plus the skeptic test; 'which of the three is strong' now answers 'none of them' without belittling the flesh; pronoun owners fixed ('they've held you', 'the pest claims'). -->
 
 <!-- 2026-12-05 FIVE-STAR POLISH: 'Three of them' now ends on the slob, not an abstraction; the Liar's 'I need this' dodge named so the 'you' tell isn't a loophole. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 9: the chapter now says once, in the wording sheet's sentence, what the Liar is (the devil, as Christians say, or one name for every voice that gains; the test works either way), answering "real devil or a picture?" (13 confused). The voice test no longer hangs on "I" and "you" (the Liar files: "tonight the thought said 'I want this'"); it is two questions: does it promise a payoff, and would I say it at noon. Added: what to look for when there was no sentence at all, only the cue and the body already moving. Cut: Steven Pressfield and Resistance (fix 24). "He's the devil" (James's 12-05 line) became "The Bible's name for him is the devil", so the narrator claims nothing. The flesh, the world and the capitals line are untouched. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Section 'The Liar in the yard' renamed 'The one who wrote them' so it doesn't echo the new part title; 'pet changing rooms' -> 'pest'; the cue is now recalled, not introduced (The Little Monster comes first). -->

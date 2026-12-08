@@ -12,7 +12,7 @@ It is. The whole method is two instructions.
 
 ![](images/illustrations/liar-says-cant-be-that-simple.png){.illustration width=80%}
 
-First: **decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. At the Final Step, you'll say it as one No, out loud.**
+First: **decide that you are finished with lust in every form: looking, thinking, touching, chasing, taking. At the final step, you'll say it as one No, out loud.**
 
 Second: **don't mope about it. Be glad.**
 
@@ -22,17 +22,19 @@ Thinking means the movie you choose to run in your head. A thought that turns up
 
 Because you've tried deciding before.
 
+And if "decide" sounds like the thing this book told you not to do, it isn't. "Don't try to quit" meant don't quit the old way, by force, against a thing you still want. Deciding comes after you've looked. You don't try to walk out of a movie that's gone dull. You get up.
+
 ## The old loop {-}
 
 You know the loop. You gave in on Saturday. On Sunday you confessed, or you made a vow to the mirror. On Monday you resolved, and you meant it. By some gray Thursday you were back at it.
 
 ![](images/illustrations/decide-the-old-loop.png){.illustration width=80%}
 
-It never held, and now you know why. The fault was in the resolve. A man can't stay glad about losing something he still treasures. He mopes, the moping turns to craving, and the craving wins.
+It never held, and now you know why. The fault wasn't in your resolve. It was in what you still believed. A man can't stay glad about losing something he still treasures. He mopes, the moping turns to craving, and the craving wins.
 
 That belief in the treasure was the Liar's whole trick. The trick had to be seen through, lie by lie, before a decision like this could hold. You're not giving up a treasure. You're done carrying the plate up the stairs for nothing.
 
-The old vow was a promise to go without. This decision comes when you no longer want what you're leaving.
+That's what sets this decision apart from every old vow. A vow says, "I'll hold out." The No says, "There's nothing there to go back for."
 
 ## One man's last time {-}
 
@@ -64,9 +66,9 @@ The Bible has older names for the two instructions, and it puts the gift first. 
 
 Guilt sets up the next fall. The man who decides, then spends three weeks feeling filthy, is still moping. He's just doing it in church clothes. He ends up back in the trap.
 
-The Christian has an answer to guilt, if he'll take it. John wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say God might. That promise is for the man walking out of the habit. It isn't permission for the man planning tomorrow night.
+The Christian has an answer to guilt, if he'll take it. John wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say God might. If you're Catholic, Confession is where you say it. That promise is for the man walking out of the habit. It isn't permission for the man planning tomorrow night.
 
-One man told his story on video. He'd spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. He turned it around in one sentence. "Our motive for repentance is the fact that God is good. Not the fact that you are bad."
+One man told his story on video. He'd spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. He turned it around. The reason to repent, he said, is that God is good, not that you are bad.
 
 Drop the self-hatred. It never helped you once. The years are spent either way, and hating yourself buys none of them back. What's still yours is the years ahead.
 
@@ -130,3 +132,7 @@ What makes this decision hold isn't guilt, and it isn't grit. It's that you've s
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): seam fixed before 'Why so smooth?' ('The cravings he'd braced for never came.'); 'when your day comes' x3 now 'At the Final Step', 'after your No', or cut with the teaser ending (chapter ends on 'seen the trap for what it is'); 'Here's' line cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): cut the 'Confess, resolve, fail' chant and 'The confessing wasn't the fault' (The Empty House owns them; now 'The fault was in the resolve'); cut the 'stuck in an airport' scene (Good News, Twice owns the week away). 'The cravings he'd braced for never came' kept. Loop drawing kept. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 23 and audits. 'The fault was in the resolve' (contradicted The Empty House) is now 'The fault wasn't in your resolve. It was in what you still believed.' One paragraph squares 'don't try to quit' with 'decide'. The vow paragraph is the wording sheet's (the No is not vow fifty-one). 'the final step' lower-case in running text. 1 John 1:9: comma after 'the sins' removed (WEBU). The video testimony line (Brother Zeke, unverified auto-captions, audit B row 47) is now a paraphrase without quote marks; restore the quotation only after someone listens. One clause for Catholic readers. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 11: the 'not vow fifty-one' account is cut to two sentences here; the full version stays in The Final Step. Cut: 'Every old vow was made the morning after ... it bets nothing on tomorrow's strength.' -->

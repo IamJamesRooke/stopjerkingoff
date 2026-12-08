@@ -6,11 +6,53 @@ It feels incredible. The lead-up is a thrill, and for a few seconds at the end i
 
 A book that told you otherwise would be lying, and you'd be right to close it.
 
-So how can this book say the habit gives you nothing?
+So how can this book say the habit has no benefits at all?
 
 ## Two different sentences {-}
 
-"It feels good" and "it does me good" are two different sentences. The whole trap lives in the gap between them. Almost every drug that hooks a man feels good for a moment. Nobody counts that as a point in its favor. That moment is how the drug works.
+"It feels good" and "it does me good" are two different sentences. The Liar, the voice under your window, needs you to hear them as one. The whole trap lives in the gap between them.
+
+A benefit is something you're better off for having had. A meal is a benefit. So is a night's sleep. Almost every drug that hooks a man feels good for a moment, and nobody counts that as a point in its favor. That moment is how the drug works.
+
+So the claim is a small one, and an exact one. A few good seconds, and no benefit at all.
+
+Don't take that on trust. Take the seconds apart and look.
+
+## Take the few seconds apart {-}
+
+There are three things in there. Take them one at a time.
+
+**The first is relief.** The Little Monster, the craving upstairs, stops banging on the floor. This is most of what you feel, and it isn't really pleasure. It's an irritation ending, like yanking off a shoe that pinched all day.
+
+**The second is the rush itself.** This part is real, and it lasts a few seconds.
+
+**The third is the calm after.** Your body goes loose and sleepy. That's real too.
+
+So most of it is the banging stopping, and the rest is real. Now weigh the real part like anything else you buy. On one side, a rush of a few seconds and a sleepy body. On the other side, start with the hunt: the right video, the next profile, one more scroll. The hunt feels like a thrill. It's wanting, not having.
+
+A man will spend forty minutes scrolling for the right video, or swiping for the right face, for an ending that's over in seconds. He has picked jobs with less care.
+
+Then come the ten minutes after. For a lot of men, the mood goes dark with the screen. Maybe yours doesn't. Either way, the itch is set going again for tomorrow.
+
+![](images/illustrations/feels-good-one-evening-diagram.png){.illustration width=80%}
+
+You may have noticed the rush shrinking, too. Each one is smaller than the last. Over the years the price goes up, and the portion goes down.
+
+## Ten minutes later, and tomorrow night {-}
+
+Here's a test for a benefit. Don't ask, "Did it feel good?" Ask, "Ten minutes later, and tomorrow night, am I ahead of the man who never went up?"
+
+Run a good dinner with friends through it. Ten minutes later you're fed, and you've laughed. Tomorrow night you're still glad you went. You're ahead of the man who stayed home. A swim in the sea passes the same way. So does a night's sleep.
+
+Now run the habit through it. Ten minutes later, you may be clearing your history or deleting the chat. That tells you something. But say you're not. Say you've got nothing to hide and no shame at all, and you feel fine.
+
+Fine compared with what? Compared with an hour ago, when he was banging. Now compare yourself with the man who never went up. He's calm too, and nobody had to bang on his floor first. He'll be sleepy at eleven, same as you, and it won't cost him a plate.
+
+Then tomorrow night comes. The Little Monster bangs at the same hour, or a little sooner. Last night's plate bought you nothing for tonight. So you're not ahead. You're back where you started, with tomorrow's itch already set, and that's true even for a man who feels no shame at all.
+
+You can run this test yourself this week, while you're still going up. It needs no study, and this book doesn't claim one. Ten minutes after, ask, "Am I better off than I was before the banging started, or only back there?" The next evening, ask, "Is tonight's itch any smaller for last night's plate?" Write the two answers down. A week of them is your own evidence, and it beats anybody's slogan, this book's included.
+
+Judge a thing by the whole of it, not the first few seconds.
 
 ## "One little vice" {-}
 
@@ -26,45 +68,19 @@ And a little vice is one you could drop any day and never think about again. You
 
 It isn't candy. Candy never made you promise anything. One honest word, though: sugar has hooks of its own, so don't swap one habit for another.
 
-## Take the few seconds apart {-}
-
-There are two things to see in those few seconds. Take them one at a time.
-
-**The first is relief.** The Little Monster stops banging on the floor. This is most of what you feel, and it isn't really pleasure. It's an irritation ending, like yanking off a shoe that pinched all day.
-
-**The second is the rush itself.** This part is real, and it lasts a few seconds. So weigh it like anything you buy. On one side, those seconds. On the other, the hunt before them: the right video, the next profile, one more scroll. The hunt feels like a thrill. It's wanting, not having.
-
-A man will spend forty minutes scrolling for the right video, or swiping for the right face, for an ending that's over in seconds. He has picked jobs with less care.
-
-Then come the ten minutes after, with the screen dark and your mood darker. Then the itch, set going again for tomorrow.
-
-![](images/illustrations/feels-good-one-evening-diagram.png){.illustration width=80%}
-
-You may have noticed the rush shrinking, too. Each one is smaller than the last. Over the years the price goes up, and the portion goes down.
-
-
-
-## The next minute {-}
-
-Here's a simple test for a real pleasure. Ask how you feel one minute later.
-
-A minute after a good dinner with friends, you're glad you went. A minute after a swim in the sea, you're glad you went. A man who's made love to a wife he loves is glad a minute later.
-
-A minute after this, you're clearing your history or deleting the chat.
-
-Judge a thing by the whole of it, not the first few seconds.
-
 ## "Why would I ever quit?" {-}
 
-Right at the peak, the Liar throws a question up from the yard, in your own voice: "Why would I ever quit?" It sounds like it has no answer. Notice when it gets asked. At the top of the rush. Never the morning after, when you're late for work and can't look anyone in the eye.
+Right at the peak, the Liar throws a question up from the yard, in your own voice: "Why would I ever quit?" It sounds like it has no answer. Notice when it gets asked. At the top of the rush. Never ten minutes later, and never tomorrow night, when the banging starts again.
 
 ![](images/illustrations/feels-good-question-at-the-peak.png){.illustration width=80%}
 
 So answer it straight. Ask what you'd actually lose.
 
-Not the feeling. The habit never made it. Your body did. It'll go on making it after the habit is gone, in marriage, with a real woman who loves you back, where it was built to go. Nobody's taking the orgasm out of the world.
+Start with the feeling. The habit never made it. Your body did. The rush belongs to sex. This book holds that sex belongs with your wife, the woman you've promised to keep, because it's the most one body can say to another, and without the promise a man says it and doesn't mean it. You don't have to agree yet. If you have a wife, that's where the feeling belongs, and nobody's taking it out of the world.
 
-What goes is the banging.
+Maybe you have no wife, and none in sight. Or you have one, and the bed has been cold a long time. Nobody can promise you a warm one, and this book won't. For you those seconds are a real loss. They still cost more than they pay. You pay with the hunt, and with the banging that comes back sooner every year. What you get is a few seconds, alone, that leave you where you were.
+
+What goes, for every man, is the banging.
 
 Now meet the man who never started. Nothing bangs in his house. He has that quiet at breakfast, at his desk and on the drive home. He doesn't pay for it. He just has it.
 
@@ -72,7 +88,7 @@ You've been paying, night after night, for a taste of what he gets all day for f
 
 ![](images/illustrations/feels-good-quiet-machine.png){.illustration width=80%}
 
-That's why you'd quit. Not to give up a pleasure. To stop paying for the quiet.
+That's why you'd quit. To stop paying, night after night, for a quiet that was free before he moved in.
 
 One more line comes at the peak, and it's the biggest one yet: "This beats the real thing."
 
@@ -117,3 +133,5 @@ One more line comes at the peak, and it's the biggest one yet: "This beats the r
 <!-- 2026-12-05 CH8-11 FIVE-STAR RUN, round 1 (log /mnt/project-files/editorial/ch8-11-5star/): lust range widened (the next profile, one more scroll, swiping, deleting the chat); 'How many times?' softened; 'many men say' became 'you may have noticed'; candy-locked-door and boom-pop-fizzle drawings cut (six was too many; Stolen Water owns the locked door); 'a trap with bad bait' cut (third bait picture); the Liar's lines in quotes, not italics, for the ear; marriage given a plain reason. James's sugar caveat kept. -->
 
 <!-- 2026-12-05 round 2: the last bait line cut (said in Sugar already). -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 7, one account of the good seconds (wording sheet item 1). The seconds are now three things (relief, rush, and the real calm after); 'The next minute' (a shame test a shameless man passes) became 'Ten minutes later, and tomorrow night: am I ahead of the man who never went up?', with a two-question test the reader runs this week and the measure for the man with no shame ('back where you started, with tomorrow's itch already set'). 'In marriage, with a real woman who loves you back' no longer promises a wife: the marriage line is said with its plain reason, and the man with no wife in sight (or a cold bed) is told the seconds are a real loss that still costs more than it pays (Liar line 26). 'One little vice' moved after the test, where the retreat to 'candy' follows. 'The habit gives you nothing' became 'no benefits at all'; last line no longer says 'Not to give up a pleasure'. No drawings cut. -->

@@ -42,6 +42,8 @@ The Liar has a second line, and it sounds like a win: "Not tonight, anyway." Lik
 
 So this book doesn't ask you to pick a good week. You stop at the final step, whatever kind of week that turns out to be. Don't stall on the way there, either. Reading slowly to put it off is the same lie.
 
+The Liar has a line for the wait, too. *After the final step it's gone for good. Better make these last weeks count.* Count what a last week holds. It's the same plate you carried up last week, and the same ten minutes after. There's no farewell dinner to have, because it was never a dinner. Nobody needs one last time on his way out.
+
 Until then, no vow and no count. Keep watching who carries the plate up to the Little Monster, and why.
 
 "Fine," you say. "But it'll be harder for me."
@@ -94,3 +96,5 @@ Until then, no vow and no count. Keep watching who carries the plate up to the L
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Not tonight, anyway' salesman cut to three short paragraphs; range list in the opening cut to one item. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): heading 'Three questions about when' now 'Then when?' (it collided with The Easy Method's three questions); 'Not tonight, anyway' cut to the line, the salesman and the No; 'See the weeks coming' cut (Let It Ring's 'You know your hour' covers it). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 23, one paragraph against the farewell binge (Liar line 20: 'these last weeks are all I'll get'). 'No last time' is now said here, early, and not only at the final step. Nothing else changed; 'the final step' stays lower-case in running text. -->

@@ -12,13 +12,13 @@ So who's doing the handing?
 
 ## The clerk {-}
 
-Picture the Liar at work. Forget the pitchfork and the flames. Picture a clerk in a back office, with a file on every man alive. It's the same slob who stands under your window, and he licks the snack dust off his fingers to turn the pages.
+Picture the Liar at work. Take the Liar as the devil, as Christians do, or as one name for every voice that gains when you believe the lie; the test works the same either way. Forget the pitchfork and the flames. Picture a clerk in a back office, with a file on every man alive. It's the same slob who stands under your window, and he licks the snack dust off his fingers to turn the pages.
 
 He pulls yours. He reads what you looked at last Tuesday at one in the morning. He knows your weak hour: Sunday night, when the week ahead sits on your chest. He knows which faces stop your thumb and which ones you scroll right past.
 
 So he builds your bait. Not bait for men in general. Bait for you. He picks the spot where you'll walk past it, at the hour you'll be weakest, and he waits.
 
-That's a picture. The Liar doesn't know everything, and he doesn't need to. Now picture that work done for every man on earth. Billions of files, every night, each one made for one man. Nobody could do that alone.
+The clerk is a picture. The file is not. Somebody really keeps one on you, and you'll meet them in a minute. As for the Liar, he doesn't know everything, and he doesn't need to. Think of that work done for every man on earth. Billions of files, every night, each one made for one man. Nobody could do that alone.
 
 ![](images/illustrations/data-scientists-devil-clerk.png){.illustration width=80%}
 
@@ -28,11 +28,11 @@ He doesn't have to. A whole industry does it for him, and most of the people in 
 
 The picture that stops your thumb on the feed isn't there by luck. Neither is the video that starts playing on its own at midnight. Putting it in front of you is a job. Somebody has that job, with a desk and a salary.
 
-The porn site, the dating app and the feed mostly earn the same way. They earn more the longer you stay. So every extra minute of yours is money to somebody.
+The porn site and the feed earn more the longer you stay. The dating app earns while you keep coming back. So every extra minute of yours is money to somebody.
 
-In 2017 the head of Netflix, the streaming company, told his investors who the real competition was. Sleep.
+In 2017 the head of Netflix, the company that sells films and shows over the internet, told his investors who the real competition was. Sleep.
 
-He meant it. Your sleep is the last piece of your day nobody's sold yet.
+Nobody on that call was talking about lust, or about a devil. He was only saying where the money is. A company paid for your hours wants all of them, and once it has your evening, the only hours left to win are the ones you spend asleep. Every screen you own works for a company like that.
 
 They keep a file too. What you click. Where your thumb slows down. What hour you show up, and how long you stay.
 
@@ -42,13 +42,11 @@ You still choose. But the menu was written for you.
 
 ## Who's behind it {-}
 
-The Bible names who's behind the sales pitch. Paul called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says he has "blinded the minds of the unbelieving."
+The Bible names who's behind the sales pitch. Paul, one of the first Christian leaders, called the devil "the god of this world". He didn't mean the real God. He meant the one the world takes its orders from. And Paul says he has "blinded the minds of the unbelieving."
 
 Blind is the word. The Liar doesn't drag a man up the stairs. He just makes sure the man never sees what he's carrying.
 
-
-
-Some men wanted Jesus dead, and Jesus told them whose work that was. The devil's. Then Jesus said, "When he speaks a lie, he speaks on his own; for he is a liar, and its father." Lies are his own work.
+Some men wanted Jesus dead, and Jesus told them whose work that was. The devil's. Then Jesus said, "When he speaks a lie, he speaks on his own; for he is a liar, and the father of lies." Lies are his own work.
 
 That explains the clerk's last trick. He has no key to your house, and he can't climb your stairs. So he stands in your yard, under your window, with your file open, and throws his voice.
 
@@ -56,7 +54,7 @@ He isn't guessing what to say. He's reading from the file. So the line shows up 
 
 ![](images/illustrations/file-reads-under-your-window.png){.illustration width=80%}
 
-Follow the money, and the Liar's name still fits. The engineers don't have to believe in him. They only have to meet their goals, and their numbers go up every time you feed the Little Monster.
+Maybe you don't believe in a devil. Then follow the money, and the Liar's name still fits. The engineers don't have to believe in him either. They only have to meet their goals, and their numbers go up every time you feed the Little Monster.
 
 ## What it means {-}
 
@@ -68,7 +66,9 @@ First, go easy on yourself. You weren't weak. You were outnumbered. You carried 
 
 Second, their whole machine runs on one thing they can't make. They can cook the dinner and bring it to the door. They can't carry it up the stairs. Somebody in the house still has to believe the pitch and pick up the plate. That's you.
 
-A lie only works while you believe it. Once you see it, that lie is finished. The Liar will write another, and you'll see through that one too.
+A lie only works while you believe it. Once you see it, that lie is finished. The Liar will write another, and you can see through that one too.
+
+He has one ready for this very chapter. *Now I know how the machine works, so it can't play me. I can scroll with my eyes open.* A fish that knows how hooks are made still gets caught if it keeps biting. The machine doesn't work on what you know. It works on your thumb, at your weak hour, and it's had years of practice on you. Seeing the pitch does one thing: it ends the wanting. It doesn't make the feed a safe place to sit. A man who has seen what's on the plate doesn't sit down to test himself against it. He has no reason left to sit there.
 
 So listen to what you were sold. Start with the sentence under everything the screen says: nobody gets hurt.
 
@@ -131,3 +131,7 @@ No drawing yet. -->
 <!-- 2026-12-05 CH12-15 round 2: dating apps 'mostly' earn by time; Netflix glossed; file list shortened; the Liar's line in quotes for the ear; 'lets you off' became 'excuses you'. -->
 
 <!-- 2026-12-05 CH12-15 round 3 polish: the 2019 study folded into one sentence (two fact lines in a row); 'cut to fit' and 'given him a thought' made plain. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 20 and the audits. The wording-sheet sentence on the Liar (devil or one name for every voice that gains) added at the clerk; the clerk said to be a picture and the file real (21 confused). Netflix line now carries its own point. Ending no longer flatters: answers "now I know how it works, it can't play me" (seeing ends the wanting, not the machine's pull). Audit A: John 8:44 now "and the father of lies" (WEB). Audit B: "The dating app earns while you keep coming back." Paul and "the god of this world" glossed in place (fix 24). -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss. -->

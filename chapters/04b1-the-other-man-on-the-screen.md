@@ -6,7 +6,7 @@ There's a woman. And in a lot of what men watch, there's a man too. He's the one
 
 So where are you?
 
-You're not in that room. You're in a peep-show booth, alone in the dark, watching another man get what you want. It isn't you in there. He's in the room with her, and he got paid. You got the view.
+You're not in that room. You're in a peep-show booth, the dark closet with a paid window, watching another man get what you want. It isn't you in there. He's in the room with her, and he got paid. You got the view.
 
 ![](images/illustrations/other-man-outside-the-window.png){.illustration width=80%}
 
@@ -23,6 +23,8 @@ Picture it anywhere else in life. A hungry man goes to a restaurant to watch a s
 ![](images/illustrations/other-man-watching-a-stranger-eat.png){.illustration width=80%}
 
 You'd wonder what he was doing there.
+
+*It's no different from watching a ball game,* says the Liar. It is different. The fan in the stands came to watch a game, and a game is what he gets. You came wanting a woman, and what you got was a view of another man with one.
 
 Something in a man says he should be the one in the story. Porn sits him in a dark booth and tells him the seat is the prize.
 
@@ -63,3 +65,5 @@ It was never you in the scene. And here's the good part: the seat in that booth 
 <!-- 2026-12-05 CH12-15 FIVE-STAR RUN, round 1: 'most' became 'a lot of'; the trained-in line said without a clip risk; camera paragraph covers the point-of-view loophole; unverifiable 'one man said' cut; 'something else' widened to the scroll, the swipe, stories and matches; Little Monster line. Log: /mnt/project-files/editorial/ch12-15-5star/CHANGES.md. -->
 
 <!-- 2026-12-05 CH12-15 round 2: 'somebody else's night'; 'sometimes' for the camera; restaurant man not mocked; 'Something in a man'; repeated dark-side lines cut; the Liar 'tells you the seat is the prize'. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 20, light touch. One short paragraph answers the Liar's "every ball game is me watching another man's night" (the fan came for the game; you came wanting a woman). The peep-show booth is explained in a clause where it stands (fix 24: never send the reader back). Nothing else changed; hook untouched. -->

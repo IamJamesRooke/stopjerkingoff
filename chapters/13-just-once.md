@@ -18,17 +18,19 @@ It makes no difference what she said, or how angrily. She answered, and to him a
 
 ![](images/illustrations/negotiate-knocking-on-the-door.png){.illustration width=80%}
 
-That picture comes from Gavin de Becker, an American security specialist. He spent his career guarding public figures from stalkers, and he put it in a 1997 book called *The Gift of Fear*. He has one rule for every unwanted pursuit. It's three words long.
+That picture comes from Gavin de Becker, an American security specialist. He spent his career guarding public figures from stalkers, men who follow and pester a person who doesn't want them. He put it in a 1997 book called *The Gift of Fear*. He has one rule for every unwanted pursuit. It's three words long.
 
 **Do not negotiate.**
 
 ## Your own pest {-}
 
-You have a pursuer of your own.
+You have a pursuer of your own. Here's who is who.
 
-Right now the Little Monster bangs on the floor upstairs, and every "just once" is you carrying up his plate.
+You are the woman. The Little Monster is the pursuer, and every urge is one of his calls. Right now he lives upstairs, so his calls come as banging on the floor. Every "just once" is you carrying up his plate, and that's her calling him back.
 
-You only meant to quiet him. It doesn't matter. The pest learns the way the stalker learns, and all he learns is this: banging gets fed. Hold out a week and then give in, and you've taught him the price. A week of banging. Next time he knows it pays, and he'll bang for another week.
+You only meant to quiet him. It doesn't matter. The pest learns the way her pursuer learns, and all he learns is this: banging gets fed. Hold out a week and then give in, and you've taught him the price. A week of banging. Next time he knows it pays, and he'll bang for another week.
+
+"He's had five thousand plates already," a man says. "What can one more teach him?" The one thing he hasn't learned yet. The old plates taught him that banging gets fed. A plate after a week of nothing teaches him that a week of nothing can be outlasted. Her pursuer learned his price from one call, the one that came after thirty messages.
 
 So "then he'll leave me alone" has it backward. Feeding him is the one thing that keeps him banging.
 
@@ -42,15 +44,17 @@ The third comes months later: once, to prove he's cured.
 
 A man says afterward that the habit "came back." Nothing came back. He fed the pest himself.
 
+Maybe your last once didn't snowball. You went up one night, and the next day you were fine. Look at what the Liar did with that night. He kept it as proof. "See? You handled it." That sentence sold you the next one. Count the onces in the past year. Each was the only one. Together they're the habit.
+
 ![](images/illustrations/just-once-three-times.png){.illustration width=80%}
 
 If that's your story, it's no verdict on you. It's how the lie works on every man. Now you know the trick.
 
 ## The only size it sells {-}
 
-Feeding him buys a few minutes of quiet. It also teaches him how long to bang next time. So why does anyone go up? Because of the pitch you hear while he bangs. "Go on. Just this once." The pitch doesn't change.
+Then why does anyone go up? Because of the pitch you hear while he bangs. "Go on. Just this once." The pitch doesn't change.
 
-It's always about one special time. The one after a week away on business. The one after the fight. The one last scroll before bed. The one you've "earned".
+It's always about one special time. The one after a week away on business. The one after the fight. The one last scroll before bed. The one you've "earned". The very last one, to say goodbye.
 
 The Liar never says, "Go back to doing this every night for another twenty years." No man would take that deal. So he offers one night, because one night is the only size he can sell. He's been selling the same night for twenty years.
 
@@ -59,6 +63,8 @@ Get this fixed in your mind. **JUST ONCE DOES NOT EXIST.** There's only a chain,
 ![](images/illustrations/just-once-the-chain.png){.illustration width=80%}
 
 So never picture the single, harmless time. See the whole chain. Thousands of secret nights, and the dead ten minutes after every one. A secret carried into every room you walk into.
+
+That line is about the offer. It isn't a threat about falling. Don't plan a fall, and don't dread one. If you fall after your No, you get up the same hour, you tell the truth about it, and the No stands. That isn't "just once": a once you plan is a lie believed, and a fall you get up from is not.
 
 ## Four rules for a pursuer {-}
 
@@ -69,19 +75,17 @@ Put his one rule to work, and it comes to four things. They'll be yours too, on 
 - **Don't let him down gently.** "Not right now" is a door left open an inch, and he hears it as hope.
 - **Then never answer again.** Arguing with him is contact. Bargaining with him is contact. Every No after the first is contact. "The way to stop contact," de Becker wrote, "is to stop contact."
 
-The reasons go to God, or to the friend you tell. The No goes to the voice, and it carries none.
+After your No, one thing in the picture changes. The pest is out of the house, so he can't bang on your floor. All he can do is ring your phone. Every urge is one more call from him, and you don't pick up.
 
-This is where your story meets hers. Once you've said your No and put the pest out, the banging becomes a telephone. He can't say a word into it. All he can do is make yours ring, and he won't accept a No. Every urge is one more call.
+The pest can't talk. The Liar, the voice under your window, does the arguing for him. "Only this week" is your door left open an inch. You don't have to win the argument, because there isn't one. A man debating whether tonight is an exception has already picked up the phone.
 
-The Liar does the arguing. "Only this week" is your door left open an inch. You don't have to win the argument, because there isn't one. A man debating whether tonight is an exception has already picked up the phone.
-
-There's one difference between you and that woman, and it's all in your favor. Her pursuer may be dangerous, and if she's ever afraid of him, she goes to the police. Yours isn't dangerous. He's a pipsqueak. He has to stand on a chair to reach the telephone, and his only weapon is the ring.
-
-![](images/illustrations/negotiate-on-a-chair.png){.illustration width=80%}
+There's one difference between you and that woman, and it's all in your favor. Her pursuer may be dangerous, and if she's ever afraid of him, she goes to the police. Yours isn't dangerous. He's a pipsqueak the size of a house cat, and his only weapon is noise.
 
 Men don't go back because the itch is unbearable. The itch is bearable. Men go back because they believe "just once" will buy some peace. It buys another round of calls.
 
-The Bible puts it as a promise. James, a leader of the first Christians, wrote: "Be subject therefore to God. But resist the devil, and he will flee from you." The order matters. First a man puts himself in God's hands. Then he resists, and to resist here is to stand, not to argue. The devil is the voice telling him to pick up. Leave that voice talking to nobody, and in time it gives up.
+Christians point to Jesus here. The Gospels say the devil came to him in the desert with three offers. Jesus met each one with a single line of Scripture, and he never argued the offer.
+
+The Bible also puts it as a promise. James, a leader of the first Christians, wrote: "Be subject therefore to God. Resist the devil, and he will flee from you." The order matters. First a man puts himself in God's hands. Then he resists, and to resist here is to stand, not to argue. The devil is the voice telling him to pick up. Leave that voice talking to nobody, and in time it gives up.
 
 A caller who's never answered has nothing to learn. He rings less and less, and in time he stops.
 
@@ -91,13 +95,13 @@ When the day comes, the No won't take grit. A No costs nothing when you don't wa
 
 It's morning. Nobody's home, and you have half an hour. You don't decide anything. Your hand drifts. You never said yes. You just never said no. A man only tells himself, *a little, and then I'll stop.*
 
-Your body woke up on its own. That's plumbing. The offer is the Liar's, and he talks like a dealer on a street corner. "First one's free. Just a taste." Everybody knows the free one is how a dealer hooks a new customer. The first touch is the free sample.
+Your body woke up on its own. That's plumbing. The offer is the Liar's, and he talks like a drug dealer on a street corner. "First one's free. Just a taste." A dealer gives the first dose away because the man who takes it comes back to pay for the rest. The first touch is the free sample.
 
 ![](images/illustrations/first-touch-free-sample.png){.illustration width=80%}
 
 And "a little, then I'll stop" means stopping at the very moment the pull is strongest.
 
-So the choice sits in the first two seconds, while your head is still clear. There it costs nothing. The same two seconds come with the second look at a woman on the train, and with the first swipe. If you're ever past them, it isn't too late to get up.
+So the choice sits in the first two seconds, while your head is still clear. There it costs nothing. The same two seconds come with the second look at a woman on the train, and with the first swipe. If you're ever past them, it isn't too late to get up. Finishing feeds him more. "You've started, so you may as well finish" is the Liar again, talking to a man halfway up the stairs.
 
 Once your No is said, the rule fits on a sticky note. Hands off. Get up. Then go make the coffee.
 
@@ -234,3 +238,5 @@ The Liar has a line ready for the morning after, too, and it sounds almost holy.
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Three general 'plate' uses cut (heading and keeper kept); 'Look back' and 'Here's' openers cut; 'plain' cut; 'match you don't even like' and one first-touch item cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST B, C): the third plate (feeding once to prove he's cured) shrunk to a clause (Let It Ring owns never testing it); dieting and fasting lines cut (no drawing of their own in the text); 'A slip never sends you back to zero' cut (If You Slip owns it). Pipsqueak on a chair kept. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 14: who is who said in plain sentences (you are the woman, the pest is the pursuer, the urge is his call); the telephone hand-off rewritten and the chair dropped (drawing negotiate-on-a-chair removed); added the five-thousand-plates answer, the once that didn't snowball, Jesus answering the tempter with one line each time (paraphrase of Matthew 4, not quoted), 'the very last one, to say goodbye', and wording sheet 3 beside JUST ONCE DOES NOT EXIST. Liar line 18 answered ('may as well finish'). Fix 25: James 4:7 corrected, 'But' deleted. Fix 24: 'first one's free' explained. De Becker: the edition and page of James's copy (checked 2026-11-19) still need writing into the source note. -->

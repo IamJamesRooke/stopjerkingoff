@@ -1,6 +1,6 @@
 # I Could Stop Any Time {#i-could-stop-any-time}
 
-You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's over in ten minutes, and nobody's the worse for it. Say somebody told you this habit is your master. You'd think something like this.
+You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's over in ten minutes, and nobody's the worse for it. Say somebody told you this habit runs you. You'd think something like this.
 
 *That's not me. I'm fine. I just like it. I could stop if I wanted to.*
 
@@ -20,7 +20,7 @@ You'll say this is a bigger pleasure than a show. All right. Make it pizza night
 
 ![](images/illustrations/stop-any-time-the-shrug.png){.illustration width=80%}
 
-Many men don't shrug at this one. They hear a quick, reasonable voice. It's the Liar, talking while the Little Monster bangs upstairs.
+If you shrugged at this one too, fine. Some men do. Many don't. They hear a quick, reasonable voice. It's the Liar, talking while the Little Monster bangs upstairs.
 
 - "Sure. Just not this month. Work's brutal."
 - "What would that prove?"
@@ -38,7 +38,7 @@ Ask him at twenty, and he'll stop when he's married. Ask him at thirty, with his
 
 Another man boasts the other way. "Honestly, I can go two weeks and not even think about it."
 
-Imagine a friend who told you, "I can go two whole weeks without toast, and it doesn't bother me a bit." You'd wonder what was going on between him and toast. Maybe every word is true. Listen to what he's proud of, though. He's proud of going without. Few men boast about going without a thing that has no hold on them.
+Imagine a friend who told you, "I can go two whole weeks without eating toast, and it doesn't bother me a bit." You'd wonder what was going on between him and toast. Maybe every word is true. Listen to what he's proud of, though. He's proud of going without. Few men boast about going without a thing that has no hold on them.
 
 ![](images/illustrations/stop-any-time-two-weeks-without-toast.png){.illustration width=80%}
 
@@ -50,15 +50,15 @@ If it's nothing, it'll be nothing to drop. By the end of this book, you can set 
 
 And if you find you can't set it down, it wasn't nothing. Then you'll be glad you kept reading.
 
-Plenty of men in this trap look fine from the outside. Good job, good marriage, good haircut. The Little Monster doesn't need you miserable. He needs a closed door and a few evenings a week. When the neighbors come over for a barbecue, he stays upstairs, and nobody thinks to ask about him. That suits him fine. All he needs is that you never look at him closely.
+Looking fine settles nothing either way. Plenty of men in this trap look fine from the outside. Good job, good marriage, good haircut. The Little Monster doesn't need a man miserable. He needs a closed door and a few evenings a week. When the neighbors come over for a barbecue, he stays upstairs, and nobody thinks to ask about him. That suits him fine. All he needs is that you never look at him closely.
 
 ## Don't prove it {-}
 
-Don't try the month, either. Don't grit your teeth through a month to win an argument with yourself. This book asks for no vow, no streak and no cutting down while you read. A month by force proves only that you can hold your breath.
+One instruction, so nobody gets it wrong. Don't try the month. Only picture it, and notice what answered. This book asks for no vow, no streak and no cutting down while you read. A month by force proves only that you can hold your breath.
 
-So what is it, this thing you can take or leave, and never leave?
+There's a better check than a month, and it costs nothing.
 
-## A master, not a habit {-}
+## Who decided that? {-}
 
 "It's only a habit," men say. "And habits are hard to break."
 
@@ -66,25 +66,29 @@ Are they? You move to a new house, and for two days your hand slaps the wrong wa
 
 ![](images/illustrations/master-the-light-switch.png){.illustration width=80%}
 
-A habit like that fades in a few days. This one doesn't. You swear off it on Monday, and by Thursday you're back. So who's in charge?
+A habit like that fades in a few days, with nobody trying. So take one of your own nights, and see which kind of thing this is.
 
-Jesus had a word for it. He was talking to men who bragged they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave. Jesus said everyone, so he wasn't singling anybody out.
+It's eleven, and the movie's on. Upstairs, the Little Monster bangs on the floor. Out in the yard, the Liar says, "Go on. You've earned it." You pause the movie and carry up the plate. You meant to be asleep by midnight. It's two.
 
-A slave doesn't run his own night. When his master calls, he drops whatever's in his hands and goes.
+Who decided that, at eleven? Was it the man who sat down to watch a movie?
 
-Now take your own night. It's eleven, and the movie's on. Upstairs, the Little Monster bangs on the floor. Out in the yard, the Liar says, "Go on. You've earned it." You pause the movie and carry up the plate. You meant to be asleep by midnight. It's two.
+Maybe your nights never run to two. Maybe it's the same two evenings a week, the way it's been for ten years, and nothing's getting worse. Then check three smaller things in your own week.
 
-Who decided that? Not the man who sat down to watch a movie. Call that a habit if you like. A habit never gave you orders.
+- Does the same old clip still do it, or does it take a new one every time?
+- When something gets in the way of your night, how fast does a reason to go ahead anyway show up?
+- Did you plan any part of this week around it? A late bedtime. The hour she's out.
 
-So why do you keep obeying? Because of one lie. The Liar tells you the Little Monster takes care of you, that the pest is the one friend who's always there when the day goes bad. A slave who thinks his master looks after him never tries to leave.
+Three plain no's, and maybe it is nothing to you. You've lost a minute. One yes is worth a longer look, and that's all this book asks for.
 
-A slave can be freed. Jesus said so in the same talk: "If therefore the Son makes you free, you will be free indeed." By "the Son" he meant himself.
+Jesus once put the question in a hard word, and he put it as an offer. He was talking with men who said they'd never been anybody's slaves. He told them, "Everyone who commits sin is the bondservant of sin." A bondservant is a slave, a man who doesn't get to run his own night. Jesus said everyone, so he wasn't pointing at any one man. Then, in the same talk, he made the offer: "If therefore the Son makes you free, you will be free indeed." By "the Son" he meant himself.
 
-A master who runs on a lie starts losing his grip the moment you see the lie.
+Nobody here is pinning that word on you. Just keep the question. Who decided that, at eleven?
 
-So what's left when the lie goes? Go upstairs and take a good look at the Little Monster. No whip. No chain. He can't even talk. He's a pest, banging on the floor until somebody brings his dinner.
+Here's the plain half, for any man to weigh. If something besides you is deciding, it does it with one sentence. The Liar tells you the Little Monster takes care of you, that the pest is the one friend who's always there when the day goes bad. Anything that runs on a lie starts losing its grip the moment you see the lie.
 
-He's smaller than you think.
+And you've already seen who'd be giving the orders. No whip. No chain. He can't even talk. He's a pest, banging on the floor until somebody brings his dinner.
+
+He's smaller than you think. A pest that small needs help to look big, and the first help he gets is a secret.
 
 ![](images/illustrations/master-the-pipsqueak-king.png){.illustration width=80%}
 
@@ -103,3 +107,7 @@ He's smaller than you think.
 <!-- 2026-12-05 CH4-7 SECOND PASS, round 1: 'Most men' (no source) became 'Many men'; locked-door drawing cut (no picture in the text); 'him' given an owner; the Introduction's guard restated (already stopped, stay stopped); the master section's lie no longer repeats The Empty House word for word. -->
 
 <!-- 2026-12-05 FIVE-STAR POLISH: the 'good jobs' paragraph got a picture (the barbecue he never comes down for); 'Just keep what you noticed' cut (it repeated 'Notice how fast the reason came'); the toast drawing redrawn (trophy and crossed-off calendar) so it no longer looks like the shrug. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 10: the last third no longer calls the man who feels fine a slave (15 offended, 13 nearly quit). "A master, not a habit" is now "Who decided that?": the light switch, his own night at eleven as a question, then John 8:34 and 8:36 as Jesus's offer, with "nobody here is pinning that word on you". Cut: "A slave doesn't run his own night", "So why do you keep obeying?", "A slave who thinks his master looks after him never tries to leave". Added: the steady user whose line hasn't moved in ten years, with three things he can check in his own week. "Don't prove it" is one clear instruction (don't try the month; only picture it). "Bondservant" glossed; "toast" made plain. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): S1: ending no longer sends the reader upstairs to a chapter he has already read; it recalls the pest and hands to Stolen Water. -->

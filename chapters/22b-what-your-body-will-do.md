@@ -14,7 +14,7 @@ A man who stops is often startled by his own body. It keeps right on being a man
 
 ## Four things that are not a slip {-}
 
-**Ordinary desire.** You're a man, and that isn't going to stop. You'll still notice a beautiful woman, and your body will still stir. Noticing her isn't the problem. Holding the look is. What goes is the need, the nagging sense that something must be done about it. One man, a couple of months in, described what's left: "I get urges. But wave them away like annoying flies."
+**Ordinary desire.** You're a man, and that isn't going to stop. You'll still notice a beautiful woman, and your body will still stir. Noticing her isn't the problem. Holding the look is. What goes is the need, the nagging sense that something must be done about it. One man, a couple of months in, wrote that he still gets urges, and waves them away like flies.
 
 **Morning erections.** Many mornings, depending on your age, you'll wake up hard, same as before. A flat spell may pause it for a while. It's plumbing, just how the body works. Doctors tie it to the cycles of sleep. An erection is not an instruction. Get up, and it goes.
 
@@ -26,13 +26,13 @@ A man who stops is often startled by his own body. It keeps right on being a man
 
 A man stops, and for the first days his desire is loud. Then it goes quiet. He stops waking up hard. A beautiful woman walks past, and nothing stirs. He feels as if something has switched off.
 
-He doesn't know this is common. He thinks, "Stopping broke you. Better check." That "you" is the Liar, throwing his voice from the yard.
+He doesn't know this is common. He thinks, "Stopping broke me. Better check." That line is the Liar's, thrown from the yard. It promises a payoff: one check, and he can relax.
 
 ![](images/illustrations/body-he-thinks-it-broke-him.png){.illustration width=80%}
 
 The man gets scared. One night he decides to check, just to be sure everything still works. His body works. And that ends his freedom for a long time. Not because one plate wiped out his No. The Little Monster has been fed, and the man comes away sure that stopping is dangerous. A man who believes that keeps carrying the plate. If you've already checked, stop there. You haven't lost your No.
 
-Watch what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. A liar doesn't need his story to stay straight. He only needs his pet fed.
+Watch what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. A liar doesn't need his story to stay straight. He only needs the pest fed.
 
 The check can't even tell the man anything. If his body answers, the Liar says, "Good. And now that you've started, why stop?" If it doesn't, the man panics and goes hunting for something stronger. The Little Monster gets fed either way.
 
@@ -40,9 +40,15 @@ The check can't even tell the man anything. If his body answers, the Liar says, 
 
 That isn't a check. It's the habit in a lab coat.
 
+## A real check {-}
+
+There is a real check, and it wears a real lab coat. If low desire or erection trouble lasts more than a few weeks, or just worries you, see a doctor. Searching your symptoms at two in the morning isn't a check. Trouble that lasts can be an early warning about your heart or your blood sugar, at any age.
+
+And if you feel low most of the day for more than two weeks, that's not the Little Monster. See a doctor about that too. It can be treated.
+
 ## What's really happening {-}
 
-Doctors haven't studied the flat spell well, but the usual guess is simple. After years of more stimulation than any man was built for, the body turned its own dial down. Take the flood away, and the dial comes back up in its own time, often in a week or two.
+Doctors haven't studied the flat spell well, so take this as a guess and no more. After years of more stimulation than any man was built for, the body turned its own dial down. Take the flood away, and the dial comes back up in its own time. Men who've been through it say it does. Nobody can give you a date.
 
 So the flat spell looks like repair. A man in bed with the flu doesn't run a marathon to prove his legs still work. He rests, and he gets well.
 
@@ -50,13 +56,13 @@ So the flat spell looks like repair. A man in bed with the flu doesn't run a mar
 
 So don't test. Not with a screen, an old scene in your head, or your hand. Not "just to check". Leave your body alone, and it'll announce its own return, often on some ordinary morning, with no help from you.
 
-## A real check {-}
+## The night it fails with her {-}
 
-If low desire or erection trouble lasts more than a few weeks, or just worries you, see a doctor. That's a real check. Searching your symptoms at two in the morning isn't. Trouble that lasts can be an early warning about your heart or your blood sugar, especially after forty.
+If you're married, the flat spell may show up in bed with your wife. Your body is slow, or it quits halfway. The Liar is ready. "Better go and test it alone." A test alone, with a screen, tells you nothing about a bed with her in it. It's the same plate.
 
-And if you feel low most of the day for more than two weeks, that's not the Little Monster. See a doctor about that too. It's very treatable.
+That night, say one plain thing. "This isn't you. My body is slow right now, and that's mine to sort out." Say it out loud, because the worst part for her is thinking it's her fault. If she knows about the habit, tell her that's where the slowness comes from. Then stay. Hold her, and let that be the whole night. Don't reach for an old scene in your head to get things going. That's the habit, carried into her bed.
 
-If you're married and your body is slow to respond to your wife after years of the habit, be patient with it. The slowness looks like the same repair, and nobody can give you a date. Tell her what's going on, because the worst part for her is thinking it's her fault. And none of this means pulling away from her. She isn't the habit.
+Nothing failed that night, because the night wasn't a test. The slowness looks like the same repair. Don't pull away from her while it mends. She isn't the habit.
 
 One more thing. The internet promises that holding back will make you as strong as a bull. Don't count on it. If you feel better for stopping, as many men say they do, enjoy it as a bonus. You stopped to be free.
 
@@ -91,3 +97,7 @@ That's your body, and none of it is a slip. But what if you do slip?
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Notice the word' folded ('That "you" is the Liar'); test list thinned by one item. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): 'What's really happening' cut to the guess, the flu picture and the don't-test line (how-long and enjoy-the-quiet paragraphs folded or cut). 'If you've already checked, stop there' stays one line. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 17, 25. "A real check" (the doctor) now comes before the guess; "often in a week or two" cut (Audit B row 51: read as a medical forecast) and replaced by "men who've been through it say"; "especially after forty" cut (Audit B row 2: it points the wrong way). New section, The night it fails with her: one thing to say and one thing to do, and why testing alone tells him nothing (finding: "I'll have to test it"). The forum line about flies is now a paraphrase (Audit B row 49, unverifiable). -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 1: the voice test no longer hangs on the word 'you' ('That "you" is the Liar' -> the payoff question, as The Voice Under the Window teaches it). Item 3: 'his pet' -> 'the pest'. -->

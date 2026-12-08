@@ -16,7 +16,7 @@ It started with a secret. The first week you did it, as a boy, you locked the do
 
 You knew.
 
-Nobody calls this a social habit. You don't do it at a dinner party. It may be the most private thing you do, and the Little Monster has eaten behind that lock ever since.
+It may be the most private thing you do, and the Little Monster has eaten behind that lock ever since.
 
 ![](images/illustrations/liar-says-nobody-can-know.png){.illustration width=80%}
 
@@ -50,19 +50,17 @@ In the dark this habit looks huge, and it looks like yours alone. In the light i
 
 ![](images/illustrations/locked-door-small-in-the-light.png){.illustration width=80%}
 
-Paul wrote a line about that. "All things, when they are reproved, are revealed by the light." To reprove a thing is to expose it, to show it for what it is.
+Paul, one of the first Christian leaders, wrote a line about that. "All things, when they are reproved, are revealed by the light." To reprove a thing is to expose it, to show it for what it is.
 
-Carry it into the light one piece at a time, and it shrinks.
-
-Doug Weiss is an American therapist who was stuck in this habit as a young man. His rule fits in one sentence: as long as the habit stays a secret, a man will probably not get better. He says his own way out began the day he told his roommate at school.
+Doug Weiss is an American therapist who says he was caught in sexual sin as a young man. He puts it in one sentence: as long as the habit stays a secret, a man will probably not get better. He says his own way out began the day he told his roommate at school.
 
 ## Who needs to know {-}
 
-So who has to know? Fewer people than you fear, and not before your No.
+So who has to know? Fewer people than you fear. And there's an order to it. Your No comes first, then one safe person, then your wife, with help.
 
 **Today, tell the ones who already know.** Stop hiding it from yourself. If you pray, stop hiding it from God. You can't hide it from him anyway, and you don't come to him to earn forgiveness. If you don't pray, say the facts aloud in an empty room. Hear how much smaller they sound.
 
-**After you've said your No, one friend.** Your No is the one word, said out loud, that this whole book builds to. You don't have to tell anyone before then. If a man already knows, keep him. The friend you tell afterward should hear it from a free man who's finished with a secret. Not from a man asking for a guard. Pick a pastor, an older friend with some sense, a counselor or a doctor. If you're under eighteen, pick a parent, a school counselor or a doctor.
+**After you've said your No, one safe person.** Your No is the one word, said out loud, that this whole book builds to. You don't have to tell anyone before then. If a man already knows, keep him. Afterward, pick a pastor, an older friend with some sense, a counselor or a doctor.
 
 ![](images/illustrations/tell-one-man.png){.illustration width=80%}
 
@@ -70,13 +68,33 @@ Know what you're asking him for. You're not hiring a guard. A friend who only po
 
 **Nobody else.** Don't post it anywhere. You don't need a crowd clapping.
 
-## Do I have to tell my wife? {-}
+## "I've stopped. Why tell her?" {-}
 
-This is the hardest part of the book, and you won't do it tonight or alone. A marriage is better with no locked rooms. So yes, after you've said your No, within weeks, not years. She may already half know. And if she asks you straight out before then, don't lie.
+If you're married, the Liar has one more line, and it's the kindest-sounding one he owns. *It's over now. Why hurt her? Keeping quiet is the kind thing.*
 
-Be clear what this is to her. To you it felt like a private habit. To her it may be a betrayal, and she's entitled to call it that. That hurt is real, and hurt can heal. So tell her for her sake. If you only want to unload your guilt on her so you feel lighter, you're using her again.
+It sounds like love. Check who it protects.
 
-Tell her once, and tell her whole. What it was, for how long, and whether it went past the screen: chats, apps, paid sex, another woman. Don't make her drag it out of you a piece at a time, for six months. Spare her the details unless she asks, and answer what she asks.
+Your wife makes choices every day on facts you're hiding. She decides how far to trust you. She decides what your silences mean, and some nights she may have decided the trouble is her. She's building her life beside a man she's only been shown part of. It's her life too. She has a right to live it on the truth, and what she does with the truth is her choice, not yours.
+
+That's still so after you've stopped. A secret that's over is still a secret. You'd still be standing guard, and now for life. And she'd still be loved by a man who thinks, "You wouldn't say that if you knew."
+
+So hiding doesn't protect her. It protects you from her answer.
+
+Then the Liar turns up the fear. *Tell her, and she leaves. She takes the kids.* Say that risk out loud, because it's real. Some marriages don't survive this, and nobody honest can promise that yours will. Two things are true beside it. Your No doesn't hang on what she does. You're stopping because there's nothing in the habit, and that's as true for a divorced man as for a married one. And many marriages do come through this. A good counselor is the best help the two of you can get.
+
+Weigh the other road too. One day she picks up the phone, and this time it isn't cleared. Then she has the habit to forgive, and every year you chose to keep her in the dark after it stopped. The truth told costs less than the truth found.
+
+## How to tell her {-}
+
+This is the hardest part of the book, and you won't do it tonight or alone. A marriage is better with no locked rooms. So tell her after you've said your No, within weeks, not years. She may already half know.
+
+One rule starts today. If she asks you straight out, don't lie. Not once, and not to buy time.
+
+To you it felt like a private habit. To her it may be a betrayal, and she's entitled to call it that. That hurt is real, and hurt can heal. So tell her for her sake, not to unload your guilt and feel lighter. That would be using her again.
+
+Tell her once, and tell her whole. The first talk covers four things: what it was, for how long, whether it went past the screen, and that you've stopped. Past the screen means chats, apps, paid sex or another woman. Don't make her drag it out of you a piece at a time, for six months.
+
+Leave three things out. Leave out the scenes. Spare her the details unless she asks, and answer what she asks. Leave out the excuses, above all any sentence that starts "If you had only". And ask her for nothing that night, forgiveness included.
 
 Never bring it as a prize. Say something like this. "I've hidden this from you for years. I've stopped, and I'll tell you if that ever changes."
 
@@ -84,9 +102,19 @@ Never bring it as a prize. Say something like this. "I've hidden this from you f
 
 Then she sets the pace. She may be angry, or cold, or want to see your phone, or need time. None of that means she's refusing to forgive. Trust comes back an inch at a time, and you don't get to say when. She doesn't owe you praise for stopping.
 
-She may want a counselor of her own. Help her find one. If there was an affair, or anything that puts her health at risk, see a doctor now. Then talk to a counselor or a pastor about how to tell her well. If you think telling her could turn dangerous for either of you, see the counselor first, and plan it together.
+She may want a counselor of her own. Help her find one.
+
+Maybe yours went past the screen, to paid sex or another woman. Then the Liar says the truth is impossible. It's hard. It isn't impossible. Her health is in this now, so see a doctor at once. Then see a counselor or a pastor before you say a word to her, and plan the telling together. Do the same if you think telling her could turn dangerous for either of you. None of that holds up your No. The No is yours to say, whatever the telling costs.
 
 One thing doesn't wait for your No. An affair that's still going ends today.
+
+## Three other men {-}
+
+**The man who leads a church.** A pastor or an elder has more to lose, so the Liar's line is louder for him. After your No, tell one person outside your own church: a counselor, or a pastor in another town. Then ask him the next question, which is who inside your church has to know. It may cost you the pulpit, for a while or for good. Nobody can promise it won't. But you've been standing guard up there every Sunday. And a man who comes forward gets a different hearing from a man who's found out.
+
+**The man with a girlfriend or a fiancée.** A woman you've dated for a month isn't owed your whole history. A woman who's planning her life around you is. Tell her before the wedding, and early enough that she's still free to choose. "It was before her" doesn't settle it. She's about to promise you her life, and she should know who she's promising it to. A secret you carry to the wedding is a locked room on the first day of the marriage.
+
+**The boy who lives at home.** If you're under eighteen, pick one adult: a parent, a grandfather, a school counselor, a doctor, a youth leader. In a strict home, telling a parent can feel impossible. Then start with one of the others. You don't need a speech, and you don't have to describe anything. One sentence opens it. "I've got a problem with porn, and I want help getting out." A decent adult takes it from there. Plenty of them walked into the same trap at your age. And if anyone online is asking you for pictures, or threatening you, tell an adult today, before anything else.
 
 ## The bolt {-}
 
@@ -139,3 +167,7 @@ Men walk out into the light every day. The bolt was always on the inside.
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): opening now names the secret first ('It started with a secret.'), picking up All In's new last line; 'paid for already' cut (grace line kept); 'Here's' opener, 'plain' x2 and one list item thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
 
 <!-- 2026-12-06 FACT CHECK (final-polish/FACT-CHECK.md): the Weiss line came from YouTube auto-captions (Vmlk6YdWLuY) and couldn't be confirmed against a transcript, so it is now a paraphrase, not a quotation. Confirm by ear before restoring quote marks. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 15 (telling her) and audit B rows 32 and 46. New section '"I've stopped. Why tell her?"' gives the reason a frightened man can weigh (her life, her choice, on facts he hides; true even after it stopped), says the risk aloud, then the hope (Liar lines 38 and 39; lie 9). 'How to tell her' gives the order (No, one safe person, her, with help), what the first talk covers and leaves out, and lifts 'If she asks, don't lie' into its own rule (one-star: buried). New 'Three other men': the church leader, the girlfriend or fiancee, the boy at home (moved from the friend paragraph). Weiss: 'says he was caught in sexual sin', 'He puts it in one sentence'. Chapter now runs a little over 1,500 words. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul glossed on first appearance. -->

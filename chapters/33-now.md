@@ -18,9 +18,9 @@ One idea before you go, and it'll outlast the rest.
 
 The habit lived in two places, and neither one is here. It lived in the past: the shame of last night, the tally of broken promises. And it lived in the future: "How will I manage a whole lifetime without it?"
 
-A lifetime never arrives in one piece. It comes one ordinary day at a time. No man has ever had to be free on any day but this one.
+A lifetime never arrives in one piece. All that ever arrives is an ordinary day, and no man has ever had to be free on any day but the one he's in.
 
-This isn't counting days. Your No was said once, for good. Only your living comes one day at a time.
+This isn't counting days. A counter looks back and adds them up. Your No was said once, for good, and there's nothing to add up. You just live the day that's here.
 
 Jesus put it this way, in a talk on a hillside about worrying over food and clothes. "Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself."
 
@@ -30,13 +30,15 @@ Tomorrow isn't yours yet.
 
 What you've been given is today.
 
-Right now, this minute, you're free. You're breathing. That's all today asks. Tomorrow you'll stand on the same No.
+Right now, this minute, you're free. You're breathing. That's all today asks. The Liar will keep asking about the lifetime. He gets no answer. Tomorrow you'll stand on the same No.
 
 ## Where the hours go {-}
 
-You've got your hours back, and the attention the habit used to swallow. Spend them on the people in front of you. Your wife deserves the whole of you now, and she may need time. Your children get a father who isn't half elsewhere. When your daughter yells "Watch this!" from the end of the dock, you actually watch. No wife and no children? The list isn't any shorter. It starts with the friends you let drift.
+You've got your hours back, and the attention the habit used to swallow. Spend them on the people in front of you. Your wife deserves the whole of you now, and she may need time. Your children get a father who isn't half elsewhere. When your daughter yells "Watch this!" from the end of the dock, you actually watch. No wife and no children? Start with the friends you let drift.
 
 ![](images/illustrations/now-the-people-in-front-of-you.png){.illustration width=80%}
+
+Maybe there's nobody. You've got your evenings back, and nobody to give them to. That's a real ache, and it isn't the pest. He bangs for a plate. This is wanting company, and it's a good thing to want. The Liar will say the empty room proves you needed the habit. It proves you need people, and the habit kept you from them. So start small, this week. Message one person today, an old workmate or the friend you stopped calling. And pick one place where the same people turn up every week, and keep turning up.
 
 The Bible puts God before all of them, and says you were made to know him. A clear head finally has room for prayer. Not sure anyone's listening? Read the Gospel of Mark, the shortest account of the life of Jesus. You can read it in an evening. Or pray once: "God, if you're there, show me." You've got nothing to lose.
 
@@ -44,7 +46,7 @@ Stopping was never the whole point. It clears the ground. The point was to becom
 
 ## Pass it on {-}
 
-This book is free to share. It grew out of a free online book called EasyPeasy, which was handed around the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
+This book is free to share. It grew out of a free online book called *EasyPeasy*, which was handed around the same way. Jesus put the principle in one sentence when he sent his friends out. "Freely you received, so freely give."
 
 Send one man the book with one line: "This worked for me." The men who need it will read it in the dark, alone, the way you probably did.
 
@@ -52,7 +54,7 @@ Send one man the book with one line: "This worked for me." The men who need it w
 
 ## The house {-}
 
-One last time, the house. Open the windows. The pet's stink will fade.
+One last time, the house. Open the windows. The pest's stink will fade.
 
 ![](images/illustrations/open-windows.png){.illustration width=80%}
 
@@ -126,3 +128,7 @@ You're free, and you're ready to be useful. Go in peace.
 <!-- 2026-12-04 MOVING WINDOW 58 (ten readers): 'start again from there tomorrow' (sounded like zero) now 'That's all today asks. Tomorrow you'll stand on the same No.'; the practice line names the Liar and gives no answer back (rule 6); Matthew 6:34 placed honestly (hillside, worry over food and clothes); 'made to enjoy' (God-only, insider) now 'The old book says you were made to know him, and a clear head finally has room for that'; 'three thousand years' made defensible; 'for the rest of your life' (brought back the lifetime) now 'one day at a time, and you won't do it alone'; EasyPeasy introduced plainly; after the pet is put out, 'Let it ring' (matches rule 6); the smell explained as the pet's stink; 'carries a plate anymore' now 'has to carry a plate'; 'whose voice' now 'whose lips are moving'. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): license terms cut (Attribution has them); button echo in 'The house' ('He pressed the button'); 'Think back' now 'One last time, the house.' Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 21 and audit B row 4. 'One day at a time' (read as a count beside 'no counting days'; FINDINGS part 6, ch 56) is gone: the day that's here, with one line on why a counter is different. The Liar's lifetime question named and given no answer. New paragraph for the man with his hours back and nobody to give them to (FINDINGS 4E): the ache is not the pest, and the same first step the Lonely Room gives (one message today, one weekly place). EasyPeasy italic, one title. Blessing, house payoffs and 'Freely you received' untouched. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 3: 'pet' -> 'pest'. -->
