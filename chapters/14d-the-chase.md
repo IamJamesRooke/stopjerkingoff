@@ -2,6 +2,8 @@
 
 *I'm talking to real women now.*
 
+This room belongs to the man with an app on his phone or a number he's working on, at seventeen or at forty-two, single or wearing a ring. If that's not you, stay for one thing: how a man gets steered.
+
 The women are real. The question is what a man is talking to them for.
 
 ![](images/illustrations/liar-says-real-women-now.png){.illustration width=80%}
@@ -40,7 +42,9 @@ And see who earns. An app makes its money while you keep looking. A man who find
 
 *An ordinary guy gets one reply in fifty. Swiping wide is just the math.* The odds are real, and they're the app's odds. So don't make the app your only door. Go where the same people turn up every week. Tell your friends you're looking, and let them introduce you. On the app, write three real messages a week in place of fifty swipes. It's slower. It also lets a woman see more of you than one photo.
 
-Maybe you're seventeen, or twenty-five, and a match feels like proof that somebody could want you. A match is one stranger liking one photo for one second. It can't tell you whether you're worth knowing, and neither can a month with no matches. You were normal before the app was on your phone.
+Maybe you're seventeen, or twenty-five, and a match feels like proof that somebody could want you. Wanting that proof is no weakness. But a match is one stranger liking one photo for one second. She hasn't heard you talk. It can't tell you whether you're worth knowing, and neither can a month with no matches.
+
+The real proof is slower, and it comes from people who know you. The friend who saves you a seat. The girl in class who laughs at your joke and comes back the next day for another. That kind doesn't vanish when you close the app.
 
 ## The man who wins {-}
 
@@ -49,6 +53,10 @@ One man gets what he's after. He meets her, and he takes her home. He keeps a co
 Take his thrill apart. Before each woman, a question hangs over him. Does she want me? She says yes, and the question goes quiet. The joy is a banging that stops, and it lasts about as long as the walk to her door. Then the question comes back, because her yes settled nothing about him. What did the fortieth yes tell him that the first didn't?
 
 "That's not me," says the confident man. "I like women, and I like a new one. That's taste." Then test it like any taste. A man who loves a song plays it again. If a woman is finished for you the night she says yes, it wasn't her you had a taste for. It was the yes.
+
+Maybe you're forty-two, with a ring on, and it isn't the sex you're after. You want to be picked by somebody new. Being wanted is a real hunger, and nobody should laugh at it. Look at what she picked, though. A photo and a few lines, from a man with no history. She can't want you. She doesn't know you. The woman who knows you is at home, and hers is the yes that would mean something. It's also the harder one to ask for.
+
+A married man on a dating app is lying to two women at once. That app comes off the phone today. It doesn't wait for the end of this book.
 
 ## Who's leading {-}
 
@@ -156,3 +164,5 @@ Once you've seen how the steering works, there isn't much left for anyone to gra
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 18, 24, 25. Samson cut to five sentences with both Audit A details fixed (enemies hiding in the next room; "he prayed, and his strength came back"). The app used to find a wife is said plainly to be outside the Little Monster's menu; new section "What a match proves" for the boy; the confident man ("that's taste") answered in The man who wins; the man with no kept promises or friends gets a small start. "Shopping" and the slot machine explained in place; the swipe line given to the Liar. -->
 
 <!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 20%: Samson down to three sentences, Romans 5:8 now a paraphrase, slot machine folded into one sentence, 'what a match proves' folded into The swipe. Closed 'one reply in fifty, swiping wide is the math': where an ordinary man looks (weekly places, friends' introductions, three written messages a week). -->
+
+<!-- 2026-12-08 ROUND 3: one opening sentence says whose room this is (17 or 42, single or married) and why the others stay (readers 3, 8, 10, 14: 'not me'). The boy's match: what does prove he is worth knowing (reader 7: 'gives me nothing to replace it'). New: the married man of 42 who wants to be picked by somebody new (reader 16), with the app off the phone today as the Introduction already rules. Nothing cut. -->

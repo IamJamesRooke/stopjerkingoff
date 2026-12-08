@@ -1,82 +1,40 @@
 # I Could Stop Any Time {#i-could-stop-any-time}
 
-You've got a good job. A girlfriend, maybe a wife. It's a few times a week, it's over in ten minutes, and nobody's the worse for it. Say somebody told you this habit runs you. You'd think something like this.
+*I'm fine. I just like it. I could stop if I wanted to.*
 
-*That's not me. I'm fine. I just like it. I could stop if I wanted to.*
+You may be right. Some men are. This chapter won't argue with you. It has one test. It takes a minute, and nobody sees the result but you.
 
-You may be right. Finding out costs nothing.
+Maybe that was never your line. You've tried to stop, and you know you can't. Then take the test anyway. It won't tell you what you already know. It shows you what the grip is made of.
 
 ## A month off {-}
 
 Don't do anything. Only picture it.
 
-Starting tonight, a month off. Thirty days of none of it. No porn and no hand. No swiping on the apps. No scrolling for a look at strangers' bodies. No film run in your head. After that, you can go back to it.
+Starting tonight, a month off. Thirty days of none of it. No porn and no hand. No swiping on the apps. No scrolling for a look at strangers' bodies. No film run in your head. After the month, you can go back to it.
 
 What did you just feel?
 
-Think of a TV show you like. If somebody said, "Skip it for a month," you'd shrug. You wouldn't ask what that would prove, or check the calendar for a better month.
-
-You'll say this is a bigger pleasure than a show. All right. Make it your team's whole season. You'd grumble. You wouldn't bargain.
+Now picture a month without your favorite TV show. You'd grumble, and then you'd shrug.
 
 ![](images/illustrations/stop-any-time-the-shrug.png){.illustration width=80%}
 
-If you shrugged at this one too, fine. Some men do. Many hear a quick, reasonable voice instead. It's the Liar, talking while the Little Monster bangs upstairs.
+Maybe the first month got the same shrug. Then that's your answer, and you can read the rest of this book as a man checking somebody else's sums.
 
-- "Sure. Just not this month. Work's brutal."
-- "What would that prove?"
-- "I could. I just don't see the point."
+Most men get something else. The stomach drops a little, and a reason shows up. *Not this month. Work's brutal. What would it prove, anyway?* The reason may even be true. Notice only how fast it came.
 
-Maybe this month really is brutal. Notice how fast the reason came anyway.
+## What the flinch is {-}
 
-## The time he never picks {-}
+The flinch isn't a verdict on you. It doesn't say you're weak, and it doesn't say you're lying about being fine.
 
-The man who could stop any time has one odd habit. He never picks a time.
+It says one small thing. Somebody in the house heard that dinner might stop. That was the Little Monster. The quick reason was the Liar, out in the yard, covering for his pet.
 
-Ask him at twenty, and he'll stop when he's married. Ask him at thirty, with his wife asleep in the next room, and he says there's no need to stop. Ten years have gone by, and "any time" hasn't once landed on the calendar.
+It's the same flinch in both men. The man who could stop any time calls it "I don't see the point." The man who knows he can't calls it "I'm weak." Both names are wrong. A pest is afraid of missing his meals, and that's all it is.
 
-![](images/illustrations/stop-any-time-no-date-circled.png){.illustration width=80%}
+A show you only enjoy never did that to you. That's why the flinch is worth a look.
 
-Another man boasts the other way. "Honestly, I can go two weeks and not even think about it."
+Don't try the month. A month by force proves only that you can hold your breath. Keep the flinch, and keep reading.
 
-Imagine a friend who told you, "I can go two whole weeks without eating toast, and it doesn't bother me a bit." You'd wonder what was going on between him and toast. Few men boast about going without a thing that has no hold on them.
-
-![](images/illustrations/stop-any-time-two-weeks-without-toast.png){.illustration width=80%}
-
-## If it's nothing {-}
-
-So take your own word for it. You say it's nothing. If it's nothing, it'll be nothing to drop. By the end of this book, you can set it down like a show that got dull. And if you find you can't set it down, it wasn't nothing. Then you'll be glad you kept reading.
-
-Looking fine settles nothing either way. The Little Monster doesn't need a man miserable. He needs a closed door and a few evenings a week.
-
-## Don't prove it {-}
-
-One instruction, so nobody gets it wrong. Don't try the month. Only picture it, and notice what answered. A month by force proves only that you can hold your breath. There's a better check, and it costs nothing.
-
-## Who decided that? {-}
-
-"It's only a habit," men say. "And habits are hard to break." Are they? Move to a new house, and for two days your hand slaps the wrong wall for the light switch. By the weekend it doesn't.
-
-![](images/illustrations/master-the-light-switch.png){.illustration width=80%}
-
-A plain habit fades in days, with nobody trying. So take one of your own nights, and see which kind of thing this is.
-
-It's eleven, and the movie's on. Upstairs, the Little Monster bangs on the floor. Out in the yard, the Liar says, "Go on. You've earned it." You pause the movie and carry up the plate. You meant to be asleep by midnight. It's two.
-
-Who decided that, at eleven? Was it the man who sat down to watch a movie?
-
-Maybe your nights never run to two. Maybe it's the same two evenings a week, the way it's been for ten years. Then check three smaller things in your own week.
-
-- Does the same old clip still do it, or does it take a new one every time?
-- When something gets in the way of your night, how fast does a reason to go ahead anyway show up?
-- Did you plan any part of this week around it? A late bedtime. The hour she's out.
-
-Three plain no's, and maybe it is nothing to you. One yes is worth a longer look, and that's all this book asks for. Just keep the question. Who decided that, at eleven?
-
-If something besides you is deciding, it does it with one sentence: the pest takes care of you. Anything that runs on a lie starts losing its grip the moment you see the lie.
-
-And look who'd be giving the orders. No whip. No chain. He can't even talk. He's a pest, banging on the floor until somebody brings his dinner.
-
-He's smaller than you think. A pest that small needs help to look big, and the first help he gets is a secret.
+Look who flinched, too. He has no whip and no chain. He can't even talk. He's a pest, and he's smaller than you think. A pest that small needs help to look big, and the first help he gets is a secret.
 
 ![](images/illustrations/master-the-pipsqueak-king.png){.illustration width=80%}
 
@@ -101,3 +59,5 @@ He's smaller than you think. A pest that small needs help to look big, and the f
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): S1: ending no longer sends the reader upstairs to a chapter he has already read; it recalls the pest and hands to Stolen Water. -->
 
 <!-- 2026-12-08 ROUND 2, R1 (readers: "Sunday school", "same point six ways"): about a quarter cut. The John 8 passage is one quote (the second, "free indeed", is cut); pizza night, the barbecue, and the repeated "nothing to drop" lines are gone. "No film run in your head" is in the pictured month. All drawings kept. ALSO: the John 8 "bondservant" paragraph is cut (readers: "Sunday school" in the opening chapters); the chapter keeps its question "Who decided that, at eleven?" and the pest with no whip and no chain. Words: 1112 -> 839. -->
+
+<!-- 2026-12-08 ROUND 3: cut to the month-off test and what the flinch means, for both men (the one who says he could stop and the one who knows he can't); the man who shrugs is let through. Cut: the time he never picks, the toast, "If it's nothing", the light switch, "Who decided that?" and the three checks. Answers: "not me, I know I can't stop", "talking down to me", "he wins either way"; only the month-off test landed. Words: 839 -> about 415. -->

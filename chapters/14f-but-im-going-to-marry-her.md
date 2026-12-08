@@ -2,47 +2,43 @@
 
 *This is different. I love her. And nobody buys a car without a test drive.*
 
-Not engaged? Stay for the photograph. Every man has one like it in his phone or his head.
+This room belongs to the man with a ring in mind. If that isn't you, stay for one photograph. Every man has one like it, in his phone or in his head.
 
 ![](images/illustrations/liar-says-test-drive.png){.illustration width=80%}
 
 A man has found the right woman, and he's thinking about a ring. One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks an honest question. "Was that lust? She's the woman I'm going to marry."
 
-Don't make this about her. She sent it gladly, as a gift, and the gift was meant for him. The pest got it. He took her picture into a room alone, used it for ten minutes, and felt empty afterward. For those ten minutes the woman he loves was something to use. The habit uses a stranger on a feed and a future wife the same way.
+Don't make this about her. She sent it gladly, as a gift, and the gift was meant for him. The pest got it. He took her picture into a room alone, used it the old way, and felt empty afterward. That's his answer, and it says nothing against her, or against wanting her. The habit uses a stranger on a feed and a future wife the same way.
 
 ![](images/illustrations/marry-her-the-phone-passed-on.png){.illustration width=80%}
 
-Turning down the next one is no insult, if he tells her the truth. "I love that you sent it. I used it the way I've used a thousand pictures, and you're not a picture to me."
-
-*Once the ring is on, she'll take care of all this.* Ask the married men. The pest doesn't read wedding invitations, and no woman should be handed the job of keeping him fed.
+*Once the ring is on, she'll take care of all this.* The pest doesn't read wedding invitations. Husbands carry plates up the same stairs, ring and all. And no woman should be handed the job of keeping him fed.
 
 ## "We're as good as married" {-}
 
-Listen to the words. Everything that makes a marriage is in the part he hasn't done yet: the promise, made in public, so that breaking it costs him.
+Here this book asks something harder of him: to wait for her until the wedding. That's the book's stand, and the case for it is thinnest right here, with a man who loves the woman. So the reason is yours to weigh, and your No to lust doesn't wait on it.
 
-A believer may answer that in the Bible an engaged couple was already bound. They were. A betrothal then was a contract, and it took a divorce to end one. Joseph and Mary still didn't share a bed until after the wedding. An engagement now can be ended with a phone call. The costly promise hasn't been made yet.
+Listen to the words "as good as". Everything that makes a marriage is in the part he hasn't done yet: the promise, made in public, so that breaking it costs him. An engagement can still be ended with a phone call.
 
 Ask him what these nights give him, and he names her. But her warmth is hers, and all of it is still there on the far side of a wedding. Skipping the promise adds two things. The Little Monster goes quiet, and he keeps a way out. If he wants that way out, he isn't sure of her yet, and that's worth finding out. If he doesn't, he's named no benefit at all. He's only named her, and nobody's asking him to give her up.
 
 ## She isn't a car {-}
 
-Who never gets tested in that picture? You. Suppose she tried you out for a few months and gave her verdict: not bad, but she'll keep looking. Want to be the car?
+The test drive is the Liar's picture, not this book's. Look who never gets tested in it. You. Suppose she tried you out for a few months and gave her verdict: not bad, but she'll keep looking. Want to be the car?
 
 ![](images/illustrations/test-drive-the-car.png){.illustration width=80%}
 
-The fear under it is fair. What if the two of you don't fit? A first night won't tell you. It's mostly nerves. What tells you about year ten is whether the two of you can talk about hard things in daylight.
+The fear under it is fair. What if the two of you don't fit? A first night won't tell you. It's mostly nerves. Year ten depends on whether you two can talk about hard things in daylight.
 
 ## "She'll think I've gone off her" {-}
 
-*Tell her I want to wait, and she'll think I've gone religious, and she'll leave. I'd lose the very woman I'm doing it for.*
+*Tell her I want to wait, and she'll think I've gone religious, and she'll leave.*
 
-That's where this book stands. What you do about it is yours and hers to settle. If you tell her, don't hand her a rule. Hand her your reason. "I want you more than I can say. I've used sex like a drug for years, and I don't want to use you. I want to promise first." Plenty of women hear that as the opposite of a man going off them.
+What you do about the line is yours and hers to settle, and the words are yours to find. A rule lands badly, and a reason lands well. It might sound like this: "I want you more than I can say. I've used sex like a drug for years, and I don't want to use you. I want to promise first." Plenty of women hear that as the opposite of a man going off them.
 
-She may be hurt, or angry that you changed the terms. She may even go, and that would hurt. But if "I want to promise first" is what ends it, you've learned before the wedding what you'd otherwise have learned after it.
+She may be hurt, or angry that you changed the terms. Whatever she answers, you still decide what you carry up those stairs.
 
-Whatever she answers, you still decide what you carry up those stairs.
-
-That man has a woman in sight. The next one has none, and the Liar tells him he never will.
+That's every man the line touches: the one with no wife, the one with a cold bed, the one with a ring in mind. The Liar has one line left, and he reads it to all three.
 
 <!-- 2026-12-06 five-star run: Round 1. The photograph: 'She did nothing wrong here' (could be clipped as approving it) now 'Don't make this about her. Look at what he did with it.'; 'material' now 'only something to use'; 'chew up' now 'uses', with a stranger on a feed (widening). One 'signed it' cut (four in the batch). The car line now holds up ('does the same thing on the test drive as it will next year'). 'Is the way out worth keeping?' given one owner; 'leave cheap' plain. 'Speech about sin' now 'right and wrong'. 'You haven't ruined anything' gets 'a wrong turn can be undone'. 'Bring the wedding forward' and 'within a month' now 'small and soon, once you're sure of her'. 'Nothing about the bed has changed' now says the answer stays the same. Drawings 'test drive fogged windshield' and 'test drive the long drive' cut. No verse added: Hebrews 13:4 could not be checked against the WEB here. -->
 
@@ -127,3 +123,5 @@ That man has a woman in sight. The next one has none, and the Liar tells him he 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): S3: now follows She Never Wants Me. Join: new last paragraph hands to The Screen Is My Share. -->
 
 <!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 33% while closing three open lines: her photo was a gift (meant for him, the pest got it; what he says about the next one); betrothal in the Bible (a contract that took a divorce to end, and Joseph and Mary still waited; an engagement ends with a phone call); 'she'll leave' (if a promise first is what ends it, he learns before the wedding what he'd have learned after). Instruction to the engaged man about his bed cut (marry sooner, ten guests and a cake, see a doctor, the sick year). Drawings removed: marry-her-the-sick-year, marry-her-small-wedding. -->
+
+<!-- 2026-12-08 ROUND 3: opener now says whose room this is and why the others stay (pull 2.0). Cut: the scripted reply about the photograph and the betrothal paragraph (readers: "tells him how to talk to his own fiancee"; Joseph and Mary "went by fast"). The wait is named once as the book's stand, thinnest here, and the No to lust does not wait on it (readers: "church rule"). The test drive is marked as the Liar's picture (reader: "comparing his fiancee to a car"). The words to her are offered, not scripted. New closing hand-off to All In. -->

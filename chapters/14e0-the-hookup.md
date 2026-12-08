@@ -4,6 +4,8 @@
 
 The last stop is a man's bed.
 
+Maybe you've never gone home with a woman, or not in years. Stay anyway. The chance comes to most men sooner or later, and a night is easier to look at now than at one in the morning.
+
 Plenty of men who've gone home with a woman for a night aren't smooth talkers at all. The chance came, and they took it. The next morning, a man like that doesn't look like a winner. He's hunting for his car keys.
 
 ![](images/illustrations/hookup-hunting-for-keys.png){.illustration width=80%}
@@ -12,7 +14,7 @@ Plenty of men who've gone home with a woman for a night aren't smooth talkers at
 
 "I'm not jerking off. At least I'm with a real woman."
 
-She is real, and that's the trouble. The screen used a picture. The hand used a memory. This uses her.
+She is real, and that's the trouble. The screen used a picture. The hand used a memory. This time a person is in the bed, and a person can be used. So can you.
 
 "But she wanted it too." Maybe she did. She's a grown woman, and nobody here gets to decide that for her. So ask about the two of you. Where were you going? If nowhere, each of you gave one night and kept the rest back.
 
@@ -44,17 +46,19 @@ Grant all of it. So what was good in those nights?
 
 She was. A real woman, warm and funny, glad you were there. And the hours when you both acted as if you were staying. The good part was her, and the part that looked like a promise. Nobody had made one. The night gave you someone who was glad you were there, and took her back by morning.
 
-Then put the usual question to "fine", a week later. Were you ahead of the man who never went home with her? Or were you back where you started, with the app open?
+Then look at "fine" a week later. Were you ahead of the man who never went home with her? Or were you back where you started, with the app open?
 
 So the good night is no exception. It shows what you were after: someone who was staying.
 
 ## Would you have kept her? {-}
 
-Picture her across the breakfast table, saying, "So you're staying, right? For good." Suppose every one of those nights came with that promise. Sleep with her, and she's yours for life. And one part is no supposing. If a child comes, that child is yours to raise.
+Picture her across the breakfast table, saying, "So you're staying, right? For good." Suppose that night had come with that promise. Sleep with her, and she's yours for life.
 
 Would you still have gone home with her?
 
 If the answer was no, you knew what the night was. You wanted the hit, not her. If the answer was yes, she was worth a promise first.
+
+One part of that is no supposing. No protection is certain. If a child comes, that child is yours to raise, with her, for twenty years. A night that can start that much was never a small thing.
 
 ## She said yes {-}
 
@@ -67,6 +71,16 @@ And each of you kept a way out. A person who keeps a way out holds something bac
 "Only a little fun" is the Liar's line. He may have said it on her side of the bed too. You can't check her side. You can check yours.
 
 Some nights weren't even that honest. If you let a woman think you were staying, and then you left, that was a wrong. Own it, ask forgiveness for it, and stop adding to those nights. A wrong you've owned and turned from stops running your life.
+
+## What the nights train {-}
+
+Leave her out of it now, and look at what the nights make of you.
+
+A man gets good at what he practices. On a night like that he practices three things. He gives a woman his whole body and keeps the rest of himself back. He learns that the new one is the exciting one. And he gets good at leaving: finding his shoes, not calling, making it mean nothing.
+
+One day you may want the opposite. You may stand in front of one woman and want to stay, on the dull days as well as the good ones. You'll want her to believe you when you say so, and you'll want to believe yourself. Nobody learns to stay by practicing leaving.
+
+That holds at seventeen, with a girl from an app you won't know in a year. It holds at forty. You're always in training for something. You get to pick what.
 
 ## The man who pays {-}
 
@@ -161,3 +175,5 @@ Every night in this chapter had a woman in it. You made a choice about her each 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 18 (with fix 2 and wording sheet 1 and 4). "She was lied to as well" replaced by "She said yes": she may have wanted exactly that night; the reason that survives honest consent (what his body said, and the way out each kept). "The one who was different" rebuilt as "The nights that were good": grants them, says what was good (her, and the part like a promise), tests "fine" with the wording-sheet question, and answers the divorced man. "Did anybody ask her?", the car keys and the radio kept. One line for the husband refused for a year. -->
 
 <!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 15%: the good-seconds test now one question, divorce night folded into 'The nights that were good', 'marry her, or wait' cut. Closed 'the other woman keeps me a decent husband at home' (the calm is bought on a lie his family lives inside; she is being used to buy it; the bill goes to his wife). -->
+
+<!-- 2026-12-08 ROUND 3: the single man's plain reason, from his own nights and his own future. New section 'What the nights train' (a man gets good at what he practices; nobody learns to stay by practicing leaving; holds at seventeen and at forty). The child moved out of the supposing and said flat (no protection is certain). One stay-line for the man who has never gone home with a woman; 'every one of those nights' now 'that night' (reader 4: 'assumed I'd been with lots of women'); 'This uses her' now says a person can be used, and so can he (reader 7). 'The usual question' reworded so the ten-minutes test is not named again. Readers 1, 2, 7, 11: 'why can't I have that'. -->

@@ -24,7 +24,7 @@ Don't mix it up with desire. Every healthy man has desire, and it's no rash. The
 
 **THE CREAM DOESN'T CURE THE ITCH. IT FEEDS IT.**
 
-You've got the proof in your own years. Year by year you get less out of it and want it more.
+No study stands behind that line, and this book claims none. Check it against your own years. Year by year you get less out of it and want it more. A real appetite doesn't work that way. A rash does.
 
 ## Who's asking {-}
 
@@ -44,13 +44,13 @@ That depends on who's asking.
 
 "Can" is the honest word. Her yes is hers to give, and no book can promise it. But the screen was never sex with her. It was one more thing between you, and it was never going to warm that bed.
 
-**If you have no wife,** this book won't dress it up. Its line is that sex belongs with your wife. Until there's a wife, that means no sex, and that's a real cost. But be exact about what's on the table tonight. A screen and a hand aren't sex. They're a stand-in for it, and a poor one. What you'd lose tonight is a few good seconds. For you those seconds are a real loss. They still cost more than they pay.
+**If you have no wife,** this book won't dress it up. Its line is that sex belongs with your wife. Until there's a wife, that means no sex, and that's a real cost. But be exact about what's on the table tonight. A screen and a hand aren't sex. They're a stand-in for it, and a poor one. What you'd lose tonight is the rush at the end of it. For you that's a real loss, and nobody here will call it nothing. It still costs more than it pays, and it buys you no step toward a woman. It keeps you in the room.
 
 ## "I'll miss it" {-}
 
-The one thing you might miss is those few seconds. Most of that good feeling is relief, and that's the cream going on. The rest is real, and you pay for it before and after.
+Ask the man with the rash if the cream feels good. He'll tell you it's the best moment of his day, and he's telling the truth. The cool of it going on, and the itch letting go. He can't feel that the cream is the cause. Nobody could. It feels exactly like a cure.
 
-The man with the rash loses his cream. He also loses the itch, the scratching, the tube in every coat and the dread of running out. That's the trade.
+While the rash lasts, he'd swear he couldn't live without the tube. When the rash is gone, there's nothing left for the cream to do. That's the trade. He loses the cream. He also loses the itch, the scratching, the tube in every coat and the dread of running out.
 
 Say you're at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy. He's stuck."
 
@@ -68,7 +68,17 @@ Go on. I'll wait.
 
 That was all of them. If you're listening, that silence was the whole list.
 
-Maybe you filled the silence yourself. It feels good. It calms you down. It helps you sleep. All three are true, for a few minutes. Then ask the question that tests a benefit. Ten minutes later, and tomorrow night, are you ahead of the man who never went up?
+Maybe you filled the silence yourself. It feels good. It helps me sleep. It's how I unwind after twelve hours on my feet. All three are true, and this book won't take one of them back.
+
+Put each one beside what it's charged.
+
+It feels good, for a few seconds. Then the banging comes back a little sooner.
+
+It helps you sleep, on the nights the pest was the one keeping you up. For a man who goes up at bedtime, that's most nights, because the bed is where he wakes.
+
+You unwind. The shift is still in your legs in the morning. What let go was the itch, and the itch will be back after tomorrow's shift.
+
+Every item on your list is the cream going on. It's real, and it feels like a cure. And the rash is a little bigger tomorrow.
 
 A few good seconds, and no benefit at all. Nothing else is in the tube.
 
@@ -129,3 +139,5 @@ A few good seconds, and no benefit at all. Nothing else is in the tube.
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 10: forward IOU ('The book owes you reasons for that line, and it will give them') replaced by the reason, said in place. -->
 
 <!-- 2026-12-08 COMPUTE RUN, ROUND 2 (James: "make sure EVERY lie is addressed... have me and anybody reading it finish the book"; no sacred cows): the good-seconds account cut to one question (home: But It Feels Good); the marriage line's reason and "none for life" cut (homes: Where the Line Is, Nobody Goes Years on Nothing); the tight-shoes line and repeats cut. Cream, capitals lines, both "giving up sex" answers and the silent list kept. Older comments that sat at the top of the file are now here at the bottom, unchanged. -->
+
+<!-- 2026-12-08 ROUND 3: the relief answer made one a man can feel through the cream (it is the best moment of his day, and he cannot feel that it is the cause); the three things a man puts in the silence (feels good, sleep, unwinding after a twelve-hour shift) are granted and each set beside what it is charged; the ten-minutes question is gone from this chapter; "a few good seconds" is said once, at the close; no study claimed. Answers: "no benefit is word play", "I cannot feel the difference", "proves what it assumes", repetition. -->

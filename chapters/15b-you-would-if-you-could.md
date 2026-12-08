@@ -2,11 +2,19 @@
 
 *It's only in my head. No screen, no porn, so it's fine.*
 
-This room has no screen in it. A man can quit every site and delete every app, and still fall in here, with nothing but his hand and a film behind his eyes.
+Two different things happen in a man's head, and this chapter is about only one of them.
 
-The Liar likes this room best of all, because it looks clean. *Nobody was filmed. Nobody was paid. It's only a thought.*
+The first is a thought that arrives. A woman crosses the street. A face from work comes to mind at the sink. You didn't send for it. It's no sin and no failure, and nothing here is against it. Nobody can police his own head, and this book won't ask you to.
 
-So look at how the film gets made.
+The second is a film you sit down to run. You choose the hour. You pick the woman, write the scene, and play it through to the end, most often with your hand.
+
+The thought arrives. The film gets made. This chapter is about the film.
+
+Wanting isn't the film. Missing your wife isn't the film. Neither is a dream, or a love song, or a picture that crosses your mind and keeps going.
+
+A man can quit every site and delete every app, and still keep this room. The Liar likes it best of all, because it looks clean. *Nobody was filmed. Nobody was paid. It's only a thought.*
+
+He calls it a thought. Look at how it gets made, and see if that's the word.
 
 ## The director {-}
 
@@ -16,13 +24,13 @@ Now look at your actress. She never auditioned. She never read the script. She n
 
 Porn didn't invent this. Porn is the same film, shot by strangers and turned up brighter. The film in your head is the oldest screen there is. It's porn before porn. A man who quits the sites and keeps the film has only sent the camera crew home.
 
-Jesus put the wrong here, in the look and the thought, two thousand years before anybody built a screen. You don't need his word for it. There's a test you can run yourself.
+Jesus drew his line here, two thousand years before anybody built a screen. He didn't draw it at seeing a woman. He drew it at the look that's held on purpose, to lust after her. You don't need his word for it. There's a test you can run yourself.
 
 ## The video {-}
 
 In the 2020s, machines learned a new trick. Give one a few photos of a real woman, and it makes a video of her doing whatever a man types in. Any woman. A coworker. A neighbor. A friend's sister. Nobody asks her, and she can't refuse.
 
-Say a man you know made one of your sister, or your daughter. He shrugs. "Relax. It isn't really her. She'll never know. Nobody got hurt."
+Say a man you know made one of your sister. He shrugs. "Relax. It isn't really her. She'll never know. Nobody got hurt."
 
 Is that okay?
 
@@ -40,7 +48,19 @@ Grant the difference. A video can be passed around and wreck her life, and your 
 
 And the film does leave your head. You carry it to work. Could you look her in the eye at lunch tomorrow, if she knew?
 
-Leave her out of it, and there's still you. Night after night you practice wanting a woman who has no will of her own. Every real woman has one. After enough practice, the real ones start to feel like work. And the film pays what the screen paid: a few good seconds, and no benefit at all.
+Leave her out of it, and there's still you. Night after night you practice wanting a woman who has no will of her own. Every real woman has one. After enough practice, the real ones start to feel like work.
+
+## "It's the woman I'm going to marry" {-}
+
+*The woman in my film is my own fiancée. She'd say yes if I asked her.*
+
+She might. Then drop that charge. Nobody was cast without being asked.
+
+Look at what's left. The woman in the film does what the director wants, on every take. The woman you're going to marry has her own mind, her own tired evenings and her own ideas. She's the one who'll be there. The film isn't practice for her. It's practice at her with the will taken out.
+
+And if your body has been slow with her, this counts double. A body that has learned to answer a film, where every take goes its way, can be slow to answer a woman who's really in the room.
+
+*Mine has no real woman in it at all. I make her up.* Then nobody is wronged but you. You're still training on a woman who can't say no. And the pest can't tell an invented woman from a real one. He gets his plate either way.
 
 ## "I'd never actually do it" {-}
 
@@ -60,7 +80,7 @@ An old saying does better. You can't stop a bird flying over your head. You can 
 
 ![](images/illustrations/would-bird-not-nest.png){.illustration width=80%}
 
-The bird is the first thought. It comes by itself. It's no sin and no failure, and it isn't yours to answer for. The nest is what a man builds out of it afterward.
+The bird is the thought that arrives. It isn't yours to answer for. The nest is the film, and a man builds it himself.
 
 Watch a nest go up. A man is stopped at a red light, and a woman crosses in front of his car. He thinks, "She's attractive." That's the bird. Nothing has happened.
 
@@ -70,7 +90,7 @@ Tonight, alone, the choice will feel sudden. It isn't. He made most of it at the
 
 Some nights you'll catch it late, with the film ten minutes in. The Liar has a line for that minute too. *You've already done it in your head. You may as well finish.* A film in your head isn't a plate carried up the stairs. It isn't too late to get up. Finishing feeds him more.
 
-And at three in the morning, half asleep, you may not be able to tell a bird from a nest. You don't have to. Nobody can stand guard over his own head, and nobody's asking you to. Ask one thing. Am I adding to this? If you are, stop adding. If you can't tell, it was a bird.
+And at three in the morning, half asleep, you may not be able to tell a bird from a nest. You don't have to. Ask one thing. Am I adding to this? If you are, stop adding. If you can't tell, it was a bird.
 
 Leaving the nest unbuilt is easier than you fear. A man builds it because he believes there's something in it for him. Once he's seen what the film is, and who's in it, and that she never said yes, the bird finds nowhere to land and flies on.
 
@@ -145,3 +165,5 @@ So far the wanting has only watched. Now it borrows your thumbs.
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss ('leaders', was 'teachers'). -->
 
 <!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): REBUILT around the lie 'it's only fantasy, no porn, so it's fine' (author's direction: fantasizing is porn before porn; you become the director; they can't say no; a machine video of any woman you know is the same thing). One picture: the director and the actress who never auditioned and can't say no; the machine-made video as the test. Epigraph is now 'It's only in my head. No screen, no porn, so it's fine.' The bar story (faithful because nobody offered), 'A rehearsal' and the 2 Cor 10:5 quote cut; the bird and the nest kept as the way out; single man answered ('betrayal was never the whole charge'); 'he walked home, that's faithful' closed with the swap. Drawings removed: would-faithful-man, would-nobody-offered. -->
+
+<!-- 2026-12-08 ROUND 3: the first 110 words now set the thought that arrives beside the film a man sits down to run, and say nobody is asked to police his head (readers: 'policing my thoughts', 'thoughts are a crime now'; pull 2.4, one quit). The director section is untouched. New short section answers the engaged man who pictures his own fiancee and the man whose film has no real woman in it. Jesus's line restated as the look held on purpose, not 'the thought'. 'A few good seconds, and no benefit at all' removed here (heard too often). 'or your daughter' cut from the video test (read as a cheap shot). -->

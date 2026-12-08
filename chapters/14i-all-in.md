@@ -2,9 +2,11 @@
 
 *So all you've left me is a list of things I can't have.*
 
-The Liar takes a way out and reads it to you as a list of losses. Check his list. Most of what's on it you never had.
+This room is short, and it's for every man who heard the line and started counting what he'd lose. Single, engaged, married, divorced, widowed: the Liar reads you all the same list.
 
 ![](images/illustrations/liar-says-list-of-cant-haves.png){.illustration width=80%}
+
+Check his list. Most of what's on it you never had.
 
 ## Forty books, one chapter each {-}
 
@@ -16,35 +18,19 @@ A man who's been married to one woman for thirty years has read the whole book, 
 
 ![](images/illustrations/all-in-thirty-years.png){.illustration width=80%}
 
-New is the cheapest thing in the world, and the Liar sells it all day. The next tab. The next match. Being known is the one thing you can't get new. It takes years. You can't buy it, match it or download it.
+New is the cheapest thing in the world, and the Liar sells it all day. The next tab. The next match. Being known is the one thing you can't get new. It takes years. You can't buy it, match it or download it. And nobody gets known by a person who's keeping a way out.
 
-## What the promise holds {-}
+That's the plain reason for the promise. A promise is how two people stay long enough to reach chapter ten.
 
-What can a man find on the far side of a wedding vow? Someone who knows the worst of him and stays. A bed with no performance in it, and nobody creeping out before morning. And somewhere for his desire to go. Everywhere else, it went up the stairs on a plate and was gone by morning. Here it builds something.
+## Nobody's pushing you {-}
 
-Marriage asks the same of you. You're the one who knows her worst and stays.
+The risk is real. Marriage is all in. A man puts in his money, his name and his future, and some men lose it all. A divorced man knows that better than any book does.
 
-Jeff Bridges, the American actor, married in 1977. In 2014, thirty-seven years in, he told an interviewer, "What they don't tell you about marriage is that it just keeps getting better on all levels." That's one man and one marriage. It proves nothing about yours.
+So nobody here will push you toward a wedding. Better no wedding than the wrong one. The line in this book never said "marry or else". And nothing in your No waits on wanting a marriage. A free man who never marries still keeps his clear head and his quiet house.
 
-## The marriage you saw {-}
+If he does choose one day, he chooses better. He isn't hungry, so he can watch, and he can walk away from the wrong woman. A hungry man can't read character.
 
-Maybe the long marriage you watched was your parents', and it was thirty years of cold silence. That happens, and a wedding doesn't prevent it. Look at what it was, though. Two people in one house, each with a locked room. The promise didn't freeze them. The locked rooms did.
-
-The risk is real the other way too. Marriage is all in. A man puts in his money, his name and his future, and some men lose it all. Skipping the wedding doesn't make it safe. It only hides the risk, and a man who's ready to leave is never fully known.
-
-So nobody here will push you. Better no wedding than the wrong one. The line in this book never said "marry or else". It only says no bed without the promise. And nothing in your No waits on wanting a marriage. A free man who never marries still keeps his clear head and his quiet house.
-
-## What's on offer {-}
-
-A free man has one advantage when he does choose. He isn't hungry, so he can watch, and he can walk away from the wrong woman. A hungry man can't read character.
-
-There'll be hard mornings, when she's angry and you're wrong. Now take an ordinary one, years from now. Burnt eggs. Her hair squashed on one side. Nothing to gain and nobody to impress. And across the table, somebody who's still there.
-
-![](images/illustrations/all-in-burnt-eggs.png){.illustration width=80%}
-
-Maybe you're married already, and she doesn't know all of you yet. The habit kept part of you hidden from her. When it's gone, she can start to know you.
-
-That's what the line leaves room for.
+Now read the Liar's list again. It's forty first chapters. The whole book was never on it.
 
 One thing has kept the Little Monster's door locked since you were a boy, and it was never desire. It was the secret.
 
@@ -117,3 +103,5 @@ One thing has kept the Little Monster's door locked since you were a boy, and it
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): Light touch only; the plan asks for no rebuild here. Jeff Bridges line re-dated so it stays true whatever happens later ('married in 1977. In 2014, thirty-seven years in, he told an interviewer'; Audit B row 31, fix 25). One sentence for the man with no wedding in sight ('a free man still keeps his clear head and his quiet house'), so this chapter doesn't promise a wife (wording sheet 1; fix 4). -->
 
 <!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 19%: 'How a free man chooses' cut to one paragraph, Bible line cut, Jeff Bridges kept with 'that's one man and one marriage'. Closed 'my parents stayed married for thirty years of cold silence' (new short section 'The marriage you saw': two people with locked rooms; nothing in your No waits on wanting a marriage). -->
+
+<!-- 2026-12-08 ROUND 3: folded to its one strong picture, forty books (readers: "marriage ad", "padding", pull 2.2; every reader who liked the chapter named forty books). Cut: What the promise holds, the Jeff Bridges quotation, The marriage you saw, the burnt-eggs morning and its drawing all-in-burnt-eggs.png. Kept: all in and its risk, "never said marry or else", the No does not wait on wanting a marriage, the hungry man. New opener addresses every man, the divorced man and the widower included. -->
