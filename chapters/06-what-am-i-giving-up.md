@@ -1,11 +1,5 @@
 # What Am I Giving Up? {#what-am-i-giving-up}
 
-<!-- 2026-12-06 five-star run: Round 1. 'The rash doesn't flare up' fought the canon (he bangs for a while after the No); now 'may itch for a while. Then it fades', and the cream story says the same. Doubled 'patch shrink' line cut. One widening line in 'What the rash is' (a video, a dating app, a stranger's photos, an old scene). 'it comes home' hedged to 'can come home'. The single man's stand-in line names the habit and no longer reads as a verdict on him. -->
-
-<!-- 2026-12-06 five-star run: Round 2. One tangled line untangled: 'spending alone what was meant for you both.' -->
-
-<!-- 2026-12-06 five-star run: Round 3 (final). 'edgy' now 'restless'; 'Be straight' now 'Be honest'. -->
-
 *I'd be giving up the one thing that's mine. I'll miss it.*
 
 ## The itch and the cream {-}
@@ -16,55 +10,47 @@ A few days later the patch is back, a bit bigger. You use the cream again, and i
 
 ![](images/illustrations/giving-up-cream-and-rash.png){.illustration width=80%}
 
-Then one day you read that the cause has been found. The cream doesn't cure the itch. It pushes it under the skin for a few hours and feeds it while it's down there. The cream is why the rash keeps spreading. Stop using it, and the rash dies off by itself.
+Then one day you read that the cause has been found. The cream doesn't cure the itch. It pushes it under the skin for a few hours and feeds it while it's down there. Stop using it, and the rash dies off by itself.
 
-Would you use the cream again?
-
-Would you need willpower to leave the tube in the drawer? Would you count the days? You might be nervous the first week, in case the article was wrong, and the patch might still itch. Then you'd watch it shrink, and by the second month you'd stop checking.
+Would you need willpower to leave the tube in the drawer? Would you count the days? The patch might itch through the first week. Then you'd watch it shrink, and by the second month you'd stop checking.
 
 So when you throw that tube away, what are you giving up?
 
 ## What the rash is {-}
 
-The rash isn't the guilt, the bleary mornings or the distance from your wife. Those are extras. The rash is the itch itself, that restless, hollow feeling that says *I need it*. It's the Little Monster's banging, felt from the inside. It's the same itch whether it sends you to a video or to an old scene in your head.
+The rash isn't the guilt or the bleary mornings. Those are extras. The rash is the itch itself, that restless, hollow feeling that says *I need it*. It's the Little Monster's banging, felt from the inside, and it's the same itch whether it sends you to a video or to an old scene in your head.
 
-Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the itch on top of it. Here it is in one line.
+Don't mix it up with desire. Every healthy man has desire, and it's no rash. The rash is the itch on top of it.
 
 **THE CREAM DOESN'T CURE THE ITCH. IT FEEDS IT.**
 
-You've got the proof in your own years. Year by year you get less out of it and want it more. When you stop, the rash may itch for a while. Then it fades.
+You've got the proof in your own years. Year by year you get less out of it and want it more.
 
 ## Who's asking {-}
 
-Listen to who asks, "What am I giving up?" It can't be the Little Monster. He only bangs.
-
-The words started with the Liar. You've repeated his line so often it feels like your own.
+Who asks, "What am I giving up?" It can't be the Little Monster. He only bangs. The words are the Liar's, and you've repeated them so often they feel like your own.
 
 ![](images/illustrations/liar-says-its-mine.png){.illustration width=80%}
 
-"Giving up" is the Liar's lie in two words. It sneaks in a sacrifice, as if the cream were a treat. So this book drops the phrase. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
+"Giving up" is his lie in two words. It sneaks in a sacrifice, as if the cream were a treat. So this book drops the phrase. You don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
 
 ## "But I'd be giving up sex" {-}
 
-That one deserves a straight answer, and the answer depends on who's asking.
+That depends on who's asking.
 
 **If you have a wife,** you're not giving up sex. The habit has been spending alone what was meant for you both. Stop, and it can come home.
 
 ![](images/illustrations/giving-up-get-it-back.png){.illustration width=80%}
 
-"Can" is the honest word. Her yes is hers to give, and no book can promise it. If she hasn't wanted you in a long time, stopping won't mend that by Friday, and you may go a long while with no sex at all. That's a real cost. But the screen was never sex with her. It was one more thing between you, and it was never going to warm that bed.
+"Can" is the honest word. Her yes is hers to give, and no book can promise it. But the screen was never sex with her. It was one more thing between you, and it was never going to warm that bed.
 
-**If you have no wife,** then for you the answer is yes, and this book won't dress it up. Its line is that sex belongs with your wife, the woman you've promised to keep. Until there's a wife, that means no sex. If there never is one, it means none for life. The plain reason is that sex is the most one body can say to another, and without the promise a man says it and doesn't mean it. Weigh that for yourself.
-
-For tonight, be exact about what's on the table. A screen and a hand aren't sex. They're a stand-in for it, and a poor one. They take the edge off the very loneliness that might have sent you out to find real friends, and maybe a wife. What you'd lose tonight is a few good seconds. For you those seconds are a real loss. They still cost more than they pay.
+**If you have no wife,** this book won't dress it up. Its line is that sex belongs with your wife. Until there's a wife, that means no sex, and that's a real cost. But be exact about what's on the table tonight. A screen and a hand aren't sex. They're a stand-in for it, and a poor one. What you'd lose tonight is a few good seconds. For you those seconds are a real loss. They still cost more than they pay.
 
 ## "I'll miss it" {-}
 
-There's one thing you might miss. It's those few seconds. They feel good.
+The one thing you might miss is those few seconds. Most of that good feeling is relief, and that's the cream going on. The rest is real, and you pay for it before and after.
 
-Most of that good feeling is relief, same as taking off tight shoes. That's the cream going on. The rest is real, a rush of a few seconds, and you pay for it before and after.
-
-The man with the rash loses his cream. He also loses the itch, the scratching, the tube in every coat and the dread of running out. That's the trade. You lose a few seconds, and with them a problem and its false cure, both at once.
+The man with the rash loses his cream. He also loses the itch, the scratching, the tube in every coat and the dread of running out. That's the trade.
 
 Say you're at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy. He's stuck."
 
@@ -82,17 +68,17 @@ Go on. I'll wait.
 
 That was all of them. If you're listening, that silence was the whole list.
 
-Maybe you filled the silence yourself. It feels good. It calms you down. It helps you sleep.
-
-All three are true. It feels good for a few seconds, and the body goes calm and sleepy after. Most of that is the itch going quiet, and the habit made the itch. The rest is real.
-
-But "it feels good" and "it does me good" are two different sentences. A benefit is something you're better off for having had. So don't ask, "Did it feel good?" Ask, "Ten minutes later, and tomorrow night, am I ahead of the man who never went up?"
-
-You're not. You're back where you started, with tomorrow's itch already set. That's true even for a man who feels no shame at all.
+Maybe you filled the silence yourself. It feels good. It calms you down. It helps you sleep. All three are true, for a few minutes. Then ask the question that tests a benefit. Ten minutes later, and tomorrow night, are you ahead of the man who never went up?
 
 A few good seconds, and no benefit at all. Nothing else is in the tube.
 
 ![](images/illustrations/giving-up-cream-in-the-bin.png){.illustration width=80%}
+
+<!-- 2026-12-06 five-star run: Round 1. 'The rash doesn't flare up' fought the canon (he bangs for a while after the No); now 'may itch for a while. Then it fades', and the cream story says the same. Doubled 'patch shrink' line cut. One widening line in 'What the rash is' (a video, a dating app, a stranger's photos, an old scene). 'it comes home' hedged to 'can come home'. The single man's stand-in line names the habit and no longer reads as a verdict on him. -->
+
+<!-- 2026-12-06 five-star run: Round 2. One tangled line untangled: 'spending alone what was meant for you both.' -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). 'edgy' now 'restless'; 'Be straight' now 'Be honest'. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'I'd be giving up the one thing that's mine. I'll miss it.' Now closes the part. Takes 'Who guards the plate' and 'Giving up' from The Best Liar of All, 'Will I miss it?' from Timing (Timing keeps its copy until its own part is rebuilt), and the blank page from Advantages of the Habit as the last beat (advantages-of-lust.html redirects here). Parked: the opening fear list, the Lewis apparatus line, the three biggest gains list, most of the Philippians paragraph. AUDIOBOOK: ten seconds of silence at the marked place. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -141,3 +127,5 @@ A few good seconds, and no benefit at all. Nothing else is in the tube.
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 13/7. The flat "No." under "But I'd be giving up sex" is gone: the husband gets "can come home" plus the honest cost if she has not wanted him (Liar line 4); the man with no wife is told yes, with the marriage line and "a real loss; they still cost more than they pay" from the wording sheet. "Much of" now "Most of... the rest is real". The blank-list joke kept; its answer now grants calm and sleep and applies the sheet's test. "You lose nothing good" and "there's no sacrifice here" reworded so they no longer deny that loss. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 10: forward IOU ('The book owes you reasons for that line, and it will give them') replaced by the reason, said in place. -->
+
+<!-- 2026-12-08 COMPUTE RUN, ROUND 2 (James: "make sure EVERY lie is addressed... have me and anybody reading it finish the book"; no sacred cows): the good-seconds account cut to one question (home: But It Feels Good); the marriage line's reason and "none for life" cut (homes: Where the Line Is, Nobody Goes Years on Nothing); the tight-shoes line and repeats cut. Cream, capitals lines, both "giving up sex" answers and the silent list kept. Older comments that sat at the top of the file are now here at the bottom, unchanged. -->

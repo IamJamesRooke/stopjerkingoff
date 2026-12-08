@@ -4,12 +4,6 @@
 
 *Day forty-seven. Don't break the streak.*
 
-<!-- 2026-12-06 five-star run: bB-ch28-31 round 3 (final). 'going back made perfect sense' now 'made sense to him. But he was running on false information' (no pardon to lift out). -->
-
-<!-- 2026-12-06 five-star run: bB-ch28-31 round 1. Widened the opening (the dating app); app lines tightened; repeat after the cell wall, the cliff drawing, the 2003 study sentence and the anonymous forum line cut (forum point now in the narrator's voice); capitals line now 'seeing the night has nothing in it'; nails and limit hook softened. Log: /mnt/project-files/editorial/rest-of-book/bB-ch28-31/CHANGES.md. -->
-
-<!-- 2026-12-06 five-star run: bB-ch28-31 round 2. Tank line now his feeling, not a claim about willpower science; 'whether you need to' (a loophole) now 'whether the night has anything in it'. -->
-
 A man picks a date, deletes the dating app, grits his teeth and waits.
 
 His whole plan fits in one sentence. Hold out long enough, and the wanting stops.
@@ -24,9 +18,9 @@ Pass a driving test, and you know the moment you've passed. The examiner tells y
 
 There's an app for it now. It counts the days since his last time, and it calls the number his streak. It pings him every morning: Day 47! Badges! Then it asks for Day 48. A climbing number feels like proof.
 
-A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak can't forget the habit. He's keeping score. No shame in that. It was the best tool anyone handed him, and some men have counted their way out. Most don't.
+A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. No shame in that. It was the best tool anyone handed him, and some men have counted their way out. Most don't.
 
-And who counts days? A man scratching lines on a cell wall. The counter keeps you staring at that wall. Prisoners count days. Free men lose count.
+And who counts days? A man scratching lines on a cell wall. Prisoners count days. Free men lose count.
 
 ![](images/illustrations/counter-cell-wall.png){.illustration width=80%}
 
@@ -42,9 +36,7 @@ So what does the man at zero do? Most often he thinks, "Well, it's ruined now." 
 
 The man who quits by willpower doesn't start out thinking, "Wonderful! I never have to do this again!" He starts in dread. He texts a friend: "Pray for me. This month is going to be rough." Nothing wrong with the prayer. Listen to the forecast.
 
-He still believes the habit gave him something. So he feels robbed every night, and feeling robbed is a strain all by itself.
-
-Fighting wears him down, a little more every night.
+He still believes the habit gave him something. So he feels robbed every night, and feeling robbed wears him down.
 
 Three days ago he was listing every reason to stop. Now the reasons to start arrive, and every one sounds like his own good sense.
 
@@ -52,19 +44,15 @@ Three days ago he was listing every reason to stop. Now the reasons to start arr
 - "I can't think straight. I can't do my job like this."
 - "God made men this way. He can't expect the impossible."
 
-He gives in. Then he draws the obvious conclusion. He's weak.
-
-He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. Given that, going back made sense to him. But he was running on false information, the kind the Liar feeds every man. He believed it, and he climbed the stairs.
+He gives in, and he decides he's weak. He wasn't weak. He changed his mind. For that hour he believed he was suffering and the habit would end it. The Liar feeds every man that line. He believed it, and he climbed the stairs.
 
 ## The prize {-}
 
 A man short of reasons to hold out adds a prize at the end. "If I make it to the end of the month, I'll buy those sneakers." Hear what the bribe tells him. The month is something to endure, and what he's leaving is worth paying him for.
 
-The internet offers grander prizes: a deeper voice, clear skin, women drawn across the room by forces unknown. Those are just the qualities a man would have if he weren't hooked. On day twelve the mirror shows the same face. He decides he gave it up for nothing, and goes back.
+The internet offers grander prizes: a deeper voice, clear skin, women drawn across the room by forces unknown. On day twelve the mirror shows the same face. He decides he gave it up for nothing, and goes back. "I'll quit to get women" is the same bribe with a nicer label.
 
-"I'll quit to get women" is the same bribe with a nicer label. It doesn't evict the Little Monster. It moves him down the hall, from the screen to the chase, the hunt for a woman's attention.
-
-A prize ties stopping to a payment. If the payment doesn't come, he feels cheated. If it comes, the reason has expired.
+"Hold on," a man says. "This book promises me my evenings, my self-respect and a better marriage. That's a prize." Fair. This book names things that come back. They aren't wages for holding out. They're what was being skimmed, and some return slowly. If they're slow on day twelve, the night still has nothing in it, and that was the reason.
 
 ## Arm-wrestling yourself {-}
 
@@ -74,37 +62,33 @@ But it's all one man. He's arm-wrestling himself, and whichever arm wins, he's t
 
 ![](images/illustrations/two-wills-arm-wrestling.png){.illustration width=80%}
 
-The most honest account of that match is two thousand years old. It comes from Paul, one of the first Christian leaders, whose letters fill a good part of the Bible. Paul was beaten, shipwrecked and stoned, and he kept going. If grit were the cure, he had plenty. Yet in his letter to the Christians in Rome he wrote this, in the first person. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In other words: I keep doing the thing I hate.
+The most honest account of that match is two thousand years old. Paul, one of the first Christian leaders, was beaten, shipwrecked and stoned, and he kept going. If grit were the cure, he had plenty. Yet he wrote, "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." He didn't ask how to try harder. He asked who would deliver him, and his answer was Jesus Christ.
 
-Then he cries out, "Who will deliver me out of the body of this death?" He means his own body, which keeps dragging him back to what he hates. He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
-
-Grit didn't end that war, even for Paul. A stronger arm never ends it. Paul's answer was a person, and for the believer the answer is still a Who. The part anyone can weigh fits in one line.
+Grit didn't end that war, even for Paul. For the believer the answer is still a Who. The part anyone can weigh fits in one line.
 
 **What ends it is seeing that the night has nothing in it.**
 
-The wish for one more night lives on a single belief, that the night has something to offer. The Liar, the voice under your window, keeps that belief alive. Take it away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
-
-That's this book's one job, a chapter at a time: to show you the night has nothing in it.
+The wish for one more night lives on a single belief, that the night has something to offer. Take that belief away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
 
 ## "I've seen that already" {-}
 
 "I've seen there's nothing in it," a man says. "I see it every morning after. By night I go up anyway."
 
-That was a different kind of seeing. The morning after, you were only sick of the bill. You never looked in daylight at what the night was selling. By evening the bill had faded, the offer was back, and it looked as good as ever.
+That was a different kind of seeing. The morning after, you were only sick of the bill. You never looked in daylight at what the night was selling. By evening the bill had faded, and the offer looked as good as ever.
 
-Every old vow was made on a morning like that, against a thing you still wanted. It was a bet that tomorrow night you'd be stronger than the wanting.
-
-This book ends with a No, said once, out loud. It isn't vow number fifty-one. A vow says, "I'll hold out." The No says, "There's nothing there to go back for."
-
-That's why nobody counts afterward. A count asks every morning whether you're still holding out. The No isn't holding anything.
+This book does its looking in daylight, one lie at a time. That's why it ends with one plain No and not another vow, and why nobody counts afterward.
 
 ## Lose count {-}
 
-Nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can feed him with your eyes open. The only question worth asking is whether the night has anything in it.
-
-Next time the banging starts, watch for a picture: the pest upstairs, the voice under the window. If it shows up before you move, that isn't willpower. That's you seeing. What you do next is still your choice.
+Nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, the only question worth asking is whether the night has anything in it.
 
 Ask a man who quit biting his nails how many days it's been. Chances are he can't tell you. That's what free looks like.
+
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 3 (final). 'going back made perfect sense' now 'made sense to him. But he was running on false information' (no pardon to lift out). -->
+
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 1. Widened the opening (the dating app); app lines tightened; repeat after the cell wall, the cliff drawing, the 2003 study sentence and the anonymous forum line cut (forum point now in the narrator's voice); capitals line now 'seeing the night has nothing in it'; nails and limit hook softened. Log: /mnt/project-files/editorial/rest-of-book/bB-ch28-31/CHANGES.md. -->
+
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 2. Tank line now his feeling, not a claim about willpower science; 'whether you need to' (a loophole) now 'whether the night has anything in it'. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'If I can just hold out long enough, the wanting will stop.' Merges The Willpower Method, The Counter and 'Wrong reasons to stop' (that section still sits in Can I Compartmentalize? until its own part is rebuilt). Holds the part header. No day counts are used in praise anywhere in this chapter. Parked: 'Stopping is absurdly easy' and the marathon; the first attempts; 'Meanwhile, on day forty'; the men who do get out on willpower; 'Why he really keeps it', the siege and the watchman (1 Peter); the bargain with God; the pact; Matthew 6:33. The retracted seven-day testosterone study is carried from the old World's Lies chapter ('The opposite lie'); check its source note there before print. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -195,3 +179,5 @@ Ask a man who quit biting his nails how many days it's been. Chances are he can'
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 14 and wording sheet item 2: new section '"I've seen that already"' answers the Liar's line 8 (morning-after seeing is being sick of the bill) and says why the book's No is not vow fifty-one and why no count is kept; one line grants that counting has freed some men. Fix 24: the streak app explained in a clause; Paul introduced in a clause; 'the body of this death' glossed. The Liar named beside the belief. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 11: 'not vow fifty-one' trimmed by one sentence; the full version stays in The Final Step. -->
+
+<!-- 2026-12-08 COMPUTE RUN, ROUND 2 (James: "make sure EVERY lie is addressed... have me and anybody reading it finish the book"; no sacred cows): open line closed in "The prize": the book names things that come back; they are not wages, and if they are slow on day twelve the night still has nothing in it. Paul cut to one quote; the vow account cut to one sentence (home: The Final Step); the watch-for-a-picture paragraph cut. Older comments that sat at the top of the file are now here at the bottom, unchanged. -->

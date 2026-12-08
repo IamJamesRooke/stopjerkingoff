@@ -6,49 +6,41 @@ You've heard it in your head: "I'm doing nothing wrong." It sounds like you. It'
 
 A locked door proves nothing. A man locks the bathroom door to take a shower. That's privacy, and there's no thrill in it.
 
-This is something else. The ear listening for footsteps. The phone turned face down. The chat you delete. The app buried in a folder. The look at a woman, then a glance around to see who saw. There's a small rush in all of that. Where does it come from? Privacy has no rush. Getting away with something does.
+This is something else. The ear listening for footsteps. The phone turned face down. The chat you delete. The look at a woman, then a glance around to see who saw. There's a small rush in all of that. Privacy has no rush. Getting away with something does.
 
 Nobody gets a thrill from sneaking a glass of orange juice, because nothing in you objects to it. You usually hide a thing when part of you has already judged it. That part isn't an accuser. It's your own good sense, still awake.
 
-A Christian will add that you never had to hide from God. He already knows. Jesus told a story about a son who ran off and wasted everything, and a father who ran down the road to meet him when he came back. Christians say God is like that father, and he still wants you home. Believe that or not, the hiding tells you what you already think of it.
-
-Maybe none of this is you. You live alone, and you hide nothing from anybody. Then think back to fourteen, with your parents down the hall. It was sweeter then. That extra sweetness was the sneaking, and it was never in the thing itself.
+Maybe you live alone, and you hide nothing from anybody. Then think back to fourteen, with your parents down the hall. It was sweeter then. That extra sweetness was the sneaking, and it was never in the thing itself.
 
 ![](images/illustrations/feels-good-sneaking-orange-juice.png){.illustration width=80%}
 
 ## The stealing is the sweet part {-}
 
-The Bible's book of Proverbs is well over two thousand years old. In it a foolish woman stands for folly itself. She sits at her door and calls to the men passing by: "Stolen water is sweet." A line later, Proverbs tells what she leaves out: her guests end up among the dead. She sells the sweet part. She keeps quiet about the bill.
+The Bible's book of Proverbs is well over two thousand years old. In it a foolish woman sits at her door and calls to the men passing by: "Stolen water is sweet." A line later, Proverbs tells what she leaves out: her guests end up among the dead. She sells the sweet part. She keeps quiet about the bill.
 
 Ask what's sweet about it. It isn't the water. It's the stealing. Take the secret away, and it's just water. That's why the Liar keeps it sneaky. The secret is his whole sales pitch.
 
+He has a line to protect it. *That little jolt is the only thing all week that makes my heart beat faster. Take it, and what's left?*
+
+Look at the jolt. Your chest does the very same thing when she picks your phone up off the table. It's one jolt, and its name is fear. You've been getting your thrill from the thing that frightens you. A heart beats faster for better reasons: a hard game, a cold lake, a job you might fail at, a real woman across a table. Those take hours, and the habit has been eating the hours.
+
 ## Why this book forbids nothing {-}
 
-This book doesn't order you to stop.
-
-Forbid a thing and you sweeten it. If this book had opened with "Stop now and don't you dare", the habit would only taste sweeter.
-
-You can feed the Little Monster if you like. Nobody here is stopping you. That doesn't make it right, and anything that hurts another person stops today. This book only shows you what you're feeding. Picture raiding a fridge with the door wide open and everyone watching. See how sweet that tastes. Doing it in the open wouldn't make it clean. It would only take away the thrill, so you can see what's left.
-
-![](images/illustrations/stolen-water-open-fridge.png){.illustration width=80%}
+Forbid a thing and you sweeten it. So this book doesn't order you to stop. You can feed the Little Monster while you read, and nobody here is stopping you. That doesn't make it right, and anything that hurts another person stops today. This book only shows you what you're feeding.
 
 ## Cartoons {-}
 
-Here's a small picture of how a man leaves a thing without a fight. Think of cartoons, the kind made for six-year-olds. When you were a boy, somebody probably told you to stop watching so many. Maybe they switched the TV off. Maybe you snuck an extra hour when they weren't looking, and it was the best hour of your week.
+Think of cartoons, the kind made for six-year-olds. When you were a boy, somebody probably told you to stop watching so many. Maybe you snuck an extra hour when they weren't looking, and it was the best hour of your week.
 
 Now you can watch those cartoons all day. Nobody's stopping you. Chances are you don't.
 
-Nobody made you quit. You never counted days without cartoons. You didn't fight it at all. You grew up, saw them for what they were, and they stopped interesting you. No shame, no streak. You moved on.
+Nobody made you quit. You never counted days without cartoons. You grew up, saw them for what they were, and they stopped interesting you. No shame, no streak. You moved on.
 
 ![](images/illustrations/stolen-cartoons.png){.illustration width=80%}
 
-That's how this ends too. Not with a man gripping the couch, fighting to keep his eyes off the TV. With a man who glances at it and thinks, "That's for kids." He doesn't get there by waiting. He gets there by seeing the thing for what it is. Cartoons never had a Little Monster banging for them, and this habit does. So you'll need to see it clearly, not only wait to grow out of it.
+That's how this ends too. Not with a man gripping the couch, fighting to keep his eyes off the TV. With a man who glances at it and thinks, "That's for kids." He doesn't get there by waiting. Cartoons never had a Little Monster banging for them, and this habit does. So you'll need to see it clearly, not only wait to grow out of it.
 
-## Childish things {-}
-
-Paul, one of the first Christian leaders, once wrote to a church about growing up in love. His point was about love, but the picture fits here too: "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things."
-
-He didn't fight them off. He put them away, because he'd outgrown them. You don't have to grit your teeth to get there, either.
+Paul, one of the first Christian leaders, wrote a line about growing up: "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things." He didn't fight them off. He put them away.
 
 Here's who you're growing into. Not a boy who's been told no. A man who's got better things to do.
 
@@ -71,3 +63,5 @@ Here's who you're growing into. Not a boy who's been told no. A man who's got be
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 24 confusions. The opening now grants the bathroom door first ("A locked door proves nothing") and argues only from the rush of getting away with it (6 readers: "everyone locks the bathroom"). The cartoons section says in one sentence what the comparison is for, and which cartoons. The runaway son is told in a clause, as what Christians say. One paragraph added for the man who hides nothing (FINDINGS lie 3). The Liar is named at the top. No drawings cut. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): S1: this file now opens the part 'How Small He Is'. -->
+
+<!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut ~15%: the runaway-son paragraph (told in The Button), the open-fridge picture and its drawing (second picture), the Paul set-up. Open line closed: "that little jolt is the only thing that makes my heart beat faster" (the jolt and the jump when she picks up his phone are one fear; what quickens a heart instead). -->

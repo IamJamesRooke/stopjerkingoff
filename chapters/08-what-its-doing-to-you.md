@@ -4,65 +4,53 @@
 
 The lie here is short: "So far, so good. It costs me nothing."
 
-This part of the book isn't here to scare you into stopping. This book promised you no scares. This is a receipt, for something that gave you nothing.
+This part of the book isn't here to scare you. It's a receipt, for something that gave you nothing.
 
 Most men think they've counted the cost and found it small. Nothing has blown up. The wife doesn't know. The job is fine. The body works.
 
-Look at the picture inside that thought. It's a landmine, a bomb buried in a field somewhere ahead. One day a man might step on it. His wife finds the history, or his boss finds the laptop. Or he might cross the whole field and never touch it. So each morning he checks himself over, finds both legs attached, and says, "So far, so good."
+The picture inside that thought is a landmine, buried in a field somewhere ahead. One day a man might step on it: his wife finds the history, or his boss finds the laptop. Or he might cross the whole field and never touch it. So each morning he checks himself over, finds both legs attached, and says, "So far, so good."
 
-That picture is wrong, and it's the one that keeps you walking. It's the Liar's line, and you've been buying it every morning.
+That picture is the Liar's, and it keeps you walking.
 
 ## The account {-}
 
-A truer picture is a bank account somebody skims every day. The skimmer quietly takes a few coins at a time, never enough to miss. You'd spot a robbery. You don't spot this. Years later you add it up, and a fortune is gone.
+A truer picture is a bank account somebody skims every day. He takes a few coins at a time, never enough to miss. You'd spot a robbery. You don't spot this. Years later you add it up, and a fortune is gone.
 
 ![](images/illustrations/costs-the-bank-account.png){.illustration width=80%}
 
-That's how the habit charges you. The cost isn't buried up ahead. It's already being paid. You paid some last night. You paid some this morning, getting up a little slow. Every plate you carried up, you paid for. The Little Monster has never paid a coin.
+That's how the habit charges you. The cost isn't buried up ahead. You paid some last night, and some this morning, getting up a little slow. None of it is big enough to call a disaster, and that's why you never see the total.
 
-None of it is big enough to call a disaster. That's why you never see the total.
-
-A young man sees it least. At twenty he has energy to spare and nobody leaning on him. He pays the same as everybody. He just has enough left over not to feel it.
-
-So here's the statement, line by line, like the one a bank sends. It isn't a medical report, and it isn't a forecast. Not every line is on every man's statement. Check each one against your own life. Be honest, and keep the lines that fit.
+Here's the statement, line by line. It isn't a medical report or a forecast, and not every line is on every man's statement. Check each one against your own life, and keep the lines that fit.
 
 ## Your body {-}
 
-Start with the line some men opened this book for.
-
 For some men, the body stops working with a real woman. Alone with a screen, it works. With her, it doesn't.
 
-If that's you, hear two things first. You're not broken, and you're far from the only one. And see a doctor before you take a book's word for it. Worry, drink, medicine and illness can all cause the same trouble, and a doctor can check for those. If it's gone on for more than a few weeks, go.
+If that's you, you're not broken, and you're far from the only one. See a doctor before you take a book's word for it. Worry, drink, medicine and illness can all cause the same trouble, and a doctor can check for those.
 
-Doctors generally agree the act itself doesn't damage a man's body, and this book won't argue with them. But a habit can train a body. Nobody has proved how often that happens, and the name men give it is slang, not a diagnosis.
+Doctors generally agree the act itself doesn't damage a man's body, and this book won't argue with them. But a habit can train a body. A man's own hand grips harder and moves faster than any woman would, the same way every time. After enough years, nothing gentler gets through. Men who've been there call it the death grip. That's slang, not a diagnosis, and nobody has proved how often it happens.
 
-Do the same thing the same way for years, and the body can learn to answer only to that. A man's own hand grips harder and moves faster than any woman ever would, the same way every time. After enough years, nothing gentler gets through. Men who've been there call it the death grip. The body has been trained on a fist, and a real woman feels like nothing at all.
-
-One man told his story online. He was a medical student. With his first girlfriend, nothing worked, even after months. He wrote that she started to think it was her fault, and that deep down he knew what the real problem was.
+One man told his story online. He was a medical student, and with his first girlfriend nothing worked, even after months. He wrote that she started to think it was her fault, and that deep down he knew what the real problem was.
 
 She blamed herself. Every man should hear that part.
 
-He stopped. A little over a month later he wrote that, for the first time in his life, his body worked with her.
-
-That's one man, and he proves nothing about you. For some men it takes many months, and nobody can promise you a date. But men who stop often report that the body mends.
+He stopped. A little over a month later he wrote that, for the first time in his life, his body worked with her. That's one man, and nobody can promise you a date. But men who stop often report that the body mends.
 
 ## Your wife {-}
 
 This line is about the wife you have, or the one you hope for.
 
-Desire is built to drive a man out of himself, toward one woman with her own mind and her own bad days. The habit turns him around. It hands him women who never need listening to. A man can come to prefer that.
+Desire is built to drive a man out of himself, toward one woman with her own mind and her own bad days. The habit turns him around. It hands him women who never need listening to, and a man can come to prefer that.
 
 So the husband lies a foot from his wife and a hundred miles away.
 
 ![](images/illustrations/doing-a-hundred-miles-away.png){.illustration width=80%}
 
-She can't name what's wrong. She can feel that part of him is being spent somewhere else. He hasn't told her, so now the marriage has a secret in it. None of that is her fault.
-
-A single man shouldn't count on a wedding ring to fix it. Marriage doesn't switch the habit off.
+She can't name what's wrong. She can feel that part of him is being spent somewhere else. And a single man shouldn't count on a wedding ring to fix it. Marriage doesn't switch the habit off.
 
 ## Your head {-}
 
-C. S. Lewis, an English writer and a Christian, put it in three words: "indulgence brings fog". He meant a man stops seeing himself straight. There's a plainer fog too. Part of it is tiredness. The bigger part is that the habit takes over a corner of your mind. You're always replaying the last time, or planning the next.
+Part of the fog is tiredness. The bigger part is that the habit takes over a corner of your mind. You're always replaying the last time, or planning the next.
 
 One man who stopped wrote online, "I feel like coming out from a fog that has been around me all this time." He hadn't known he was in it. Nobody does until it lifts.
 
@@ -70,17 +58,15 @@ One man who stopped wrote online, "I feel like coming out from a fog that has be
 
 ## Your drive {-}
 
-Think what a man's hunger is for. It gets him up and sends him out. It makes him build something, win someone, become someone. Every night you carry the Little Monster his dinner. He gets his prize for doing nothing, and your real hunger learns it never has to go out and earn anything. After enough years it can stop asking.
+A man's hunger gets him up and sends him out. It makes him build something, win someone, become someone. Every night the Little Monster gets his prize for doing nothing, and your real hunger learns it never has to go out and earn anything. After enough years it can stop asking.
 
-Some men know the flat feeling that follows. You've got your coffee, your list and your good intentions, and nothing behind them. Plenty of things can flatten a man, and the habit is only one. But one man who stopped looked back and wrote that his drive for life had been close to zero.
+Plenty of things can flatten a man, and the habit is only one. But one man who stopped looked back and wrote that his drive for life had been close to zero.
 
 ## Your confidence {-}
 
-How does something done behind a locked door change how you stand in a room? You bring it with you. You walk in knowing what you did last night, and you assume it shows.
+You bring the locked door with you. You walk into a room knowing what you did last night, and you assume it shows.
 
-It's worst around women. A man who spent last night with women who aren't real has trouble facing a real one in the morning. He either looks her over or stares at the floor.
-
-And the eye gets trained. Watch enough, and you sort every woman you meet in half a second, by one measure. The cashier. Your coworker. Your friend's wife. You lose the knack of simply liking a woman and wanting nothing from her. Every woman becomes a rating.
+And the eye gets trained. Watch enough, and you sort every woman you meet in half a second, by one measure. The cashier. Your coworker. Your friend's wife. You lose the knack of simply liking a woman and wanting nothing from her.
 
 ## "None of that is me" {-}
 
@@ -88,27 +74,25 @@ Maybe you read those lines and kept none. You got the promotion. You train five 
 
 Good. Nobody here says the habit wrecks every man. A strong man can be skimmed for years and still do well on what's left.
 
-So check one line yourself, and don't take the Liar's "so far, so good" for an answer. Tomorrow, from breakfast to bed, keep a count. How many times does your mind slide to tonight, or back to last night? How many women do you rate before they've said a word?
+So check one line yourself. Tomorrow, from breakfast to bed, keep a count. How many times does your mind slide to tonight, or back to last night? How many women do you rate before they've said a word?
 
 Don't try to fix the number. Just count it. That's what the skimmer took on one ordinary day.
 
 ## One more line, if you pray {-}
 
-If you pray, this part is for you. You skip the prayer because of what you did an hour ago. You sit in the back row at church. You feel like a fraud with a Bible in your hand.
+You skip the prayer because of what you did an hour ago. You sit in the back row at church.
 
-One of the Bible's first stories shows how that works. Adam, the first man, ate the fruit God had forbidden. Then he hid among the trees. Nobody told him to hide. Fear and shame did it unasked.
+One of the Bible's first stories shows how that works. Adam, the first man, ate the fruit God had forbidden, and then he hid among the trees. Nobody told him to hide. Shame did it unasked.
 
 ![](images/illustrations/doing-adam-hiding.png){.illustration width=80%}
 
-In the story, God doesn't leave. Adam hides, and God comes through the garden calling for him, "Where are you?" Christians read it as a promise. The way back is still open, and God is already calling. All a man does is answer, and step out of the trees.
-
-The story fits a man who never prays, too. Nobody sends a man into hiding. His own shame does it, and it's his own conscience he's hiding from.
+In the story, God doesn't leave. He comes through the garden calling, "Where are you?" Christians read that as a promise: the way back is open, and all a man does is answer. The story fits a man who never prays, too. Nobody sends him into hiding. His own shame does it.
 
 ## The skimming stops {-}
 
-That's the statement. Your body, your wife, your clear head, your drive, your confidence. None of it went in one blow. All of it went a few coins at a time.
+That's the statement. None of it went in one blow. All of it went a few coins at a time.
 
-Now the good part. Nothing big is due. The skimming stops the day you stop. Many men who've stopped say a good deal of it comes back.
+Now the good part. Nothing big is due. The skimming stops the day you stop, and many men who've stopped say a good deal of it comes back.
 
 One cost wasn't on the statement, because you can count it yourself.
 
@@ -215,3 +199,5 @@ One cost wasn't on the statement, because you can count it yourself.
 <!-- 2026-12-07 (Author): James on his audio listen: unclear what the death grip is. Explained in place, plainly, no detail beyond grip and speed. -->
 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 13/24/25. "Your body" moved first and reordered: plain statement, see-a-doctor, the hedge BEFORE the term "death grip" (glossed as slang), then the student, then mending. Both unverifiable forum quotes (drive "almost at zero"; the medical student) are now paraphrase without quote marks (Audit B row 43); the fog quote (verified) kept, "wrote online". New section "None of that is me": one cost the high performer can count himself (lie 10). No-scares promise restated at the top; "not every line is on every man's statement". Lewis glossed; landmine glossed; Adam passage put in "Christians read it" voice. -->
+
+<!-- 2026-12-08 COMPUTE RUN, ROUND 2 (James: "make sure EVERY lie is addressed... have me and anybody reading it finish the book"; no sacred cows): cut about a quarter. Gone: the young-man paragraph, the Lewis fog quote, the coffee-and-list paragraph, "worst around women", "Every woman becomes a rating", restated set-ups. All statement lines, the doctor note, the medical student, the count test and Adam kept. Older comments that sat at the top of the file are now here at the bottom, unchanged. -->

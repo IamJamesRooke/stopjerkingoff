@@ -6,63 +6,45 @@ Some lies come at a set hour of the day. Start with the hour after a bad one. Th
 
 The edge is the tight, scratchy feeling a hard day leaves in you.
 
-Most nights it's not life's disasters that send you upstairs. It's the ordinary stress of a day. The boss's email lands at ten to five. The exam is on Friday and you haven't started. Then the bill you forgot, the argument in the kitchen, the kids screaming in the back of the car.
+Most nights it's not life's disasters that send you upstairs. It's ordinary stress. The boss's email lands at ten to five. The exam is on Friday and you haven't started. The bill you forgot, the argument in the kitchen, the kids screaming in the back of the car.
 
-Somewhere in the afternoon a thought arrives: "Tonight, when the door's shut." It may be porn. It may be the dating app, an hour of short videos, a text to a match you don't even like. Any plate will do. You haven't decided anything, and already you're counting on it.
+Somewhere in the afternoon a thought arrives: "Tonight, when the door's shut." It may be porn. It may be the dating app, or a text to a match you don't even like. You haven't decided anything, and already you're counting on it.
 
 One man caught himself reaching for porn and saw what he was really after. He wasn't aroused, he said. He was sad. He wrote about it online, and he ended with seven plain words: "I don't know how to handle being sad."
 
-Don't hear that as an excuse. The lust is real. But often a man is using it to change how he feels.
-
-## A tap that sounds like thunder {-}
-
-What does a strong urge feel like at the end of that day? A tight chest. Jittery hands. A mind that won't settle.
-
-Now think where else you've felt exactly that. Outside an exam room. Before a job interview. It's a lot like fear.
-
-Wanting sex is real, and on its own it's a small thing that comes and goes. What makes it loud is often fear. You're afraid of lying there wanting and miserable. The Little Monster bangs with a paw the size of a cat's. Up close, it's a tap. Fear makes it sound like thunder. He's still the size of a cat.
-
-![](images/illustrations/times-tap-into-thunder.png){.illustration width=80%}
-
 ## Did the edge come off? {-}
 
-So you go up, and for a moment you feel better. That lift is real. Most of it is the banging stopping. The rest is real too: a rush of a few seconds, and a body that goes calm and sleepy after.
+So you go up, and for a moment you feel better. That lift is real.
 
 But look at what lifted. You were carrying two loads all day. One was the day's real trouble. The other was the Little Monster's banging, which you're so used to that you can't tell it from the first. The banging stopped. The email, the bill and the argument are exactly where you left them.
 
 ![](images/illustrations/times-two-loads.png){.illustration width=80%}
 
-"The stress came first," you may say. "The pest didn't write that email." True. The day's trouble is real, and it would be there without the habit. But the pest didn't take one ounce of it off you. He only stopped his own noise, and he'll start it again tomorrow.
+"The stress came first," you may say. "The pest didn't write that email." True. But he didn't take one ounce of it off you. He only stopped his own noise, and he'll start it again tomorrow. Add the short night, and you end with more to carry than you began with.
 
-So don't ask, "Did it feel good?" Ask, "Ten minutes later, and tomorrow night, am I ahead of the man who never went up?" You're not. You're back where you started, with tomorrow's itch already set. Add the short night, and you end with more to carry than you began with.
+*I prayed about the stress and nothing lifted. This works in ten minutes, every time.* Be honest about both. Prayer may not lift it by bedtime. Neither will a walk, or the truth said out loud. Nothing honest works in ten minutes. The plate is fast only because all it stops is its own noise. The stress is still there at minute eleven.
 
 Think back to last time. Did the edge come off? Or did a tantrum just stop for an hour?
 
 ## The day that really is a disaster {-}
 
-Some days are worse than stress. The market drops and takes a year of your savings with it. The job goes. The call comes from the hospital.
+Some days are worse than stress. The job goes. The call comes from the hospital.
 
-On that night the Liar doesn't bother with his usual line, *you've earned it*. He has a shorter one. *Who cares now?*
+On that night the Liar has a short line. *Who cares now?*
 
-It sounds like despair. It's still a sales pitch. He's asking you to hand over a clear head, on the one night you need it most.
-
-Tomorrow there'll be decisions to make, and you'll make them on whatever sleep you got. Go upstairs, and you meet the morning with the same disaster and a worse head.
+It sounds like despair. It's still a sales pitch. He's asking you to hand over a clear head, on the one night you need it most. Go upstairs, and you meet the morning with the same disaster and a worse head.
 
 ## The trouble that can't be fixed {-}
 
-Some trouble doesn't end with a decision. Your wife is sick, and you nurse her all day. Your father is dying slowly, and you drive to the hospital every evening. Nothing you do tomorrow will mend it.
+Some trouble doesn't end with a decision. Your wife is sick, and you nurse her all day. Your father is dying slowly, and you drive to the hospital every evening.
 
 For that man the Liar keeps his softest line. *These are the only ten minutes in the day that are yours.*
 
 You're owed far more than ten minutes. But look at whose they are. You spend them behind a locked door with one ear on the hall, and you carry one more secret back to her bedside. Those ten minutes belong to the Little Monster. You only carried the plate, and you've carried enough today.
 
-Take ten minutes that really are yours. Sit on the back step with a cup of coffee. Walk to the corner and back. And this week, ask one person for one hour off: a sister, a neighbor, someone from a church.
+Take ten minutes that really are yours. Sit on the back step with a cup of coffee. And this week, ask one person for one hour off: a sister, a neighbor, someone from a church.
 
-Some men carry what they saw at work. A nurse, a medic, a soldier, a policeman. You come home with a picture in your head that nobody at the table would understand. The Liar says, *You need something stronger than that picture.*
-
-Grant what's real. For ten minutes or so your body goes calm, and the picture fades. Then it comes back, because nothing was done with it. And the Little Monster has learned something. On the worst days, he eats. So the worse the work gets, the louder he bangs.
-
-What you saw has to be told to someone who can hear it: a workmate who was there, a counselor, a pastor. The habit is the opposite. You do it alone, and it adds a secret to the picture.
+Some men carry what they saw at work. A nurse, a medic, a soldier, a policeman. *You need something stronger than that picture,* says the Liar. For ten minutes the picture fades. Then it comes back, because nothing was done with it, and the Little Monster has learned that on the worst days, he eats. What you saw has to be told to someone who can hear it: a workmate who was there, a counselor, a pastor.
 
 ## Three in the morning {-}
 
@@ -72,33 +54,29 @@ Get up. Put a light on and go to another room. Leave the phone where it is.
 
 Then say the trouble out loud, in one true sentence. "My father is dying, and I can't stop it." "I lost the job, and I'm scared." A Christian will say it to God. Peter, one of Jesus's first followers, wrote that a man can hand his worries to God, because God cares for him. If you don't pray, say it to the empty kitchen, or write it on paper. Either way it's outside your head now, where you can see it.
 
-Then let it be as bad as it is. Be sad. Be scared. A bad hour ends on its own. It always has. The screen never ended one. It only kept you busy while the hour passed.
+Then let it be as bad as it is. A bad hour ends on its own. It always has. The screen never ended one. It only kept you busy while the hour passed.
 
-If the Little Monster bangs through all of this, time him with the ten-minute timer. Watch the clock while he bangs. That's watching, not fighting.
-
-Then go back to bed. In daylight, tell one person what the night was like: a friend, a pastor or a doctor. Don't carry a disaster alone for a second day.
+If the Little Monster bangs through all of this, time him. Then go back to bed, and in daylight tell one person what the night was like.
 
 ## "It keeps me from something worse" {-}
 
-This is the Liar's most respectable line. *Better this than the bottle. Better this than an affair. Better this than what I might do otherwise.*
+This is the Liar's most respectable line. *Better this than the bottle. Better this than an affair.*
 
 It makes the habit sound like a guard on the door. Ask what it has ever guarded. It teaches a man one move: when it hurts, reach for something that numbs it. The bottle needs that same move, and so does the affair. You're not holding the worse thing off. You're practicing for it.
 
-If the worse thing you mean is harming yourself, that's bigger than this book. Tell a doctor or a friend today. If you can't reach either one, call a crisis line or your local emergency number.
+If the worse thing you mean is harming yourself, that's bigger than this book. Tell a doctor or a friend today.
 
 ## "I need it to function" {-}
 
-Some men say they need it to think straight. You sit down to work that needs your whole head: a long form to fill in, a report, a night of study before an exam. And you're stuck. The itch nags, so you "get it out of the way", go back to the desk, and decide it helped.
+Some men say they need it to think straight. You sit down to a report, or a night of study, and you're stuck. The itch nags, so you "get it out of the way", go back to the desk, and decide it helped.
 
-The habit removed a distraction it had planted, and sent you back with a duller head. A man without the habit gets stuck too. He stays in his chair until it passes.
+The habit removed a distraction it had planted, and sent you back with a duller head.
 
-Try a test. You expected the place to yourself for an evening, and then the plans changed. Your wife's night out is canceled, or a roommate comes home early. Remember that flash of irritation, almost panic, far too big for what happened?
+Try a test. You expected the place to yourself for an evening, and then the plans changed. Your wife's night out is canceled, or a roommate comes home early. Remember that flash of irritation, almost panic?
 
-A man without the habit might be a little let down by a canceled evening. That flash was the Little Monster hearing his dinner would be late.
+*I'd be annoyed if my poker night got canceled too.* You would. And you'd say so, out loud, to anyone, and it would be over by bedtime. This one you could tell nobody. And within minutes you were working out another hour, or another room. Nobody does that over poker. That was the Little Monster hearing his dinner would be late.
 
-The habit doesn't steady your nerves. It keeps them on edge. And all the while the Liar says it's the only thing holding you together.
-
-A calm evening doesn't have to be bought.
+The habit doesn't steady your nerves. It keeps them on edge, and all the while the Liar says it's the only thing holding you together.
 
 If the Little Monster bangs after tomorrow's bad day, don't argue with him. Just ask one question before you climb the stairs. Last time, did the edge come off?
 
@@ -148,3 +126,5 @@ If the Little Monster bangs after tomorrow's bad day, don't argue with him. Just
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 11. New sections: the trouble that cannot be fixed (carer, dying parent, trauma job), Three in the morning (what to do with the hour; "call a friend" is not enough), and "It keeps me from something worse" (answered once, here; Liar lines 32 and 34). The real calm is granted in the wording-sheet words, then tested ("ahead of the man who never went up?"); "the stress came first" answered. Fix 24: "tax return" made plain. Fix 25: "he ended with seven plain words". 1 Peter 5:7 is paraphrased, not quoted. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 6: the tool is 'the ten-minute timer'. -->
+
+<!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut ~28% (was over 1,500): the whole "tap that sounds like thunder" section and its drawing (a second picture; the two loads is the one this chapter keeps), the full ten-minutes-later test, the market crash, the walk to the corner, the long form of the work-pictures passage. The self-harm note is cut to two sentences (the full crisis note lives in The Lonely Room). Open lines closed: "I prayed and nothing lifted; this works in ten minutes" (nothing honest works in ten minutes; the plate only stops its own noise); "I would be annoyed about poker night too" (that you could say out loud and it is over by bedtime; this you could tell nobody and you re-planned within minutes). -->

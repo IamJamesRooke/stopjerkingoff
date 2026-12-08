@@ -6,59 +6,45 @@ That's the normal way. It's a fight from the first day to the last. You crave th
 
 ![](images/illustrations/easy-method-foot-of-the-mountain.png){.illustration width=80%}
 
-This way starts with relief. Like a man whose doctor just told him he's healthy, and who wants to hug the first stranger he sees.
+This way starts with relief, like a man whose doctor just told him he's healthy.
 
 Easy is a big word, so here's what it means. It doesn't mean nothing will ever bang upstairs again. It means no fight. A fight is a man holding himself back from a thing he wants. This way ends with a man who doesn't want it.
 
-How? It won't make you stronger. It won't make you more disciplined. It changes one thing: how you see the habit.
-
-Don't take my word for it. Pick up one lie and turn it over.
+It won't make you stronger or more disciplined. It changes one thing: how you see the habit. Don't take my word for it. Pick up one lie and turn it over.
 
 ## One look: "I've earned it" {-}
 
 It does feel like a reward. A rotten day, a locked door, and the knot in your shoulders lets go. Case closed?
 
-Ask what that knot was. Part of it was the day. Part of it was the Little Monster, the craving upstairs, banging on the floor since lunch.
-
-You fed him, and the banging stopped. That was nearly all of the reward. The day is still there, and so is the email you didn't answer.
+Ask what that knot was. Part of it was the day. Part of it was the Little Monster, banging on the floor since lunch. You fed him, and the banging stopped. That was nearly all of the reward. The day is still there, and so is the email you didn't answer.
 
 Picture a man who wears shoes two sizes too small, all day, for the joy of yanking them off at night. Would you call that a benefit of the shoes?
 
 ![](images/illustrations/easy-method-tight-shoes.png){.illustration width=80%}
 
-Yet that's exactly what the voice under the window sells you. *You've earned it,* he says, and he means the pinch stopping. That's one lie, seen as it is. Did seeing it take any willpower?
+Yet that's what the voice under the window sells you. *You've earned it,* he says, and he means the pinch stopping. That's one lie, seen as it is. Did seeing it take any willpower?
 
-Once you see it, you see how ridiculous you look: a grown man pinching himself all day for the pleasure of the pinch stopping. Then a plain thought shows up on its own. *This is stupid. Why am I doing this?* A man who thinks that doesn't have to drag himself away. He stops, the way you'd kick off those shoes.
+Once you see it, a plain thought shows up on its own. *This is stupid. Why am I doing this?* A man who thinks that doesn't have to drag himself away. He stops, the way you'd kick off those shoes.
 
-But the Liar didn't tell you one lie. He has one for every night of the week. That's why this is a whole book and not a page. It catches him in each lie and takes them apart one at a time.
+But the Liar didn't tell you one lie. He has one for every night of the week. That's why this is a whole book and not a page.
 
 ![](images/illustrations/easy-method-lies-crossed-out.png){.illustration width=80%}
 
 ## Why the normal way is so hard {-}
 
-The normal way never looks. It makes a list. You write down what the habit costs you. The guilt. The bleary mornings. The Saturdays that vanished. The prayers that seem to stop at the ceiling. Then you make yourself a promise.
+The normal way never looks. It makes a list of what the habit costs you, and then a promise to hold out until the urge dies. A few men do get free this way. Most don't, for two reasons.
 
-"If I can just hold out long enough, the urge will die, and then I'll be happy."
-
-It sounds sensible. A few men do get free this way. Most end up where one man did, who wrote about it online. He said everything that depended on his own effort failed him sooner or later.
-
-It fails for two reasons.
-
-**First, guilt and fear send you back to it.** What does a man do when he feels ashamed and worthless? He looks for comfort. And where has he trained himself to find it?
-
-That's why the scare videos and the lectures never freed you. They scared you, and a scared man reaches for his comfort. Tell a man the habit is ruining him, and you've handed him one more reason to use it tonight.
+**First, guilt and fear send you back to it.** A man who feels ashamed and worthless looks for comfort. And where has he trained himself to find it?
 
 **Second, every reason to stop makes stopping harder.** Tell a boy he can't have the cookie, and the cookie doubles in size.
 
 ![](images/illustrations/easy-method-the-cookie.png){.illustration width=80%}
 
-Your reasons work the same way. They say you should give something up. So you go on believing there's something to give up. A comfort. A treat. An old buddy.
+Your reasons work the same way. They say you should give something up. So you go on believing there's something to give up.
 
 ## Three questions {-}
 
-Put your reasons for stopping on a shelf. All of them, the good ones and the godly ones too. They're true. They just never got you out. They'll keep, and nobody here will scold you with them.
-
-In their place, look straight at what you do and ask three questions.
+Put your reasons for stopping on a shelf. All of them, the good ones and the godly ones too. They're true. They just never got you out. In their place, look straight at what you do and ask three questions.
 
 First, **what's it actually doing for me?**
 
@@ -66,38 +52,36 @@ Second, **do I actually enjoy it?**
 
 Third, **why am I doing this to myself?**
 
-Start with the first question. What's the habit doing for you? This book's answer is nothing. The porn does nothing for you. The hand does nothing for you. That's a big claim, so don't take it on trust. Judge it by your own nights. Once the answer is nothing, the other two answer fast. Do you enjoy it? Ask yourself ten minutes after. Why do it? Because you believed a lie.
+Start with the first. This book's answer is nothing. The porn does nothing for you. The hand does nothing for you. Once the answer is nothing, the other two answer fast. Do you enjoy it? Ask yourself ten minutes after. Why do it? Because you believed a lie.
 
 Get that exactly right. This isn't the old line that the costs are bigger than the benefits. Most men know that already, and it has never helped them. There are no benefits.
 
 Not one.
 
-"But it feels good." Yes, it feels good. Most of what you feel is the banging stopping, and the rest is real: a rush of a few seconds, and a body that goes calm and sleepy after. But "it feels good" and "it does me good" are two different sentences. A benefit is something you're better off for having had. So don't ask, "Did it feel good?" Ask, "Ten minutes later, and tomorrow night, am I ahead of the man who never went up?"
+One thing now, so it doesn't surprise you later. This book covers the film you run in your own head as much as the one on the phone. Your head is the oldest screen there is, and what plays there does nothing for you either.
 
-You're not. You're back where you started, with tomorrow's itch already set. That's a few good seconds, and no benefit at all.
+"But it feels good." It does, for a few seconds, and this book won't pretend otherwise. For now, hold one question. Ten minutes later, are you ahead of the man who never went up?
 
 Bait feels good too, if you're the fish. The good taste is what gets the hook in.
 
 ![](images/illustrations/easy-method-bait-and-hook.png){.illustration width=80%}
 
-Then there's everything else it's supposed to give you: the relaxation, the so-called release, the thrill of something new, the feeling of being wanted. Each one is a tight shoe. Most of the relief is the pinch stopping. This book takes them apart one at a time, along with the bargains, the "at least it's not porn" kind, and lust itself, the bigger appetite behind the habit.
+Where's the proof? Not in a study. This book claims none, and nobody has tested this method in a clinic. The proof on offer is your own nights, checked with a clock and with that one question. If your nights say the book is wrong, believe your nights.
 
 ## What to do tonight {-}
 
 Tonight, do four things. None of them is "try harder".
 
-1. **Call off the war.** And tonight, stop hating yourself. It never helped once.
-2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later? That answers the first two questions from your own life.
-3. **Time him.** If the Little Monster bangs tonight, don't fight him, and don't go up yet. Look at the clock and give him ten minutes. Call it the ten-minute timer. While it runs, give the banging a number from one to ten, and listen for the sentence that comes with it. This is watching, not resisting, and you're promising nothing. When the ten minutes are up, the choice is yours, same as it always was. If you go up, notice whose hand carried the plate. Ten minutes after, ask the question: am I ahead of the man who never went up?
-4. **Keep reading, in order.** The length costs you nothing, because nobody asks you to stop before the end. An hour a night finishes it in under a week, but a chapter or two a day is plenty.
+1. **Call off the war.** And stop hating yourself. It never helped once.
+2. **Remember.** Think back to the last time. How did it start? How long did the good part last? How did you feel ten minutes later?
+3. **Time him.** If the Little Monster bangs tonight, don't fight him, and don't go up yet. Look at the clock and give him ten minutes. Call it the ten-minute timer. While it runs, give the banging a number from one to ten, and listen for the sentence that comes with it. This is watching, not resisting, and you're promising nothing. When the ten minutes are up, the choice is yours, same as it always was. If you go up, ask the question ten minutes after.
+4. **Keep reading, in order.** However often he bangs. The length costs you nothing, because nobody asks you to stop before the end.
 
-However often he bangs, keep reading.
+The stopping comes once, near the end, with a plain No you'll be glad to say. It isn't one more vow, because it bets nothing on tomorrow's strength.
 
-The stopping comes once, near the end, with a plain No you'll be glad to say. It's not the old vow. Every old vow was made the morning after, against a thing you still wanted. It was a bet that tomorrow night you'd be stronger than the wanting. This No comes after you've looked at each lie, one at a time, and it bets nothing on tomorrow's strength. If you pray, you'll say it leaning on God.
+That's what "you can't fail" means. There's no count, no test, no zero to go back to. It isn't a promise that you'll never fall. A man can still fall, and if the falls keep coming after his No, a book alone wasn't enough for him and it's time to add a person. It doesn't mean he's the faulty part.
 
-That's why you can't fail. There's nothing here to pass or fail. No count, no test, no zero to go back to. A man can still fall. A fall isn't the No failing, and it isn't a verdict on him.
-
-Before any of that, go upstairs and look at the one doing the banging. Start with the answer most men give for him.
+Before any of that, go upstairs and look at the one doing the banging.
 
 <!-- SOURCES (Chapter 1): every quote below is from the research files; check each against its page before publishing.
 - PARAPHRASED, not quoted (2026-11-17): the two lines from the man on a Christian forum (his own effort failed him; trying not to think about porn made it the centre of his thoughts). The post could not be opened to check the wording, so the body gives the sense only. Source: u/Red-Curious, r/TrueChristian, "How I overcame porn permanently" (original post), https://www.reddit.com/r/TrueChristian/comments/larhm7/
@@ -168,3 +152,5 @@ Before any of that, go upstairs and look at the one doing the banging. Start wit
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 6: a fourth thing to do tonight, the ten-minute timer ("Time him"), framed as watching, not resisting; the fuller version stays in Good News, Twice. Right after "Not one." the wording sheet's account of the good seconds (grants the rush and the bodily calm, then "ahead of the man who never went up?"), so the skeptic isn't left with a contradiction (19 nearly quit here). "Easy" is defined (no fight, not no banging). "You can't fail" kept and said in the wording sheet's words, with "a man can still fall" in the same breath; the old vow is told apart from the No. Fix 25: "a Christian forum" became "online". "Bait always does" (James's 12-02 line) is now two plain sentences about the fish, for the non-native reader. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): S1: last line now hands to The Little Monster (was 'Who's telling you this?'). -->
+
+<!-- 2026-12-08 ROUND 2, R1: the good-seconds account now lives only in But It Feels Good (one sentence here); the not-a-vow account lives in The Final Step (one sentence here). Added: two sentences saying the book covers the film in his own head ("the oldest screen there is"); one honest paragraph on evidence (no study, untested, his own nights with the clock and the question); "you can't fail" now says it is no guarantee, and that repeated falls mean a book alone was not enough, not that he is at fault. Cut: the list of tight shoes to come, the online man's line, throat-clearing. ALSO: "Why the normal way is so hard" halved; the Introduction and The Empty House already make the case. Words: 1371 -> 1041. -->

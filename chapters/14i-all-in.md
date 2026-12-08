@@ -2,11 +2,7 @@
 
 *So all you've left me is a list of things I can't have.*
 
-<!-- 2026-12-06 five-star run: Round 1. The Liar now opens the chapter (he reads a way out as a list of losses, and you sign it) and sells 'new' in the middle. The Little Monster in the body ('it went up the stairs on a plate'). Bridges quotation kept (author's 12-01 reader call). Cut: the poker picture and its drawing (all-in-the-bet), 'most divorces are started by the wife', 'better than men claim over beers', 'picks his game', 'the one part of him that can't read character' (now 'while he's hungry, and a hungry man can't read character'). Widening: the next tab, the next match, the next face on the street. One grace line with a plain line beside it. 'A witness to your whole life' made plain; 'doesn't know you like that yet' now 'doesn't know all of you yet'. -->
-
-<!-- 2026-12-06 five-star run: Round 2 (final). Cut 'The habit never let you choose with a clear head.' (repeated the line before). 'would bet on' now 'would trust' (idiom; poker is gone). Bridges stays (author's call). -->
-
-You may be hearing this whole book that way. The Liar takes a way out and reads it to you as a list of losses. So check his list. Most of what's on it you never had. Then see what's on offer instead.
+The Liar takes a way out and reads it to you as a list of losses. Check his list. Most of what's on it you never had.
 
 ![](images/illustrations/liar-says-list-of-cant-haves.png){.illustration width=80%}
 
@@ -20,53 +16,41 @@ A man who's been married to one woman for thirty years has read the whole book, 
 
 ![](images/illustrations/all-in-thirty-years.png){.illustration width=80%}
 
-New is the cheapest thing in the world, and the Liar sells it all day. The next tab. The next match. The next face on the street. None of them was any better than the last. To the habit, a new woman is one more tab.
-
-Being known is the one thing you can't get new. It takes years. You can't buy it, match it or download it.
+New is the cheapest thing in the world, and the Liar sells it all day. The next tab. The next match. Being known is the one thing you can't get new. It takes years. You can't buy it, match it or download it.
 
 ## What the promise holds {-}
 
-What can a man find on the far side of a wedding vow? Someone who knows the worst of you and stays.
-
-A bed with no performance in it, no clock running, and nobody creeping out before morning.
-
-Someone who sees your whole life, and a reason to get out of bed that isn't only you.
-
-And somewhere for your desire to go. Everywhere else, it went up the stairs on a plate for the Little Monster and was gone by morning. Here it builds something.
+What can a man find on the far side of a wedding vow? Someone who knows the worst of him and stays. A bed with no performance in it, and nobody creeping out before morning. And somewhere for his desire to go. Everywhere else, it went up the stairs on a plate and was gone by morning. Here it builds something.
 
 Marriage asks the same of you. You're the one who knows her worst and stays.
 
-Jeff Bridges, the American actor, married in 1977. In 2014, thirty-seven years in, he told an interviewer, "What they don't tell you about marriage is that it just keeps getting better on all levels." He named three of them: "emotion, sex, intimacy."
+Jeff Bridges, the American actor, married in 1977. In 2014, thirty-seven years in, he told an interviewer, "What they don't tell you about marriage is that it just keeps getting better on all levels." That's one man and one marriage. It proves nothing about yours.
 
-The Bible says God loves a man that way, knowing the worst and staying anyway. And you know what one friend like that is worth.
+## The marriage you saw {-}
 
-## The risk is real {-}
+Maybe the long marriage you watched was your parents', and it was thirty years of cold silence. That happens, and a wedding doesn't prevent it. Look at what it was, though. Two people in one house, each with a locked room. The promise didn't freeze them. The locked rooms did.
 
-Marriage is all in. You put in your money, your name and your future, and some men lose it all. Skipping the wedding doesn't make it safe. It only hides the risk, and a man who's ready to leave is never fully known. So choose with clear eyes. A man ruled by lust picks a wife while he's hungry, and a hungry man can't read character. A wedding won't clear his head, either. A husband who brings the habit with him still climbs the stairs.
+The risk is real the other way too. Marriage is all in. A man puts in his money, his name and his future, and some men lose it all. Skipping the wedding doesn't make it safe. It only hides the risk, and a man who's ready to leave is never fully known.
 
-## How a free man chooses {-}
-
-A free man has two advantages. He isn't hungry, so he can walk away from the wrong woman. And he isn't in a hurry, so he can watch.
-
-Does she want the same life you want, in children, in faith, in money? Can she say sorry? Can you?
-
-She's choosing too. Her risks aren't the same as yours, and they're real. So be the kind of man a woman like that would trust.
-
-Some men shouldn't marry, and nobody here will push you. Better no wedding than the wrong one. The line in this book never said "marry or else". It only says no bed without a wedding vow. And if no wedding ever comes, a free man still keeps his clear head and his quiet house.
+So nobody here will push you. Better no wedding than the wrong one. The line in this book never said "marry or else". It only says no bed without the promise. And nothing in your No waits on wanting a marriage. A free man who never marries still keeps his clear head and his quiet house.
 
 ## What's on offer {-}
 
-A man who keeps his word, wants one woman, and isn't looking over her shoulder is rare. Women notice a man like that.
+A free man has one advantage when he does choose. He isn't hungry, so he can watch, and he can walk away from the wrong woman. A hungry man can't read character.
 
-There'll be hard mornings too, when she's angry and you're wrong. Now take an ordinary one, years from now. Burnt eggs. Her hair squashed on one side. Nothing to gain and nobody to impress. And across the table, somebody who's still there.
+There'll be hard mornings, when she's angry and you're wrong. Now take an ordinary one, years from now. Burnt eggs. Her hair squashed on one side. Nothing to gain and nobody to impress. And across the table, somebody who's still there.
 
 ![](images/illustrations/all-in-burnt-eggs.png){.illustration width=80%}
 
-Maybe you're married already, and she doesn't know all of you yet. Don't write it off. The habit kept part of you hidden from her. When it's gone, she can start to know you.
+Maybe you're married already, and she doesn't know all of you yet. The habit kept part of you hidden from her. When it's gone, she can start to know you.
 
 That's what the line leaves room for.
 
 One thing has kept the Little Monster's door locked since you were a boy, and it was never desire. It was the secret.
+
+<!-- 2026-12-06 five-star run: Round 1. The Liar now opens the chapter (he reads a way out as a list of losses, and you sign it) and sells 'new' in the middle. The Little Monster in the body ('it went up the stairs on a plate'). Bridges quotation kept (author's 12-01 reader call). Cut: the poker picture and its drawing (all-in-the-bet), 'most divorces are started by the wife', 'better than men claim over beers', 'picks his game', 'the one part of him that can't read character' (now 'while he's hungry, and a hungry man can't read character'). Widening: the next tab, the next match, the next face on the street. One grace line with a plain line beside it. 'A witness to your whole life' made plain; 'doesn't know you like that yet' now 'doesn't know all of you yet'. -->
+
+<!-- 2026-12-06 five-star run: Round 2 (final). Cut 'The habit never let you choose with a clear head.' (repeated the line before). 'would bet on' now 'would trust' (idiom; poker is gone). Bridges stays (author's call). -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'So all you've left me is a list of things I can't have.' Keeps All In and takes one paragraph each from The Rigged Game and The Safe Road, which are parked whole (James's call of 12-01: the divorce-law chapters stay parked; the anonymous 'man who lost the bet' is in PARKING.md with them). Parked from All In: Hugh Grant, the 2022 survey and the Harvard study. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -131,3 +115,5 @@ One thing has kept the Little Monster's door locked since you were a boy, and it
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Last line now 'the Little Monster's door locked... It was the secret.' One general plate cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): Light touch only; the plan asks for no rebuild here. Jeff Bridges line re-dated so it stays true whatever happens later ('married in 1977. In 2014, thirty-seven years in, he told an interviewer'; Audit B row 31, fix 25). One sentence for the man with no wedding in sight ('a free man still keeps his clear head and his quiet house'), so this chapter doesn't promise a wife (wording sheet 1; fix 4). -->
+
+<!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 19%: 'How a free man chooses' cut to one paragraph, Bible line cut, Jeff Bridges kept with 'that's one man and one marriage'. Closed 'my parents stayed married for thirty years of cold silence' (new short section 'The marriage you saw': two people with locked rooms; nothing in your No waits on wanting a marriage). -->

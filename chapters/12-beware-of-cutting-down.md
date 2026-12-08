@@ -2,15 +2,11 @@
 
 *Never again is too much. Saturdays only.*
 
-<!-- 2026-12-06 five-star run: bB-ch28-31 round 1. Widened ('only swiping, never meeting anyone'); the Thursday meeting; the Liar's Saturday line added where the repeated 'Meanwhile' paragraph was; opening-hours drawing cut; heroin paragraph kept as James's rule but without 'Nobody sensible... Everybody knows'; 'any man can use that half' and the permission paragraph untangled. Log: /mnt/project-files/editorial/rest-of-book/bB-ch28-31/CHANGES.md. -->
+Sooner or later almost every man in the trap sets himself a limit, usually the morning after a failed attempt to stop outright.
 
-<!-- 2026-12-06 five-star run: bB-ch28-31 round 2. 'It never asks for less' softened to 'hardly ever' (an absolute nobody can check). -->
+"Saturdays only. Or only in the shower. Or only from my own head, with no screen. I'll keep it on a leash."
 
-Sooner or later almost every man in the trap sets himself a limit. It usually follows a failed attempt to stop outright. He cracks, and the next morning he draws up terms.
-
-"Saturdays only. Or only in the shower. Or only from my own head, with no screen. I can handle it in small doses. I'll keep it on a leash."
-
-You may be living on one of these deals now. "Only without porn" is a limit. So is "only the tame videos". So is "only swiping, never meeting anyone". So is "I'll look, but I won't touch myself".
+You may be living on one of these deals now. "Only the tame videos" is a limit. So is "only swiping, never meeting anyone". So is "I'll look, but I won't touch myself".
 
 It sounds like the grown-up option. It's the deal that keeps men chained for life.
 
@@ -19,14 +15,12 @@ It sounds like the grown-up option. It's the deal that keeps men chained for lif
 Three things happen to the man who sets one.
 
 - **He still feeds the Little Monster.** The pest eats every Saturday, so the itch never dies down.
-- **He waits all week.** Before the limit, he gave in when the urge came. Now Sunday to Friday is a corridor he has to walk down. The waiting is what wears on him. He snaps at the people he loves and can't think why. He's a grown man in a Thursday meeting, counting the days until Saturday.
-- **Every time becomes special.** Before, most times were automatic. He barely noticed them. Now he's waited six days, and Saturday night feels like Christmas.
+- **He waits all week.** Before the limit, he gave in when the urge came. Now Sunday to Friday is a corridor he has to walk down. He's a grown man in a Thursday meeting, counting the days until Saturday.
+- **Every time becomes special.** Before, most times were automatic. Now he's waited six days, and Saturday night feels like Christmas.
 
-Stay with that third thing, the special Saturday. The whole trick is in it.
+The whole trick is in that third one. Most of what he feels on Saturday night is the itch ending. The longer the itch nags, the bigger the relief, and the surer he is that he's enjoying something. He's turned a dull routine into a treat by making himself suffer for it first.
 
-Most of what he feels on Saturday night is the itch ending. The longer the itch nags, the bigger the relief, and the surer he is that he's enjoying something. He's turned a dull routine into a treat by making himself suffer for it first.
-
-By Saturday night the Liar has his line ready: "You waited all week. You've earned this." He believes it, and up he goes.
+By Saturday night the Liar has his line ready: "You waited all week. You've earned this."
 
 ![](images/illustrations/liar-says-saturdays-only.png){.illustration width=80%}
 
@@ -34,23 +28,17 @@ The man set out to shrink the habit. He's made it the center of his calendar.
 
 ## Less is not less {-}
 
-Many men believe that the less they do it, the less they'll want it. As long as a man keeps feeding the pest, the reverse is true.
-
-You can test this without changing a thing. Think back to a day you did it twice. How was the second time? Dull and pointless, more than likely. Now think of a time you'd gone ten days and then gave in. It felt like fireworks.
+You can test this without changing a thing. Think back to a day you did it twice. How was the second time? Dull, more than likely. Now think of a time you'd gone ten days and then gave in. It felt like fireworks.
 
 Same act. Same hand. The only thing that changed was how long the itch had been nagging.
 
-A limit can't answer its own question. Either there's something real in the habit or there isn't. If there is, why wait a week for it? If there isn't, why do it at all?
-
-The same goes for the last time. A man cutting down often saves up one big night to say goodbye with, the way a band plays a farewell tour. There is no last time to plan, and no farewell tour. A goodbye night is one more plate with a banner over it.
+And a limit can't answer its own question. If there's something real in the habit, why wait a week for it? If there isn't, why do it at all?
 
 ## Willpower for life {-}
 
-A habit like this one, fed even a little, comes back asking for more. It hardly ever asks for less. So to hold the line at once a week, he has to push back against the pull every day until he dies. That's the catch.
+A habit like this one, fed even a little, comes back asking for more. So to hold the line at once a week, he has to push back against the pull every day until he dies.
 
 **Cutting down means willpower for life.**
-
-Nobody has that kind of willpower to spare.
 
 "Mine has held for two years," says one man. "Saturdays, and never more." He may be right about the number. He can check the rest himself. On a Thursday, how many times does Saturday cross his mind? And the last Saturday that fell through, with guests in the house or a night on the road, did he shrug? Or did he make it up on Sunday? Nobody reschedules a thing he can take or leave. The limit held. So did the pest's place at his table.
 
@@ -58,17 +46,11 @@ A limit is the habit with a schedule.
 
 ![](images/illustrations/cutting-down-dinner-by-appointment.png){.illustration width=80%}
 
-The same goes for every half-measure dressed up as progress. Planning to stop just short is one. A man goes up meaning to start and not finish. "At least I didn't finish," he tells himself. It's all cutting down, and a smaller meal is still a meal.
+The same goes for every half-measure. A man goes up meaning to start and not finish, and tells himself, "At least I didn't finish." A smaller meal is still a meal. So is the big goodbye night a man saves up, the way a band plays a farewell tour. It's one more plate with a banner over it.
 
 ![](images/illustrations/cutting-down-one-crumb.png){.illustration width=80%}
 
-Don't let the Liar turn that around on you. He'll say, "You've started, and a small meal is still a meal, so you may as well finish." No. A plan to stop short is one thing. Catching yourself halfway is another. It isn't too late to get up. Finishing feeds him more.
-
-Paul, one of the first Christian leaders, wrote a line about this in his letter to the Christians in Rome. "But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
-
-Paul says two things. First, put on Jesus, like a coat. Second, make no provision for the flesh. The flesh is his word for appetite with nobody steering. In this book it has a face, the Little Monster. A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's the pest's plate, set aside every Saturday with his name on it.
-
-Paul doesn't say to make a smaller provision. He says to make none. You can't starve something you keep feeding.
+Don't let the Liar turn that around on you. He'll say, "You've started, so you may as well finish." No. A plan to stop short is one thing. Catching yourself halfway is another. It isn't too late to get up. Finishing feeds him more.
 
 ## The relief {-}
 
@@ -78,9 +60,13 @@ The whole rule fits in one line.
 
 That sounds harder than a limit. It's far easier. The man with a limit has to decide every single day. Is it Saturday yet? Does tonight count? Did the shower count? He's doing math with a pest banging over his head.
 
-There's no moderating this. That's a relief. You never have to do the math again.
+There's no moderating this, and that's a relief. You never have to do the math again.
 
-Cutting it out is where you're headed. You don't have to get there tonight, and nobody's counting your portions. The pest is the hungry one. You're the grown man.
+You don't have to get there tonight, and nobody's counting your portions. The pest is the hungry one. You're the grown man.
+
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 1. Widened ('only swiping, never meeting anyone'); the Thursday meeting; the Liar's Saturday line added where the repeated 'Meanwhile' paragraph was; opening-hours drawing cut; heroin paragraph kept as James's rule but without 'Nobody sensible... Everybody knows'; 'any man can use that half' and the permission paragraph untangled. Log: /mnt/project-files/editorial/rest-of-book/bB-ch28-31/CHANGES.md. -->
+
+<!-- 2026-12-06 five-star run: bB-ch28-31 round 2. 'It never asks for less' softened to 'hardly ever' (an absolute nobody can check). -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FIVE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Never again is too much. Saturdays only.' Trimmed from Beware of Cutting Down. Adds James's heroin rule of 12-01 ('I can take it and moderate it with willpower'; there is no moderation). Parked: the Romans epigraph (the phrase is kept and explained in place); the Lent man; Augustine in the garden; the edging quotation. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -138,3 +124,5 @@ Cutting it out is where you're headed. You don't have to get there tonight, and 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): One general 'plate' cut; 'Here's' lead-in to the capitals line reworded. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 14: the 'still a meal' passage now separates a plan to stop short from catching yourself halfway ('It isn't too late to get up. Finishing feeds him more.', wording sheet 3; answers the Liar's line 18); a checkable answer for the man whose Saturday limit has held two years (FINDINGS lie 10); no last time and no farewell tour, said early. Wording sheet 1: 'The relief was never in the act' now 'Most of what he feels'. Fix 24: Paul and 'the flesh' explained in place. -->
+
+<!-- 2026-12-08 COMPUTE RUN, ROUND 2 (James: "make sure EVERY lie is addressed... have me and anybody reading it finish the book"; no sacred cows): three readers nearly quit here: cut about 30%. Gone: Paul's "make no provision" passage (the book's own "you keep feeding" lines carry it), the opening of "Less is not less", the snapping-at-family line, repeated set-ups. The farewell tour folded into the half-measures. Two-year man and the halfway line kept. Older comments that sat at the top of the file are now here at the bottom, unchanged. -->

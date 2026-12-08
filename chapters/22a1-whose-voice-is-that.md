@@ -12,13 +12,13 @@
 
 This is for the man who has seen through the lies and still gets fooled now and then.
 
-The wanting is yours. The speeches for feeding the pest aren't. The Liar says, "I could use it tonight," or "It's only one more swipe," and it lands as your own thought. Take the Liar as the devil, as Christians do, or as one name for every voice that gains when you believe the lie. The tests work the same either way.
+The wanting is yours. The speeches for feeding the pest aren't. The Liar says, "I could use it tonight," or "It's only one more swipe," and it lands as your own thought.
 
 The first test is two questions. Does the sentence promise a payoff? And would I say it at noon, out loud, to a friend? "I could use it tonight" promises one, and no man says it at lunch. A sentence that sells, and can't stand daylight, is his. His lips just moved.
 
-You've caught him at the window. Don't argue with him. Laugh at him. Thomas More, an English lawyer and statesman five hundred years ago, wrote that the devil is a proud spirit who "cannot endure to be mocked." You don't need More to know it. A lie you're laughing at has quit working.
+Don't argue with him. Laugh at him. A lie you're laughing at has quit working.
 
-Some nights there's no sentence to test. Your body is already moving. Then use a second test. Whoever is talking, this house has one pair of hands, and they're yours. Hold up your hand and wiggle your fingers. Now ask the Liar and the Little Monster to wiggle theirs. They can't. The pest has no hands, and all he can do is ring the phone. The Liar is out in the yard, and all he can do is talk. Neither one can reach the plate, and neither has ever once carried it. They need your hand. The Liar can talk all night, and he can't carry the plate.
+Some nights there's no sentence to test. Your body is already moving. Then use the second test. This house has one pair of hands, and they're yours. Hold up your hand and wiggle your fingers. Now ask the Liar and the Little Monster to wiggle theirs. They can't. The pest can only ring the phone. The Liar can only talk. Neither one has ever once carried the plate. They need your hand.
 
 ![](images/illustrations/wiggle-pet-and-devil.png){.illustration width=80%}
 
@@ -26,25 +26,23 @@ Hearing the voice doesn't mean you believe the lies again. A man hears "I need i
 
 ## If the answer is yes {-}
 
-Some nights the honest answer is yes. Tonight you do believe it. That doesn't mean the book has failed, and it doesn't mean your No was fake. It means one lie is back at the window, and it's late.
+Some nights the honest answer is yes. Tonight you do believe you need it. That doesn't mean the book has failed, and it doesn't mean your No was fake. A tired man at midnight is the Liar's favorite customer, and he'll believe things he'd laugh at over breakfast.
 
-Then decide nothing tonight. A tired man at midnight is the Liar's favorite customer. Name which lie it is, in one sentence, out loud. "Tonight I believe it would help me sleep." Then go to bed, and look at that sentence at noon tomorrow, the way you looked at every other one. See if it still stands in daylight.
+So the answer at midnight isn't a verdict. It only tells you which lie is back at the window. Decide nothing tonight. Name the lie in one sentence, out loud. "Tonight I believe I need it to sleep." Then go to bed, and look at that sentence at noon tomorrow, the way you looked at every other one. Ask what it did for you the last hundred times you believed it. Believing a lie for one night doesn't make it true, and it doesn't put the plate in your hand.
 
-Men who pray get a night of their own. You asked God for help, and the urge is still ringing. The Liar is quick with that one. "See? No answer. That's as good as a yes." It's not God's answer, and it's not his permission. The Bible never promises that the urge leaves when you pray. It tells of Paul, one of the first Christian leaders, who begged three times to have a lasting pain taken away, and got strength to carry it in place of relief. Don't pray, and want the plain version? A ringing phone has never been a reason to pick it up.
+Men who pray get a night of their own. You asked God for help, and the urge is still ringing. The Liar is quick. "See? No answer. That's as good as a yes." It isn't. The Bible never promises that the urge leaves when you pray. Paul, one of the first Christian leaders, begged three times to have a lasting pain taken away, and got strength to carry it instead. The plain version: a ringing phone has never been a reason to pick it up.
 
 ## Lines for a hard moment {-}
 
-These lines aren't spells, and you don't say them to the Liar. After your one No, he gets nothing more from you. Each line is a true sentence for you, a reminder of what you already know. Pick the ones that fit, and keep them handy.
+You don't say these to the Liar. After your one No, he gets nothing more from you. They're true sentences for you. Keep the ones that fit.
 
 - "A feeling is not an order. I can feel this and do nothing about it, and it'll go."
-- "It never fixed a bad day. I got the same bad day back, with tomorrow's itch already set."
+- "It never fixed a bad day. I got the same bad day back."
 - "Loneliness hurts, and it's telling me to go and find people. It isn't telling me to shut the door."
 - "I'm tired. Tired men believe lies more easily. I'll go to sleep."
 - "God, I'm weak here. Carry me tonight."
 
 Say the last one even if you only half believe it. Asking costs nothing.
-
-None of this is a fight. You're keeping the pest starved, and you can be cheerful while you do.
 
 The voice isn't the only thing that can fool a man. His own body has a few surprises for him too.
 
@@ -73,3 +71,5 @@ The voice isn't the only thing that can fool a man. His own body has a few surpr
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 17 (and fix 9's test). The "you" test is replaced by the payoff-and-noon test, said in place (group A is making the same change in The Voice Under the Window; the two must match). New section, If the answer is yes: decide nothing tonight, name the lie, look at it at noon (Liar line 12). An urge still ringing after a prayer is not God's answer or his permission, with Paul's thorn in sense only and a plain line beside it. One hard-moment line now holds for the man with no shame (wording sheet 1). -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 3: 'pet' -> 'pest' (3). Item 2: after the No he can only ring. Item 4: Paul's one gloss. Join: new last paragraph hands to What Your Body Will Do. -->
+
+<!-- 2026-12-08 ROUND 2 (R6; James: "every lie addressed, forget my ego, get them to finish"): cut about 18%: the Liar-for-the-unbeliever sentence (home is the Introduction), Thomas More, repeats in the hands test. 'If the answer is yes' now says a midnight yes is no verdict on the book or the No, and what to ask at noon. A before-the-No copy of this answer is asked of R5. -->

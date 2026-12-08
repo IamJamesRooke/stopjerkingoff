@@ -1,11 +1,5 @@
 # She's Real {#shes-real}
 
-<!-- 2026-12-06 five-star run: Round 1. 'Most men' and 'Most nights' now 'Plenty of men' and a test the reader runs himself; 'seducers' and 'conqueror' plain. The two-year girlfriend gets a lead-in. 'Hit, with a witness' now 'with company'. 'You may have been one of the men who did that to her' softened, and grace shown, not only named: 1 John 1:9 (WEB, as quoted in full and checked in The Easy Way to Stop) with a plain line for the man who doesn't pray. 'Hollow thud' now 'empty minute after'; 'One man buys it' now 'The man who pays'; 'Once isn't small' now 'That one time'; 'owns' now 'admits'. The married-man section is the home of the settled rule (tell her plainly, for her sake, with a counselor if possible) and stays. Drawing 'hookup lonelier beside her' cut. -->
-
-<!-- 2026-12-06 five-star run: Round 2. 'The one who was different' no longer tells a man what his good night meant; it now names what he was after ('someone who was staying'), which also shuts 'mine was different'. 'He can't know her age' gets its reason. 'The app, the messages, the drinks'; 'to lighten your own guilt'. Drawing 'hookup would you keep her' cut (five in the chapter; it drew a thought). -->
-
-<!-- 2026-12-06 five-star run: Round 3 (final). 'no smooth talkers' now 'aren't smooth talkers at all' (R9, R10); 'comparing you'; the promise test opens on a face at the breakfast table (R2); the wife's 'at least' line reads aloud without nested quotes (R10). -->
-
 *She's real, so it's not the same thing.*
 
 The last stop is a man's bed.
@@ -16,97 +10,91 @@ Plenty of men who've gone home with a woman for a night aren't smooth talkers at
 
 ## That's the trouble {-}
 
-His excuse starts with "at least." "I'm not jerking off. At least I'm with a real woman."
+"I'm not jerking off. At least I'm with a real woman."
 
 She is real, and that's the trouble. The screen used a picture. The hand used a memory. This uses her.
 
-"But she wanted it too." Maybe she did. She's a grown woman, and she may have wanted exactly that night and nothing more. Nobody here gets to decide that for her. So ask about the two of you. Where were you going? If nowhere, each of you gave one night and kept the rest back.
+"But she wanted it too." Maybe she did. She's a grown woman, and nobody here gets to decide that for her. So ask about the two of you. Where were you going? If nowhere, each of you gave one night and kept the rest back.
 
-Some men don't stop at one night. They spend two years with a girlfriend they won't marry, and it can be one long night, stretched out. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used. If it is yours, then marry her, or wait.
+Some men stretch the one night out to two years, with a girlfriend they won't marry. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used.
 
 ![](images/illustrations/hookup-one-long-night.png){.illustration width=80%}
 
 ## Take the night apart {-}
 
-A woman in your bed feels like far more than a plate carried up to the pest. So take the night apart, hour by hour.
+A woman in your bed feels like far more than a plate. So take the night apart.
 
 **Before.** The app, the messages, the drinks. You spend your money and your charm on a woman you hope won't be there at breakfast.
 
-**During.** Where was your head? Half the time you were watching yourself. Was it going well? Was she comparing you? You were with a stranger, and you were performing for her.
+**During.** Where was your head? Half the time you were watching yourself. Was it going well? Was she comparing you? You were performing for a stranger.
 
-**The minute after.** That's the test of any pleasure. Where were you a minute after? Often you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
+**The minute after.** Often you wanted her gone, or you wanted to be gone. That's a strange thing to want from a pleasure.
 
 **The morning.** One of you is already dressed. Nobody mentions next week. Then comes the gray drive home with the radio off. The phone is out again before lunch.
 
 ![](images/illustrations/hookup-gray-drive-home.png){.illustration width=80%}
 
-Add it up. For one night you had her body and nothing else of her, and she had yours. Within days you wanted the next one. That's no feast. It's a hit, a quick dose like a drug's, and this time with company. The pest upstairs went quiet, and you called it closeness.
-
-"But she was warm, and I wasn't alone." You may never have been more alone than in that minute after. A man can be lonelier beside a stranger than by himself.
+Add it up. For one night you had her body and nothing else of her, and she had yours. Within days you wanted the next one. That's no feast. It's a hit, with company. The pest upstairs went quiet, and you called it closeness. A man can be lonelier beside a stranger than by himself.
 
 ## The nights that were good {-}
 
-Maybe that isn't your story. There was no gray drive. You both knew what it was, you both enjoyed it, and you felt fine the next day. Or you liked her, and you stayed till morning, and you were glad.
+Maybe that isn't your story. You both knew what it was, and you felt fine the next day. Or you liked her, and you were glad you stayed. Or it came after a divorce and two years of nobody touching you, and one night made you feel human again.
 
-Grant all of it. Some of those nights were good. So what was good in them?
+Grant all of it. So what was good in those nights?
 
-She was. A real woman, warm and funny, glad you were there. And the hours when you both acted as if you were staying. The good part was her, and the part that looked like a promise. And nobody had made one.
+She was. A real woman, warm and funny, glad you were there. And the hours when you both acted as if you were staying. The good part was her, and the part that looked like a promise. Nobody had made one. The night gave you someone who was glad you were there, and took her back by morning.
 
-Then look at "fine". Yes, it felt good. Most of what you felt was the banging stopping, and the rest was real. But "it felt good" and "it did me good" are two different sentences. A week later, were you ahead of the man who never went home with her? Or were you back where you started, with the app open and tomorrow's itch already set?
+Then put the usual question to "fine", a week later. Were you ahead of the man who never went home with her? Or were you back where you started, with the app open?
 
-Maybe it had been a long time. After a divorce, a man can go two years with nobody touching him, and one night can make him feel human again. That was real too, and it shows what he was starving for. He wanted to be touched by someone who was glad he was there, and who'd still be there on Thursday. The night gave him the first half and took it back by morning.
-
-So the good night is no exception. It shows what you were really after: someone who was staying.
+So the good night is no exception. It shows what you were after: someone who was staying.
 
 ## Would you have kept her? {-}
 
-Picture her across the breakfast table, saying, "So you're staying, right? For good." Suppose every one of those nights came with that promise. Sleep with her, and she's yours for life. You'll spend far more years talking with her, eating with her and sitting through her bad days than in bed with her. And one part is no supposing. If a child comes, that child is yours to raise.
+Picture her across the breakfast table, saying, "So you're staying, right? For good." Suppose every one of those nights came with that promise. Sleep with her, and she's yours for life. And one part is no supposing. If a child comes, that child is yours to raise.
 
 Would you still have gone home with her?
 
-Listen for how fast your answer comes. If the answer was no, you knew what the night was. She was never someone you wanted. You wanted the hit. If the answer was yes, she was worth a promise first. A night without one is still a hit.
+If the answer was no, you knew what the night was. You wanted the hit, not her. If the answer was yes, she was worth a promise first.
 
 ## She said yes {-}
 
-"It's only a little fun. She knew what it was." Maybe she did. Did anybody ask her? Did you?
-
-Say you asked, and she agreed, and she meant it. That's honest, and it beats a lie. It still doesn't settle the night, because her yes only covers her side. Your side is what your body said to her. Sex is the most one body can say to another: all of me, to you. Without the promise, a man says it and doesn't mean it.
+"It's only a little fun. She knew what it was." Say you asked, and she agreed, and she meant it. That's honest, and it beats a lie. But her yes only covers her side. Your side is what your body said to her. Sex is the most one body can say to another: all of me, to you. Without the promise, a man says it and doesn't mean it.
 
 And each of you kept a way out. A person who keeps a way out holds something back, and the other one can feel it. That's the minute after. Two willing people can each go home with less than they brought.
 
 ![](images/illustrations/liar-says-shes-real.png){.illustration width=80%}
 
-"Only a little fun" is the Liar's line. He said it to you from the yard, and he may have said it on her side of the bed too. You can't check her side. You can check yours.
+"Only a little fun" is the Liar's line. He may have said it on her side of the bed too. You can't check her side. You can check yours.
 
-Some nights weren't even that honest. If you let a woman think you were staying, and then you left, that was a wrong. There's forgiveness for it, as there is for any wrong. Ask for it. Then tell yourself the truth about those nights, and stop adding to them. A wrong you've owned and turned from stops running your life.
+Some nights weren't even that honest. If you let a woman think you were staying, and then you left, that was a wrong. Own it, ask forgiveness for it, and stop adding to those nights. A wrong you've owned and turned from stops running your life.
 
 ## The man who pays {-}
 
-The man who pays buys it outright, and his "at least" is that it's honest. A fair price, he says, between two adults.
-
-He buys the same ten minutes and the same empty minute after, at a higher price. And the price is the least of it.
-
-He can't know whether she chose this. Some women in this trade are held there by a debt, a threat, or a passport someone else is keeping. He can't know her age either, and nobody there is going to tell him.
+His "at least" is that it's honest. He buys the same ten minutes and the same empty minute after, and the price is the least of it. He can't know whether she chose this. Some women in this trade are held there by a debt, a threat, or a passport someone else is keeping. He can't know her age either.
 
 So this one can't wait. If you're paying for it, stop today. If you can't stop, get help from a doctor or a counselor now.
 
-The man who watches porn is already a customer. This one just pays in person.
-
 ## The man with a wife {-}
 
-One more man belongs here. He has a wife, and he took a woman who wasn't her. His "at least" is usually this: it only happened once.
-
-That one time isn't small. His wife was promised all of him, so once is the whole promise broken.
+One more man belongs here. He has a wife, and he took a woman who wasn't her. His "at least" is usually that it only happened once. His wife was promised all of him, so once is the whole promise broken.
 
 ![](images/illustrations/hookup-the-whole-promise.png){.illustration width=80%}
 
-Maybe his wife hadn't touched him in a year. That's a real grief, and it's a reason for a hard talk with her. It's no reason for another bed.
+Or it's still going on, and his line is a stronger one. *My wife hasn't touched me in three years. The other woman is what keeps me a decent husband and father at home.*
 
-If that's you, and it's still going on, end it today, and get tested. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth. God doesn't turn away a man who admits what he did, and the truth costs less than the secret.
+The cold bed is a real grief, and it's a reason for a hard talk with his wife. But look at what's holding that home together. The calm in it is bought with a lie, and his wife and children live inside that lie without knowing it. The other woman is being used to buy it. And every night in her bed gets charged to his wife. *She drove me to this.* No man is warm for long toward a woman he's sending a bill.
+
+If that's you, end it today, and get tested. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth. Christians say God doesn't turn away a man who admits what he did. And the truth costs less than the secret.
 
 ## Tonight {-}
 
 Every night in this chapter had a woman in it. You made a choice about her each time. You can make a different one tonight.
+
+<!-- 2026-12-06 five-star run: Round 1. 'Most men' and 'Most nights' now 'Plenty of men' and a test the reader runs himself; 'seducers' and 'conqueror' plain. The two-year girlfriend gets a lead-in. 'Hit, with a witness' now 'with company'. 'You may have been one of the men who did that to her' softened, and grace shown, not only named: 1 John 1:9 (WEB, as quoted in full and checked in The Easy Way to Stop) with a plain line for the man who doesn't pray. 'Hollow thud' now 'empty minute after'; 'One man buys it' now 'The man who pays'; 'Once isn't small' now 'That one time'; 'owns' now 'admits'. The married-man section is the home of the settled rule (tell her plainly, for her sake, with a counselor if possible) and stays. Drawing 'hookup lonelier beside her' cut. -->
+
+<!-- 2026-12-06 five-star run: Round 2. 'The one who was different' no longer tells a man what his good night meant; it now names what he was after ('someone who was staying'), which also shuts 'mine was different'. 'He can't know her age' gets its reason. 'The app, the messages, the drinks'; 'to lighten your own guilt'. Drawing 'hookup would you keep her' cut (five in the chapter; it drew a thought). -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). 'no smooth talkers' now 'aren't smooth talkers at all' (R9, R10); 'comparing you'; the promise test opens on a face at the breakfast table (R2); the wife's 'at least' line reads aloud without nested quotes (R10). -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SIX (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'She's real, so it's not the same thing.' Merges The Hookup and The Collector and the Customer (the collector's buffet moved to The Chase). Parked: 'The old word for it', the test-before-you-sign paragraph (But I'm Going to Marry Her owns the test drive), the 2001 and 2012 studies, Louise Perry, the Thessalonians line, 'A real man gets as many women as he can'. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -171,3 +159,5 @@ Every night in this chapter had a woman in it. You made a choice about her each 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Ask one' and 'Try something' openers cut. Being known already one sentence. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 18 (with fix 2 and wording sheet 1 and 4). "She was lied to as well" replaced by "She said yes": she may have wanted exactly that night; the reason that survives honest consent (what his body said, and the way out each kept). "The one who was different" rebuilt as "The nights that were good": grants them, says what was good (her, and the part like a promise), tests "fine" with the wording-sheet question, and answers the divorced man. "Did anybody ask her?", the car keys and the radio kept. One line for the husband refused for a year. -->
+
+<!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 15%: the good-seconds test now one question, divorce night folded into 'The nights that were good', 'marry her, or wait' cut. Closed 'the other woman keeps me a decent husband at home' (the calm is bought on a lie his family lives inside; she is being used to buy it; the bill goes to his wife). -->

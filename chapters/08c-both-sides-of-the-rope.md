@@ -1,60 +1,48 @@
 # Both Sides of the Rope {#both-sides-of-the-rope}
 
-<!-- 2026-12-06 five-star run: Round 1. Opens on one man and the app he deletes and reinstalls (a person first, and the range widened). 'Both ends of the rope' said plainly for the ear. 'Statistics' dropped (the book cut them). 'Most men' now 'Many men'. The shadow jolt widened to hookup apps. David's double 'hid' fixed and his secret restated in place. Grace before the telling. 'Performing for nobody' cut. -->
-
-<!-- 2026-12-06 five-star run: Round 2. 'Most of that... The rest is fear too' rewritten so the logic holds and matches 'much of that' elsewhere. A person put into the warnings paragraph (the noon video, back on the phone by ten). 'Never started' line, 'describe a shadow', shadow jolt widened (a woman he's been messaging). Restating 'drop the picture of the tug-of-war' cut. -->
-
-<!-- 2026-12-06 five-star run: Round 3 (final). 'It's fear' now 'A good part of it is fear'; 'so much as' line split for the ear. -->
-
 *Half of me wants out. Half of me loves it.*
 
 A man deletes the app on Sunday and puts it back on Tuesday. Half of him wanted it gone.
 
-No warning ever made you stop, because you're picturing the wrong fight.
+You picture a tug-of-war, the game where two teams haul on one rope. One team is fear. "It's draining me. I hate the secrecy. It's wrong." The other team, you've been told, is pleasure. "It's my comfort and my release."
 
-You picture a tug-of-war, the game where two teams haul on one rope and each tries to drag the other across a line. One team is fear. "It's draining me. I hate the secrecy. It's wrong." The other team, you've been told, is pleasure. "It's my comfort and my release."
-
-Who told you that second team was pleasure? The Liar did, and you took his word for it.
+Who told you that second team was pleasure? The Liar did.
 
 ![](images/illustrations/liar-says-half-of-me-loves-it.png){.illustration width=80%}
 
-Be fair to that second team. Yes, it feels good. Most of what you feel is the Little Monster's banging stopping, and the rest is real: a rush of a few seconds.
+Be fair to that team. There are a few good seconds in it. But a few seconds can't pull a rope all day. What sends you up the stairs is mostly fear too: of the evening without it, the bad day without it, the life without it. That isn't love of the habit. It's the itch you feel when the habit is missing, and the habit made the itch.
 
-But a few seconds can't pull a rope all day. What sends you up the stairs isn't pleasure at all. A good part of it is fear: of the evening without it, the bad day without it, the life without it. So the pull on that end isn't love of the habit. It's the itch you feel when the habit is missing.
-
-A man who never started still has empty evenings and bad days. But he doesn't have this itch on top of them. The habit doesn't soothe that itch. It makes it. Check it yourself. In the minutes before you climb the stairs, are you calm, or itchy? And ten minutes after, are you ahead of the man who never went up? You're not. You're back where you started, with tomorrow's itch already set.
+Check it yourself. In the minutes before you climb the stairs, are you calm, or itchy?
 
 ![](images/illustrations/rope-fear-on-both-teams.png){.illustration width=80%}
 
 ## The dread {-}
 
-Fear on both teams leaves a steady dread. You'll be glad to lose it.
-
-Many men with this habit describe it as a weight at the back of the mind. Most days a man doesn't look at it. He jokes and works and plays with his kids. The weight goes wherever he goes.
+Fear on both teams leaves a steady dread, a weight at the back of the mind. Most days a man doesn't look at it. He jokes and works and plays with his kids, and the weight goes wherever he goes.
 
 ![](images/illustrations/rope-the-shadow.png){.illustration width=80%}
 
-It's the jolt when the talk turns to porn, or someone mentions a woman he's been messaging. It's the half second of dread when someone borrows his phone. It's the low hum of unease at bedtime, which he's always blamed on the day.
+It's the jolt when the talk turns to porn. It's the half second when someone borrows his phone. It's the low hum of unease at bedtime, which he's always blamed on the day.
 
-Often the day didn't cause it.
+The Bible has a man who knew that weight. King David took a soldier's wife, had the soldier killed to cover it, and told nobody. A psalm, one of the Bible's songs, is credited to him, and it says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long." What lifted it, the psalm says, was telling God the truth. Christians say guilt still leaves that way.
 
-The Bible has a man who knew that weight. King David took a soldier's wife, then had the soldier killed to cover it, and for a long time he told nobody. A psalm is one of the Bible's songs, and one psalm credited to David is often tied to that cover-up. It says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long."
+The plain part holds whatever you believe. This dread needs something hidden, so it goes when the hiding stops. Stop, and nothing new goes into hiding. Tell the truth about the old, and there's nothing left to hide.
 
-Then the psalm says what lifted it. It uses an old word, iniquity, which means wrongdoing. "I acknowledged my sin to you. I didn't hide my iniquity." And God, he wrote, "forgave the iniquity of my sin."
-
-Christians say guilt can leave you the same way. God is already willing to forgive, they say. You tell him the truth, and he does. If you're Catholic, that's what Confession is for.
-
-The plain part holds whatever you believe. The dread needs something hidden, so it goes when the hiding stops. Stop, and nothing new goes into hiding. Tell the truth about the old, and there's nothing left to hide.
+One honest limit. Some weight is older than the habit, and stopping won't lift that part. It lifts what the hiding added. The habit never dulled the old part for longer than ten minutes, so you lose no medicine. Take the old part to a doctor.
 
 ## One afternoon {-}
 
-There's no good team on the other end of that rope. There's fear, a few good seconds, and a Little Monster banging on the floor.
+There's no good team on the other end of that rope. There's fear, a few good seconds, and a Little Monster banging on the floor. When that's seen, the rope goes slack. Nobody is pulling.
 
-When that's seen, the rope goes slack. Nobody is pulling.
-
-The best part is the one you won't see arrive. One ordinary afternoon you'll realize the dread is gone, and has been for days. Nothing to hide. Nothing to dread.
+Then one ordinary afternoon you'll realize the dread the hiding made is gone, and has been for days. Nothing to hide. Nothing to dread.
 
 ![](images/illustrations/rope-shadow-gone.png){.illustration width=80%}
+
+<!-- 2026-12-06 five-star run: Round 1. Opens on one man and the app he deletes and reinstalls (a person first, and the range widened). 'Both ends of the rope' said plainly for the ear. 'Statistics' dropped (the book cut them). 'Most men' now 'Many men'. The shadow jolt widened to hookup apps. David's double 'hid' fixed and his secret restated in place. Grace before the telling. 'Performing for nobody' cut. -->
+
+<!-- 2026-12-06 five-star run: Round 2. 'Most of that... The rest is fear too' rewritten so the logic holds and matches 'much of that' elsewhere. A person put into the warnings paragraph (the noon video, back on the phone by ten). 'Never started' line, 'describe a shadow', shadow jolt widened (a woman he's been messaging). Restating 'drop the picture of the tug-of-war' cut. -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). 'It's fear' now 'A good part of it is fear'; 'so much as' line split for the ear. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART FOUR (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Half of me wants out. Half of me loves it.' Trimmed and moved later in the part. 'Can you be trusted?' moved to A City Without Walls. Parked: the two excuses ('It's my life', 'I'm single. Who am I hurting?'). New section 'Why the lists never worked'. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -111,3 +99,5 @@ The best part is the one you won't see arrive. One ordinary afternoon you'll rea
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Why the warnings never worked' cut to two sentences ending on the receipt (The Button owns the warnings point). 'hookup apps' list item cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 7/13, wording sheet item 1. "Much of that... Mostly, you don't enjoy" replaced by the sheet's account (most is the banging stopping, the rest is a real rush of a few seconds) and its test (ahead of the man who never went up?). Bare faith claim now "Christians say", with a Confession clause and the plain reason set apart (One-Star Drill). Tug-of-war and iniquity explained before use; David's story restated in place. -->
+
+<!-- 2026-12-08 COMPUTE RUN, ROUND 2 (James: "make sure EVERY lie is addressed... have me and anybody reading it finish the book"; no sacred cows): open line closed: some weight is older than the habit; stopping lifts what the hiding added; no medicine lost; take the old part to a doctor. The good-seconds test cut to one sentence (home: But It Feels Good); second psalm quote and the Confession clause cut. Older comments that sat at the top of the file are now here at the bottom, unchanged. -->

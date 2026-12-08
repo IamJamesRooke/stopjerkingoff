@@ -2,61 +2,31 @@
 
 *The women all went to a few men. I'll never marry. The screen is my share.*
 
-<!-- 2026-12-06 five-star run: Round 1. 'Who's handing it out' and its drawing (world-the-feast) cut; its one line ('happy to sell you a screen, as long as you stay on the couch') folded into the close; 'feast' gone. OkCupid line now says what the site found (11x the messages, source below); '1960s' softened to 'For sixty years now'. The Liar added in the middle ('the Liar under the window called it your share') and the Little Monster in the body (the plate). Widening: 'The swiping and the scrolling. The second look at the woman in line.' 'what the husband has' now 'what a married man has'; 'taught you to lose interest' now 'taught plenty of men'; 'loses his appetite' now 'can lose'; 'Nobody ever knocks' now 'Nobody comes to the door'; a lead-in for the dark-thoughts line; Paul's letter named. Third 'picture' line in The rest of your life cut. -->
-
-<!-- 2026-12-06 five-star run: Round 2 (final). Drawing data-the-empty-feast cut (it drew the banquet table of the parked feast section, not the picture of dinner). Repeats cut: 'It let the evenings pass...' and 'The good thing was never on your table. All the habit ever gave you was a picture.' Paul now 'was unmarried when he wrote to the church in Corinth' (1 Cor 7:8), the gift sentence cut. First road ends 'The evenings still pass, and nobody has been let in.' 'taught plenty of men' now 'can teach a man'. 'the plate you carried up the stairs'. -->
-
-That one doesn't feel like an excuse. It feels like honesty. That's why the Liar likes it best. So take it apart honestly, and start with the part that's true.
-
-Married, or sure you will be? Stay. You know this man, and he needs somebody who understands him.
+That one doesn't feel like an excuse. It feels like honesty, and that's why the Liar likes it. Start with the part that's true.
 
 ![](images/illustrations/liar-says-the-screen-is-your-share.png){.illustration width=80%}
 
-## The part that's true {-}
-
 On the dating apps, a few men get most of the attention, and most men get very little. One big dating site, OkCupid, checked its own numbers in 2009. The best-looking men got eleven times the messages of the plainest. If you're in the second group, you're not imagining it, and it isn't all your fault.
 
-Since the 1960s the world has sold one idea: sex should be free, with no promise and no price. Everybody was supposed to win. A few men did. Plenty of women lost too. They gave years to a man who was never going to stay.
+Now be exact about what's on your table tonight. The screen. The hand. The swiping. Maybe a stranger from an app, gone by morning. You've had some of these for twenty years. If they satisfied a man, you'd be satisfied by now. Are you?
 
-## What's on your table {-}
-
-Be exact about what's on your table tonight.
-
-The screen. The hand. The swiping and the scrolling. The second look at the woman in line. Maybe a stranger from an app, gone by morning.
-
-You've had some of these for twenty or thirty years. If they satisfied a man, you'd be satisfied by now. Are you?
-
-They're not a smaller helping of what a married man has. They're not a helping at all. A man can stare at a screen for thirty years and stay hungry.
+They're not a smaller helping of what a married man has. They're not a helping at all. A share of dinner is food, and this is a picture of dinner.
 
 ![](images/illustrations/never-marry-picture-of-dinner.png){.illustration width=80%}
 
-Worse, a man who stares long enough can lose his appetite for the real thing.
+So "my share" is the lie. What a husband and wife have is a good thing, and you may miss it. That's a real loss. The screen was never a share of it.
 
-So "my share" is the lie. What a husband and wife have is a good thing, and you may miss it. That's a real loss, and this book won't call it nothing. But the screen was never a share of it. A share of dinner is food.
+Then a harder question, about the habit and not about you. What did it take out of the years when you might have met someone? A hundred things go into why a man is single, and some were never in your hands. But every night the habit used up the push that gets a man across a room to say hello. It didn't comfort the man who was shut out. It kept him busy while a door he could have walked through stayed shut.
 
-## What the habit took out {-}
-
-A harder question now. It's about the habit, not about you. What did it take out of the years when you might have met someone?
-
-Nobody can say why one man is single, and a hundred things go into it. Some of them were never in your hands. But count what the habit took out. Every night it used something up. It was the push that gets a man across a room to say hello. The habit can teach a man to lose interest in a woman once the itch goes quiet, even if she was only in his head.
-
-The screen didn't comfort the man who was shut out. It kept him busy while the door he could have walked through stayed shut.
-
-## Two roads {-}
-
-So the choice in front of you was never the screen or a wife. It's between two roads.
-
-Follow the first road to sixty-five. You're still at the screen, on whatever the phone has become. The evenings still pass, and nobody has been let in.
-
-The other road comes with no guarantee. It's open at fifty as well as at thirty, and it's open to the man whose marriage ended. Nobody can tell you a wife is at the end of it. But it's the only road a wife could be on.
+So the choice was never the screen or a wife. It's two roads. On the first you're sixty-five and still at the screen, and nobody has been let in. The other comes with no guarantee, at thirty or at fifty. But it's the only road a wife could be on, and it isn't empty without one. A man with no wife still has his time and his strength, and they were built to be spent on something. A screen isn't something.
 
 ![](images/illustrations/never-marry-two-roads.png){.illustration width=80%}
 
-And it's not an empty road, wife or no wife. A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul, one of the first Christian leaders, wrote that an unmarried man can care for the Lord's work without being pulled two ways. That strength was built to be spent on something, and a screen isn't something.
-
-Nobody's forcing you off the couch. The screen will still be there. The world is happy to sell it to you, as long as you stay on the couch. You'll just know what it is: a picture, sold by the world that promised you a meal.
-
 That leaves the Liar one line, and it's his heaviest. *Fine. But nobody goes years on nothing.*
+
+<!-- 2026-12-06 five-star run: Round 1. 'Who's handing it out' and its drawing (world-the-feast) cut; its one line ('happy to sell you a screen, as long as you stay on the couch') folded into the close; 'feast' gone. OkCupid line now says what the site found (11x the messages, source below); '1960s' softened to 'For sixty years now'. The Liar added in the middle ('the Liar under the window called it your share') and the Little Monster in the body (the plate). Widening: 'The swiping and the scrolling. The second look at the woman in line.' 'what the husband has' now 'what a married man has'; 'taught you to lose interest' now 'taught plenty of men'; 'loses his appetite' now 'can lose'; 'Nobody ever knocks' now 'Nobody comes to the door'; a lead-in for the dark-thoughts line; Paul's letter named. Third 'picture' line in The rest of your life cut. -->
+
+<!-- 2026-12-06 five-star run: Round 2 (final). Drawing data-the-empty-feast cut (it drew the banquet table of the parked feast section, not the picture of dinner). Repeats cut: 'It let the evenings pass...' and 'The good thing was never on your table. All the habit ever gave you was a picture.' Paul now 'was unmarried when he wrote to the church in Corinth' (1 Cor 7:8), the gift sentence cut. First road ends 'The evenings still pass, and nobody has been let in.' 'taught plenty of men' now 'can teach a man'. 'the plate you carried up the stairs'. -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'The women all went to a few men. I'll never marry. The screen is my share.' Merges If You Never Marry and The World It Made. Written with respect for the lonely man; says what is true first; carries the plain line for the man whose thoughts turn dark. Parked: the pill and the Peterson quotation, the OkCupid and Tinder figures (the text says only that the apps' own numbers show it), the 2010 waiting study, the coats-on-a-rack line. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -130,3 +100,5 @@ Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second vic
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST C, the stop point): the company paragraph ('You'll miss being touched. Say so.') and its crisis line moved up to follow 'If you never marry, it means no sex for the rest of your life', so the warmth lands before the arithmetic; 'First, company' and 'Second, being of use' labels dropped at the seam in Two roads. Opener 'Now be exact' now 'Be exact'. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): Fix 4, S4. This file now carries one lie only (the screen is my share). 'The line in this book ... does cost you something', the touch paragraph, the crisis note and 'The rest of your life' moved to the new chapter Nobody Goes Years on Nothing (14h2). One line up top for the married reader. 'For sixty years the world has been buying one sentence' made plain and evergreen ('Since the 1960s the world has sold one idea'). 'Why are you single?' now asks about the habit, not the man. Paul gets a clause on who he is. New last line hands to 14h2. Fixes 4, 24; FINDINGS ch 39 confusions. -->
+
+<!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 43% (lowest pull): the 1960s paragraph, Paul on the unmarried man, 'nobody's forcing you off the couch' and the section headings cut; one picture kept (a picture of dinner) and the two roads. -->

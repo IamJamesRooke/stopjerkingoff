@@ -4,36 +4,23 @@ Think of the last tired Tuesday you gave in. It's around midnight. The Little Mo
 
 *Go on. You've earned it. Just tonight.*
 
-Listen to what it promises. The words *you've earned it* say this is a reward. The words *just tonight* say it costs you nothing. That sentence is the rent the pest is supposed to pay, something good back for every plate. Every time you believed the Little Monster paid his way, it came in a sentence like that one.
+Listen to what it promises. *You've earned it* says this is a reward. *Just tonight* says it costs you nothing. Every time you believed the Little Monster paid his way, it came in a sentence like that one.
 
 It comes in your own voice, so you take it for your own thought. *That's just me. It's what I want.*
 
 ![](images/illustrations/voice-sounds-like-you.png){.illustration width=80%}
 
-These days it may even quote this book. *Go on. Even the book said you could keep feeding him.* The book did say that. It said you could keep going up while you read, so you'd watch yourself carry the plate, not so you'd call the plate a reward. The voice kept the permission and dropped the watching.
+These days it may even quote this book. *Go on. Even the book said you could keep feeding him.* The book said you could keep going up while you read, so you'd watch yourself carry the plate. The voice kept the permission and dropped the watching.
 
-So who wrote the sentence?
+So who wrote the sentence? Not the pest. He only bangs. The world sells the reasons: the ads, the endless scroll, the buddy who says everybody does it. But the first draft comes from the yard. The Liar throws his voice, so his lines sound like your own thoughts.
 
-## Three of them {-}
+## "Nobody sold me this" {-}
 
-Three things keep you climbing those stairs. Each has an old name, and you already know two of them.
+Maybe you'll say nobody sold you your reasons. You worked them out alone at thirteen, before any ad or buddy said a word. Grant it. You wrote that line yourself. A homemade line is no truer for being homemade. It gets judged like any other line, by two questions, and not by who wrote it.
 
-**THE FLESH SUPPLIES THE ITCH. THE WORLD SUPPLIES THE REASONS TO SCRATCH IT.**
+The whole act, his or yours, depends on one thing: you never look out the window. That night you didn't look. You heard *you've earned it*, took it for settled, and got up.
 
-- **The flesh** is an old Bible word for your own appetite, wanting what it wants, now. You've met it. It's the Little Monster, banging in the back room.
-- **The world** is everything outside you that sells you reasons to feed him: the ads, the endless scroll on your phone, the buddy who says everybody does it.
-
-The third one wrote those reasons, and he's standing out in the yard.
-
-## The one who wrote them {-}
-
-**The Liar.** He stands in the yard, under the window, and throws his voice, so his lines sound like your own thoughts. The reasons the world sells you? He wrote the first draft.
-
-Who is he? The Bible's name for him is the devil. Take the Liar as the devil, as Christians do, or as one name for every voice that gains when you believe the lie. The test works the same either way.
-
-His whole act depends on one thing: you never look out the window. That night you didn't look. You heard *you've earned it*, took it for your own thought, and got up.
-
-Look once, and you may laugh. The voice sounded so sure of itself. And there he stands, wiping his fingers on his shirt between lines. That's who's been telling you how to live.
+Look once, and you may laugh. The voice sounded so sure of itself. And there stands a slob in a stained T-shirt, wiping his fingers between lines. That's who's been telling you how to live.
 
 ![](images/illustrations/voice-caught-at-the-window.png){.illustration width=80%}
 
@@ -43,13 +30,11 @@ Looking out the window takes two questions. Put them to any sentence that sends 
 
 **Does it promise a payoff?** *You've earned it. It'll help you sleep. Just tonight.* Every one of his lines says you'll get something, or that it'll cost you nothing. A real want doesn't make a sales pitch. Hunger never told you that you'd earned a sandwich.
 
-**Would I say it at noon?** Try the sentence in daylight, out loud, to a friend, with a straight face. A line that only sounds like sense at midnight, with the pest banging, isn't yours.
+**Would I say it at noon?** Try the sentence in daylight, out loud, to a friend, with a straight face. A line that only sounds like sense at midnight, with the pest banging, isn't worth obeying.
 
-Don't hang it on one word. Some nights the line says "you": *you deserve it.* Some nights it says "I": *I need this.* Same slob, either way. Catch one line, and that lie is finished. He has to start another.
+Catch one line, and that lie is finished. He has to start another.
 
-Some nights there's no sentence at all. Your thumb is on the app before a word is said. That's the cue at work, the old signal: the bed, the shower, the empty house, the phone already in your hand. The pest bangs at the cue, and your body moves on a sentence you signed years ago. The Liar doesn't have to say it twice. So ask for it. Stop where you are and say, *What am I expecting to get?* The old line comes out where you can look at it.
-
-Christians say this Liar has already lost, to Jesus. Anyone can test his line. Did *just tonight* ever stay just tonight?
+Some nights there's no sentence at all. Your thumb is on the app before a word is said. That's the cue at work: the bed, the shower, the empty house. Your body moves on a sentence you signed years ago. So ask for it. Stop where you are and say, *What am I expecting to get?* The old line comes out where you can look at it.
 
 ## His pet, your plate {-}
 
@@ -59,23 +44,20 @@ The Liar has to talk you into it every single time. And every single time, you c
 
 ![](images/illustrations/map-pet-devil-plate.png){.illustration width=80%}
 
-So which of the three is strong? None of them. The itch alone only bangs, and it passes. The reasons make it sound like an emergency, and the Liar writes them. That night, you didn't climb the stairs for the itch. You climbed for a sentence, and a slob in a stained T-shirt wrote it.
+And the itch alone isn't strong. It only bangs, and it passes. That night, you didn't climb the stairs for the itch. You climbed for a sentence.
 
 ## He moves down the hall {-}
 
-One warning. Porn and the hand are only where the Little Monster starts. Shut that room, and he doesn't leave the house. He shuffles down the hall to the next one. Then you'll hear a new sentence: "Fine, not that. But this one's okay."
-
-It comes in plenty of versions:
+One warning. Porn and the hand are only where the Little Monster starts. Shut that room, and he shuffles down the hall to the next one. Then you'll hear a new sentence: "Fine, not that. But this one's okay." It comes in plenty of versions:
 
 - "No more hardcore. A little softcore never hurt anybody."
 - "I'm not watching porn. I'm just scrolling through girls on Instagram."
 - "It's only a kissing scene on YouTube."
 - "It's a story. It's only words."
+- "It's only in my head. No screen, no porn, so it's fine."
 - "It isn't a screen. It's a real woman, and it's only one night."
 
-Same pest. New room.
-
-When you hear any of those sentences, smile. That's the pest changing rooms, and the Liar writing the excuse.
+Same pest. New room. When you hear any of those sentences, smile. That's the pest changing rooms, and the Liar writing the excuse.
 
 You don't have to agree to anything in advance. For now, just look.
 
@@ -116,3 +98,5 @@ SOURCES: John 8:44 is given as sense only ('a liar and the father of lies'); the
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 9: the chapter now says once, in the wording sheet's sentence, what the Liar is (the devil, as Christians say, or one name for every voice that gains; the test works either way), answering "real devil or a picture?" (13 confused). The voice test no longer hangs on "I" and "you" (the Liar files: "tonight the thought said 'I want this'"); it is two questions: does it promise a payoff, and would I say it at noon. Added: what to look for when there was no sentence at all, only the cue and the body already moving. Cut: Steven Pressfield and Resistance (fix 24). "He's the devil" (James's 12-05 line) became "The Bible's name for him is the devil", so the narrator claims nothing. The flesh, the world and the capitals line are untouched. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Section 'The Liar in the yard' renamed 'The one who wrote them' so it doesn't echo the new part title; 'pet changing rooms' -> 'pest'; the cue is now recalled, not introduced (The Little Monster comes first). -->
+
+<!-- 2026-12-08 ROUND 2, R1: open line closed ("nobody sold me this, I worked it out alone at thirteen"): granted in full; a homemade line is no truer, and is judged by the two questions, not by who wrote it. The "who is the Liar" account is cut here (home: the Introduction); the cartoon is one clause. "It's only in my head. No screen, no porn, so it's fine" joins the list of rooms down the hall (replacing "It's a story. It's only words"). Cut: "Christians say this Liar has already lost", the you/I note. ALSO: "It's a story. It's only words" restored beside the new line; "isn't yours" became "isn't worth obeying" so it no longer contradicts the homemade line. ALSO: the "Three of them" section (flesh, world, devil, and the capitals line) is cut to two sentences; The File on You restates flesh and world itself. Words: 963 -> 758. -->
