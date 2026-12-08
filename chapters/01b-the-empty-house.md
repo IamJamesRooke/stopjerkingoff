@@ -1,6 +1,6 @@
 # The Empty House {#the-empty-house}
 
-You've tried to throw out your Little Monster before. He's your own craving, the pest in the back room upstairs.
+You've tried to throw out your Little Monster before.
 
 Maybe it went like this. You got scared, or sick of yourself, and this time you meant it. You deleted the apps. You blocked the sites. If you pray, maybe you confessed it, and felt clean for the first time in months.
 
@@ -10,7 +10,7 @@ Three weeks went by. Then came one tired Tuesday, and by midnight you were back.
 
 So you told yourself, "I've quit before. It never lasts. I just don't have the willpower."
 
-The conclusion is wrong. Walk back through your own house, and you'll see what happened.
+The conclusion is wrong. Walk back through your own house.
 
 ## Why the Little Monster came back {-}
 
@@ -20,63 +20,47 @@ You swept the floors, but you never cleared out his room. Look at his door. His 
 
 ![](images/illustrations/empty-house-room-kept-for-him.png){.illustration width=80%}
 
-Why would a man keep a room ready for a pest? Because you stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed him, and you kept his room the way he liked it.
+Why would a man keep a room ready for a pest? Because you stopped the act and went on believing it gave you something. A comfort on a bad day. A way to get to sleep. So you missed him.
 
-The Little Monster doesn't plan anything. He doesn't have to. He never goes far. He sulks on the front step and bangs on the door, and he keeps banging. Sooner or later, you wanted the banging to stop more than you wanted him gone. So you let him in. It took a few hours, or a few days, or a few weeks. A room kept ready made it easy.
+The Little Monster doesn't plan anything. He sulks on the front step and bangs on the door, and he keeps banging. Sooner or later, you wanted the banging to stop more than you wanted him gone. So you let him in. A room kept ready made it easy.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-The night you opened the door, he banged louder than before, and there were more plates to carry. One night it's the endless scroll that always finds your weak spot. The next night it's old scenes playing again in your head. Or it's the ex you swore you'd never text again.
-
-No wonder it felt hopeless. No wonder you decided the fault was in you.
+The night you opened the door, he banged louder than before, and there were more plates to carry. No wonder it felt hopeless. No wonder you decided the fault was in you.
 
 ## Swept, and empty {-}
 
-That picture of a house is two thousand years old. You don't have to believe in spirits to follow it, and nobody's telling you one lives in you.
-
-It comes from a short story Jesus told. It's in Matthew, one of the Bible's four accounts of his life, and he told it to some religious teachers who had asked him for a sign. An evil spirit leaves a man, finds nowhere to rest, and goes back to its old house. The house has been swept clean and put in order, and nobody has moved in. So the spirit fetches seven others, each worse than itself, and they all move in. The man ends up worse off than before.
+That picture of a house is two thousand years old. It comes from a short story Jesus told, and you don't have to believe in spirits to follow it. An evil spirit leaves a man, finds nowhere to rest, and goes back to its old house. The house has been swept clean and put in order, and nobody has moved in. So the spirit fetches seven others, each worse than itself, and they all move in. The man ends up worse off than before.
 
 ![](images/illustrations/empty-house-seven-tough-spirits.png){.illustration width=80%}
 
-That's where the old story ends. Yours doesn't have to. Your house never had seven of anything. It has one pest, and a room you kept ready for him. The point is the one you've already lived: a house that's cleaned up and left waiting for its old guest gets him back.
+Your house never had seven of anything. It has one pest, and a room you kept ready for him. The point is the one you've already lived: a house cleaned up and left waiting for its old guest gets him back.
 
 ## It was never your willpower {-}
 
-Think what your will was up against. It wasn't the Little Monster. He's a pipsqueak the size of a house cat. He can't open a door, and he can't lay a finger on you.
+Think what your will was up against. It wasn't the Little Monster. He can't open a door, and he can't lay a finger on you. He has never once carried you up those stairs. You did the climbing, and you climbed because you believed he was paying rent.
 
-He has never once carried you up those stairs. All he can do is bang on the floor. You did the climbing, and you climbed because you believed he was paying rent.
-
-So add it up. What rent has he ever paid? You'll say he calms you down, that he makes a bad day easier to get through. And for a few minutes you are calmer. Look at where that calm comes from.
-
-He bangs until you bring his dinner up, and then he stops. That isn't rent. It's a payoff, the kind a bully collects for leaving you alone. Most of what it buys you is the end of his own noise.
-
-Picture who you're paying off. A whining little brat the size of a house cat, stamping his feet and wailing until the payment comes up the stairs. Every plate is another envelope of cash.
+And what rent did he ever pay? He bangs until you bring his dinner up, and then he stops. That isn't rent. It's a payoff, the kind a bully collects for leaving you alone.
 
 ![](images/illustrations/empty-house-protection-money.png){.illustration width=80%}
 
-And the quiet you keep buying was yours for free before he ever started.
-
 You don't need willpower to stay away from something you don't want.
 
-Open the fridge and smell milk that went sour three weeks ago. You don't stand there gritting your teeth. You don't count the days since your last glass. You pour it down the sink and forget it. No struggle at all, because you don't want it.
+Open the fridge and smell milk that went sour three weeks ago. You don't stand there gritting your teeth. You don't count the days since your last glass. You pour it down the sink and forget it.
 
-Willpower is what you reach for when part of you still wants the thing. And part of you did. Every time you quit, you believed you were giving something up: a comfort, a reward. So every day without it felt like a day of going without, and sooner or later your willpower ran out.
-
-That isn't weakness. It's the lie at work. You confess, resolve, fail, and do it all again. Confessing was never the mistake. You had plenty of will. You spent it holding yourself back from a thing you still believed was good.
+Willpower is what you reach for when part of you still wants the thing. And part of you did. Every time you quit, you believed you were giving something up, so every day without it felt like going without. That isn't weakness. It's the lie at work. You had plenty of will, and you spent it holding yourself back from a thing you still believed was good.
 
 ## Nothing to come back to {-}
 
-Now turn it around. A thing with no benefit at all is nothing to grit your teeth against. You don't need willpower. You need the truth, the way you only needed one sniff of that milk.
+Now turn it around. A thing with no benefit at all is nothing to grit your teeth against. You need the truth, the way you only needed one sniff of that milk.
 
-Force never freed you. The truth does. The Gospel of John is another account of Jesus's life. In it, Jesus told people who believed him, "You will know the truth, and the truth will make you free." A Christian will tell you that this truth is a person, Jesus. The plain half anyone can test: a lie seen for what it is loses its grip.
+In the Gospel of John, one of the Bible's accounts of his life, Jesus told people who believed him, "You will know the truth, and the truth will make you free." A Christian will tell you that this truth is a person, Jesus. The plain half anyone can test: a lie seen for what it is loses its grip.
 
-The lie goes out, and the truth takes its place: he never paid you one cent of rent. A man who sees that takes the name off the door. The mail goes back to the sender. The junk goes in a box. The cocoa goes down the sink, right after that milk. Then there's nothing for the pest to come back to.
+So the lie goes out: he never paid you one cent of rent. A man who sees that takes the name off the door. The mail goes back to the sender. The cocoa goes down the sink, right after that milk. Then there's nothing for the pest to come back to.
 
-A Christian will say more. A house isn't meant to stand empty, and the God who built it means to live in it, so a believer asks him in. And if a believer asked him in long ago and still fell, Christians say he didn't move out: grace is no reason to carry another plate, and it's the reason a man can stop carrying them without fear.
+A Christian will say more: a house isn't meant to stand empty, and the God who built it means to live in it. Anybody can see the plain half of that. A room left empty doesn't stay empty.
 
-Anybody can see the plain half of that. A room left empty doesn't stay empty.
-
-You don't have to clear his room tonight. Just walk past it and look. The name on the door. The cocoa on the nightstand. Then ask one question. You believed the pest paid rent. Where did you get that idea?
+You don't have to clear his room tonight. Just walk past it and look. Then ask one question. You believed the pest paid rent. Where did you get that idea?
 
 Not from the pest. He only bangs. The one who talks is out in the yard, under your window.
 
@@ -114,3 +98,5 @@ SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quote
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 9: the reader's own swept house (the room kept ready, the name on the door, the front step) now comes first, and the old story second, in half the words, introduced as where the picture comes from; "you don't have to believe in spirits" now stands before the story, not after (10 quit here, 14 confused). "A Christian will say more" is two sentences, with the plain half marked. Fix 24: "negotiating with a terrorist in a diaper" cut and "snot-nosed" replaced; the payoff is glossed as what a bully collects. Wording sheet 1: the few minutes of calm are granted, and "the only thing it buys" became "most of what it buys". Fix 25: "who had asked him for a sign" (Matthew 12:38). One thing to do tonight added at the end: walk past the room and look. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 6: bare 'no sacrifice at all' replaced (the man with no wife does lose a few good seconds; the sheet says so). -->
+
+<!-- 2026-12-08 ROUND 2, R1 (one picture per chapter): the room kept ready is the picture; the second picture (the bully's payoff, envelopes of cash) is cut with its drawing empty-house-protection-money.png. Sour milk stays, because it carries "no willpower". Scripture is down to the two that carry argument (the swept house, John 8:32); the believer-who-fell sentence is cut here. ALSO: the payoff beat James asked for on 2026-12-05 is kept in three sentences with its drawing; only the brat and the envelopes of cash are cut. No drawing removed from this file. ALSO: two small trims. Words: 1230 -> 880. -->

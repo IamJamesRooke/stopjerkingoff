@@ -10,61 +10,57 @@
 
 *Stopping broke me. I'd better check it still works.*
 
-A man who stops is often startled by his own body. It keeps right on being a man's body. Some of what it does will look, to a nervous man, like something has gone wrong. Nothing has.
+A man who stops is often startled by his own body. Some of what it does will look, to a nervous man, like something has gone wrong. Nothing has.
 
 ## Four things that are not a slip {-}
 
-**Ordinary desire.** You're a man, and that isn't going to stop. You'll still notice a beautiful woman, and your body will still stir. Noticing her isn't the problem. Holding the look is. What goes is the need, the nagging sense that something must be done about it. One man, a couple of months in, wrote that he still gets urges, and waves them away like flies.
+**Ordinary desire.** You'll still notice a beautiful woman, and your body will still stir. Noticing her isn't the problem. Holding the look is.
 
-**Morning erections.** Many mornings, depending on your age, you'll wake up hard, same as before. A flat spell may pause it for a while. It's plumbing, just how the body works. Doctors tie it to the cycles of sleep. An erection is not an instruction. Get up, and it goes.
+**Morning erections.** Many mornings you'll wake up hard, same as before. It's plumbing, tied to the cycles of sleep. An erection is not an instruction. Get up, and it goes.
 
-**Wet dreams.** Sooner or later you'll probably have one. You weren't there to make a decision, so it's not a slip. There's nothing to confess. Wash the sheets and get on with your day. Just don't lie awake afterward replaying the dream. That part you are awake for.
+**Wet dreams.** Sooner or later you'll probably have one. You weren't there to make a decision, so it's not a slip, and there's nothing to confess. Wash the sheets and get on with your day. Just don't lie awake replaying the dream. That part you are awake for.
 
-**A flat spell.** Some men find that desire switches off altogether for a while. It's not a slip, and men who've been through it say it passes. But there's a trap inside it, and the trap has sent men back.
+**A flat spell.** Some men find that desire switches off altogether for a while. It's not a slip. But there's a trap inside it, and the trap has sent men back.
 
 ## The trap in the flat spell {-}
 
-A man stops, and for the first days his desire is loud. Then it goes quiet. He stops waking up hard. A beautiful woman walks past, and nothing stirs. He feels as if something has switched off.
+A man stops, and for the first days his desire is loud. Then it goes quiet. He stops waking up hard. A beautiful woman walks past, and nothing stirs. He doesn't know this is common. He thinks, "Stopping broke me. Better check." That line is the Liar's, thrown from the yard.
 
-He doesn't know this is common. He thinks, "Stopping broke me. Better check." That line is the Liar's, thrown from the yard. It promises a payoff: one check, and he can relax.
+One night he checks, just to be sure everything still works. It works. And that ends his freedom for a long time. One plate didn't wipe out his No. But the Little Monster has been fed, and the man comes away sure that stopping is dangerous, so he keeps carrying the plate. If you've already checked, stop there. You haven't lost your No.
 
-![](images/illustrations/body-he-thinks-it-broke-him.png){.illustration width=80%}
-
-The man gets scared. One night he decides to check, just to be sure everything still works. His body works. And that ends his freedom for a long time. Not because one plate wiped out his No. The Little Monster has been fed, and the man comes away sure that stopping is dangerous. A man who believes that keeps carrying the plate. If you've already checked, stop there. You haven't lost your No.
-
-Watch what the Liar just did. For years he told the man he wanted it too much to stop. Now he says the man doesn't want it enough, and had better do something about it. A liar doesn't need his story to stay straight. He only needs the pest fed.
-
-The check can't even tell the man anything. If his body answers, the Liar says, "Good. And now that you've started, why stop?" If it doesn't, the man panics and goes hunting for something stronger. The Little Monster gets fed either way.
+The check can't even tell him anything. If his body answers, the Liar says, "Good. And now that you've started, why stop?" If it doesn't, he panics and goes hunting for something stronger. The pest gets fed either way.
 
 ![](images/illustrations/liar-says-better-check.png){.illustration width=80%}
 
-That isn't a check. It's the habit in a lab coat.
+That isn't a check. It's the habit in a lab coat. For years the Liar said you wanted it too much to stop. Now he says you don't want it enough. He doesn't need his story straight. He only needs the pest fed.
+
+## "Better hooked and alive" {-}
+
+For some men the flat spell is wider than the body. No desire, no spark, no interest in anything. The Liar has a line for that too. "This gray is what's left of you without it. Better hooked and alive."
+
+The gray is not what's left of you. You weren't alive on the plate. You were quieted, a few minutes at a time. One plate won't bring the color back. It only starts the itch again, and then you have the gray and the itch.
 
 ## A real check {-}
 
-There is a real check, and it wears a real lab coat. If low desire or erection trouble lasts more than a few weeks, or just worries you, see a doctor. Searching your symptoms at two in the morning isn't a check. Trouble that lasts can be an early warning about your heart or your blood sugar, at any age.
+There is a real check. If low desire or erection trouble lasts more than a few weeks, or just worries you, see a doctor. Trouble that lasts can be an early warning about your heart or your blood sugar, at any age. If you feel low or gray most of the day for more than two weeks, that's not the Little Monster. See a doctor about that too. It can be treated.
 
-And if you feel low most of the day for more than two weeks, that's not the Little Monster. See a doctor about that too. It can be treated.
+Maybe you want to check at home so you'll have an answer ready for him. He doesn't need one. Tell him you've stopped, how long ago, and what your mornings are like. He has his own ways to check, and they're better than yours.
 
 ## What's really happening {-}
 
-Doctors haven't studied the flat spell well, so take this as a guess and no more. After years of more stimulation than any man was built for, the body turned its own dial down. Take the flood away, and the dial comes back up in its own time. Men who've been through it say it does. Nobody can give you a date.
-
-So the flat spell looks like repair. A man in bed with the flu doesn't run a marathon to prove his legs still work. He rests, and he gets well.
+Doctors haven't studied the flat spell well, so this is a guess. After years of more stimulation than any man was built for, the body turned its own dial down, and it comes back up in its own time. Nothing here hangs on the guess. Whatever the cause, a plate can't mend it, and a doctor can look at it. A man in bed with the flu doesn't run a marathon to prove his legs still work. He rests, and he gets well.
 
 ![](images/illustrations/body-flu-no-marathon.png){.illustration width=80%}
 
-So don't test. Not with a screen, an old scene in your head, or your hand. Not "just to check". Leave your body alone, and it'll announce its own return, often on some ordinary morning, with no help from you.
+So don't test. Not with a screen, a film in your head, or your hand. Leave your body alone, and it'll announce its own return, often on some ordinary morning.
 
 ## The night it fails with her {-}
 
-If you're married, the flat spell may show up in bed with your wife. Your body is slow, or it quits halfway. The Liar is ready. "Better go and test it alone." A test alone, with a screen, tells you nothing about a bed with her in it. It's the same plate.
+If you're married, the flat spell may show up in bed with your wife. Your body is slow, or it quits halfway. The Liar is ready. "Better go and test it alone." A test alone tells you nothing about a bed with her in it.
 
-That night, say one plain thing. "This isn't you. My body is slow right now, and that's mine to sort out." Say it out loud, because the worst part for her is thinking it's her fault. If she knows about the habit, tell her that's where the slowness comes from. Then stay. Hold her, and let that be the whole night. Don't reach for an old scene in your head to get things going. That's the habit, carried into her bed.
+Say one plain thing. "This isn't you. My body is slow right now, and that's mine to sort out." Say it out loud, because the worst part for her is thinking it's her fault. Then stay. Hold her, and let that be the whole night. Don't run a film in your head to get things going. That's the habit, carried into her bed.
 
-Nothing failed that night, because the night wasn't a test. The slowness looks like the same repair. Don't pull away from her while it mends. She isn't the habit.
-
-One more thing. The internet promises that holding back will make you as strong as a bull. Don't count on it. If you feel better for stopping, as many men say they do, enjoy it as a bonus. You stopped to be free.
+Nothing failed that night, because the night wasn't a test. Don't pull away from her while it mends.
 
 That's your body, and none of it is a slip. But what if you do slip?
 
@@ -101,3 +97,5 @@ That's your body, and none of it is a slip. But what if you do slip?
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 17, 25. "A real check" (the doctor) now comes before the guess; "often in a week or two" cut (Audit B row 51: read as a medical forecast) and replaced by "men who've been through it say"; "especially after forty" cut (Audit B row 2: it points the wrong way). New section, The night it fails with her: one thing to say and one thing to do, and why testing alone tells him nothing (finding: "I'll have to test it"). The forum line about flies is now a paraphrase (Audit B row 49, unverifiable). -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 1: the voice test no longer hangs on the word 'you' ('That "you" is the Liar' -> the payoff question, as The Voice Under the Window teaches it). Item 3: 'his pet' -> 'the pest'. -->
+
+<!-- 2026-12-08 ROUND 2 (R6; James: "every lie addressed, forget my ego, get them to finish"): cut about 12%. NEW 'Better hooked and alive' answers the gray-day line (you were quieted, not alive; a plate adds the itch to the gray; past two weeks, a doctor). 'A real check' adds: the doctor needs no home test. The guess is kept as a guess and nothing hangs on it. Cut: the flies quote, the bull paragraph, drawing body-he-thinks-it-broke-him.png. -->

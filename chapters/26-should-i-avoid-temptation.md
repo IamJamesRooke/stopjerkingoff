@@ -12,71 +12,55 @@ What keeps a man in the trap is fear of life outside it.
 
 ## Tonight {-}
 
-That fear is mostly panic. It comes when the evening stretches ahead with nobody in it. It's strongest right before the step, before you've even stopped. Nothing is banging yet. You're only afraid it will.
+That fear is mostly panic. It's strongest right before the step, before you've even stopped. Nothing is banging yet. You're only afraid it will.
 
-It's what a boy feels on his first diving board. The board is two feet above the water. From up there it looks like ten. Every instinct tells him it's a long way down.
-
-He isn't afraid of the water. He's afraid of the step.
-
-Your step is one word, No, said out loud at the final step.
-
-One step, and the boy comes up laughing.
+It's what a boy feels on his first diving board. The board is two feet above the water. From up there it looks like ten.
 
 ![](images/illustrations/temptation-diving-board.png){.illustration width=80%}
 
-Plenty of men have jumped before you. The water's deep enough.
+He isn't afraid of the water. He's afraid of the step.
+
+Your step is one word, No, said out loud at the final step. One step, and the boy comes up laughing.
 
 ## No way back {-}
 
-Fear wants insurance: a way back, and something to hold in the meantime. The Liar sells both. "Keep a way back, just in case. You'll need something to hold." Buy neither.
+Fear wants insurance: a way back, and something to hold in the meantime. The Liar sells both. Buy neither.
 
 ![](images/illustrations/liar-says-keep-a-way-back.png){.illustration width=80%}
 
 Some men stop but keep a way back. The saved folder labeled "taxes". The account they still follow "for the workouts". A private rule that says, "If it gets really bad, I'm allowed one."
 
-They think a way back makes them braver. It does the reverse. Every time the Little Monster bangs, you glance at your way back. When a bad moment comes, going back costs nothing, because the excuse was written in advance.
+They think a way back makes them braver. It does the reverse. Every time the Little Monster bangs, they glance at it. When a bad moment comes, going back costs nothing, because the excuse was written in advance. A man with no way back has nothing to bargain with, and the urge passes.
 
-A man with no way back has nothing to bargain with, and the urge passes.
-
-So what's the way back for? If you still want one, some lie is still standing.
+If you still want a way back, some lie is still standing.
 
 ## No substitute {-}
 
-When a man stops, he looks around for something to put in the gap.
+When a man stops, he looks around for something to put in the gap. Mostly he finds another version of what he left: the scroll, the dating app kept "just to look", the film in his head. Each is the same dinner on another plate. Or he eats all evening. Or he drinks, and a man with three beers in him will believe almost anything the Liar says.
 
-Mostly he finds another version of what he left. The scroll. The dating app kept "just to look". The film in his head. None of these is anything new. Each is the same dinner on another plate.
-
-Or he eats. The restless feeling is a lot like hunger. But a man who eats all evening ends up full, sick and bored, and that's exactly where the Liar finds him.
-
-Or he drinks. Drink is the one substitute that also opens the door. A man with three beers in him will believe almost anything the Liar says.
-
-Use none of them. Not one.
+Use none of them.
 
 ![](images/illustrations/harder-use-none-of-them.png){.illustration width=80%}
 
-A substitute doesn't make stopping easier. It makes it harder. Reach for one, and you've agreed to something false: "There's a hole here, and I need to stuff it."
+A substitute is what you reach for when he bangs, to quiet him. Reach for one, and you've agreed that the habit was filling a hole, and now something else has to. It never filled anything.
 
-A swept house left empty doesn't stay empty, so don't leave yours to chance. Fill it on purpose, with people, work and long evenings, and none of them is another plate. The habit made the gap. It never filled it.
+Filling your evenings is a different thing. It's what you do with the evening whether he bangs or not. The empty evening is real. The hole that only the habit could fill is the lie. So fill the house on purpose, with people and work. None of it is there to quiet him.
 
 ## The phone in the kitchen {-}
 
 "Should I get the phone out of my bedroom? Or is that running scared?"
 
-There are two opposite mistakes.
+There are two opposite mistakes. One man bans the internet, avoids the beach, and lives as if every woman were a danger. The other takes the dare, with the phone propped on his chest in bed.
 
-The first is the man who bans the internet, avoids the beach, and lives as if every woman were a danger. Every rule tells him the same thing: "I'm in terrible danger, and I've given up a great deal." That's gritting your teeth, with a fence around it.
-
-The second is the dare, the phone propped on his chest in bed.
-
-Between the two sits common sense. Common sense isn't the step, though. The No is the step. This is only housekeeping, and it starts the day you say it. Charge the phone in the kitchen. You're not afraid of it. A man half asleep at two in the morning decides badly, and the nightstand is just a stupid place for it.
+Between the two sits common sense. It isn't the step. The No is the step. This is only housekeeping, and it starts the day you say it.
 
 ![](images/illustrations/temptation-phone-in-the-kitchen.png){.illustration width=80%}
 
-Maybe your phone is your job, and it has to stay on all night. Then the phone stays, and the rest goes. At night it sits across the room with the sound on, where you have to get up to reach it.
+Charge the phone in the kitchen. You're not afraid of it. A man half asleep at two in the morning decides badly, and the nightstand is just a stupid place for it. If the phone is your job, or your bed is a truck cab or a barracks cot, the rule shrinks to arm's length. It sleeps across the room, on the dash or in the locker, anywhere your hand can't find it in the dark.
 
-Maybe your bed is a truck cab, a bunk or a barracks cot, and there's no kitchen. Then the rule shrinks to arm's length. The phone sleeps on the dash or in the locker, anywhere your hand can't find it in the dark. The kitchen was never the point. A half-asleep man just shouldn't be holding it.
+The same day, unfollow the accounts you followed for one reason. Cancel the subscriptions. Delete the folder, and the numbers you kept for the same reason.
 
-The same day, unfollow the accounts you followed for one reason. Cancel the subscriptions. Delete the folder, and the numbers you kept for the same reason. If you're married and your wife asks to see your phone whenever she likes, hand it over gladly. That's honesty, not a fence.
+Maybe the app is your work, or it's where every friend you have talks. Then the app stays, and the pest's corner of it goes. Mute or unfollow those accounts. Keep work on its own account, and do it at a desk in daylight. At night the app comes off the phone. "I'll just be careful" isn't housekeeping. It's a way back.
 
 Beyond that, you don't need to rearrange your life.
 
@@ -84,15 +68,11 @@ Beyond that, you don't need to rearrange your life.
 
 ## Then go live {-}
 
-Once you've said your No, don't hide at home for the first weeks. What sent you back to your room in the past was mostly an empty evening. So go out. Go to the wedding, the party, the game, with a friend if you can. Talk to people, women included, and look them in the eye.
+Once you've said your No, don't hide at home. What sent you back to your room in the past was mostly an empty evening. So go out. Go to the wedding, the party, the game. Talk to people, women included, and look them in the eye.
 
-While you're out, you may notice something new. You can talk to a woman, enjoy the talk, and go home with a clear head.
+Some nights you'll come home lonelier than you left. That ache is the real hunger, the one for people, and one evening doesn't feed it. Go again next week.
 
-Some nights won't go like that. You'll go out, ache at everybody else's company, and come home lonelier than you left. The Liar will be waiting. *The screen never did that to you.* It did worse. It covered the ache, and kept you in the room where the ache grows. What you felt on the drive home was the real hunger, the one for people, and one evening doesn't feed it. Go again next week.
-
-If you've got nobody to go with, message one person today, and pick one place where the same people turn up every week: a class, a team, a church, a crew of volunteers. Then go back the second week. Company gets built by turning up at the same place, not by one good night.
-
-Paul, one of the first Christian leaders, wrote to Timothy, a young pastor he had trained, and gave two orders in one breath. Run from the lusts that pull at a young man. Chase what's good, alongside others who want the same. Both orders are good sense for anyone. Run from the one thing, and run after the rest.
+Maybe you can't go out. You're seventeen, or housebound, or you work nights, and your world is one room and one phone. The room and the phone aren't the habit. The same phone holds people. Call the same person on the same evening every week, and that's your place to turn up. The rest of a full evening can be built inside one room: something you're making, something you're learning, somebody you're writing to.
 
 So go after the good things. A trail. A workbench. A long supper with friends. That isn't a substitute. It's your life, handed back.
 
@@ -139,3 +119,5 @@ The step takes one second. The water's fine.
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 16. Added: the man whose phone is his job and the man whose bed is a cab, a bunk or a barracks cot (what stays, what goes, where the phone sleeps); drink named as the one substitute that also opens the door. 'You'll find you don't need anything from any woman in the room' softened to 'you may notice'. New: the night going out makes it worse (Liar line 24), and one first step for the man with nobody to go with. 'the final step' lower-case. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul glossed on first appearance. Item 7: first step for the man with nobody in the book's one wording. -->
+
+<!-- 2026-12-08 ROUND 2 (R5; James: "EVERY lie addressed... finish the book, say no and mean it"): Trimmed about a fifth (Paul to Timothy, the lonely drive home and the man with nobody, whose home is The Lonely Room, eating and drinking folded into one paragraph). New: substitute versus filling the evening told apart (what you reach for when he bangs versus what you do whether he bangs or not); the man who needs the app (mute the accounts, separate work account, desk in daylight, off the phone at night; 'I'll just be careful' is a way back); the boy, the housebound man and the night worker (one room, one phone, a weekly call as the weekly place). -->

@@ -1,82 +1,54 @@
 # But I'm Going to Marry Her {#but-im-going-to-marry-her}
 
-<!-- 2026-12-06 five-star run: Round 1. The photograph: 'She did nothing wrong here' (could be clipped as approving it) now 'Don't make this about her. Look at what he did with it.'; 'material' now 'only something to use'; 'chew up' now 'uses', with a stranger on a feed (widening). One 'signed it' cut (four in the batch). The car line now holds up ('does the same thing on the test drive as it will next year'). 'Is the way out worth keeping?' given one owner; 'leave cheap' plain. 'Speech about sin' now 'right and wrong'. 'You haven't ruined anything' gets 'a wrong turn can be undone'. 'Bring the wedding forward' and 'within a month' now 'small and soon, once you're sure of her'. 'Nothing about the bed has changed' now says the answer stays the same. Drawings 'test drive fogged windshield' and 'test drive the long drive' cut. No verse added: Hebrews 13:4 could not be checked against the WEB here. -->
-
-<!-- 2026-12-06 five-star run: Round 2. Grace named for the man who already shares a bed ('If you pray, ask God to forgive it. Forgiveness is a gift, already paid for.'), with a plain line for the man who doesn't. 'Sort out what's hers from what's lust's' now 'pull apart what comes from her and what comes from lust'; 'sort it out later' now 'deal with it later'. -->
-
-<!-- 2026-12-06 five-star run: Round 3 (final). 'What the months are for' opens on 'She's about to trust one man' (R1, R7: the lecture-like opener cut); 'move the wedding up' now 'marry sooner' (R9). -->
-
 *This is different. I love her. And nobody buys a car without a test drive.*
 
 Not engaged? Stay for the photograph. Every man has one like it in his phone or his head.
 
 ![](images/illustrations/liar-says-test-drive.png){.illustration width=80%}
 
-There's a man you may recognize. He doesn't chase women, and he's never paid for one. He's found the right woman, and he's thinking about a ring.
+A man has found the right woman, and he's thinking about a ring. One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks an honest question. "Was that lust? She's the woman I'm going to marry."
 
-One afternoon she sends him a photograph meant for his eyes alone. He does with it what he's done with a thousand other pictures. Afterward, staring at the wall, he asks himself an honest question. "Was that lust? She's the woman I'm going to marry."
-
-That's his "at least": at least I love her.
-
-Don't make this about her. Make it about what he did with the picture. He took it into a room alone, used it for ten minutes, and felt empty afterward. It was the old habit, with her face on it. He carried the plate up the stairs to the Little Monster, and the banging stopped. For those ten minutes the woman he loves was only something to use.
-
-The habit doesn't care who she is. It uses a stranger on a feed and your future wife the same way.
+Don't make this about her. She sent it gladly, as a gift, and the gift was meant for him. The pest got it. He took her picture into a room alone, used it for ten minutes, and felt empty afterward. For those ten minutes the woman he loves was something to use. The habit uses a stranger on a feed and a future wife the same way.
 
 ![](images/illustrations/marry-her-the-phone-passed-on.png){.illustration width=80%}
 
-## "The ring will fix it" {-}
+Turning down the next one is no insult, if he tells her the truth. "I love that you sent it. I used it the way I've used a thousand pictures, and you're not a picture to me."
 
-Under "I love her" sits a second line, and the Liar likes it even better. *Once the ring is on, my wife will take care of all this.*
-
-Ask the married men. The pest doesn't read wedding invitations. He bangs when you're bored, when you're tired, and when she's away. A man who carries plates up the stairs before the wedding carries them after it, with a wife asleep down the hall.
-
-And think what that line makes of her. It gives her a job before she's said her vows: keep the pest fed. No woman can do that job, and no woman should be handed it.
+*Once the ring is on, she'll take care of all this.* Ask the married men. The pest doesn't read wedding invitations, and no woman should be handed the job of keeping him fed.
 
 ## "We're as good as married" {-}
 
-The photograph is half of it. The other half is the bed.
+Listen to the words. Everything that makes a marriage is in the part he hasn't done yet: the promise, made in public, so that breaking it costs him.
 
-"We're as good as married," he says. Listen to the words. Everything that makes a marriage is in the part he hasn't done yet. It's the promise, made in public, so that breaking it costs him.
+A believer may answer that in the Bible an engaged couple was already bound. They were. A betrothal then was a contract, and it took a divorce to end one. Joseph and Mary still didn't share a bed until after the wedding. An engagement now can be ended with a phone call. The costly promise hasn't been made yet.
 
-Be fair to him. He can name one good thing these nights give him, and he names her. But her warmth is hers. Being known is hers. Every bit of it is still there on the far side of a wedding.
-
-What does skipping the promise add? Two things, and neither one is her. The Little Monster goes quiet, and he keeps a way out.
-
-Does he want that way out? Then he isn't sure of her yet, and that's worth finding out, gently and soon. If he doesn't, he's named no benefit at all. He's only named her, and nobody's asking him to give her up.
-
-You may already share a bed with the woman you love. You haven't ruined anything. A wrong turn can be undone. Forgiveness is a gift. Any man who's been forgiven by someone he hurt knows that kind of gift is real.
+Ask him what these nights give him, and he names her. But her warmth is hers, and all of it is still there on the far side of a wedding. Skipping the promise adds two things. The Little Monster goes quiet, and he keeps a way out. If he wants that way out, he isn't sure of her yet, and that's worth finding out. If he doesn't, he's named no benefit at all. He's only named her, and nobody's asking him to give her up.
 
 ## She isn't a car {-}
 
-"But how can I marry a woman I've never slept with?" A test drive is the spin around the block a man takes before he pays for a car.
-
-Who never gets tested in that picture? You. Turn it around. Suppose she tried you out for a few months and gave her verdict: not bad, but she'll keep looking. Want to be the car?
+Who never gets tested in that picture? You. Suppose she tried you out for a few months and gave her verdict: not bad, but she'll keep looking. Want to be the car?
 
 ![](images/illustrations/test-drive-the-car.png){.illustration width=80%}
 
-The fear under it is fair, though. What if the two of you don't fit? What if one of you has a problem a doctor should see? Those things happen, and they hurt.
+The fear under it is fair. What if the two of you don't fit? A first night won't tell you. It's mostly nerves. What tells you about year ten is whether the two of you can talk about hard things in daylight.
 
-But a first night doesn't find them out. A first night is mostly nerves. What tells you about year ten is whether the two of you can talk about hard things in daylight. So talk now, about what you each hope for and what you're afraid of. If either of you has a worry about your body, see a doctor before the wedding. A trouble you can talk about can be worked on. A trouble you can't talk about, no number of nights will fix.
+## "She'll think I've gone off her" {-}
 
-## Telling her {-}
+*Tell her I want to wait, and she'll think I've gone religious, and she'll leave. I'd lose the very woman I'm doing it for.*
 
-She's about to trust one man with the rest of her life. There'll be a year when she's sick in bed, or eight months pregnant, or three thousand miles away. That year she'll need a man whose desire for her doesn't turn into a demand. You can show her now that she's getting one.
+That's where this book stands. What you do about it is yours and hers to settle. If you tell her, don't hand her a rule. Hand her your reason. "I want you more than I can say. I've used sex like a drug for years, and I don't want to use you. I want to promise first." Plenty of women hear that as the opposite of a man going off them.
 
-![](images/illustrations/marry-her-the-sick-year.png){.illustration width=80%}
-
-So tell her, in daylight, not at bedtime. The Liar has a line ready. *She'll think you've gone religious, and she'll leave.* Then don't hand her a rule. Hand her your reason. Something close to this: "I want you more than I can say. I've used sex like a drug for years, and I don't want to use you. I want to promise first."
-
-She may laugh. She may be hurt, and hear it as a no to her. She may be angry that you changed the terms, and she'd be right that you did. Say so. Then say the other half. You don't want her less, and you're not leaving.
-
-Give her time. You can marry sooner, with ten guests and a cake. Or the bed can wait for the wedding, not as a vow, but because you've seen what it was giving you. She may not want a wedding yet. That's hers to say. She may even go. That would hurt, and this book won't tell you it can't happen.
-
-Don't preach, and don't make her the problem. Just don't marry her to get the bed. Marry her because you'd stay when it got hard.
+She may be hurt, or angry that you changed the terms. She may even go, and that would hurt. But if "I want to promise first" is what ends it, you've learned before the wedding what you'd otherwise have learned after it.
 
 Whatever she answers, you still decide what you carry up those stairs.
 
 That man has a woman in sight. The next one has none, and the Liar tells him he never will.
 
-![](images/illustrations/marry-her-small-wedding.png){.illustration width=80%}
+<!-- 2026-12-06 five-star run: Round 1. The photograph: 'She did nothing wrong here' (could be clipped as approving it) now 'Don't make this about her. Look at what he did with it.'; 'material' now 'only something to use'; 'chew up' now 'uses', with a stranger on a feed (widening). One 'signed it' cut (four in the batch). The car line now holds up ('does the same thing on the test drive as it will next year'). 'Is the way out worth keeping?' given one owner; 'leave cheap' plain. 'Speech about sin' now 'right and wrong'. 'You haven't ruined anything' gets 'a wrong turn can be undone'. 'Bring the wedding forward' and 'within a month' now 'small and soon, once you're sure of her'. 'Nothing about the bed has changed' now says the answer stays the same. Drawings 'test drive fogged windshield' and 'test drive the long drive' cut. No verse added: Hebrews 13:4 could not be checked against the WEB here. -->
+
+<!-- 2026-12-06 five-star run: Round 2. Grace named for the man who already shares a bed ('If you pray, ask God to forgive it. Forgiveness is a gift, already paid for.'), with a plain line for the man who doesn't. 'Sort out what's hers from what's lust's' now 'pull apart what comes from her and what comes from lust'; 'sort it out later' now 'deal with it later'. -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). 'What the months are for' opens on 'She's about to trust one man' (R1, R7: the lecture-like opener cut); 'move the wedding up' now 'marry sooner' (R9). -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'This is different. I love her. And nobody buys a car without a test drive.' Merges But I'm Going to Marry Her and The Test Drive. The studies shrink to a line. Parked: who sent or asked for the picture; 'What you compare her to'; the Driscoll line; the 2023 studies in detail; 'No woman will wait', 'How to say it' and 'A smaller field' (parked whole; the divorce-law and dating-field material stays parked by James's call of 12-01). Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -153,3 +125,5 @@ That man has a woman in sight. The next one has none, and the Liar tells him he 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): Fix 19. Re-led and rebuilt: the old material is cut by about half (some 1,030 words to 520) and about 450 new words answer what readers and the Liar found missing; the chapter ends near 1,000. One line up top keeps the man who isn't engaged; the photograph leads. New section "The ring will fix it" (the lie under the lie: a wedding doesn't put the pest out, and it hands her a job no woman can do). 'What the bed gives him' folded into 'as good as married'. 'She isn't a car' cut to one passage: tire-kicking, the salesman's desk, 'fogs the windshield' and the twenty-year couple are out; 'test drive' glossed; the real fears (mismatch, a medical problem) granted and answered with talk and a doctor. 'What the months are for' and 'If you already share a bed' merged as 'Telling her', with the answer to "she'll think I've gone religious" and the honest 'she may even go'. Fixes 19, 24; FINDINGS lie 'after the wedding this fixes itself'. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): S3: now follows She Never Wants Me. Join: new last paragraph hands to The Screen Is My Share. -->
+
+<!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 33% while closing three open lines: her photo was a gift (meant for him, the pest got it; what he says about the next one); betrothal in the Bible (a contract that took a divorce to end, and Joseph and Mary still waited; an engagement ends with a phone call); 'she'll leave' (if a promise first is what ends it, he learns before the wedding what he'd have learned after). Instruction to the engaged man about his bed cut (marry sooner, ten guests and a cake, see a doctor, the sick year). Drawings removed: marry-her-the-sick-year, marry-her-small-wedding. -->

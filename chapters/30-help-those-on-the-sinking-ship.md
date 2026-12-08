@@ -12,49 +12,27 @@
 
 *If that's freedom, pass me my phone.*
 
-One more picture. The trap is a ship, sitting low in the water, and you're off it. Even if you slipped and stood back up, you're still off it. Before you walk up the beach, turn around and see who's still aboard.
+One more picture. The trap is a ship, sitting low in the water, and you're off it. Even if you slipped and stood back up, you're still off it. Before you walk up the beach, turn around. Your brother may be aboard. So may men you work with, even your son. Every one of them tells himself it's fine.
 
 ![](images/illustrations/ship-men-still-aboard.png){.illustration width=80%}
 
-Your brother may be on it. So may men you work with, guys at your gym, even your son. Every man aboard tells himself it's fine. From the shore you can see what none of them can. It's going down slowly.
-
 Few things keep men aboard like the man who quit on willpower alone. He's tense and tired, counting his days, short with his wife, and he tells anyone who'll listen how hard it is. The men on the ship take one look at him and think, "If that's freedom, pass me my phone."
 
-The Liar couldn't buy a better ad for the habit. Don't blame the man. He was handed the wrong method. His misery shows what gritting your teeth costs. It shows nothing about freedom.
-
-Maybe your own first weeks are rough, and you think you see yourself in him. You're not him. He believes he gave up a treasure, and he keeps its room ready, so his ache has no end. You gave up nothing. What you hear is a hungry pest outside the door, and that noise dies down. A rough week after your No is weather. It isn't proof the habit had something.
-
-You can be a better ad for the shore.
-
-## Take away the fear {-}
-
-Remember what kept you aboard. It wasn't love of the ship. It was fear of the long nights, and of failing one more time. Shouting from the beach only adds to it.
-
-So tell him what the shore is like. It can start small. A guy at the gym says, "You look different." You say, "I am. Want to know why?"
-
-Tell him only what's true for you. Maybe it's waking up with a clear head and no dread in your stomach. Maybe it's looking a woman in the face with nothing to hide. If some days are still rough, say that too. He'll trust the rest.
-
-Then tell him the one thing he won't believe. He's not alone. Many men on the ship think they're the only one aboard.
-
-Then hand him this book.
-
-## Don't look down on him {-}
-
-The man who grits his teeth is often the harshest judge of the men still aboard. He's shaky, and a shaky man attacks. You've got nothing to defend. If a voice asks, "Who are you to talk?", that's the Liar. Go anyway.
-
-![](images/illustrations/liar-says-who-are-you-to-talk.png){.illustration width=80%}
-
-Paul, one of the first Christian leaders, wrote about a man caught in some fault. The people around him were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper never stands so high that he can't land beside the man he's helping.
-
-So don't lead with the verdict. Don't call a married man a cheat. Don't tell a teenager he's filthy. Both already say worse to themselves, every time the screen goes dark. And don't just build him a fence. Taking a phone away leaves the wanting right where it was. Give him what you've got now, an explanation: "I was caught in that for years. Here's how it works. Here's the way out."
+Maybe that's you this week: tense, tired, short with your wife. The Liar says it straight to you. "You're the miserable quitter. This isn't freedom. Pass the phone." You're not him. He believes he gave up a treasure, and he keeps its room ready, so his ache has no end. You gave up nothing. What you hear is a hungry pest outside the door, and that noise dies down. A rough week after your No is weather. The phone wouldn't mend it. You'd have the same week, with the pest back inside.
 
 ## Go back for one {-}
 
-The Bible tells of the night Jesus was arrested. His friend Peter said three times that he didn't know him. Jesus saw it coming. He told Peter he had prayed for him, and told him ahead of time what to do afterward. "You, when once you have turned again, establish your brothers." Establish means make them steady again.
+Remember what kept you aboard. It wasn't love of the ship. It was fear of the long nights, and of failing one more time. So don't shout from the beach, and don't lead with a verdict. He already says worse to himself, every time the screen goes dark.
 
-A rescued man is the best one to pull out the next.
+Tell him what the shore is like, and only what's true for you. If some days are still rough, say that too. He'll trust the rest. Tell him the one thing he won't believe: he isn't the only one aboard. Then hand him this book.
 
-You're off the ship. Go back for one man.
+If a voice asks, "Who are you to talk?", that's the Liar. Go anyway.
+
+![](images/illustrations/liar-says-who-are-you-to-talk.png){.illustration width=80%}
+
+The Bible tells of the night Jesus was arrested. His friend Peter said three times that he didn't know him. Jesus saw it coming, and told Peter ahead of time what to do afterward. "You, when once you have turned again, establish your brothers." Establish means make them steady again.
+
+A rescued man is the best one to pull out the next. You're off the ship. Go back for one man.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART NINE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'If that's freedom, pass me my phone.' Trimmed. No day counts. Parked: the epigraph (quoted in place), the mission-trip man, the site link in running text. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -94,3 +72,5 @@ You're off the ship. Go back for one man.
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 21 and S9. Cut from about 790 to about 670 words: the app/feed/back-room recap, the second portrait of the gritted-teeth quitter, and the whole 'Fences don't free anybody' section (its point is now two sentences under 'Don't look down on him'; the father's version lives in 'To parents'). Added the paragraph for the man whose own first weeks are rough (FINDINGS 4C: 'I'm the miserable quitter he described'): he is not the willpower quitter, and a rough week is not proof the habit had something. The Liar named as the one who gains from the quitter's misery. Paul glossed in place; Peter told without 'as Luke's Gospel tells it'. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss. -->
+
+<!-- 2026-12-08 ROUND 2 (R6; James: "every lie addressed, forget my ego, get them to finish"): halved (low pull). Three sections folded into two; Paul's 'restore such a one' and the gym exchange cut; Peter kept. 'You're not him' now speaks straight to the man who is tense, tired and short with his wife, and says what the phone would give him. -->

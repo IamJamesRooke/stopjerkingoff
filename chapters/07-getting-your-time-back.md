@@ -1,11 +1,5 @@
 # Ten Minutes {#ten-minutes}
 
-<!-- 2026-12-06 five-star run: Round 1. Little Monster line added after the four costs ('only bangs for a minute... carrying the plate'). Hunt bullet widened (swipe, scroll). 'If you get ten' made clear. One total cut from the math. Scale paragraph and drawing cut, and the drawer drawing cut (four drawings was too many). Heading 'The month' now 'Buying it back'. Pawned-watch logic repaired, Ephesians 5:16 phrase now carries its WEB reason 'because the days are evil'. The forum quote stays: it is sourced below (YBOP). -->
-
-<!-- 2026-12-06 five-star run: Round 2. Time units made consistent ('bangs until he's fed'; 'pawning whole evenings and getting a few seconds back for each'). Reader puts his own number on the list before 'thirty minutes'. 'Every man with a drawer' now 'Any man'. -->
-
-<!-- 2026-12-06 five-star run: Round 3 (final). 'Nobody can hand back the years' now 'No clock can...', with God making up lost years (Joel 2:25, paraphrased, not quoted) and 'Either way' for the skeptic. -->
-
 *It's ten minutes.*
 
 Is it? The Liar wants the act to look small, so you never count the rest.
@@ -16,56 +10,54 @@ This cost needs no doctor, no pastor and no argument about sin. It needs a clock
 
 ## It was never ten minutes {-}
 
-The act is the smallest part of it. Count the rest.
+The act is the smallest part. Count the rest.
 
-- **The hunt.** Tab after tab, swipe after swipe, scroll after scroll, searching for the one that will do. If the screen is gone, the hunt has only moved. Now it's a slow dig through your memory for a scene that still works.
+- **The hunt.** Tab after tab, swipe after swipe, searching for the one that will do. If the screen is gone, the hunt has only moved. Now it's a slow dig through your memory for a scene that still works.
 - **The slump.** The half hour afterward, when you lie there like a coat dropped on the floor. Sometimes it's the whole gray evening.
 - **The night and the morning.** Eleven o'clock turns into one. The next morning is gone before it starts.
 - **The hours in your head.** No clock catches these. They're the minutes at your desk, at dinner and on the train when you're already planning tonight.
 
-The Little Monster upstairs only bangs until he's fed. You're the one who does all the work.
-
-You shop for his dinner. You cook it. You carry the plate up the stairs. You stand there while he wolfs it down. Then you carry the dirty plate back down and wash the dishes, and you're too worn out to do anything else.
-
-His meal is the fastest part of the night. It's the cooking before and the dishes after that eat your evening, and they keep you from your mission and from everything better you could be doing.
+The Little Monster only bangs until he's fed. You shop for his dinner, cook it, carry it up and wash the dishes after. His meal is the fastest part of the night.
 
 ![](images/illustrations/time-the-dropped-coat.png){.illustration width=80%}
 
 ## Do the math {-}
 
-Put your own number on everything in that list. If you said ten minutes, you counted only the act. Call it thirty minutes a day, and you know that's low.
+Put your own number on that list. Many men land near thirty minutes a day. Over a year that's a month of working days. Over forty years, it's three and a half working years.
 
-Over a year that's a month of working days. Keep it up for forty years, and you've spent three and a half working years on it.
+Maybe your number really is ten. No hunt, no slump, and back at your desk. Some men are that quick, and for them the clock isn't the line that counts. Ask what the ten minutes bought. They bought the same banging, at the same hour, tomorrow.
 
-What did you make in that time? Who did you get to know?
-
-Then add the things that never happened. The business you've talked about for five years. The language, the guitar, the friend you never called back. Any man with a drawer full of half-started projects knows the feeling.
+"I spend more than half an hour a day on football scores," a man says, "and nobody writes a book about that." True. The scores need no hunt and no locked door. They leave no slump, and they set no banging for tomorrow. You could drop them for a month with a shrug. That's the difference.
 
 ## The job offer {-}
 
 Suppose somebody offered you a job tomorrow. Same work, same pay, same boss. One difference: an extra month off every year, fully paid, for the rest of your career.
 
-You'd sign before he finished the sentence. Your only problem would be where to go.
+You'd sign before he finished the sentence.
 
-A man caught in this habit turns that offer down every year. Why?
+A man caught in this habit turns that offer down every year. He never decided to. He just keeps his eyes off the clock.
 
-He never does the math. He keeps his eyes off the clock. He never decided to carry on. He carries on because he believes he can't stop.
-
-You can stop.
+Be honest about that month, though. Maybe you won't learn the guitar. Maybe you'll spend the hour on television. Fine. An hour of plain television hides nothing, costs no sleep, and sets no itch for tomorrow. It still beats the habit's hour.
 
 ## Buying it back {-}
 
-No clock can hand back the years already spent. The Bible goes further than a clock can. After locusts, a plague of insects, stripped the land bare, the prophet Joel heard God promise, "I will restore to you the years that the swarming locust has eaten." That promise was made to a whole nation. Christians take hope from it for one man's lost years too. Believe it or not, the plain part holds: the years ahead are still yours.
+No clock hands back the years already spent. The years ahead are still yours.
 
-Men who've stopped report one surprise. It's how much room there suddenly is. One man wrote online, "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
+Men who've stopped report one surprise: how much room there suddenly is. One man wrote online, "I'm actually reading books again for the first time in a decade."
 
-Paul, one of the first Christian leaders, urged his readers to be "redeeming the time, because the days are evil." He meant: make the most of every hour. To redeem a thing is to buy it back. Picture a man at a pawn shop, the store that lends you cash and keeps your watch until you pay. He's paying to get his watch back. You've been pawning whole evenings and getting a few seconds back for each. Stop pawning them, and the ones ahead stay yours. That part costs nothing.
+Paul, one of the first Christian leaders, urged his readers to be "redeeming the time". To redeem a thing is to buy it back. Picture a man at a pawn shop, the store that lends you cash and keeps your watch until you pay. He's paying to get his watch back. You've been pawning whole evenings and getting a few seconds for each. Stop pawning them, and the ones ahead stay yours.
 
 ![](images/illustrations/time-buying-back-the-watch.png){.illustration width=80%}
 
-So do one small thing. Pick what you'd do with that extra month. One thing. The engine in the garage, the book, the kid who wants you at his games.
+So pick one thing you'd do with that extra month. The engine in the garage, the book, the kid who wants you at his games.
 
 Promise nothing. Just pick it, and notice what it is.
+
+<!-- 2026-12-06 five-star run: Round 1. Little Monster line added after the four costs ('only bangs for a minute... carrying the plate'). Hunt bullet widened (swipe, scroll). 'If you get ten' made clear. One total cut from the math. Scale paragraph and drawing cut, and the drawer drawing cut (four drawings was too many). Heading 'The month' now 'Buying it back'. Pawned-watch logic repaired, Ephesians 5:16 phrase now carries its WEB reason 'because the days are evil'. The forum quote stays: it is sourced below (YBOP). -->
+
+<!-- 2026-12-06 five-star run: Round 2. Time units made consistent ('bangs until he's fed'; 'pawning whole evenings and getting a few seconds back for each'). Reader puts his own number on the list before 'thirty minutes'. 'Every man with a drawer' now 'Any man'. -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). 'Nobody can hand back the years' now 'No clock can...', with God making up lost years (Joel 2:25, paraphrased, not quoted) and 'Either way' for the skeptic. -->
 
 <!-- 2026-12-06 ROUND 2 (R2-FIXLIST): Liar tag after the opening lie trimmed ('That's the Liar's line' cut, Liar kept as subject); Ephesus not re-named (Paul named once per letter). Log: /mnt/project-files/editorial/final-polish/changes-r2-ch24-41.md. -->
 
@@ -118,3 +110,5 @@ Promise nothing. Just pick it, and notice what it is.
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): light pass, fix 24/25. "One man wrote online" (Audit B row 28). Pawn shop and locusts explained in place; Paul given one clause. Joel 2:25 now says it was promised to a nation and that Christians take hope from it for one man (One-Star Drill), with the plain reason beside it. "today" dropped from the last task. Hours sum untouched. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss ('leaders', was 'teachers'). -->
+
+<!-- 2026-12-08 COMPUTE RUN, ROUND 2 (James: "make sure EVERY lie is addressed... have me and anybody reading it finish the book"; no sacred cows): three open Liar lines closed in place: the truly-ten-minute man (the clock is not his line; the ten minutes bought tomorrow's banging), football scores (no hunt, no slump, no banging, a shrug), and television (the freed hour may go to television and still beats the habit's hour). Cut: the cooking-and-dishes retelling (now one sentence), "you know that's low", the guitar-and-business list, Joel's locusts, the piano man. Older comments that sat at the top of the file are now here at the bottom, unchanged. -->

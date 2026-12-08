@@ -2,7 +2,7 @@
 
 You've heard it all your life: "It's normal. Everybody does it. Even my doctor says it's healthy."
 
-The world says it out loud, and the Liar repeats it in your voice. It covers the hand and the screen, and the swipe, the second look and the scroll too. And it works best on a man who's lived with a smell too long.
+The world says it out loud, and the Liar repeats it in your voice. It works best on a man who's lived with a smell too long.
 
 In the 1990s an American company made a spray that killed bad smells. It didn't sell, so the company sent people into homes to find out why. One woman's house stank of her cats so badly that the visitors could barely breathe. She couldn't smell a thing. She'd lived in it so long that her nose had quit reporting it.
 
@@ -12,55 +12,47 @@ The people who needed the spray most couldn't smell what they needed it for.
 
 ## The house you live in {-}
 
-Now sniff your own house. Not the one with your name on the mailbox. The house in this book is your life, and the Little Monster in the back room upstairs reeks too. You stopped smelling him years ago. And the world pipes its own smell in through the windows every evening. A billboard over the highway. A burger ad sold by a woman in her underwear. A music video playing over the tables in a restaurant. A feed that serves you a stranger in a bikini between your cousin's wedding and the weather.
+Now sniff your own house. The Little Monster in the back room reeks too, and you stopped smelling him years ago. The world pipes its own smell in through the windows every evening. A burger ad sold by a woman in her underwear. A music video playing over the tables in a restaurant. A feed that serves you a stranger in a bikini between your cousin's wedding and the weather.
 
-You don't smell it. Most of us don't. That's not because the house is clean. It's because you've lived in it your whole life.
-
-## How your nose got switched off {-}
-
-You weren't born numb. You were trained, one step at a time, and every step was sold as no big deal.
-
-Somebody puts something shocking on a stage. People gasp. Ten years later it's background, and nobody sees it anymore. So the next act has to go further to get the same gasp. Each time, the gasp gets smaller and the stage gets bigger.
+You weren't born numb. You were trained, one step at a time, and every step was sold as no big deal. Something shocking goes on a stage, and people gasp. Ten years later it's background, and the next act has to go further to get the same gasp.
 
 ![](images/illustrations/dirty-house-the-shock-ladder.png){.illustration width=80%}
 
-Paul, one of the first Christian leaders, had a word for people this happens to. In his letter to the church in the city of Ephesus, he wrote of the people around them, who had "become callous". A callus is thick skin that's been rubbed so often it can't feel anything. That's handy on a carpenter's palm. It's a disaster on a conscience.
+## "You'd say that to anyone" {-}
+
+Fair. "Your nose is asleep" proves nothing by itself. It's what a con man tells every customer who feels fine, and it can't be argued with.
+
+So don't argue with it. Count. Tomorrow, from breakfast to bed, make a mark each time your mind slides to tonight, or back to last night. A thing that's nothing to you won't fill a card. That's a number, not a smell, and nobody can talk you into it or out of it.
 
 ## "Everybody does it" {-}
 
-You say, "Everybody does it." Plenty do. A whole crowd can walk the wrong way. Why follow it?
-
-You say, "It's normal." Normal only means common. And common is exactly what a nose stops noticing.
+Plenty do. A whole crowd can walk the wrong way. And "normal" only means common, which is exactly what a nose stops noticing.
 
 ## "My doctor says it's healthy" {-}
 
-Now the doctor. That part comes with a white coat, so it sounds the most like a fact.
+That part comes with a white coat, so it sounds the most like a fact.
 
 Take your doctor seriously. Somebody asked him, "Will this harm my body?" He said no. The body is his field, and this book won't argue with him.
 
 Then watch what the Liar did with the answer. The doctor said, "It won't harm you." The Liar passed it on as, "It's good for you." Those are two different sentences. Plenty of things won't harm your body and still pay you nothing.
 
-And nobody asked the doctor the questions this book asks. If it's nothing, why does it keep wanting more? Why is a month off so hard to finish? What has it ever paid you? A blood test can't answer those. Your own nights can.
-
-The world goes a lot further than your doctor ever did. Picture a made-up quack, a fake doctor called Dr. Scratchmore, with a patient who has a rash. "Keep scratching," he says. "Harder!" No real doctor talks like that. The world does, every day.
+The world goes a lot further than your doctor ever did. Picture a made-up quack called Dr. Scratchmore, with a patient who has a rash. "Keep scratching," he says. "Harder!" No real doctor talks like that. The world does, every day.
 
 ![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
 
-Some men go further and call it medicine. *It's good for the prostate.* The prostate is a small gland near a man's bladder, and they're quoting one study. A 2016 American study followed about thirty-two thousand men and found somewhat less prostate cancer in the ones who ejaculated most often. But it counted every kind together: with a wife, in sleep, by hand. It shows a link, not a cause. It can't tell you the habit did anything.
+Some men call it medicine. *It's good for the prostate.* They're quoting one study. A 2016 American study followed about thirty-two thousand men and found somewhat less prostate cancer in the ones who ejaculated most often. But it counted every kind together: with a wife, in sleep, by hand. It shows a link, not a cause.
 
-Now try the claim on yourself. What a man does for his health is dull. He takes the pill. He flosses. It's over in two minutes, and he forgets it. Nobody locks the door to floss. Nobody hunts forty minutes for the right vitamin, then clears his history.
+*It's the one thing that stops my tension headaches.* Grant it. For some men it does ease one. So does an aspirin, and so does a doctor, and neither of those sets tomorrow's itch. A remedy that brings its own craving back every night isn't a treatment.
 
-If you did this for your prostate, it would look like that. It never does.
+Now try the medicine claim on yourself. What a man does for his health is dull. He takes the pill. He flosses. It's over in two minutes, and he forgets it. Nobody locks the door to floss. Nobody hunts forty minutes for the right vitamin, then clears his history.
 
 ## "It's only the guilt I was raised on" {-}
 
-The Liar has one more line here, and it's a clever one. *You only feel bad afterward because of how you were raised. Drop the guilt, keep the habit, and the problem's gone.*
+*You only feel bad afterward because of how you were raised. Drop the guilt, keep the habit, and the problem's gone.*
 
-Part of that may be true. If somebody taught you to hate yourself over this, drop that part tonight. This book adds no shame, and none of its case rests on shame.
+Part of that may be true. If somebody taught you to hate yourself over this, drop that part tonight. None of this book's case rests on shame.
 
 Then look at what guilt can't explain. Plenty of men were raised with no church and no rule against any of it. They describe the same itch. The same line that creeps a little further every year. The same month off that they couldn't finish. Nobody taught those men to feel guilty.
-
-So run the test with the guilt taken out. Say you feel no shame at all. Ten minutes later, and tomorrow night, are you ahead of the man who never went up? You're not. You're back where you started, with tomorrow's itch already set.
 
 Guilt doesn't bang on the floor. The Little Monster does, and he bangs just as loud for a man who feels no guilt at all.
 
@@ -73,8 +65,6 @@ Picture leaving a smelly house for a weekend, then coming back. The smell hits y
 The same thing happens to a man who stops feeding the Little Monster. Men who quit often say it surprised them. The billboard they never noticed now looks loud and strange. The show they used to have on in the background makes them reach for the remote.
 
 Nobody had to scrub the world for them. They just stopped breathing it in on purpose.
-
-You don't have to hide from the world, and you don't have to fight it. Just do one thing as you go about your week. Sniff. Notice what's on the screen in the restaurant, and the ad that plays before the weather. One sniff is enough. Then look back at your plate, and ask whether you'd call it normal if you were seeing it for the first time.
 
 ![](images/illustrations/dirty-house-door-open-fresh-air.png){.illustration width=80%}
 
@@ -107,3 +97,5 @@ SOURCES:
 <!-- 2026-12-05 CH16-19 round 3 polish: the lines under 'Everybody does it' cued for the ear; the crowd picture made plain; 'American football'. -->
 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fixes 12, 24, 25 (51 confused, the most in the book; Liar line 37). The spray story told in about half the words with no brand names (Febreze, Procter & Gamble, Tide, Pampers gone; sources stay in the note above). The halftime show became a billboard and a music video in a restaurant (seen anywhere). The doctor is taken seriously: he was asked about harm to the body and the book won't argue; the Liar turned "won't harm" into "good for you"; the old line "why do I feel like a smaller man" cut (a man with no shame never asked it). Dr. Scratchmore kept with his drawing, set up as a made-up quack. NEW "It's only the guilt I was raised on": drop the taught shame, then the sheet's test with the guilt taken out. Audit B row 24: "A 2016 American study followed". Paul and the prostate glossed in place. -->
+
+<!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut ~22%: the full ten-minutes-later test in the guilt section (home is But It Feels Good), Paul on "callous" (it decorated), the list of questions nobody asked the doctor, the "sniff as you go about your week" homework. Open lines closed: "anyone who feels fine gets told his nose is broken" (granted that the picture proves nothing; a one-day count he can run himself); "it stops my tension headaches" (granted; an aspirin or a doctor does it without setting the itch). -->

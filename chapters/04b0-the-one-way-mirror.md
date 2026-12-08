@@ -2,7 +2,7 @@
 
 *I'm only watching. Nobody gets hurt.*
 
-Maybe porn was never your habit. Then this chapter is about a seat you never sat in. Read it for a man you know.
+Maybe porn was never your habit. Then read this chapter for a man you know.
 
 ![](images/illustrations/one-way-mirror-the-booth.png){.illustration width=80%}
 
@@ -20,35 +20,33 @@ Then they should have checked.
 
 Then they shouldn't have walked in.
 
-That's the whole verdict, and it's yours, not this book's. A man who can't check shouldn't be in the booth. Hold on to it, because it's fair, and because it comes with a way out.
+That's the whole verdict, and it's yours, not this book's. A man who can't check shouldn't be in the booth. It's a fair verdict, and it comes with a way out.
 
-Now look at a screen. It's the same glass. You can see her, she can't see you, and you can't check.
+## The same glass {-}
 
-## You can't check {-}
+Now look at a screen. You can see her, and she can't see you. You can't know whether she wanted to be there. You can't check her age.
 
-You can't know whether the woman on the screen wanted to be there. You can't check her age, and often the sites don't check it either.
+So every time a man presses play, he's guessing she's fine. Some nights the guess is right. But it's her life he's betting, on a guess he can't check, for a few minutes he won't remember by Friday. Would you make that bet in daylight, with her standing in front of you?
 
-In 2020 a New York Times column reported videos of rape and of underage girls on one of the biggest porn sites in the world. The big card companies cut off its payments. Within two weeks the site pulled about nine million videos, most of what it had. It had let anyone upload, without checking who they were.
+You've answered that. Here's one fact, so you know the bet is a real one. In 2020 a New York Times column reported videos of rape and of underage girls on one of the biggest porn sites in the world. Within two weeks the site pulled about nine million videos, most of what it had. It had let anyone upload, without checking who they were.
 
-Ordinary men watched those videos. Few of them thought they were watching a crime. They weren't monsters. They were men who couldn't check, so they guessed.
+Ordinary men had watched those videos. They weren't monsters. They were men who couldn't check, so they guessed.
 
-That's all this chapter asks you to see. Every time a man presses play, he's guessing she's fine. Some nights the guess is right. But it's her life he's betting, on a guess he can't check, for a few minutes he won't remember by Friday. Would you make that bet in daylight, with her standing in front of you?
+The Liar has his answers ready.
 
-The Liar has his answers ready. Take them one at a time.
-
-*I never pay. I even block the ads.* The site doesn't need your money. It counts visits. Every view is a number on somebody's screen, and that number tells him what to make next. A man who watches for free still orders the next video. He just pays in visits.
+*I never pay.* The site doesn't need your money. It counts visits, and every visit tells somebody what to make next. A man who watches for free still orders the next video.
 
 ![](images/illustrations/mirror-the-customer.png){.illustration width=80%}
 
-*I'm one viewer among millions.* True. So was every man in the booths. A crowd is only men saying that sentence, one at a time.
+*I'm one viewer among millions.* So was every man in the booths. A crowd is only men saying that sentence, one at a time.
 
-*By that logic I couldn't buy a shirt or a phone.* A shirt can be made without hurting anybody, and a shirt isn't a person. Here the thing for sale is her.
+*By that logic I couldn't buy a shirt.* A shirt can be made without hurting anybody, and a shirt isn't a person. Here the thing for sale is her.
 
 ## "But she wants to be there" {-}
 
-Say you know she's willing. She runs her own page. She keeps the money. Nobody's her boss, and she says she loves it. Fine. Follow it through.
+Say you know she's willing. She runs her own page. She keeps the money, and she says she loves it.
 
-First, you're still guessing. Porn is sex for money with a camera rolling, and plenty of the women in it got there through hard times. A 2003 study asked more than eight hundred people in prostitution, in nine countries. It wasn't about porn, but it's the same trade with the camera off. Nearly nine in ten said they wanted out, but had no other way to survive. Not every woman on camera carries that. But a smile is part of the job, and you can't tell which one she is from your couch.
+You're still guessing. A smile is part of the job, and you can't tell from your couch which woman means it.
 
 Now say your guess is right. She's healthy, clear-headed and glad of the work. Then leave her out of it, and look at the man on the dark side of the glass. What is the hour doing to him?
 
@@ -56,15 +54,13 @@ It's training him. Night after night he practices one way of looking at a woman.
 
 ![](images/illustrations/mirror-a-person-with-a-life.png){.illustration width=80%}
 
-None of that is on the screen, and after enough nights he stops expecting to see it. A man doesn't leave that look behind in the booth. He carries it to work, down the street, and home to his own kitchen. However glad she is, that's what the hour made of him. And he walks out with nothing in his hands. He's alone, he's still hooked, and tomorrow's itch is already set.
+None of that is on the screen, and after enough nights he stops expecting to see it. He doesn't leave that look behind in the booth. He carries it to work, down the street, and home to his own kitchen.
 
-Say she isn't even real. She's drawn, or a machine made her. Then nobody's behind the glass at all, and you're still alone in the booth, still hooked, paying with your hours for nothing. You're still practicing the same look, too.
+Say she isn't even real. She's drawn, or a machine made her. Then nobody's behind the glass at all, and he's still alone in the booth, practicing the same look.
 
-*Nobody gets hurt.* Count again. In the worst case she is. In the best case you are. There's no version where it's harmless.
+The cam site, the paid chat and the strip club are the same glass, with the same man alone on the dark side of it.
 
-And the booth has more than one door. The cam site. The paid chat. The strip club. The escort ad. Different booths, same glass, same man alone on the dark side of it.
-
-The Little Monster upstairs doesn't care who's behind the glass. He only wants his plate. It's the Liar who tells you nobody gets hurt.
+*Nobody gets hurt.* Count again. In the worst case she is. In the best case you are.
 
 ## The door {-}
 
@@ -72,13 +68,11 @@ So what about the years you've already spent in there?
 
 Your gut has already answered, and it said no more than this: you shouldn't have walked in. It didn't call you a monster, and this book won't either. You couldn't see what was behind the glass. Most men never ask.
 
-What follows from that verdict is small and plain. Walk out, and stop adding to it. What's done is done. You can't pull one video back, and hating yourself does nothing for her. What you can do is own it. Say it straight, once: "I couldn't check, and I watched anyway." Then stop making the bet. A wrong you've owned and turned from stops running your life.
+What follows is small and plain. Walk out, and stop adding to it. You can't pull one video back, and hating yourself does nothing for her. What you can do is own it. Say it straight, once: "I couldn't check, and I watched anyway." Then stop making the bet.
 
-The Liar will try one more line here. *You've watched for twenty years. One more night can't make that worse.* Yes, it can. Last night's bet is already made, and tonight's isn't. Tonight there's a new woman behind the glass, and you still can't check.
+*You've watched for twenty years,* says the Liar. *One more night can't make that worse.* Yes, it can. Last night's bet is already made, and tonight's isn't.
 
-Owning it leaves one thing no man can do for himself. He can't undo it. Christians have an answer for a past that can't be undone, and Paul, one of the first Christian leaders, put it in one sentence: "the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord." Sin is any wrong a man does. Wages are what he earns, and Paul means every wrong and every man alive, not only men at screens. Christ is a title. It means the anointed one, God's chosen king. Christians say Jesus took those wages himself. He died on a Roman cross, and three days later he rose. So the pardon is free. You ask for it, and you don't clean yourself up first. I can't prove that to you. But any man who's been forgiven by someone he hurt knows that kind of gift is real, and knows he had to admit the wrong before he could take it.
-
-*I'm only watching,* says the Liar, in your voice. Watching is the whole trade. It's the only thing the booth ever sold.
+Owning it leaves one thing no man can do for himself. He can't undo it. Christians have an answer for a past that can't be undone. Paul, one of the first Christian leaders, wrote, "the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord." Sin is any wrong a man does, and wages are what he earns. Christians say Jesus took those wages himself, on a Roman cross, so the pardon is free for the asking. I can't prove that to you. But any man who's been forgiven by someone he hurt knows that kind of gift is real, and knows he had to admit the wrong before he could take it.
 
 ![A cartoon man steps smiling out of an open booth door toward daylight, under the words "The door was never locked."](images/illustrations/one-way-mirror-door-open.png){.illustration width=80%}
 
@@ -111,3 +105,5 @@ There's another man on that screen, and you've looked straight past him for year
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 1 rewrite. The death verdict and "You just passed sentence" are cut; the gut now says only "they shouldn't have walked in". Argument runs from "you can't check, so you're betting her life on a guess". New section "The door": plain exit first (walk out, stop adding to it, own it), then the pardon in ONE paragraph as what Christians say (Romans 6:23 WEB from "the wages" on; Christ glossed "the anointed one", Audit A). Added: a line for the man who doesn't watch porn; answers to the free/ad-blocked view, "one viewer among millions", the shirt-and-phone line, the glad self-employed performer (argued from what it does to him), and "one more night can't make it worse". Cut: "Is this the best use anybody could find for her?" (Author's 12-06 paragraph), "He's the customer", "No man stops doing what he won't admit is wrong". Audit B: "a New York Times column reported", "about nine million videos, most of what it had". Fix 24: peep show explained; "Christ is a title". -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss. -->
+
+<!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): For the 4 of 16 who felt pointed at: the 2020 report now comes only AFTER the reader has given his own answer to the daylight bet, cut to three sentences, and the card-company detail is gone. The 2003 prostitution study is cut (it was not about porn, and it was a second hard fact). The door is kept. Cut ~27%: the "itch already set" repeat, the list of other booths, the gloss of Christ and the resurrection in the Romans paragraph. -->

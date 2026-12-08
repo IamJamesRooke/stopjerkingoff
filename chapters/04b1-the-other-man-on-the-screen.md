@@ -6,35 +6,27 @@ There's a woman. And in a lot of what men watch, there's a man too. He's the one
 
 So where are you?
 
-You're not in that room. You're in a peep-show booth, the dark closet with a paid window, watching another man get what you want. It isn't you in there. He's in the room with her, and he got paid. You got the view.
+You're not in that room. You're in the booth, the dark closet with a paid window, watching another man get what you want. He's in the room with her, and he got paid. You got the view.
 
 ![](images/illustrations/other-man-outside-the-window.png){.illustration width=80%}
 
 Say plainly what the habit has trained you to do. It's trained you to sit in the dark and get your thrill from watching somebody else's night. Had you ever put it that way?
 
-Look at how the camera works. It isn't filming her for you. Sometimes it cuts back to him. Other times it sits where his eyes would be, so you can borrow his place for a while. Either way, somebody was in that room, and it wasn't you.
-
 Try telling your buddies. One asks, "What'd you do last night?" You say, "Watched some other guy with a woman for twenty minutes. Loved it." Nobody at that table would call it a great night. And yet that's the evening, word for word.
 
-Ask yourself the honest question. Is this what you want? You never chose it. It crept in one video at a time, while you thought you were looking at her. It says nothing about who you are. It only shows what the habit trained into you.
+*There's no man in what I watch,* says the Liar. *It's only her.* Then look where the camera sits. It sits where a man's eyes would be, so you can borrow his place for a while. She's performing to a lens, for anyone who taps. Somebody was in that room, and it wasn't you. You're still in the booth.
 
-Picture it anywhere else in life. A hungry man goes to a restaurant to watch a stranger eat a steak.
+*My wife and I watch it together.* Then there are two of you in the booth. You're still watching strangers you can't check, and now the screen is in her bed too.
 
-![](images/illustrations/other-man-watching-a-stranger-eat.png){.illustration width=80%}
+*It's no different from watching a ball game.* It is different. The fan in the stands came to watch a game, and a game is what he gets. You came wanting a woman, and what you got was a view.
 
-You'd wonder what he was doing there.
-
-*It's no different from watching a ball game,* says the Liar. It is different. The fan in the stands came to watch a game, and a game is what he gets. You came wanting a woman, and what you got was a view of another man with one.
-
-Something in a man says he should be the one in the story. Porn sits him in a dark booth and tells him the seat is the prize.
+Is this what you want? You never chose it. It crept in one video at a time, while you thought you were looking at her. It says nothing about who you are. It only shows what the habit trained into you.
 
 "Fine," says the Liar, in your voice. "Then I'll just watch something else."
 
-Notice what just happened. You saw the thing clearly for one second, and the first thing you heard was a way to keep it. The Liar offered. You reached. Something else is always on offer: a scroll through the feed, a swipe through faces, a story from a woman you'll never meet, a match you text until two. But the seat hasn't changed. Different screen, same glass.
+Notice what just happened. You saw the thing clearly for one second, and the first thing you heard was a way to keep it. Something else is always on offer: a scroll through the feed, a swipe through faces, a match you text until two. Different screen, same glass.
 
-The Little Monster can't tell one seat from another. Any plate will do. The Liar is the one who tells you the seat is the prize.
-
-It was never you in the scene. And here's the good part: the seat in that booth was never the prize, so leaving it takes nothing from you. Nobody's going to drag you out of it. You'll just know where you're sitting.
+Something in a man says he should be the one in the story. Porn sits him in a dark booth and tells him the seat is the prize. It never was, so leaving it takes nothing from you. Nobody's going to drag you out. You'll just know where you're sitting.
 
 <!-- 2026-11-25 PROOF LOOP, new bite-sized chapter (James: a friend got off porn when he realized he was getting off on watching other men with women; 'seems chapter worthy'). The friend appears as an anonymous 'one man'; no quote is given because none was verified. James's phrase 'beta male' rendered as 'the cheap seats' (evergreen rule, no trendy slang). No outside testimony found and verified for this point; if one turns up, add it with its source. -->
 
@@ -67,3 +59,5 @@ It was never you in the scene. And here's the good part: the seat in that booth 
 <!-- 2026-12-05 CH12-15 round 2: 'somebody else's night'; 'sometimes' for the camera; restaurant man not mocked; 'Something in a man'; repeated dark-side lines cut; the Liar 'tells you the seat is the prize'. -->
 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 20, light touch. One short paragraph answers the Liar's "every ball game is me watching another man's night" (the fan came for the game; you came wanting a woman). The peep-show booth is explained in a clause where it stands (fix 24: never send the reader back). Nothing else changed; hook untouched. -->
+
+<!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut the stranger-eating-steak picture and its drawing (second picture) and the doubled ending, to make room for two open lines: "there is no man in what I watch, only her" (the lens sits where a man would be; she performs to it for anyone who taps; still in the booth) and "my wife and I watch together" (two of you in the booth; strangers you cannot check; the screen in her bed). -->

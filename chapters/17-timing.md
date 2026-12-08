@@ -12,8 +12,6 @@ That line has one clever twist.
 
 When life is hard, it's the wrong time to stop, because you think you need it. When life is calm, there's no hurry, because things aren't so bad. One or the other is always true. So the right week never comes.
 
-Every week is a fine week to keep the habit, and the late-night scrolling with it.
-
 The book of Ecclesiastes, in the Bible, has a line for the farmer who waits for perfect weather. "He who observes the wind won't sow; and he who regards the clouds won't reap." To sow is to plant. To reap is to harvest.
 
 The farmer stands at the edge of his field every morning, looking at the sky. There's always a cloud somewhere. He never plants.
@@ -28,9 +26,9 @@ Are you going to keep it up until you die? At sixty? At seventy-five? Of course 
 
 Then when will you stop?
 
-You've been asking that last question since the day you found you couldn't leave it alone. The answer was always some better week.
+You've been asking that since the day you found you couldn't leave it alone. The answer was always some better week.
 
-Stopping won't be easier next year. You'll only have paid another year for it. Don't count on waking up one morning to find you've simply lost interest.
+Stopping won't be easier next year. You'll only have paid another year for it.
 
 ## "Not tonight, anyway" {-}
 
@@ -42,7 +40,7 @@ The Liar has a second line, and it sounds like a win: "Not tonight, anyway." Lik
 
 So this book doesn't ask you to pick a good week. You stop at the final step, whatever kind of week that turns out to be. Don't stall on the way there, either. Reading slowly to put it off is the same lie.
 
-The Liar has a line for the wait, too. *After the final step it's gone for good. Better make these last weeks count.* Count what a last week holds. It's the same plate you carried up last week, and the same ten minutes after. There's no farewell dinner to have, because it was never a dinner. Nobody needs one last time on his way out.
+The Liar has a line for the wait, too. *After the final step it's gone for good. Better make these last weeks count.* Count what a last week holds. It's the same plate you carried up last week. There's no farewell dinner to have, because it was never a dinner.
 
 Until then, no vow and no count. Keep watching who carries the plate up to the Little Monster, and why.
 
@@ -98,3 +96,5 @@ Until then, no vow and no count. Keep watching who carries the plate up to the L
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): heading 'Three questions about when' now 'Then when?' (it collided with The Easy Method's three questions); 'Not tonight, anyway' cut to the line, the salesman and the No; 'See the weeks coming' cut (Let It Ring's 'You know your hour' covers it). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 23, one paragraph against the farewell binge (Liar line 20: 'these last weeks are all I'll get'). 'No last time' is now said here, early, and not only at the final step. Nothing else changed; 'the final step' stays lower-case in running text. -->
+
+<!-- 2026-12-08 ROUND 2 (R5; James: "EVERY lie addressed... finish the book, say no and mean it"): Light trim only (repeats of 'ten minutes after' and 'one last time', the 'lost interest' line, 'Every week is a fine week'). Words 416 to about 365. -->

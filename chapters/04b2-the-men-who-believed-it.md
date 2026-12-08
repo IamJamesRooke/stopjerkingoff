@@ -8,11 +8,11 @@ Maybe you've never paid a woman online a cent. Maybe it's a match you text at mi
 
 ## The man who rarely asked for a photo {-}
 
-In 2025 the magazine VICE reported on a woman who sells pictures of herself online. She was asked about her biggest customer. By her account, he was a married man who'd paid her a great deal, and he barely wanted the pictures. Here's how she put it.
+In 2025 the magazine VICE reported on a woman who sells pictures of herself online. She was asked about her biggest customer. By her account he was a married man who'd paid her a great deal, and he barely wanted the pictures.
 
 > "He rarely asks for nudity. He sends voice notes asking how I'm doing and just wants to connect."
 
-So, by her account, the big spender mostly wanted somebody to talk to. He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid.
+He had a wife at home, and whatever he needed to say, he was saying it to a woman he paid.
 
 ## Who's typing {-}
 
@@ -26,39 +26,37 @@ That's the Liar's own act, done for a wage. One voice, thrown into somebody else
 
 ## The girlfriend with a setting {-}
 
-Some men go one step further, to a girlfriend that's only a computer program. It's an app on his phone, built to chat like a woman who likes him. He types, and the program types back.
+Some men go one step further, to a girlfriend that's only a computer program, built to chat like a woman who likes him.
 
 In 2023 the company behind one of these apps changed the program overnight. The girlfriends stopped talking about sex. Reuters spoke to the men who used them. A forty-seven-year-old man in Denver said this.
 
 > "The worst part of this is the isolation. How do I tell anyone around me about how I'm grieving?"
 
-Nobody had died. A company had changed a setting, and the grief was real anyway. There was nobody there at all, not even a hired typist. There was a program, made by a company that earns its money when men keep coming back.
+Nobody had died. A company had changed a setting, and the grief was real anyway.
 
 *Then who's the victim?* asks the Liar. *Nobody's on the other side.* That's right, and that's the trouble. The one it costs is the man. Every evening he gives the program is an evening no real person gets, and a program can't miss him when he's gone.
 
 ## "But she's glad to see me" {-}
 
-Maybe she is. People who serve the same customers every week often come to like them. So ask one question about that gladness. Would it still be there the month the money stopped? You already know.
+Maybe she is. People who serve the same customers every week often come to like them. So ask one question about that gladness. Would it still be there the month the money stopped?
 
-*A therapist is paid to listen too,* says the Liar. He is. But look at what each of them is paid for. A good therapist works to make himself unneeded, and his job is done the day you stop coming. She's paid to keep you coming back. The day you don't need her, she's lost a customer.
+*A therapist is paid to listen too,* says the Liar. He is. But a good therapist works to make himself unneeded, and his job is done the day you stop coming. She's paid to keep you coming back.
 
 ## Not fools {-}
 
 Don't laugh at these men. They aren't fools. They're lonely, and somebody found a way to charge them for it.
 
-Ask what you're reaching for at midnight. Often it isn't a body. It's someone who seems glad to see you.
-
-Being known is a different hunger, and the Little Monster can't feed it.
+Ask what you're reaching for at midnight. Often it isn't a body. It's someone who seems glad to see you. Being known is a different hunger, and the Little Monster can't feed it.
 
 That wish is good. It just can't be bought with a monthly fee. Someone paid to act glad to see you is doing a job. The Liar calls it closeness and sends the bill.
 
-Maybe you have a wife, and she's gone cold. She's in the next room, and she hasn't asked about your day in a year. That's a real loss, and nobody should call it small. But look at what the paid voice does with it. Every warm word you have left goes out through the phone, and you walk back into your own house with none. The house gets colder, and the Liar points at your wife.
+Maybe you have a wife, and she's gone cold. That's a real loss. But look at what the paid voice does with it. Every warm word you have left goes out through the phone, and you walk back into your own house with none.
 
-Or maybe there's no one, and it's midnight, and nobody real is going to answer. That night is real too, and it's hard. The paid voice doesn't fill it. It makes it feel filled, which is how next month's midnight comes out just as empty. On that night, message one person, even if he won't read it until morning. Then go to bed lonely. Lonely is the truth, and a man can do something with the truth tomorrow.
+Or maybe there's no one, and at midnight nobody real is going to answer. That night is hard. The paid voice doesn't fill it. It makes it feel filled, which is how next month's midnight comes out just as empty.
 
-A Christian would add that God knows a man all the way through, and stays. Believe that or not, being known here takes a real person. One who can say no. One who's still there when your money runs out.
+Being known takes a real person. One who can say no. One who's still there when your money runs out.
 
-If this is you, add up what you've paid this year. Then ask what it bought you. There's no shame in the sum. When the paying stops, that wish is free to go where it belongs: to real people who can know you back. To your wife, if you have one.
+If this is you, add up what you've paid this year. Then ask what it bought you. There's no shame in the sum. When the paying stops, that wish is free to go where it belongs: to real people who can know you back.
 
 Now suppose you never open another site. One lie is still waiting for you, in the dark, with no screen at all.
 
@@ -91,3 +89,5 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 20 and Audit B. FACT FIX: "Technically, I'm scamming them" is now credited to the BBC, 2026 (a chatter in the Philippines paid under two dollars an hour); Reuters 2024 keeps only the chatters finding; "VICE reported on" (not "interviewed"). Added: "who's the victim?" for the program girlfriend; a short section "But she's glad to see me" with the therapist answer (he works to make himself unneeded); the man whose wife has gone cold; the midnight when nobody real answers. The close no longer promises a wife ("the woman you haven't met" cut). AI girlfriend app explained in a sentence (fix 24). -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 7: 'message one person' (was 'send one true message to one real person'). -->
+
+<!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut ~25%: the restatements after each of the three reports, the message-one-person advice (home is The Lonely Room), the "God knows a man all the way through" line (it decorated), the cold-wife paragraph to three sentences. The three reports and both Liar lines are kept. No open line had its home here. -->

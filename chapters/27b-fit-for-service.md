@@ -18,47 +18,23 @@ A soldier shows up drunk for duty. Maybe he's on the right side. Maybe everybody
 
 ![](images/illustrations/trusted-soldier-on-duty-drunk.png){.illustration width=80%}
 
-So it was never only your own business. A man ruled by lust is that soldier. He's loved, he's enlisted, and he's unfit. The people leaning on him get a fraction of him.
+A man ruled by lust is that soldier, so it was never only your own business. The people leaning on you got a fraction of you. Your wife, if you have one, got a husband who was half elsewhere. Your kids got half a game of catch. None of them filed a complaint. They just got less.
 
-You know who they are. Your wife, if you have one, got the husband who was half elsewhere. Your kids got half a game of catch. Your friends got the calls you never returned. None of them filed a complaint. They just got less.
-
-One line did all of that. The Liar has no hands, so he takes a man off the field with a sentence: "It's my own business."
-
-![](images/illustrations/fit-the-house-and-the-bait.png){.illustration width=80%}
-
-A house to build, a school to start, a song to finish. Traded for a couple of hours of nothing.
+The Liar has no hands, so he takes a man off the field with a sentence: "It's my own business."
 
 The good news runs the same way. Every hour you stop handing over goes back to them.
 
 ## If nobody's leaning on you {-}
 
-Maybe nobody's leaning on you. No wife, no kids, no cause. Then you know who got the leftovers. You did. So the hours come back to you first, and you don't need a mission to spend them. Start with one week.
-
-Tuesday, cook a real supper and eat it at the table. Thursday, call the one person who'd be glad to hear your voice. Saturday morning, fix the thing that's been broken since spring. Sunday, find one place that's short a pair of hands, and offer yours.
-
-None of that is a mission. It's a man who's awake, with his evenings back in his own hands. A mission can find a man like that.
-
-## One ordinary Tuesday {-}
-
-Paul, one of the first Christian leaders, asked for something that sounds small and lasts long. Because of God's mercy, he wrote, "present your bodies a living sacrifice." A sacrifice was an animal given to God on an altar, and it died. Paul asks for a life.
-
-So what's asked of you isn't a hero's death. It's one ordinary Tuesday, awake, and then the next one. Any man can be brave for one loud minute. The man people lean on is the one who shows up every day.
-
-That offering costs you nothing you'll miss. All you put down is the Little Monster's dinner.
+Maybe nobody is. No wife, no kids, no cause. Then you're the one who got the leftovers, and the hours come back to you first. You don't need a mission to spend them. Cook a real supper and eat it at the table. Call the one person who'd be glad to hear your voice. Find one place that's short a pair of hands, and offer yours. A mission can find a man who's awake.
 
 ## "Send me" {-}
 
-Being fit isn't the price of being loved. It's what a loved man is for.
-
-The Bible tells of Isaiah, a prophet, a man who spoke for God. He saw a vision of God on his throne, and he cried out in despair, because he knew what he was. Then a seraph came, one of the angels around the throne. The seraph touched Isaiah's lips with a coal from the altar and told him his sin was forgiven.
-
-Then God asked, "Whom shall I send, and who will go for us?" The forgiven man answered, "Here I am. Send me!"
+The Bible tells of Isaiah, a prophet, a man who spoke for God. He saw God on his throne and cried out in despair, because he knew what he was. An angel touched his lips with a coal from the altar and told him his sin was forgiven. Then God asked, "Whom shall I send, and who will go for us?" The forgiven man answered, "Here I am. Send me!"
 
 ![](images/illustrations/fit-here-am-i.png){.illustration width=80%}
 
-If you pray, that's your line. "Here I am. Send me."
-
-If you don't, it's just as true. Somebody needs you sober, even if you haven't met him yet.
+Being fit isn't the price of being loved. It's what a loved man is for. If you pray, that's your line. If you don't, it's just as true. Somebody needs you sober, even if you haven't met him yet.
 
 You're about to say your No. But laugh first.
 
@@ -111,3 +87,5 @@ SOURCES (Fit for Service, unnumbered chapter before Chapter 28; added 2026-11-15
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 23 (pull 2.40, 11 skimming; the chapter presumed a mission). Cut: the 'Off the field' heading (its two lines and drawing stay), the hours sum, 'Everybody honors the man who dies', 'What goes on the altar is you, awake', and the ten-year-campaign lines (the Introduction owns 'save your grit'). New section 'If nobody's leaning on you': one small, concrete week for the man with nobody and no mission. Kept: the drunk soldier, the living sacrifice, Isaiah and 'Here I am. Send me!'. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul glossed on first appearance. -->
+
+<!-- 2026-12-08 ROUND 2 (R5; James: "EVERY lie addressed... finish the book, say no and mean it"): Halved (low pull). Cut: Paul's 'living sacrifice' and 'One ordinary Tuesday', the week of chores (three kept in one paragraph), 'A house to build, a school to start'. Drawing fit-the-house-and-the-bait removed with its text. Words 566 to about 345. -->

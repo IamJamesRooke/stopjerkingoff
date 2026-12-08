@@ -92,25 +92,25 @@ The house was quiet before he moved in.
 
 Here's the strange part. The pest can't talk. He bangs. That's all he's got. So where did all those sentences come from?
 
-The world sells them. You repeat them, and you add a few of your own. But somebody wrote the first draft, and he doesn't live upstairs.
+Somebody wrote the first draft, and he doesn't live upstairs.
 
 He's out in the yard, under your window. He has no key to your house and no hands in it. All he's got is a voice.
 
-So he throws his voice. Picture a ventriloquist on stage, with a puppet on his knee. The man talks without moving his lips, and the voice seems to come from somewhere else. That's the trick the Liar plays on you. His voice comes up through your window and lands in your head, sounding just like you. It says, *Go on. You've earned it. Just tonight.*
+So he throws his voice, the way a ventriloquist on stage makes the puppet seem to talk. It comes up through your window and lands in your head, sounding just like you. It says, *Go on. You've earned it. Just tonight.*
 
 And he's nothing to look at. He's a soft, flabby slob in a T-shirt two sizes too small, with his gut hanging out the bottom. He's got orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the scariest thing about him.
 
 ![](images/illustrations/intro-voice-under-the-window.png){.illustration width=80%}
 
-He goes by a few names. The Bible calls him Satan, a Hebrew word for an adversary or accuser. It calls him the devil, from a Greek word for a slanderer. In the Gospel of John, Jesus called him a liar and the father of lies. So this book calls him the Liar.
+The Bible calls him the devil. In the Gospel of John, Jesus called him a liar and the father of lies. So this book calls him the Liar.
 
 The Liar writes the first draft. You sign it.
 
-Is he real? Take the Liar as the devil, as Christians do, or as one name for every voice that gains when you believe the lie. The test works the same either way. The lies are real, whoever you think is telling them. Even the ones you added, you heard somewhere first. An ad said it, or a buddy, or a website that gets paid every time you believe it.
+Is he real? Take the Liar as the devil, as Christians do, or as one name for every voice that gains when you believe the lie. The test works the same either way. The lies are real, whoever you think is telling them. That goes for the ones you wrote yourself, too. A line you made up alone at thirteen is no truer for being homemade.
 
-Don't be scared of him, either. He's a cheap act. All he can do is talk. Look out the window, and you'll catch his lips moving.
+Don't be scared of him. He's a cheap act. All he can do is talk. Look out the window, and you'll catch his lips moving.
 
-And the pipsqueak upstairs? He's your own itch. The Liar didn't make the pest. He just keeps him as a pet. The Liar can't even feed his own pet, so he has to talk you into it.
+And the pipsqueak upstairs? He's your own itch. The Liar didn't make him. He keeps him as a pet, and he can't even feed his own pet. He has to talk you into it.
 
 The pet bangs. The Liar talks. You carry the plate.
 
@@ -124,37 +124,33 @@ This book hands you no sword. It catches the Liar's lips moving, one lie at a ti
 
 ![](images/illustrations/intro-walk-past-the-dog-food.png){.illustration width=80%}
 
-Save your grit for something that deserves it. There are things to build and children to raise. This is a pest in a back room. Throw him out, and go build something.
+Save your grit for something that deserves it. This is a pest in a back room. Throw him out, and go build something.
 
 ## While you read {-}
 
-Not yet, though. He goes out near the end of the book, and not before.
+Not yet, though. He goes out near the end of the book. You'll say one plain No, out loud, to that voice under the window. Then you'll carry the pest out the front door and kick him off the step. From out there, all he can do is ring the telephone. Nobody's answering. With no room to come back to and no dinner coming, he starves.
 
-Here's how it'll go. You'll say one plain No, out loud, to that voice under the window. Then you'll put the plate down, pick up the pest, carry him out the front door, and kick him off the step. Out in the yard, the Liar takes off running. From out there, all the pest can do is ring the telephone. He can ring it all night. Nobody's answering. With no room to come back to and no dinner coming, he starves.
-
-You should know now where the book ends up, so it doesn't surprise you later. Its line is an old one: sex belongs with your wife, the woman you've promised to keep, and nowhere else. That's the Christian line, and it's a hard one. The plain reason is that sex is the most one body can say to another, and without the promise a man says it and doesn't mean it. You don't have to agree with it to keep reading. You only have to look.
+You should know now where the book ends up. Its line is an old one, and a hard one: sex belongs with your wife, the woman you've promised to keep, and nowhere else. That's the Christian line. The plain reason is that sex is the most one body can say to another, and without the promise a man says it and doesn't mean it. You don't have to agree to keep reading. You only have to look.
 
 Until then, two rules.
 
 **First, don't try to quit.** Make no vows. Start no streaks. Don't cut down. You've done all that before, and here you are. You'll quit once, for good, when you see he has nothing you want. So call off the war.
 
-You don't have to fight him while you read. When he bangs and you go up, go up with your eyes open. Bang, bang, bang, and up the stairs you trot with his plate. Just watch yourself do it, and don't call it a reward. You're waiting on a dirty, sulking little freeloader, a guest who eats and never pays, and he's treating you like his slave. And listen for the sentence that sent you up the stairs. Whose voice was that?
+You don't have to fight him while you read. When he bangs and you go up, go up with your eyes open. Watch yourself trot up the stairs with his plate, and don't call it a reward. You're waiting on a sulking little freeloader who eats and never pays. And listen for the sentence that sent you up. Whose voice was that?
 
 ![](images/illustrations/intro-up-the-stairs-eyes-open.png){.illustration width=80%}
 
 That's not an order. One thing can't wait, though. Anything that hurts another person stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law.
 
-If you're married, that covers every woman who isn't your wife: the flirting, the texts, the meeting up. And don't tell yourself the rest is harmless to her. It isn't. Near the end of this book you'll say your No, then tell one safe person, and then tell her, with a counselor's help if you can get it. If she asks you before then, don't lie.
+If you're married, that covers every woman who isn't your wife: the flirting, the texts, the meeting up. And if she asks you about any of it, don't lie.
 
-Don't let that talk be your reason to stop reading. The secret costs her the same whether you finish this book or not. It's her life too, and she's making her choices without knowing what you know. Many marriages come through that talk, and a marriage with no locked room in it beats the one you're guarding now.
-
-Nobody's telling you to sin. If you want to stop tonight, nothing in this book holds you back. If you've already stopped, stay stopped, and if you've deleted something, leave it deleted. If you pray, keep praying. God isn't waiting for you to clean up first.
+Nobody's telling you to sin. If you want to stop tonight, nothing in this book holds you back. If you've already stopped, stay stopped. If you pray, keep praying. God isn't waiting for you to clean up first.
 
 **Second, don't skip chapters.** Read them in order. Each chapter catches one lie. Skip one, and that lie is still talking when you reach the end.
 
 ## Two in the morning {-}
 
-Now go back to the man in the bed. It's still two in the morning. The phone is face down, and he's staring at the ceiling. Out under the window, the Liar is already working on tomorrow night's line.
+Now go back to the man in the bed. It's still two in the morning, and the phone is face down. Out under the window, the Liar is already working on tomorrow night's line.
 
 Put one thing on the nightstand, right beside the phone.
 
@@ -264,3 +260,5 @@ SOURCES (Introduction): every quote below is from the research files; check each
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 6: a young man's night added to "Maybe your night looks different"; the book's destination named in "While you read" (the marriage line, in the wording sheet's words; "you don't have to agree"); "If she asks you before then, don't lie" plus a reason and a hope, so the telling is no motive to stop reading. Findings part 6 / fix 24: pipsqueak and freeloader glossed, the bus simile made plain, "pick him up" before "throw his ass out", the telephone "in the hall" dropped. Is-the-Liar-real answered in the wording sheet's sentence. Fix 25: Satan = "adversary or accuser". The menu and the monster passage are otherwise untouched. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 6: 'The pleasure you get is the silence' now 'Most of the pleasure' (wording sheet). Item 2: after the No the pest can only ring the telephone (was 'bang on the door and rattle the windows'). Item 10: the marriage line's plain reason is given in place (was 'when the book gets there it gives plain reasons'). Item 9: the order is the No, one safe person, then her. -->
+
+<!-- 2026-12-08 ROUND 2, R1 (James: "EVERY lie is addressed... finish the book"): cut for length. The devil's names are one sentence; "Is he real?" now answers the man who wrote his own line at thirteen (a homemade line is no truer). The married man's paragraph no longer promises "then tell her" (R5: the telling is not a condition of the No); "if she asks, don't lie" stays. Pipsqueak passage, menu and the two rules untouched. ALSO: small trims in "While you read". Words: 2032 -> 1783. -->

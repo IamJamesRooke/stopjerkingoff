@@ -16,7 +16,7 @@ First: **decide that you are finished with lust in every form: looking, thinking
 
 Second: **don't mope about it. Be glad.**
 
-Thinking means the movie you choose to run in your head. A thought that turns up uninvited isn't on the list. Moping means sulking over something you think you've lost.
+Thinking means the film you run in your head. A thought that turns up uninvited isn't on the list. Moping means sulking over something you think you've lost.
 
 "Then why all these chapters? Why not say so on page one?"
 
@@ -32,15 +32,13 @@ You know the loop. You gave in on Saturday. On Sunday you confessed, or you made
 
 It never held, and now you know why. The fault wasn't in your resolve. It was in what you still believed. A man can't stay glad about losing something he still treasures. He mopes, the moping turns to craving, and the craving wins.
 
-That belief in the treasure was the Liar's whole trick. The trick had to be seen through, lie by lie, before a decision like this could hold. You're not giving up a treasure. You're done carrying the plate up the stairs for nothing.
-
-That's what sets this decision apart from every old vow. A vow says, "I'll hold out." The No says, "There's nothing there to go back for."
+That belief in the treasure was the Liar's whole trick. It had to be seen through, lie by lie, before a decision could hold.
 
 ## One man's last time {-}
 
 Take a man in a parked car at lunch, phone in hand, breaking a promise he made that morning.
 
-He's spent years in the loop. Then one day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old emptiness.
+One day a new thought scares him for real. *What if I just do this for the rest of my life?* For once he stops vowing and starts watching. What is he actually getting? A few seconds of relief, then the same old emptiness.
 
 One afternoon he sets the phone down, starts the engine, and knows it was the last time. It isn't a vow. He's seeing what's true.
 
@@ -48,29 +46,25 @@ The cravings he'd braced for never came.
 
 <!-- 2026-12-06 Phase 1 (final polish, GROUP-JOBS ch45 job 6): the couch scene is cut, so its drawing is parked here for the lead editor: ![](images/illustrations/easy-way-face-down.png){.illustration width=80%} -->
 
-Why so smooth? Those cravings come mostly from doubt. A man suffers when he wants the habit and thinks he can't have it. Even in the trap, you go whole days without it when you're buried in work, and you barely notice. You're not cured on those days. You just aren't wavering. The misery is in the wavering, the "maybe just tonight", the door left open a crack.
-
-So after your No, you won't be hoping you've stopped. You'll know it.
+Why so smooth? Those cravings come mostly from doubt. Even in the trap, you go whole days without it when you're buried in work, and you barely notice. You just aren't wavering on those days. The misery is in the wavering, the "maybe just tonight", the door left open a crack.
 
 ## Free from the day of your No {-}
 
-On the day you say your No, you're already a man who doesn't do it. You don't become him later, once the Little Monster has starved quiet. You're that man in that moment.
-
-So don't wait for the itch to fade before you let yourself be happy. Go outside. Eat a real dinner. Laugh at something.
+On the day you say your No, you're already a man who doesn't do it. You don't become him later, once the Little Monster has starved quiet. So don't wait for the itch to fade before you let yourself be happy. Go outside. Eat a real dinner. Laugh at something.
 
 ![](images/illustrations/easy-way-real-dinner.png){.illustration width=80%}
 
 ## Why glad {-}
 
-The Bible has older names for the two instructions, and it puts the gift first. Being glad is receiving grace, a welcome you didn't earn. Deciding is repentance, and repentance doesn't mean feeling terrible. It means a change of mind. You turn around and walk back toward God. A forgiven man acts like a forgiven man.
+The Bible has older names for the two instructions, and it puts the gift first. Being glad is receiving grace, a welcome you didn't earn. Deciding is repentance, and repentance doesn't mean feeling terrible. It means a change of mind. You turn around and walk back toward God.
 
-Guilt sets up the next fall. The man who decides, then spends three weeks feeling filthy, is still moping. He's just doing it in church clothes. He ends up back in the trap.
+There's a plain reason too. Guilt sets up the next fall. The man who decides, then spends three weeks feeling filthy, is still moping. He's just doing it in church clothes. He ends up back in the trap.
 
-The Christian has an answer to guilt, if he'll take it. John wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness." Forgiven, and clean. It doesn't say God might. If you're Catholic, Confession is where you say it. That promise is for the man walking out of the habit. It isn't permission for the man planning tomorrow night.
+The Christian has an answer to guilt. John wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness." Forgiven, and clean. That promise is for the man walking out of the habit. It isn't permission for the man planning tomorrow night.
 
-One man told his story on video. He'd spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. He turned it around. The reason to repent, he said, is that God is good, not that you are bad.
+One man spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. The reason to repent, he said, is that God is good, not that you are bad.
 
-Drop the self-hatred. It never helped you once. The years are spent either way, and hating yourself buys none of them back. What's still yours is the years ahead.
+Maybe your wife is hurt by this, or will be, and glad sounds obscene. The gladness is about being rid of the habit. It isn't about what the habit cost her. A man can be glad he's out and sorry for what he did in the same hour. Keep the gladness quiet around her, and never set it against her grief.
 
 And you can't order yourself to feel glad about losing something you value. You don't have to. You aren't losing anything. Once you know that, the gladness comes by itself.
 
@@ -78,7 +72,7 @@ And you can't order yourself to feel glad about losing something you value. You 
 
 **Don't say your No yet.** Say it once you've seen through every lie, at the final step. A vow made on the strength of one good chapter is how the old vows were made.
 
-Waiting isn't a night off from seeing. Turn around tonight in your mind. Confess it now. Forgiveness never has to wait. If you've already stopped, stay stopped. Only the spoken No waits for its day. Until then, if you carry a plate, carry it with your eyes open, and notice whose voice talked you into it.
+If you pray, confess it now. Forgiveness never has to wait. If you've already stopped, stay stopped. Only the spoken No waits for its day. Until then, if you carry a plate, carry it with your eyes open.
 
 What makes this decision hold isn't guilt, and it isn't grit. It's that you've seen the trap for what it is.
 
@@ -136,3 +130,5 @@ What makes this decision hold isn't guilt, and it isn't grit. It's that you've s
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 23 and audits. 'The fault was in the resolve' (contradicted The Empty House) is now 'The fault wasn't in your resolve. It was in what you still believed.' One paragraph squares 'don't try to quit' with 'decide'. The vow paragraph is the wording sheet's (the No is not vow fifty-one). 'the final step' lower-case in running text. 1 John 1:9: comma after 'the sins' removed (WEBU). The video testimony line (Brother Zeke, unverified auto-captions, audit B row 47) is now a paraphrase without quote marks; restore the quotation only after someone listens. One clause for Catholic readers. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 11: the 'not vow fifty-one' account is cut to two sentences here; the full version stays in The Final Step. Cut: 'Every old vow was made the morning after ... it bets nothing on tomorrow's strength.' -->
+
+<!-- 2026-12-08 ROUND 2 (R5; James: "EVERY lie addressed... finish the book, say no and mean it"): Trimmed (vow account cut, home is The Final Step; self-hatred paragraph; Catholic Confession line, kept in The Final Step). 'The movie you choose to run in your head' now 'the film you run in your head' (book-wide term). New in 'Why glad': glad he's out and sorry for what it cost her in the same hour; keep the gladness quiet around her (Liar line: 'I can't do glad while she cries'). -->

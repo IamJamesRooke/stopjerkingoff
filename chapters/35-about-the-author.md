@@ -6,7 +6,7 @@
 
 The author is a man who was run by lust for decades. It cost him three girlfriends, a fiancée and a wife. He wrote this book for one reader: himself.
 
-Then he noticed he wasn't the only one. He was on a ship sitting low in the water, full of men caught the same way, and it's a very large ship. The world has plenty of problems, and it needs its men awake to face them. While lust runs a man, he doesn't get near what he was made for.
+Then he noticed he wasn't the only one. He was on a ship sitting low in the water, full of men caught the same way, and it's a very large ship.
 
 ![](images/illustrations/author-very-large-boat.png){.illustration width=80%}
 
@@ -19,3 +19,5 @@ That's why the book went out to everyone. His name isn't on it, because he isn't
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): the ship said in place for a reader who opens this page first; 'Having been that man did' recast for the ear; 'never' softened. 'Self-confessed degenerate' kept (James's own words) and flagged. Before and after: editorial/devil-merge/review/r1/p10-EDIT.md. -->
 
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 22, 24, 25. 'Self-confessed degenerate' cut (15 offended, 13 confused at this page) and the 'forty percent' sentences cut (One-Star Drill 16 and 18: a made-up number on the last page of a book about checking the Liar's story). Now two plain sentences on who he is, from his own account earlier in the book. How long he has been free is NOT stated: left for James, marked above. Ship and drawing kept. -->
+
+<!-- 2026-12-08 ROUND 2 (R6; James: "every lie addressed, forget my ego, get them to finish"): cut 'The world has plenty of problems...' (two sentences). -->

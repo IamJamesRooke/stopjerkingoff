@@ -2,110 +2,86 @@
 
 # Where the Line Is {#where-the-line-is}
 
-<!-- 2026-12-06 five-star run: Round 1. 'The front step' (the Final Step's own picture) no longer used for force; the guard for harm to others now comes first, then 'don't drag yourself over by force', then 'Keep reading'. Reasons before the Bible: the three questions and the 'better decisions' question now come before Proverbs 5:15. The bridge picture and its drawing cut; 'line every man who ever lived' drawing cut; new drawing 'line rooms down the hall' (tools/draw_bD-ch36-39.py) at the rooms. 'The second look, held on purpose' added to What isn't lust; a plain reason beside 'it was his idea'; the swipe added to the rooms; the 'at least' list kept as bullets (VOICE rule 6) but called excuses, with 'Four excuses, four doors'. 'The line' the Liar reads is now 'the new rule'; 'nudge' now 'push'; 'Fair enough' now 'All right'. A hopeful line for the single man past forty; the map line clarified. -->
-
-<!-- 2026-12-06 five-star run: Round 2. The separate 'One question for any man' paragraph folded into the questions as the last bullet ('What has it cost you?'), so there is one set of tests, not two. 'Keep reading' now shuts the loophole ('That's not the Liar's "go on."'). 'Look at what sex is' tightened; 'the same test still applies'. -->
-
-<!-- 2026-12-06 five-star run: Round 3 (final). The 'go on' line fixed for the ear (R9, R10); 'nobody has to be used' (R9); one grace line after the map, with a plain line beside it (R8). -->
-
 *A grown man draws his own line.*
 
-You've walked the whole hall now, and looked into every room. Same pest, last room. So here's the question you've been circling. Where exactly is the line?
+He does. You've walked the whole hall now, and looked into every room. So look at the line you drew yourself.
 
-Start with the line you have now. When did you last redraw it? Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging, and the Liar read you the new rule from the yard. It sounded like good sense.
+When did you last redraw it? Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging, and the Liar read you the new rule from the yard. It sounded like good sense.
 
 Nobody should write his grocery list while he's hungry.
 
 ![](images/illustrations/line-grocery-list-starving.png){.illustration width=80%}
 
-You've moved your own line a hundred times. It always crept the same way, toward more. A line that moves whenever you're hungry isn't a line. It's a menu.
+You've moved your line a hundred times, and it always crept the same way, toward more. A line that moves whenever you're hungry isn't a line. It's a menu.
 
 ## Test your own line {-}
 
-Don't take a line from this book yet. Take the one you live by tonight. Maybe it's "no porn, only the hand." Maybe it's "only in my head." Maybe it's "only a woman who wants it too," or "only a woman I love." Hold yours up, and ask it four things.
+Don't take a line from this book yet. Take the one you live by tonight. Maybe it's "no porn, only the hand." Maybe it's "only in my head." Maybe it's "only a woman who wants it too," or "only a woman I love." Ask it four things.
 
 - **Who gets used?** A woman on a screen, a woman in your head who never agreed, a woman in a bed, or you.
 - **What has to be hidden?** A locked door, a wiped history, or a quick "Nothing much" when someone asks about your night.
 - **Would you hand it on?** Would you teach your line to your son? Would you accept it from the man who dates your daughter?
-- **What has it cost you?** Count the costs, not the scenes. The hours. The money. The woman you left, and the one who left you.
+- **What has it cost you?** The hours. The money. The woman you left, and the one who left you.
 
-If your line came through all four clean, you wouldn't be this far into this book.
+Maybe you'd hand yours on. *I'd tell my son a little of it alone is normal and harmless. So would his doctor.* Then hand on all of it. The line that crept. The hours. The closed door. The month off you didn't want to picture. And the doctor answered one question: will it harm his body? Nobody asked him whether it would pay your son anything.
 
-## Every easier line {-}
-
-Here's why it didn't. Every easier line shuts some rooms and keeps one ready. And a room that's kept ready gets used. The Little Monster shuffles down the hall to it. He only needs one.
+Every easier line shuts some rooms and keeps one ready, and a room that's kept ready gets used. The Little Monster only needs one.
 
 ![](images/illustrations/line-rooms-down-the-hall.png){.illustration width=80%}
-
-A man with one room left is nowhere near free.
 
 ![](images/illustrations/liar-says-draw-your-own-line.png){.illustration width=80%}
 
 ## Where this book stands {-}
 
-So here's where this book draws it. You don't have to agree yet. Just hear where the line is, and why.
+Here's where this book draws it.
 
 Sex belongs with your wife, the woman you've promised to keep, because it's the most one body can say to another, and without the promise a man says it and doesn't mean it.
 
-That's the Christian line. This book didn't invent it, and it won't pretend it's anything else. But "it's old" isn't a reason, and neither is "the church says so." So here's the plain case.
+That's the Christian line, and this book takes it as its own. Call it what it is: a stand. It's your body and your life, and no book gets a vote on either. A book can only say where it stands and why, and leave you to hold the reasons up against your own nights. "The church says so" isn't a reason. So here's the plain case.
 
-What is sex? It can make a child, and it ties two people together. With the whole of his body a man says, *all of me, to you.* With no promise under it, he says all of that and keeps the door open behind him.
+Start with the nights you know. The screen, the hand, the film in your head, the stranger. You've looked into each of those rooms. In every one somebody got used, and you came out with a few good seconds and the itch set for tomorrow. Nobody had to quote you a rule. Your own nights drew that much of the line.
 
-"But I asked her, and she agreed." Good. Her yes matters. Without it, it's a crime. But her yes answers only one question: was she willing? The test here is a different one. What did my body say to her, and did I mean it?
+That leaves the hardest room: a willing woman, maybe one you love. Her yes matters. Without it, it's a crime. But her yes answers one question: was she willing? The test here is a different one. What did my body say to her, and did I mean it? With the whole of his body a man says, *all of me, to you.* With no promise under it, he says all of that and keeps the door open behind him. She knows he can leave cheaply, and he knows she can. So each holds something back, and performs a little, and watches.
 
-And look what a kept way out does to two willing people. Each one knows the other can leave cheaply. So each holds something back, and performs a little, and watches. Neither one is ever fully known.
+This is where the plain case is thinnest, and you should know it. Some of those nights felt fine, and no sum can prove a loving couple wrong. The book stands here anyway, for the reason just given: a way out kept open, and a body saying more than the man means.
 
-Be honest the other way too. Some of those nights felt fine. Nobody cried. You drove home whistling. But fine is how the Little Monster sounds when he's just been fed. Ask it a week later. Were you ahead of the man who never went, or back where you started, with the next itch already set?
+And the man alone, with no screen and no film in his head? The one who gets used is him. His drive was built to carry him toward a woman. He spends it on quieting a pest, and he teaches his body to want what asks nothing of him.
 
-And the man alone, with no screen and no film in his head? Nobody else is in the room, so the one who gets used is him. His drive was built to carry him toward a woman. He spends it on quieting a pest. And every time, he teaches his body to want what asks nothing of him.
-
-So the test is simple. Is this a gift, given inside a promise I've already made, out loud and in front of witnesses? Or is it a hit I'm taking, like a dose of a drug?
-
-A gift has a person at the other end and a promise underneath it. A hit has only you.
+So the test is simple. Is this a gift, given inside a promise I've already made? Or is it a hit I'm taking, like a dose of a drug? A gift has a person at the other end and a promise underneath it. A hit has only you.
 
 ![](images/illustrations/line-gift-or-hit.png){.illustration width=80%}
 
-Now put the same four questions to this line. Inside the promise, nobody has to be used. Nothing has to be hidden. You'd hand it to your son tomorrow. And suppose you'd lived by it all along. Would you have made better decisions, or worse? Answer honestly.
+Now put the same four questions to this line. Inside the promise, nobody has to be used, and nothing has to be hidden. You'd hand it to your son tomorrow. And suppose you'd lived by it all along. Would you have made better decisions, or worse?
 
 ## What isn't lust {-}
 
-None of this is against desire. Noticing a beautiful woman isn't lust. The second look, held on purpose, is where it starts. Wanting a wife isn't lust. Wanting your own wife certainly isn't. The Bible says desire was God's idea, and it's how every one of us got here. It's strong on purpose, strong enough to pull a man out of his father's house and into a promise.
+None of this is against desire. Noticing a beautiful woman isn't lust. Wanting a wife isn't lust, and wanting your own wife certainly isn't. Desire is strong on purpose, strong enough to pull a man out of his father's house and into a promise.
 
-Lust is desire with the promise taken out. It wants the woman without the vow, and the pleasure without the person.
+Lust is desire with the promise taken out. It wants the pleasure without the person. A ring doesn't cure it, either. Inside a marriage, sex is still a gift or the old using.
 
-Marriage isn't a room where anything goes, either. Inside the promise, the same test still applies. Sex there is a gift, or it's the old using. A ring doesn't change which.
+## Two lines for the man who reads his Bible {-}
 
-## What the Bible says {-}
+The Liar keeps two cheap answers for a believer.
 
-The Bible draws the line in the same place. Its book of Proverbs, well over two thousand years old, has a father teaching his son to be faithful to one woman. "Drink water out of your own cistern, running water out of your own well." A cistern was the tank a family kept for its own water.
+*The Bible's heroes had several wives.* Some did, and the Bible doesn't hide how those houses went. Jacob's two wives were rivals all their lives. King David's sons turned on each other, and then on him. It reports what they did. It never tells you to copy them.
 
-![](images/illustrations/line-your-own-well.png){.illustration width=80%}
-
-The Liar knows two cheap answers to that, and both come from the Bible.
-
-*Its heroes had several wives.* Some did. The Bible reports it, and it doesn't hide how those houses went. Jacob's two wives were rivals all their lives. King David's sons turned on each other, and then on him. It tells you what they did. It never tells you to copy them.
-
-*Paul said it's better to marry than to burn.* He did. Paul, one of the first Christian leaders, wrote it in a letter to a church. Read what he was telling them. The cure for burning is a wedding. He didn't say a man who burns may help himself.
+*Paul said it's better to marry than to burn.* He did. Paul, one of the first Christian leaders, wrote it to a church, and his cure for burning is a wedding. He didn't say a man who burns may help himself.
 
 ## What it costs {-}
 
-This book won't pretend the line is free. It costs each man something different.
+This book won't pretend the line is free. For a single man it can mean years with no bed, and no date set for a wedding. For a widower, the one woman the line gave him is gone. For a husband whose wife turns away, the line gives him one bed, and it's cold. Every one of those costs is real.
 
-- If you're **single**, it's no bed until a wedding, and no date set for one.
-- If you're **engaged**, it's waiting for a woman who's already in your life.
-- If you're **divorced**, it's sleeping alone again after years of not.
-- If you're **separated**, you're still married, and living as if you weren't.
-- If you're **widowed**, the one woman the line gave you is gone.
-- If you're **seventeen**, a wedding may be ten years off.
-- If you're **married and she turns away**, the line gives you one bed, and it's cold.
+If you've spent years on the wrong side of the line, so have a great many men. The line isn't a verdict on your past. It's a map, and the map starts where you stand.
 
-Every one of those costs is real. Nobody here is going to tell you it's nothing.
-
-And if you've spent years on the wrong side of the line, so have a great many men. The line isn't a verdict on your past. It's a map, and a man can't walk out of a place until he knows where it ends. Your past can be forgiven. And the map starts where you stand.
-
-Don't drag yourself over to the right side tonight by force. Force only wears you out and leaves the Little Monster's room made up. A man walks away from the wrong side when he sees nothing there worth having. Keep reading. Fists won't get you there. Seeing will.
+Don't drag yourself over to the right side tonight by force. A man walks away from the wrong side when he sees nothing there worth having. Fists won't get you there. Seeing will.
 
 Start with the man who's already inside the line, and finds it cold in there.
+
+<!-- 2026-12-06 five-star run: Round 1. 'The front step' (the Final Step's own picture) no longer used for force; the guard for harm to others now comes first, then 'don't drag yourself over by force', then 'Keep reading'. Reasons before the Bible: the three questions and the 'better decisions' question now come before Proverbs 5:15. The bridge picture and its drawing cut; 'line every man who ever lived' drawing cut; new drawing 'line rooms down the hall' (tools/draw_bD-ch36-39.py) at the rooms. 'The second look, held on purpose' added to What isn't lust; a plain reason beside 'it was his idea'; the swipe added to the rooms; the 'at least' list kept as bullets (VOICE rule 6) but called excuses, with 'Four excuses, four doors'. 'The line' the Liar reads is now 'the new rule'; 'nudge' now 'push'; 'Fair enough' now 'All right'. A hopeful line for the single man past forty; the map line clarified. -->
+
+<!-- 2026-12-06 five-star run: Round 2. The separate 'One question for any man' paragraph folded into the questions as the last bullet ('What has it cost you?'), so there is one set of tests, not two. 'Keep reading' now shuts the loophole ('That's not the Liar's "go on."'). 'Look at what sex is' tightened; 'the same test still applies'. -->
+
+<!-- 2026-12-06 five-star run: Round 3 (final). The 'go on' line fixed for the ear (R9, R10); 'nobody has to be used' (R9); one grace line after the map, with a plain line beside it (R8). -->
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'A grown man draws his own line.' Trimmed. Holds the part header, now 'The Last Room'. Gives the plain reason beside the line: every easier line was tested in Part Six and leaked. Parked: the five-ways recap, 'one drug in two strengths', the bridge question 'Does it let you find out who she is?', 'It didn't last three thousand years by being old'. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -157,3 +133,5 @@ SOURCES: Epigraph and body quotation: Proverbs 5:15 (WEB, checked 2026-11-20). "
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): Fix 2. Reordered so the line is argued before it is named: grocery list, then the four questions put to the READER'S OWN line, then 'every easier line keeps a room', and only then the line, in the wording sheet's sentence, owned as the Christian line with the plain case beside it. 'Very old' cut ("old isn't a reason"). New: the answer to 'she agreed' (her yes answers 'was she willing', not 'did I mean it'), what a kept way out does to both, the honest 'some nights felt fine', the solo case with no screen or film, the Liar's two Bible lines (several wives; 'better to marry than to burn', paraphrased, not quoted). 'What it costs' now names seven men, one line each (single, engaged, divorced, separated, widowed, seventeen, married and refused). Cut: 'You may think marriage is a bad bet' (All In carries it). Last line now hands to the new chapter She Never Wants Me (fix 3, S3). Fixes 2, 24; FINDINGS lie 5, Liar lines 35, 36. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul glossed on first appearance. Item 10: cut the forward IOU 'Each of these men gets a straight answer before this book asks him for a thing' (the next chapters are the answers). -->
+
+<!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): the line is now owned as the book's stand in one paragraph ('It's your body and your life, and no book gets a vote on either'), argued from his own nights first, with the thin spot admitted (a loving unmarried couple). The seven-man cost list cut to three sentences; Proverbs cistern and its drawing (line-your-own-well) cut; 'out loud and in front of witnesses' cut from the gift test. Closed 'I would hand it on to my son' (then hand on all of it; the doctor answered a different question). -->

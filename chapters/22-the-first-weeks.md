@@ -6,7 +6,7 @@
 
 *What if the banging never stops?*
 
-The banging stops. You haven't said your No yet, so take this as a preview. It's what the weeks after your No will be like. By then the pest is out of the house. He can't bang on your floor anymore. All he can do is ring the phone, and every urge is one more call from him. Start with one man's first week.
+The banging stops. You haven't said your No yet, so take this as a preview of the weeks after it. By then the pest is out of the house. He can't bang on your floor anymore. All he can do is ring the phone, and every urge is one more call from him. Start with one man's first week.
 
 ## One man, week one {-}
 
@@ -18,9 +18,9 @@ Tuesday is nothing at all. He's almost offended.
 
 Wednesday he wakes up and the old thought arrives with the alarm. His thumb drifts toward the feed he used to scroll first thing. He gets up and starts the coffee instead. By the time it's ready, the thought's gone.
 
-Thursday is a bad day at work, the kind he used to carry home and settle behind a locked door. He carries it home. At eleven it's still a bad day, and no worse than it would've been. He goes to bed annoyed and wakes up fine, with no history to delete.
+Thursday is a bad day at work, the kind he used to settle behind a locked door. At eleven it's still a bad day, and no worse than it would've been. He wakes up fine, with no history to delete.
 
-Friday his wife takes the children to her mother's, and the place goes quiet at eight. For fifteen years that quiet was a starting gun, like the shot that starts a race. He puts on a movie. At ten the movie ends, and he gets up to lock the front door. Only then does he notice the gun never went off.
+Friday his wife takes the children to her mother's, and the place goes quiet at eight. For fifteen years that quiet was a starting gun. He puts on a movie. At ten he gets up to lock the front door. Only then does he notice the gun never went off.
 
 Saturday the bell rings in the shower for a minute or two, fainter. On Sunday he can't remember whether it rang.
 
@@ -28,73 +28,57 @@ Nothing in that week took grit. It was an easy week, and not every man gets one.
 
 ## Another man, week one {-}
 
-He drives a truck, and five nights out of seven he sleeps in the cab. No wife down the hall, and no movie to put on. The phone is his map, his paperwork and his only company, so it rides with him.
+He drives a truck, and five nights out of seven he sleeps in the cab. The phone is his map, his paperwork and his only company, so it rides with him.
 
 Monday and Tuesday he's too tired to notice anything.
 
-Wednesday is the bad one. He parks at nine and pulls the curtain, and the bell goes off the way it has for eleven years. Curtain, bunk, phone. The ringing starts. At ten it's still going. At eleven it's still going, and the Liar comes in, in the driver's own voice. *You're up at five. One time, and you'd be asleep in five minutes.*
+Wednesday is the bad one. He parks at nine and pulls the curtain, and the bell goes off the way it has for eleven years. At eleven it's still ringing, and the Liar comes in, in the driver's own voice. *You're up at five. One time, and you'd be asleep in five minutes.*
 
 He looks at that line. It's true that he'd sleep. It's also how the Little Monster learned to bang at bedtime. Every night he banged, he got paid to stop. Pay him tonight, and he learns that two hours of ringing works.
 
-So the driver doesn't fight, and he doesn't feed. He sits up and puts the light on. He checks the clock. Ten past eleven. He climbs down and walks one lap of the lot in the cold. He texts his brother two words, "Rough night," and doesn't wait for an answer. Back in the bunk the ringing is still there, lower. Sometime after midnight he's asleep.
+So the driver doesn't fight, and he doesn't feed. He sits up and puts the light on. He climbs down and walks one lap of the lot in the cold. He texts his brother two words, "Rough night," and doesn't wait for an answer. Back in the bunk the ringing is still there, lower. Sometime after midnight he's asleep.
 
-Thursday he's tired, and that's all. One short night cost him one slow day. At lunch he notices he has nothing to delete.
+Thursday he's tired, and that's all. Friday the bell rings at the curtain again, at half the size.
 
-Friday the bell rings at the curtain again, at half the size.
+That Wednesday was no fun. It still wasn't a fight. He let it ring for three hours, and no plate came.
 
-That Wednesday was no fun. It still wasn't a fight. He never wrestled anything. He let it ring for three hours, and no plate came.
+If you get his Wednesday, do what he did. Stand up, put the light on, time him, and send two words to one person you've picked ahead of time. Then go back to bed and let it ring. You lose an hour of sleep. He loses a meal. And if you catch yourself halfway in, it isn't too late to get up. Finishing feeds him more.
 
-Your week may look like the first man's or the second's. Either way it's made of the same two things, the leftover itch and the bell. For some men the bell goes on ringing, now and then, for months. That changes nothing. It's the same bell, it gets the same answer, and it wears out the same way.
+A rough week like his doesn't make you the miserable quitter, the man who grits his teeth and misses it. That man keeps the room ready for the pest. You don't. Tense, tired and short with your wife is a hard week, and it passes.
 
-## The first bad hour {-}
-
-Sooner or later you may get that driver's Wednesday. Here's what to do with your hands. None of it is fighting. You're letting it ring, somewhere other than flat on your back in the dark.
-
-1. **Stand up.** The bell is tied to lying there.
-2. **Put the light on.**
-3. **Time him with the ten-minute timer.** He comes in waves, and you're only watching.
-4. **Go to another room, or outside.** If you can, leave the phone in the room you left.
-5. **Message one person.** Pick him now, by name. Two words will do: "Rough night." He isn't your guard. You're just not alone with it.
-
-Then go back to bed. If the ringing is still there, let it ring. You lose an hour of sleep. He loses a meal. And if you catch yourself halfway in, it isn't too late to get up. Finishing feeds him more.
+And if one midnight the old line sounds true again, that's no verdict on you or on anything you've seen here. Decide nothing at midnight. Say the line out loud at noon and look at it then.
 
 <!-- 2026-12-06 R3-FIXLIST: drawing cut (Let It Ring's armchair does the 'nobody gets up' job); parked for the lead editor: ![](images/illustrations/first-weeks-nobody-got-up.png){.illustration width=80%} -->
 
 ## The leftover itch {-}
 
-The leftover itch is what the banging shrinks to once the pest is out of the house and nobody's coming with a plate. It's a faint, empty, restless feeling, a sense that there's something you ought to be doing.
+Your week will be made of two things. The first is the leftover itch. It's what the banging shrinks to once nobody's coming with a plate: a faint, empty, restless feeling, a sense that there's something you ought to be doing.
 
 It doesn't hurt. Some days it's louder than others, and louder is still only an itch. The Little Monster gives up like a toddler at bedtime. He's loud, then whiny, then quiet.
 
 ![](images/illustrations/first-weeks-loud-whiny-quiet.png){.illustration width=80%}
 
-Men who quit by gritting their teeth get through this part too. The itch isn't what brings them down. The cues do.
+A few weeks in, some men get a real ache low in the body, and the Liar calls it a medical matter. A dull ache from going without is harmless. It eases by itself, usually within hours, and the body clears itself in sleep. Pain that's sharp, or that lasts for days, is a matter for a doctor. Neither one is a matter for the hand.
 
 ## The old bell {-}
 
-For years you've answered the itch at set times and in set places. Now the places themselves set the pest off. The bed. The shower. The empty house. The phone in the dark. So does the app you used to open. The bell is the cue. The call is what the bell sets off. The bell sounds like three plain thoughts. "I'm in bed." "I've just woken up." "Everyone's out."
+The second thing is the bell. For years you've answered the itch at set times and in set places. Now the places themselves set the pest off. The bed. The shower. The empty house. The phone in the dark. The bell sounds like three plain thoughts. "I'm in bed." "I've just woken up." "Everyone's out."
 
-Nothing's wrong with you. It's an old groove, and it wears out if you don't treat each misfire as a crisis. When the bell rings in the first days, you'll think, "This is when I'd normally do it." That's all it is. A cue is a reminder, and it can't give you orders. The world will keep ringing the bell too. It doesn't stop selling because you stopped buying.
-
-One man makes the bell louder. He quit to win a reward, like more energy or confidence, so he checks himself every morning, and every stray thought looks like failure. Leave the bell alone, and it wears out.
+Nothing's wrong with you. It's an old groove, and it wears out if you don't treat each misfire as a crisis. A cue is a reminder, and it can't give you orders.
 
 ## "When does it go for good?" {-}
 
-Many men report a few weeks. For some, the bell rings now and then for months. Nobody can give you the day, and you don't need it. Don't wait for it to vanish. A man who waits keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone. The Liar is glad to answer it for him. "It'll never stop. You'll feel like this forever." That's the whole lie, and the bell itself says otherwise.
+Many men report a few weeks. For some, the bell rings now and then for months. Nobody can give you the day, and you don't need it. A man who waits for it to vanish keeps asking, "Is it gone yet?" That question breeds the very fear he wanted gone, and the Liar is glad to answer it. "It'll never stop. You'll feel like this forever."
 
-If a twinge comes, let it pass, or pray, and get on with your day. Left alone, the bell gets fainter.
+Know one more thing ahead of time. After a long quiet, even a year of it, the bell can ring one night at full strength. The Liar will say it never died, and you were only holding your breath. A man holding his breath feels it every minute, and you'd gone months without a thought of it. One loud night is an old cue hitting a tired man. It gets the same answer as the first week's, and it passes the same way.
 
 ## Name it {-}
 
-In the first weeks after your No, when the leftover itch comes, or the old bell at bedtime, accept it. The feeling isn't bad. What hurts is wanting something and believing you can't have it. So don't mope. Name it:
+When the itch comes, or the old bell at bedtime, accept it. The feeling isn't bad. What hurts is wanting something and believing you can't have it. So don't mope. Name it:
 
 "I know what this is. It's the Little Monster starving. Men still feeding him live with this every day of their lives. Free men soon stop having it. Isn't it marvelous that I'm nearly rid of it?"
 
 ![](images/illustrations/marvelous-nearly-rid-of-him.png){.illustration width=80%}
-
-All through those weeks, something wonderful is happening. You're starving the Little Monster, and the Liar will try every trick to get the pest fed. One will catch you off guard, when a short video plays by itself, or a woman walks past and you look twice, and for a second you forget you've stopped. Each one you see through is a trick the Liar has lost.
-
-Paul, one of the first Christian leaders, wrote two things about these moments. "No temptation has taken you except what is common to man." And "God is faithful," he says, and will "make the way of escape." So there's always a way out. Often it's as plain as letting the moment pass.
 
 And it's not a sin to be tempted. The letter to the Hebrews, in the New Testament, says Jesus was tempted in every way, as we are, and did not sin. An urge that turns up uninvited is like weather. It comes and goes, and it's no verdict on you.
 
@@ -175,3 +159,5 @@ And it's not a sin to be tempted. The letter to the Hebrews, in the New Testamen
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 16 and audit B row 52. New 'Another man, week one': a truck driver alone in his cab, with one bad night told in full and ending with no plate (answers 'His easy week isn't mine' and the 2 AM line 'One time and I'd be asleep in five minutes'). New 'The first bad hour': five plain steps, framed as letting it ring. Says plainly that for some men the bell rings for months and that this changes nothing. 'It takes a few weeks' is now 'Many men report a few weeks'; 'wears out fast' and 'Each bell is fainter than the last' softened. The halfway line is the wording sheet's. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 2: after the No the pest is outside and can only ring the phone, so the driver's Wednesday and the bad-hour steps now say ringing, not banging (said once at the top). Item 8: bad-hour steps match Let It Ring (stand up, light on, the ten-minute timer, another room or outside, message one person: 'Rough night'). Item 3: 'his pet' -> 'the pest'. Item 4: Paul glossed. -->
+
+<!-- 2026-12-08 ROUND 2 (R5; James: "EVERY lie addressed... finish the book, say no and mean it"): Cut under 1,500: the numbered 'first bad hour' list folded into one paragraph after the driver (Let It Ring has the list), Paul's 'no temptation' quote (kept in Will It Be Harder), repeats. New before the No: the bodily ache (harmless, eases in hours, cleared in sleep; sharp or lasting pain is for a doctor, never the hand) and the full-strength ring after a quiet year ('holding my breath' answered). -->
