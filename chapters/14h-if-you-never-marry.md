@@ -1,28 +1,4 @@
-# The Screen Is My Share {#the-screen-is-my-share}
-
-*The women all went to a few men. I'll never marry. The screen is my share.*
-
-That one doesn't feel like an excuse. It feels like honesty, and that's why the Liar likes it. Start with the part that's true.
-
-![](images/illustrations/liar-says-the-screen-is-your-share.png){.illustration width=80%}
-
-On the dating apps, a few men get most of the attention, and most men get very little. One big dating site, OkCupid, checked its own numbers in 2009. The best-looking men got eleven times the messages of the plainest. If you're in the second group, you're not imagining it, and it isn't all your fault.
-
-Now be exact about what's on your table tonight. The screen. The hand. The swiping. Maybe a stranger from an app, gone by morning. You've had some of these for twenty years. If they satisfied a man, you'd be satisfied by now. Are you?
-
-They're not a smaller helping of what a married man has. They're not a helping at all. A share of dinner is food, and this is a picture of dinner.
-
-![](images/illustrations/never-marry-picture-of-dinner.png){.illustration width=80%}
-
-So "my share" is the lie. What a husband and wife have is a good thing, and you may miss it. That's a real loss. The screen was never a share of it.
-
-Then a harder question, about the habit and not about you. What did it take out of the years when you might have met someone? A hundred things go into why a man is single, and some were never in your hands. But every night the habit used up the push that gets a man across a room to say hello. It didn't comfort the man who was shut out. It kept him busy while a door he could have walked through stayed shut.
-
-So the choice was never the screen or a wife. It's two roads. On the first you're sixty-five and still at the screen, and nobody has been let in. The other comes with no guarantee, at thirty or at fifty. But it's the only road a wife could be on, and it isn't empty without one. A man with no wife still has his time and his strength, and they were built to be spent on something. A screen isn't something.
-
-![](images/illustrations/never-marry-two-roads.png){.illustration width=80%}
-
-That leaves the Liar one line, and it's his heaviest. *Fine. But nobody goes years on nothing.*
+<!-- 2026-12-08 ROUND 3: THIS FILE NOW HOLDS NO CHAPTER. The Screen Is My Share (pull 2.1; "not me" for most readers, "this one is me" for the single men) is merged into 14g-she-never-wants-me.md as its first half, "The man nobody picked", with all three drawings. This file is out of all three lists in _bookdown.yml; site/redirects.txt sends the-screen-is-my-share.html to she-never-wants-me.html. The notes below are kept for the record. -->
 
 <!-- 2026-12-06 five-star run: Round 1. 'Who's handing it out' and its drawing (world-the-feast) cut; its one line ('happy to sell you a screen, as long as you stay on the couch') folded into the close; 'feast' gone. OkCupid line now says what the site found (11x the messages, source below); '1960s' softened to 'For sixty years now'. The Liar added in the middle ('the Liar under the window called it your share') and the Little Monster in the body (the plate). Widening: 'The swiping and the scrolling. The second look at the woman in line.' 'what the husband has' now 'what a married man has'; 'taught you to lose interest' now 'taught plenty of men'; 'loses his appetite' now 'can lose'; 'Nobody ever knocks' now 'Nobody comes to the door'; a lead-in for the dark-thoughts line; Paul's letter named. Third 'picture' line in The rest of your life cut. -->
 

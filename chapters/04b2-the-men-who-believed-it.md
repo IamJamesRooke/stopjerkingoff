@@ -50,13 +50,31 @@ Ask what you're reaching for at midnight. Often it isn't a body. It's someone wh
 
 That wish is good. It just can't be bought with a monthly fee. Someone paid to act glad to see you is doing a job. The Liar calls it closeness and sends the bill.
 
-Maybe you have a wife, and she's gone cold. That's a real loss. But look at what the paid voice does with it. Every warm word you have left goes out through the phone, and you walk back into your own house with none.
+Maybe you have a wife, and she's gone cold. That's a real loss. But look at what the paid voice does with it. Every warm word you have left goes out through the phone, and you walk back into your own house with none. Keep one back for her. Ask her one real question at supper.
 
 Or maybe there's no one, and at midnight nobody real is going to answer. That night is hard. The paid voice doesn't fill it. It makes it feel filled, which is how next month's midnight comes out just as empty.
 
 Being known takes a real person. One who can say no. One who's still there when your money runs out.
 
-If this is you, add up what you've paid this year. Then ask what it bought you. There's no shame in the sum. When the paying stops, that wish is free to go where it belongs: to real people who can know you back.
+If this is you, add up what you've paid this year. Then ask what it bought you. There's no shame in the sum.
+
+## The first midnight {-}
+
+What a man in this room fears most is the first midnight without her. So picture it now, and plan it in daylight. A plan made at noon takes most of the fear out of that hour.
+
+**In daylight, take your card off the site and close the account.** A lonely man at midnight shouldn't be one tap away from a bill.
+
+**Put a real voice into the evening, early.** At eight or nine, ring one person. A brother, a daughter, an old friend two towns away. Make it a call and not a message. Five minutes about the weather will do. You wanted to hear somebody say your name, and they'll say it for nothing.
+
+**If there's nobody to ring, write.** Sit at the kitchen table and write a letter by hand to someone you've lost touch with. Mail it in the morning. The warm words you'd have typed to her are still yours. Send them where they can be answered.
+
+**At her hour, be out of the room where you paid.** The phone stays in the kitchen. Sit on the back step, or in a chair by a lamp. Say it once, out loud. "I'm lonely, and I've been paying for it."
+
+Then go to bed. That night will be quiet and flat, and it'll hurt some. It will also be the first lonely night in a long while that cost you nothing and hid nothing.
+
+Maybe your name in your town or your church makes telling anybody feel impossible. Then tell a stranger whose work is keeping confidences. A pastor in another town. A counselor. A doctor.
+
+When the paying stops, that wish is free to go where it belongs: to real people who can know you back.
 
 Now suppose you never open another site. One lie is still waiting for you, in the dark, with no screen at all.
 
@@ -91,3 +109,5 @@ None of the court cases claims the site caused the crime; prosecutors record whe
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 7: 'message one person' (was 'send one true message to one real person'). -->
 
 <!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut ~25%: the restatements after each of the three reports, the message-one-person advice (home is The Lonely Room), the "God knows a man all the way through" line (it decorated), the cold-wife paragraph to three sentences. The three reports and both Liar lines are kept. No open line had its home here. -->
+
+<!-- 2026-12-08 ROUND 3: new section 'The first midnight', a concrete plan for the lonely man on paid chat (readers 9 and 13: 'a concrete plan for the first midnight', 'the card on file', 'I cannot confess in my own congregation'): card off the site in daylight, one real voice early in the evening, a letter by hand if there is nobody, out of the room at her hour, one true sentence aloud, and a stranger bound to confidence for the man whose name depends on silence. One line for the husband: keep a warm word back for his wife. No URLs, no helplines. Nothing cut. -->

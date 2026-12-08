@@ -57,8 +57,8 @@ the-man-led-by-a-woman.html the-chase.html
 the-hookup.html shes-real.html
 the-collector-and-the-customer.html shes-real.html
 the-test-drive.html but-im-going-to-marry-her.html
-if-you-never-marry.html the-screen-is-my-share.html
-the-world-it-made.html the-screen-is-my-share.html
+if-you-never-marry.html she-never-wants-me.html
+the-world-it-made.html she-never-wants-me.html
 the-rigged-game.html all-in.html
 the-safe-road.html all-in.html
 can-i-compartmentalise.html a-city-without-walls.html
@@ -73,3 +73,5 @@ never-test-it.html let-it-ring.html
 isnt-it-marvelous.html the-first-weeks.html
 # 2026-12-08 compute run (group S): Every Man in the Trap was folded into A Scroll Isn't Porn.
 types-of-user.html fantasy-and-the-thought-life.html
+# 2026-12-08 round 3: The Screen Is My Share was merged into She Never Wants Me.
+the-screen-is-my-share.html she-never-wants-me.html

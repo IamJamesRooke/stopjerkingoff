@@ -2,6 +2,8 @@
 
 That reason is company. The lie says, "It feels like somebody's there."
 
+Maybe your house is full tonight. Read this for the night it isn't, and for the man you know who eats alone.
+
 ## After the date {-}
 
 It comes in a small size first. A date went badly, or nowhere. Or she ended it last week, and you keep checking your phone. Or your wife has gone to bed with her back to you. Tonight of all nights, the Liar says, you're owed something. The ache is real. The debt isn't.
@@ -40,7 +42,7 @@ Here's a first step, for this week. Two small things.
 
 Message one person today. A cousin, an old workmate, the friend you stopped calling. Two lines will do. "Thought of you. How are things?" If you can't think of one name, go straight to the second thing.
 
-Pick one place where the same people turn up every week, and go there on the same day each week. A church, a gym class, a ball game in the park, a chess club, a volunteer shift. If you live on the road, make it a phone call: the same person, the same evening, every week. You don't have to be charming. You only have to keep turning up. Strangers become people you know by being in the same room week after week.
+Pick one place where the same people turn up every week, and go there on the same day each week. A church, a gym class, a ball game in the park, a chess club, a volunteer shift. If you live on the road, or in a barracks, or forty miles from the nearest town, make it a phone call: the same person, the same evening, every week. You don't have to be charming. You only have to keep turning up. Strangers become people you know by being in the same room week after week.
 
 That takes weeks, maybe months, and this book won't pretend otherwise. In between there'll be evenings of four walls and nobody. They'll be lonely. They were lonely with the screen too. Without it, a lonely evening is only lonely. You've hidden nothing, and you've added no brick.
 
@@ -53,6 +55,18 @@ Some night you'll go to the place, stand near the wall, talk to nobody, and driv
 He's right, and it's no compliment. The screen never made you ache for people, because it never put you near any. That ache on the drive home isn't the itch. It's your hunger for people, awake and working. A hungry man feels it most when he walks past a kitchen.
 
 The first few times are the worst, because you're out of practice. Out of practice isn't broken. Go back next week.
+
+## What the long nights did {-}
+
+One lonely man carries something heavier. He's had years alone with a screen and nobody to notice. What he watches now is darker than anything he'd have looked at ten years ago, and it frightens him. *That's no little monster,* the Liar says. *That's you. You're past help.*
+
+It isn't you. A line creeps furthest in an empty house. The same plate goes stale, and nobody's there to make a man look up. Where you ended up measures how long the pest was fed, and how alone you were while it happened. It doesn't measure what you love. The pest is the same size he always was. Only the menu grew. Unfed, those tastes fade the way they came.
+
+And that fright is your own good sense, still awake.
+
+You can't tell your friends, and you don't have to. Tell a stranger whose work it is, a doctor or a counselor. One sentence opens it. "What I've been watching frightens me, and I want help to stop." They've heard it before, and they're bound to keep it.
+
+One part can't wait. If any of it is against the law, or a child is in it, it stops today, and you go to a lawyer or the police today. That's the hard road, and it's the road back. You're not past help.
 
 ## The black nights {-}
 
@@ -105,3 +119,5 @@ So the next time life presses on you, ask one small thing. Do I need this, or do
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 11. New sections: The man with nobody (forty, broke, awkward; the truck cab; one message today and one weekly place; honest about the weeks before company exists; touch named as a real loss), The night going out made it worse (that ache is not the itch), The black nights (one plain sentence; crisis note moved beside it and matched to the wording in the other chapters). Liar lines 22, 24 and 32. Fix 25: the day-280 quotes paraphrased without quote marks (Audit B could not open the thread). Lewis identified in place. -->
 
 <!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut ~17%, keeping the homes whole (the man with nobody: message one person, one weekly place; the full crisis note). Gone: the C. S. Lewis "harem of imaginary brides" quote (a third reference, and a second picture beside the bricks), "it comes in two sizes" set-up, restatements in the day-280 passage and the going-out night, the last "whatever you believe" line. No open line had its home here. -->
+
+<!-- 2026-12-08 ROUND 3: new section 'What the long nights did' answers the man whose tastes went dark ('this isn't a little monster, it's me, I'm past help'; 'I can't tell a soul'; reader 10): the crept line is the pest's work in an empty house, not his nature; it fades unfed; one sentence to a doctor or counselor; anything illegal or involving a child stops today, with a lawyer or the police, as The Final Step says. One opening line for the man whose house is full (readers 5, 15). The weekly phone call now names the barracks and the farm as well as the road (readers 1, 9, 11). Nothing cut. -->

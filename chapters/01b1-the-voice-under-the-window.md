@@ -63,7 +63,7 @@ You don't have to agree to anything in advance. For now, just look.
 
 ![](images/illustrations/empty-house-look-first.png){.illustration width=80%}
 
-Maybe that Tuesday isn't your story. You never swore off anything, because you never had to. You could stop any time, you say. Let's see.
+Maybe that Tuesday is your story, and you know you're held. Maybe it isn't, and you could stop any time. One test serves both men.
 
 <!-- 2026-12-02 PANEL REWRITE (James: 'something feels off', full reader review). Diagnosis: the chapter re-staged the reveal the Empty House had just made, never paid off its question about rent, never explained the ventriloquist in place, and left dangling lines ('That was the sentence on Tuesday', the song from an ad) and a contradiction ('somebody else's pet'). Now: opens by answering the rent question (the sentence is the rent); the ventriloquist is explained in place; the devil gets his own section; John 8:44 given its context (said to religious men who wanted Jesus dead); the skeptic gets a plain test ('Did just tonight ever stay just tonight?'). Cut: the song from an ad, 'That was the sentence on Tuesday', 'somebody else's pet', 'make it look big'. -->
 

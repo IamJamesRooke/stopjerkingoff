@@ -14,17 +14,55 @@ So how can this book say the habit has no benefits at all?
 
 A benefit is something you're better off for having had. A meal is a benefit. So is a night's sleep. Almost every drug that hooks a man feels good for a moment, and nobody counts that as a point in its favor.
 
-So the claim is a small one, and an exact one. A few good seconds, and no benefit at all. Don't take that on trust. Take the seconds apart and look. There are three things in there.
+That makes the claim a small one, and an exact one. A few good seconds, and no benefit at all. Don't take it on trust. Take the feeling apart and look. There are three things in it.
 
-## Take the few seconds apart {-}
+## Take it apart {-}
 
-**The first is relief.** The Little Monster stops banging on the floor. This is most of what you feel, and it isn't really pleasure. It's an irritation ending, like yanking off a shoe that pinched all day.
+**The first is relief.** The Little Monster stops banging on the floor. This is most of what you feel.
 
-**The second is the rush itself.** This part is real, and it lasts a few seconds.
+**The second is the rush itself.** It's real, and it lasts a few seconds.
 
 **The third is the calm after.** Your body goes loose and sleepy. That's real too.
 
-So most of it is the banging stopping, and the rest is real. Now weigh the real part like anything else you buy. On one side, a rush of a few seconds and a sleepy body. On the other side, start with the hunt. A man will spend forty minutes scrolling for the right video, or swiping for the right face, for an ending that's over in seconds. He has picked jobs with less care. Then the itch is set going again for tomorrow.
+The rush and the calm are easy to believe. The relief is the hard one, because it doesn't feel like relief. It feels like pleasure.
+
+## The man in the tight shoes {-}
+
+Picture a man who wears shoes two sizes too small. He wears them all day, for the joy of taking them off at night.
+
+Ask him about that joy. At ten o'clock he sits down on the edge of the bed and pulls them off. His toes spread out on the cool floor, and he groans out loud. It's the best minute of his day. He isn't making it up, and you'd never talk him out of it.
+
+Now ask his feet if the shoes do him any good. They can't tell you. All they know is that it felt wonderful when the pinching stopped.
+
+That's why you can't feel the difference. Relief and pleasure feel the same from the inside. No man ever caught the difference by paying closer attention at bedtime.
+
+He'd have to look somewhere else. He could look at his day. He limped through all of it, and he never blamed the shoes. He could look at the week he spent at the beach in sandals. He never once missed that minute on the edge of the bed. With no pinch, there was nothing to take off.
+
+You've had your week in sandals. Maybe it was a week in your in-laws' guest room, with the thin walls. Maybe it was a camping trip. It couldn't happen, so the Little Monster didn't bother to bang. Did you spend that week missing a pleasure? Or did you mostly not think about it?
+
+A real pleasure gets missed when it's gone. Relief doesn't, once the pinch has gone with it.
+
+## "It puts me to sleep" {-}
+
+Two men will say their case is different. The first one sleeps right after.
+
+Here's what he gets. His body goes loose, and he's asleep in a few minutes. That's real, and he gets it tonight.
+
+Here's what he's charged. His bed is where the pest wakes up now. He lies down, the banging starts, and he can't settle until the plate goes up. He's paying every night to shut off an alarm, and the paying is what set it. Then the hunt runs long, and it comes out of the same night's sleep.
+
+Check that against your own life. At ten years old you slept without paying. In the guest room you slept without paying.
+
+## "It's how I unwind" {-}
+
+The second man comes off a twelve-hour shift with his back aching. This is how he comes down.
+
+Here's what he gets. The rush, and a few loose minutes after.
+
+Here's what he's charged. The shift is still in his back, because the plate took none of it off. A man will spend forty minutes hunting for the right video, or swiping for the right face, for an ending that's over in seconds. He has picked jobs with less care. Those forty minutes came out of a short night. And part of what he unwound from wasn't the shift at all. It was the pest, who started banging on the drive home.
+
+A hot shower, a meal and his feet up would bring him down from the shift. They can't quiet the pest. The plate can't either, for long. He'll be banging again on tomorrow's drive home.
+
+It pays him a little, then. But most of what it pays, it took from him first.
 
 ![](images/illustrations/feels-good-one-evening-diagram.png){.illustration width=80%}
 
@@ -32,23 +70,25 @@ And the rush shrinks. Over the years the price goes up, and the portion goes dow
 
 ## Ten minutes later, and tomorrow night {-}
 
-Here's a test for a benefit. Don't ask, "Did it feel good?" Ask, "Ten minutes later, and tomorrow night, am I ahead of the man who never went up?"
+No study stands behind any of this, and this book claims none. Here's a test for a benefit that you can run yourself, this week, while you're still going up.
 
-Run a good dinner with friends through it. Ten minutes later you're fed, and you've laughed. Tomorrow night you're still glad you went. You're ahead of the man who stayed home.
+Don't ask, "Did it feel good?" It did. Ask two other questions.
 
-Now run the habit through it. Ten minutes later, you may be clearing your history or deleting the chat. That tells you something. But say you're not. Say you've got nothing to hide and no shame at all, and you feel fine.
+Ten minutes later, ask, "Am I better off than before the banging started, or only back there?"
 
-Fine compared with what? Compared with an hour ago, when he was banging. Now compare yourself with the man who never went up. He's calm too, and nobody had to bang on his floor first. He'll be sleepy at eleven, same as you, and it won't cost him a plate.
+Maybe you're clearing your history or deleting the chat. That tells you something. But say you're not. Say you've got nothing to hide and no shame at all, and you feel fine. Fine compared with what? Compared with an hour ago, when he was banging. Set yourself beside a man who never went up at all. He's calm too, and nobody had to bang on his floor first. If you can't picture being him, picture yourself that week in the guest room. You felt fine then too, and it cost you nothing.
 
-Then tomorrow night comes. The Little Monster bangs at the same hour, or a little sooner. Last night's plate bought you nothing for tonight. So you're not ahead. You're back where you started, with tomorrow's itch already set, and that's true even for a man who feels no shame at all.
+The next evening, ask, "Is tonight's banging any quieter for last night's plate?"
 
-You can run this test yourself this week, while you're still going up. It needs no study, and this book doesn't claim one. Ten minutes after, ask, "Am I better off than before the banging started, or only back there?" The next evening, ask, "Is tonight's itch any smaller for last night's plate?" A week of answers is your own evidence, and it beats anybody's slogan, this book's included.
+Run a good dinner with friends through the same two questions. Ten minutes later you're fed, and you've laughed. The next evening you're still glad you went.
+
+A week of your own answers beats anybody's slogan, this book's included.
 
 ## "One little vice" {-}
 
 Maybe you'll grant all that. Then the Liar tries another line. "Fine. It's like candy. Every man gets one little vice."
 
-Think how you treat candy. You eat it in front of people. You don't lock the door or hide the wrapper. And candy stays little. This one wants more, and newer, and you've been giving it more for years. You could drop candy any day. You've tried to drop this. That tells you about the hook, not about you.
+Think how you treat candy. You eat it in front of people. You don't lock the door or hide the wrapper. And candy stays little. This one wants more, and newer, and you've been giving it more for years.
 
 ![](images/illustrations/feels-good-not-candy.png){.illustration width=80%}
 
@@ -58,13 +98,13 @@ Right at the peak, the Liar throws a question up from the yard, in your own voic
 
 ![](images/illustrations/feels-good-question-at-the-peak.png){.illustration width=80%}
 
-So answer it straight. What would you actually lose?
+Answer it straight, then. What would you actually lose?
 
 Start with the feeling. The habit never made it. Your body did. The rush belongs to sex, and nobody's taking sex out of the world. If you have a wife, that's where it belongs.
 
-Maybe you have no wife, and none in sight. Or you have one, and the bed has been cold a long time. Nobody can promise you a warm one, and this book won't. For you those seconds are a real loss. They still cost more than they pay. You pay with the hunt, and with the banging that comes back sooner every year, for a few seconds alone that leave you where you were.
+Maybe you have no wife, and none in sight. Or you have one, and the bed has been cold a long time. Nobody can promise you a warm one, and this book won't. For you those seconds are a real loss. They still cost more than they pay.
 
-What goes, for every man, is the banging. The man who never started has that quiet at breakfast, at his desk and on the drive home, and he doesn't pay for it.
+What goes, for every man, is the banging. A man with no pest upstairs has that quiet at breakfast, at his desk and on the drive home, and he doesn't pay for it.
 
 You've been paying, night after night, for a taste of what he gets all day for free.
 
@@ -119,3 +159,5 @@ One more line comes at the peak, and it's the biggest one yet: "This beats the r
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 7, one account of the good seconds (wording sheet item 1). The seconds are now three things (relief, rush, and the real calm after); 'The next minute' (a shame test a shameless man passes) became 'Ten minutes later, and tomorrow night: am I ahead of the man who never went up?', with a two-question test the reader runs this week and the measure for the man with no shame ('back where you started, with tomorrow's itch already set'). 'In marriage, with a real woman who loves you back' no longer promises a wife: the marriage line is said with its plain reason, and the man with no wife in sight (or a cold bed) is told the seconds are a real loss that still costs more than it pays (Liar line 26). 'One little vice' moved after the test, where the retreat to 'candy' follows. 'The habit gives you nothing' became 'no benefits at all'; last line no longer says 'Not to give up a pleasure'. No drawings cut. -->
 
 <!-- 2026-12-08 ROUND 2, R1: this chapter is now the one home of the good-seconds test ("ahead of the man who never went up", "tomorrow's itch already set"); other chapters carry a sentence at most. The week of self-testing stays as the book's only evidence claim. Cut: the marriage line's reason (home: Where the Line Is), half of the candy section, the sea swim, the sugar aside, repeats of where the Liar stands. ALSO: the man who never started is one sentence at the end (he is already in the test). Words: 1243 -> 982. -->
+
+<!-- 2026-12-08 ROUND 3: the relief answer is now one picture a man can feel (the tight shoes, taken off at bedtime; the week in sandals), and it says why he "cannot feel the difference". New: what the man who sleeps right after and the man off a twelve-hour shift each get and are charged. The test compares him with his own week away as well as with the man who never went up, and no longer assumes he feels bad after. No study is claimed. "A few good seconds, and no benefit at all" is said once here. Answers: "no benefit is word play", "the sleep and the unwinding are real", "I can't be the man who never started". -->
