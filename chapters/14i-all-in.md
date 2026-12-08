@@ -36,7 +36,7 @@ And somewhere for your desire to go. Everywhere else, it went up the stairs on a
 
 Marriage asks the same of you. You're the one who knows her worst and stays.
 
-Jeff Bridges, the American actor, has been married to the same woman since 1977. "What they don't tell you about marriage is that it just keeps getting better on all levels," he told an interviewer. He named three of them: "emotion, sex, intimacy."
+Jeff Bridges, the American actor, married in 1977. In 2014, thirty-seven years in, he told an interviewer, "What they don't tell you about marriage is that it just keeps getting better on all levels." He named three of them: "emotion, sex, intimacy."
 
 The Bible says God loves a man that way, knowing the worst and staying anyway. And you know what one friend like that is worth.
 
@@ -52,7 +52,7 @@ Does she want the same life you want, in children, in faith, in money? Can she s
 
 She's choosing too. Her risks aren't the same as yours, and they're real. So be the kind of man a woman like that would trust.
 
-Some men shouldn't marry, and nobody here will push you. Better no wedding than the wrong one. The line in this book never said "marry or else". It only says no bed without a wedding vow.
+Some men shouldn't marry, and nobody here will push you. Better no wedding than the wrong one. The line in this book never said "marry or else". It only says no bed without a wedding vow. And if no wedding ever comes, a free man still keeps his clear head and his quiet house.
 
 ## What's on offer {-}
 
@@ -129,3 +129,5 @@ One thing has kept the Little Monster's door locked since you were a boy, and it
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Here's' opener now a question; 'Christians say' hinge now 'The Bible says'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Last line now 'the Little Monster's door locked... It was the secret.' One general plate cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): Light touch only; the plan asks for no rebuild here. Jeff Bridges line re-dated so it stays true whatever happens later ('married in 1977. In 2014, thirty-seven years in, he told an interviewer'; Audit B row 31, fix 25). One sentence for the man with no wedding in sight ('a free man still keeps his clear head and his quiet house'), so this chapter doesn't promise a wife (wording sheet 1; fix 4). -->

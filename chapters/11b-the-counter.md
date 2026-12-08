@@ -22,9 +22,9 @@ How long is long enough?
 
 Pass a driving test, and you know the moment you've passed. The examiner tells you. When you're holding out, nobody tells you. So the man counts.
 
-There's an app for it now. It pings him every morning: Day 47! Badges! Then it asks for Day 48. A climbing number feels like proof.
+There's an app for it now. It counts the days since his last time, and it calls the number his streak. It pings him every morning: Day 47! Badges! Then it asks for Day 48. A climbing number feels like proof.
 
-A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak can't forget the habit. He's keeping score. No shame in that. It was the best tool anyone handed him.
+A counter measures the distance from the last time he did it. Every morning it points him straight back at the habit he's trying to leave. A man with a streak can't forget the habit. He's keeping score. No shame in that. It was the best tool anyone handed him, and some men have counted their way out. Most don't.
 
 And who counts days? A man scratching lines on a cell wall. The counter keeps you staring at that wall. Prisoners count days. Free men lose count.
 
@@ -74,21 +74,33 @@ But it's all one man. He's arm-wrestling himself, and whichever arm wins, he's t
 
 ![](images/illustrations/two-wills-arm-wrestling.png){.illustration width=80%}
 
-The most honest account of that match is two thousand years old. Paul was beaten, shipwrecked and stoned, and he kept going. If grit were the cure, he had plenty. Yet in his letter to the Romans he wrote this, in the first person. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In other words: I keep doing the thing I hate.
+The most honest account of that match is two thousand years old. It comes from Paul, one of the first Christian leaders, whose letters fill a good part of the Bible. Paul was beaten, shipwrecked and stoned, and he kept going. If grit were the cure, he had plenty. Yet in his letter to the Christians in Rome he wrote this, in the first person. "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." In other words: I keep doing the thing I hate.
 
-Then he cries out, "Who will deliver me out of the body of this death?" He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
+Then he cries out, "Who will deliver me out of the body of this death?" He means his own body, which keeps dragging him back to what he hates. He doesn't ask how to try harder. He asks who. And he answers in the next breath. "I thank God through Jesus Christ, our Lord!" He sounds like a man handed a gift.
 
 Grit didn't end that war, even for Paul. A stronger arm never ends it. Paul's answer was a person, and for the believer the answer is still a Who. The part anyone can weigh fits in one line.
 
 **What ends it is seeing that the night has nothing in it.**
 
-The wish for one more night lives on a single belief, that the night has something to offer. Take that belief away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
+The wish for one more night lives on a single belief, that the night has something to offer. The Liar, the voice under your window, keeps that belief alive. Take it away, and there's nothing left to arm-wrestle. The Little Monster may bang a while longer. Banging isn't a will. It's noise.
 
 That's this book's one job, a chapter at a time: to show you the night has nothing in it.
 
+## "I've seen that already" {-}
+
+"I've seen there's nothing in it," a man says. "I see it every morning after. By night I go up anyway."
+
+That was a different kind of seeing. The morning after, you were only sick of the bill. You never looked in daylight at what the night was selling. By evening the bill had faded, the offer was back, and it looked as good as ever.
+
+Every old vow was made on a morning like that, against a thing you still wanted. It was a bet that tomorrow night you'd be stronger than the wanting.
+
+This book ends with a No, said once, out loud. It isn't vow number fifty-one. A vow says, "I'll hold out." The No says, "There's nothing there to go back for."
+
+That's why nobody counts afterward. A count asks every morning whether you're still holding out. The No isn't holding anything.
+
 ## Lose count {-}
 
-So nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can feed him with your eyes open. The only question worth asking is whether the night has anything in it.
+Nobody here is asking you to hold out. There's no count in this book and no badge at the end of it. When the Little Monster bangs tonight, you can feed him with your eyes open. The only question worth asking is whether the night has anything in it.
 
 Next time the banging starts, watch for a picture: the pest upstairs, the voice under the window. If it shows up before you move, that isn't willpower. That's you seeing. What you do next is still your choice.
 
@@ -179,3 +191,7 @@ Ask a man who quit biting his nails how many days it's been. Chances are he can'
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Quitting usually goes like this' paragraph cut to one line; 'Call it the Willpower Method' and its later uses dropped. 'Watch' opener, two plates, two 'plain', one list cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST B, C): opening italic line (The Easy Method's sentence again) now the streak counter's voice, '*Day forty-seven. Don't break the streak.*'; 'that one sentence' now 'fits in one sentence'; 'and a slip never sends a man back to zero' cut and the heading 'Back to zero' now 'The reset' (If You Slip owns it). Opener 'Now there's an app' now 'There's an app for it now'. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 14 and wording sheet item 2: new section '"I've seen that already"' answers the Liar's line 8 (morning-after seeing is being sick of the bill) and says why the book's No is not vow fifty-one and why no count is kept; one line grants that counting has freed some men. Fix 24: the streak app explained in a clause; Paul introduced in a clause; 'the body of this death' glossed. The Liar named beside the belief. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 11: 'not vow fifty-one' trimmed by one sentence; the full version stays in The Final Step. -->

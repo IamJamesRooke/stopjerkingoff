@@ -12,15 +12,17 @@ A man deletes the app on Sunday and puts it back on Tuesday. Half of him wanted 
 
 No warning ever made you stop, because you're picturing the wrong fight.
 
-You picture a tug-of-war, two teams hauling on one rope. One team is fear. "It's draining me. I hate the secrecy. It's wrong." The other team, you've been told, is pleasure. "It's my comfort and my release."
+You picture a tug-of-war, the game where two teams haul on one rope and each tries to drag the other across a line. One team is fear. "It's draining me. I hate the secrecy. It's wrong." The other team, you've been told, is pleasure. "It's my comfort and my release."
 
 Who told you that second team was pleasure? The Liar did, and you took his word for it.
 
 ![](images/illustrations/liar-says-half-of-me-loves-it.png){.illustration width=80%}
 
-A few seconds of it feels like pleasure. Much of that is the Little Monster going quiet. And the wanting that sends you up the stairs isn't pleasure at all. A good part of it is fear: of the evening without it, the bad day without it, the life without it. Mostly, you don't enjoy the habit. You feel the itch when it's missing.
+Be fair to that second team. Yes, it feels good. Most of what you feel is the Little Monster's banging stopping, and the rest is real: a rush of a few seconds.
 
-A man who never started still has empty evenings and bad days. But he doesn't have this itch on top of them. The habit doesn't soothe that itch. It makes it. Check it yourself. In the minutes before you climb the stairs, are you calm, or itchy?
+But a few seconds can't pull a rope all day. What sends you up the stairs isn't pleasure at all. A good part of it is fear: of the evening without it, the bad day without it, the life without it. So the pull on that end isn't love of the habit. It's the itch you feel when the habit is missing.
+
+A man who never started still has empty evenings and bad days. But he doesn't have this itch on top of them. The habit doesn't soothe that itch. It makes it. Check it yourself. In the minutes before you climb the stairs, are you calm, or itchy? And ten minutes after, are you ahead of the man who never went up? You're not. You're back where you started, with tomorrow's itch already set.
 
 ![](images/illustrations/rope-fear-on-both-teams.png){.illustration width=80%}
 
@@ -36,15 +38,17 @@ It's the jolt when the talk turns to porn, or someone mentions a woman he's been
 
 Often the day didn't cause it.
 
-David knew it well, after he hid what he'd done to Uriah. A psalm credited to him, one of the Bible's songs, is often tied to that cover-up. It says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long."
+The Bible has a man who knew that weight. King David took a soldier's wife, then had the soldier killed to cover it, and for a long time he told nobody. A psalm is one of the Bible's songs, and one psalm credited to David is often tied to that cover-up. It says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long."
 
-Then the psalm says what lifted it. "I acknowledged my sin to you. I didn't hide my iniquity." And God, he wrote, "forgave the iniquity of my sin." Iniquity is an old word for wrongdoing.
+Then the psalm says what lifted it. It uses an old word, iniquity, which means wrongdoing. "I acknowledged my sin to you. I didn't hide my iniquity." And God, he wrote, "forgave the iniquity of my sin."
 
-Guilt can leave you the same way. God is already willing to forgive. You tell him the truth, and he does. The dread goes when the hiding stops, because it needs something hidden. Stop, and there's nothing left to hide.
+Christians say guilt can leave you the same way. God is already willing to forgive, they say. You tell him the truth, and he does. If you're Catholic, that's what Confession is for.
+
+The plain part holds whatever you believe. The dread needs something hidden, so it goes when the hiding stops. Stop, and nothing new goes into hiding. Tell the truth about the old, and there's nothing left to hide.
 
 ## One afternoon {-}
 
-There's no good team on the other end of that rope. There's fear, and a few seconds, and a Little Monster banging on the floor.
+There's no good team on the other end of that rope. There's fear, a few good seconds, and a Little Monster banging on the floor.
 
 When that's seen, the rope goes slack. Nobody is pulling.
 
@@ -105,3 +109,5 @@ The best part is the one you won't see arrive. One ordinary afternoon you'll rea
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Here's' opener cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Why the warnings never worked' cut to two sentences ending on the receipt (The Button owns the warnings point). 'hookup apps' list item cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 7/13, wording sheet item 1. "Much of that... Mostly, you don't enjoy" replaced by the sheet's account (most is the banging stopping, the rest is a real rush of a few seconds) and its test (ahead of the man who never went up?). Bare faith claim now "Christians say", with a Confession clause and the plain reason set apart (One-Star Drill). Tug-of-war and iniquity explained before use; David's story restated in place. -->

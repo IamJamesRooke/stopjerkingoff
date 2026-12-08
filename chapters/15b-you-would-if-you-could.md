@@ -58,7 +58,7 @@ So what does a man do with a head like that?
 
 The answer isn't to try not to think about it. You've tried that. It turns the thought into the biggest thing in the room.
 
-An old saying does better. You can't stop a bird flying over your head. You can stop it building a nest in your hair.
+An old saying does better, and it's a picture. You can't stop a bird flying over your head. You can stop it building a nest in your hair.
 
 ![](images/illustrations/would-bird-not-nest.png){.illustration width=80%}
 
@@ -66,13 +66,21 @@ The bird is the first thought. It comes by itself. It's no sin and no failure, a
 
 Watch a nest go up. A man is stopped at a red light, and a woman crosses in front of his car. He thinks, "She's attractive." That's the bird. So far nothing has happened.
 
-Then he starts running the film in his head. Then a line comes, in his own voice. "It's only in my head." The bird came by itself. That line didn't. The Liar wrote it, out under the window, throwing his voice. Upstairs, the Little Monster smells dinner coming and starts banging.
+Then he starts running the film in his head. Then a line comes, in his own voice. "It's only in my head." The bird came by itself. That line didn't. The Liar wrote it, out under the window, throwing his voice. Upstairs, the Little Monster smells dinner coming and starts banging on the floor.
 
 Tonight, alone, the choice will feel sudden. It isn't. The man made most of it at the red light, when he started on the nest.
 
 So the easy place to see the lie is the start. Not the bird. The first twig. He isn't fighting the thought. He just doesn't build.
 
-Paul wrote about throwing down false ideas raised up against God. He spoke of "bringing every thought into captivity to the obedience of Christ". Captivity means held like a prisoner. Here, the thought to lock up is the line "It's only in my head." That isn't a fight with the bird. It's refusing to believe the line. Let the bird fly over. Don't build it a nest.
+Paul, one of the first Christian leaders, wrote about throwing down false ideas raised up against God. He spoke of "bringing every thought into captivity to the obedience of Christ". Captivity means held like a prisoner. Here, the thought to lock up is the line "It's only in my head." That isn't a fight with the bird. It's refusing to believe the line. Let the bird fly over. Don't build it a nest.
+
+## Three twigs in {-}
+
+Some nights you'll catch it late. The film has been running for ten minutes, and the nest is half built. The Liar has a line for that minute too. *You've already done it in your head. You may as well finish.*
+
+Look at what he's selling. A film in your head isn't a plate carried up the stairs. It isn't too late to get up. Finishing feeds him more.
+
+And at three in the morning, half asleep, you may not be able to tell a bird from a nest at all. You don't have to. Nobody can police every thought, and nobody's asking you to stand guard over your own head. Ask one thing. Am I adding to this? If you are, stop adding. If you can't tell, it was a bird.
 
 ## Nowhere to land {-}
 
@@ -141,3 +149,7 @@ So far the wanting has only watched. Now it borrows your thumbs.
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Film named as known ('the film behind your eyes'), not introduced again; closing question made a statement; 'Here's a test' cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Ask him honestly' and 'Think what' openers cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 18 and 24. New short section "Three twigs in" answers two of the Liar's open lines ("I was guilty at the red light, so finishing adds nothing"; "at 3 AM I can't tell a thought from a nest") with the wording-sheet line "It isn't too late to get up. Finishing feeds him more", and says nobody can police every thought. The saying is named as a picture; Paul glossed in a clause. Nothing else changed. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss ('leaders', was 'teachers'). -->

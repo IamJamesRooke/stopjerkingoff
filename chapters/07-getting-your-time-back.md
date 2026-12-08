@@ -55,15 +55,15 @@ You can stop.
 
 ## Buying it back {-}
 
-No clock can hand back the years already spent. But after locusts stripped the land bare, the prophet Joel heard God promise, "I will restore to you the years that the swarming locust has eaten." And the years ahead are still yours.
+No clock can hand back the years already spent. The Bible goes further than a clock can. After locusts, a plague of insects, stripped the land bare, the prophet Joel heard God promise, "I will restore to you the years that the swarming locust has eaten." That promise was made to a whole nation. Christians take hope from it for one man's lost years too. Believe it or not, the plain part holds: the years ahead are still yours.
 
-Men who've stopped report one surprise. It's how much room there suddenly is. One man wrote on a forum for men who quit. "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
+Men who've stopped report one surprise. It's how much room there suddenly is. One man wrote online, "I'm actually reading books again for the first time in a decade." Another took up the piano in the space the habit left.
 
-Paul urged his readers to be "redeeming the time, because the days are evil." He meant: make the most of every hour. To redeem a thing is to buy it back, like a man getting his watch back from the pawn shop. You've been pawning whole evenings and getting a few seconds back for each. Stop pawning them, and the ones ahead stay yours. That part costs nothing.
+Paul, one of the first Christian leaders, urged his readers to be "redeeming the time, because the days are evil." He meant: make the most of every hour. To redeem a thing is to buy it back. Picture a man at a pawn shop, the store that lends you cash and keeps your watch until you pay. He's paying to get his watch back. You've been pawning whole evenings and getting a few seconds back for each. Stop pawning them, and the ones ahead stay yours. That part costs nothing.
 
 ![](images/illustrations/time-buying-back-the-watch.png){.illustration width=80%}
 
-So do one small thing today. Pick what you'd do with that extra month. One thing. The engine in the garage, the book, the kid who wants you at his games.
+So do one small thing. Pick what you'd do with that extra month. One thing. The engine in the garage, the book, the kid who wants you at his games.
 
 Promise nothing. Just pick it, and notice what it is.
 
@@ -114,3 +114,7 @@ Promise nothing. Just pick it, and notice what it is.
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): 'The Bible says God can make up for lost years' now gives its verse with a lead-in for the ear: Joel 2:25, World English Bible, first clause word for word ('I will restore to you the years that the swarming locust has eaten'). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
 
 <!-- 2026-12-07 (Author): James on his audio listen: build out carrying the plate into the whole kitchen job (shopping, cooking, carrying, dishes); the eating is the fastest part. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): light pass, fix 24/25. "One man wrote online" (Audit B row 28). Pawn shop and locusts explained in place; Paul given one clause. Joel 2:25 now says it was promised to a nation and that Christians take hope from it for one man (One-Star Drill), with the plain reason beside it. "today" dropped from the last task. Hours sum untouched. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss ('leaders', was 'teachers'). -->

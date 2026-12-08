@@ -16,53 +16,41 @@ One more picture. The trap is a ship, sitting low in the water, and you're off i
 
 ![](images/illustrations/ship-men-still-aboard.png){.illustration width=80%}
 
-Your brother may be on it. So may men you work with, guys at your gym, even your son. Every man aboard tells himself it's fine. One swipes through an app at midnight. One can't put the feed down. One only looks, he says. Each of them still has a back room, and a pest in it that bangs for more. From the shore you can see what none of them can. It's going down slowly.
+Your brother may be on it. So may men you work with, guys at your gym, even your son. Every man aboard tells himself it's fine. From the shore you can see what none of them can. It's going down slowly.
 
-Few things keep men aboard like the man who quit on willpower alone. He's tense and tired, counting his days, short with his wife, telling anyone who'll listen how hard it is. The men on the ship take one look at him and think, "If that's freedom, pass me my phone."
+Few things keep men aboard like the man who quit on willpower alone. He's tense and tired, counting his days, short with his wife, and he tells anyone who'll listen how hard it is. The men on the ship take one look at him and think, "If that's freedom, pass me my phone."
 
-His misery is great advertising for the habit. Don't blame him. He was handed the wrong method. His misery shows what gritting your teeth costs. It shows nothing about freedom.
+The Liar couldn't buy a better ad for the habit. Don't blame the man. He was handed the wrong method. His misery shows what gritting your teeth costs. It shows nothing about freedom.
 
-You can be better advertising for the shore.
+Maybe your own first weeks are rough, and you think you see yourself in him. You're not him. He believes he gave up a treasure, and he keeps its room ready, so his ache has no end. You gave up nothing. What you hear is a hungry pest outside the door, and that noise dies down. A rough week after your No is weather. It isn't proof the habit had something.
+
+You can be a better ad for the shore.
 
 ## Take away the fear {-}
 
-Remember what kept you aboard. It wasn't love of the ship. It was fear. Fear of the long nights, with the Little Monster banging. Fear of failing one more time. Fear keeps a man on a sinking ship, and shouting from the beach only adds to it.
+Remember what kept you aboard. It wasn't love of the ship. It was fear of the long nights, and of failing one more time. Shouting from the beach only adds to it.
 
-So don't shout. Tell him what the shore is like.
+So tell him what the shore is like. It can start small. A guy at the gym says, "You look different." You say, "I am. Want to know why?"
 
-It can start small. A guy at the gym says, "You look different." You say, "I am. Want to know why?"
+Tell him only what's true for you. Maybe it's waking up with a clear head and no dread in your stomach. Maybe it's looking a woman in the face with nothing to hide. If some days are still rough, say that too. He'll trust the rest.
 
-Tell him only what's true for you. Maybe it's waking up with a clear head and no dread in your stomach. Maybe it's looking a woman in the face with nothing to hide, or walking past a stranger without the second look. Maybe it's only that the fog has lifted, and you miss nothing.
-
-Then tell him the one thing he won't believe. He's not alone. Many men on the ship think they're the only one aboard. It helps to hear otherwise from a man he respects.
+Then tell him the one thing he won't believe. He's not alone. Many men on the ship think they're the only one aboard.
 
 Then hand him this book.
 
 ## Don't look down on him {-}
 
-A man who quit by gritting his teeth is often the harshest judge of the men still aboard. He still half believes he gave up a treasure. That makes him shaky, and a shaky man defends himself by attacking.
-
-You don't need that. You gave up nothing, and you know it. If a voice asks, "Who are you to talk?", that's the Liar. Go anyway.
+The man who grits his teeth is often the harshest judge of the men still aboard. He's shaky, and a shaky man attacks. You've got nothing to defend. If a voice asks, "Who are you to talk?", that's the Liar. Go anyway.
 
 ![](images/illustrations/liar-says-who-are-you-to-talk.png){.illustration width=80%}
 
-Paul wrote about a man caught in some fault. The people around him were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper is never so far above the helped that he can't end up beside him.
+Paul, one of the first Christian leaders, wrote about a man caught in some fault. The people around him were to "restore such a one in a spirit of gentleness". Then came a warning: "looking to yourself so that you also aren't tempted." The helper never stands so high that he can't land beside the man he's helping.
 
-So don't lead with the verdict. Don't call a married man a cheat. Don't tell a teenager he's filthy. Both already say worse to themselves, every time the screen goes dark.
-
-## Fences don't free anybody {-}
-
-Some well-meant help makes the ship sink faster.
-
-A father finds out and takes his son's phone away for a month. A youth leader gets thirty boys to sign a card promising to stay pure. Both may stop the screen for a while. Both leave the wanting right where it was.
-
-A fence alone can leave a boy believing two wrong things. The habit must be precious, since everyone works so hard to keep it from him. And he must be helpless, since he can't be trusted alone.
-
-Keep the fence for a child. A young boy's screen belongs in the living room. But a fence alone won't free him. He needs what you've got now, an explanation. He needs a father who can say, "I was caught in that for years. Here's how it works. Here's the way out."
+So don't lead with the verdict. Don't call a married man a cheat. Don't tell a teenager he's filthy. Both already say worse to themselves, every time the screen goes dark. And don't just build him a fence. Taking a phone away leaves the wanting right where it was. Give him what you've got now, an explanation: "I was caught in that for years. Here's how it works. Here's the way out."
 
 ## Go back for one {-}
 
-On the night Jesus was arrested, his friend Peter, as Luke's Gospel tells it, said three times that he didn't know him. Jesus saw it coming. He told Peter he had prayed for him, and told him ahead of time what to do afterward. "You, when once you have turned again, establish your brothers." Establish means make them steady again.
+The Bible tells of the night Jesus was arrested. His friend Peter said three times that he didn't know him. Jesus saw it coming. He told Peter he had prayed for him, and told him ahead of time what to do afterward. "You, when once you have turned again, establish your brothers." Establish means make them steady again.
 
 A rescued man is the best one to pull out the next.
 
@@ -102,3 +90,7 @@ You're off the ship. Go back for one man.
 <!-- 2026-12-04 MOVING WINDOW 56 (ten readers): the slipped reader told he's still off the ship; invented stats softened ('may be'); 'willpower quitter' spelled out; the lie answered ('His misery shows what gritting your teeth costs. It shows nothing about freedom.'); one Maybe cut; 'every man/only one' contradiction fixed; heading 'Don't kick a drowning man' (mixed picture) now 'Don't look down on him', unsourced 'they say' line rewritten; the Liar named ('Who are you to talk?'); Galatia and Luke named; 'hole in the hull' idiom plain; fence claims softened, fence kept for a child; 'nobody's found a better use' absolute softened; forward pointer to the ten rules cut, chapter ends on 'Go back for one man.' -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): the ship-and-house mix ('Back at home, each still carries plates up... The Liar in the yard keeps calling') now 'Each of them still has a back room, and a pest in it that bangs for more.' To keep the Liar in the chapter, 'Who are you to talk?' is now named as his line. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 21 and S9. Cut from about 790 to about 670 words: the app/feed/back-room recap, the second portrait of the gritted-teeth quitter, and the whole 'Fences don't free anybody' section (its point is now two sentences under 'Don't look down on him'; the father's version lives in 'To parents'). Added the paragraph for the man whose own first weeks are rough (FINDINGS 4C: 'I'm the miserable quitter he described'): he is not the willpower quitter, and a rough week is not proof the habit had something. The Liar named as the one who gains from the quitter's misery. Paul glossed in place; Peter told without 'as Luke's Gospel tells it'. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss. -->

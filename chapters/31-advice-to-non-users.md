@@ -26,19 +26,19 @@ This part is for you, whether you're married to him or not. It isn't about how t
 
 **What he did was a betrayal, and you may call it that.** Whatever he calls it, he hid something from you, maybe for years. He gave to a screen, an app, a stranger's messages or his own head what he promised to you. You're allowed to be hurt, angry or numb, or all three in one afternoon. This book calls the habit a trap, and it says he was lied to. That explains how he got there. It doesn't excuse it or cancel what it cost you. He's the one who did it, and he's the one who can stop.
 
-**His habit was never about you.** Often he carried it into the marriage from his teens, like a suitcase he never unpacked, before he knew your name. It's no verdict on your looks, your body or how often you say yes. Men married to women they adore are caught in it. Ashley Willis, a wife writing in 2017 to husbands who watch pornography, put the first question in six words: "Am I not enough for him?" She went on, "I felt ugly and unwanted." You were never the measure. If he's seemed far away in the bedroom, the habit may be part of why. It's not your fault.
+**His habit was never about you.** Often he carried it into the marriage from his teens, like a suitcase he never unpacked, before he knew your name. It's no verdict on your looks, your body or how often you say yes. Men married to women they adore are caught in it. Ashley Willis, a wife writing in 2017 to husbands who watch pornography, put the first question in six words: "Am I not enough for him?" She also wrote, "I felt ugly and unwanted." You were never the measure. If he's seemed far away in the bedroom, the habit may be part of why. It's not your fault.
 
 ![](images/illustrations/beside-him-the-suitcase.png){.illustration width=80%}
 
-**You are owed the truth.** One full, honest account, given soon: what, for how long, and whether anyone else was involved. You decide how much detail you want. You may ask questions later, and he answers them.
+**You are owed the truth.** One full, honest account, given soon: what, for how long, and whether anyone else was involved. You decide how much detail you want. You may ask questions later, and he answers them. This book tells him the same thing: if you ask, he doesn't lie.
 
 **You set the pace.** He may stop in a day. Trust takes much longer, and you don't have to hurry it to reward him. If you want to see his phone, ask, and he should show you. If you don't want that job, don't take it. You're not responsible for whether he stays free, and a fall of his is never your fault.
 
-**Your no is yours.** Sex isn't a medicine you owe him for his habit. Paul says that a husband and wife owe each other affection. He says it to both alike. Nothing in his words allows force or pressure, least of all from a husband who's broken your trust. Your being tired, sick or hurt never gave him a reason to push, and this book tells him so. If closeness comes back, it comes at your speed.
+**Your no is yours.** Sex isn't a medicine you owe him for his habit. Paul, one of the first Christian leaders, says that a husband and wife owe each other affection. He says it to both alike. Nothing in his words allows force or pressure, least of all from a husband who's broken your trust. Your being tired, sick or hurt never gave him a reason to push, and this book tells him so. If closeness comes back, it comes at your speed.
 
 **You don't owe him cheerfulness.** If he's short-tempered in the first weeks, that's his to carry. Praising him, managing his mood and making life pleasant for him aren't your job. Encourage him if you want to. It's not a duty.
 
-**Get support of your own.** Two people were hurt here, and only one of them did it. Find someone wise who's yours and not his: a friend who can keep a confidence, a pastor, a counselor. Some counselors work especially with wives after a discovery like this. They call it betrayal trauma. Ask for that by name. Seeing a counselor together can help too, when you're ready and only if you're safe.
+**Get support of your own.** Two people were hurt here, and only one of them did it. Find someone wise who's yours and not his: a friend who can keep a confidence, a pastor, a counselor. Some counselors work especially with wives after a discovery like this. They call the hurt betrayal trauma, the shock of learning that the person you trusted most has been lying to you. Ask for that by name. Seeing a counselor together can help too, when you're ready and only if you're safe.
 
 ![](images/illustrations/wife-coffee-with-a-friend.png){.illustration width=80%}
 
@@ -116,3 +116,7 @@ Don't confront him about the book or argue over it. Even if you win, you lose hi
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'once and whole, not in pieces' cut (The Locked Door owns it); 'Here's' opener reworded. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): 'You don't have to praise him...' now '...aren't your job' (thinning 'You don't have to'). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fixes 24 and 25, light touch (S10: leave the back matter's order and substance). 'She went on' now 'She also wrote' (audit B row 36: the two Willis lines are from different paragraphs). 'Betrayal trauma' glossed in place (FINDINGS part 6). Paul glossed in place. One sentence under 'You are owed the truth' for the wife who asks before he tells (One-Star Drill, the wife): the book tells him not to lie. Safety wording checked and left as it was. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss. -->

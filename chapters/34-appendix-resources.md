@@ -44,7 +44,7 @@ Many readers will need no more than this book and a friend. If you do, there's n
 - **A Christian counselor.** See one if the habit is tangled up with something older and heavier, such as grief, abuse or a marriage in trouble. If you're not a believer, any good counselor who takes the problem seriously will do.
 - **Your doctor.** See a doctor about sleep that doesn't improve, or a low mood that lasts more than two weeks. Do the same for low desire or erection trouble that lasts more than a few weeks. Erection trouble can be an early warning about your heart or your blood sugar. A doctor's instructions come before anything in this book. This isn't a medical book. A doctor is the person to ask.
 - **One honest friend.** He's the cheapest help on this list and often the best.
-- **For wives.** You need someone of your own to talk to. That might be a wise older woman, a pastor or a counselor. Some counselors specialize in helping wives after a discovery like this. Ask for one who works with betrayal trauma.
+- **For wives.** You need someone of your own to talk to. That might be a wise older woman, a pastor or a counselor. Some counselors specialize in helping wives after a discovery like this. They call the hurt betrayal trauma, the shock of learning that the person you trusted most has been lying to you. Ask for one who works with it.
 
 I haven't listed organizations, phone numbers or programs by name. I don't know your country or your year, and I'd rather give you no address than a wrong one.
 
@@ -53,7 +53,7 @@ I haven't listed organizations, phone numbers or programs by name. I don't know 
 A short list.
 
 - **[*EasyPeasy*](https://easypeasymethod.org/).** The online book that inspired this one. It deals with porn alone.
-- **Allen Carr, *The Easy Way to Stop Smoking*.** The method comes from here.
+- **Allen Carr, *The Easy Way to Stop Smoking*.** The method comes from here. Carr was an Englishman who taught smokers to quit without a fight.
 - **Augustine, *Confessions*, Book 8.** A bishop in North Africa, about sixteen hundred years ago, on wanting to stop and not wanting to.
 - **C.S. Lewis, *Mere Christianity*,** the chapter on sexual morality, and ***The Screwtape Letters*.** The second is a short book of letters from a senior devil, teaching a junior one how to tempt a man.
 - **Heath Lambert, *Finally Free*.** It's about pornography, and grace is its subject from start to finish.
@@ -89,3 +89,5 @@ The Attribution page names the other writers and speakers quoted in this book. A
 <!-- 2026-11-22 last book-wide pass: sentences over 25 words split. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): three-lens review. Crisis section: the comfort paragraph moved up to sit beside the suicide lines it was written for; 'that stops today' added where children are harmed; intrusive thoughts ruled out as 'the voice' without naming the devil here. Reading list: two first-hand claims the notes can't support removed; Screwtape, Chalmers and Augustine glossed. NOTE: the SOURCES block above describes an older page (helpline numbers, Groeschel, coping lines, 'Whose voice is that?'); none of that is in the text now. Before and after: editorial/devil-merge/review/r1/p10-EDIT.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fixes 24 and 25. 'Betrayal trauma' glossed in place; Allen Carr glossed in one clause (his credit moved out of the author's-story chapter, fix 8). Crisis wording checked against audit B legal note 11 and left: no numbers by design (evergreen), 'call your local emergency number', 'a crisis line in your country'. A market edition may need a named line; that is a publisher's call. -->

@@ -16,11 +16,13 @@ The memory that got you through last month doesn't work this month. The clip tha
 
 Porn is built on this. So is every endless-scroll app that serves a new face with each swipe. None of them runs out of new. A man can chase "a bit more" for hours, tab after tab, swipe after swipe, and finish emptier than he started.
 
-Lewis's Screwtape hands the young devil the recipe: "An ever increasing craving for an ever diminishing pleasure is the formula." Screwtape didn't invent the wearing out. He just counts on it.
+C.S. Lewis, the English writer of the Narnia stories, wrote a book of letters from an imaginary senior devil named Screwtape, who coaches a young devil on how to tempt a man. Screwtape hands the young devil the recipe: "An ever increasing craving for an ever diminishing pleasure is the formula." Screwtape didn't invent the wearing out. He just counts on it.
 
 So the line creeps. It starts as a daydream you barely notice. Then it's a memory, then a woman you actually know, then a clip on your phone, then a harder one. Or it goes from the apps to the texting to a stranger's bed. Your road may look different. For most men the direction is the same.
 
 Each step was small. Each one felt like as far as you'd ever go.
+
+Maybe your line hasn't moved in ten years. Same two nights a week, same kind of thing. Then check one thing in your own week. Does last month's clip still do it, or does it have to be a new one every time? If it has to be new, the plate is going stale. You're restocking it without stepping over a line. A line that holds still doesn't mean the Little Monster does.
 
 ## It was never about what you like {-}
 
@@ -38,7 +40,9 @@ A real pleasure holds still. A man who loves fishing doesn't need a bigger lake 
 
 If your line has moved, you've wondered what that says about you. Maybe you've watched things you'd be ashamed to name.
 
-It says less than you fear. You carried every plate, and that doesn't mean something is rotten at your core. The line moved because the same plate quiets him for less time, so it takes more to get the same quiet.
+It says less than you fear. You carried every plate, and that doesn't mean something is rotten at your core. The line moved because the same plate quiets him for less time, so it takes more to get the same quiet. Where you ended up measures how stale the plates went. It doesn't measure what you love, or who you are. At twenty you didn't want it, and you said so.
+
+If what you watch now scares you, the way out is the same as for any other plate. You stop carrying it. And say it out loud to one person who's paid to hear it, a doctor or a counselor. They've heard it before.
 
 Thinking of retreating behind your old line? Imagination only, never with a screen? It's the same loop and the same monster. The line just starts moving again from there.
 
@@ -54,3 +58,5 @@ SOURCES: C.S. Lewis, The Screwtape Letters, letter 9: "An ever increasing cravin
 <!-- 2026-12-05 CH8-11 FIVE-STAR RUN, round 1: bullets made into speech for the ear; 'Every man' became 'Most men'; 'line' kept for the boundary only ('drafts that promise'); 'watching it' given an owner and a scene; lust range widened (feeds, swipe apps, texting, a stranger's bed); 'we do it' became 'men reach for it'; 'twisted' (plants the idea) replaced. -->
 
 <!-- 2026-12-05 round 2: the stale-plate lines made concrete (heart pounding, the scroll); 'feed' kept for food only; the creep steps told as one road, not a list. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): two answers the cold readers found missing. The steady man ("my line hasn't moved in ten years", FINDINGS lie 10) gets one thing to check in his own week: does it have to be a new clip every time? The man scared by what he watches now (smaller lie, 4 readers; shame-heavy readers) is told it measures the stale plate, not him, and what to do. Fix 24: Lewis and Screwtape explained in place again. No drawings cut. -->

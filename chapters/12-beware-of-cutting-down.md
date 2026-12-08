@@ -24,7 +24,7 @@ Three things happen to the man who sets one.
 
 Stay with that third thing, the special Saturday. The whole trick is in it.
 
-The relief was never in the act. It's the itch ending. The longer the itch nags, the bigger the relief, and the surer he is that he's enjoying something. He's turned a dull routine into a treat by making himself suffer for it first.
+Most of what he feels on Saturday night is the itch ending. The longer the itch nags, the bigger the relief, and the surer he is that he's enjoying something. He's turned a dull routine into a treat by making himself suffer for it first.
 
 By Saturday night the Liar has his line ready: "You waited all week. You've earned this." He believes it, and up he goes.
 
@@ -40,7 +40,9 @@ You can test this without changing a thing. Think back to a day you did it twice
 
 Same act. Same hand. The only thing that changed was how long the itch had been nagging.
 
-So the limit doesn't hold up. Either there's something real in the habit or there isn't. If there is, why wait a week for it? If there isn't, why do it at all?
+A limit can't answer its own question. Either there's something real in the habit or there isn't. If there is, why wait a week for it? If there isn't, why do it at all?
+
+The same goes for the last time. A man cutting down often saves up one big night to say goodbye with, the way a band plays a farewell tour. There is no last time to plan, and no farewell tour. A goodbye night is one more plate with a banner over it.
 
 ## Willpower for life {-}
 
@@ -50,17 +52,21 @@ A habit like this one, fed even a little, comes back asking for more. It hardly 
 
 Nobody has that kind of willpower to spare.
 
+"Mine has held for two years," says one man. "Saturdays, and never more." He may be right about the number. He can check the rest himself. On a Thursday, how many times does Saturday cross his mind? And the last Saturday that fell through, with guests in the house or a night on the road, did he shrug? Or did he make it up on Sunday? Nobody reschedules a thing he can take or leave. The limit held. So did the pest's place at his table.
+
 A limit is the habit with a schedule.
 
 ![](images/illustrations/cutting-down-dinner-by-appointment.png){.illustration width=80%}
 
-The same goes for every half-measure dressed up as progress. Stopping just short is one. "At least I didn't finish," a man tells himself. It's all cutting down, and a smaller meal is still a meal.
+The same goes for every half-measure dressed up as progress. Planning to stop just short is one. A man goes up meaning to start and not finish. "At least I didn't finish," he tells himself. It's all cutting down, and a smaller meal is still a meal.
 
 ![](images/illustrations/cutting-down-one-crumb.png){.illustration width=80%}
 
-Paul wrote a line about this too. "But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
+Don't let the Liar turn that around on you. He'll say, "You've started, and a small meal is still a meal, so you may as well finish." No. A plan to stop short is one thing. Catching yourself halfway is another. It isn't too late to get up. Finishing feeds him more.
 
-Paul says two things. First, put on Jesus, like a coat. Second, make no provision for the flesh. In this book the flesh has a face, the Little Monster. A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's the pest's plate, set aside every Saturday with his name on it.
+Paul, one of the first Christian leaders, wrote a line about this in his letter to the Christians in Rome. "But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
+
+Paul says two things. First, put on Jesus, like a coat. Second, make no provision for the flesh. The flesh is his word for appetite with nobody steering. In this book it has a face, the Little Monster. A provision is something you set aside ahead of time. "Saturdays only" is a provision. It's the pest's plate, set aside every Saturday with his name on it.
 
 Paul doesn't say to make a smaller provision. He says to make none. You can't starve something you keep feeding.
 
@@ -130,3 +136,5 @@ Cutting it out is where you're headed. You don't have to get there tonight, and 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'Flat' tic now 'Dull'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): One general 'plate' cut; 'Here's' lead-in to the capitals line reworded. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 14: the 'still a meal' passage now separates a plan to stop short from catching yourself halfway ('It isn't too late to get up. Finishing feeds him more.', wording sheet 3; answers the Liar's line 18); a checkable answer for the man whose Saturday limit has held two years (FINDINGS lie 10); no last time and no farewell tour, said early. Wording sheet 1: 'The relief was never in the act' now 'Most of what he feels'. Fix 24: Paul and 'the flesh' explained in place. -->

@@ -20,7 +20,7 @@ His excuse starts with "at least." "I'm not jerking off. At least I'm with a rea
 
 She is real, and that's the trouble. The screen used a picture. The hand used a memory. This uses her.
 
-"But she wanted it too." Maybe she did. Then where were the two of you going? If nowhere, each of you gave one night and kept the rest back. Two people each took a hit off the other, and nobody got a gift.
+"But she wanted it too." Maybe she did. She's a grown woman, and she may have wanted exactly that night and nothing more. Nobody here gets to decide that for her. So ask about the two of you. Where were you going? If nowhere, each of you gave one night and kept the rest back.
 
 Some men don't stop at one night. They spend two years with a girlfriend they won't marry, and it can be one long night, stretched out. Ask her what she thinks the two years are for. If her answer isn't yours, one of you is being used. If it is yours, then marry her, or wait.
 
@@ -40,17 +40,23 @@ A woman in your bed feels like far more than a plate carried up to the pest. So 
 
 ![](images/illustrations/hookup-gray-drive-home.png){.illustration width=80%}
 
-Add it up. For one night you had her body and nothing else of her, and she had yours. Within days you wanted the next one. That's no feast. It's the same hit, with company. The pest upstairs went quiet, and you called it closeness.
+Add it up. For one night you had her body and nothing else of her, and she had yours. Within days you wanted the next one. That's no feast. It's a hit, a quick dose like a drug's, and this time with company. The pest upstairs went quiet, and you called it closeness.
 
 "But she was warm, and I wasn't alone." You may never have been more alone than in that minute after. A man can be lonelier beside a stranger than by himself.
 
-## The one who was different {-}
+## The nights that were good {-}
 
-Maybe one of those nights was different. You liked her. A minute later you were glad, and you stayed till morning.
+Maybe that isn't your story. There was no gray drive. You both knew what it was, you both enjoyed it, and you felt fine the next day. Or you liked her, and you stayed till morning, and you were glad.
 
-Say all of that is true. What made that night good? Not the few seconds. It was that she knew you, and for a while you both acted as if you were staying. The good part was the part that looked like a promise. And nobody had made one.
+Grant all of it. Some of those nights were good. So what was good in them?
 
-So that night is no exception. It shows what you were really after: someone who was staying.
+She was. A real woman, warm and funny, glad you were there. And the hours when you both acted as if you were staying. The good part was her, and the part that looked like a promise. And nobody had made one.
+
+Then look at "fine". Yes, it felt good. Most of what you felt was the banging stopping, and the rest was real. But "it felt good" and "it did me good" are two different sentences. A week later, were you ahead of the man who never went home with her? Or were you back where you started, with the app open and tomorrow's itch already set?
+
+Maybe it had been a long time. After a divorce, a man can go two years with nobody touching him, and one night can make him feel human again. That was real too, and it shows what he was starving for. He wanted to be touched by someone who was glad he was there, and who'd still be there on Thursday. The night gave him the first half and took it back by morning.
+
+So the good night is no exception. It shows what you were really after: someone who was staying.
 
 ## Would you have kept her? {-}
 
@@ -60,17 +66,19 @@ Would you still have gone home with her?
 
 Listen for how fast your answer comes. If the answer was no, you knew what the night was. She was never someone you wanted. You wanted the hit. If the answer was yes, she was worth a promise first. A night without one is still a hit.
 
-## She was lied to as well {-}
+## She said yes {-}
 
-"It's only a little fun. She knew what it was." Did she? Did anybody ask her?
+"It's only a little fun. She knew what it was." Maybe she did. Did anybody ask her? Did you?
 
-She may have been lied to as well, and by the same Liar who told you it was only a little fun. Maybe nobody told her how the morning would feel, or treated her as worth staying for.
+Say you asked, and she agreed, and she meant it. That's honest, and it beats a lie. It still doesn't settle the night, because her yes only covers her side. Your side is what your body said to her. Sex is the most one body can say to another: all of me, to you. Without the promise, a man says it and doesn't mean it.
+
+And each of you kept a way out. A person who keeps a way out holds something back, and the other one can feel it. That's the minute after. Two willing people can each go home with less than they brought.
 
 ![](images/illustrations/liar-says-shes-real.png){.illustration width=80%}
 
-If you slept with her and left, you may have added to what she's still carrying.
+"Only a little fun" is the Liar's line. He said it to you from the yard, and he may have said it on her side of the bed too. You can't check her side. You can check yours.
 
-There's forgiveness for that, as there is for any wrong. Ask for it. Then tell yourself the truth about those nights, and stop adding to them. A wrong you've owned and turned from stops running your life.
+Some nights weren't even that honest. If you let a woman think you were staying, and then you left, that was a wrong. There's forgiveness for it, as there is for any wrong. Ask for it. Then tell yourself the truth about those nights, and stop adding to them. A wrong you've owned and turned from stops running your life.
 
 ## The man who pays {-}
 
@@ -91,6 +99,8 @@ One more man belongs here. He has a wife, and he took a woman who wasn't her. Hi
 That one time isn't small. His wife was promised all of him, so once is the whole promise broken.
 
 ![](images/illustrations/hookup-the-whole-promise.png){.illustration width=80%}
+
+Maybe his wife hadn't touched him in a year. That's a real grief, and it's a reason for a hard talk with her. It's no reason for another bed.
 
 If that's you, and it's still going on, end it today, and get tested. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth. God doesn't turn away a man who admits what he did, and the truth costs less than the secret.
 
@@ -159,3 +169,5 @@ Every night in this chapter had a woman in it. You made a choice about her each 
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): 'tell your wife the truth soon' dropped (timing lives in The Locked Door); 'get tested' joined to 'end it today'; 'whatever you believe' hinge cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Ask one' and 'Try something' openers cut. Being known already one sentence. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 18 (with fix 2 and wording sheet 1 and 4). "She was lied to as well" replaced by "She said yes": she may have wanted exactly that night; the reason that survives honest consent (what his body said, and the way out each kept). "The one who was different" rebuilt as "The nights that were good": grants them, says what was good (her, and the part like a promise), tests "fine" with the wording-sheet question, and answers the divorced man. "Did anybody ask her?", the car keys and the radio kept. One line for the husband refused for a year. -->

@@ -2,7 +2,7 @@
 
 No woman was touched. No hotel room, no stranger's lipstick on your shirt. Only a screen, a swipe, a late text to a match, or a picture behind your eyes. So you tell yourself: "It isn't cheating."
 
-Maybe you're single. Part of it is for you.
+Maybe you have no wife. Stay anyway. One part of this chapter is yours, and the rest is about the husband you may be one day.
 
 ## Swap places {-}
 
@@ -36,6 +36,18 @@ And if you're single? No wife is being lied to tonight. So ask what you're rehea
 
 Each time, you practice wanting a woman who asks nothing, says nothing, and vanishes when you're done. One day a real woman may get that man for a husband. You're building him now, and the building stops the day the feeding stops.
 
+## "She knows, and she doesn't mind" {-}
+
+Some husbands never close the tabs. For them the Liar has a different line. *She knows. She found out years ago, and she shrugged. So who's being cheated?*
+
+Give that man his due. Nothing is hidden in his house, and nobody is being lied to.
+
+Now ask what her shrug settled. It settled the secret. It didn't settle what the habit does. The Little Monster got his dinner just the same, and he never checks whether your wife approved. The wanting that could have gone looking for her still got used up alone. She still gets the man who's left over.
+
+Then ask what her shrug is. Maybe she truly doesn't mind. Or maybe she stopped expecting to be wanted that way, and a shrug is easier than saying so. You can't tell those two apart from across the room.
+
+Swap places one more time. She tells you she does the same thing, a few nights a week, with other men on her screen. Could you shrug?
+
 ## "She's never in the mood" {-}
 
 The Liar has a backup line. *She's never in the mood. She's tired. She turns away. It's been a month, and a man has to do something.*
@@ -50,13 +62,15 @@ You come to bed with nothing to say and nothing to ask. She feels the distance, 
 
 A cold bed has many causes, and some of them aren't yours. Quitting doesn't mean she owes you anything. It only stops you from adding to the cold.
 
+Maybe for you it isn't a month. Maybe it's a year, or three. Then the ache is bigger, and so is the price, and this book won't call either one small. But the screen does in the third year exactly what it does in the fourth week. It uses up the wanting, and it leaves the bed a little colder than it found it.
+
 The screen never warmed a marriage. It only makes a cold one easier to live in.
 
 ## Without the lie {-}
 
 Nobody had to argue you out of the lie. You swapped places, and you knew.
 
-None of that is said to make you feel worse. If you're married, she deserves to hear it from you, plainly, for her sake, ideally with a counselor beside you. For now, just stop calling it faithful. That's all this asks, and you can't fail at it.
+None of that is said to make you feel worse. If you're married and she doesn't know, she deserves to hear it from you, plainly, for her sake, ideally with a counselor beside you. For now, just stop calling it faithful. That's all this asks, and you can't fail at it.
 
 <!-- 2026-12-01 NEW CHAPTER, OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). ONE LIE, in the reader's words: 'It isn't cheating.' This was James's own lie from the proof loop (c): 'Watching porn I was cheating.' Built from the 'It isn't cheating' paragraph of The Lies About Porn (the swap, the coworker test, the open-door line) and the best-friend test in The Film in Your Head. NEW MATERIAL: 'She's never in the mood' (a cold reader of the outline asked for it; no chapter answered it). It keeps the book's rule that her no is never his excuse, and blames nobody. 'When the lie works' is from the outline card: the lie only works while the blood is up. Telling a wife is promised for later without sending the reader to find it. Drawing reused: lies-the-other-way-around. The drawings thread may add more (ideas: the permission slip he signed himself; the two backs in a cold bed). Not used: the 2006 to 2014 marriage study from The Lies About Porn (parked; it needs its page checked, and the swap does the work without it). -->
 
@@ -71,3 +85,5 @@ None of that is said to make you feel worse. If you're married, she deserves to 
 <!-- 2026-12-05 CH16-19 round 2: 'uses that wanting up' (plainer for second-language readers). -->
 
 <!-- 2026-12-05 CH16-19 round 3 polish: 'nothing to ask'. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 12. New section "She knows, and she doesn't mind" (finding: lie 3 only partly answered for the wife who knows and shrugs): what the shrug settles, what it doesn't, and the swap run once more. The line for the man with no wife near the top now gives him a reason to stay (9 nearly quit: "all wives"). "She's never in the mood" stays the short case; one paragraph says in place that a year or three is a bigger ache and the screen does the same thing to it (Liar line 3), without pointing to the new chapter of fix 3. "If you're married and she doesn't know" in the last section. No pest-and-plate recap stood at the top, so none was cut. No audit rows for this chapter. -->

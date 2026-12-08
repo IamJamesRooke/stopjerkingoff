@@ -12,7 +12,7 @@ This part is for the rest of the people beside him: parents, pastors and priests
 
 Many men in the trap fell in as boys, alone, with nobody explaining anything. In a 2022 survey of American teenagers by Common Sense Media, the average age when they first saw porn was twelve, and some were ten or younger. That's the age to think about, earlier than you'd like.
 
-Don't condemn your son. Shame a boy and you teach him two things: that he's disgusting, and that he must hide better. Secrecy and self-loathing are what keep the habit alive. Paul wrote to fathers: "You fathers, don't provoke your children to wrath, but nurture them in the discipline and instruction of the Lord." Both halves count. Don't provoke him. Do teach him.
+Don't condemn your son. Shame a boy and you teach him two things: that he's disgusting, and that he must hide better. Secrecy and self-loathing are what keep the habit alive. Paul, one of the first Christian leaders, wrote to fathers: "You fathers, don't provoke your children to wrath, but nurture them in the discipline and instruction of the Lord." Both halves count. Don't provoke him. Do teach him.
 
 The alternative to condemning isn't silence. Silence is how most men got here. The alternative is an explanation, given calmly, by someone who isn't shocked.
 
@@ -21,26 +21,45 @@ The alternative to condemning isn't silence. Silence is how most men got here. T
 Fathers, a few suggestions.
 
 - **Speak before the world does.** Be the first voice your son hears on sex and on porn, before a screen gets to him. If you wait until you've caught him, you're already late, and the first talk turns into a trial.
-- **Tell him the truth about the trap.** Tell him desire is good and God-made, the pull that one day draws a man to a wife. Tell him this habit hijacks it, promises relief and delivers an itch. Tell him many men who talk about it honestly wish they'd never started. This book is the long version, with its pest and its Liar. Give him the ten-minute one.
+- **Tell him the truth about the trap.** Desire is good, the pull that one day draws a man to a wife. This habit hijacks it, promises relief and delivers an itch. This book is the long version, and it was written for grown men. Give him the ten-minute one. The words are just after this list.
 - **Tell him your own story,** as much of it as is fitting. Nothing takes the shame out of a boy faster than finding out his father's been there and gotten out.
 - **Don't spy, and don't explode.** If you find something, wait a day. Then talk to him the way you wish someone had talked to you.
 - **Use ordinary sense about screens.** Blocking software alone doesn't free a man. And porn is only one door: the endless feed, the short videos and the chat with a stranger pull the same way. A twelve-year-old alone with a screen behind a shut bedroom door isn't being trusted. He's been left alone with it. Phones out of bedrooms at night is plain parenting, and a good rule for the adults too.
 - **Warn him about the stranger who asks for a picture.** A stranger pretending to be a pretty girl may write to your son and ask for a picture. If he sends one, the so-called girl turns out to be a criminal who demands money and threatens to show it to everyone the boy knows. In 2024 the FBI reported at least twelve thousand six hundred young victims in about a year and a half, most of them boys of fourteen to seventeen. Some, ashamed and cornered, took their own lives. A boy who knows the trick in advance is far harder to catch, so tell him before it happens. And tell him that if it ever does, he can come straight to you and he won't be shamed.
+- **Don't ask him for a promise.** A vow made to please his father is the hard road, and he'll break it and hide it. Give him the explanation and leave the door open.
 - **When he's old enough, give him this book.** You're the judge of when.
 
 ![](images/illustrations/parents-hook-in-the-phone.png){.illustration width=80%}
+
+**The ten-minute talk.** Pick a car ride or a walk, where he doesn't have to look at you. Use your own words. Something like this.
+
+> "I want to tell you something my father never told me. It'll take ten minutes, and you're not in trouble.
+>
+> "You're going to run into porn, if you haven't already. It goes looking for boys. Being curious doesn't make you bad. Wanting girls isn't bad either. That wanting is good, and one day it's meant to pull you toward a wife.
+>
+> "Here's what nobody told me. Porn, and the habit that goes with it, works like an itch. You scratch it, it feels good for a few seconds, and then it itches worse. So you scratch again. It promises you'll feel better, and ten minutes later you feel the same or worse. That's the whole trick. It never gives you anything.
+>
+> "A voice in your head will say it's normal and everybody does it. Ask who gets paid when you believe that. Somebody does, every time. And the women on that screen are real people. Each one is somebody's daughter.
+>
+> "I was caught in it myself. So I won't be shocked, and I won't be disgusted. If you've already started, you're not dirty and you're not broken. You were lied to, same as I was. There's a way out, and I'll show you.
+>
+> "One more thing. If anybody online ever asks you for a picture, it's a trap. If you ever get caught in one, come straight to me. I'll be on your side.
+>
+> "You can ask me anything, tonight or any night."
+
+Say "I was caught in it myself" only if it's true. Then stop talking. If he says nothing, fine. He heard you.
 
 If you're a mother raising a son without his father, you can say most of this yourself, and the awkward minute is worth it. If you can't, find a man you trust, a grandfather or uncle or youth leader, and ask him to.
 
 Daughters are caught in this too. Nearly all of it holds for a daughter, and her mother may be the one to say it.
 
-And if your son's already grown and already caught, don't lecture him. He's not a child to be managed. He's a man who needs to hear that a way out exists. Be the prodigal son's father, who saw him far off and ran down the road to meet him.
+And if your son's already grown and already caught, don't lecture him. He's not a child to be managed. He's a man who needs to hear that a way out exists. Jesus told a story about a son who took his father's money, ran off and wasted it all. When the boy came home, his father saw him far off and ran down the road to meet him. Be that father.
 
 ## To pastors and priests {-}
 
 You know better than I do how many men in your congregation this touches, and how rarely it gets said aloud in church. I'm asking you to say it.
 
-Say it calmly. Don't make it the worst sin in the catalog, and don't make it a nervous joke over the pancakes at the men's breakfast. Say something like, "Many of you are caught in this, here is why, and there is a way out." Men have sat under you for years believing they were the only one. One sentence from you ends that.
+Say it calmly. Don't make it the worst sin in the catalog, and don't make it a nervous joke. Say something like, "Many of you are caught in this, here is why, and there is a way out." Men have sat under you for years believing they were the only one. One sentence from you ends that.
 
 Lead with hope. Your men are already experts in shame, and shame is what sends a man back to the habit. They already know it's wrong. Be careful with the usual tools. Pledges, streak charts and a weekly report of failures all assume the man wants it and must be stopped. A brother to talk to is a good thing. A brother who only keeps score turns into a jailer. Aim past behavior at what he believes it gives him. A man who sees it gives him nothing doesn't need restraining.
 
@@ -57,6 +76,16 @@ This book is no replacement for you. It clears away the lies so a man can hear w
 This book is addressed to men, but the trap doesn't check who walks in. Plenty of women write about this struggle too.
 
 If you're a woman reading for yourself, nearly everything in this book applies. The Little Monster is the same itch. The Liar tells the same lies, with one or two written for women. The Liar says it's empowering. He says it's self-care. Change the pronouns and read the book from the start. You aren't strange, and the door out is the one men use.
+
+## A note to men drawn to men {-}
+
+This book pictures a wife at the end of the road. If you're a man drawn to men, you've had to translate every chapter yourself, and nobody said a word to you. Here's the word.
+
+Nearly all of it applies as written. The Little Monster is the same itch in your house. The Liar tells you the same lies, plus one written for you: *This book isn't about you, so none of it counts.* The porn, the hand, the apps and the stranger's bed cost you what they cost any man, and they pay you the same nothing.
+
+Then there's the line. This book stands on the old Christian one: sex belongs in marriage, a man and his wife. For you that may mean what it means for the man who never marries, no sex for the rest of your life. That's heavy, and this book won't pretend it's light. I can give plain reasons against the screen and the stranger's bed. For this part, the reason I have is what the Bible teaches about marriage, and I won't dress it up as more than that. It's no verdict on you. This book passes none.
+
+If that line is where you stop, the Liar's next sentence is, *Then say nothing at all.* Don't sign that one. What you've seen through, you can put down today. The book's line stays where it is.
 
 ## Help end the silence {-}
 
@@ -77,3 +106,7 @@ Now and then you'll get a blank look or a laugh. More often than you'd think, yo
 <!-- 2026-12-04 SOURCES SETTLED (coordinator, James's decide-every-call rule): average age twelve = Common Sense Media, "Teens and Pornography", survey of 1,358 US teens 13-17, Sept 12-21 2022, released Jan 10 2023 ("The average age reported for first viewing pornography is 12"; 15% at 10 or younger). FBI = press release "Sextortion: A Growing Threat Targeting Minors", Jan 16 2024: Oct 2021-Mar 2023, at least 12,600 victims, primarily boys, typically 14-17, at least 20 suicides (FBI and HSI reports). The criminal sentence split for the ear. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'end that silence for one man' now 'help end that silence' (help-one-man tail kept only in the ship chapter, Rule six and Now). Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 22, 24, 25. The father's ten-minute talk is now written out as a script he can say (One-Star Drill 17), with 'Don't ask him for a promise' added to the list (no vows). New 'A note to men drawn to men' beside the note on women (One-Star Drill 11): what applies as written, where the book's line leaves him, said to his face, with no half-step praised. JAMES'S CALL: that note says the reason for this part of the line is the Bible's teaching and offers no plain reason beside it; and its last paragraph uses fix 5's 'what you've seen through, put down today; the line stays'. Cut either if it reads wrong. 'Pancakes at the men's breakfast' cut (FINDINGS part 6). Paul and the prodigal's father glossed in place. Sextortion paragraph and its wording kept. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss. -->

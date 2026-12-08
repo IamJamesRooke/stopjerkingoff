@@ -34,9 +34,11 @@ That's the forum. Guillaco wants you to see "how ridiculously easy it is" to be 
 
 ## Sugar in the glass {-}
 
-You'll say bleach tastes foul, and the habit feels good for a few seconds. Fine. That good feeling is only the Little Monster going quiet. Stir a spoonful of sugar into the glass. It's still bleach.
+You'll say bleach tastes foul, and the habit feels good for a few seconds. Fine. Most of that good feeling is the Little Monster going quiet. Stir a spoonful of sugar into the glass. It's still bleach.
 
 ![](images/illustrations/bleach-sugar-in-the-glass.png){.illustration width=80%}
+
+You'll say bleach kills, and doctors say the habit leaves your body alone. True. What this glass poisons is your evenings, your attention, your self-respect and the way you look at a woman. And the thirst is real and good. The glass is the fake.
 
 Try a few bargains of our own, in a forum member's voice.
 
@@ -73,3 +75,5 @@ That's all your No is. You look, and you say out loud what you see.
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): range list cut to 'the second look'; teaser 'One step is left.' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST C): opener 'Now try a few bargains' now 'Try a few bargains' (opener thinning). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 23 and the wording sheet. 'That good feeling is only the Little Monster going quiet' is now 'Most of that good feeling...'. One short paragraph added: what the bleach poisons (The Button grants it does not harm the body), and 'the thirst is real and good; the glass is the fake'. Nothing else touched. STILL OPEN (audit B row 41): the Guillaco forum text could not be found in the EasyPeasy text online; check wording and licence before print. -->

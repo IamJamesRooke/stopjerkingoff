@@ -14,15 +14,21 @@ The whole method fits in your pocket. Two things: stand on your No, and be glad.
 
 ![](images/illustrations/pocket-card.png){.illustration width=80%}
 
-**Rule one.** Be glad. You're off the sinking ship, and you lost nothing.
+**Rule one.** Be glad. You're off the sinking ship, and you lost nothing. Some days you won't feel glad. A flat day isn't proof the habit had something. Free men have flat days too.
 
-**Rule two.** Know this: the few seconds feel like relief, and you pay for them before and after. The relief was only the Little Monster going quiet. Lust has no benefits at all. You're giving up nothing the habit ever gave you.
+**Rule two.** Know this: yes, it felt good. Most of that was the Little Monster going quiet, and the rest was a few good seconds. Ten minutes later you were back where you started, with tomorrow's itch already set. Lust has no benefits at all. You're giving up nothing the habit ever gave you.
 
-**Rule three.** "Just once" does not exist.
+**Rule three.** "Just once" does not exist. A once you plan is a lie believed, and the Liar is the one selling it. A fall is a different thing. Don't plan one, and don't dread one. If you fall, you get up the same hour, you tell the truth about it, and the No stands.
 
-**Rule four.** Never return. Not to the porn, your own hand, the apps or the feed. Not to the second look, the fantasy, chasing women, paying for it, or any bed outside marriage.
+**Rule four.** Never return. Not to the porn, your own hand, the apps or the feed. Not to the second look, the fantasy, chasing women, paying for it, or any bed outside marriage. Sex belongs with your wife, the woman you've promised to keep.
 
-**Rule five.** Stay close to God, who set you free, and to the people who make you want to be this man. Pray, and read the Bible. It was never your grit that did this, or it would have worked years ago. And lies do their best work on a man who's alone.
+**Rule five.** Don't do this alone. It was never your grit that got you out, or it would have worked years ago. And lies do their best work on a man who's alone.
+
+If you pray, stay close to God. Christians say he's the one who sets a man free. Pray, and read the Bible. If your church has Confession, go.
+
+If you don't pray, stay close to the truth. Keep one man who knows the whole story, and tell him the day the Liar tries a new line.
+
+Either way, stay close to the people who make you want to be this man.
 
 **Rule six.** Help one man off the ship.
 
@@ -30,13 +36,15 @@ The whole method fits in your pocket. Two things: stand on your No, and be glad.
 
 Learn two old lines from the Bible by heart. They're not for arguing with the Liar. He gets no answer. They're for you, on any ordinary day, at a red light or the sink, to remember who you belong to. Anyone can borrow them. They'll serve you better than a slogan on a coffee mug.
 
-The first is from Paul, on sin losing its rule over you. He wrote:
+The first is from Paul, one of the first Christian leaders, on sin losing its rule over you. He wrote:
 
 > "For sin will not have dominion over you, for you are not under law, but under grace."
 
 The second is from Jesus, in John's Gospel. He said:
 
 > "If therefore the Son makes you free, you will be free indeed."
+
+If you'd rather carry plain words, take two of this book's own. "A few good seconds, and no benefit at all." And, "I never have to do that again."
 
 <!-- SOURCES (Chapter 32): no quotations other than Scripture.
 - The first ten instructions follow EasyPeasy's list in order, reworded for this book. The eleventh (go back for one man) is ours, added in the 2026-11-17 editorial pass. Instruction 8 swaps the bare decision in EasyPeasy's eighth instruction for the prayer and vow of Chapter 28.
@@ -69,3 +77,7 @@ The second is from Jesus, in John's Gospel. He said:
 <!-- 2026-12-04 MOVING WINDOW 58: the W57 bridge 'You've got a man to go back for' read as a puzzle to most readers; cut. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Rule two now 'You're giving up nothing the habit ever gave you.'; 'Here are' opener folded; teaser 'One fear is left.' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 21, wording sheet items 1, 3 and 4. Rule one: a flat day is not proof the habit had something (Liar: 'Rule one says be glad. I'm not glad'). Rule two: 'only the Little Monster going quiet' now 'most of' plus the few good seconds (one account of the good seconds). Rule three: squared with a fall in the sheet's words (FINDINGS 4D, line 17). Rule four: the marriage line carries its plain clause. Rule five: a praying version ('Christians say', Confession named) and a plain version side by side, the way the Final Step has two (One-Star Drill 1, the atheist). Two plain lines offered beside the two verses. 'He gets no answer' and both verses untouched. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul glossed on first appearance. -->

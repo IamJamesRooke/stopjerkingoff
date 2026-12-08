@@ -16,7 +16,7 @@ The women are real. The question is what a man is talking to them for, by text o
 
 You've seen him at the party. He walks in and goes straight to the women. He buys a round, and every glass goes to a woman. Ask him why, and he says, "I'm only being friendly."
 
-Try a test. Does he buy the men a drink? A generous man is generous with everybody. This man isn't giving. He's shopping, and he knows what's on the list. It's a hit, a quick little jolt like a dose of a drug, dressed up as a gift.
+Try a test. Does he buy the men a drink? A generous man is generous with everybody. This man isn't giving. He's shopping. The drink is the price, and he knows what he wants for it. He wants a hit, a quick little jolt like a dose of a drug. Her smile will do. Her number is better.
 
 There's a quiet kind too. He has a woman friend he's wanted for three years. He drives her to the airport. He fixes her computer. He listens for an hour while she talks about the man she's actually seeing.
 
@@ -36,15 +36,23 @@ Stop all contact today. No last message, no apology, no explanation, and no frie
 
 The chase has a pocket version, and it looks respectable. The dating app.
 
-Wanting a wife is good, and plenty of good marriages began on a phone. But know why you open it. A man looking for a wife reads slowly and writes to one woman. A hungry man swipes. Fifty faces in five minutes, each one judged at a glance, all for the little jolt when one matches.
+Be clear about what's being said here. Wanting a wife is good, and plenty of good marriages began on a phone. A man who uses an app to find a wife isn't feeding the Little Monster, and nothing in this book asks him to delete it. The swipe for the jolt is a different thing, and it lives in the same app.
 
-A slot machine, the kind in a casino, pays a little, now and then, and you never know when. That's what keeps a man sitting at the machine. A match is the same jolt. "Just one more swipe," the voice says.
+You can tell the two apart by how you use it. A man looking for a wife reads slowly and writes to one woman. A hungry man swipes. Fifty faces in five minutes, each one judged at a glance, all for the little jolt when one matches. If you close the app after fifty swipes and no message, nobody was looking for a wife tonight.
+
+A slot machine is the gambling machine in a casino. You put your money in and pull. It pays a little, now and then, and you never know when. That's what keeps a man sitting at the machine. A match is the same jolt. *Just one more swipe,* the Liar says.
 
 ![](images/illustrations/chase-slot-machine.png){.illustration width=80%}
 
 And see who earns. An app makes its money while you keep looking. A man who finds his wife deletes it.
 
-So which is it? Are you looking for a wife, or looking for a hit?
+So which is it tonight? Are you looking for a wife, or looking for a hit?
+
+## What a match proves {-}
+
+Maybe you're seventeen, or twenty-five, and a match feels like proof that you're normal. Proof that somebody could want you.
+
+Look at what a match is. One stranger liked one photo for one second. It can't tell you whether you're worth knowing, and neither can a month with no matches. The Liar reads you both results the same way. *See? You need another one.* You were normal before the app was on your phone.
 
 ## The man who wins {-}
 
@@ -53,6 +61,8 @@ One man gets what he's after. He gets a match on the app, he meets her, and he t
 Take his thrill apart. Before each woman, a question hangs over him. Does she want me? Then she says yes, and the question goes quiet. The joy is a banging that stops. It lasts about as long as the walk to her door.
 
 Then the question comes back, because her yes settled nothing about him. So he needs another woman to ask. What did the fortieth yes tell him that the first didn't?
+
+"That's not me," says the confident man. "I'm not asking anybody anything. I like women, and I like a new one. That's taste." Then test it the way you'd test any taste. A man who loves a song plays it again. If a woman is finished for you the night she says yes, it wasn't her you had a taste for. It was the yes.
 
 The women were real. What he wanted from them was a yes.
 
@@ -64,17 +74,13 @@ Each of these men thinks he's the hunter. He has it backward.
 
 The Little Monster bangs, and the man will do almost anything to make it stop. So anyone who can stop it for him can steer him. The advertiser knows it. So does the stranger online who thinks he's wonderful, and then needs his credit card.
 
-One of the oldest stories of a man steered that way is in the Bible. Samson was the strongest man in his country, and his weakness was women. His enemies paid a woman named Delilah to find the secret of his strength. Three times he lied to her, and three times she tried it on him and called in his enemies. He must have seen it. He stayed anyway. He wasn't fooled. He just couldn't leave.
-
-She pressed him every day until he was worn out, and he told her. His uncut hair was the sign of a vow to God. She had it shaved off while he slept.
-
-His enemies put out his eyes. The strongest man in the country ended up blind, grinding grain in a prison.
+One of the oldest stories of a man steered that way is Samson's, in the Bible. He was the strongest man in his country, and his weakness was women. His enemies paid a woman named Delilah to find the secret of his strength, and three times she tried on him what he'd told her, with his enemies hiding in the next room. He saw it, he stayed anyway, and in the end he told her the truth. His enemies put out his eyes, and the strongest man in the country ended up grinding grain in a prison.
 
 ![](images/illustrations/led-samson-at-the-mill.png){.illustration width=80%}
 
-Nobody took his secret. He gave it away. The Liar has a line ready for that moment. "Go on. Tell her. She'd never really do it."
+Nobody took his secret. He gave it away. The Liar has a line ready for that moment. *Go on. Tell her. She'd never really do it.*
 
-On his last day, blind and brought out to be laughed at, he prayed, and the story says God heard him. A ruined man had been heard.
+The story doesn't leave him at the mill. Blind, and brought out to be laughed at, he prayed, and his strength came back.
 
 ## The free man in the room {-}
 
@@ -84,7 +90,11 @@ He can still see that a woman is beautiful. Her beauty just stops deciding thing
 
 ![](images/illustrations/led-free-at-the-party.png){.illustration width=80%}
 
-Where does a man learn he's worth having? Not from a yes. A yes wears off by Monday. He learns it from promises kept and work finished, and from friends he could call at three in the morning. The Bible says God settled it first, before you'd done a thing: "But God commends his own love toward us, in that while we were yet sinners, Christ died for us." And any man can see this much. Worth a stranger can hand you, a stranger can take back.
+Where does a man learn he's worth having? Not from a yes. A yes wears off by Monday. He learns it from promises kept and work finished, and from friends he could call at three in the morning.
+
+Maybe you have none of those yet. Then that's where it starts, and it starts small. One promise kept this week. One job finished. One friend you call before you need him. None of it waits on a woman's yes.
+
+The Bible says God settled it first, before you'd done a thing: "But God commends his own love toward us, in that while we were yet sinners, Christ died for us." Commends means shows. And any man can see this much. Worth a stranger can hand you, a stranger can take back.
 
 A man who knows he's worth having doesn't need a vote every weekend.
 
@@ -160,3 +170,5 @@ Once you've seen how the steering works, there isn't much left for anyone to gra
 <!-- 2026-12-06 ROUND 3 (R3-FIXLIST): Opening texter with backups cut (echoed Who Is Telling You This); one line bridges to 'Shopping'. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'Ask what' opener, 'ask yourself plainly', two more 'plainly' cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 18, 24, 25. Samson cut to five sentences with both Audit A details fixed (enemies hiding in the next room; "he prayed, and his strength came back"). The app used to find a wife is said plainly to be outside the Little Monster's menu; new section "What a match proves" for the boy; the confident man ("that's taste") answered in The man who wins; the man with no kept promises or friends gets a small start. "Shopping" and the slot machine explained in place; the swipe line given to the Liar. -->

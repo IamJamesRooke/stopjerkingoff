@@ -18,7 +18,7 @@ It's what a boy feels on his first diving board. The board is two feet above the
 
 He isn't afraid of the water. He's afraid of the step.
 
-Your step is one word, No, said out loud at the Final Step.
+Your step is one word, No, said out loud at the final step.
 
 One step, and the boy comes up laughing.
 
@@ -48,6 +48,8 @@ Mostly he finds another version of what he left. The scroll. The dating app kept
 
 Or he eats. The restless feeling is a lot like hunger. But a man who eats all evening ends up full, sick and bored, and that's exactly where the Liar finds him.
 
+Or he drinks. Drink is the one substitute that also opens the door. A man with three beers in him will believe almost anything the Liar says.
+
 Use none of them. Not one.
 
 ![](images/illustrations/harder-use-none-of-them.png){.illustration width=80%}
@@ -70,6 +72,10 @@ Between the two sits common sense. Common sense isn't the step, though. The No i
 
 ![](images/illustrations/temptation-phone-in-the-kitchen.png){.illustration width=80%}
 
+Maybe your phone is your job, and it has to stay on all night. Then the phone stays, and the rest goes. At night it sits across the room with the sound on, where you have to get up to reach it.
+
+Maybe your bed is a truck cab, a bunk or a barracks cot, and there's no kitchen. Then the rule shrinks to arm's length. The phone sleeps on the dash or in the locker, anywhere your hand can't find it in the dark. The kitchen was never the point. A half-asleep man just shouldn't be holding it.
+
 The same day, unfollow the accounts you followed for one reason. Cancel the subscriptions. Delete the folder, and the numbers you kept for the same reason. If you're married and your wife asks to see your phone whenever she likes, hand it over gladly. That's honesty, not a fence.
 
 Beyond that, you don't need to rearrange your life.
@@ -80,9 +86,13 @@ Beyond that, you don't need to rearrange your life.
 
 Once you've said your No, don't hide at home for the first weeks. What sent you back to your room in the past was mostly an empty evening. So go out. Go to the wedding, the party, the game, with a friend if you can. Talk to people, women included, and look them in the eye.
 
-While you're out, you'll find you don't need anything from any woman in the room. You can talk to her, enjoy the talk, and go home with a clear head.
+While you're out, you may notice something new. You can talk to a woman, enjoy the talk, and go home with a clear head.
 
-Paul wrote to Timothy, a young pastor he had trained, and gave two orders in one breath. Run from the lusts that pull at a young man. Chase what's good, alongside others who want the same. Both orders are good sense for anyone. Run from the one thing, and run after the rest.
+Some nights won't go like that. You'll go out, ache at everybody else's company, and come home lonelier than you left. The Liar will be waiting. *The screen never did that to you.* It did worse. It covered the ache, and kept you in the room where the ache grows. What you felt on the drive home was the real hunger, the one for people, and one evening doesn't feed it. Go again next week.
+
+If you've got nobody to go with, message one person today, and pick one place where the same people turn up every week: a class, a team, a church, a crew of volunteers. Then go back the second week. Company gets built by turning up at the same place, not by one good night.
+
+Paul, one of the first Christian leaders, wrote to Timothy, a young pastor he had trained, and gave two orders in one breath. Run from the lusts that pull at a young man. Chase what's good, alongside others who want the same. Both orders are good sense for anyone. Run from the one thing, and run after the rest.
 
 So go after the good things. A trail. A workbench. A long supper with friends. That isn't a substitute. It's your life, handed back.
 
@@ -125,3 +135,7 @@ The step takes one second. The water's fine.
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'when your day comes' now 'at the Final Step'; two 'Ask' openers folded into one question; 'plain' x3 thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): the dare man shrunk to a clause ('the phone propped on his chest in bed'); Let It Ring and What Your Body Will Do own 'never test it'. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 16. Added: the man whose phone is his job and the man whose bed is a cab, a bunk or a barracks cot (what stays, what goes, where the phone sleeps); drink named as the one substitute that also opens the door. 'You'll find you don't need anything from any woman in the room' softened to 'you may notice'. New: the night going out makes it worse (Liar line 24), and one first step for the man with nobody to go with. 'the final step' lower-case. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul glossed on first appearance. Item 7: first step for the man with nobody in the book's one wording. -->

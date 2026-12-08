@@ -1,8 +1,6 @@
 # The Empty House {#the-empty-house}
 
-You've tried to throw out your Little Monster before.
-
-He's your own craving, the pest in the back room upstairs who bangs on the floor until you carry his dinner up.
+You've tried to throw out your Little Monster before. He's your own craving, the pest in the back room upstairs.
 
 Maybe it went like this. You got scared, or sick of yourself, and this time you meant it. You deleted the apps. You blocked the sites. If you pray, maybe you confessed it, and felt clean for the first time in months.
 
@@ -12,27 +10,11 @@ Three weeks went by. Then came one tired Tuesday, and by midnight you were back.
 
 So you told yourself, "I've quit before. It never lasts. I just don't have the willpower."
 
-The conclusion is wrong. And a good picture of that Tuesday is two thousand years old.
-
-## Swept, and empty {-}
-
-Jesus once told a short story about an evil spirit. It's in Matthew, one of the Bible's four accounts of his life. He told it to some religious teachers who kept asking him for a sign, but it fits any life cleaned up and left empty.
-
-The spirit leaves a man and wanders through dry, empty country, looking for somewhere to rest. It finds nothing. So it heads back to the man it left, its old house.
-
-The house is empty. Somebody has swept it clean and put everything in order, but nobody has moved in. So the spirit goes and gets seven others, each one worse than itself, and they all move in together.
-
-And the man ends up worse off than he was before it ever left. That's where the story ends. Yours doesn't have to.
-
-![](images/illustrations/empty-house-seven-tough-spirits.png){.illustration width=80%}
-
-You don't have to believe in spirits to know that house. Nobody's telling you an evil spirit lives in you. You know the house because you've lived in it. Swept clean, left empty, and worse off at the end.
+The conclusion is wrong. Walk back through your own house, and you'll see what happened.
 
 ## Why the Little Monster came back {-}
 
-One detail in the story explains that night. The house got swept, but nothing new moved in.
-
-The Little Monster came back because you never really kicked him out. You set him on the front step, and you never really said no.
+He came back because you never really kicked him out. You set him on the front step, and you never really said no.
 
 You swept the floors, but you never cleared out his room. Look at his door. His name is still on it. You still collect his mail. All his things are right where he left them. You even left a mug of hot cocoa on his nightstand.
 
@@ -44,9 +26,19 @@ The Little Monster doesn't plan anything. He doesn't have to. He never goes far.
 
 ![](images/illustrations/empty-house-front-step.png){.illustration width=80%}
 
-The night you opened the door, he banged louder than before. In the story, seven worse spirits move in. In your house it's the same pest, and more plates to carry. One night it's the endless scroll that always finds your weak spot. The next night it's old scenes playing again in your head. Or it's the ex you swore you'd never text again.
+The night you opened the door, he banged louder than before, and there were more plates to carry. One night it's the endless scroll that always finds your weak spot. The next night it's old scenes playing again in your head. Or it's the ex you swore you'd never text again.
 
 No wonder it felt hopeless. No wonder you decided the fault was in you.
+
+## Swept, and empty {-}
+
+That picture of a house is two thousand years old. You don't have to believe in spirits to follow it, and nobody's telling you one lives in you.
+
+It comes from a short story Jesus told. It's in Matthew, one of the Bible's four accounts of his life, and he told it to some religious teachers who had asked him for a sign. An evil spirit leaves a man, finds nowhere to rest, and goes back to its old house. The house has been swept clean and put in order, and nobody has moved in. So the spirit fetches seven others, each worse than itself, and they all move in. The man ends up worse off than before.
+
+![](images/illustrations/empty-house-seven-tough-spirits.png){.illustration width=80%}
+
+That's where the old story ends. Yours doesn't have to. Your house never had seven of anything. It has one pest, and a room you kept ready for him. The point is the one you've already lived: a house that's cleaned up and left waiting for its old guest gets him back.
 
 ## It was never your willpower {-}
 
@@ -54,11 +46,11 @@ Think what your will was up against. It wasn't the Little Monster. He's a pipsqu
 
 He has never once carried you up those stairs. All he can do is bang on the floor. You did the climbing, and you climbed because you believed he was paying rent.
 
-So add it up. What rent has he ever paid? You'll say he calms you down, that he makes a bad day easier to get through.
+So add it up. What rent has he ever paid? You'll say he calms you down, that he makes a bad day easier to get through. And for a few minutes you are calmer. Look at where that calm comes from.
 
-Look at the deal again. He bangs until you bring his dinner up, and then he stops. That isn't rent. It's a payoff, and the only thing it buys you is the end of his own noise.
+He bangs until you bring his dinner up, and then he stops. That isn't rent. It's a payoff, the kind a bully collects for leaving you alone. Most of what it buys you is the end of his own noise.
 
-Picture who you're paying off. A snot-nosed little brat the size of a house cat, stamping his feet and wailing until the payment comes up the stairs. Every plate is another envelope of cash. You've been negotiating with a terrorist in a diaper.
+Picture who you're paying off. A whining little brat the size of a house cat, stamping his feet and wailing until the payment comes up the stairs. Every plate is another envelope of cash.
 
 ![](images/illustrations/empty-house-protection-money.png){.illustration width=80%}
 
@@ -74,19 +66,17 @@ That isn't weakness. It's the lie at work. You confess, resolve, fail, and do it
 
 ## Nothing to come back to {-}
 
-Now turn it around. No benefits at all means no sacrifice at all. You don't need willpower. You need the truth, the way you only needed one sniff of that milk.
+Now turn it around. A thing with no benefit at all is nothing to grit your teeth against. You don't need willpower. You need the truth, the way you only needed one sniff of that milk.
 
-Force never freed you. The truth does. The Gospel of John is another account of Jesus's life. In it, Jesus told people who believed him, "You will know the truth, and the truth will make you free." A Christian will tell you that this truth is a person, Jesus. A lie seen for what it is loses its grip.
+Force never freed you. The truth does. The Gospel of John is another account of Jesus's life. In it, Jesus told people who believed him, "You will know the truth, and the truth will make you free." A Christian will tell you that this truth is a person, Jesus. The plain half anyone can test: a lie seen for what it is loses its grip.
 
 The lie goes out, and the truth takes its place: he never paid you one cent of rent. A man who sees that takes the name off the door. The mail goes back to the sender. The junk goes in a box. The cocoa goes down the sink, right after that milk. Then there's nothing for the pest to come back to.
 
-A Christian will say more. A house isn't meant to stand empty. The God who built it means to live in it, and he doesn't wait for you to finish sweeping. A believer just asks him in.
+A Christian will say more. A house isn't meant to stand empty, and the God who built it means to live in it, so a believer asks him in. And if a believer asked him in long ago and still fell, Christians say he didn't move out: grace is no reason to carry another plate, and it's the reason a man can stop carrying them without fear.
 
-A room left empty doesn't stay empty.
+Anybody can see the plain half of that. A room left empty doesn't stay empty.
 
-And if you asked God in long ago and still fell, he didn't move out. His grace never depended on how many days you lasted. Grace is no reason to carry another plate. It's the reason you can stop carrying them without fear.
-
-One question is left. You believed the pest paid rent. Where did you get that idea?
+You don't have to clear his room tonight. Just walk past it and look. The name on the door. The cocoa on the nightstand. Then ask one question. You believed the pest paid rent. Where did you get that idea?
 
 Not from the pest. He only bangs. The one who talks is out in the yard, under your window.
 
@@ -120,3 +110,7 @@ SOURCES: Matthew 12:43-45 (WEB). John 8:36 (WEB, verbatim, Jesus's words). Quote
 <!-- 2026-12-05 CH4-7 SECOND PASS, round 1 (log /mnt/project-files/editorial/ch4-7-pass2/): pest on the front step after a failed quit kept (James's picture); 'pipsqueak sulking in a back room' became 'the size of a house cat' so his place doesn't jump; 'never ran short of will' contradiction fixed; 'unbeatable' (fight word) became 'hopeless'; stack-of-plates drawing cut (it repeated the step and the racket); grace line guarded against 'a slip is cheap'. -->
 
 <!-- 2026-12-05 FIVE-STAR POLISH (James: 'What would make them a 5 star?'): the long grace paragraph split in three for the ear; 'settles you, takes the edge off' in plain words. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 9: the reader's own swept house (the room kept ready, the name on the door, the front step) now comes first, and the old story second, in half the words, introduced as where the picture comes from; "you don't have to believe in spirits" now stands before the story, not after (10 quit here, 14 confused). "A Christian will say more" is two sentences, with the plain half marked. Fix 24: "negotiating with a terrorist in a diaper" cut and "snot-nosed" replaced; the payoff is glossed as what a bully collects. Wording sheet 1: the few minutes of calm are granted, and "the only thing it buys" became "most of what it buys". Fix 25: "who had asked him for a sign" (Matthew 12:38). One thing to do tonight added at the end: walk past the room and look. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 6: bare 'no sacrifice at all' replaced (the man with no wife does lose a few good seconds; the sheet says so). -->

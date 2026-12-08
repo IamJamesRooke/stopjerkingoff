@@ -42,23 +42,29 @@ The words started with the Liar. You've repeated his line so often it feels like
 
 ![](images/illustrations/liar-says-its-mine.png){.illustration width=80%}
 
-"Giving up" is the Liar's lie in two words. It sneaks in a sacrifice, and there's no sacrifice here. So this book drops the phrase. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
+"Giving up" is the Liar's lie in two words. It sneaks in a sacrifice, as if the cream were a treat. So this book drops the phrase. In this book you don't give up the habit. You stop. You quit. Best of all, **YOU ESCAPE.**
 
 ## "But I'd be giving up sex" {-}
 
-No. If you're married, the habit has been spending alone what was meant for you both. Stop, and it can come home.
+That one deserves a straight answer, and the answer depends on who's asking.
+
+**If you have a wife,** you're not giving up sex. The habit has been spending alone what was meant for you both. Stop, and it can come home.
 
 ![](images/illustrations/giving-up-get-it-back.png){.illustration width=80%}
 
-"But I'm single. It's all I've got." Then the habit is a stand-in, and a poor one. It takes the edge off the very loneliness that might have sent you out to find real friends, and maybe a wife.
+"Can" is the honest word. Her yes is hers to give, and no book can promise it. If she hasn't wanted you in a long time, stopping won't mend that by Friday, and you may go a long while with no sex at all. That's a real cost. But the screen was never sex with her. It was one more thing between you, and it was never going to warm that bed.
+
+**If you have no wife,** then for you the answer is yes, and this book won't dress it up. Its line is that sex belongs with your wife, the woman you've promised to keep. Until there's a wife, that means no sex. If there never is one, it means none for life. The plain reason is that sex is the most one body can say to another, and without the promise a man says it and doesn't mean it. Weigh that for yourself.
+
+For tonight, be exact about what's on the table. A screen and a hand aren't sex. They're a stand-in for it, and a poor one. They take the edge off the very loneliness that might have sent you out to find real friends, and maybe a wife. What you'd lose tonight is a few good seconds. For you those seconds are a real loss. They still cost more than they pay.
 
 ## "I'll miss it" {-}
 
 There's one thing you might miss. It's those few seconds. They feel good.
 
-Much of that good feeling is relief, same as taking off tight shoes. That's the cream going on. What's left is a few seconds, and you pay for them before and after.
+Most of that good feeling is relief, same as taking off tight shoes. That's the cream going on. The rest is real, a rush of a few seconds, and you pay for it before and after.
 
-The man with the rash loses his cream. He also loses the itch, the scratching, the tube in every coat and the dread of running out. You lose nothing good. You lose a problem and its false cure, both at once.
+The man with the rash loses his cream. He also loses the itch, the scratching, the tube in every coat and the dread of running out. That's the trade. You lose a few seconds, and with them a problem and its false cure, both at once.
 
 Say you're at a family dinner, slipping upstairs with your phone. If anyone knew, he wouldn't think, "Lucky man." He'd think, "Poor guy. He's stuck."
 
@@ -76,7 +82,15 @@ Go on. I'll wait.
 
 That was all of them. If you're listening, that silence was the whole list.
 
-Feels good? Calms you down? Helps you sleep? That's the itch going quiet for a while, and the habit made the itch. Nothing else is in the tube.
+Maybe you filled the silence yourself. It feels good. It calms you down. It helps you sleep.
+
+All three are true. It feels good for a few seconds, and the body goes calm and sleepy after. Most of that is the itch going quiet, and the habit made the itch. The rest is real.
+
+But "it feels good" and "it does me good" are two different sentences. A benefit is something you're better off for having had. So don't ask, "Did it feel good?" Ask, "Ten minutes later, and tomorrow night, am I ahead of the man who never went up?"
+
+You're not. You're back where you started, with tomorrow's itch already set. That's true even for a man who feels no shame at all.
+
+A few good seconds, and no benefit at all. Nothing else is in the tube.
 
 ![](images/illustrations/giving-up-cream-in-the-bin.png){.illustration width=80%}
 
@@ -123,3 +137,7 @@ Feels good? Calms you down? Helps you sleep? That's the itch going quiet for a w
 <!-- 2026-12-06 PHASE 1 (ch24-33 editor): Blank &nbsp; lines replaced by a spoken beat ('Go on. I'll wait.'); empty list and 'that silence was the whole list' kept; AUDIOBOOK comment kept. Spoken lead-in before the capitals line. In-your-voice and signed-line cut; 'Picture' cut. Log: /mnt/project-files/editorial/final-polish/changes-ch24-33.md. -->
 
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Cream nods once to the tight shoes. Range list cut to two items. 'Now ask', 'Be honest', 'Think of' openers cut. Teaser ending ('Most men reach for the calendar') cut; ends on the cream in the bin. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 13/7. The flat "No." under "But I'd be giving up sex" is gone: the husband gets "can come home" plus the honest cost if she has not wanted him (Liar line 4); the man with no wife is told yes, with the marriage line and "a real loss; they still cost more than they pay" from the wording sheet. "Much of" now "Most of... the rest is real". The blank-list joke kept; its answer now grants calm and sleep and applies the sheet's test. "You lose nothing good" and "there's no sacrifice here" reworded so they no longer deny that loss. -->
+
+<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 10: forward IOU ('The book owes you reasons for that line, and it will give them') replaced by the reason, said in place. -->

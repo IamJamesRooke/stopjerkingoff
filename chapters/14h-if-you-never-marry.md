@@ -8,13 +8,15 @@
 
 That one doesn't feel like an excuse. It feels like honesty. That's why the Liar likes it best. So take it apart honestly, and start with the part that's true.
 
+Married, or sure you will be? Stay. You know this man, and he needs somebody who understands him.
+
 ![](images/illustrations/liar-says-the-screen-is-your-share.png){.illustration width=80%}
 
 ## The part that's true {-}
 
 On the dating apps, a few men get most of the attention, and most men get very little. One big dating site, OkCupid, checked its own numbers in 2009. The best-looking men got eleven times the messages of the plainest. If you're in the second group, you're not imagining it, and it isn't all your fault.
 
-For sixty years now the world has been buying one sentence: sex can cost nothing. Everybody was supposed to win. A few men did. Plenty of women lost too. They gave years to a man who was never going to stay.
+Since the 1960s the world has sold one idea: sex should be free, with no promise and no price. Everybody was supposed to win. A few men did. Plenty of women lost too. They gave years to a man who was never going to stay.
 
 ## What's on your table {-}
 
@@ -30,17 +32,13 @@ They're not a smaller helping of what a married man has. They're not a helping a
 
 Worse, a man who stares long enough can lose his appetite for the real thing.
 
-The line in this book, no sex outside marriage, does cost you something. If you never marry, it means no sex for the rest of your life. This book won't pretend otherwise. It won't tell you that what a husband and wife have is nothing, either. What they have is a good thing, and you may miss it. But it isn't what you're asked to put down. You don't have it.
-
-You'll miss being touched. Say so. It's no small thing, and it's not the itch. But the old nights never cured it. What you were short of is people who know you, and those are made in daylight. A brother. Two old friends. A table where you eat every Thursday, with people you trust. Kids who call you uncle. The habit ate the evenings those take.
-
-One more thing, said gently. If the loneliness ever turns dark, and you think of ending your life, that's bigger than this book. Tell a doctor, a friend or a crisis line today. You are not a burden to them.
+So "my share" is the lie. What a husband and wife have is a good thing, and you may miss it. That's a real loss, and this book won't call it nothing. But the screen was never a share of it. A share of dinner is food.
 
 ## What the habit took out {-}
 
-A harder question, and no blaming yourself. Why are you single?
+A harder question now. It's about the habit, not about you. What did it take out of the years when you might have met someone?
 
-Nobody can answer that for you, and a hundred things go into it. Some of them were never in your hands. But count what the habit took out. Every night it used something up. It was the push that gets a man across a room to say hello. The habit can teach a man to lose interest in a woman once the itch goes quiet, even if she was only in his head.
+Nobody can say why one man is single, and a hundred things go into it. Some of them were never in your hands. But count what the habit took out. Every night it used something up. It was the push that gets a man across a room to say hello. The habit can teach a man to lose interest in a woman once the itch goes quiet, even if she was only in his head.
 
 The screen didn't comfort the man who was shut out. It kept him busy while the door he could have walked through stayed shut.
 
@@ -54,17 +52,11 @@ The other road comes with no guarantee. It's open at fifty as well as at thirty,
 
 ![](images/illustrations/never-marry-two-roads.png){.illustration width=80%}
 
-And it's not an empty road, wife or no wife. A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul wrote that an unmarried man can care for the Lord's work without being pulled two ways. That strength was built to be spent on something, and a screen isn't something.
-
-## The rest of your life {-}
-
-And the rest of your life with no sex? Count what one day of it costs you.
-
-The man who's free of the habit doesn't lie awake counting decades. He isn't going hungry. He just doesn't have the itch you quiet for a while.
-
-He may still want a wife. That wanting is good, and it's not the itch. It sends a man across a room. The itch only ever sent him up the stairs with a plate for the Little Monster.
+And it's not an empty road, wife or no wife. A man with no wife has something a husband lacks. His time and his strength belong to nobody yet. Paul, one of the first Christian leaders, wrote that an unmarried man can care for the Lord's work without being pulled two ways. That strength was built to be spent on something, and a screen isn't something.
 
 Nobody's forcing you off the couch. The screen will still be there. The world is happy to sell it to you, as long as you stay on the couch. You'll just know what it is: a picture, sold by the world that promised you a meal.
+
+That leaves the Liar one line, and it's his heaviest. *Fine. But nobody goes years on nothing.*
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART SEVEN (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'The women all went to a few men. I'll never marry. The screen is my share.' Merges If You Never Marry and The World It Made. Written with respect for the lonely man; says what is true first; carries the plain line for the man whose thoughts turn dark. Parked: the pill and the Peterson quotation, the OkCupid and Tinder figures (the text says only that the apps' own numbers show it), the 2010 waiting study, the coats-on-a-rack line. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
@@ -136,3 +128,5 @@ Cut to editorial/PARKING.md: the Japan figures, marriage age, and the second vic
 <!-- 2026-12-06 ROUND 4 (R4-FIXLIST): Cost sentence ('no sex for the rest of your life') moved after 'What's on your table'; 'picture of his dinner' (retells the licking-the-menu picture) cut to 'stare at a screen for thirty years and stay hungry'; ending callback matched. 'plain' x2 and one plate cut. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch24-41.md. -->
 
 <!-- 2026-12-06 ROUND 5 (R5-FIXLIST C, the stop point): the company paragraph ('You'll miss being touched. Say so.') and its crisis line moved up to follow 'If you never marry, it means no sex for the rest of your life', so the warmth lands before the arithmetic; 'First, company' and 'Second, being of use' labels dropped at the seam in Two roads. Opener 'Now be exact' now 'Be exact'. Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
+
+<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): Fix 4, S4. This file now carries one lie only (the screen is my share). 'The line in this book ... does cost you something', the touch paragraph, the crisis note and 'The rest of your life' moved to the new chapter Nobody Goes Years on Nothing (14h2). One line up top for the married reader. 'For sixty years the world has been buying one sentence' made plain and evergreen ('Since the 1960s the world has sold one idea'). 'Why are you single?' now asks about the habit, not the man. Paul gets a clause on who he is. New last line hands to 14h2. Fixes 4, 24; FINDINGS ch 39 confusions. -->
