@@ -46,9 +46,11 @@ Make sure nothing you're doing breaks the law or harms another person. It stops 
 
 ## What the No covers {-}
 
-The No covers lust in every form, and any bed outside marriage. It covers the film you run in your head as much as the one on a screen. A thought that turns up uninvited isn't the film. The film is the one you sit down and run. The No doesn't cover your wife. Her bed is where sex belongs.
+The No covers lust in every form. The screen, the hand, the app, the paid hour, the look you go back for, and the woman you use for a hit. It covers the film you run in your head as much as the one on a screen. A thought that turns up uninvited isn't the film. The film is the one you sit down and run. The No doesn't cover your wife. Her bed is where sex belongs.
 
-Maybe one of those lines is the one you can't say. The Liar has a use for that. "You can't say all of it, so say none of it." Don't buy it. What you've seen through, stop tonight, and say that much out loud. Then say out loud which line stuck, and why, and look at your reason in daylight. But a No with one door kept open isn't the finish, and this book won't call it one. A room kept ready gets used.
+This book holds one line more: sex belongs inside marriage, and nowhere else. That line is the book's stand. A man who prays most likely holds it already, so the prayer says it out loud. The plain version doesn't make you swear to it. If you hold that line, add it in your own words. If you don't hold it yet, the Liar has a use for that. "You can't say all of it, so say none of it." Don't buy it. Your No to lust is whole without that line. Say it today, and keep looking at that line in daylight.
+
+Maybe a different line is the one you can't say, the hand or the film in your head. What you've seen through, stop tonight, and say that much out loud. Then say out loud which line stuck, and why, and look at your reason in daylight. But a No to lust with one door kept open isn't the finish, and this book won't call it one. A room kept ready gets used.
 
 ## Not too far {-}
 
@@ -86,7 +88,7 @@ If you don't pray, say this plain version, out loud, on your feet. If you hold a
 >
 > Lust has been making my decisions. It has cost me time, sleep, money and self-respect. I kept it secret, told myself it was nothing, and hid it from the people who love me. Where I have used anyone, on a screen or off it, that was wrong, and I am sorry.
 >
-> Today I am finished with it. I am done with masturbation. I am done with porn. I am done with the film I run in my head. I am done with using anyone, and with any bed outside marriage. I will not feed it with my eyes, my imagination or the chase.
+> Today I am finished with it. I am done with masturbation. I am done with porn. I am done with the film I run in my head. I am done with using anyone. I will not feed it with my eyes, my imagination or the chase.
 >
 > I won't do this by gritting my teeth. I'll do it by remembering what I now know: a few good seconds, and no benefit at all.
 >
@@ -94,7 +96,7 @@ If you don't pray, say this plain version, out loud, on your feet. If you hold a
 >
 > I am free.
 
-Add what it cost you, in your own words. Don't cut a single thing you're finished with.
+Add what it cost you, in your own words. If you hold the marriage line, add it: "And I am done with any bed outside marriage." Don't cut a single thing you're finished with.
 
 A decision you've only thought is easy to un-think. One you've spoken has been heard.
 
@@ -194,3 +196,5 @@ PRAYER CHANGED in two places (were word for word as James approved): "I have loo
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 2: one sentence added after the pest is carried out: from outside he can only ring the phone. -->
 
 <!-- 2026-12-08 ROUND 2 (R5; James: "EVERY lie addressed... finish the book, say no and mean it"): Cut under 1,500. The No now names 'the film I run in my head' in What the No covers and in both the prayer and the plain version; nothing else about what the No covers changed. The good-seconds account cut to one sentence (home: But It Feels Good); the marriage reason, the Liar-or-devil gloss and the prodigal retelling cut (homes elsewhere); 'telling your wife comes within weeks' cut (not a condition, see The Locked Door). New: the man who said this No in March and June (it didn't fail, he stepped over it; say it again and change one thing). -->
+
+<!-- 2026-12-08 ROUND 3: after the round-two re-read (16 paired readers), 12 of 14 who hesitated named the marriage line bundled into the No. The prayer keeps it; the plain version no longer swears to it and invites the man who holds it to add it. Decision card open with the author; easy to revert. -->
