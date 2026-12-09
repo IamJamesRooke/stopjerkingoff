@@ -86,7 +86,9 @@ That holds at seventeen, with a girl from an app you won't know in a year. It ho
 
 His "at least" is that it's honest. He buys the same ten minutes and the same empty minute after, and the price is the least of it. He can't know whether she chose this. Some women in this trade are held there by a debt, a threat, or a passport someone else is keeping. He can't know her age either.
 
-So this one can't wait. If you're paying for it, stop today. If you can't stop, get help from a doctor or a counselor now.
+*It's legal here,* says the Liar. In plenty of countries it is. Legal isn't the test. Porn is legal nearly everywhere, and it's the same trade with a camera running. A law tells you what the police will do. It doesn't tell you what you did to her, or to yourself.
+
+So this one can't wait. Legal or not, if you're paying for it, stop today. If you can't stop, get help from a doctor or a counselor now.
 
 ## The man with a wife {-}
 

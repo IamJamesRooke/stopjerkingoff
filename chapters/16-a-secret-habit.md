@@ -78,7 +78,9 @@ The Liar has a thumb for this scale. *It's over now. Why hurt her? Keeping quiet
 
 A believer hears his own version. *I've confessed it to God, and it's forgiven.* That settles what you owed God. It doesn't hand her the facts she's living without.
 
-Two things are not on the scale, and both start today. If she asks you straight out, don't lie. Not once, and not to buy time. And an affair that's still going ends today.
+An affair that's still going isn't on the scale at all. Ending it is part of your No, and it ends today.
+
+And if she asks you straight out? This book can't see into your house, so it gives no order. Its advice is short: don't lie to her. The Bible's answer is the same. Paul, one of the first Christian leaders, put it in a letter to a young church: don't lie to one another. The plain reason is that one lie told to her face puts the guard back on watch for life.
 
 One more, if yours went past the screen, to paid sex or another woman. Her health is in this now. See a doctor this week, get tested, and do what the doctor tells you about her.
 
@@ -96,7 +98,7 @@ Then she sets the pace. She may be angry, or cold, or need time. Trust comes bac
 
 ## Two other men {-}
 
-**The man with a fiancée.** The same scale, and the same two fixed things. This book's view is that a woman about to promise you her life should know who she's promising it to, while she's still free to choose.
+**The man with a fiancée.** The same scale, and the same advice if she asks. This book's view is that a woman about to promise you her life should know who she's promising it to, while she's still free to choose.
 
 **The boy who lives at home.** If there's one adult you trust, a parent, a grandfather, a coach, a doctor, one sentence opens it. "I've got a problem with porn, and I want help getting out." You don't have to describe anything. A decent adult takes it from there. And if anyone online is asking you for pictures, or threatening you, tell an adult today, before anything else.
 

@@ -142,7 +142,7 @@ You don't have to fight him while you read. When he bangs and you go up, go up w
 
 That's not an order. One thing can't wait, though. Anything that hurts another person stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law.
 
-If you're married, that covers every woman who isn't your wife: the flirting, the texts, the meeting up. And if she asks you about any of it, don't lie.
+If you're married, that covers every woman who isn't your wife: the flirting, the texts, the meeting up. And if she asks you about any of it, this book's advice is simple: don't lie to her.
 
 Nobody's telling you to sin. If you want to stop tonight, nothing in this book holds you back. If you've already stopped, stay stopped. If you pray, keep praying. God isn't waiting for you to clean up first.
 
