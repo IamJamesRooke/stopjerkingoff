@@ -20,7 +20,7 @@ Maybe you'll say nobody sold you your reasons. You worked them out alone at thir
 
 The whole act, his or yours, depends on one thing: you never look out the window. That night you didn't look. You heard *you've earned it*, took it for settled, and got up.
 
-Look once, and you may laugh. The voice sounded so sure of itself. And there stands a slob in a stained T-shirt, wiping his fingers between lines. That's who's been telling you how to live.
+Look once, and you may laugh. The voice sounded so sure of itself. And there stands a red-skinned slob in a stained T-shirt, horns, neck beard and all, wiping his fingers between lines. That's who's been telling you how to live.
 
 ![](images/illustrations/voice-caught-at-the-window.png){.illustration width=80%}
 

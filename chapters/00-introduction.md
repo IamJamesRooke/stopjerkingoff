@@ -98,7 +98,7 @@ He's out in the yard, under your window. He has no key to your house and no hand
 
 So he throws his voice, the way a ventriloquist on stage makes the puppet seem to talk. It comes up through your window and lands in your head, sounding just like you. It says, *Go on. You've earned it. Just tonight.*
 
-And he's nothing to look at. He's a soft, flabby slob in a T-shirt two sizes too small, with his gut hanging out the bottom. He's got orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the scariest thing about him.
+And he's nothing to look at. He's got the red skin, the two stubby horns and the pointed tail of the devil in an old cartoon. The rest of him is a soft, flabby slob. His T-shirt is two sizes too small, and his gut hangs out the bottom. He's bald, with round glasses and a patchy beard creeping down his neck. He's got orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the scariest thing about him.
 
 ![](images/illustrations/intro-voice-under-the-window.png){.illustration width=80%}
 
