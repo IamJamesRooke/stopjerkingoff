@@ -34,9 +34,9 @@ Whatever it was, do three things, in this order.
 
 **First, tell the truth about it today.** Don't wait until you've punished yourself for a week. Tell God, or tell a friend you trust, or both.
 
-If you're married and your wife knows about the habit, she hears about the fall from you, soon and short. It's her life too, and she's making her choices on what you tell her. A fall she hears from you costs you some trust. A fall she finds out about costs her the last reason to believe you. If she doesn't know about the habit yet, the fall is part of what you tell her when you do. If she asks, don't lie.
+If you're married and your wife knows about the habit, this book's advice is that she hears about the fall from you, soon and short. No book knows your house, so weigh it yourself. Here's the reason. It's her life too, and she's making her choices on what you tell her. A fall she hears from you costs you some trust. A fall she finds out about costs her the last reason to believe you. If she doesn't know about the habit yet, the fall is part of what you tell her when you do. If she asks, don't lie.
 
-Maybe she's said it flat: one more time, and she's gone. The Liar does the sum for you. "Then hide this one." Follow that road a week. Once one fall is hidden, the locked door is back, and the old life with it. Hiding doesn't save the marriage she thinks she has. It swaps it for one she never agreed to. If you can't see how to say it, take it to a pastor or a counselor first, this week, and let him help you say it to her. Then say it.
+Maybe she's said it flat: one more time, and she's gone. The Liar does the sum for you. "Then hide this one." Follow that road a week. Once one fall is hidden, the locked door is back, and the old life with it. Hiding doesn't save the marriage she thinks she has. It swaps it for one she never agreed to. What you do is yours to decide. This book's suggestion is to take it to a pastor or a counselor first, this week, and let him help you find the way to tell her.
 
 **Then refuse the second one.** What turns a fall into a month is the thought that shows up an hour later. "Well, I've ruined it now, so I may as well." That's a lie. One fall is a fall. A week of "may as well" is the trap.
 

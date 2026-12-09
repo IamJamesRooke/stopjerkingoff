@@ -42,11 +42,11 @@ If your benefit is a different one, say it out loud, and put the same test to it
 
 ## One thing first {-}
 
-Make sure nothing you're doing breaks the law or harms another person. It stops today, before you say a word of the No. If you can't stop it alone, tell one person you trust today. If a child is involved, stop, and go to the police or a lawyer today.
+Make sure nothing you're doing breaks the law or harms another person. It stops today, before you say a word of the No. Legal isn't the whole test. Paying for sex is legal in plenty of places, and it still stops today. If you can't stop it alone, tell one person you trust today. If a child is involved, stop, and go to the police or a lawyer today.
 
 ## What the No covers {-}
 
-The No covers lust in every form. The screen, the hand, the app, the paid hour, the look you go back for, and the woman you use for a hit. It covers the film you run in your head as much as the one on a screen. A thought that turns up uninvited isn't the film. The film is the one you sit down and run. The No doesn't cover your wife. Her bed is where sex belongs.
+The No has one aim: lust stops making your decisions. So it covers lust in every form. The screen, the hand, the app, the paid hour, the look you go back for, and the woman you use for a hit. It covers the film you run in your head as much as the one on a screen. A thought that turns up uninvited isn't the film. The film is the one you sit down and run. The No doesn't cover your wife. Her bed is where sex belongs.
 
 This book holds one line more: sex belongs inside marriage, and nowhere else. That line is the book's stand. A man who prays most likely holds it already, so the prayer says it out loud. The plain version doesn't make you swear to it. If you hold that line, add it in your own words. If you don't hold it yet, the Liar has a use for that. "You can't say all of it, so say none of it." Don't buy it. Your No to lust is whole without that line. Say it today, and keep looking at that line in daylight.
 
