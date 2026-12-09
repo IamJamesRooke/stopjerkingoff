@@ -61,11 +61,3 @@ Here's what a man gets either way. The push that went up the stairs every night 
 The line didn't freeze any man's bed, and the back room never warmed one.
 
 The next man has the opposite trouble. A woman wants him, he wants her, and he has a ring in mind.
-
-<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): NEW CHAPTER (fix 3, S3). One lie: 'She hasn't touched me in a year. A man has to do something.' Goes right after Where the Line Is, before But I'm Going to Marry Her. Says the price to the refused husband's face (no promise the bed returns; 'her no is still hers to give'); takes the 'safety valve' apart on his own nights (the bed, his patience, the grudge charged to her); answers 'it keeps me faithful', 'alone, thinking only of her', 'they gave her the key', 'she broke the promise first'; what he does (tell her in daylight once, counselor, doctor); desire versus the itch meanwhile; the new baby, the carer, the months away. No blame on her, no praise for a smaller dose. FINDINGS Liar lines 1-7, 33, 34; lie 'my wife is tired, cold, pregnant or far away'. No drawings yet (suggestions in the run report). -->
-
-<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): S3: chapter added to the lists after Where the Line Is. Join: new last paragraph hands to But I'm Going to Marry Her. -->
-
-<!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 44% (lowest pull): the three shorter winters, 'She broke the promise first', the telling paragraph (home: The Locked Door) and the meanwhile section folded or cut. Kept: the price to his face, what the stairs did (bed, wanting, grudge), the three answers, tell her once in daylight, what you get. -->
-
-<!-- 2026-12-08 ROUND 3: The Screen Is My Share (was 14h-if-you-never-marry.md) merged in as the first half, "The man nobody picked", so the single man is on the page before the husband; chapter now opens with one spoken sentence for the men who are neither (readers: three quits here, "not me", pull 1.9-2.3). Husband half shortened: "Three answers from the yard" cut to two short answers (the cage-and-key answer cut, its last two sentences kept); "What you get" now covers both men. Chapter moved after Nobody Goes Years on Nothing in _bookdown.yml. All three drawings from the merged file kept. -->

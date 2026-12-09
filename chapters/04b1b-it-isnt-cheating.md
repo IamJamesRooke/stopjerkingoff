@@ -61,20 +61,3 @@ The screen never warmed a marriage. It only makes a cold one easier to live in.
 Nobody had to argue you out of the lie. You swapped places, and you knew.
 
 None of that is said to make you feel worse. For now, just stop calling it faithful.
-
-
-<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): Opening turned around so the lie isn't heard three times running (hook, title, first words). 'If you're single' moved up to follow 'When the lie works', so the single man isn't kept waiting through the married section; its first line and the first line under 'She's never in the mood' now restate what the unheard heading said. One light map touch: 'The devil wrote it out, and you signed it' (he writes, the man signs). Loose claims tightened: 'Nothing but the name' became 'Less than you'd like'; 'Nobody hides what he thinks is innocent' became 'A man doesn't hide what he thinks his wife would be fine with'. 'blood is up' (means angry) became 'worked up'; 'an open door' (a fourth door in the part) said plainly. 'Nobody's asking you to confess anything tonight' became 'Whether to tell her is its own question, and it isn't tonight's' (it read as 'the book says don't confess'). Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
-
-<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): polish only. The open-couples sentence now lets a man off this one lie and not the habit. 'she's promised one man' (heard three ways) became 'she's keeping herself for one man'. 'the other one' named as 'the worked-up man'. 'This isn't here' given something to point at. Log: editorial/devil-merge/review/r2/a-EDIT.md. -->
-
-<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
-
-<!-- 2026-12-05 CH16-19 FIVE-STAR RUN, round 1 (ten reviewers): lust range widened (swipe, texting a match); Little Monster line and forged-permission-slip drawing; telling her brought in line with the author's settled call (plainly, for her sake, with a counselor); 'put the tools down any night you like' (sounded like grit) and 'spends that wanting in the bathroom' reworded; 'No wife is being lied to tonight' (a single man could clip the old line as clearance); hook made plain. Log: /mnt/project-files/editorial/ch16-19-5star/CHANGES.md. -->
-
-<!-- 2026-12-05 CH16-19 round 2: 'uses that wanting up' (plainer for second-language readers). -->
-
-<!-- 2026-12-05 CH16-19 round 3 polish: 'nothing to ask'. -->
-
-<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 12. New section "She knows, and she doesn't mind" (finding: lie 3 only partly answered for the wife who knows and shrugs): what the shrug settles, what it doesn't, and the swap run once more. The line for the man with no wife near the top now gives him a reason to stay (9 nearly quit: "all wives"). "She's never in the mood" stays the short case; one paragraph says in place that a year or three is a bigger ache and the screen does the same thing to it (Liar line 3), without pointing to the new chapter of fix 3. "If you're married and she doesn't know" in the last section. No pest-and-plate recap stood at the top, so none was cut. No audit rows for this chapter. -->
-
-<!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut ~25%: the refused husband down to one short section (home is She Never Wants Me: the year-or-three paragraph and "a cold bed has many causes" went), telling her (home is The Locked Door), the repeated third swap, "you cannot fail at it". Open line closed under Swap places: "she has her novels, so we are even" (even is not faithful; hers does not pay for his) and the man who would honestly shrug (why he closes the tabs; what the hour left him with). -->

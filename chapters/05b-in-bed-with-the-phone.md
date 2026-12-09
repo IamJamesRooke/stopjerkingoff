@@ -53,18 +53,3 @@ The phone will be within reach again tonight. If a sentence comes, "You've had a
 The house gets quiet once the Little Monster stops getting fed.
 
 Under the bad days, the boredom and the sleepless nights sits one more reason, and it's the quietest of all.
-
-<!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). Trimmed from about 1,050 words to about 620. LIES, in the reader's words: 'I'm just bored. And I can't sleep without it.' Previous text is saved whole in editorial/PARKING.md. Parked: David's idle evening (A City Without Walls tells David once); 'It clears my head' (moved to After a Bad Day as 'I need it to function'); the morning shower; the debt collector (picture diet); the first-week-of-a-streak paragraph; Psalm 4:8; the 'lift you out of today' paragraph and the willpower condition from 'Energy'. Kanojia is identified again in place. 'At ten years old you were out cold before your mother shut the door' restates the Introduction's line instead of pointing back to it. Drawing no longer used: bed-debt-collector. -->
-
-<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): He bangs (was 'tapping' and 'banging' in one chapter). Facts held to the chapter's own honest standard: 'It's only him going quiet after his dinner' denied ordinary sleepiness, now 'But you slept without it for years'; 'Most men are soon sleeping' became 'Many men say they're soon sleeping'. Kanojia no longer seems to contradict what he said one chapter earlier ('isn't strong emotion' cut). Third 'you're free to' in three chapters dropped; 'Nobody's guarding it' stays. By ear: the lie restated under the two headings that carried it; 'without a thought of it' given its noun; the pet named in the last line. 'Boredom is a state of mind' (abstract opener) cut. The motel stranger became the reader ('You're wide awake at one'). Idioms made plain: 'out cold', 'short with', 'filed under'. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
-
-
-<!-- 2026-12-03: my 3 AM drawing was dropped because the drawings thread added a better one at the same moment (bed-3am-voice-at-your-ear, in Whose Voice Is That?). -->
-
-<!-- 2026-12-05 CH20-23 FIVE-STAR RUN, round 1: lust range widened (app, reels, 'harmless' pictures); the three answers named as one lie ('I need it'); overclaims softened (forgetting, the engine, sleeping as a boy, drowsiness); burglar became 'a man hiding something'; no benefit handed over ('he paid for it'); engine, cheering-section and sleeping-boy drawings cut (five was too many); the Liar's line says 'you' (the I/you tell); 'moved in' fixed (he is your own craving, not a lodger). Log: /mnt/project-files/editorial/ch20-23-5star/CHANGES.md. -->
-
-<!-- 2026-12-05 CH20-23 round 2: the last 'he' given its owner (the Little Monster, not the Liar); 'short videos'; unsourced counts softened. -->
-
-<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 11. Sleep passage rebuilt: real drowsiness granted; the habit is no treatment for real insomnia (see a doctor); new section "Hour two" (get up, another room, a paper book; a short night costs one tired day) answering the Liar line "two hours now, up at six". Two sentences for the husband whose wife is asleep beside him (danger-5 line aimed here). Fix 25: Kanojia is "who talks with men about porn". Opening no longer mixes "a lot of men" with "your hand" (copy-editor finding). -->
-
-<!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut ~25%: the psychiatrist quote (it decorated), the wife-asleep-a-foot-away paragraph (home is She Never Wants Me), restatements in the sleep and hour-two sections. The chair, the lamp and the dull paper book are kept. No open line had its home here. -->

@@ -1,6 +1,6 @@
 # Round 6: dating apps, swiping and the girl on your mind
 
-Gathered 2026-11-19 for the new section in Chapter 15, at James's request ("do research on the forums about it"). Reddit itself could not be searched from here, so these come from a public forum, a newspaper story and a men's advice site. Names are kept out of the book's body, as usual.
+Gathered 2026-11-19 for the new section in Chapter 15, at the author's request ("do research on the forums about it"). Reddit itself could not be searched from here, so these come from a public forum, a newspaper story and a men's advice site. Names are kept out of the book's body, as usual.
 
 ## Used in the book
 

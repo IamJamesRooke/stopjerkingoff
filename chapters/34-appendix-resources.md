@@ -1,7 +1,5 @@
 # Appendix: Resources {-}
 
-<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): '— Psalm 34:18' replaced by a spoken lead-in ('From the Psalms, in the Bible:'). Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
-
 > From the Psalms, in the Bible:
 >
 > "The LORD is near to those who have a broken heart, and saves those who have a crushed spirit."
@@ -63,31 +61,3 @@ A short list.
 - **Gavin de Becker, *The Gift of Fear*.** The rule never to negotiate with a pursuer is his.
 
 The Attribution section names the other writers and speakers quoted in this book. A caution about forums: you'll find real honesty there, and you'll also find day counters, miracle claims and men starting their count over for the fortieth time. Read the testimonies if they help you. Leave the counters where they are.
-
-<!-- SOURCES (Appendix): no testimony quotes are used in this chapter. Every work listed is named in the research files or in earlier chapters; every URL is one given in the research files. Check each link before publishing.
-- Abuse section (added in revision): follows research/round2/chapter-map.md (gap 1) and the SENSITIVE note in sources-log.md. RAINN's number (1-800-656-HOPE, 4673) and address are from general knowledge; confirm before publishing. No testimony is quoted.
-- Removed from the reading list: Rogers and Tarwater, "Does Masturbation Glorify God?" (the article could not be found at the link; see research/round2/quote-check.md).
-- Added to the reading list: Groeschel, Novotny, Ezekiel, Captain Sinbad, QuitByHealing, Nick Jones, Weiss, the NoFap forum; links and descriptions follow research/round2/sources-log.md. "Decades of clients" for Weiss is from general knowledge; check.
-- 2026-11-19 (later): James: evergreen content, not ours to keep current. ALL helpline names, numbers and websites removed from the book. The note below is history.
-- 2026-11-19: worldwide options lead (James: readers are in every country). findahelpline.com (free, confidential, 130+ countries) and troubled-desire.com (Charité Berlin, free, anonymous, eleven languages) both checked live 2026-11-19. Country numbers stay here only, after the worldwide option; none in the Introduction.
-- Crisis section: generic wording as research/more-sources.md section 6 recommends. 988 (call or text) is the US Suicide & Crisis Lifeline number, confirmed 2026-11-17 on https://www.cdc.gov/mental-health/caring/ (RAINN's 800-656-4673 confirmed the same day); confirm. No other organisation or number is named.
-- Reading-list notes are the writer's own one-line descriptions, based on the research summaries. The books themselves were mostly not opened in research (see the "Open items" in more-sources.md), so each description should be checked by someone who has read the work. In particular: Augustine "in a garden" and "the same day" (general knowledge of Confessions 8.12); Bonhoeffer's *Temptation* summary; Lambert "grace is its subject from start to finish"; the titles *Good Habits, Bad Habits* (Wood) and the first-part title of Challies's two-part article.
-- The Piper links are the Desiring God originals; both were opened and the quotes confirmed on 2026-11-14 (research/quote-verification.md).
-- The Gilkerson link is the article's base URL, derived from the comment-page URLs in the research files.
-- "harem of imaginary brides" — C.S. Lewis, letter to Keith Masson (1956), fragment already quoted in Chapters 5 and 15; repeated here as a pointer only.
-- "a man who does not" echoes Phineas 808's "I am a man (or woman) who does not use pornography, masturbate, or lust" (quoted in Chapter 21).
-- FitXFearless: "semen as a man's energy source" paraphrases his "our semen is our energy source" (see Chapter 22's sources); "to attract women" follows research/nofap-movement.md section 1.
-- Coping lines: original to this book, written to do the job of the REBT coping statements in EasyPeasy's appendix. None is a quotation.
-- "Whose voice is that?" retells, in new words, the essay in EasyPeasy's appendix on combining the method with Jack Trimpey's Addictive Voice Recognition Technique (credited there to a Discord user). Trimpey and AVRT are named in EasyPeasy, not in the research files; "what Trimpey calls the addictive voice" is the only description given. The finger test and the pronoun switch are that essay's illustrations.
-- Scripture (World English Bible): Psalm 34:18; Romans 7:17. Both verified against the WEB text, 2026-11-14.
--->
-
-<!-- 2026-11-19 psych review fixes applied (editorial/PSYCH-REVIEW.md): see that file for the reasoning and sources. -->
-
-<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
-
-<!-- 2026-11-22 last book-wide pass: sentences over 25 words split. -->
-
-<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): three-lens review. Crisis section: the comfort paragraph moved up to sit beside the suicide lines it was written for; 'that stops today' added where children are harmed; intrusive thoughts ruled out as 'the voice' without naming the devil here. Reading list: two first-hand claims the notes can't support removed; Screwtape, Chalmers and Augustine glossed. NOTE: the SOURCES block above describes an older page (helpline numbers, Groeschel, coping lines, 'Whose voice is that?'); none of that is in the text now. Before and after: editorial/devil-merge/review/r1/p10-EDIT.md. -->
-
-<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fixes 24 and 25. 'Betrayal trauma' glossed in place; Allen Carr glossed in one clause (his credit moved out of the author's-story chapter, fix 8). Crisis wording checked against audit B legal note 11 and left: no numbers by design (evergreen), 'call your local emergency number', 'a crisis line in your country'. A market edition may need a named line; that is a publisher's call. -->

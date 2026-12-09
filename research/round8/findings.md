@@ -1,6 +1,6 @@
 # Round 8 (2026-11-19): the other heads of the hydra
 
-James asked for a map of every modern form of male lust, and for the gaps to be filled.
+The author asked for a map of every modern form of male lust, and for the gaps to be filled.
 Checked 2026-11-19. Reddit could not be opened (blocked in the browser tool). YouTube
 comment threads on dating-app videos were read but gave nothing strong enough to quote.
 

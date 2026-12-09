@@ -11,7 +11,7 @@ Thank you for helping make this book better. Every chapter is a plain Markdown f
 
 ## Where things are
 
-- The book: `chapters/`, one file per chapter. The file number gives the reading order. `00-introduction.md` is the Introduction.
+- The book: `chapters/`, one file per chapter. `editorial/BOOK-MAP.md` lists them in reading order. `00-introduction.md` is the Introduction.
 - Website-only pages (FAQ, About, "Why this book"): `pages/`.
 - The chapter order for the website, PDF and EPUB: `_bookdown.yml`. A new chapter has to be added to all three lists there.
 
@@ -36,8 +36,8 @@ Please keep these in mind. A change that breaks them will be asked to change, ho
 
 - Each chapter file starts with `# Chapter Title`.
 - Section headings inside a chapter are `## Heading {-}` (the `{-}` keeps them unnumbered).
-- An epigraph is a block quote (`> ...`) placed straight after the chapter title.
-- Notes for editors go in HTML comments: `<!-- NOTE: ... -->`. They never appear in the book.
+- An epigraph is one italic line placed straight after the chapter title.
+- Chapter files hold book text only. Put notes in the pull request, not in comments.
 
 ## Pull requests
 

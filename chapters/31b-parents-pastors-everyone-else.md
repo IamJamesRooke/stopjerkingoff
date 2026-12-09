@@ -1,11 +1,5 @@
 # Afterword: For Parents, Pastors and Everyone Else {- #afterword-parents-pastors}
 
-<!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST B2/B4/B8/D): 'The apostle Paul ... (Ephesians 6:4)' now 'Paul wrote to fathers:' (named, reference dropped for the ear; verse unchanged); the pest-and-slob portrait (word for word the first Afterword's) now 'with its pest and its Liar'; the prodigal son named in one clause, not retold; the note to women no longer re-glosses the Little Monster and the Liar. Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
-
-<!-- 2026-12-06 five-star run: round 1 (bJ-ch60-end). The ten-minute version now names the pest and the slob; desire given a plain reason; 'most men' now 'many men'; the range widened once (the feed, short videos, the chat with a stranger); 'abandoned' now 'left alone with it'; the FBI sentence split, with a calm line after it; 'so-called girl' for the ear; 'survive the embarrassment' now 'the awkward minute is worth it'; the father running down the road (Luke 15) for the grown son; 'only keeps score'; 'aim past behavior at what he believes it gives him'; the women's comment-thread claim softened; 'the church told them nothing' now 'too many churches'; 'I gave that up' (the book's enemy phrase) now 'I'm done with that'; drawing parents-his-fathers-story cut (it split the list and repeated father-son-talk). Log in the run folder's CHANGES.md. -->
-
-<!-- 2026-12-06 five-star run: round 2 final (bJ-ch60-end). 'Most men' now 'Many men'; Ephesians 6:4 referenced; desire bullet split for the ear; 'Don't spy, and don't explode'; the picture-stranger bullet tightened, deaths no longer the last word before the instruction. Log in the run folder's CHANGES.md. -->
-
 This part is for the rest of the people beside him: parents, pastors and priests, and the readers this book didn't picture.
 
 ## To parents {-}
@@ -73,23 +67,3 @@ If you're a man drawn to men, you've had to translate every chapter yourself. Ne
 Then there's the line. This book stands on the old Christian one: sex belongs in marriage, a man and his wife. For you that may mean what it means for the man who never marries, no sex for the rest of your life. That's heavy, and this book won't pretend it's light. I can give plain reasons against the screen and the stranger's bed. For this part, the reason I have is what the Bible teaches about marriage, and I won't dress it up as more than that. It's no verdict on you. This book passes none.
 
 If that line is where you stop, the Liar's next sentence is, *Then say nothing at all.* Don't sign that one. What you've seen through, you can put down today. The book's line stays where it is.
-
-<!-- 2026-12-02 DEVIL MERGE (James approved): note to women: "the Big Monster tells the same lies" is now the devil. Before and after: editorial/devil-merge/CHANGES.md. -->
-
-<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): three-lens review. Pastors' section: guilt became shame, 'up the stairs' and 'the grille' said plainly, fellowship separated from score-keeping, 'alongside absolution', 'a way out' for 'the door'. Parents: Paul named and both halves of the verse used, 'caught at ten' corrected to 'started at ten', one sentence for daughters. Women: the two lies given to the devil as spoken lines. SOURCES: "be the first presenter of truth to your children" is Ezekiel ("Brother Zeke"), We Need to Talk, https://www.youtube.com/watch?v=mppw_mrhlIY (he started at ten; see the note in chapter 31). Ephesians 6:4 (WEB). The FBI sextortion figures have NO source note in this file: verify against the FBI's public notice before print. Before and after: editorial/devil-merge/review/r1/p10-EDIT.md. -->
-
-<!-- 2026-12-02 PICTURE PASS: 'what the habit feeds on' became 'what keep the habit alive' (feeding means only the act; The Locked Door already says privacy 'keeps it alive'). -->
-
-<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
-
-<!-- 2026-12-04 MOVING WINDOW 59 (ten readers, last window): the 'once, kindly, leave the book' line cut here (said word for word in the previous afterword); 'nearly every man who starts' softened; 'Fences' now 'Blocking software alone'; absolution and penance glossed; the Little Monster and the Liar glossed in place for readers who skipped ahead, 'He says' now 'The Liar says'; repeated 'Most men got here through silence' cut (said in the parents section); 'break it' now 'end that silence'. -->
-
-<!-- 2026-12-04 SOURCES SETTLED (coordinator, James's decide-every-call rule): average age twelve = Common Sense Media, "Teens and Pornography", survey of 1,358 US teens 13-17, Sept 12-21 2022, released Jan 10 2023 ("The average age reported for first viewing pornography is 12"; 15% at 10 or younger). FBI = press release "Sextortion: A Growing Threat Targeting Minors", Jan 16 2024: Oct 2021-Mar 2023, at least 12,600 victims, primarily boys, typically 14-17, at least 20 suicides (FBI and HSI reports). The criminal sentence split for the ear. -->
-
-<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): 'end that silence for one man' now 'help end that silence' (help-one-man tail kept only in the ship chapter, Rule six and Now). Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
-
-<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 22, 24, 25. The father's ten-minute talk is now written out as a script he can say (One-Star Drill 17), with 'Don't ask him for a promise' added to the list (no vows). New 'A note to men drawn to men' beside the note on women (One-Star Drill 11): what applies as written, where the book's line leaves him, said to his face, with no half-step praised. JAMES'S CALL: that note says the reason for this part of the line is the Bible's teaching and offers no plain reason beside it; and its last paragraph uses fix 5's 'what you've seen through, put down today; the line stays'. Cut either if it reads wrong. 'Pancakes at the men's breakfast' cut (FINDINGS part 6). Paul and the prodigal's father glossed in place. Sextortion paragraph and its wording kept. -->
-
-<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 4: Paul's gloss is now the book's one gloss. -->
-
-<!-- 2026-12-08 ROUND 2 (R6; James: "every lie addressed, forget my ego, get them to finish"): cut about 26% (was over 1,500). Note to women rebuilt: 'empowering' and 'self-care' each taken apart in a sentence; husband for wife, same promise, the No is hers. Cut: Ephesians verse, three father bullets folded or dropped, the confessional paragraph, 'Help end the silence' (its 'Best thing I've done' fed a Liar line). -->

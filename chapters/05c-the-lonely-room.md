@@ -85,38 +85,3 @@ A man who believes he needs the habit to cope will reach for it every time life 
 Jesus made an offer to tired men. "Come to me, all you who labor and are heavily burdened, and I will give you rest." Rest is better than relief, and you know the difference. Relief is what you've been buying every night for years, and it has never lasted until morning.
 
 So the next time life presses on you, ask one small thing. Do I need this, or does the Little Monster?
-
-<!-- 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 05-the-times-we-reach-for-it.Rmd; the source notes for everything here are in that file. -->
-
-<!-- 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
-
-<!-- 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
-
-<!-- 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). Long sentence split. -->
-
-<!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
-
-
-<!-- 2026-11-28 (James: the quack doctor image sticks; name him and give light reminders; DSM-5 vs ICD-11; a counselor who said it wasn't that bad and cheered a threesome idea, told as an anonymous archetype). Dr. Scratchmore named in The World's Lies and called back here. ICD-11 6C72 Compulsive sexual behaviour disorder (WHO, adopted 2019); DSM-5 (2013) has no porn or sex addiction diagnosis. -->
-
-<!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). Kept. ONE LIE: 'It feels like somebody's there.' The closing section is shorter and ends the part; Matthew 11:28 (WEB) is quoted here once (it was the epigraph of the old Times We Reach For It). New safety line for the man whose loneliness has turned dark (the Accuser reader asked for it; no helpline numbers, by the evergreen rule). The last line hooks into What Am I Giving Up? until Part Four is rebuilt; the outline's hook is 'What does it charge?'. -->
-
-<!-- 2026-12-02 DEVIL MERGE (James approved): "That belief is the Big Monster" is now a lie with the devil (or the Liar) behind it. Before and after: editorial/devil-merge/CHANGES.md. -->
-
-<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): The clumsiest devil line in the part ('a lie, the devil's or the Liar's, whichever name you use for him') rebuilt where the picture explains something: 280 days didn't help because he counted days against a sentence he took for his own thought. 'It was the devil's line, in his voice, and he was still signing it. Call him the Liar if you'd rather.' (one touch; blame guard and skeptic's line beside it; no promise that seeing it ends the devil). The habit no longer 'claims' or 'plays its trick': 'you were told the habit helps'; 'You quieted the Little Monster'. 'a restlessness it had caused' contradicted the chapter (the loneliness and the day's trouble are real); now 'left the real trouble where it was... the restlessness it had added'. The long paragraph of four pictures (counterfeit, prison, harem, wall) split and thinned: the unnamed speaker's quote and the counterfeit line cut and parked; Lewis stands alone, 'harem' explained in place; the wall gets its own paragraph. Lewis is now 'who wrote the Narnia books'. The closing question names the pet ('or does the Little Monster?') because the last 'he' before it is now Jesus. Plain reason beside 'Come to me': 'Believe him or not, keep his word for it. Rest.' 'You aren't' kept as truth without the slap: 'The ache is real. The debt isn't.' 'nothing left to reach for' (bleak in a chapter on loneliness) became 'his hands are free for something real'. The safety line is word for word the same, moved up to the end of the loneliness section so it sits where the blow lands and doesn't break the run to the close. By ear: the two sizes are announced in the sentence, not only in headings; the opening no longer repeats the last line of the chapter before. Log: editorial/devil-merge/review/r1/p3-EDIT.md. -->
-
-<!-- 2026-12-02 PICTURE PASS: 'in his voice... Call him the Liar' had the man as the nearest 'he'; now 'in the man's own voice... If you'd rather, call the devil the Liar.' -->
-
-<!-- 2026-12-03 NAME (James: "The Liar works for now"): the devil is introduced in the Introduction as the father of lies and called the Liar from then on; "the devil" kept only where the faith point or a quotation needs it (Paul, Jesus's words, James 4:7, Thomas More, Screwtape). -->
-
-<!-- 2026-12-05 CH20-23 FIVE-STAR RUN, round 1: spoken cue for the lie; the Liar named at the 'owed something' line; lust range widened (texting a match, paid chat, a stranger for one night); 'guaranteed' softened; Genesis glossed in place with a plain reason a skeptic can weigh; the wall tied to the plate, with one small step; a gentler crisis line (no helpline numbers, evergreen); recap trimmed. Lewis quote is from his 1956 letter to Keith Masson (checked in the source notes). Log: /mnt/project-files/editorial/ch20-23-5star/CHANGES.md. -->
-
-<!-- 2026-12-05 CH20-23 round 2: 'built for company' (the God line stays beside it); 'many' cut; a slip doesn't erase the days; Narnia glossed. -->
-
-<!-- 2026-12-05 CH20-23 round 3 polish: harem gloss tightened; Little Monster line in the loneliness half. -->
-
-<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 11. New sections: The man with nobody (forty, broke, awkward; the truck cab; one message today and one weekly place; honest about the weeks before company exists; touch named as a real loss), The night going out made it worse (that ache is not the itch), The black nights (one plain sentence; crisis note moved beside it and matched to the wording in the other chapters). Liar lines 22, 24 and 32. Fix 25: the day-280 quotes paraphrased without quote marks (Audit B could not open the thread). Lewis identified in place. -->
-
-<!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut ~17%, keeping the homes whole (the man with nobody: message one person, one weekly place; the full crisis note). Gone: the C. S. Lewis "harem of imaginary brides" quote (a third reference, and a second picture beside the bricks), "it comes in two sizes" set-up, restatements in the day-280 passage and the going-out night, the last "whatever you believe" line. No open line had its home here. -->
-
-<!-- 2026-12-08 ROUND 3: new section 'What the long nights did' answers the man whose tastes went dark ('this isn't a little monster, it's me, I'm past help'; 'I can't tell a soul'; reader 10): the crept line is the pest's work in an empty house, not his nature; it fades unfed; one sentence to a doctor or counselor; anything illegal or involving a child stops today, with a lawyer or the police, as The Final Step says. One opening line for the man whose house is full (readers 5, 15). The weekly phone call now names the barracks and the farm as well as the road (readers 1, 9, 11). Nothing cut. -->

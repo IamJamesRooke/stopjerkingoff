@@ -2,14 +2,6 @@
 
 # Let It Ring {#let-it-ring}
 
-<!-- 2026-12-06 R3-FIXLIST (round 3 whole-book review): 'If you're married, your wife comes first.' cut (The Locked Door's order stands); one clause keeps the pictures apart ('The bell is the time and the place. The telephone is the pet, calling from the yard.'); 'your No still stands' line varied; 'Here's what to do about it' cut. Log: /mnt/project-files/editorial/final-polish/changes-r3-ch42-end.md -->
-
-<!-- 2026-12-06 R2-FIXLIST (round 2 whole-book review): R2 seams: 'The bell sets the pet off, and he starts dialing again' cut (bell = cue, telephone = pest), cues now 'set the pet off'; the Maltz credit cut (Further Reading has it); 'Tell one person' section now one line (the script lives in The Locked Door); the slip lines a clause (If You Slip owns slips); the 'you' tag in 'Too easy' cut. Log: /mnt/project-files/editorial/final-polish/changes-r2-ch42-end.md -->
-
-<!-- 2026-12-06 five-star run (bH-ch52-55, round 1): opens on the armchair, Maltz credited after (book title dropped); the chapter's lie now comes from the yard in the Liar's 'you'; the slip widened past the screen and the hand; one cue widened (the match); 'ring-already-free' drawing cut; 'Now tell them' bridged, the wife paragraph split, 'plainly' said once. -->
-
-<!-- 2026-12-06 five-star run (bH-ch52-55, round 2, final): the Liar now calls from the yard in the armchair picture; 'Now tell them' tightened (wife paragraphs merged, one repeated line cut). -->
-
 *One now and then won't hurt. I know the way out.*
 
 You've said your No. If you haven't yet, because you had nowhere to say it out loud, say it the first moment you're alone. Now you live as a free man. The telephone will still ring now and then.
@@ -65,57 +57,3 @@ Don't make stopping your whole story, either. The habit was a pest in the back r
 ![](images/illustrations/ring-drying-dish.png){.illustration width=80%}
 
 The telephone isn't all you'll hear. Some nights a voice comes with it, and you'd swear it was your own.
-
-<!-- 2026-12-06 FINAL POLISH (Phase 1, FIXLIST A2): MERGED with Never Test It (27-the-moment-of-revelation.md, now comments only; its notes stay there). 'Free for years, then just once' is told once, here ('Too easy'), with the Never Test It lie folded into the Liar's line ('Have one, just to prove it's dead'). Kept: the armchair telephone, 'Hang up first', the heroin line, the pride proverb, 'Don't wait for the feeling', the dawn by degrees. Cut: the bird out of the fowler's snare (Psalm 124; the dawn kept instead), the moment-the-broken-snare drawing, the couch-and-phone scene (its payoff lives in Now), the long wife script (one pointing sentence now). The Liar's return to the yard after The Final Step said once in the armchair; the telephone is the pet after the No, the bell is the cue. Log: /mnt/project-files/editorial/final-polish/changes-ch53-end.md. -->
-
-<!-- 2026-12-06 FINAL POLISH (Phase 1, second run): merge checked and kept; 'You don't need faith to have watched that happen' (hinge) now 'Anyone who's watched it happen to a friend knows it's true'. -->
-
-<!-- 2026-12-01 OUTLINE REBUILD, PART NINE (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'One now and then won't hurt. I know the way out.' The first half of the old chapter. Holds the part header 'A Free Man'. 'Who needs to know' moved to The Locked Door and is restated here in a few lines for the day after the No. Parked: the four answers recap, the long wife section (its substance is in The Locked Door), the testing advice after paid sex. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: bite-sized chapters with hook endings; material unchanged, only split and moved). Split out of 28-the-final-step.Rmd; the source notes for everything here are in that file. -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-20 Hydra version (editorial/HYDRA-PLAN.md), callback added: 'The old inclination is asleep. Don't wake it.' became the immortal head under the rock (four sentences). -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-20 (James: keep everything from the Bible as much as possible): Hydra wording replaced by the empty house and the five mouths. -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-20 review batch (James: 'Okay, do it'; editorial/METHOD-CHECK-2.md, PASTOR-REVIEW-2.md, READER-REPORT-3.md): method H3: the tenant no longer telephones for life; the Little Monster starves, and what is left is the memory of a call. -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The narrator no longer speaks as a Christian. -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-22 last book-wide pass: sentences over 25 words split. -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
-
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: right sections in the right chapters, right sizes, one flow): NEW CHAPTER, moved whole out of 'Questions Men Ask', where it was a 600-word answer inside a list. It follows 'The Final Step', which asks the man to tell one person. Wording unchanged apart from headings, the opening line and James 5:16 quoted in place (WEB, first sentence; checked 2026-11-20). James approved the wife section in the pastor review (2026-11-19). -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-21 editorial pass (James: free rein; make-it-a-5 list). Exact before/after for every change is in editorial/EDITORIAL-PASS-2026-11-21.md. -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). New short section for the man with a girlfriend; the narrator no longer assumes the reader prayed. -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-22 last book-wide pass: sentences over 25 words split. -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): in 'Your wife' the three sentences on getting advice first when there was an affair, a crime or a health risk moved up to stand before 'Tell her once' (they came after the telling). Wording unchanged, nothing cut. -->
-
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
-
-
-<!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. 'The easy door' moved up to stand right after the armchair, so the chapter's lie is answered early; 'If the phone is already at your ear' became 'If you've already picked up' and now follows 'don't pick up' (the picture is always 'the telephone', the device is 'the screen'). The caller is named once (the pet bangs, the old liar says answer): the chapter's one map touch. The easy door now shows the cost of going back (you'd be telling yourself there's something in the room). Halfway in is no free zone ('Tell the truth about it today'). The peep-show booths (a third picture inside the telephone, and shame at the weakest second) parked. Wife paragraph restates The Locked Door in place and no longer collides with 'giving news' or with If You Slip. The unmarried man's paragraph gets the plain reason from The Final Step and 'The No is to the bed, not to her' (FLAG for James). 'The rule is strict, and the grace is real' cut here; If You Slip opens on it. -->
-
-<!-- 2026-12-02 REVIEW ROUND 2 (devil merge): log in editorial/devil-merge/review/r2/c-EDIT.md. Tightened toward one point (a free man lets it ring), not split. 'An easy door swings both ways' cut: it agreed with the lie it answered (easy both ways), and the next paragraph says the opposite. Halfway in: hang up FIRST, then the minute (the old order let a man sit at the lit screen 'giving it a minute'); 'Tell the truth about it today' now says to whom and what next. 'Already free': the third telling of doubt-and-wait cut (Isn't It Marvelous? owns doubt); the man who never had the habit and 'Don't make stopping your whole story' kept. 'Now tell them' opens with one line marking the turn; 'all of it' against 'spare her the details' is now 'the whole of it: what it was, and for how long'; the man whose secret includes another woman is sent to a pastor or counselor first, as in The Locked Door and If You Slip; 'tell her soon' is 'today, before tonight' (the bed is tonight). The 'checked it against your own years' restatement cut here: The Final Step now says it in the same words a chapter earlier. -->
-
-<!-- 2026-12-02 PICTURE PASS: Armchair call: 'The pet is banging for his plate' became 'The pet's outside now, ringing for his plate', so the call after the No comes from outside, as The Final Step now says. -->
-
-<!-- 2026-12-04 MOVING WINDOW 50 (ten readers): Maltz placed ('a plastic surgeon who wrote a famous self-help book', Psycho-Cybernetics; check the telephone picture against the book before print, FLAGS); 'the old liar' is 'the Liar'; 'Every cue is that telephone' (canon: cues ring, the pet rings the phone) now 'can set that telephone ringing'; a full slip now answered ('Your No still stands. You're not back at zero ... You carried one plate. Don't carry another.'); light-switch sentence simplified; 'hiring a guard' (idiom) now 'asking him to watch you'. -->
-
-<!-- 2026-12-04 MOVING WINDOW 51 (ten readers): Maltz's book named (Psycho-Cybernetics; 'ignore the ringing telephone' is his tranquilizer chapter; check wording before print); the Liar's clause cut from the armchair so the closing voice lands new; cues are 'only the pet dialing again' (bell/phone canon); 'The easy door' (room, door, trap: a new picture after the pet is out) now 'Too easy', told with the pet let back in; 'Often he wasn't' (unproven) now 'Not always'; 'Just once does not exist' added; 'Saturdays' glossed; 'one rule for life' (heard as a vow, against The Final Step's 'prisoner's sentences') now 'one answer for life ... it costs no grit: No'; 'lonely anniversary' now 'lonely night'; the light switch (third picture) cut; full slip: 'a slip, not a plan', grace for the praying man; health risk: see a doctor; the unmarried telling 'plainly and kindly'. -->
-
-<!-- 2026-12-06 ROUND 4 (R4-FIXLIST): the Liar's return now a few words (The Final Step tells it); 'tell that one person you trust' cut; 'Say you' x2 and 'Think' openers cut; cue list and halfway-in list thinned. Log: /mnt/project-files/editorial/final-polish/changes-r4-ch42-end.md. -->
-
-<!-- 2026-12-06 ROUND 5 (R5-FIXLIST B): 'He's back in' now 'He's up on the step' (after the No he's outside); 'If you've already picked up' cut to one sentence at the end of the armchair section (If You Slip owns the slip). Log: /mnt/project-files/editorial/final-polish/changes-r5.md. -->
-
-<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 17, 24. The armchair now says who is who in one place (man, ring, pet, Liar; finding: ch 50 confusion). "Not answering takes no effort" is now "isn't a fight", and a new section, The long ring, answers the two-hour night, "I still want it, so my No was never real" and the loud ring after a quiet year (Liar lines 11 and 16). Halfway-in line and vow/No line use the wording sheet. -->
-
-<!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 3: 'pet' -> 'pest' (7). Item 2: 'the banging at the door' -> 'the phone'. Item 8: the long-ring steps now match The First Weeks (ten-minute timer, message one person: 'Rough night'). -->
-
-<!-- 2026-12-08 ROUND 2 (R6; James: "every lie addressed, forget my ego, get them to finish"): cut about 20%: armchair set-up, long ring and 'Don't wait for the feeling' tightened; the pride proverb and 'only on weekends' cut. NEW section 'Life is about the same' closes the months-in line ('it cost me nothing, so a little wouldn't either'). Halfway-in and the lifelong No now name the fall with no screen (hand and a film in his head). -->

@@ -1,10 +1,10 @@
 # Pop culture dossier (2026-11-26)
 
-For the chapters The Dirty House, Mud on Purpose and Why Are You Doing That? James asked (2026-11-26) for deep research on degenerate sexual content in pop culture, sacred imagery defiled, Satanism and witchcraft, and desensitization ("when you stay in a dirty house long enough you get used to the filth"). Every item below was checked against a published page. Social media claims were used as leads only.
+For the chapters The Dirty House, Mud on Purpose and Why Are You Doing That? the author asked (2026-11-26) for deep research on degenerate sexual content in pop culture, sacred imagery defiled, Satanism and witchcraft, and desensitization ("when you stay in a dirty house long enough you get used to the filth"). Every item below was checked against a published page. Social media claims were used as leads only.
 
-## What James named, and what checked out
+## What the author named, and what checked out
 
-| James said | Verdict | What is true |
+| The author said | Verdict | What is true |
 |---|---|---|
 | Ariana Grande in a church | Corrected | No church video found. "God Is a Woman" (July 2018) mixes religious and sexual imagery; her 2018 VMAs performance was staged around the Last Supper. |
 | Sabrina Carpenter | Verified | "Feather" video (Oct. 31, 2023) filmed in a Brooklyn Catholic church. Bishop "appalled"; pastor stripped of administrative duties; Mass of reparation Nov. 4, 2023. |
@@ -81,13 +81,13 @@ For the chapters The Dirty House, Mud on Purpose and Why Are You Doing That? Jam
 - No named person is said to practice Satanism or witchcraft except Lana Del Rey, who said so herself.
 - Same-sex scenes are discussed as marketing shock and escalation, and the book's line (sex belongs in marriage) is applied to every couple on the screen.
 
-## Three YouTube videos James sent (2026-11-26), checked
+## Three YouTube videos the author sent (2026-11-26), checked
 
 1. "Why Gen Z Women Are Becoming Witches" (Lungs of Faith, youtube.com/watch?v=jSRKjh8jHqg). Claims witchcraft is the fastest-growing faith among women, ties it to feminism, Theosophy, Crowley and Wicca, the CIA and Gloria Steinem, and birth-rate collapse. USED: the Beyonce Lemonade line (confirmed, Bustle transcript) and the WitchTok scale (NBC News, 2022: more than 11 billion TikTok views). NOT USED: "Ariana Grande has openly embraced witchcraft" (no source); the feminism and CIA history (off topic for the book, and partly speculative).
 2. "Every Satanic Ritual in GTA 6 EXPOSED" (DDGotAPodcast, youtube.com/watch?v=hxrRtl0aLhM). USED: the optional "Circles of Hell" quest (confirmed by GTA BOOM and gta6.house). NOT USED: a ritual where Lucia is possessed on a pentagram (not found); MK Ultra, Bohemian Rhapsody and Easter-Ishtar claims (conspiracy or false).
 3. "Netflix Keeps MOCKING Christians" (Aaron Page, youtube.com/watch?v=VqEdevVAdoA), on The Body. USED: episode titles, from Netflix's own listing ("Slutty God", "Jesus, Literally", "Holy Trinity"). NOT USED: "Pray hard, sin harder" and a cross-marked pill in the promo art (not found).
 
-## Ariana Grande and witchcraft (James asked, 2026-11-26)
+## Ariana Grande and witchcraft (the author asked, 2026-11-26)
 
 - DOCUMENTED, her own words: Zach Sang Show, published 12 March 2024 (https://www.youtube.com/watch?v=dEp1T8GKWaI), checked against the video transcript. She does tarot readings on set; astrology is "a tool to help us hear what we need to hear"; "I sit somewhere between being a literal witch, literal witch, I'm not kidding, and being like the most realistic cut dry"; asked "you are a witch," she laughed, "I am indeed the witchiest witch."
 - DOCUMENTED: 2013 Complex cover story (via Spin and Fox News, Nov 2013): a "ghost/demon experience", smelling "sulfur, which is the sign of a demon", photos with "faces of textbook demons". 2014 Sunday Telegraph (via the Forward and Christian Post): left the Catholic church over its view of her gay brother and credits "the tools I've learnt through Kabbalah". Bowen Yang told People she read "queer tarot" cards on the Wicked set (2024).

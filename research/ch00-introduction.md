@@ -18,7 +18,7 @@ Collected 2026-11-14. **Every quote must be checked word for word against its so
 
 ## FitXFearless
 
-- Main channel: https://www.youtube.com/channel/UC4m17whgO_4uf2yCOjtFg_Q, plus several clip channels. The transcripts aren't reachable from here. **To do:** James to name 2–3 of his favourite FitXFearless videos so the key points can be pulled from them for chapters 3, 8 and 21.
+- Main channel: https://www.youtube.com/channel/UC4m17whgO_4uf2yCOjtFg_Q, plus several clip channels. The transcripts aren't reachable from here. **To do:** the author to name 2–3 of his favourite FitXFearless videos so the key points can be pulled from them for chapters 3, 8 and 21.
 
 ## Scripture (WEB)
 

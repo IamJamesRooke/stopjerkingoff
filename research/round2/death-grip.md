@@ -1,12 +1,12 @@
 # Death grip: research notes
 
-Gathered 2026-11-14 at James's request. "Death grip" is slang for the habit James described: years of hard, fast, often dry masturbation that leaves a man unable to finish with a woman (delayed ejaculation), or unable to stay hard with her. All quotes below are verbatim. Forum and YouTube commenters are anonymised.
+Gathered 2026-11-14 at the author's request. "Death grip" is slang for the habit the author described: years of hard, fast, often dry masturbation that leaves a man unable to finish with a woman (delayed ejaculation), or unable to stay hard with her. All quotes below are verbatim. Forum and YouTube commenters are anonymised.
 
 ## The short version for the writer
 
 - **It's real enough that the clinicians treat it, but it isn't an official diagnosis.** "Death grip syndrome" is a slang term from a Dan Savage column in 2003. The clinical names are *idiosyncratic masturbatory style* (Perelman) and *traumatic masturbatory syndrome* (TMS, in urology papers).
 - **The best evidence is one 2023 case-control study.** Young men with ED were 2.2 times more likely to have "atypical masturbatory behaviours" (hard pressure, prone rubbing), and were harder when masturbating than with a partner. That shows an association, not proof of cause, and the urologist who explains it says so.
-- **The book's argument is the useful bit.** Even sex-positive doctors who say masturbation is fine tell these men to **stop masturbating first**. That fits James's line about the experts saying it's fine, without inventing anything. The experts don't claim it destroys a man. They simply prescribe stopping.
+- **The book's argument is the useful bit.** Even sex-positive doctors who say masturbation is fine tell these men to **stop masturbating first**. That fits the author's line about the experts saying it's fine, without inventing anything. The experts don't claim it destroys a man. They simply prescribe stopping.
 - **Recovery is real but slow, so be honest about that.** The stories run from about a month (a Brazilian student's first orgasm in sex after just over a month off) to six to eight months, and one man felt nothing at nine months. The book should promise freedom, not a timetable.
 - **The "gentle masturbation" retraining fix is a trap in EasyPeasy terms.** It's cutting down by another name (Ch 11), and the forum itself argues about it. One woman whose ex had it put it plainly: it was "MO or a healthy relationship".
 
@@ -98,7 +98,7 @@ Gathered 2026-11-14 at James's request. "Death grip" is slang for the habit Jame
 ## Where it fits in the book
 
 - **Ch 8, What It's Doing to You (main home).** This is the most concrete physical cost the book can name, and it has clinical backing, so it isn't only conviction. Use the Brazilian student, "She started to think it was her fault", the "dress rehearsal" line, and Dr Malik's "devastating". Present the 2023 study as an association. Add a line telling men to see a doctor about other causes.
-- **Ch 4, The World's Lies.** Even a urologist who says "I don't think there is a problem with masturbation" says "the first thing you have to do is stop masturbating". Perelman says the same. That gives James's "the experts say it's fine" point an honest form.
+- **Ch 4, The World's Lies.** Even a urologist who says "I don't think there is a problem with masturbation" says "the first thing you have to do is stop masturbating". Perelman says the same. That gives the author's "the experts say it's fine" point an honest form.
 - **Ch 13, Types of User, "I'll stop when I'm married".** The habit follows you into the marriage bed. Use the older remarried man and "the girl I love's virginity".
 - **Ch 11, Beware of Cutting Down, and Ch 24, Substitutes.** "Gentle, lubricated retraining" and sleeves are cutting down and substitutes. The forum woman's "MO or a healthy relationship" and "if he moed no matter how light he would struggle" answer them.
 - **Ch 14, Fantasy.** Perelman's fantasy-versus-reality "disparity", and Noah's "don't start ... fantasizing about porn ... to get yourself there".
