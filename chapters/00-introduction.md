@@ -134,6 +134,10 @@ You should know now where the book is headed. It wants one thing for you: lust s
 
 That covers every dose, not only the one on the screen. A hookup is a dose. So is the match you text at midnight to feel wanted. Each one numbs you for an hour, like a drink or a needle, and leaves you needing the next. Nobody calls the next needle freedom.
 
+This book has a line of its own, and it won't hide it. It's the old one from the Bible: sex belongs with your wife, the woman you've promised to keep. You draw your own. Maybe it's no porn. Maybe it's no porn and no hookups. Draw it where you like, and keep reading.
+
+Here's my bet. By the last page, you'll see you don't need any of these crutches. You'll find it's easier this way, and better. Even if you've never set foot in a church, you may catch yourself thinking, *Maybe that old book was onto something.* And I'm no saint myself.
+
 Until then, two rules.
 
 **First, don't try to quit.** Make no vows. Start no streaks. Don't cut down. You've done all that before, and here you are. You'll quit once, for good, when you see he has nothing you want. So call off the war.
