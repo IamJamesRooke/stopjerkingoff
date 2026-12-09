@@ -65,18 +65,3 @@ The first half is right. Christians say God made the drive, and made it good. To
 The plain answer needs no faith. A drive isn't an order. It points at a real woman, and at a promise made to her. The hand doesn't answer it. The hand quiets the banging for one night and sets it going again for the next. Years of feeding never settled any man's drive. Has it settled yours?
 
 If no wife is in sight, the wait costs you something, and this book won't call it nothing. But nobody's asking you to carry ten years tonight. You're asked one question about one evening. Has the hand ever once left you ahead of the man who never went up?
-
-
-<!-- 2026-12-02 PICTURE PASS: 'shocked to see the same old dinner going up the stairs' became 'shocked to find himself carrying the same old dinner up the stairs' (nothing gets fed without the man; the plate moves only in his hands). -->
-
-<!-- 2026-12-02 JAMES'S CALLS: Part Three loophole (the cam girl against gift or hit) closed: 'A woman on a live cam is a person at the other end, but you pay her and then you log off. That's a hit with a price tag.' Log: editorial/devil-merge/DECISIONS-APPLIED.md. -->
-
-<!-- 2026-12-05 CH16-19 FIVE-STAR RUN, round 1: title explained (front door locked, out the back); 'proud of'; no invitation to replay the last time; the film widened (feed, street, old scenes); 'rarely'; 'Has it ever happened with no film?' cut (a test to try tonight); the smoker comparison and three drawings cut (six was too many; 'simping' slang); 'The film is lust'; the Liar gives directions; smaller rooms (scroll, swipe, story, match). Log: /mnt/project-files/editorial/ch16-19-5star/CHANGES.md. -->
-
-<!-- 2026-12-05 CH16-19 round 2: 'Many men'; 'if it is your wife' (no half-step); repeated door picture cut; the gift test closed to sex outside marriage. -->
-
-<!-- 2026-12-05 CH16-19 round 3 polish: 'pleased with himself' (the 'at least' test no longer contradicts it); repeated film line cut; the slob visible at the back door; a one-a.m. scene; a plain reason beside the marriage line; 'so often'. -->
-
-<!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 12 (lie 4, "the Bible never names it"; Liar line 31). "A fair point" now says what the book claims and what it doesn't: no verse, some churches teach more, and the case is the film and the bill. NEW "There's no film" (the blank-mind case: the pest is fed anyway; the bill, in the wording sheet's words). NEW "God gave me this drive" (Christian answers: Jesus unmarried, Paul's way out, paraphrased from 1 Corinthians 10:13, not quoted; plain answer: a drive isn't an order; one honest paragraph for the man with no wife in sight). Top recap cut to two sentences. The Liar named as the one who told both lies. "a hit" glossed; "go shopping" became "go looking". The closing question now uses the sheet's "ahead of the man who never went up?" in place of "anything but relief from its own itch" (the sheet grants the seconds). -->
-
-<!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut ~27%: the ten-minutes-later test in full (home is But It Feels Good; one sentence stays as "the bill"), the separate "door he left open" section (folded into three sentences), the gift-or-hit question, Paul on temptation (two Bible references are now one verse and one fact about Jesus), the no-vow closer. Added "the oldest screen there is" and "she never agreed to be in it" so it matches the rebuilt Only in My Head (director; the actress who never agreed). -->

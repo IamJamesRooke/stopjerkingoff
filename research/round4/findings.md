@@ -1,8 +1,8 @@
 # Round 4: the man who can't be bought, and the devil who only needs you distracted
 
-Researched 2026-11-15 for James's two new themes. Every Bible verse below was checked word for word against the WEB JSON (TehShrike/world-english-bible). Every other quote was checked against its source page or against the saved transcript in research/transcripts. Each one is listed with its link.
+Researched 2026-11-15 for the author's two new themes. Every Bible verse below was checked word for word against the WEB JSON (TehShrike/world-english-bible). Every other quote was checked against its source page or against the saved transcript in research/transcripts. Each one is listed with its link.
 
-**Tone note from James:** "Tasteful if possible. But it's okay to use vulgar language sparingly like salt if it drives a point home."
+**Tone note from the author:** "Tasteful if possible. But it's okay to use vulgar language sparingly like salt if it drives a point home."
 
 ---
 
@@ -89,8 +89,8 @@ Joseph: the man who couldn't be compromised.
 
 ### A verified line that says the same thing, with a real author
 
-- Marshall Segal, Desiring God (link above): "Temptation will please you to abuse you, seduce you to undo you, distract you to destroy you." Confirmed verbatim. This is the citable version of James's point.
-- Craig Groeschel, "Your Porn Battle Plan" (Life.Church; transcript at https://sermons.love/craig-groeschel/5889-craig-groeschel-your-porn-battle-plan.html): the enemy's "goal is to steal, kill and destroy." "He wants to distract you, disengage you, discourage you, take you out of the war". He goes straight on to name the battle "of lust that's often triggered through pornography" and then preaches 2 Samuel 11. *Take you out of the war* is exactly James's "completely took you out of the fight."
+- Marshall Segal, Desiring God (link above): "Temptation will please you to abuse you, seduce you to undo you, distract you to destroy you." Confirmed verbatim. This is the citable version of the author's point.
+- Craig Groeschel, "Your Porn Battle Plan" (Life.Church; transcript at https://sermons.love/craig-groeschel/5889-craig-groeschel-your-porn-battle-plan.html): the enemy's "goal is to steal, kill and destroy." "He wants to distract you, disengage you, discourage you, take you out of the war". He goes straight on to name the battle "of lust that's often triggered through pornography" and then preaches 2 Samuel 11. *Take you out of the war* is exactly the author's "completely took you out of the fight."
   - Note: the transcript reads "the distracted warrior is always a dangerous warrior", which looks like a transcription slip for "*endangered* warrior". Don't quote that half.
 
 ### The perfect text: David, out of the fight
@@ -119,7 +119,7 @@ Joseph: the man who couldn't be compromised.
 ### For the atheist reader: call it evil, the result is the same
 
 - Baudelaire, "Le Joueur généreux" (Le Figaro, 1864): "la plus belle des ruses du Diable est de vous persuader qu'il n'existe pas" ("the cleverest ruse of the Devil is to persuade you he does not exist", Shipley's 1919 translation). Source traced by Quote Investigator, https://quoteinvestigator.com/2018/03/20/devil/. The popular "greatest trick the devil ever pulled" wording comes from the film The Usual Suspects (1995), so credit Baudelaire for the idea and the film for that wording.
-- **Suggested framing for non-believers:** you don't need horns and a pitchfork. Look at the results and ask who benefits. An industry earns more the longer you stay aroused, isolated and tired. Something wants men soft, numb and spent, with no energy for their wives, kids, work or causes. Call it the devil, call it evil, call it a business model; it's working on you either way. The "evil win" is that nobody had to fight you. A little skin on a screen and you took yourself off the field: "Disabled. No energy," as James put it.
+- **Suggested framing for non-believers:** you don't need horns and a pitchfork. Look at the results and ask who benefits. An industry earns more the longer you stay aroused, isolated and tired. Something wants men soft, numb and spent, with no energy for their wives, kids, work or causes. Call it the devil, call it evil, call it a business model; it's working on you either way. The "evil win" is that nobody had to fight you. A little skin on a screen and you took yourself off the field: "Disabled. No energy," as the author put it.
 
 ### Where it fits
 

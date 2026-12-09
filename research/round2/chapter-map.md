@@ -4,10 +4,10 @@ Collected 2026-11-14 for the first revision. Research only: no chapter was edite
 
 ## How this was gathered
 
-- **YouTube (13 videos and 2 comment sections)**, read through the transcript panel in James's Chrome. Most are auto-captions, so they have no punctuation and the occasional misheard word. Words were copied as captioned; I added only punctuation. Check each quote against the video before printing.
+- **YouTube (13 videos and 2 comment sections)**, read through the transcript panel in the author's Chrome. Most are auto-captions, so they have no punctuation and the occasional misheard word. Words were copied as captioned; I added only punctuation. Check each quote against the video before printing.
 - **Web pages** (Desiring God, Christianity Today, Catholic Answers, Catholic Gentleman, MEL Magazine, talkingsober, Christian Post, singjupost sermon transcripts), read through a fetch tool that summarises. Treat these quotes as "verify before print".
-- **NoFap's own forum (forum.nofap.com)**, read in James's Chrome: the most-viewed Success Stories, Religion and Recovery, and this week's relapse and loneliness threads. See the NoFap forum section of the log.
-- **Reddit could not be reached.** It is blocked from the cloud machine *and* refused by the Chrome extension ("not allowed due to safety restrictions"), and the mirrors failed. As a stand-in I took **YouTube comments** under two big testimony videos. They are the same kind of voice (anonymous men, and some women, in their own words) and many are strong. Logging into Reddit doesn't help: the extension blocks reddit.com itself. If Reddit quotes matter, James can paste threads.
+- **NoFap's own forum (forum.nofap.com)**, read in the author's Chrome: the most-viewed Success Stories, Religion and Recovery, and this week's relapse and loneliness threads. See the NoFap forum section of the log.
+- **Reddit could not be reached.** It is blocked from the cloud machine *and* refused by the Chrome extension ("not allowed due to safety restrictions"), and the mirrors failed. As a stand-in I took **YouTube comments** under two big testimony videos. They are the same kind of voice (anonymous men, and some women, in their own words) and many are strong. Logging into Reddit doesn't help: the extension blocks reddit.com itself. If Reddit quotes matter, the author can paste threads.
 
 ## The new voices, so no single source dominates
 
@@ -40,7 +40,7 @@ Only the best one to three items per chapter. More are in the log.
 - **5. The Times We Reach For It.** "It's not that I'm horny I'm just depressed sad and I need dopamine ... I don't know how to handle being sad" (commenter, 5K likes). Ezekiel: "you might not have even felt lustful at the time ... It might be loneliness." Groeschel on tired, angry, lonely and hurting; "I'm bored, what should I do with my time?" as step one.
 - **6. What Am I Giving Up?** EasyPeasy reader: "I was placing value on my DOC and felt that I was making a sacrifice by choosing to quit."
 - **7. Time.** "I can't tell you how many years I've wasted battling with the lust" (Nick Jones). Captain Sinbad's "strategic move": pour the time into one goal you can reach in three or four months.
-- **8. What It's Doing to You (the drive chapter).** Three independent voices support James's conviction:
+- **8. What It's Doing to You (the drive chapter).** Three independent voices support the author's conviction:
   - Pastor Novotny (married): the drive is there to make him pursue his wife, "but if I take that drive ... mindlessly masturbating ... I don't have it anymore so let's just let her do her thing ... I'm gonna read a book".
   - Nick Jones: "the purpose of lust is to make you comfortable ... satisfied ... content with where you are in your life."
   - Captain Sinbad: "so many of us since we were like 12 years old had been killing that desire you know through pornography through masturbation."
@@ -62,7 +62,7 @@ Only the best one to three items per chapter. More are in the log.
 
 ## Best additions from the NoFap forum
 
-- **Ch 8 (drive):** "Guess what you are actually fapping away? Your manhood. Your desire to meet your obligations and carry out your responsibilities ... Your self-esteem. Your feeling of masculinity. Your time. Your relationships. Your happiness." (90-day success story, 2018.) This is the strongest secular line found for James's conviction.
+- **Ch 8 (drive):** "Guess what you are actually fapping away? Your manhood. Your desire to meet your obligations and carry out your responsibilities ... Your self-esteem. Your feeling of masculinity. Your time. Your relationships. Your happiness." (90-day success story, 2018.) This is the strongest secular line found for the author's conviction.
 - **Ch 10 and 28:** a man who set a five-year goal relapsed at day 280 "because I was overwhelmed by extreme loneliness", even though he had "lost interest in porn". A streak held by willpower still breaks, and the belief that MO comforts outlives the porn habit.
 - **Ch 21 and 28:** "They don't go away. At all ... from about 30 days on, you start to get used to the urges." A 76-day man: "I get urges. But wave them away like annoying flies." Another: "I do not need a why anymore."
 - **Ch 19:** "the so-called non-fap 'superpower benefits' are just qualities we would have if we weren't pmo addicts", and an honest one-year report: his hair "receded even more, so this expectation is broken".
@@ -81,7 +81,7 @@ Only the best one to three items per chapter. More are in the log.
 8. **Reddit** is still unreached (see above).
 9. **Revelation is gradual for many.** Ch 26 should allow for both instant and gradual freedom.
 
-## On the FitXFearless name (James's note)
+## On the FitXFearless name (the author's note)
 
 The new material lets the body carry stories instead of a name. Suggested pattern for the revision: describe the person and the moment ("a 26-year-old engineer called in to a coach's livestream..."; "one coach on YouTube"; "one pastor"), and keep the name and link only in the chapter's SOURCES comment and on the attribution page. The same goes for every new source here. With about a dozen distinct voices now available, Chapters 5, 8, 19 and 21 (the heaviest FitXFearless users) each have at least two alternative voices in this file.
 

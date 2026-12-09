@@ -1,8 +1,8 @@
 # Round 5: fit for service
 
-Researched 2026-11-15 for James's "soldier showing up drunk for duty" framing. Every Bible verse was checked word for word against the WEB JSON (TehShrike/world-english-bible). Every other quote was checked against its source page, with its link given.
+Researched 2026-11-15 for the author's "soldier showing up drunk for duty" framing. Every Bible verse was checked word for word against the WEB JSON (TehShrike/world-english-bible). Every other quote was checked against its source page, with its link given.
 
-## James's idea, in his words
+## The author's idea, in his words
 
 > You may be a Christian. You may be on God's side. And he does love you. But you are like a drunk, a drug addict. If you are in His army, you are like a soldier showing up drunk for duty. You may be loved but you are also unfit for service, unable to fight at full capacity, putting your fellow soldiers in danger, not giving them the full fire support they need. You have a unique gift. God knit you in the womb and knew you by name. You have something unique. But you must be fit to fight. Luckily it's not hard to beat. Remember. If you aren't putting your recovery first you are putting everything else, your family, your god, your purpose... Last.
 
@@ -19,7 +19,7 @@ He wants this touched on near the beginning and built into an inspirational call
 
 ## The best single story: Uriah, the sober soldier, and David, who got him drunk
 
-This is 2 Samuel 11 again (already used in Ch 8, "Out of the fight"), but from the other side. It fits James's image almost too well.
+This is 2 Samuel 11 again (already used in Ch 8, "Out of the fight"), but from the other side. It fits the author's image almost too well.
 
 - 2 Samuel 11:11 (WEB): "Uriah said to David, “The ark, Israel, and Judah, are staying in tents; and my lord Joab and the servants of my lord, are encamped in the open field. Shall I then go into my house to eat and to drink, and to lie with my wife? As you live, and as your soul lives, I will not do this thing!”"
 - 2 Samuel 11:13 (WEB): "When David had called him, he ate and drank before him; and he made him drunk. At evening, he went out to lie on his bed with the servants of his lord, but didn’t go down to his house."
@@ -42,7 +42,7 @@ This is 2 Samuel 11 again (already used in Ch 8, "Out of the fight"), but from t
 - Ephesians 6:13: "that you may be able to withstand in the evil day, and having done all, to stand."
 - 2 Timothy 4:7: "I have fought the good fight. I have finished the course. I have kept the faith." (A good closing line.)
 
-**Sober, not drunk: the Bible already uses James's image**
+**Sober, not drunk: the Bible already uses the author's image**
 - 1 Thessalonians 5:6, 8: "so then let’s not sleep, as the rest do, but let’s watch and be sober. ... But since we belong to the day, let’s be sober, putting on the breastplate of faith and love, and for a helmet, the hope of salvation." Paul puts sobriety and armor in the same breath.
 - Romans 13:12-14: "let’s throw off the deeds of darkness, and let’s put on the armor of light. Let’s walk properly, as in the day; not in reveling and drunkenness, not in sexual promiscuity and lustful acts ... make no provision for the flesh, for its lusts." Drunkenness and lust in the same list, answered with armor.
 - 1 Peter 4:7: "be of sound mind, self-controlled, and sober in prayer."
@@ -73,10 +73,10 @@ This is 2 Samuel 11 again (already used in Ch 8, "Out of the fight"), but from t
 - *A Manual for Alcoholics Anonymous* ("The Akron Manual", 1940), PDF at https://media.silkworth.net/pdf/akron_manual_booklet.pdf:
   > "Sobriety is the most important thing in your life, without exception. You may believe your job, or your home life, or one of many other things comes first. But consider, if you do not get sober and stay sober, chances are you won't have a job, a family, or even sanity or life."
   
-  This is the documented source of James's point. Public-domain-era pamphlet; keep the quote to one or two sentences anyway.
+  This is the documented source of the author's point. Public-domain-era pamphlet; keep the quote to one or two sentences anyway.
 - AA Grapevine, "Second Things Second" (Feb 1972), https://www.aagrapevine.org/magazine/1972/feb/second-things-second: "FIRST THINGS FIRST is a great Slogan, and nobody needs it more than we alcoholics." / "It is a statement of the truth that without our sobriety little else of life will remain."
 - The popular form, "anything you put ahead of your sobriety, you will lose", is a saying heard in meetings with no traceable author (no source gives one; Jeff Vircoe's history of the "First Things First" slogan, https://edgewoodhealthnetwork.com/blog/first-things-first-slogan-deep-roots-outside-recovery/, says even AA's first secretary didn't know where Bill W. got the slogans). Present it as "what they say in the rooms", not as a quote from anyone.
-- James's own line, "if you aren't putting your recovery first, you're putting everything else last", is his and needs no source. It's a sharp inversion of the AA line. Use it as the book's own voice.
+- the author's own line, "if you aren't putting your recovery first, you're putting everything else last", is his and needs no source. It's a sharp inversion of the AA line. Use it as the book's own voice.
 
 **One man's sin, the whole army's defeat**
 - Ray Pritchard, "Sin in the Camp" (Keep Believing Ministries, 20 May 2019), https://www.keepbelieving.com/?p=24041: "One man disobeyed, and that's why there are 36 funerals." / "You've never committed a private sin because there is no such thing." / "Every evil word, every evil deed, every evil thought hurts those around you." The last two are exactly the answer to "it's private, it doesn't hurt anyone."
@@ -95,12 +95,12 @@ This is 2 Samuel 11 again (already used in Ch 8, "Out of the fight"), but from t
   1. You're loved (Psalm 139).
   2. You're made for something no one else can do (Ephesians 2:10).
   3. Right now you're unfit, and your brothers, wife and kids are short a man (Uriah versus David, Joshua 7).
-  4. Recovery first, or everything else last (Akron Manual, James's line).
+  4. Recovery first, or everything else last (Akron Manual, the author's line).
   5. The good news: this one is easy to beat. You only need to see it for what it is.
   6. "Here I am. Send me." Get up, sober up, report for duty (Hebrews 12:12-13, Isaiah 6:8, 2 Timothy 4:7).
-- **Ch 8:** if "Nobody's lever" and "Out of the fight" make it too long, the round 4 and round 5 material together could become a new chapter about strength and the fight (James OK'd a split).
+- **Ch 8:** if "Nobody's lever" and "Out of the fight" make it too long, the round 4 and round 5 material together could become a new chapter about strength and the fight (the author OK'd a split).
 - **Balance:** "unfit for service" must never read as "unloved" or "unsaved". Titus 2:11-12 (grace trains us to live soberly) and Romans 8:1 belong close to the speech. Fit to fight is the goal, not the entry fee.
-- **"Fire support":** James's phrase is vivid and good in the book's voice. No source needed.
+- **"Fire support":** the author's phrase is vivid and good in the book's voice. No source needed.
 
 ## Not used, and why
 

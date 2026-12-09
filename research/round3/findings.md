@@ -1,17 +1,17 @@
 # Round 3 findings: Dr. K (HealthyGamerGG) and Bismark (FitXFearless)
 
-Gathered 2026-11-14 at James's request. All quotes below are word for word from YouTube auto-captions saved in research/transcripts/ (16 Dr. K files, `healthygamer-<ID>.md`, plus 3 new Bismark files, `fitxfearless-<ID>.md`). Only capitals and punctuation have been added. Every quote was checked by machine against its saved transcript: 123 of 123 match. The fuller candidate lists are in round3/candidate-quotes.md and candidates-a.md, -b.md and -c.md.
+Gathered 2026-11-14 at the author's request. All quotes below are word for word from YouTube auto-captions saved in research/transcripts/ (16 Dr. K files, `healthygamer-<ID>.md`, plus 3 new Bismark files, `fitxfearless-<ID>.md`). Only capitals and punctuation have been added. Every quote was checked by machine against its saved transcript: 123 of 123 match. The fuller candidate lists are in round3/candidate-quotes.md and candidates-a.md, -b.md and -c.md.
 
 **Who they are.**
 - **Dr. K** is Dr. Alok Kanojia, a Harvard-trained psychiatrist who runs HealthyGamerGG. He treats porn addiction clinically. His tone is calm, scientific and anti-shame.
 - **Bismark** is the host of FitXFearless, a dating and discipline coach. He is blunt and crude, and his live calls are with young men. The three new videos come from his "FITXFEARLESS CLIPS" channel.
 - They meet in the middle. Bismark says what the habit makes a man. Dr. K explains why shame won't get him out. The book needs both halves, and its "conviction with grace" stance is exactly where they meet.
 
-**Naming.** Following James's rule, the body says "one psychiatrist who treats this" or "one coach", and the name and link go in SOURCES. Dr. K is a doctor speaking in his field, so naming him once in the body is defensible if the Author wants it. FitXFearless stays out of the body.
+**Naming.** Following the author's rule, the body says "one psychiatrist who treats this" or "one coach", and the name and link go in SOURCES. Dr. K is a doctor speaking in his field, so naming him once in the body is defensible if the Author wants it. FitXFearless stays out of the body.
 
 ---
 
-## 1. Bismark on how the habit makes a man weak (what James asked for)
+## 1. Bismark on how the habit makes a man weak (what the author asked for)
 
 These are the strongest lines. They're crude, so the Author should pick one or two and keep the book's register. Each is a sentence the book can quote whole.
 

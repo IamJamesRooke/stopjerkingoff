@@ -10,21 +10,21 @@ The text is open. Suggestions, corrections and pull requests are welcome: see **
 
 | Path | What it holds |
 | --- | --- |
-| `chapters/` | The book itself, one Markdown file per chapter, in reading order by file number. `00-introduction.md` is the Introduction. |
-| `pages/` | Website-only pages: the FAQ, the About page and the "Why this book" article. They are not in the PDF or EPUB. |
+| `chapters/` | The book itself, one Markdown file per chapter. The reading order is set in `_bookdown.yml`, not by the file names. `00-introduction.md` is the Introduction. |
+| `pages/` | Website-only pages: the FAQ, the About page, "Why this book" and "For pastors". They are not in the PDF or EPUB. |
 | `index.Rmd` | The book's settings (title, description, language) and the website's cover and download buttons. |
 | `_bookdown.yml` | The chapter order for the website, the PDF and the EPUB. A new chapter must be added to all three lists. |
 | `_output.yml` | Output settings for the website, the PDF and the EPUB. |
-| `style.css`, `site/` | Website design and scripts (sharing buttons, visitor count, feedback box). |
+| `site/`, `tools/reskin.py` | Website design and scripts (contents, reading settings, visitor count, feedback box). |
 | `preamble.tex`, `tools/dropcap.lua` | The print design of the PDF (5.5 × 8.5 in trade paperback). |
 | `epub.css`, `epub-metadata.xml`, `tools/epub.lua` | The EPUB design and metadata. |
 | `tools/seo.py` | Adds search and sharing metadata, the sitemap and `llms.txt` to the built website. |
-| `images/` | Cover, logo and share image. |
-| `editorial/` | The editing team's working notes: style brief, outline, book bible, reviews, open issues. |
+| `images/` | Cover, logo, share image and the drawings (`images/illustrations/`). |
+| `editorial/` | The voice rules and the book map (every chapter, in order). |
+| `CLAUDE.md` | The rules for anyone, human or AI, who edits the book. |
 | `research/` | Sources, testimonies and quote checks behind the book. |
 | `launch/` | Launch and promotion notes. |
 | `worker/` | An optional Cloudflare Worker for the website's feedback box. |
-| `archive/` | Old branding and drafts, kept for reference. Nothing here is used by the build. |
 
 ## Build it yourself
 

@@ -7,7 +7,7 @@ body {
   margin: 0;
   padding: 0;
   /* Left-aligned, not justified: short spoken-style sentences on a narrow screen
-     left wide gaps between words when justified (James, 2026-12-02). */
+     left wide gaps between words when justified (the author, 2026-12-02). */
   text-align: left;
   -webkit-hyphens: manual;
   hyphens: manual;

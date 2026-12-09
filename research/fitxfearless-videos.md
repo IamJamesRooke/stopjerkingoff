@@ -1,6 +1,6 @@
 # FitXFearless: videos relevant to the book
 
-From the main channel (793 videos listed 2026-11-14). Transcripts are still to be pulled: YouTube blocks cloud servers, so these need to come from James's machine or be pasted in.
+From the main channel (793 videos listed 2026-11-14). Transcripts are still to be pulled: YouTube blocks cloud servers, so these need to come from the author's machine or be pasted in.
 
 - [5 Things That Will Fix Your Poor Discipline Forever](https://www.youtube.com/watch?v=g_lQY2sg_HQ)
 - [How to Rewire your Brain to Enjoy Discipline](https://www.youtube.com/watch?v=K4U8EuOKVUI)

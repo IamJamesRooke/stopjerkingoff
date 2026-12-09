@@ -61,12 +61,12 @@ Update the matching SOURCES notes ("could not be checked") to say they were chec
 
 ## Couldn't be verified
 
-- **Ch 1, two r/TrueChristian lines** ("anything that required 'human effort' ultimately failed me ..." and "The more you try and try and try to stop thinking about porn ..."), from https://www.reddit.com/r/TrueChristian/comments/larhm7/. Reddit is blocked from the research machine and from the browser extension, and no mirror copy was found. Either James checks them while logged in to Reddit, or they come out. The other eight Reddit quotes in the book were confirmed on the Your Brain On Porn pages that reproduce them.
+- **Ch 1, two r/TrueChristian lines** ("anything that required 'human effort' ultimately failed me ..." and "The more you try and try and try to stop thinking about porn ..."), from https://www.reddit.com/r/TrueChristian/comments/larhm7/. Reddit is blocked from the research machine and from the browser extension, and no mirror copy was found. Either the author checks them while logged in to Reddit, or they come out. The other eight Reddit quotes in the book were confirmed on the Your Brain On Porn pages that reproduce them.
 - **Five YouTube comments under Ezekiel's video** (mppw_mrhlIY): "You need to stop 'keeping scores'...", "GOD TOLD ME I COULDN'T KILL SOMETHING...", "When I was married, I bought that into my marriage...", "I would repent, be fine for a couple/few weeks, then BAM!", "The shame of it ... made me not want to pray or talk to God." They match the research capture, which was copied from the page. They didn't load again among the top comments today, which is normal because YouTube reorders comments. Low risk.
 - **Dobson (dobsonlibrary.com)** wouldn't load today (error page). Both lines were confirmed word for word in the earlier check on the same day.
 - **ro.co** sat behind a bot check today. The same line was confirmed in the earlier check.
 
-## Judgement calls (no change needed unless James wants one)
+## Judgement calls (no change needed unless the author wants one)
 
 - **Ch 26, Captain Sinbad:** the captions read "finally singing in color". The book's "seeing" is almost certainly what he said, and the SOURCES note already says so. To be strictly faithful, write "[seeing]".
 - **Ch 15, Dr Doug Weiss:** the captions repeat "when I was in, when I was in school". The book drops the stutter. That's normal cleanup.

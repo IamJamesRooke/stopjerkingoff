@@ -20,7 +20,7 @@ Dr. K (HealthyGamerGG) and more Bismark (FitXFearless): 16 + 3 new transcripts i
 
 ## Round 4 (2026-11-15)
 
-Two themes James asked to emphasise: a man who masters lust cannot be manipulated (Bismark, Samson and Delilah, Jezebel, Proverbs, Joseph), and the devil only needs you distracted (the saying traced, Segal, Groeschel, David in 2 Samuel 11, Screwtape, Baudelaire for the atheist framing). All in round4/findings.md, verses checked against the WEB.
+Two themes the author asked to emphasise: a man who masters lust cannot be manipulated (Bismark, Samson and Delilah, Jezebel, Proverbs, Joseph), and the devil only needs you distracted (the saying traced, Segal, Groeschel, David in 2 Samuel 11, Screwtape, Baudelaire for the atheist framing). All in round4/findings.md, verses checked against the WEB.
 
 ## Round 5 (2026-11-15)
 

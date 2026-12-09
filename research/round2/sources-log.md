@@ -15,7 +15,7 @@
 - r/TrueChristian larhm7 extra lines: "Marriage does not solve the problem." / "Initially at least, being married made my porn problem worse." (Red-Curious) -> ch13 "I'll stop when I'm married"
 - talkingsober "Easypeasy - is it worth?" (Nov–Dec 2024): StillMarching: blocked porn "successfully, but I had/have problem with MO." -> core premise of sequel (Intro/ch2). KevinesKay: "I was placing value on my DOC and felt that I was making a sacrifice by choosing to quit." -> ch06
 
-## YouTube (read via transcript panel in James's Chrome, auto-captions; punctuation added by me, words unchanged)
+## YouTube (read via transcript panel in the author's Chrome, auto-captions; punctuation added by me, words unchanged)
 ### Captain Sinbad (Nikhil "Nick" Pandey; secular, productivity + semen retention; ~554K subs)
 - "Retention Makes Everything Easier", 6 Sep 2023, https://www.youtube.com/watch?v=AOnYcufUXkc
   - "this is a video about a discipline I believe to be a man's hidden superpower" (calls it brahmacharya / semen retention / celibacy)
@@ -26,7 +26,7 @@
   - CAUTION: sponsor plug for his coaching; energy/"walk through walls" mysticism — don't import.
 - "Women Can Smell the Retention on You", ~2021, 1.4M views, https://www.youtube.com/watch?v=HAmtbdATk3c
   - Story: broke actor in LA, "it was like not even women it was the world at large was not interested in me I was invisible to the world and so I found semen retention" (2017) -> intro/ch08 testimony shape
-  - "the problem with so many men in the modern world is that unknowingly so many of us since we were like 12 years old had been killing that desire you know through pornography through masturbation" -> ch08 (drive) — strongest line for James's "destroys your drive" conviction
+  - "the problem with so many men in the modern world is that unknowingly so many of us since we were like 12 years old had been killing that desire you know through pornography through masturbation" -> ch08 (drive) — strongest line for the author's "destroys your drive" conviction
   - A boxing coach texted him: "I see a hunger in your eyes that I just don't see regularly" -> ch08/ch21 (reported, not proof)
   - Honest caveat he gives himself: "a lot of these ideas I hate the fact that they can't be backed up more scientifically but they are just very at least anecdotally" -> use in ch19/ch21 to model honesty
   - Relapse lesson: "I realized getting off of nofap was one of like the biggest things that stunted my growth" ... "if something is not directly in your mind ... you forget the importance of it" -> ch12/ch22/ch28 (complacency)
@@ -74,7 +74,7 @@
   - "You are not your past you are how you respond to your past" -> ch28
 - "How I Defeated Lust After 19 Years Of Struggling", **Nick Jones** (young Christian creator), ~2022, 2.3M views, https://www.youtube.com/watch?v=vKgjvAP-zrQ (short, about porn + masturbation: "we watch certain videos ... and then we do things to ourselves that we shouldn't be doing")
   - "even sometimes you might break free of that cycle for like a few weeks or a few months and then you'll fall right back into that same sin" -> ch10
-  - "the purpose of lust is to get you off of your god-given purpose ... the purpose of lust is to make you comfortable ... satisfied ... content with where you are in your life" -> ch08 (drive!) — Christian wording of James's "it destroys your drive" conviction
+  - "the purpose of lust is to get you off of your god-given purpose ... the purpose of lust is to make you comfortable ... satisfied ... content with where you are in your life" -> ch08 (drive!) — Christian wording of the author's "it destroys your drive" conviction
   - Satan's voice: "hey it's just one more time it's just one more video I mean you can get back to your purpose after" -> ch12 (just once) / Little Monster voice
   - "you are not strong enough to defeat lust on your own" -> ch10
   - Solomon: "we can have many women in an instant ... at the touch of our finger" -> ch14 (cf. Lewis's harem)
@@ -97,7 +97,7 @@
   - Honest: "where in the bible is masturbation mentioned yeah never no phrase doesn't come up" -> ch04 (be fair to the reader's objection), then Matthew 5 + 1 Cor 6
   - Recalls Dobson's line "99% of men masturbate and the other one percent is lying about it", "not entirely true but his point was ... it's something we don't talk about" -> ch04/ch15
   - "what if I'm just like staring at a tree out the window" / "well that's concerning" -> ch13 (the no-fantasy user; a laugh)
-  - **DRIVE ARGUMENT (pastor's voice, married):** God put the drive in us "in part to help us selflessly serve our spouse" — to connect he has to date, romance, listen; "but if i take that drive that's within me and i take it other places even let's say mindlessly masturbating like then that kind of drive that god has put within me i don't have it anymore so let's just let her do her thing i'm good i'm gonna read a book or something" -> ch08 (drive), ch13 (married man), ch30 (wives). Best pastoral support for James's core conviction.
+  - **DRIVE ARGUMENT (pastor's voice, married):** God put the drive in us "in part to help us selflessly serve our spouse" — to connect he has to date, romance, listen; "but if i take that drive that's within me and i take it other places even let's say mindlessly masturbating like then that kind of drive that god has put within me i don't have it anymore so let's just let her do her thing i'm good i'm gonna read a book or something" -> ch08 (drive), ch13 (married man), ch30 (wives). Best pastoral support for the author's core conviction.
   - Single: "it's just very very dangerous to start developing a sexuality in a way that is disconnected from the person that will share it with you" -> ch13 ("I'll stop when I'm married")
   - "if we don't talk about it in the church no one gets help or encouragement or truth or grace or forgiveness" -> ch04, ch15, ch30 (pastors)
   - NB: he won't say "every time is sinful" ("I don't add rules") — the book is firmer; quote fairly.
@@ -156,14 +156,14 @@ Under "How I Defeated Lust After 19 Years Of Struggling" (Nick Jones, vKgjvAP-zr
 - [3.1K] "Every time I think I've escaped this sin, it comes back at me like a bite of a snake." -> ch10
 - Many comments of the form "Day 1 of quitting. [date]. Like this comment so I always get reminders! ... I'm done with this habit, once and for all." (1.2K and 761 likes; also "I'm quitting today 8 march 2026 i will be back 30 days later") -> **ch10: the public-vow, streak and reminder culture, in men's own words.** Use as a pattern, not one quote.
 
-## NoFap forum (forum.nofap.com), read in James's Chrome, public threads. Reddit itself is blocked by the Chrome extension even when logged in.
+## NoFap forum (forum.nofap.com), read in the author's Chrome, public threads. Reddit itself is blocked by the Chrome extension even when logged in.
 Anonymise as "a man on the NoFap forum". First posts only. Usernames not recorded here on purpose.
 
 ### Success Stories (most-viewed)
 - "What I've learned about urges after 90 days", 4 Jan 2018, https://forum.nofap.com/index.php?threads/what-ive-learned-about-urges-after-90-days.149239/  **(very strong; ch08, ch21, ch28)**
   - "For those of you waiting for that magic day when the urges go away, stop holding your breath. They don't go away. At all." ... "from about 30 days on, you start to get used to the urges! ... I'm even now kind of enjoying them!" -> ch21, ch28 ("When does the urge die?") — NB EasyPeasy says the craving dies; this man says arousal stays but stops being a problem. Reconcile: arousal is natural; the *need* goes.
   - "having urges and wood is just a natural part of having testosterone ... It's part of being a man and they are natural." -> ch21
-  - **"you fap your urges away, believing that you're fapping your stress away. Other than very temporarily, you're not. Guess what you are actually fapping away? Your manhood. Your desire to meet your obligations and carry out your responsibilities. Your mojo to talk to girls. Your self-esteem. Your feeling of masculinity. Your time. Your relationships. Your happiness."** -> ch08 (drive) — the single best secular line for James's conviction; also ch05 (stress)
+  - **"you fap your urges away, believing that you're fapping your stress away. Other than very temporarily, you're not. Guess what you are actually fapping away? Your manhood. Your desire to meet your obligations and carry out your responsibilities. Your mojo to talk to girls. Your self-esteem. Your feeling of masculinity. Your time. Your relationships. Your happiness."** -> ch08 (drive) — the single best secular line for the author's conviction; also ch05 (stress)
   - "the urges are so strong because most of us really never allowed the urges to build before. We always fapped the urges away." -> ch21
   - "the so-called non-fap 'superpower benefits' are just qualities we would have if we weren't pmo addicts" -> ch19 (false incentives) — EasyPeasy's exact point
   - Before: streaks "anywhere from 2 days to 2 weeks" -> ch10
