@@ -62,7 +62,7 @@ But it's all one man. He's arm-wrestling himself, and whichever arm wins, he's t
 
 ![](images/illustrations/two-wills-arm-wrestling.png){.illustration width=80%}
 
-The most honest account of that match is two thousand years old. Paul, one of the first Christian leaders, was beaten, shipwrecked and stoned, and he kept going. If grit were the cure, he had plenty. Yet he wrote, "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." He didn't ask how to try harder. He asked who would deliver him, and his answer was Jesus Christ.
+The most honest account of that match is two thousand years old. Paul, who wrote many of the Bible's letters, was beaten, shipwrecked and stoned, and he kept going. If grit were the cure, he had plenty. Yet he wrote, "For the good which I desire, I don't do; but the evil which I don't desire, that I practice." He didn't ask how to try harder. He asked who would deliver him, and his answer was Jesus Christ.
 
 Grit didn't end that war, even for Paul. For the believer the answer is still a Who. The part anyone can weigh fits in one line.
 

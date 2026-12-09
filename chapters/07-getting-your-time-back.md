@@ -45,7 +45,7 @@ No clock hands back the years already spent. The years ahead are still yours.
 
 Men who've stopped report one surprise: how much room there suddenly is. One man wrote online, "I'm actually reading books again for the first time in a decade."
 
-Paul, one of the first Christian leaders, urged his readers to be "redeeming the time". To redeem a thing is to buy it back. Picture a man at a pawn shop, the store that lends you cash and keeps your watch until you pay. He's paying to get his watch back. You've been pawning whole evenings and getting a few seconds for each. Stop pawning them, and the ones ahead stay yours.
+Paul, who wrote many of the Bible's letters, urged his readers to be "redeeming the time". To redeem a thing is to buy it back. Picture a man at a pawn shop, the store that lends you cash and keeps your watch until you pay. He's paying to get his watch back. You've been pawning whole evenings and getting a few seconds for each. Stop pawning them, and the ones ahead stay yours.
 
 ![](images/illustrations/time-buying-back-the-watch.png){.illustration width=80%}
 

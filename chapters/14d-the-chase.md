@@ -82,7 +82,7 @@ He can still see that a woman is beautiful. Her beauty just stops deciding thing
 
 Where does a man learn he's worth having? Not from a yes. A yes wears off by Monday. He learns it from promises kept and work finished, and from friends he could call at three in the morning. If you have none of those yet, it starts small. One promise kept this week. One job finished. One friend you call before you need him.
 
-Christians say God settled it first, before you'd done a thing. Any man can see this much. Worth a stranger can hand you, a stranger can take back.
+A believer will tell you God settled it first, before you'd done a thing. Any man can see this much. Worth a stranger can hand you, a stranger can take back.
 
 If you're keeping women waiting as backups, they're people. Let them go today, and kindly.
 

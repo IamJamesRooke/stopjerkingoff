@@ -52,7 +52,7 @@ The Bible has older names for the two instructions, and it puts the gift first. 
 
 There's a plain reason too. Guilt sets up the next fall. The man who decides, then spends three weeks feeling filthy, is still moping. He's just doing it in church clothes. He ends up back in the trap.
 
-The Christian has an answer to guilt. John wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness." Forgiven, and clean. That promise is for the man walking out of the habit. It isn't permission for the man planning tomorrow night.
+The Bible has an answer to guilt. John, one of Jesus's first followers, wrote in a letter, "If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness." Forgiven, and clean. That promise is for the man walking out of the habit. It isn't permission for the man planning tomorrow night.
 
 One man spent years repenting and falling. Then he saw what was wrong with his repentance. It was all about him: how bad he was, how hard he'd try. The reason to repent, he said, is that God is good, not that you are bad.
 

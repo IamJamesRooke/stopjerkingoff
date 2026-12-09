@@ -28,7 +28,7 @@ Yes. The book says so plainly, because lust is sin, and for almost every man the
 
 ## I'm not religious. Will this book still work for me? {-}
 
-Yes. You don't have to be a Christian to use it. When the book mentions God or sin, read it as your conscience talking. If you hold another faith, bring it with you. Nobody will ask you to convert, and the final step has a version for the man who doesn't pray. The trap works the same way on a believer and an unbeliever, and so does the way out. See [Will It Be Harder for Me?](will-it-be-harder-for-me.html)
+Yes. The book quotes the Bible because the Bible knows this trap better than any other book. You don't have to believe it to use it. When the book mentions God or sin, read it as your conscience talking. If you hold another faith, bring it with you. Nobody will ask you to convert, and the final step has a version for the man who doesn't pray. The trap works the same way on a believer and an unbeliever, and so does the way out. See [Will It Be Harder for Me?](will-it-be-harder-for-me.html)
 
 ## How is this different from NoFap? {-}
 

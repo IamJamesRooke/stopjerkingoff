@@ -6,7 +6,7 @@ Half of that is true. Start with the true half.
 
 ## Nothing's wrong with your drive {-}
 
-There's nothing wrong with your sex drive. A Christian will tell you God made it, and made it strong on purpose. It's also the reason any of us are here.
+There's nothing wrong with your sex drive. A believer will tell you God made it, and made it strong on purpose. It's also the reason any of us are here.
 
 Think where a drive like that is meant to take a man. Out of his room. Across the floor at a wedding, to say something stupid to a woman who laughs anyway. Toward a home, a table with too many chairs around it, and now and then a kid with her eyes and his nose.
 

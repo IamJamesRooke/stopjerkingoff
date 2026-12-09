@@ -60,7 +60,7 @@ The world calls this self-love. It's an odd kind of love that needs the door loc
 
 A believer hears the lie in church clothes. *God gave me this drive, and he gave me no wife. What does he expect?*
 
-The first half is right. Christians say God made the drive, and made it good. To the second half they answer that Jesus himself lived and died unmarried, and no Christian calls him half a man.
+The first half is right. A believer will tell you God made the drive, and made it good. The second half has its answer in Jesus himself. He lived and died unmarried, and nobody calls him half a man.
 
 The plain answer needs no faith. A drive isn't an order. It points at a real woman, and at a promise made to her. The hand doesn't answer it. The hand quiets the banging for one night and sets it going again for the next. Years of feeding never settled any man's drive. Has it settled yours?
 

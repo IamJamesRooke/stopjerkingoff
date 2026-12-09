@@ -40,7 +40,7 @@ Don't take my record as the proof. I gave the habit every chance to pay me back,
 
 The best pictures of this trap are in the Bible, so this book quotes it. If you don't believe, read it like an old book that turns out to know you, and weigh every word against your own nights.
 
-If you're a Christian, hold on to how one verse begins. It's in Romans, a letter in the New Testament: "There is therefore now no condemnation to those who are in Christ Jesus." Christians read it this way: the accusing is the Liar's work, not God's.
+If you pray, hold on to how one verse begins. It's in Romans, a letter in the New Testament: "There is therefore now no condemnation to those who are in Christ Jesus." Believers read it this way: the accusing is the Liar's work, not God's.
 
 ![](images/illustrations/who-romans-8-1.png){.illustration width=80%}
 

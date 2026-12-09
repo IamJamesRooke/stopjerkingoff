@@ -56,11 +56,11 @@ Maybe your Friday has no brother in it. That's a real trouble, and it needs a re
 
 ## Fruit, not fists {-}
 
-Paul, one of the first Christian leaders, wrote to a group of new Christians, "walk by the Spirit, and you won't fulfill the lust of the flesh." The flesh is his word for appetite with nobody steering. Notice what he doesn't say. Nothing about a harder jaw or a tighter fist.
+Paul, who wrote many of the Bible's letters, told a group of new believers, "walk by the Spirit, and you won't fulfill the lust of the flesh." The flesh is his word for appetite with nobody steering. Notice what he doesn't say. Nothing about a harder jaw or a tighter fist.
 
 A few lines on, he lists what grows in a man who walks that way, and the last item is self-control. He calls it a fruit. Nobody ever got an apple by clenching his teeth.
 
-A Christian says God's Spirit grows that fruit, as a gift. The plain half is the same: self-control grows once the lies stop sending you upstairs with a plate.
+Paul says God's Spirit grows that fruit, as a gift. The plain half is the same: self-control grows once the lies stop sending you upstairs with a plate.
 
 ![](images/illustrations/good-news-clenched-teeth-no-apple.png){.illustration width=80%}
 

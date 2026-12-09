@@ -54,7 +54,7 @@ Some men carry what they saw at work. A nurse, a medic, a soldier, a policeman. 
 
 Get up. Put a light on and go to another room. Leave the phone where it is.
 
-Then say the trouble out loud, in one true sentence. "My father is dying, and I can't stop it." "I lost the job, and I'm scared." A Christian will say it to God. Peter, one of Jesus's first followers, wrote that a man can hand his worries to God, because God cares for him. If you don't pray, say it to the empty kitchen, or write it on paper. Either way it's outside your head now, where you can see it.
+Then say the trouble out loud, in one true sentence. "My father is dying, and I can't stop it." "I lost the job, and I'm scared." If you pray, say it to God. Peter, one of Jesus's first followers, wrote that a man can hand his worries to God, because God cares for him. If you don't pray, say it to the empty kitchen, or write it on paper. Either way it's outside your head now, where you can see it.
 
 Then let it be as bad as it is. A bad hour ends on its own. It always has. The screen never ended one. It only kept you busy while the hour passed.
 
