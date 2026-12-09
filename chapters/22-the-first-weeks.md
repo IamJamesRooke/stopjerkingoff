@@ -34,6 +34,8 @@ He looks at that line. It's true that he'd sleep. It's also how the Little Monst
 
 So the driver doesn't fight, and he doesn't feed. He sits up and puts the light on. He climbs down and walks one lap of the lot in the cold. He texts his brother two words, "Rough night," and doesn't wait for an answer. Back in the bunk the ringing is still there, lower. Sometime after midnight he's asleep.
 
+![](images/illustrations/first-weeks-driver-light-on.png){.illustration width=80%}
+
 Thursday he's tired, and that's all. Friday the bell rings at the curtain again, at half the size.
 
 That Wednesday was no fun. It still wasn't a fight. He let it ring for three hours, and no plate came.

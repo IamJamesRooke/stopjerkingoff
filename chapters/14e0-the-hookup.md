@@ -54,6 +54,8 @@ So the good night is no exception. It shows what you were after: someone who was
 
 Picture her across the breakfast table, saying, "So you're staying, right? For good." Suppose that night had come with that promise. Sleep with her, and she's yours for life.
 
+![](images/illustrations/hookup-breakfast-for-good.png){.illustration width=80%}
+
 Would you still have gone home with her?
 
 If the answer was no, you knew what the night was. You wanted the hit, not her. If the answer was yes, she was worth a promise first.

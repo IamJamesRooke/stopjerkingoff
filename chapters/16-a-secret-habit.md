@@ -68,6 +68,8 @@ This is the point where husbands close the book, so hear it once more. Telling h
 
 The Liar has a thumb for this scale. *It's over now. Why hurt her? Keeping quiet is the kind thing.* It sounds like love. Before you count it, check who it protects.
 
+![](images/illustrations/liar-says-keeping-quiet-is-kind.png){.illustration width=80%}
+
 A believer hears his own version. *I've confessed it to God, and it's forgiven.* That settles what you owed God. It doesn't hand her the facts she's living without.
 
 An affair that's still going isn't on the scale at all. Ending it is part of your No, and it ends today.

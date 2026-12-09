@@ -51,6 +51,8 @@ That leaves the hardest room: a willing woman, maybe one you love. Her yes matte
 
 **The second is what the night can start.** A child can come of any bed, careful or not. A child needs his father for twenty years. The promise is what's already standing there when he arrives.
 
+![](images/illustrations/line-a-child-can-come.png){.illustration width=80%}
+
 **The third is what it makes of you.** A man is always practicing something. In a bed with no promise, he practices giving a woman everything except his word. Do that for ten years, and a man with a way out is who you are.
 
 It also clouds the biggest choice you'll make. Once you're in her bed, it's hard to see her clearly, and hard to leave if she's the wrong one. Men drift into two years, or into a wedding, that they never chose. A man who waits chooses with a clear head.

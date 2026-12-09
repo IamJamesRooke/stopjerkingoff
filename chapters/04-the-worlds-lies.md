@@ -34,6 +34,8 @@ They keep a file too. What you click. Where your thumb slows down. What hour you
 
 You still choose. But the menu was written for you.
 
+![](images/illustrations/worlds-lies-the-menu-written-for-you.png){.illustration width=80%}
+
 Most of the people in that industry have never given the Liar a thought. They don't have to. They only have to meet their goals, and their numbers go up every time you feed the Little Monster.
 
 ## "Nobody keeps a file on me" {-}

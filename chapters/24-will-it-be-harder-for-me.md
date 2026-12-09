@@ -40,6 +40,8 @@ For ten years he's asked God to take the urge away. It's still here. So he's dec
 
 Look at what he asked for. He wanted the wanting lifted first, so that stopping would be easy. The Bible doesn't promise that. Paul's thorn stayed. What Paul does write, in another letter, is that God makes a way out each time temptation comes. Christians take that to mean a way to walk out with the urge still banging.
 
+![](images/illustrations/harder-prayed-ten-years.png){.illustration width=80%}
+
 There's a plain reason beside that one. All those years he prayed against the urge, and he still believed the habit gave him something. He was asking God to take a thing out of his hands while he held on to it with both of them. When the lies go, his hands come open.
 
 Some night he'll pray, "God, carry me tonight," and the banging will get louder. The Liar is ready for that. *He isn't coming. So this one's allowed.* A loud night means the pest is hungry. It's no word from God, and it's no permission. The plate holds the same nothing after the prayer that it held before it.
