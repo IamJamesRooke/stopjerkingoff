@@ -68,6 +68,7 @@ A book that breaks the habit, gets read to the end, and ends with a man saying o
 ## Standing decisions by the author
 
 - **The narrator is not a Christian** and never claims to be. Beside every claim about God, put a plain reason.
+- **Faith is the backbone, not the banner.** Quote the Bible freely. Don't keep naming "Christian" or "Christianity", and never hint a man must be one to use the book. Attribute a faith claim to the Bible where it says so, otherwise to "believers". The advice wins on its own fruits. The For Pastors page may speak to churches.
 - **The book is silent on the author's own success or failure.** It is a manual. Do not add where he stands, and do not add details of his life beyond what "Who Is Telling You This" already says.
 - **The final No is narrow.** It covers lust in every form. The prayer also says "any bed outside marriage"; the plain version does not, and a man who holds that line adds it himself.
 - **The marriage line is the book's stand, argued, never ordered.** Sex belongs in marriage; the word is "wife". A reader may disagree and keep reading.
