@@ -34,6 +34,8 @@ On that night the Liar has a short line. *Who cares now?*
 
 It sounds like despair. It's still a sales pitch. He's asking you to hand over a clear head, on the one night you need it most. Go upstairs, and you meet the morning with the same disaster and a worse head.
 
+![](images/illustrations/liar-says-who-cares-now.png){.illustration width=80%}
+
 ## The trouble that can't be fixed {-}
 
 Some trouble doesn't end with a decision. Your wife is sick, and you nurse her all day. Your father is dying slowly, and you drive to the hospital every evening.
@@ -63,6 +65,8 @@ If the Little Monster bangs through all of this, time him. Then go back to bed, 
 This is the Liar's most respectable line. *Better this than the bottle. Better this than an affair.*
 
 It makes the habit sound like a guard on the door. Ask what it has ever guarded. It teaches a man one move: when it hurts, reach for something that numbs it. The bottle needs that same move, and so does the affair. You're not holding the worse thing off. You're practicing for it.
+
+![](images/illustrations/liar-says-better-than-the-bottle.png){.illustration width=80%}
 
 If the worse thing you mean is harming yourself, that's bigger than this book. Tell a doctor or a friend today.
 

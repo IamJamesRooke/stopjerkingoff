@@ -32,6 +32,8 @@ Ask it once more: what's the habit actually doing for me? Can you still name a b
 
 If your benefit is a different one, say it out loud, and put the same test to it. A benefit still standing is no reason to wait. It's the one lie left, and today is the day you look at it.
 
+![](images/illustrations/final-step-name-a-benefit.png){.illustration width=80%}
+
 ## One thing first {-}
 
 Make sure nothing you're doing breaks the law or harms another person. It stops today, before you say a word of the No. Legal isn't the whole test. Paying for sex is legal in plenty of places, and it still stops today. If you can't stop it alone, tell one person you trust today. If a child is involved, stop, and go to the police or a lawyer today.

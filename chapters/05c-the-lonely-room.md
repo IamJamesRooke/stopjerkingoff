@@ -44,6 +44,8 @@ Message one person today. A cousin, an old workmate, the friend you stopped call
 
 Pick one place where the same people turn up every week, and go there on the same day each week. A church, a gym class, a ball game in the park, a chess club, a volunteer shift. If you live on the road, or in a barracks, or forty miles from the nearest town, make it a phone call: the same person, the same evening, every week. You don't have to be charming. You only have to keep turning up. Strangers become people you know by being in the same room week after week.
 
+![](images/illustrations/lonely-same-table-every-week.png){.illustration width=80%}
+
 That takes weeks, maybe months, and this book won't pretend otherwise. In between there'll be evenings of four walls and nobody. They'll be lonely. They were lonely with the screen too. Without it, a lonely evening is only lonely. You've hidden nothing, and you've added no brick.
 
 You'll miss being touched. It's a real loss, and company across a table doesn't replace it. But the habit never touched you either. It was your own hand and a picture.
@@ -73,6 +75,8 @@ One part can't wait. If any of it is against the law, or a child is in it, it st
 The Liar saves one line for the worst hours. *On the really black nights, this is what gets you to morning.*
 
 It doesn't get you to morning. Morning comes anyway. What the habit does is deepen the alone that made the night black.
+
+![](images/illustrations/liar-says-gets-you-to-morning.png){.illustration width=80%}
 
 If the loneliness has turned dark, and you've thought of ending your life, that's bigger than this book, and you deserve real help. Tell a doctor or a friend today. If you can't reach either one, call a crisis line or your local emergency number. You are not a burden to them.
 

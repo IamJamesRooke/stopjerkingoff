@@ -34,6 +34,8 @@ Ask him about that joy. At ten o'clock he sits down on the edge of the bed and p
 
 Now ask his feet if the shoes do him any good. They can't tell you. All they know is that it felt wonderful when the pinching stopped.
 
+![](images/illustrations/feels-good-tight-shoes.png){.illustration width=80%}
+
 That's why you can't feel the difference. Relief and pleasure feel the same from the inside. No man ever caught the difference by paying closer attention at bedtime.
 
 He'd have to look somewhere else. He could look at his day. He limped through all of it, and he never blamed the shoes. He could look at the week he spent at the beach in sandals. He never once missed that minute on the edge of the bed. With no pinch, there was nothing to take off.

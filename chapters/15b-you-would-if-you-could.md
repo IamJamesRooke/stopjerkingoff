@@ -22,6 +22,8 @@ You pick the woman. Tonight it's someone from work, or a friend's wife, or the w
 
 Now look at your actress. She never auditioned. She never read the script. She never agreed to be in the film, and she can't walk off the set. In there, she can't say no. That's why you cast her in your head, and not in real life, where she could.
 
+![](images/illustrations/only-head-the-director.png){.illustration width=80%}
+
 Porn didn't invent this. Porn is the same film, shot by strangers and turned up brighter. The film in your head is the oldest screen there is. It's porn before porn. A man who quits the sites and keeps the film has only sent the camera crew home.
 
 Jesus drew his line here, two thousand years before anybody built a screen. He didn't draw it at seeing a woman. He drew it at the look that's held on purpose, to lust after her. You don't need his word for it. There's a test you can run yourself.
@@ -47,6 +49,8 @@ That's your film. The same woman, the same script, the same missing no. The mach
 Grant the difference. A video can be passed around and wreck her life, and your film can't. That's real. But you didn't wait for the passing around when it was your sister. The wrong was done the minute he made it.
 
 And the film does leave your head. You carry it to work. Could you look her in the eye at lunch tomorrow, if she knew?
+
+![](images/illustrations/only-head-lunch-tomorrow.png){.illustration width=80%}
 
 Leave her out of it, and there's still you. Night after night you practice wanting a woman who has no will of her own. Every real woman has one. After enough practice, the real ones start to feel like work.
 

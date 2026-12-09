@@ -52,6 +52,8 @@ One man gets what he's after. He meets her, and he takes her home. He keeps a co
 
 Take his thrill apart. Before each woman, a question hangs over him. Does she want me? She says yes, and the question goes quiet. The joy is a banging that stops, and it lasts about as long as the walk to her door. Then the question comes back, because her yes settled nothing about him. What did the fortieth yes tell him that the first didn't?
 
+![](images/illustrations/chase-the-tally.png){.illustration width=80%}
+
 "That's not me," says the confident man. "I like women, and I like a new one. That's taste." Then test it like any taste. A man who loves a song plays it again. If a woman is finished for you the night she says yes, it wasn't her you had a taste for. It was the yes.
 
 Maybe you're forty-two, with a ring on, and it isn't the sex you're after. You want to be picked by somebody new. Being wanted is a real hunger, and nobody should laugh at it. Look at what she picked, though. A photo and a few lines, from a man with no history. She can't want you. She doesn't know you. The woman who knows you is at home, and hers is the yes that would mean something. It's also the harder one to ask for.

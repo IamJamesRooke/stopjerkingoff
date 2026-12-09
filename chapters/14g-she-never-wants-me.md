@@ -48,6 +48,8 @@ So the habit was never the valve. It's part of the cold. Not all of it. A cold b
 
 **Tell her. In daylight. Once.** Not at bedtime, with her back to you, and not as a complaint. Something close to this: "I miss you. I want us back. I don't know what happened to us, and I want to understand it." Then stop talking, and listen. You may hear hard things. Don't argue the case. You asked.
 
+![](images/illustrations/cold-bed-tell-her-in-daylight.png){.illustration width=80%}
+
 **Get help.** A counselor, with her if she'll come, alone if she won't. And a doctor, hers or yours. Pain, medicine, a low mood, the months after a birth: bodies have reasons, and a good many can be treated.
 
 While you wait, know which wanting is which. Wanting your wife is desire, and desire is good. Desire with no answer aches. It doesn't bang. A man can carry an ache like that, and it keeps him turned toward her.

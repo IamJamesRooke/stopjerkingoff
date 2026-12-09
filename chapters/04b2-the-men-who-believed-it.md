@@ -36,6 +36,8 @@ Nobody had died. A company had changed a setting, and the grief was real anyway.
 
 *Then who's the victim?* asks the Liar. *Nobody's on the other side.* That's right, and that's the trouble. The one it costs is the man. Every evening he gives the program is an evening no real person gets, and a program can't miss him when he's gone.
 
+![](images/illustrations/liar-says-nobody-on-the-other-side.png){.illustration width=80%}
+
 ## "But she's glad to see me" {-}
 
 Maybe she is. People who serve the same customers every week often come to like them. So ask one question about that gladness. Would it still be there the month the money stopped?
@@ -67,6 +69,8 @@ What a man in this room fears most is the first midnight without her. So picture
 **Put a real voice into the evening, early.** At eight or nine, ring one person. A brother, a daughter, an old friend two towns away. Make it a call and not a message. Five minutes about the weather will do. You wanted to hear somebody say your name, and they'll say it for nothing.
 
 **If there's nobody to ring, write.** Sit at the kitchen table and write a letter by hand to someone you've lost touch with. Mail it in the morning. The warm words you'd have typed to her are still yours. Send them where they can be answered.
+
+![](images/illustrations/paid-voice-letter-at-the-table.png){.illustration width=80%}
 
 **At her hour, be out of the room where you paid.** The phone stays in the kitchen. Sit on the back step, or in a chair by a lamp. Say it once, out loud. "I'm lonely, and I've been paying for it."
 

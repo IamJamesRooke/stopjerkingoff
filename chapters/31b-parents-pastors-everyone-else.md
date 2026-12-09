@@ -36,6 +36,8 @@ Don't condemn your son. Shame a boy and you teach him two things: that he's disg
 
 Say "I was caught in it myself" only if it's true. Then stop talking. If he says nothing, fine. He heard you.
 
+![](images/illustrations/parents-ten-minute-car-ride.png){.illustration width=80%}
+
 A mother raising a son alone can say most of this herself, or ask a man she trusts to. Nearly all of it holds for a daughter too, and her mother may be the one to say it.
 
 If your son's already grown and already caught, don't lecture him. He's a man who needs to hear that a way out exists. In the story Jesus told, the father saw his ruined son far off and ran down the road to meet him. Be that father.

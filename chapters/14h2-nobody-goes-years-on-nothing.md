@@ -14,6 +14,8 @@ The first is *nothing*. He means the life without the screen. But look at what y
 
 The second is *years*. He holds up ten years, or forty, and asks you to carry them tonight. Nobody can, and nobody has to. They come one ordinary day at a time.
 
+![](images/illustrations/liar-says-years-on-nothing.png){.illustration width=80%}
+
 *Shut a valve that long, and something gives,* he says. Nothing gives. Doctors don't count going without as a harm. The body empties itself in sleep, with no help from your hand. Widowers, monks and men at sea have lived this way for years on end. What gives out is the banging, once no plate comes.
 
 A man who's free of the habit doesn't lie awake counting decades. He may still want a wife. That wanting is good, and it isn't the itch. It sends a man across a room. The itch only ever sent him up the stairs.
@@ -26,6 +28,8 @@ You're in school, in your parents' house, with an app on your phone. A wife is t
 
 Nobody's asking you to carry ten years. Here's what nobody at lunch will tell you. These are the years the path gets worn. What you do most at seventeen is what your body will expect at twenty-seven. The screen trains it to want a hundred new faces in ten minutes. The app trains it to want the yes more than the girl. A bed with a girl you won't know in a year trains it that sex is for one night.
 
+![](images/illustrations/nothing-seventeen-the-worn-path.png){.illustration width=80%}
+
 One man wrote about it years later. His first girlfriend was in the room, and for months his body didn't answer her. It only knew the screen.
 
 So you're in training now, whatever you choose, and you get to pick for what. And if there's a grown man you trust, a father, an uncle, a coach, tell him. He was seventeen once.
@@ -35,6 +39,8 @@ So you're in training now, whatever you choose, and you get to pick for what. An
 You're twenty-two, in a barracks room, and nothing in your day is yours. Somebody else says when you wake, what you wear and where you sleep. *This is the one private thing I've got.*
 
 Look at it again. It's the one order in your day that no sergeant gave. The pest bangs, and you report, same hour, same bunk. You take enough orders. This one comes from a pipsqueak with no rank.
+
+![](images/illustrations/nothing-soldier-salutes-the-pest.png){.illustration width=80%}
 
 *Every man in the unit does it.* Probably. That makes it common. It doesn't make it pay. And you already know you can go without. For weeks in basic training you didn't get a minute alone, and nothing broke.
 
@@ -49,6 +55,8 @@ Half right. A woman is what the drive is for. But the man who gets into her bed 
 As for her bed, say you like her and treat her well. Then ask what the two of you are practicing. If it's for each other, a promise costs you nothing you weren't going to give. If it isn't, each of you is practicing on somebody you plan to leave. That's this book's stand. Weigh it against your own.
 
 The cab at three in the morning has no church in it, and no brother down the hall. It has a door. Climb down and walk one lap of the lot. Then, in daylight, pick one person, and call on the same evening every week. A voice that expects you on Thursday is company a driver can keep.
+
+![](images/illustrations/nothing-trucker-walks-the-lot.png){.illustration width=80%}
 
 ## Thirty-seven, no wife in sight {-}
 
@@ -83,6 +91,8 @@ Maybe the quiet years took you somewhere else, to things on a screen that she'd 
 Maybe there's a woman now, a widow like you, and nothing about it is a hookup. Maybe marrying would cost her a pension, so the two of you have left the promise out. This book grants it's no hookup. It still says the promise comes first, and the pension is the price of the promise, not a reason to skip it. Churches have met this case before. Ask your pastor or your priest what can be done.
 
 The nights are the hard part, so give the worst hour a job. Put the radio on. Leave the phone in the kitchen. Ring one person every week on the same evening. And take what your hands know to somebody younger. Somewhere a young man needs showing how.
+
+![](images/illustrations/nothing-widower-radio.png){.illustration width=80%}
 
 ## The man who can't marry {-}
 

@@ -44,6 +44,8 @@ Check his sum. It was never one time and five minutes. It was the search, the sc
 
 So don't lie there wrestling with him. Get up. Go to another room, sit in a chair by a lamp, and open a paper book. The duller the book, the better. Leave the phone behind. Read until your eyes get heavy, then go back to bed.
 
+![](images/illustrations/in-bed-hour-two-lamp.png){.illustration width=80%}
+
 And if the night stays short? You've had short nights before. A sick child, a late flight, a deadline. You were tired the next day and you got through it, and the next night you slept hard. A short night costs you one tired day. A fed pest costs you tomorrow night too.
 
 ## The quiet house {-}

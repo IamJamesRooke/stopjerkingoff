@@ -63,6 +63,8 @@ Put de Becker's one rule to work, and it comes to four things. They'll be yours 
 
 After your No, one thing in the picture changes. The pest is out of the house, so he can't bang on your floor. All he can do is ring your phone, and you don't pick up.
 
+![](images/illustrations/just-once-no-through-the-door.png){.illustration width=80%}
+
 The pest can't talk, so the Liar does the arguing for him. "Only this week" is your door left open an inch. You don't have to win the argument. A man debating whether tonight is an exception has already picked up the phone.
 
 One difference between you and that woman is all in your favor. Her pursuer may be dangerous, and if she's ever afraid of him, she goes to the police. Yours is a pipsqueak the size of a house cat, and his only weapon is noise.
