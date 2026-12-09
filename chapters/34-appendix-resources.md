@@ -62,7 +62,7 @@ A short list.
 - **Maxwell Maltz, *Psycho-Cybernetics*.** The armchair and the telephone you don't answer are his.
 - **Gavin de Becker, *The Gift of Fear*.** The rule never to negotiate with a pursuer is his.
 
-The Attribution page names the other writers and speakers quoted in this book. A caution about forums: you'll find real honesty there, and you'll also find day counters, miracle claims and men starting their count over for the fortieth time. Read the testimonies if they help you. Leave the counters where they are.
+The Attribution section names the other writers and speakers quoted in this book. A caution about forums: you'll find real honesty there, and you'll also find day counters, miracle claims and men starting their count over for the fortieth time. Read the testimonies if they help you. Leave the counters where they are.
 
 <!-- SOURCES (Appendix): no testimony quotes are used in this chapter. Every work listed is named in the research files or in earlier chapters; every URL is one given in the research files. Check each link before publishing.
 - Abuse section (added in revision): follows research/round2/chapter-map.md (gap 1) and the SENSITIVE note in sources-log.md. RAINN's number (1-800-656-HOPE, 4673) and address are from general knowledge; confirm before publishing. No testimony is quoted.

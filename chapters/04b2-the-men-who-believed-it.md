@@ -8,7 +8,7 @@ Maybe you've never paid a woman online a cent. Maybe it's a match you text at mi
 
 ## The man who rarely asked for a photo {-}
 
-In 2025 the magazine VICE reported on a woman who sells pictures of herself online. She was asked about her biggest customer. By her account he was a married man who'd paid her a great deal, and he barely wanted the pictures.
+In 2025 the magazine Vice reported on a woman who sells pictures of herself online. She was asked about her biggest customer. By her account he was a married man who'd paid her a great deal, and he barely wanted the pictures. She said this.
 
 > "He rarely asks for nudity. He sends voice notes asking how I'm doing and just wants to connect."
 

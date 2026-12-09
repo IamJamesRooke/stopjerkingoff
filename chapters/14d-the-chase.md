@@ -40,7 +40,7 @@ You can tell the two apart. A man looking for a wife reads slowly and writes to 
 
 And see who earns. An app makes its money while you keep looking. A man who finds his wife deletes it.
 
-*An ordinary guy gets one reply in fifty. Swiping wide is just the math.* The odds are real, and they're the app's odds. So don't make the app your only door. Go where the same people turn up every week. Tell your friends you're looking, and let them introduce you. On the app, write three real messages a week in place of fifty swipes. It's slower. It also lets a woman see more of you than one photo.
+*An ordinary guy gets one reply in fifty,* a man says. *Swiping wide is just the math.* The odds are real, and they're the app's odds. So don't make the app your only door. Go where the same people turn up every week. Tell your friends you're looking, and let them introduce you. On the app, write three real messages a week in place of fifty swipes. It's slower. It also lets a woman see more of you than one photo.
 
 Maybe you're seventeen, or twenty-five, and a match feels like proof that somebody could want you. Wanting that proof is no weakness. But a match is one stranger liking one photo for one second. She hasn't heard you talk. It can't tell you whether you're worth knowing, and neither can a month with no matches.
 

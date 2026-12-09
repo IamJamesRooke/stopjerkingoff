@@ -96,7 +96,7 @@ One more man belongs here. He has a wife, and he took a woman who wasn't her. Hi
 
 Or it's still going on, and his line is a stronger one. *My wife hasn't touched me in three years. The other woman is what keeps me a decent husband and father at home.*
 
-The cold bed is a real grief, and it's a reason for a hard talk with his wife. But look at what's holding that home together. The calm in it is bought with a lie, and his wife and children live inside that lie without knowing it. The other woman is being used to buy it. And every night in her bed gets charged to his wife. *She drove me to this.* No man is warm for long toward a woman he's sending a bill.
+The cold bed is a real grief, and it's a reason for a hard talk with his wife. But look at what's holding that home together. The calm in it is bought with a lie, and his wife and children live inside that lie without knowing it. The other woman is being used to buy it. And every night in her bed gets charged to his wife. He thinks, *She drove me to this.* No man is warm for long toward a woman he's sending a bill.
 
 If that's you, end it today, and get tested. That can't wait, because someone else is paying for it. Then keep reading. The way out is open to you too, and it goes through the truth. Christians say God doesn't turn away a man who admits what he did. And the truth costs less than the secret.
 

@@ -36,19 +36,19 @@ Take your doctor seriously. Somebody asked him, "Will this harm my body?" He sai
 
 Then watch what the Liar did with the answer. The doctor said, "It won't harm you." The Liar passed it on as, "It's good for you." Those are two different sentences. Plenty of things won't harm your body and still pay you nothing.
 
-The world goes a lot further than your doctor ever did. Picture a made-up quack called Dr. Scratchmore, with a patient who has a rash. "Keep scratching," he says. "Harder!" No real doctor talks like that. The world does, every day.
+The world goes a lot further than your doctor ever did. Picture a made-up quack called Doctor Scratchmore, with a patient who has a rash. "Keep scratching," he says. "Harder!" No real doctor talks like that. The world does, every day.
 
 ![](images/illustrations/worlds-lies-keep-scratching.png){.illustration width=80%}
 
 Some men call it medicine. *It's good for the prostate.* They're quoting one study. A 2016 American study followed about thirty-two thousand men and found somewhat less prostate cancer in the ones who ejaculated most often. But it counted every kind together: with a wife, in sleep, by hand. It shows a link, not a cause.
 
-*It's the one thing that stops my tension headaches.* Grant it. For some men it does ease one. So does an aspirin, and so does a doctor, and neither of those sets tomorrow's itch. A remedy that brings its own craving back every night isn't a treatment.
+Another man says, *It's the one thing that stops my tension headaches.* Grant it. For some men it does ease one. So does an aspirin, and so does a doctor, and neither of those sets tomorrow's itch. A remedy that brings its own craving back every night isn't a treatment.
 
 Now try the medicine claim on yourself. What a man does for his health is dull. He takes the pill. He flosses. It's over in two minutes, and he forgets it. Nobody locks the door to floss. Nobody hunts forty minutes for the right vitamin, then clears his history.
 
 ## "It's only the guilt I was raised on" {-}
 
-*You only feel bad afterward because of how you were raised. Drop the guilt, keep the habit, and the problem's gone.*
+*You only feel bad afterward because of how you were raised,* says the Liar. *Drop the guilt, keep the habit, and the problem's gone.*
 
 Part of that may be true. If somebody taught you to hate yourself over this, drop that part tonight. None of this book's case rests on shame.
 

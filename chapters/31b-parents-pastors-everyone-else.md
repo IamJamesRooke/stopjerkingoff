@@ -64,7 +64,7 @@ This book was written to men because a man wrote it for himself. The trap doesn'
 
 If you're a woman reading for yourself, nearly everything applies. The Little Monster is the same itch. The Liar tells the same lies, with two written for you. He says it's empowering. Power is something you still have the next morning. This leaves you needing it again tomorrow night. He says it's self-care. Care leaves you better off, and this leaves you where you started, with tomorrow's itch already set.
 
-As you read, put "husband" where the book says "wife". The line is the same one, with the same reason: sex belongs with the man you've promised to keep, and who has promised to keep you. The wedding in these pages is yours too. So is the No. One person says it, alone in a room, and it belongs to whoever says it.
+As you read, put "husband" where the book says "wife". The line is the same one, with the same reason: sex belongs with the man you've promised to keep, and who has promised to keep you. The wedding in this book is yours too. So is the No. One person says it, alone in a room, and it belongs to whoever says it.
 
 ## A note to men drawn to men {-}
 

@@ -77,7 +77,7 @@ One link in the chain needs watching, though, because it gets made before you've
 
 ## The first touch {-}
 
-It's morning. Nobody's home, and you have half an hour. You don't decide anything. Your hand drifts. You never said yes. You just never said no. *A little, and then I'll stop.*
+It's morning. Nobody's home, and you have half an hour. You don't decide anything. Your hand drifts. You never said yes. You just never said no. A line comes. *A little, and then I'll stop.*
 
 Your body woke up on its own. That's plumbing. The offer is the Liar's, and he talks like a drug dealer on a street corner. "First one's free." A dealer gives the first dose away because the man who takes it comes back to pay for the rest.
 

@@ -4,7 +4,7 @@
 
 ## License {-}
 
-The text of this book is released under the [Creative Commons Attribution-ShareAlike 4.0 International license (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+The text of this book is released under the [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/).
 
 You may copy it, share it, print it, translate it and adapt it, for any purpose, as long as you give credit and release your version under the same license.
 

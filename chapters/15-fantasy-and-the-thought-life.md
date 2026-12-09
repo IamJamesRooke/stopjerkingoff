@@ -75,7 +75,7 @@ Try it on the woman in the bathroom mirror. She's standing in a bathroom, alone,
 
 A minute ago she was a picture. Now she's a person. "Looking is free" only works while she's a picture.
 
-*I know why she's doing that. She wants men to look. I'm only giving her what she posted it for.* Say she does want to be looked at. That settles her side. On your side, the second look is still a meal for the pest, whoever invited it.
+The Liar has an answer. *I know why she's doing that. She wants men to look. I'm only giving her what she posted it for.* Say she does want to be looked at. That settles her side. On your side, the second look is still a meal for the pest, whoever invited it.
 
 The question is for you, not for her. Don't send it. "She's a person now, so I'll say hello," sent to a stranger whose picture stopped your thumb, is the second look with better manners.
 

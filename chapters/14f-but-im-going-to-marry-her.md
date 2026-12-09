@@ -12,7 +12,7 @@ Don't make this about her. She sent it gladly, as a gift, and the gift was meant
 
 ![](images/illustrations/marry-her-the-phone-passed-on.png){.illustration width=80%}
 
-*Once the ring is on, she'll take care of all this.* The pest doesn't read wedding invitations. Husbands carry plates up the same stairs, ring and all. And no woman should be handed the job of keeping him fed.
+He tells himself, *Once the ring is on, she'll take care of all this.* The pest doesn't read wedding invitations. Husbands carry plates up the same stairs, ring and all. And no woman should be handed the job of keeping him fed.
 
 ## "We're as good as married" {-}
 
@@ -32,7 +32,7 @@ The fear under it is fair. What if the two of you don't fit? A first night won't
 
 ## "She'll think I've gone off her" {-}
 
-*Tell her I want to wait, and she'll think I've gone religious, and she'll leave.*
+A man says, *Tell her I want to wait, and she'll think I've gone religious, and she'll leave.*
 
 What you do about the line is yours and hers to settle, and the words are yours to find. A rule lands badly, and a reason lands well. It might sound like this: "I want you more than I can say. I've used sex like a drug for years, and I don't want to use you. I want to promise first." Plenty of women hear that as the opposite of a man going off them.
 

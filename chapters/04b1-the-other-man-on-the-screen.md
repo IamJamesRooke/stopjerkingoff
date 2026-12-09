@@ -16,7 +16,7 @@ Try telling your buddies. One asks, "What'd you do last night?" You say, "Watche
 
 *There's no man in what I watch,* says the Liar. *It's only her.* Then look where the camera sits. It sits where a man's eyes would be, so you can borrow his place for a while. She's performing to a lens, for anyone who taps. Somebody was in that room, and it wasn't you. You're still in the booth.
 
-*My wife and I watch it together.* Then there are two of you in the booth. You're still watching strangers you can't check, and now the screen is in her bed too.
+*My wife and I watch it together,* says another man. Then there are two of you in the booth. You're still watching strangers you can't check, and now the screen is in her bed too.
 
 *It's no different from watching a ball game.* It is different. The fan in the stands came to watch a game, and a game is what he gets. You came wanting a woman, and what you got was a view.
 

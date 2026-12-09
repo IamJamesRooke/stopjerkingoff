@@ -30,7 +30,7 @@ In 2017 the head of Netflix, the company that sells films and shows over the int
 
 He wasn't talking about lust, or about a devil. He was only saying where the money is. A company paid for your hours wants all of them, and once it has your evening, the only hours left to win are the ones you spend asleep.
 
-They keep a file too. What you click. Where your thumb slows down. What hour you show up, and how long you stay. In 2019 researchers found that more than nine in ten of twenty thousand porn sites passed their visitors' data to other companies. Software reads files like that and keeps showing men whatever held them longest.
+They keep a file too. What you click. Where your thumb slows down. What hour you show up, and how long you stay. In 2019 researchers checked about twenty thousand porn sites. More than nine in ten passed their visitors' data to other companies. Software reads files like that and keeps showing men whatever held them longest.
 
 You still choose. But the menu was written for you.
 
