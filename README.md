@@ -23,7 +23,6 @@ The text is open. Suggestions, corrections and pull requests are welcome: see **
 | `editorial/` | The voice rules and the book map (every chapter, in order). |
 | `CLAUDE.md` | The rules for anyone, human or AI, who edits the book. |
 | `research/` | Sources, testimonies and quote checks behind the book. |
-| `launch/` | Launch and promotion notes. |
 | `worker/` | An optional Cloudflare Worker for the website's feedback box. |
 
 ## Build it yourself
