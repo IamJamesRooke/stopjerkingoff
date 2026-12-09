@@ -42,7 +42,7 @@ That's your film. The same woman, the same script, the same missing no. The mach
 
 ## "She'll never know" {-}
 
-*A video can get out. My film can't. Nothing ever leaves my head.*
+*A video can get out,* a man says. *My film can't. Nothing ever leaves my head.*
 
 Grant the difference. A video can be passed around and wreck her life, and your film can't. That's real. But you didn't wait for the passing around when it was your sister. The wrong was done the minute he made it.
 
@@ -52,7 +52,7 @@ Leave her out of it, and there's still you. Night after night you practice wanti
 
 ## "It's the woman I'm going to marry" {-}
 
-*The woman in my film is my own fiancée. She'd say yes if I asked her.*
+*The woman in my film is my own fiancée,* another man says. *She'd say yes if I asked her.*
 
 She might. Then drop that charge. Nobody was cast without being asked.
 
@@ -60,15 +60,15 @@ Look at what's left. The woman in the film does what the director wants, on ever
 
 And if your body has been slow with her, this counts double. A body that has learned to answer a film, where every take goes its way, can be slow to answer a woman who's really in the room.
 
-*Mine has no real woman in it at all. I make her up.* Then nobody is wronged but you. You're still training on a woman who can't say no. And the pest can't tell an invented woman from a real one. He gets his plate either way.
+*Mine has no real woman in it at all,* says a third. *I make her up.* Then nobody is wronged but you. You're still training on a woman who can't say no. And the pest can't tell an invented woman from a real one. He gets his plate either way.
 
 ## "I'd never actually do it" {-}
 
-*I'd never lay a hand on her. Wanting and not doing is what a decent man is.*
+*I'd never lay a hand on her,* a man says. *Wanting and not doing is what a decent man is.*
 
 Not doing it is right, and it counts. Say a woman made you an offer, and you walked home to your girlfriend. The walk home was faithful. The film you ran that night was not the walk. Swap places. She walks home from the bar, lies down, and runs that film of the other man. Faithful?
 
-*I'm single. I have nobody to betray.* True, and betrayal was never the whole charge. A husband who runs the film breaks a promise. You don't. You do the other two things. You use a woman who never agreed, and you train yourself to want one who can't say no. Is the film part of why you have nobody? Only you can say.
+*I'm single,* says another. *I have nobody to betray.* True, and betrayal was never the whole charge. A husband who runs the film breaks a promise. You don't. You do the other two things. You use a woman who never agreed, and you train yourself to want one who can't say no. Is the film part of why you have nobody? Only you can say.
 
 ## The bird and the nest {-}
 

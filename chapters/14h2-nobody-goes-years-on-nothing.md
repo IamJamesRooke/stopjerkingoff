@@ -14,7 +14,7 @@ The first is *nothing*. He means the life without the screen. But look at what y
 
 The second is *years*. He holds up ten years, or forty, and asks you to carry them tonight. Nobody can, and nobody has to. They come one ordinary day at a time.
 
-*Shut a valve that long, and something gives.* Nothing gives. Doctors don't count going without as a harm. The body empties itself in sleep, with no help from your hand. Widowers, monks and men at sea have lived this way for years on end. What gives out is the banging, once no plate comes.
+*Shut a valve that long, and something gives,* he says. Nothing gives. Doctors don't count going without as a harm. The body empties itself in sleep, with no help from your hand. Widowers, monks and men at sea have lived this way for years on end. What gives out is the banging, once no plate comes.
 
 A man who's free of the habit doesn't lie awake counting decades. He may still want a wife. That wanting is good, and it isn't the itch. It sends a man across a room. The itch only ever sent him up the stairs.
 

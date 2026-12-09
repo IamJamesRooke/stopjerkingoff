@@ -22,7 +22,7 @@ But look at what lifted. You were carrying two loads all day. One was the day's 
 
 "The stress came first," you may say. "The pest didn't write that email." True. But he didn't take one ounce of it off you. He only stopped his own noise, and he'll start it again tomorrow. Add the short night, and you end with more to carry than you began with.
 
-*I prayed about the stress and nothing lifted. This works in ten minutes, every time.* Be honest about both. Prayer may not lift it by bedtime. Neither will a walk, or the truth said out loud. Nothing honest works in ten minutes. The plate is fast only because all it stops is its own noise. The stress is still there at minute eleven.
+A praying man says, *I prayed about the stress and nothing lifted. This works in ten minutes, every time.* Be honest about both. Prayer may not lift it by bedtime. Neither will a walk, or the truth said out loud. Nothing honest works in ten minutes. The plate is fast only because all it stops is its own noise. The stress is still there at minute eleven.
 
 Think back to last time. Did the edge come off? Or did a tantrum just stop for an hour?
 
@@ -74,7 +74,7 @@ The habit removed a distraction it had planted, and sent you back with a duller 
 
 Try a test. You expected the place to yourself for an evening, and then the plans changed. Your wife's night out is canceled, or a roommate comes home early. Remember that flash of irritation, almost panic?
 
-*I'd be annoyed if my poker night got canceled too.* You would. And you'd say so, out loud, to anyone, and it would be over by bedtime. This one you could tell nobody. And within minutes you were working out another hour, or another room. Nobody does that over poker. That was the Little Monster hearing his dinner would be late.
+*I'd be annoyed if my poker night got canceled too,* you say. You would. And you'd say so, out loud, to anyone, and it would be over by bedtime. This one you could tell nobody. And within minutes you were working out another hour, or another room. Nobody does that over poker. That was the Little Monster hearing his dinner would be late.
 
 The habit doesn't steady your nerves. It keeps them on edge, and all the while the Liar says it's the only thing holding you together.
 

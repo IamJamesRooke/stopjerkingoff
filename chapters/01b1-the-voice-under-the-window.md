@@ -4,7 +4,7 @@ Think of the last tired Tuesday you gave in. It's around midnight. The Little Mo
 
 *Go on. You've earned it. Just tonight.*
 
-Listen to what it promises. *You've earned it* says this is a reward. *Just tonight* says it costs you nothing. Every time you believed the Little Monster paid his way, it came in a sentence like that one.
+Listen to what it promises. *You've earned it.* That says this is a reward. *Just tonight.* That says it costs you nothing. Every time you believed the Little Monster paid his way, it came in a sentence like that one.
 
 It comes in your own voice, so you take it for your own thought. *That's just me. It's what I want.*
 

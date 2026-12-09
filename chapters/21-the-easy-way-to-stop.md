@@ -18,7 +18,7 @@ Second: **don't mope about it. Be glad.**
 
 Thinking means the film you run in your head. A thought that turns up uninvited isn't on the list. Moping means sulking over something you think you've lost.
 
-"Then why all these chapters? Why not say so on page one?"
+"Then why all these chapters? Why not say so at the start?"
 
 Because you've tried deciding before.
 

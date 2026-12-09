@@ -48,7 +48,7 @@ And ask what her shrug is. Maybe she truly doesn't mind. Or maybe she stopped ex
 
 ## "She's never in the mood" {-}
 
-*She turns away. It's been a month, and a man has to do something.*
+A husband says, *She turns away. It's been a month, and a man has to do something.*
 
 That ache is real, and her no is still hers to give. Look at what the screen does about it. It takes the wanting that might have sent you to talk to her, and uses it up, alone, in ten minutes. You come to bed with nothing to say and nothing to ask.
 

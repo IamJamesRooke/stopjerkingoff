@@ -40,7 +40,7 @@ His line is the same line. *The screen is my share.* Every time she turned away,
 
 So the habit was never the valve. It's part of the cold. Not all of it. A cold bed has many causes, and some aren't yours. This one is, and it's the only one you can end by yourself. Her no never made the Little Monster bang. Men with warm beds carry plates up the same stairs.
 
-*It keeps me faithful. Without it I'd end up in an affair.* An affair doesn't start in a hotel. It starts with a thousand nights of practice at wanting women who aren't your wife. The screen isn't the fence around that. It's the practice.
+*It keeps me faithful,* he says. *Without it I'd end up in an affair.* An affair doesn't start in a hotel. It starts with a thousand nights of practice at wanting women who aren't your wife. The screen isn't the fence around that. It's the practice.
 
 *Then alone, with no screen, thinking only of her.* That's the smallest plate, and it's still a plate. She isn't in that room, and you come back to her with the wanting spent.
 

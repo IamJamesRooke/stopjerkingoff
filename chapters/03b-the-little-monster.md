@@ -52,7 +52,7 @@ The pest trains the itch, and then gets thanked for scratching it.
 
 ## "A man has to eat" {-}
 
-*A man has to eat.* The habit does look like hunger. Set the two side by side.
+*A man has to eat,* the man says. The habit does look like hunger. Set the two side by side.
 
 Food feeds you. The habit drains you. You get up from a meal with more than you sat down with, and you get up from this with less. Eating ends hunger, too. The habit makes its own, because each time trains the next.
 

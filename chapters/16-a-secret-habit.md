@@ -68,7 +68,7 @@ Maybe the worst of it is what weighs on you, and you could never say it to a fri
 
 ## If you have a wife {-}
 
-This is the page where husbands close the book, so hear it once more. Telling her is not a condition of your No, and this book sets no date for it. The book does think she should know one day, and it owes you its reasons. You know your own house. Put them on the scale yourself.
+This is the point where husbands close the book, so hear it once more. Telling her is not a condition of your No, and this book sets no date for it. The book does think she should know one day, and it owes you its reasons. You know your own house. Put them on the scale yourself.
 
 **On one side.** She makes choices every day on facts she doesn't have. She decides how far to trust you. She decides what your silences mean, and some nights she may have decided the trouble is her. And a secret that's over is still a secret. You'd still be standing guard, and now for life. Then there's the phone. One day she may pick it up, and this time it isn't cleared. The truth told costs less than the truth found.
 
