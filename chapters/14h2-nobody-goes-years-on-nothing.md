@@ -80,6 +80,8 @@ But notice what the back room does with her memory. It takes one piece of her an
 
 Maybe the quiet years took you somewhere else, to things on a screen that she'd never have believed of you. That isn't who she married. It's what a stale plate does to a man alone, and it fades when it isn't fed. Say it to a doctor. You aren't past help.
 
+Maybe there's a woman now, a widow like you, and nothing about it is a hookup. Maybe marrying would cost her a pension, so the two of you have left the promise out. This book grants it's no hookup. It still says the promise comes first, and the pension is the price of the promise, not a reason to skip it. Churches have met this case before. Ask your pastor or your priest what can be done.
+
 The nights are the hard part, so give the worst hour a job. Put the radio on. Leave the phone in the kitchen. Ring one person every week on the same evening. And take what your hands know to somebody younger. Somewhere a young man needs showing how.
 
 ## The man who can't marry {-}
@@ -99,3 +101,5 @@ So the Liar had it backward. The years on nothing are the ones behind you.
 <!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 23%: Touch, message-one-person and the crisis note cut to two sentences (home: The Lonely Room); 'We love each other' cut. Closed 'shut a valve that long and something gives' (no doctor counts going without as a harm; the body empties itself in sleep; widowers, monks, men at sea) and the widower whose remarriage costs a pension (the cost is real; a promise not made for its cost is a way out kept; ask his pastor what counts as the promise). -->
 
 <!-- 2026-12-08 ROUND 3: the single man is now on the page by age and life: seventeen with an app, the soldier of 22 in barracks, the driver of 25, the man of 37 with no wife in sight, the divorced man of 58, the widower, the man who can't marry (three quits and six near-quits said 'not about me', 'written for my dad'). Each gets his own lie and a plain reason from his own nights and future, not from church. The top now separates the No to the habit from the book's stand on a bed, and says nobody is asked to swear to forty years (readers 2, 3, 4). Widower: the pension paragraph cut (its 'a way out he's keeping' offended reader 10); added the dead-quiet house, a job for the worst hour, and two sentences on tastes that went dark (the full answer is in The Lonely Room). Cut: a first-person line in Seventeen, replaced by an anonymous man; 'For you those seconds are a real loss. They still cost more than they pay' (said twice elsewhere). -->
+
+<!-- 2026-12-09 ROUND 4 (open Liar lines re-judged against the round-3 text): closed the widower whose remarrying would cost a pension. -->

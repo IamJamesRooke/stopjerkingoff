@@ -36,7 +36,9 @@ The fear under it is fair. What if the two of you don't fit? A first night won't
 
 What you do about the line is yours and hers to settle, and the words are yours to find. A rule lands badly, and a reason lands well. It might sound like this: "I want you more than I can say. I've used sex like a drug for years, and I don't want to use you. I want to promise first." Plenty of women hear that as the opposite of a man going off them.
 
-She may be hurt, or angry that you changed the terms. Whatever she answers, you still decide what you carry up those stairs.
+And the next photograph? Turning down a picture isn't turning her down. Tell her so. "I love that you'd send it. Keep it for the man I'll be on the far side of the wedding. Right now part of me would use it the old way, and you're worth more than that." A gift can wait and still be a gift.
+
+She may be hurt, or angry that you changed the terms. She may even leave, and that loss would be real. But a woman who goes because you asked to promise first has told you something you needed to know before the wedding, not after. Whatever she answers, you still decide what you carry up those stairs.
 
 That's every man the line touches: the one with no wife, the one with a cold bed, the one with a ring in mind. The Liar has one line left, and he reads it to all three.
 
@@ -125,3 +127,5 @@ That's every man the line touches: the one with no wife, the one with a cold bed
 <!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 33% while closing three open lines: her photo was a gift (meant for him, the pest got it; what he says about the next one); betrothal in the Bible (a contract that took a divorce to end, and Joseph and Mary still waited; an engagement ends with a phone call); 'she'll leave' (if a promise first is what ends it, he learns before the wedding what he'd have learned after). Instruction to the engaged man about his bed cut (marry sooner, ten guests and a cake, see a doctor, the sick year). Drawings removed: marry-her-the-sick-year, marry-her-small-wedding. -->
 
 <!-- 2026-12-08 ROUND 3: opener now says whose room this is and why the others stay (pull 2.0). Cut: the scripted reply about the photograph and the betrothal paragraph (readers: "tells him how to talk to his own fiancee"; Joseph and Mary "went by fast"). The wait is named once as the book's stand, thinnest here, and the No to lust does not wait on it (readers: "church rule"). The test drive is marked as the Liar's picture (reader: "comparing his fiancee to a car"). The words to her are offered, not scripted. New closing hand-off to All In. -->
+
+<!-- 2026-12-09 ROUND 4 (open Liar lines re-judged against the round-3 text): closed 'refusing her picture is the insult' and 'if I say wait, she'll leave'. -->

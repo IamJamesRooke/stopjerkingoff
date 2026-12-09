@@ -22,6 +22,8 @@ New is the cheapest thing in the world, and the Liar sells it all day. The next 
 
 That's the plain reason for the promise. A promise is how two people stay long enough to reach chapter ten.
 
+Maybe the long marriage you grew up watching was thirty years of cold silence. Then you didn't see chapter ten either. Two people who stay and stop talking have shut the book and left it on the shelf. Your parents' house proves that staying isn't enough. It doesn't prove that forty first chapters are better.
+
 ## Nobody's pushing you {-}
 
 The risk is real. Marriage is all in. A man puts in his money, his name and his future, and some men lose it all. A divorced man knows that better than any book does.
@@ -105,3 +107,5 @@ One thing has kept the Little Monster's door locked since you were a boy, and it
 <!-- 2026-12-08 ROUND 2 (R4; James: "EVERY lie addressed... forget about MY ego... finish the book"): cut about 19%: 'How a free man chooses' cut to one paragraph, Bible line cut, Jeff Bridges kept with 'that's one man and one marriage'. Closed 'my parents stayed married for thirty years of cold silence' (new short section 'The marriage you saw': two people with locked rooms; nothing in your No waits on wanting a marriage). -->
 
 <!-- 2026-12-08 ROUND 3: folded to its one strong picture, forty books (readers: "marriage ad", "padding", pull 2.2; every reader who liked the chapter named forty books). Cut: What the promise holds, the Jeff Bridges quotation, The marriage you saw, the burnt-eggs morning and its drawing all-in-burnt-eggs.png. Kept: all in and its risk, "never said marry or else", the No does not wait on wanting a marriage, the hungry man. New opener addresses every man, the divorced man and the widower included. -->
+
+<!-- 2026-12-09 ROUND 4 (open Liar lines re-judged against the round-3 text): closed 'my parents stayed thirty years in cold silence' (the earlier section on it was cut in round 3). -->
