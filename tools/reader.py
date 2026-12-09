@@ -7,7 +7,7 @@
 - Loads site/reader.js, which remembers the last chapter read (on the device only)
   and offers "Continue reading", and draws a thin progress bar.
 """
-import html, math, re, sys, time
+import html, json, math, re, sys, time, urllib.request
 from pathlib import Path
 
 book = Path(sys.argv[1] if len(sys.argv) > 1 else "_book")
@@ -87,6 +87,24 @@ for p in order:
         s = s[:j] + next_card(p) + "\n" + s[j:]
     (book / target).write_text(s if target == "index.html" else finish(s), encoding="utf-8")
 
+# Reader count, baked in at build time. Phone browsers with tracker blocking (Brave,
+# Firefox, Safari content blockers) refuse GoatCounter's live counter, so without this
+# the count never shows on many phones. site/counter.js refreshes it where it can.
+def reader_count():
+    try:
+        req = urllib.request.Request("https://stopjerkingoff.goatcounter.com/counter/TOTAL.json",
+                                     headers={"User-Agent": "nomoremonster-build"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            d = json.load(r)
+        n = int(re.sub(r"\D", "", str(d.get("count_unique") or d.get("count") or "0")) or 0)
+        return n
+    except Exception as ex:
+        print(f"reader count: not available ({ex})")
+        return 0
+COUNT = reader_count()
+count_tag = (f'<p class="hero-count" id="sjo-count" data-count="{COUNT}">{COUNT:,} {"Reader" if COUNT == 1 else "Readers"} Starving the Monster</p>'
+             if COUNT else '<p class="hero-count" id="sjo-count" hidden></p>')
+
 # Homepage: one screen that says what the book is and starts it.
 first = order[1] if len(order) > 1 else "introduction.html"
 for name in ("index.html", "introduction.html"):
@@ -105,7 +123,7 @@ for name in ("index.html", "introduction.html"):
 {cover.group(0)}
 </div>
 <div class="hero-text">
-<p class="hero-count" id="sjo-count" hidden></p>
+{count_tag}
 <p class="hero-name">The <span class="liar">Liar</span> <span class="and">and the</span> <span class="mon">Little Monster</span></p>
 <p class="hero-head">The Lazy Way to Quit Porn and the Dirty Little Habits That Come with It</p>
 <p class="hero-tag">No willpower. No shame.</p>
