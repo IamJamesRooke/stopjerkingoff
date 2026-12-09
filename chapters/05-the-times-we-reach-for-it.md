@@ -80,7 +80,6 @@ The habit doesn't steady your nerves. It keeps them on edge, and all the while t
 
 If the Little Monster bangs after tomorrow's bad day, don't argue with him. Just ask one question before you climb the stairs. Last time, did the edge come off?
 
-<!-- 2026-12-01 OUTLINE REBUILD, PART THREE (James approved editorial/OUTLINE-NEXT.md). This file was The Times We Reach For It. It is now After a Bad Day. ONE LIE, in the reader's words: 'It takes the edge off. I need it to function.' This is James's own two-in-the-morning lie from the proof loop (11-24: 'trying to get the edge off, I know it's a lie'); his question 'did you take the edge off, or give in to a tantrum?' has its home here. 'It clears my head' moved in from In Bed with the Phone as 'I need it to function' (a cold reader of the outline asked for that lie). Previous text is saved whole in editorial/PARKING.md. Parked: the Matthew 11:28 epigraph and paragraph (The Lonely Room keeps 'Come to me' at the end of the part); the opening pile-of-lies paragraph; 'I've earned it' with the coach's line (The Easy Method owns that lie); 'pining a year later'. The source notes of the old file are carried over below; check every quotation against its page before print. -->
 
 <!-- CARRIED OVER from chapters/05-the-times-we-reach-for-it.md (some items below are no longer quoted in the body):  SOURCES (Chapter 5): every quote below is from the research files; check each against its page before publishing.
 - "I am fed up of constantly doing it under pressure and stress." — Michael, Covenant Eyes comments, 2 Jan 2015, https://covenanteyes.com/blog/three-steps-to-kick-the-habit-of-masturbation/comment-page-4
@@ -115,7 +114,6 @@ If the Little Monster bangs after tomorrow's bad day, don't argue with him. Just
 
 <!-- 2026-12-02 PICTURE PASS: 'If he bangs' named as 'If the Little Monster bangs' (the last 'he' before it was the man who never had the habit). -->
 
-<!-- 2026-12-03 NEXT-LEVEL PLAN item 1 (the Liar's brief; James chose items 1 to 3): new section for the real disaster day and the line "Who cares now?" (proof loop: the night after the market crash). Picture: the captain in the storm. -->
 
 <!-- 2026-12-05 CH20-23 FIVE-STAR RUN, round 1 (ten reviewers): the Liar named at the top; lust range widened (app, reels, texting a match); the Kanojia paragraph cut (sourced, but borrowed authority where the story was working; he stays in In Bed with the Phone); 'tap into' heading made plain; paw, not fist; captain cut (third comparison); 'never had the habit' overclaims softened; 'A calm evening doesn't have to be bought.' Log: /mnt/project-files/editorial/ch20-23-5star/CHANGES.md. -->
 
@@ -126,5 +124,3 @@ If the Little Monster bangs after tomorrow's bad day, don't argue with him. Just
 <!-- 2026-12-08 COMPUTE RUN (James: "no sacred cows"): fix 11. New sections: the trouble that cannot be fixed (carer, dying parent, trauma job), Three in the morning (what to do with the hour; "call a friend" is not enough), and "It keeps me from something worse" (answered once, here; Liar lines 32 and 34). The real calm is granted in the wording-sheet words, then tested ("ahead of the man who never went up?"); "the stress came first" answered. Fix 24: "tax return" made plain. Fix 25: "he ended with seven plain words". 1 Peter 5:7 is paraphrased, not quoted. -->
 
 <!-- 2026-12-08 GROUP S (order, part headers, joins, consistency): Item 6: the tool is 'the ten-minute timer'. -->
-
-<!-- 2026-12-08 ROUND 2 (James: "make sure EVERY lie is addressed... forget about MY ego"): Cut ~28% (was over 1,500): the whole "tap that sounds like thunder" section and its drawing (a second picture; the two loads is the one this chapter keeps), the full ten-minutes-later test, the market crash, the walk to the corner, the long form of the work-pictures passage. The self-harm note is cut to two sentences (the full crisis note lives in The Lonely Room). Open lines closed: "I prayed and nothing lifted; this works in ten minutes" (nothing honest works in ten minutes; the plate only stops its own noise); "I would be annoyed about poker night too" (that you could say out loud and it is over by bedtime; this you could tell nobody and you re-planned within minutes). -->

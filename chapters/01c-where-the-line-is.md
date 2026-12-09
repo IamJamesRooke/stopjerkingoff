@@ -118,9 +118,6 @@ SOURCES: Epigraph and body quotation: Proverbs 5:15 (WEB, checked 2026-11-20). "
 
 <!-- CARRIED OVER from chapters/01c-where-the-line-is.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The single man's answer now covers the bed as well as the hand; the 'one question for any man' paragraph moved here from The Hookup, where it stated the line early. -->
 
-<!-- CARRIED OVER from chapters/01c-where-the-line-is.md (some items below are no longer quoted in the body): 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). New test under 'Why not an easier line?': the honest-relationship line fails on the reader's own record. -->
-
-<!-- CARRIED OVER from chapters/01c-where-the-line-is.md (some items below are no longer quoted in the body): 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). Overclaim fixed. -->
 
 <!-- CARRIED OVER from chapters/01c-where-the-line-is.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through: the marriage chapters reordered so that If You Never Marry comes last (after All In has shown the good thing), with the hall stitched to match; repeats cut; leaks closed. -->
 

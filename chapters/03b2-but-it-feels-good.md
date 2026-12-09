@@ -118,15 +118,12 @@ One more line comes at the peak, and it's the biggest one yet: "This beats the r
 
 <!-- 2026-11-22 NEW CHAPTER (James: 'The orgasm is real. The euphoria is real. It does feel good in the moment. Just like sugar tastes great for a few seconds before destroying you. That needs to be addressed.'). The book now says plainly that it feels good, and squares that with 'no benefits at all': relief, the rush (weighed against the hour before and the ten minutes after, and shrinking), and what the rush is for. The last two paragraphs (the lead-up) are moved here from the end of The Little Monster. No facts, studies or quotes were added. -->
 
-<!-- 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
 
 <!-- 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
 
-<!-- 2026-11-23 PROOF LOOP: James reported the lie in his head after using twice in a row: 'it feels good and I'm doing nothing wrong. It's like candy or Coca-Cola. One little vice isn't going to hurt me.' New section 'One little vice' answers it here in his words (candy needs no locked door, a little vice stays little, a little vice can be dropped). 'Doing nothing wrong' is answered in The World's Lies. -->
 
 <!-- 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
-<!-- 2026-11-24 PROOF LOOP (James, after using: it feels as good as or better than sex in the moment; the naughtiness is part of it; the shoes come off feeling SO good, 'the first time at least'; 'I ask myself why I want to quit at all'). Four short sections added before 'The next minute', each conceding the feeling first: the plaster egg (Tinbergen's supernormal-stimulus experiments, The Study of Instinct, 1951), the forbidden thrill (Proverbs 9:17 paraphrased, not quoted), the shrinking second and third time, and when the 'why quit' question gets asked. -->
 
 <!-- 2026-11-24 (James: 'the high makes you feel really high, if it weren't, there would be no attraction at all'). Opening concession made plain and unhedged. -->
 
@@ -136,7 +133,6 @@ One more line comes at the peak, and it's the biggest one yet: "This beats the r
 
 <!-- 2026-11-25 reader panel: the stolen-water proverb named in place (Proverbs 9:17, WEB, spoken by Folly; 9:18 paraphrased). Tinbergen passage left as the 11-24 source check settled it. -->
 
-<!-- 2026-11-25 PROOF LOOP (James: watching and imagining it's him 'feels like the same but sometimes better because imagination is exactly how I want'). Added to 'Better than the real thing': it's made to order, and that is the giveaway. -->
 
 <!-- 2026-11-28 Author polish pass (James: 'one polish pass' on the three chapters that replaced chapter 10). Small fixes only: see the commit. -->
 

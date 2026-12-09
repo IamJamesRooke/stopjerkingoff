@@ -160,11 +160,6 @@ Do it now.
 
 <!-- CARRIED OVER from chapters/28-the-final-step.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The spoken No now names the bed and the chase; 'it feels good' no longer blocks an honest reader at the last check. -->
 
-<!-- CARRIED OVER from chapters/28-the-final-step.md (some items below are no longer quoted in the body): 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). The last check no longer offers a loop ('read again, no hurry'); the No to the bed is plain. -->
-
-<!-- CARRIED OVER from chapters/28-the-final-step.md (some items below are no longer quoted in the body): 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). 'Change the words until they are true of you' let a reader cut 'any bed outside marriage'. -->
-
-<!-- CARRIED OVER from chapters/28-the-final-step.md (some items below are no longer quoted in the body): 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
 
 <!-- CARRIED OVER from chapters/28-the-final-step.md (some items below are no longer quoted in the body): 2026-11-22 SKEPTIC READ, stage 5 (an atheist who thought marriage a scam; at the final No he said every clause, and 'any bed outside marriage' only as a policy for a woman he loves). The book now admits that this one clause asks for waiting and costs something. -->
 

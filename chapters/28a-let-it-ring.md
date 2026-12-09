@@ -86,7 +86,6 @@ The telephone isn't all you'll hear. Some nights a voice comes with it, and you'
 
 <!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-28 (James's proof loop: tempted, 'the idea of the itch stuck. Just waited a few seconds'; and the devil's-world theme). Light callback added. -->
 
 <!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-20 structure pass (James: right sections in the right chapters, right sizes, one flow): NEW CHAPTER, moved whole out of 'Questions Men Ask', where it was a 600-word answer inside a list. It follows 'The Final Step', which asks the man to tell one person. Wording unchanged apart from headings, the opening line and James 5:16 quoted in place (WEB, first sentence; checked 2026-11-20). James approved the wife section in the pastor review (2026-11-19). -->
 
@@ -100,7 +99,6 @@ The telephone isn't all you'll hear. Some nights a voice comes with it, and you'
 
 <!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
-<!-- CARRIED OVER from chapters/28a-let-it-ring.md (some items below are no longer quoted in the body): 2026-11-30 PROOF LOOP (h) (James: watching porn this morning, stopped by thinking of the peep-show chapter and how those men deserve to die; 'all I had to do was stop touching myself for a minute and it would go away. It did.'). Added the mid-act case (take your hand away, give it a minute) and a light peep-show callback. Not quoted back to James. -->
 
 <!-- 2026-12-02 REVIEW ROUND 1 (devil merge): log in editorial/devil-merge/review/r1/p9-EDIT.md. 'The easy door' moved up to stand right after the armchair, so the chapter's lie is answered early; 'If the phone is already at your ear' became 'If you've already picked up' and now follows 'don't pick up' (the picture is always 'the telephone', the device is 'the screen'). The caller is named once (the pet bangs, the old liar says answer): the chapter's one map touch. The easy door now shows the cost of going back (you'd be telling yourself there's something in the room). Halfway in is no free zone ('Tell the truth about it today'). The peep-show booths (a third picture inside the telephone, and shame at the weakest second) parked. Wife paragraph restates The Locked Door in place and no longer collides with 'giving news' or with If You Slip. The unmarried man's paragraph gets the plain reason from The Final Step and 'The No is to the bed, not to her' (FLAG for James). 'The rule is strict, and the grace is real' cut here; If You Slip opens on it. -->
 
