@@ -130,7 +130,9 @@ Save your grit for something that deserves it. This is a pest in a back room. Th
 
 Not yet, though. He goes out near the end of the book. You'll say one plain No, out loud, to that voice under the window. Then you'll carry the pest out the front door and kick him off the step. From out there, all he can do is ring the telephone. Nobody's answering. With no room to come back to and no dinner coming, he starves.
 
-You should know now where the book ends up. Its line is an old one, and a hard one: sex belongs with your wife, the woman you've promised to keep, and nowhere else. That's the Christian line. The plain reason is that sex is the most one body can say to another, and without the promise a man says it and doesn't mean it. You don't have to agree to keep reading. You only have to look.
+You should know now where the book is headed. It wants one thing for you: lust stops making your decisions. Who you text, where your eyes go, what you do at two in the morning. You decide. Lust doesn't.
+
+Where you draw your own line after that is yours to draw. This book has a line of its own, and it won't hide it from you. It's an old one: sex belongs with your wife, the woman you've promised to keep. That's the Christian line. You don't have to hold it to keep reading, and you don't have to be a believer. Just look at what lust has cost you, chapter by chapter. By the last page, I think you'll see the sense in that old line, even if you've never set foot in a church.
 
 Until then, two rules.
 
