@@ -132,7 +132,7 @@ Not yet, though. He goes out near the end of the book. You'll say one plain No, 
 
 You should know now where the book is headed. It wants one thing for you: lust stops making your decisions. Who you text, where your eyes go, what you do at two in the morning. You decide. Lust doesn't.
 
-Where you draw your own line after that is yours to draw. This book has a line of its own, and it won't hide it from you. It's an old one: sex belongs with your wife, the woman you've promised to keep. You don't have to hold it to keep reading. Just look at what lust has cost you, chapter by chapter. By the last page, I think you'll see the sense in that old line, even if you've never set foot in a church.
+That covers every dose, not only the one on the screen. A hookup is a dose. So is the match you text at midnight to feel wanted. Each one numbs you for an hour, like a drink or a needle, and leaves you needing the next. Nobody calls the next needle freedom.
 
 Until then, two rules.
 

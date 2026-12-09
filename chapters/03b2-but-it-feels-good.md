@@ -102,9 +102,9 @@ Right at the peak, the Liar throws a question up from the yard, in your own voic
 
 Answer it straight, then. What would you actually lose?
 
-Start with the feeling. The habit never made it. Your body did. The rush belongs to sex, and nobody's taking sex out of the world. If you have a wife, that's where it belongs.
+Start with the feeling. The habit never made it. Your body did. The rush belongs to sex, and nobody's taking sex out of the world.
 
-Maybe you have no wife, and none in sight. Or you have one, and the bed has been cold a long time. Nobody can promise you a warm one, and this book won't. For you those seconds are a real loss. They still cost more than they pay.
+Maybe there's no woman in your life, and none in sight. Or there is one, and the bed has been cold a long time. Nobody can promise you a warm one, and this book won't. For you those seconds are a real loss. They still cost more than they pay.
 
 What goes, for every man, is the banging. A man with no pest upstairs has that quiet at breakfast, at his desk and on the drive home, and he doesn't pay for it.
 
