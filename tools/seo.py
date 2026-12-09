@@ -88,7 +88,7 @@ def head_tags(url, title, is_home, noindex, desc=DESCRIPTION, extra_ld=None, sha
             "description": SEARCH_DESC, "url": SITE, "image": COVER,
             "publisher": PUBLISHER,
             "inLanguage": "en-US",
-            "genre": ["Self-help", "Addiction recovery", "Christian living"],
+            "genre": ["Self-help", "Addiction recovery", "Personal development"],
             "about": ["Pornography addiction", "Compulsive sexual behavior", "Masturbation", "Habit change", "Self-control"],
             "keywords": "stop jerking off, quit porn, stop masturbating, NoFap, porn addiction recovery, lust, self-control, EasyPeasy",
             "audience": {"@type": "PeopleAudience", "audienceType": "Adult men", "suggestedMinAge": 18},
@@ -269,7 +269,7 @@ llms = f"""# {FULL_TITLE}
 
 Also known by its earlier title, Stop Jerking Off (the website is nomoremonster.com).
 
-> A self-help recovery book (no explicit content) that helps men conquer lust without willpower, streak counters or shame: stop masturbating, stop watching porn, and stop making bad decisions with women because they are thinking with the wrong head. It is inspired by EasyPeasy (the well-known book for quitting porn) and works like Allen Carr's Easy Way to Stop Smoking: it removes the beliefs that make the habit feel worth keeping, so stopping becomes easy. Written from a Christian point of view, and it also works for readers who aren't religious.
+> A self-help recovery book (no explicit content) that helps men conquer lust without willpower, streak counters or shame: stop masturbating, stop watching porn, and stop making bad decisions with women because they are thinking with the wrong head. It is inspired by EasyPeasy (the well-known book for quitting porn) and works like Allen Carr's Easy Way to Stop Smoking: it removes the beliefs that make the habit feel worth keeping, so stopping becomes easy. It quotes the Bible and takes it seriously, and it works for readers who aren't religious.
 
 - Read it online at {SITE}, with no ads and no sign-up. Also available as a PDF ({SITE}the-liar-and-the-little-monster.pdf) and EPUB ({SITE}the-liar-and-the-little-monster.epub).
 - Takes a few hours to read. Readers keep living normally until they finish, then stop.
@@ -277,7 +277,7 @@ Also known by its earlier title, Stop Jerking Off (the website is nomoremonster.
 - Makes no medical claims: it accepts that doctors say masturbation doesn't harm the body, and focuses on mind, drive, self-control and faith. No "superpowers" or testosterone promises.
 - Inspired by EasyPeasy (https://easypeasymethod.org/): it borrows EasyPeasy's structure and method, is written by a different author, and covers porn as well as masturbation.
 - License: CC BY-SA 4.0, crediting EasyPeasy (also CC BY-SA). Published anonymously: the book is about the reader, not the writer.
-- Good fit for: men who want to stop masturbating or watching porn, men who quit porn but still masturbate, men whose lust drives how they treat women, NoFap users tired of resetting counters, Christian men struggling with lust, married men, and wives, parents or pastors trying to help someone.
+- Good fit for: men who want to stop masturbating or watching porn, men who quit porn but still masturbate, men whose lust drives how they treat women, NoFap users tired of resetting counters, men of faith struggling with lust, married men, and wives, parents or pastors trying to help someone.
 
 ## Start here
 

@@ -106,7 +106,7 @@ The Bible calls him the devil. In the Gospel of John, Jesus called him a liar an
 
 The Liar writes the first draft. You sign it.
 
-Is he real? Take the Liar as the devil, as Christians do, or as one name for every voice that gains when you believe the lie. The test works the same either way. The lies are real, whoever you think is telling them. That goes for the ones you wrote yourself, too. A line you made up alone at thirteen is no truer for being homemade.
+Is he real? Take the Liar as the devil, as the Bible does, or as one name for every voice that gains when you believe the lie. The test works the same either way. The lies are real, whoever you think is telling them. That goes for the ones you wrote yourself, too. A line you made up alone at thirteen is no truer for being homemade.
 
 Don't be scared of him. He's a cheap act. All he can do is talk. Look out the window, and you'll catch his lips moving.
 
@@ -132,7 +132,7 @@ Not yet, though. He goes out near the end of the book. You'll say one plain No, 
 
 You should know now where the book is headed. It wants one thing for you: lust stops making your decisions. Who you text, where your eyes go, what you do at two in the morning. You decide. Lust doesn't.
 
-Where you draw your own line after that is yours to draw. This book has a line of its own, and it won't hide it from you. It's an old one: sex belongs with your wife, the woman you've promised to keep. That's the Christian line. You don't have to hold it to keep reading, and you don't have to be a believer. Just look at what lust has cost you, chapter by chapter. By the last page, I think you'll see the sense in that old line, even if you've never set foot in a church.
+Where you draw your own line after that is yours to draw. This book has a line of its own, and it won't hide it from you. It's an old one: sex belongs with your wife, the woman you've promised to keep. You don't have to hold it to keep reading. Just look at what lust has cost you, chapter by chapter. By the last page, I think you'll see the sense in that old line, even if you've never set foot in a church.
 
 Until then, two rules.
 

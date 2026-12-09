@@ -12,7 +12,7 @@ The whole method fits in your pocket. Two things: stand on your No, and be glad.
 
 **Rule four.** Never return. Not to the porn, your own hand, the apps or the feed. Not to the second look, the film you run in your head, chasing women, paying for it, or a woman used for a hit. And if you hold the marriage line, not to any bed outside marriage.
 
-**Rule five.** Don't do this alone. Lies do their best work on a man who's alone. If you pray, stay close to God. Christians say he's the one who sets a man free. Pray, read the Bible, and if your church has Confession, go. If you don't pray, keep one man who knows the whole story, and tell him the day the Liar tries a new line.
+**Rule five.** Don't do this alone. Lies do their best work on a man who's alone. If you pray, stay close to God. The Bible says he's the one who sets a man free. Pray, read the Bible, and if your church has Confession, go. If you don't pray, keep one man who knows the whole story, and tell him the day the Liar tries a new line.
 
 **Rule six.** Help one man off the ship.
 
@@ -20,7 +20,7 @@ The whole method fits in your pocket. Two things: stand on your No, and be glad.
 
 Learn two old lines from the Bible by heart. They're not for arguing with the Liar. He gets no answer. They're for you, at a red light or the sink, to remember who you belong to. Anyone can borrow them.
 
-The first is from Paul, one of the first Christian leaders, on sin losing its rule over you. He wrote:
+The first is from Paul, who wrote many of the Bible's letters, on sin losing its rule over you. He wrote:
 
 > "For sin will not have dominion over you, for you are not under law, but under grace."
 

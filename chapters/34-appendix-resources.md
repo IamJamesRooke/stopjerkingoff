@@ -39,7 +39,7 @@ You don't have to tell the whole story on the first day. Saying one sentence to 
 Many readers will need no more than this book and a friend. If you do, there's no shame in it.
 
 - **Your pastor, priest or an elder.** Tell him plainly, once, as a man giving news.
-- **A Christian counselor.** See one if the habit is tangled up with something older and heavier, such as grief, abuse or a marriage in trouble. If you're not a believer, any good counselor who takes the problem seriously will do.
+- **A counselor.** See one if the habit is tangled up with something older and heavier, such as grief, abuse or a marriage in trouble. Any good counselor who takes the problem seriously will do. If you pray, you may want one who shares your faith.
 - **Your doctor.** See a doctor about sleep that doesn't improve, or a low mood that lasts more than two weeks. Do the same for low desire or erection trouble that lasts more than a few weeks. Erection trouble can be an early warning about your heart or your blood sugar. A doctor's instructions come before anything in this book. This isn't a medical book. A doctor is the person to ask.
 - **One honest friend.** He's the cheapest help on this list and often the best.
 - **For wives.** You need someone of your own to talk to. That might be a wise older woman, a pastor or a counselor. Some counselors specialize in helping wives after a discovery like this. They call the hurt betrayal trauma, the shock of learning that the person you trusted most has been lying to you. Ask for one who works with it.

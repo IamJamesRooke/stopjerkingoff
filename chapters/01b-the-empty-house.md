@@ -54,11 +54,11 @@ Willpower is what you reach for when part of you still wants the thing. And part
 
 Now turn it around. A thing with no benefit at all is nothing to grit your teeth against. You need the truth, the way you only needed one sniff of that milk.
 
-In the Gospel of John, one of the Bible's accounts of his life, Jesus told people who believed him, "You will know the truth, and the truth will make you free." A Christian will tell you that this truth is a person, Jesus. The plain half anyone can test: a lie seen for what it is loses its grip.
+In the Gospel of John, one of the Bible's accounts of his life, Jesus told people who believed him, "You will know the truth, and the truth will make you free." Later in the same book, Jesus says he is the truth. The plain half anyone can test: a lie seen for what it is loses its grip.
 
 So the lie goes out: he never paid you one cent of rent. A man who sees that takes the name off the door. The mail goes back to the sender. The cocoa goes down the sink, right after that milk. Then there's nothing for the pest to come back to.
 
-A Christian will say more: a house isn't meant to stand empty, and the God who built it means to live in it. Anybody can see the plain half of that. A room left empty doesn't stay empty.
+A believer will say more: a house isn't meant to stand empty, and the God who built it means to live in it. Anybody can see the plain half of that. A room left empty doesn't stay empty.
 
 You don't have to clear his room tonight. Just walk past it and look. Then ask one question. You believed the pest paid rent. Where did you get that idea?
 

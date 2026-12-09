@@ -89,7 +89,7 @@ Two checks. Would you go through them with her sitting beside you? And what come
 
 ## The women who are there {-}
 
-For the women in front of you, there's an older rule. Paul, one of the first Christian leaders, gave it to a young pastor. Treat "the elder women as mothers; the younger as sisters, in all purity."
+For the women in front of you, there's an older rule. Paul, who wrote many of the Bible's letters, gave it to a young pastor. Treat "the elder women as mothers; the younger as sisters, in all purity."
 
 A man doesn't look his sister over. He's just glad she's there. You don't need a Bible to see why it works. A sister is a person first, and it's hard to use someone you see that way.
 

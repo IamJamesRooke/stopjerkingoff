@@ -32,11 +32,11 @@ A few things set it apart:
 - **Porn is covered too.** So is the way lust bends a man's choices about women. It's one appetite fed five ways, and one way out.
 - **Real voices.** It quotes men who got out, in their own words, from forums, testimonies and blogs, with every source listed.
 
-## A Christian book that doesn't beat you up {-}
+## A book that tells the truth and doesn't beat you up {-}
 
-The book is written from a Christian point of view. It says plainly that lust is sin, because Jesus set the bar at the look, not the act. But it never leaves a man there. "There is therefore now no condemnation to those who are in Christ Jesus." The word "sin" is in the book to tell the truth, not to beat anyone with it. The final step is a prayer, not one last session.
+The book quotes the Bible and takes it seriously. It says plainly that lust is sin, because Jesus set the bar at the look, not the act. But it never leaves a man there. "There is therefore now no condemnation to those who are in Christ Jesus." The word "sin" is in the book to tell the truth, not to beat anyone with it. The final step is a prayer, not one last session.
 
-You don't have to be a Christian to use it, though. If you're not a believer, read on anyway. When the book mentions God, read it as your conscience talking. The trap works the same way on everyone, and so does the way out.
+If you're not a believer, read on anyway. When the book mentions God, read it as your conscience talking. The trap works the same way on everyone, and so does the way out.
 
 ## Fit for service {-}
 

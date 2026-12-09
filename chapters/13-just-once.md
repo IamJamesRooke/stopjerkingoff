@@ -71,7 +71,7 @@ One difference between you and that woman is all in your favor. Her pursuer may 
 
 Men don't go back because the itch is unbearable. They go back because they believe "just once" will buy some peace. It buys another round of calls.
 
-The Bible puts it as a promise. James, a leader of the first Christians, wrote: "Be subject therefore to God. Resist the devil, and he will flee from you." First a man puts himself in God's hands. Then he stands, and standing isn't arguing.
+The Bible puts it as a promise. James, a leader of the first church in Jerusalem, wrote: "Be subject therefore to God. Resist the devil, and he will flee from you." First a man puts himself in God's hands. Then he stands, and standing isn't arguing.
 
 A caller who's never answered has nothing to learn. He rings less and less, and in time he stops.
 

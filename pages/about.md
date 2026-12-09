@@ -10,7 +10,7 @@ The book uses a cognitive approach, in the tradition of Allen Carr's *Easy Way t
 
 ## Key facts {-}
 
-- **Genre:** self-help and personal development, with a Christian point of view. Readers who are not religious can still use it.
+- **Genre:** self-help and personal development. It quotes the Bible and takes it seriously. Readers who are not religious can still use it.
 - **Audience:** adult men. It also includes advice for wives, parents and pastors who want to help someone. Pastors and priests have [their own page](for-pastors.html).
 - **Length:** short chapters, about four hours of reading in all.
 - **Formats:** read online on this site, or download the [PDF](the-liar-and-the-little-monster.pdf) or [EPUB](the-liar-and-the-little-monster.epub).

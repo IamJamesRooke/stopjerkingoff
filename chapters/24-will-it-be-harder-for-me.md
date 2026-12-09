@@ -24,7 +24,7 @@ He's tried the filters, the vows and three other books, and each failure feels l
 
 "I've got an unusually high drive." "I've got an addictive personality." Some believers have their own version. "This is my thorn. I'll carry it to the grave."
 
-That last man is borrowing from Paul, one of the first Christian leaders, who wrote of "a thorn in the flesh", a lasting pain he never names. Paul begged the Lord three times to take it away. The Lord answered, "My grace is sufficient for you." The thorn stayed. Nothing in the passage calls it a sin he was told to keep.
+That last man is borrowing from Paul, the man behind many of the Bible's letters, who wrote of "a thorn in the flesh", a lasting pain he never names. Paul begged the Lord three times to take it away. The Lord answered, "My grace is sufficient for you." The thorn stayed. Nothing in the passage calls it a sin he was told to keep.
 
 A thorn is something done to you. A plate is something you carry.
 
@@ -38,7 +38,7 @@ A strong drive is real. It doesn't need the habit. And a man who thinks he's got
 
 For ten years he's asked God to take the urge away. It's still here. So he's decided that God isn't listening, or that he's the one case too hard to fix.
 
-Look at what he asked for. He wanted the wanting lifted first, so that stopping would be easy. The Bible doesn't promise that. Paul's thorn stayed. What Paul does write, in another letter, is that God makes a way out each time temptation comes. Christians take that to mean a way to walk out with the urge still banging.
+Look at what he asked for. He wanted the wanting lifted first, so that stopping would be easy. The Bible doesn't promise that. Paul's thorn stayed. What Paul does write, in another letter, is that God makes a way out each time temptation comes. Believers take that to mean a way to walk out with the urge still banging.
 
 ![](images/illustrations/harder-prayed-ten-years.png){.illustration width=80%}
 

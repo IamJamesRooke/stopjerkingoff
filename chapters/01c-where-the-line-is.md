@@ -37,7 +37,7 @@ Here's where this book draws its own. You're free to draw yours somewhere else, 
 
 Sex belongs with your wife, the woman you've promised to keep, and nowhere else.
 
-That's the Christian line. Observant Jews and Muslims draw it in much the same place. This book takes it as its own, and calls it what it is: a stand. It isn't an order. It's your body and your life, and a book can't make a man do anything.
+It's the Bible's line, and an old one. Observant Jews and Muslims draw it in much the same place. This book takes it as its own, and calls it what it is: a stand. It isn't an order. It's your body and your life, and a book can't make a man do anything.
 
 Get one thing clear before the reasons. The No this book builds to is a No to lust: the screen, the hand, the film in your head, the chase, the woman used for a hit. That No doesn't wait on this line. You can say all of it, and mean it, while you're still weighing this one.
 
@@ -79,7 +79,7 @@ The Liar keeps two cheap answers for a believer.
 
 *The Bible's heroes had several wives.* Some did, and the Bible doesn't hide how those houses went. Jacob's two wives were rivals all their lives. King David's sons turned on each other, and then on him. It reports what they did. It never tells you to copy them.
 
-*Paul said it's better to marry than to burn.* He did. Paul, one of the first Christian leaders, wrote it to a church, and his cure for burning is a wedding. He didn't say a man who burns may help himself.
+*Paul said it's better to marry than to burn.* He did. Paul, who wrote many of the Bible's letters, put it in one to a church, and his cure for burning is a wedding. He didn't say a man who burns may help himself.
 
 ## What it costs {-}
 

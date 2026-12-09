@@ -40,6 +40,6 @@ Nobody made you quit. You never counted days without cartoons. You grew up, saw 
 
 That's how this ends too. Not with a man gripping the couch, fighting to keep his eyes off the TV. With a man who glances at it and thinks, "That's for kids." He doesn't get there by waiting. Cartoons never had a Little Monster banging for them, and this habit does. So you'll need to see it clearly, not only wait to grow out of it.
 
-Paul, one of the first Christian leaders, wrote a line about growing up: "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things." He didn't fight them off. He put them away.
+Paul, who wrote many of the Bible's letters, has a line about growing up: "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things." He didn't fight them off. He put them away.
 
 Here's who you're growing into. Not a boy who's been told no. A man who's got better things to do.

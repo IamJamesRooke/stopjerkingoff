@@ -22,7 +22,7 @@ Some nights the honest answer is yes. Tonight you do believe you need it. That d
 
 So the answer at midnight isn't a verdict. It only tells you which lie is back at the window. Decide nothing tonight. Name the lie in one sentence, out loud. "Tonight I believe I need it to sleep." Then go to bed, and look at that sentence at noon tomorrow, the way you looked at every other one. Ask what it did for you the last hundred times you believed it. Believing a lie for one night doesn't make it true, and it doesn't put the plate in your hand.
 
-Men who pray get a night of their own. You asked God for help, and the urge is still ringing. The Liar is quick. "See? No answer. That's as good as a yes." It isn't. The Bible never promises that the urge leaves when you pray. Paul, one of the first Christian leaders, begged three times to have a lasting pain taken away, and got strength to carry it instead. The plain version: a ringing phone has never been a reason to pick it up.
+Men who pray get a night of their own. You asked God for help, and the urge is still ringing. The Liar is quick. "See? No answer. That's as good as a yes." It isn't. The Bible never promises that the urge leaves when you pray. Paul, who wrote many of the Bible's letters, begged three times to have a lasting pain taken away, and got strength to carry it instead. The plain version: a ringing phone has never been a reason to pick it up.
 
 ## Lines for a hard moment {-}
 

@@ -2,7 +2,7 @@
 
 **Read it at [nomoremonster.com](https://nomoremonster.com/)**, online or as a PDF or EPUB.
 
-A book for men who want to stop masturbating, quit porn and stop making bad decisions about women, without willpower or shame. It is inspired by [EasyPeasy](https://easypeasymethod.org/) and written on a Christian foundation, for anyone who wants out, whatever they believe.
+A book for men who want to stop masturbating, quit porn and stop making bad decisions about women, without willpower or shame. It is inspired by [EasyPeasy](https://easypeasymethod.org/) and built on the Bible, for anyone who wants out, whatever they believe.
 
 The text is open. Suggestions, corrections and pull requests are welcome: see **[CONTRIBUTING.md](CONTRIBUTING.md)**.
 

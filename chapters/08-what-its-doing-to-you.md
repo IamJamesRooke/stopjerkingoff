@@ -86,7 +86,7 @@ One of the Bible's first stories shows how that works. Adam, the first man, ate 
 
 ![](images/illustrations/doing-adam-hiding.png){.illustration width=80%}
 
-In the story, God doesn't leave. He comes through the garden calling, "Where are you?" Christians read that as a promise: the way back is open, and all a man does is answer. The story fits a man who never prays, too. Nobody sends him into hiding. His own shame does it.
+In the story, God doesn't leave. He comes through the garden calling, "Where are you?" Believers read that as a promise: the way back is open, and all a man does is answer. The story fits a man who never prays, too. Nobody sends him into hiding. His own shame does it.
 
 ## The skimming stops {-}
 

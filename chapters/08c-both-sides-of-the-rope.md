@@ -24,7 +24,7 @@ Fear on both teams leaves a steady dread, a weight at the back of the mind. Most
 
 It's the jolt when the talk turns to porn. It's the half second when someone borrows his phone. It's the low hum of unease at bedtime, which he's always blamed on the day.
 
-The Bible has a man who knew that weight. King David took a soldier's wife, had the soldier killed to cover it, and told nobody. A psalm, one of the Bible's songs, is credited to him, and it says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long." What lifted it, the psalm says, was telling God the truth. Christians say guilt still leaves that way.
+The Bible has a man who knew that weight. King David took a soldier's wife, had the soldier killed to cover it, and told nobody. A psalm, one of the Bible's songs, is credited to him, and it says what the hiding felt like. "When I kept silence, my bones wasted away through my groaning all day long." What lifted it, the psalm says, was telling God the truth. Believers say guilt still leaves that way.
 
 The plain part holds whatever you believe. This dread needs something hidden, so it goes when the hiding stops. Stop, and nothing new goes into hiding. Tell the truth about the old, and there's nothing left to hide.
 

@@ -72,7 +72,7 @@ What follows is small and plain. Walk out, and stop adding to it. You can't pull
 
 *You've watched for twenty years,* says the Liar. *One more night can't make that worse.* Yes, it can. Last night's bet is already made, and tonight's isn't.
 
-Owning it leaves one thing no man can do for himself. He can't undo it. Christians have an answer for a past that can't be undone. Paul, one of the first Christian leaders, wrote, "the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord." Sin is any wrong a man does, and wages are what he earns. Christians say Jesus took those wages himself, on a Roman cross, so the pardon is free for the asking. I can't prove that to you. But any man who's been forgiven by someone he hurt knows that kind of gift is real, and knows he had to admit the wrong before he could take it.
+Owning it leaves one thing no man can do for himself. He can't undo it. The Bible has an answer for a past that can't be undone. Paul, who wrote many of the Bible's letters, put it this way: "the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord." Sin is any wrong a man does, and wages are what he earns. Believers say Jesus took those wages himself, on a Roman cross, so the pardon is free for the asking. I can't prove that to you. But any man who's been forgiven by someone he hurt knows that kind of gift is real, and knows he had to admit the wrong before he could take it.
 
 ![A cartoon man steps smiling out of an open booth door toward daylight, under the words "The door was never locked."](images/illustrations/one-way-mirror-door-open.png){.illustration width=80%}
 
