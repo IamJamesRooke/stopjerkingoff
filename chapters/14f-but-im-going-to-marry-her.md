@@ -68,9 +68,6 @@ That's every man the line touches: the one with no wife, the one with a cold bed
 
 <!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-22 full-book pass (James: every chapter follows the last; 'The orgasm is real... It does feel good in the moment'; the three 'at least' bargains). The Little Monster has no words; the excuse matches Where the Line Is; fornication is not defined twice. -->
 
-<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). New closing hook into the two new chapters for the dating man and the man who may never marry. -->
-
-<!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
 
 <!-- CARRIED OVER from chapters/14f-but-im-going-to-marry-her.md (some items below are no longer quoted in the body): 2026-11-22 Skeptic read: witnesses make the door cost something; they don't shut it. -->
 
@@ -82,7 +79,6 @@ That's every man the line touches: the one with no wife, the one with a cold bed
 
 <!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 RESEARCH FOLDED IN (full notes and limits in research/marriage-dossier-2026-11-22.md). CHECK EACH QUOTATION AGAINST ITS PAGE BEFORE PRINT. Sources: (1) Driscoll, sermon on 1 Corinthians 6:12-7:7, 23 April 2006, transcript on his own site, https://realfaith.com/sermons/good-sex-bad-sex/ ; the words are a fragment of a longer sentence. His reported 'test drive' wording could NOT be verified and is not quoted. (2) Smith and Wolfinger, 'Re-Examining the Link Between Premarital Sex and Divorce', Journal of Family Issues, published online 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10989935/ ; 7,030 ever-married people; odds 3.20 for nine or more partners in the late-marrying group; 'There is no evidence of gender differences.' Correlation; early marriages only. (3) Stanley and Rhoades, 'What's the Plan? Cohabitation, Engagement, and Divorce', Institute for Family Studies, April 2023, N = 1,621, https://ifstudies.org/reports/whats-the-plan-cohabitation/2023/executive-summary ; 34% against 23%; 'testing the relationship' was linked to greater odds of the marriage ending. (4) The dissent: Kuperberg 2014 and 2018 (age at moving in), https://thesocietypages.org/ccf/?p=1769 . -->
 
-<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
 
 <!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 Skeptic read: the religion confound is named. -->
 
@@ -92,11 +88,6 @@ That's every man the line touches: the one with no wife, the one with a cold bed
 
 <!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
-<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 NEW CHAPTER from the whole-book test as James (lie 6: 'No woman my age will date a man who won't sleep with her. The rule means no relationship.' The book only scripted the fiancé). No facts, studies or quotes; the argument is who leaves, who stays, and what the old way selected. -->
-
-<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). Admits the field may be small and who is in it; two overclaims fixed. -->
-
-<!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
 
 <!-- CARRIED OVER from chapters/14f2-the-test-drive.md (some items below are no longer quoted in the body): 2026-11-22 SKEPTIC READ, stage 5 (an atheist who thought marriage a scam; at the final No he said every clause, and 'any bed outside marriage' only as a policy for a woman he loves). The book now admits that this one clause asks for waiting and costs something. -->
 

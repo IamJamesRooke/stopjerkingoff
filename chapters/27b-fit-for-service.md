@@ -64,9 +64,6 @@ SOURCES (Fit for Service, unnumbered chapter before Chapter 28; added 2026-11-15
 
 <!-- CARRIED OVER from chapters/27b-fit-for-service.md (some items below are no longer quoted in the body): 2026-11-21 overnight round (read-aloud, plain English, Method Check 3, Pastor Review 3, Reader Report 4). Exact before/after is in editorial/OVERNIGHT-2026-11-21.md. -->
 
-<!-- CARRIED OVER from chapters/27b-fit-for-service.md (some items below are no longer quoted in the body): 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). Hook into the bleach chapter, which now comes before the Final Step. -->
-
-<!-- CARRIED OVER from chapters/27b-fit-for-service.md (some items below are no longer quoted in the body): 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). No longer repeats the next chapter's first line. -->
 
 <!-- CARRIED OVER from chapters/27b-fit-for-service.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
 

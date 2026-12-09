@@ -93,11 +93,6 @@ You're free, and you're ready to be useful. Go in peace.
 
 <!-- CARRIED OVER from chapters/33-now.md (some items below are no longer quoted in the body): 2026-11-21 five-star pass (H5): reordered so the three payoffs (the house, the man on the couch, the button) come last before the blessing, under 'One last look'; 'Pass it on' cut to three short paragraphs (the cut text is in the rooms parking file parked-H5.md); 'play along one last time' reworded. -->
 
-<!-- CARRIED OVER from chapters/33-now.md (some items below are no longer quoted in the body): 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). The single man from the Introduction's first scene now walks out of the book too. -->
-
-<!-- CARRIED OVER from chapters/33-now.md (some items below are no longer quoted in the body): 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). A sentence for the single man in the last chapter. -->
-
-<!-- CARRIED OVER from chapters/33-now.md (some items below are no longer quoted in the body): 2026-11-22 third whole-book test as James (he now says the whole No, but holds back the warm bed with a woman he liked; 'I say the clause as a better policy, not as a man who sees nothing in the room'). Fixes from that test; see the commit of this date. -->
 
 <!-- CARRIED OVER from chapters/33-now.md (some items below are no longer quoted in the body): 2026-11-22 LAST BOOK-WIDE PASS before James's read-through (James: 'come up with a plan... doing any strategic bookwide changes now before my walk through'). Three auditors read the whole book for promises, callbacks, the picture, repeats and leaks; fixes from their reports. -->
 

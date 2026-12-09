@@ -62,9 +62,6 @@ That's all your No is. You look, and you say out loud what you see.
 
 <!-- 2026-12-01 OUTLINE REBUILD, PART EIGHT (James approved editorial/OUTLINE-NEXT.md; 'nothing is sacred'). ONE LIE, in the reader's words: 'Stopping takes courage.' Kept. One line makes clear who the joke is on. Previous text is saved whole in editorial/PARKING.md. Check every quotation and figure against its source before print. -->
 
-<!-- CARRIED OVER from chapters/27c-not-drinking-bleach.md (some items below are no longer quoted in the body): 2026-11-22 NEW CHAPTER PLACEMENT (James: by the end 'you actually find it gross and don't want it'; the whole-book test reader: the bleach forum was the only place he laughed at the habit, and it sat after the Final Step). The forum text is moved unchanged from If You Slip (Guillaco, Meditations of a Porn Addict, as quoted in EasyPeasy, CC BY-SA 4.0; lightly edited as before). New: the section 'Sugar in the glass' with the four bargains in a Bleachstronaut's voice. -->
-
-<!-- CARRIED OVER from chapters/27c-not-drinking-bleach.md (some items below are no longer quoted in the body): 2026-11-22 second whole-book test as James (he said No to everything except 'any bed outside marriage', because with a woman he liked he was glad afterward and stayed). The woman is not the bleach; the shared hit is. -->
 
 <!-- CARRIED OVER from chapters/27c-not-drinking-bleach.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 

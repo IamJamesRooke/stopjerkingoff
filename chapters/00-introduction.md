@@ -224,7 +224,6 @@ SOURCES (Introduction): every quote below is from the research files; check each
 
 <!-- 2026-11-23 James, reading night one: 'I'm not seeing anything about no willpower, no trying to cut down, where is that?' The two rules are back in the Introduction as one signposted section, 'While you read', so a reader who stops after chapter 1 has his instructions. The Easy Method restates them in a line and no longer carries the full block. -->
 
-<!-- 2026-11-23 PROOF LOOP (James, after using: 'I don't feel awesome. That little monster being fed sticks'; he asked that 'don't cut down' come with a reminder of what feeding him is: 'You can feed the little monster as much as you want. You can give into his tantrums. Bang bang bang. Treating you like a slave'). Added to 'While you read' in his words; 'freeloader' stands in for his 'squatter', which the book doesn't use. Short callbacks are in The Easy Method and The Empty House. -->
 
 <!-- 2026-11-23 James drafted a more colorful 'that's his dinner' line ('masturbate to pixelated women', 'that late night text to that woman you know damn well is no good for you') and asked for a list like it. The menu is built from his two lines plus four more across looking, thinking, touching, chasing and paying. -->
 

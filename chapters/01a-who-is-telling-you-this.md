@@ -52,7 +52,6 @@ Either way, when this book says "sin", it means missing the mark, falling short 
 
 <!-- 2026-12-02 ONE GESTALT: 'When the devil turns up, call him the Liar' cut; the Introduction now meets the devil and gives that line in place. -->
 
-<!-- 2026-12-02 SERMON-NOTES PANEL (four cold lenses; reports who-A..D.md in /mnt/project-files/editorial/gestalt/review/). Sedative no longer reads as a benefit; the paid woman named as a person; Romans 8:1 glossed ('mercy, not permission'); closing line restates who the Little Monster is; 'cured' became 'free', 'clean' became 'off porn'. FLAGGED FOR JAMES, not changed: three lenses want one line saying where the narrator stands today (not free yet), since a cold reader assumes the author is cured. -->
 
 <!-- 2026-12-04 (Author): James asked for his first-person bio here in his order (overrides the old "not about James" rule for this chapter): not-an-authority/minefield-map opening, three girlfriends, a fiancée and a wife; apps and count; obsession and thirteen ways; dating cost, paying for sex with the Liar's lines; no enjoyment, emptiness. EasyPeasy now linked and credited (Hackauthor², as in attribution.md). Romans 8:1 paragraph shortened. -->
 

@@ -122,13 +122,11 @@ So far the wanting has only watched. Now it borrows your thumbs.
 
 <!-- CARRIED OVER from chapters/15b-you-would-if-you-could.md (some items below are no longer quoted in the body): 2026-11-22 (James: 'some chapters won't apply to everybody... maybe you're not on subscription sites but keep reading because you will see how this is destroying other men's lives as well... Maybe you don't have an AI gf, but this is what lust leads to'). 'Keep reading' line before the computer girlfriend. -->
 
-<!-- CARRIED OVER from chapters/15b-you-would-if-you-could.md (some items below are no longer quoted in the body): 2026-11-22 whole-book test as James (he said the No to the screen, the hand, the feed and the film, and stopped at 'any bed outside marriage'). The single man: the film is part of why he is single. -->
 
 <!-- CARRIED OVER from chapters/15b-you-would-if-you-could.md (some items below are no longer quoted in the body): 2026-11-23 FLOW PASS (book-wide): in 'The harem in your head' the 'you may never have tried this, keep reading' aside is one sentence placed after the thing it refers to. -->
 
 <!-- CARRIED OVER from chapters/15b-you-would-if-you-could.md (some items below are no longer quoted in the body): 2026-11-23 DICTION PASS (James: lift every chapter to the standard of the Introduction's monster passage): stock phrases and vague nouns swapped for concrete pictures. Old wording is in git. -->
 
-<!-- CARRIED OVER from chapters/15b-you-would-if-you-could.md (some items below are no longer quoted in the body): 2026-11-23 PROOF LOOP (James: once his body calmed down he saw that thinking of other women that way IS cheating on his girlfriend). The chapter already answered 'a thought isn't cheating'; added the missing piece from his report: the lie only sounds true while a man is worked up, and a calm man doesn't need it explained. Reader-facing 'he', never 'I'. -->
 
 <!-- CARRIED OVER from chapters/15b-you-would-if-you-could.md (some items below are no longer quoted in the body): 2026-11-27 (James: fantasizing in your head and watching porn are the same thing; porn is the extreme, engineered version; both bad, one worse. He withdrew his own juice-and-cola analogy because juice can sound partly good). Picture used: a cigarette you roll yourself beside a factory one. -->
 

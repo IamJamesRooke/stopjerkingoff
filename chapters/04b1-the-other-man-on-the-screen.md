@@ -28,7 +28,6 @@ Notice what just happened. You saw the thing clearly for one second, and the fir
 
 Something in a man says he should be the one in the story. Porn sits him in a dark booth and tells him the seat is the prize. It never was, so leaving it takes nothing from you. Nobody's going to drag you out. You'll just know where you're sitting.
 
-<!-- 2026-11-25 PROOF LOOP, new bite-sized chapter (James: a friend got off porn when he realized he was getting off on watching other men with women; 'seems chapter worthy'). The friend appears as an anonymous 'one man'; no quote is given because none was verified. James's phrase 'beta male' rendered as 'the cheap seats' (evergreen rule, no trendy slang). No outside testimony found and verified for this point; if one turns up, add it with its source. -->
 
 <!-- 2026-11-27 (James: generous with drawings): two drawings, outside the window and the hungry man watching a stranger eat. Text untouched (Author's proof-loop chapter). -->
 
