@@ -47,7 +47,7 @@ That's his dinner. All of it.
 
 Then he belches, curls up, and leaves you alone for a while.
 
-Most of the "pleasure" you get is the silence. It's him shutting up. It's a car alarm down the street, finally cutting off.
+The "pleasure" you get is the silence. It's him shutting up. It's a car alarm down the street that finally stops.
 
 But the silence never lasts. He got fed, so he got a little fatter, and now he wants more, and louder. He's up there stomping on the floor again.
 
@@ -63,28 +63,17 @@ He hasn't earned it. It isn't his right.
 
 That lie didn't come alone. It brought the whole family.
 
-The world sold you some, and it never stops selling.
+The world sold you some, and it never stops selling. "A man needs it." "It's healthy." "Everybody does it."
 
-- "A man needs it."
-- "It's healthy."
-- "Everybody does it."
+You wrote some yourself. "It helps me sleep." "I've earned it." "It's not hurting anybody."
 
-You wrote some yourself.
+And some are deals you make with yourself. "At least it's not porn." "At least she's real."
 
-- "It helps me sleep."
-- "I've earned it."
-- "It's not hurting anybody."
+Every one of them says the same thing: he pays his rent. Even a deal says it. It just serves him a smaller plate. A smaller plate is still a plate.
 
-And some are bargains, deals you cut with yourself.
+The pest hasn't earned a crumb.
 
-- "At least it's not porn."
-- "At least she's real."
-
-Every one of them says the same thing: he pays his rent. Even a bargain says it. It just serves him a smaller plate.
-
-He hasn't earned a crumb.
-
-Take one lie. "It helps me sleep." At ten years old you were out cold before your mother shut the door. Nobody helped you then. So who's been keeping you awake since? He bangs, you feed him, he quits banging, and you drop off. He didn't give you sleep. You buy back a sliver of it, one plate at a time.
+Take one lie. "It helps me sleep." Think back to a time before any of this. Most nights you were out cold before the light went off. Nobody helped you then. So who's been keeping you awake since? He bangs, you feed him, he quits banging, and you drop off. He didn't give you sleep. You buy back a sliver of it, one plate at a time.
 
 The house was quiet before he moved in.
 
@@ -92,29 +81,29 @@ The house was quiet before he moved in.
 
 Here's the strange part. The pest can't talk. He bangs. That's all he's got. So where did all those sentences come from?
 
-Somebody wrote the first draft, and he doesn't live upstairs.
+Somebody wrote the first draft, and that somebody doesn't live upstairs.
 
-He's out in the yard, under your window. He has no key to your house and no hands in it. All he's got is a voice.
+He's out in the yard, under your window. He has no key to your house. He can't lay a hand on anything inside. All he's got is a voice.
 
 So he throws his voice, the way a ventriloquist on stage makes the puppet seem to talk. It comes up through your window and lands in your head, sounding just like you. It says, *Go on. You've earned it. Just tonight.*
 
-And he's nothing to look at. He's got the red skin, the two stubby horns and the pointed tail of the devil in an old cartoon. The rest of him is a soft, flabby slob. His T-shirt is two sizes too small, and his gut hangs out the bottom. He's bald, with round glasses and a patchy beard creeping down his neck. He's got orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the scariest thing about him.
+And he's nothing to look at. He's got the red skin, the two stubby horns and the pointed tail of the devil in an old cartoon. The rest of him is a soft, flabby slob. His T-shirt is two sizes too small, and his gut hangs out the bottom. He's bald, with round glasses and a patchy beard creeping down his neck. He's got orange snack dust on his fingers and a smug little smirk on his face. At night he throws a big shadow on your wall. The shadow is the only big thing about him.
 
 ![](images/illustrations/intro-voice-under-the-window.png){.illustration width=80%}
 
-The Bible calls him the devil. In the Gospel of John, Jesus called him a liar and the father of lies. So this book calls him the Liar.
+The Bible calls him the devil. In the Gospel of John, one of the four early accounts of Jesus' life, Jesus called him a liar and the father of lies. So this book calls him the Liar.
 
 The Liar writes the first draft. You sign it.
 
-Is he real? Take the Liar as the devil, as the Bible does, or as one name for every voice that gains when you believe the lie. The test works the same either way. The lies are real, whoever you think is telling them. That goes for the ones you wrote yourself, too. A line you made up alone at thirteen is no truer for being homemade.
+Is he real? Call him the devil, as the Bible does, or call him every voice that gains when you believe the lie. The test works the same either way. The lies are real, whoever is telling them. That goes for the ones you wrote yourself, too. A line you made up alone at thirteen isn't any truer because it's homemade.
 
 Don't be scared of him. He's a cheap act. All he can do is talk. Look out the window, and you'll catch his lips moving.
 
-And the pipsqueak upstairs? He's your own itch. The Liar didn't make him. He keeps him as a pet, and he can't even feed his own pet. He has to talk you into it.
+And the pipsqueak upstairs? That's your own itch. The Liar didn't make the pest. The Liar just keeps him around, like a pet. But he can't even feed his own pet. He has to talk you into it.
 
 The pet bangs. The Liar talks. You carry the plate.
 
-That last part is on you, and it's the best news in this book. The plate has only ever moved in your hands, so nobody can make you carry it. Your hands can put it down, and you won't have to do it alone.
+Carrying the plate is up to you, and that's good news. The plate has only ever moved in your hands, so nobody can make you carry it. Your hands can put it down.
 
 ## Put down the sword {-}
 
@@ -128,31 +117,31 @@ Save your grit for something that deserves it. This is a pest in a back room. Th
 
 ## While you read {-}
 
-Not yet, though. He goes out near the end of the book. You'll say one plain No, out loud, to that voice under the window. Then you'll carry the pest out the front door and kick him off the step. From out there, all he can do is ring the telephone. Nobody's answering. With no room to come back to and no dinner coming, he starves.
+Don't throw him out tonight, though. The pest goes out near the end of the book. You'll say one plain No, out loud, to that voice under the window. Then you'll carry the pest out the front door and kick him off the step. From out there, all he can do is ring the telephone. Nobody's answering. With no room to come back to and no dinner coming, he starves.
 
 You should know now where the book is headed. It wants one thing for you: lust stops making your decisions. Who you text, where your eyes go, what you do at two in the morning. You decide. Lust doesn't.
 
-That covers every dose, not only the one on the screen. A hookup is a dose. So is the match you text at midnight to feel wanted. Each one numbs you for an hour, like a drink or a needle, and leaves you needing the next. Nobody calls the next needle freedom.
+That covers every dose, not only the one on the screen. A hookup is a dose. So is the match you text at midnight to feel wanted. Each one numbs you for a little while, like a drink, and leaves you needing the next. Nobody calls the next drink freedom.
 
-This book has a line of its own, and it won't hide it. It's the old one from the Bible: sex belongs with your wife, the woman you've promised to keep. You draw your own. Maybe it's no porn. Maybe it's no porn and no hookups. Draw it where you like, and keep reading.
+This book has a line of its own, and it won't hide it. It's the old one from the Bible: sex belongs with your wife, the woman you've promised your life to. I'm no saint myself. You draw your own line. Maybe it's no porn. Maybe it's no porn and no hookups. Draw it where you like, and keep reading.
 
-Here's my bet. By the last page, you'll see you don't need any of these crutches. You'll find it's easier this way, and better. Even if you've never set foot in a church, you may catch yourself thinking, *Maybe that old book was onto something.* And I'm no saint myself.
+Here's my bet. By the last page, you'll see you don't need any of these crutches. You'll find it's easier this way, and better. Even if you've never set foot in a church, you may catch yourself thinking, *Maybe that old book was onto something.*
 
 Until then, two rules.
 
 **First, don't try to quit.** Make no vows. Start no streaks. Don't cut down. You've done all that before, and here you are. You'll quit once, for good, when you see he has nothing you want. So call off the war.
 
-You don't have to fight him while you read. When he bangs and you go up, go up with your eyes open. Watch yourself trot up the stairs with his plate, and don't call it a reward. You're waiting on a sulking little freeloader who eats and never pays. And listen for the sentence that sent you up. Whose voice was that?
+You don't have to fight him while you read. When he bangs and you go up, go up with your eyes open. Watch yourself trot up the stairs with his plate, and don't call it a reward. Every plate still makes him fatter. You're serving a sulking little freeloader who eats and never pays. And listen for the sentence that sent you up. Whose voice was that?
 
 ![](images/illustrations/intro-up-the-stairs-eyes-open.png){.illustration width=80%}
 
-That's not an order. One thing can't wait, though. Anything that hurts another person stops today. An affair. Paying for sex. Pushing a woman who's said no. Anything against the law.
+That's not an order. One thing can't wait, though, for the sake of the people on the other end. Anything that hurts another person, or breaks the law, stops today. An affair. Paying for sex. Pressuring a woman who hasn't said yes.
 
-If you're married, that covers every woman who isn't your wife: the flirting, the texts, the meeting up. And if she asks you about any of it, this book's advice is simple: don't lie to her.
+If you're married, this covers every woman who isn't your wife: the flirting, the texts, the meeting up. And if she asks you about any of it, this book's advice is simple: don't lie to her.
 
-Nobody's telling you to sin. If you want to stop tonight, nothing in this book holds you back. If you've already stopped, stay stopped. If you pray, keep praying. God isn't waiting for you to clean up first.
+And if you want to stop tonight, nothing in this book holds you back. If you've already stopped, stay stopped. If you pray, keep praying, and ask for clear eyes. The Bible says Christ died for people while they were still sinners. So by the Bible's own word, God isn't waiting for you to clean up first. And whatever you believe, a man who waits to be clean before he asks for help never asks.
 
-**Second, don't skip chapters.** Read them in order. Each chapter catches one lie. Skip one, and that lie is still talking when you reach the end.
+**Second, don't skip chapters.** Read them in order. Each chapter catches one lie. Skip a chapter, and that lie is still talking when you reach the end.
 
 ## Two in the morning {-}
 
