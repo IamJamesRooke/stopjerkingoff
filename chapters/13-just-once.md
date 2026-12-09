@@ -2,6 +2,8 @@
 
 *Just once. Then he'll leave me alone.*
 
+First the Liar sold you the counter: "Day forty-seven. Don't break the streak." Then he sold you the leash: "Saturdays only." Both left you counting, with a pest banging over your head. So now he offers the deal that sounds like peace.
+
 A woman has a pursuer who won't stop calling. She ignores thirty messages. Then, worn out, she calls him back, only to tell him to leave her alone.
 
 She thinks she's ended it. Now listen to what he hears.

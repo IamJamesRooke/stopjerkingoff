@@ -2,6 +2,8 @@
 
 *It can't be that simple.*
 
+The Liar said, "Nobody can ever know," and you found the bolt was on your side of the door. He said, "Not this week," and you saw that week never comes. He said, "You're the hard case," and you saw there's no such thing. So he flips his story and tells you it can't be that simple.
+
 It is. The whole method is two instructions.
 
 ![](images/illustrations/liar-says-cant-be-that-simple.png){.illustration width=80%}

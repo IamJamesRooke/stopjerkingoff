@@ -2,6 +2,8 @@
 
 *It's only in my head. No screen, no porn, so it's fine.*
 
+Watch the pest move. You saw through the screen, so he took his blanket to the hand, and the Liar called that natural. You saw through the hand, so he moved down the hall to the scroll, and the Liar called it only looking. You've seen through the scroll too. So he moves into the one room with no screen in it at all.
+
 Two different things happen in a man's head, and this chapter is about only one of them.
 
 The first is a thought that arrives. A woman crosses the street. A face from work comes to mind at the sink. You didn't send for it. It's no sin and no failure, and nothing here is against it. Nobody can police his own head, and this book won't ask you to.

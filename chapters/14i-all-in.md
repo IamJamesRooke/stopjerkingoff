@@ -2,6 +2,8 @@
 
 *So all you've left me is a list of things I can't have.*
 
+He told the single man, "Nobody goes years on nothing." He told the married man, "She never wants me." He told the man with a ring in mind, "Nobody buys a car without a test drive." You've watched each of those go up in smoke. This is what he has left.
+
 This room is short, and it's for every man who heard the line and started counting what he'd lose. Single, engaged, married, divorced, widowed: the Liar reads you all the same list.
 
 ![](images/illustrations/liar-says-list-of-cant-haves.png){.illustration width=80%}

@@ -2,6 +2,8 @@
 
 *I'd be giving up the one thing that's mine. I'll miss it.*
 
+The Liar said it costs you nothing, and you read the bill. He said it's only ten minutes, and the clock said otherwise. He said it lives in a box and touches nothing else. He said half of you loves it. None of that holds up anymore. So he stops arguing and starts to grieve, as if you were burying a friend.
+
 ## The itch and the cream {-}
 
 Say you get an itchy patch on the back of your hand. A friend hands you a little tube of cream. You rub some in, and the itch stops at once. Marvelous.

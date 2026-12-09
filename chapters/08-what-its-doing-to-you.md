@@ -2,7 +2,7 @@
 
 # It Costs Me Nothing {#it-costs-me-nothing}
 
-The lie here is short: "So far, so good. It costs me nothing."
+Lately the Liar has been picking his hours. After a bad day he said, "It takes the edge off." At bedtime he said, "I can't sleep without it." On the lonely nights he said, "It feels like somebody's there." Each time, it was only the pest wanting his plate. So now he tries a short one: "So far, so good. It costs me nothing."
 
 This part of the book isn't here to scare you. It's a receipt, for something that gave you nothing.
 
