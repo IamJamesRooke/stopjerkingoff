@@ -24,8 +24,13 @@ V = str(int(time.time()))
 TITLE = "The Liar and the Little Monster"
 e = lambda s: html.escape(s, quote=True)
 
-for name in ("app.css", "app.js", "sw.js", "manifest.webmanifest"):
+for name in ("app.css", "app.js", "sw.js", "manifest.webmanifest", "3am.html"):  # 3am.html is a page of its own
     shutil.copy(root / "site" / name, book / name)
+
+_sm = book / "sitemap.xml"
+if _sm.exists() and "3am.html" not in _sm.read_text(encoding="utf-8"):
+    _sm.write_text(_sm.read_text(encoding="utf-8").replace(
+        "</urlset>", "  <url><loc>https://nomoremonster.com/3am.html</loc></url>\n</urlset>"), encoding="utf-8")
 
 # ---- the chapter list, read once from the Introduction's gitbook sidebar ----
 intro = (book / "introduction.html").read_text(encoding="utf-8")
@@ -138,6 +143,7 @@ def page(head, body, current, prev, nxt, is_home):
 <ul class="drawer-links">
 <li><a href="the-liar-and-the-little-monster.pdf?v={V}">Download the PDF</a></li>
 <li><a href="the-liar-and-the-little-monster.epub?v={V}">Download the EPUB (e-readers)</a></li>
+<li><a href="3am.html">The 3 AM page: for the worst hour</a></li>
 <li><a href="faq.html">Common questions</a></li>
 <li><a href="for-pastors.html">For pastors and priests</a></li>
 <li><a href="about.html">About the book and contact</a></li>
