@@ -2,6 +2,8 @@
 
 # Stolen Water {#stolen-water}
 
+The Liar told you it's only an appetite, and a man has to eat. He told you, "It feels good," and "This beats the real thing." You can hear how thin those are now. So he changes his tune.
+
 You've heard it in your head: "I'm doing nothing wrong." It sounds like you. It's the Liar, out under the window, throwing his voice.
 
 A locked door proves nothing. A man locks the bathroom door to take a shower. That's privacy, and there's no thrill in it.

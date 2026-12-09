@@ -2,6 +2,8 @@
 
 *I'm only watching. Nobody gets hurt.*
 
+The Liar told you, "I'm doing nothing wrong," and you felt the little rush of the hiding. He told you, "I'll only go this far," and you watched the line creep. He told you, "It's my own choice," and you met the people who wrote the menu. So now he makes it small and harmless. Only watching.
+
 Maybe porn was never your habit. Then read this chapter for a man you know.
 
 ![](images/illustrations/one-way-mirror-the-booth.png){.illustration width=80%}

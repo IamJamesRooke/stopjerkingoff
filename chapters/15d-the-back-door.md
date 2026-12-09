@@ -2,6 +2,8 @@
 
 *Fine. No porn. But the hand on its own is natural.*
 
+Look how he got here. The Liar told you, "Nobody gets hurt." He told you, "It isn't cheating." He told you, "She knows my name." You've looked behind every one, and nothing was there. So he gives up the screen without a fight and hands you this instead.
+
 Many men have stood here. He quits the screen, and he's pleased with himself. He keeps the hand. He locked the front door and slipped out the back.
 
 A man says it like this. "I'm jerking off, but at least I'm not watching porn."

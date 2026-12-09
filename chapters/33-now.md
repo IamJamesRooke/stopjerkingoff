@@ -2,6 +2,8 @@
 
 *How will I manage a whole lifetime?*
 
+He's said plenty from the yard since your No. "One now and then won't hurt." "That was my own thought." "I'd better check it still works." "I've ruined it now, so I may as well." You let every one of them ring. So he saves his biggest for last, and asks it like an honest question. How will I manage a whole lifetime?
+
 Nobody can. Nobody has to.
 
 ## Today is the only day you've got {-}

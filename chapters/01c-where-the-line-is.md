@@ -4,7 +4,7 @@
 
 *A grown man draws his own line.*
 
-He does. You've walked the whole hall now, and looked into every room. So look at the line you drew yourself.
+He does. You've walked the whole hall now, and looked into every room. The pest went from the screen to the hand, from the hand to the scroll, and from the scroll to the film in your head. Then he went out the door, after real women, and into a stranger's bed. In every room the Liar had a new line ready, and in every room you saw what was really there. So look at the line you drew yourself.
 
 When did you last redraw it? Not on a calm Sunday morning with a cup of coffee. You drew it at eleven at night, with the phone in your hand. The Little Monster was banging, and the Liar read you the new rule from the yard. It sounded like good sense.
 

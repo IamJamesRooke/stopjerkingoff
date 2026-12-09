@@ -54,4 +54,19 @@ The joke isn't on the men. Every one of them is trying. It's on the idea that th
 
 You're smiling because you can see what those men can't. Nobody needs courage, a counter or a monthly challenge to keep from drinking bleach. A man only has to look at what's in the glass. After that, not drinking it isn't an achievement. It's just what any man does once he's seen it.
 
+So look in the glass one last time. Here's what the Liar poured for you, line by line, and what was really in it.
+
+- *"It feels good."* For a few seconds. Then no benefit at all.
+- *"I'm only watching."* A real woman was on the other side, and she may never have chosen to be.
+- *"The hand is natural."* It needs a woman in your head, and she never agreed.
+- *"It takes the edge off."* The trouble from the day was still there when you came back down.
+- *"It costs me nothing."* You read the bill.
+- *"Saturdays only."* A pest on a leash is still a pest you feed.
+- *"Just once."* Just once does not exist.
+- *"It's only in my head."* You sat down and ran that film on purpose.
+- *"She's real."* Real, and used for a hit.
+- *"Nobody can ever know."* The bolt was always on your side of the door.
+
+Every one was the Liar, in your own voice. And every one is empty.
+
 That's all your No is. You look, and you say out loud what you see.
