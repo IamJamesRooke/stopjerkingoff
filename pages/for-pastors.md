@@ -6,12 +6,12 @@ You get handed a lot of books. Here is this one in five minutes: what it teaches
 
 A short book for men caught in lust. Porn and masturbation, yes, but also the dating apps, the second look, the late-night texting and the hookups. It comes in short chapters and takes about four hours to read. Men can read it on this site with no account and no ads, or download the [PDF](the-liar-and-the-little-monster.pdf) or the [EPUB](the-liar-and-the-little-monster.epub). It names the habit plainly, but it contains nothing explicit.
 
-The web address is blunt because that's what a man types into a search box at two in the morning. The book's own title, *The Liar and the Little Monster*, is one you can say from the pulpit.
+The title, *The Liar and the Little Monster*, is one you can say from the pulpit. The address, nomoremonster.com, is one you can print in the bulletin.
 
 ## What it teaches {-}
 
 - **Lust lies.** The habit gives a man nothing. It only scratches an itch that it made in the first place.
-- **Two pictures carry the book.** The Little Monster is the itch, a whiny pest in the back room that bangs to be fed. The Liar is the devil, who talks the man into feeding him. Jesus called the devil "a liar, and the father of it" in John 8:44, and the book takes that line at its word.
+- **Two pictures carry the book.** The Little Monster is the itch, a whiny pest in the back room that bangs to be fed. The Liar is the devil, who talks the man into feeding him. Jesus called the devil "a liar, and the father of lies" in John 8:44, and the book takes that line at its word.
 - **Seeing beats straining.** The method comes from Allen Carr's *Easy Way to Stop Smoking*, a 1985 book that helped millions of smokers quit by taking away the desire instead of fighting it. It came here by way of EasyPeasy, a free book about quitting porn. A man who sees that the habit gives him nothing doesn't need to white-knuckle it.
 - **No shame.** Your men are already experts in shame, and shame sends them back to the habit. The book leads with hope.
 - **Don't leave the house empty.** Jesus told of a man freed from an evil spirit whose house was left "empty, swept, and put in order," and the spirit came back with seven worse (Matthew 12:43-45). The book uses that story as a picture: kicking lust out isn't enough. The house has to be filled with God, a wife and real friends.
