@@ -38,14 +38,6 @@ def believed_the_chatter():
     d.save(OUT)
 
 @fix
-def egg_you_are_that_bird():
-    d=D("egg-you-are-that-bird")
-    d.rep(16,T_(74,338,"brr",fill="#2F6BFF"))
-    d.rep(17,T_(230,422,"the plaster egg")).rep(18,T_(64,422,"her own"))
-    d.rep(43,T_(450,422,"the screen")).rep(44,T_(600,422,"real life")).rep(45,T_(626,240,"hi?"))
-    d.save(OUT)
-
-@fix
 def feels_good_quiet_machine():
     d=D("feels-good-quiet-machine")
     d.a(2,font_size=T,y="152").a(3,font_size=T,y="184")

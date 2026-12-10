@@ -248,15 +248,21 @@ def chase_the_tally(OUT):
 
 @d2
 def look_first_and_second(OUT):
+    # The first look and the second: a grown woman walks past in a store; one man notices and moves on, the other twists to stare
     s=floor(head(W,H,"#FFE0B5"))
     s+='<line x1="340" y1="40" x2="340" y2="410" stroke-width="3" stroke-dasharray="10 8"/>'
     def cart(x): return f'<path d="M{x},300 L{x+80},300 L{x+70},350 L{x+10},350 Z" fill="none" stroke-width="4"/><circle cx="{x+16}" cy="364" r="8" fill="#141414"/><circle cx="{x+64}" cy="364" r="8" fill="#141414"/><path d="M{x+80},300 l14,-20" stroke-width="4"/>'
-    s+=man(100,180,"flat","#2F6BFF")+legs(100,332,12)+cart(130)+scaled(woman(0,0,"#7FD8BE",face="flat")+legs(0,152,10),270,200,0.62)
-    s+='<path d="M210,170 l40,0" stroke-width="3"/>'
-    s+=f'<g transform="rotate(24 440 330)">{man(440,180,"blank","#2F6BFF")}</g>'+legs(450,332,12)+cart(360)
-    s+=scaled(woman(0,0,"#7FD8BE",face="flat",back=True)+legs(0,152,10),600,240,0.5)
-    s+='<path d="M480,150 q50,-30 96,30" fill="none" stroke-width="3" stroke-dasharray="6 6"/>'
-    save(OUT,"look-first-and-second",s)
+    def bag(back=False):
+        # a shoulder bag on a strap: she is a grown woman out shopping
+        x0=34 if back else -52
+        return f'<path d="M{-12 if back else 12},40 L{48 if back else -34},120" stroke-width="4"/><rect x="{x0}" y="114" width="34" height="28" rx="6" fill="#FF5A5F"/>'
+    def her(back=False): return woman(0,0,"#7FD8BE",face="flat",back=back)+legs(0,152,10)+bag(back)
+    s+=man(100,180,"flat","#2F6BFF")+legs(100,332,12)+cart(122)+scaled(her(),278,190,0.92)
+    s+='<path d="M150,150 l50,0" stroke-width="3"/>'
+    s+=f'<g transform="rotate(24 440 330)">{man(440,180,"blank","#2F6BFF")}</g>'+legs(450,332,12)+cart(352)
+    s+=scaled(her(True),594,190,0.92)
+    s+='<path d="M480,140 q46,-40 80,6" fill="none" stroke-width="3" stroke-dasharray="6 6"/>'
+    save(OUT,"look-second-glance",s)
 
 @d2
 def parents_ten_minute_car_ride(OUT):

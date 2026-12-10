@@ -59,7 +59,7 @@ The second look is one you do. You turn your head. You find a reason to walk dow
 
 **The first look happens to you. The second one you do.**
 
-![](images/illustrations/look-first-and-second.png){.illustration width=80%}
+![](images/illustrations/look-second-glance.png){.illustration width=80%}
 
 A man who works among women all day doesn't have to study the floor. He sees them, and he gets on with what he came to do.
 
