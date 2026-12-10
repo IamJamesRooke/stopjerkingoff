@@ -2949,18 +2949,20 @@ def batch36(OUT):
     s+='<g transform="rotate(-25 200 180)"><ellipse cx="200" cy="180" rx="26" ry="18" fill="#FF7A59"/><circle cx="222" cy="166" r="12" fill="#FF7A59"/><path d="M233,164 L246,168 L233,172 Z" fill="#FFD23F" stroke-width="3"/>'+dot(224,163,2.6)+'</g>'
     s+='<ellipse cx="70" cy="372" rx="36" ry="10" fill="#C9A26B"/>'
     for x in (58,82): s+=f'<ellipse cx="{x}" cy="364" rx="9" ry="12" fill="#BFE3FF"/>'
-    s+=T(70,336,"brr",16,"#2F6BFF")
-    s+=T(190,410,"the plaster egg",18)+T(70,410,"her own",15)
-    # right: man hunched on stool over a huge glowing phone
-    s+='<rect x="430" y="150" width="70" height="120" rx="10" fill="#141414"/><rect x="438" y="160" width="54" height="100" rx="4" fill="#FFF36B" stroke-width="3"/>'
+    s+=T(74,338,"brr",27,"#2F6BFF")
+    s+=T(230,422,"the plaster egg",27)+T(64,422,"her own",27)
+    # right: a man glued to a glowing phone; a grown woman, as tall as he is, says hi beside him
+    s+='<rect x="388" y="160" width="60" height="104" rx="10" fill="#141414"/><rect x="395" y="169" width="46" height="86" rx="4" fill="#FFF36B" stroke-width="3"/>'
     for i in range(10):
-        a=i*math.pi/5; s+=f'<line x1="{465+70*math.cos(a):.0f}" y1="{210+70*math.sin(a):.0f}" x2="{465+86*math.cos(a):.0f}" y2="{210+86*math.sin(a):.0f}" stroke="#FFB800" stroke-width="5"/>'
-    s+=heart(465,215,0.9)+'<path d="M446,176 l6,6 m0,-6 l-6,6 M484,240 l6,6 m0,-6 l-6,6" stroke="#FF5FA2" stroke-width="3"/>'
-    s+=man(560,200,"blank","#7B4FD6").replace('r="34"','r="28"')+'<path d="M556,352 L540,380"/><path d="M572,352 L590,380"/><path d="M546,236 L500,230"/><path d="M570,236 L504,250"/>'
-    s+='<g transform="translate(622,282) scale(0.55)">'+woman(0,0,"#FFD23F","#3B2A1A","flat")+'<path d="M-20,162 L-24,180 M20,162 L24,180"/></g>'
-    s+=T(465,410,"the screen",18)+T(610,410,"real life",15)
-    s+=T(622,250,"hi?",16)
-    s+=TAIL; open(OUT+"egg-you-are-that-bird.svg","w").write(s)
+        a=i*math.pi/5; s+=f'<line x1="{418+54*math.cos(a):.0f}" y1="{212+54*math.sin(a):.0f}" x2="{418+68*math.cos(a):.0f}" y2="{212+68*math.sin(a):.0f}" stroke="#FFB800" stroke-width="5"/>'
+    s+=heart(418,215,0.75)+'<path d="M402,182 l6,6 m0,-6 l-6,6 M432,238 l6,6 m0,-6 l-6,6" stroke="#FF5FA2" stroke-width="3"/>'
+    s+=man(505,200,"blank","#7B4FD6").replace('r="34"','r="28"')+'<path d="M501,352 L485,380"/><path d="M517,352 L535,380"/><path d="M491,236 L448,226"/><path d="M515,236 L452,246"/>'
+    s+='<g transform="translate(598,212) scale(0.8)">'+woman(0,0,"#FFD23F","#3B2A1A","flat")
+    s+='<path d="M-20,162 L-24,210 M20,162 L24,210"/><path d="M-30,212 L-18,212 M18,212 L30,212" stroke-width="6"/>'
+    s+='<path d="M12,40 L-34,120" stroke-width="4"/><rect x="-52" y="114" width="34" height="28" rx="6" fill="#FF5A5F"/></g>'
+    s+=T(424,422,"the screen",27)+T(592,422,"real life",27)
+    s+=T(598,166,"hi?",27)
+    s+=TAIL; open(OUT+"egg-bird-and-real-woman.svg","w").write(s)
 
     # 2. Take two hundred: ring light, photographer, editing sliders
     s=head(W,H,"#FF8FB1")

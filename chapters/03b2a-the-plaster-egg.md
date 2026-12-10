@@ -22,7 +22,7 @@ You see a hundred women in ten minutes, each one new, and not one of them can tu
 
 Nothing in your wiring was built for that. That's the plaster egg: bigger, brighter and bolder than anything real. Out in the yard, the Liar points at it: "See? This beats the real thing."
 
-![](images/illustrations/egg-you-are-that-bird.png){.illustration width=80%}
+![](images/illustrations/egg-bird-and-real-woman.png){.illustration width=80%}
 
 ## Hours for one picture {-}
 
