@@ -22,11 +22,13 @@ Maybe your story is milder. Good. This isn't a picture of you. It's the far end 
 
 What was I really buying? A way to go numb. Lust was my sedative, and it wasn't my only one. Take one ordinary evening.
 
-A man comes home tired and pours a drink to take the edge off. He eats a whole pack of cookies. He kills three hours on a video game, or lets the next episode start on its own. He bets fifty dollars on a team he doesn't care about. He scrolls in bed for an hour. He finishes on a porn site.
+A man comes home tired and pours a drink to take the edge off. He smokes a joint on the back porch. He eats a whole pack of cookies. He kills three hours on a video game, or lets the next episode start on its own. He bets fifty dollars on a team he doesn't care about. He scrolls in bed for an hour. He finishes on a porn site.
+
+Another man takes a pill that isn't his, or something harder. Different labels, one job. Drink, weed, pills, sugar, games, shows, bets, the phone, porn: every one is a sedative.
 
 ![](images/illustrations/who-the-ordinary-evening.png){.illustration width=80%}
 
-Every one of those is sold as taking the edge off. But that edge is what gets a man up to fix what's wrong. Dull it every night, and nothing gets fixed. The Liar loves a numb man. A numb man never looks out the window.
+Each one is sold as taking the edge off. But that edge is what gets a man up to fix what's wrong. Dull it every night, and nothing gets fixed. The Liar loves a numb man. A numb man never looks out the window.
 
 ## One drug {-}
 
