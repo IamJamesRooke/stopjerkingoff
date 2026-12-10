@@ -34,7 +34,7 @@ Each one is sold as taking the edge off. But that edge is what gets a man up to 
 
 I wanted to be free of one drug on that list, the one that had cost me the most. Lust.
 
-Willpower failed me for years. Then a free book that works the way this one does kept me off porn for almost a year, and I went back. That book stopped at porn, and the pest has more rooms in the house than that one. So I made this one, for one reader. Me. The method is borrowed, and the debt is paid by name at the back of the book.
+Willpower failed me for years. Then a free online book called [*EasyPeasy*](https://easypeasymethod.org/) kept me off porn for almost a year, and I went back. EasyPeasy took its method from [Allen Carr](https://www.allencarr.com/), an Englishman who taught smokers to quit without a fight, in a book called *The Easy Way to Stop Smoking*. This book takes the same method, and the Little Monster too. But EasyPeasy stopped at porn, and the pest has more rooms in the house than that one. So I made this one, for one reader. Me.
 
 Don't take my record as the proof. I gave the habit every chance to pay me back, for decades, and it never did. That proves nothing about you. Your own nights have to do that. But if the habit paid anything, a man with my record would've been paid by now.
 
