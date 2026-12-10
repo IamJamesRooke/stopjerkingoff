@@ -20,11 +20,11 @@ Maybe your story is milder. Good. This isn't a picture of you. It's the far end 
 
 ## Men are sedated {-}
 
-What was I really buying? A way to go numb. Lust was my sedative. Other men reach for other ones. Take one ordinary evening in another man's house.
+What was I really buying? A way to go numb. Lust was my sedative of choice. Every man has his own. Take one ordinary evening in another man's house.
 
-A man comes home tired and pours a drink to take the edge off. He smokes a joint on the back porch. He eats a whole pack of cookies. He kills three hours on a video game, or lets the next episode start on its own. He bets fifty dollars on a team he doesn't care about. He scrolls in bed for an hour. He finishes on a porn site.
+A man comes home tired and pours a drink to take the edge off. He smokes a joint on the back porch. He eats a whole pack of cookies. He kills three hours on a video game, or lets the next episode start on its own. He bets fifty dollars on a team he doesn't care about. He watches political news until he's furious at the other side, because outrage feels like being right. He scrolls in bed for an hour. He finishes on a porn site.
 
-Another man takes a pill that isn't his, or something harder. Different labels, one job. Drink, weed, pills, sugar, games, shows, bets, the phone, porn: every one is a sedative.
+Another man takes a pill that isn't his, or something harder. Different labels, one job. Drink, weed, pills, sugar, games, shows, bets, outrage, the phone, porn: every one is a sedative.
 
 ![](images/illustrations/who-the-ordinary-evening.png){.illustration width=80%}
 
