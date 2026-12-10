@@ -14,7 +14,7 @@ After that came the dating apps. I'd fix on one woman and check my phone for her
 
 ![](images/illustrations/who-thirteen-ways-to-be-anxious.png){.illustration width=80%}
 
-In the end I paid for sex. The Liar called it an honest deal. It wasn't. She was a person, I was renting her, and I didn't even enjoy it.
+In the end I paid for sex. It wasn't that no woman would have me. Dating was such a hassle that the juice wasn't worth the squeeze. It ate my time and my money. The Liar did the math for me: paying was cheaper. He called it an honest deal. It wasn't. She was a person, I was renting her, and I didn't even enjoy it.
 
 Maybe your story is milder. Good. This isn't a picture of you. It's the far end of the road you're on.
 
@@ -22,7 +22,7 @@ Maybe your story is milder. Good. This isn't a picture of you. It's the far end 
 
 What was I really buying? A way to go numb. Lust was my sedative, and it wasn't my only one. Take one ordinary evening.
 
-A man comes home tired and pours a drink to take the edge off. He eats a whole pack of cookies. He scrolls in bed for an hour. He finishes on a porn site.
+A man comes home tired and pours a drink to take the edge off. He eats a whole pack of cookies. He kills three hours on a video game, or lets the next episode start on its own. He bets fifty dollars on a team he doesn't care about. He scrolls in bed for an hour. He finishes on a porn site.
 
 ![](images/illustrations/who-the-ordinary-evening.png){.illustration width=80%}
 
