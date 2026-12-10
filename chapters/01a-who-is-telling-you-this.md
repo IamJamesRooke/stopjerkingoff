@@ -20,7 +20,7 @@ Maybe your story is milder. Good. This isn't a picture of you. It's the far end 
 
 ## Men are sedated {-}
 
-What was I really buying? A way to go numb. Lust was my sedative, and it wasn't my only one. Take one ordinary evening.
+What was I really buying? A way to go numb. Lust was my sedative. Other men reach for other ones. Take one ordinary evening in another man's house.
 
 A man comes home tired and pours a drink to take the edge off. He smokes a joint on the back porch. He eats a whole pack of cookies. He kills three hours on a video game, or lets the next episode start on its own. He bets fifty dollars on a team he doesn't care about. He scrolls in bed for an hour. He finishes on a porn site.
 
