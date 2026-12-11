@@ -54,7 +54,9 @@ That ache is real, and her no is still hers to give. Look at what the screen doe
 
 ![](images/illustrations/cheating-two-backs-cold-bed.png){.illustration width=80%}
 
-The screen never warmed a marriage. It only makes a cold one easier to live in.
+And every trip upstairs gets charged to her. *She made me do this.* She didn't. Men with warm beds carry plates up the same stairs. But a man who says it every night has a long bill against his wife, and she can feel a bill she's never seen.
+
+The Bible makes no exception for a cold bed. Jesus put the wrong in the lustful look itself, and a lonely husband's look is no different. The plain reason agrees. The screen never warmed a marriage. It only makes a cold one easier to live in.
 
 ## Without the lie {-}
 

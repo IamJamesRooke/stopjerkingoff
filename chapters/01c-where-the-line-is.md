@@ -47,7 +47,7 @@ Most of the line you've drawn already. The screen, the hand, the film, the stran
 
 That leaves the hardest room: a willing woman, maybe one you love. Her yes matters. Without it, it's a crime. And nobody here calls a night with a woman you love a hit. The book still puts its line on the far side of a promise, for three plain reasons.
 
-**The first is what your body says.** With the whole of his body a man says, *all of me, to you.* With no promise under it, he says all of that and keeps the door open behind him. She knows he can leave cheaply, and he knows she can. So each holds something back, and watches.
+**The first is what your body says.** With the whole of his body a man says, *all of me, to you.* With no promise under it, he says all of that and keeps the door open behind him. She knows he can leave cheaply, and he knows she can. So each holds something back, and watches. An engagement doesn't change that. It can still be ended with a phone call.
 
 **The second is what the night can start.** A child can come of any bed, careful or not. A child needs his father for twenty years. The promise is what's already standing there when he arrives.
 
@@ -56,6 +56,8 @@ That leaves the hardest room: a willing woman, maybe one you love. Her yes matte
 **The third is what it makes of you.** A man is always practicing something. In a bed with no promise, he practices giving a woman everything except his word. Do that for ten years, and a man with a way out is who you are.
 
 It also clouds the biggest choice you'll make. Once you're in her bed, it's hard to see her clearly, and hard to leave if she's the wrong one. Men drift into two years, or into a wedding, that they never chose. A man who waits chooses with a clear head.
+
+*Nobody buys a car without a test drive,* says the Liar. She isn't a car. And a first night tells you mostly about nerves. Year ten depends on whether two people can talk about hard things in daylight.
 
 This is where the plain case is thinnest, and you should know it. Some of those nights felt fine, and no sum can prove a loving couple wrong. You may weigh these reasons and come out somewhere else. If you do, decide it in daylight, and not at eleven at night with the pest banging.
 
@@ -71,7 +73,7 @@ Now put the same four questions to this line. Inside the promise, nobody has to 
 
 None of this is against desire. Noticing a beautiful woman isn't lust. Wanting a wife isn't lust, and wanting your own wife certainly isn't. Desire is strong on purpose, strong enough to pull a man out of his father's house and into a promise.
 
-Lust is desire with the promise taken out. It wants the pleasure without the person. A ring doesn't cure it, either. Inside a marriage, sex is still a gift or the old using.
+Lust is desire with the promise taken out. It wants the pleasure without the person. A ring doesn't cure it, either. Husbands carry plates up the same stairs.
 
 ## Two lines for the man who reads his Bible {-}
 
@@ -89,4 +91,4 @@ If you've spent years on the other side of this line, so have a great many men. 
 
 Nobody crosses a line like this by force. A man walks away from the other side when he sees nothing there worth having. Fists won't get you there. Seeing will.
 
-The next few rooms belong to those men, one man at a time. One of them is you. Read the others for the men you know.
+The next room belongs to the men with no wife beside them, one man at a time. One of them may be you. Read the others for the men you know.

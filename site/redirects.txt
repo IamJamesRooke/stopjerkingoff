@@ -17,7 +17,7 @@ why-pay-them.html the-dirty-house.html
 can-you-be-trusted.html both-sides-of-the-rope.html
 two-wills.html the-counter.html
 # (2026-12-01: chapter again) the-first-touch.html just-once.html
-no-woman-will-wait.html but-im-going-to-marry-her.html
+no-woman-will-wait.html where-the-line-is.html
 will-i-miss-it.html timing.html
 avoid-false-incentives.html the-counter.html
 substitutes.html will-it-be-harder-for-me.html
@@ -56,9 +56,9 @@ taking-thoughts-captive.html only-in-my-head.html
 the-man-led-by-a-woman.html the-chase.html
 the-hookup.html shes-real.html
 the-collector-and-the-customer.html shes-real.html
-the-test-drive.html but-im-going-to-marry-her.html
-if-you-never-marry.html she-never-wants-me.html
-the-world-it-made.html she-never-wants-me.html
+the-test-drive.html where-the-line-is.html
+if-you-never-marry.html nobody-goes-years-on-nothing.html
+the-world-it-made.html nobody-goes-years-on-nothing.html
 the-rigged-game.html all-in.html
 the-safe-road.html all-in.html
 can-i-compartmentalise.html a-city-without-walls.html
@@ -74,4 +74,7 @@ isnt-it-marvelous.html the-first-weeks.html
 # 2026-12-08 compute run (group S): Every Man in the Trap was folded into A Scroll Isn't Porn.
 types-of-user.html fantasy-and-the-thought-life.html
 # 2026-12-08 round 3: The Screen Is My Share was merged into She Never Wants Me.
-the-screen-is-my-share.html she-never-wants-me.html
+the-screen-is-my-share.html nobody-goes-years-on-nothing.html
+# 2026-12-11: partner chapters cut; the lies they answered live here now.
+she-never-wants-me.html it-isnt-cheating.html
+but-im-going-to-marry-her.html where-the-line-is.html
