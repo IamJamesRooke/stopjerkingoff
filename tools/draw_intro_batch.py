@@ -1,4 +1,4 @@
-# Drawings for the opening chapters after James's 2026-12-04 notes (The Button, The Easy Method, Who Is Telling You This, The Empty House).
+# Drawings for the opening chapters after the 2026-12-04 notes (The Button, The Easy Method, Who Is Telling You This, The Empty House).
 # Uses the slob Liar and the Little Monster from tools/draw_devil_v3.py.
 # Usage: python3 tools/draw_intro_batch.py images/illustrations/
 import sys, os

@@ -1,5 +1,4 @@
 bookdown::gitbook:
-  css: style.css
   pandoc_args: ["--strip-comments"]
   config:
     toc:

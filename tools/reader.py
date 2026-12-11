@@ -3,9 +3,10 @@
 
 - "Chapter N of T · about X min" under each chapter title.
 - A big "Next chapter" card at the end of each chapter.
-- A one-screen homepage: cover, a few facts, "Start reading". No tagline (James, 2026-11-21).
-- Loads site/reader.js, which remembers the last chapter read (on the device only)
-  and offers "Continue reading", and draws a thin progress bar.
+- A one-screen homepage: cover, a few facts, "Start reading".
+
+tools/reskin.py, which runs last, keeps the meta line, the card and the homepage
+hero and wraps them in the site's own skin (site/app.js saves the reader's place).
 """
 import html, json, math, re, sys, time, urllib.request
 from pathlib import Path
@@ -68,11 +69,6 @@ def next_card(p):
             f'<span class="next-title">{e(titles[nxt])}</span>'
             f'<span class="next-meta">about {minutes[nxt]} min &rarr;</span></a></nav>')
 
-SCRIPT = f'<script src="reader.js?v={VERSION}" defer></script>'
-
-def finish(s):
-    return s.replace("</head>", SCRIPT + "\n</head>", 1)
-
 for p in order:
   # the homepage is a copy of the Introduction, so it gets the same treatment
   for target in [p] + (["index.html"] if p == "introduction.html" and (book / "index.html").exists() else []):
@@ -85,7 +81,7 @@ for p in order:
     j = s.find("</section>", i)
     if i >= 0 and j > 0:
         s = s[:j] + next_card(p) + "\n" + s[j:]
-    (book / target).write_text(s if target == "index.html" else finish(s), encoding="utf-8")
+    (book / target).write_text(s, encoding="utf-8")
 
 # Reader count, baked in at build time. Phone browsers with tracker blocking (Brave,
 # Firefox, Safari content blockers) refuse GoatCounter's live counter, so without this
@@ -137,6 +133,6 @@ for name in ("index.html", "introduction.html"):
 '''
     # the title block becomes the hero; the h1 stays for search engines and screen readers
     s = re.sub(r'<div id="header">(.*?)</div>', lambda m: '<div id="header" class="sr-only">' + m.group(1) + "</div>\n" + hero, s, count=1, flags=re.S)
-    f.write_text(finish(s) if name == "index.html" else s, encoding="utf-8")
+    f.write_text(s, encoding="utf-8")
 
 print(f"Reading aids: {total} numbered chapters, about {hours:.1f} hours, {len(order)} pages")
