@@ -1,4 +1,4 @@
-# The Introduction's dragon (James 12-06): "what's imagined is a dragon, but when you peek inside, you see the pipsqueak".
+# The Introduction's dragon (2026-12-06): the imagined dragon, and the pipsqueak you find when you peek inside.
 # Left: outside the back-room door he IMAGINES a huge, angry, fire-breathing dragon. Right: he cracks the door and peeks:
 # the tiny tantrum toddler. Replaces the old intro-dragon-imagined-vs-pipsqueak (same file name).
 # Usage: python3 tools/draw_intro_dragon.py images/illustrations/

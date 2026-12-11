@@ -12,19 +12,19 @@ Thank you for helping make this book better. Every chapter is a plain Markdown f
 ## Where things are
 
 - The book: `chapters/`, one file per chapter. `editorial/BOOK-MAP.md` lists them in reading order. `00-introduction.md` is the Introduction.
-- Website-only pages (FAQ, About, "Why this book"): `pages/`.
+- Website-only pages (FAQ, About, "Why this book", "For pastors"): `pages/`.
 - The chapter order for the website, PDF and EPUB: `_bookdown.yml`. A new chapter has to be added to all three lists there.
 
 You don't need to build the book to suggest an edit. If you want to see your change rendered, the [README](README.md#build-it-yourself) explains how.
 
 ## How the book is written
 
-Please keep these in mind. A change that breaks them will be asked to change, however good the writing.
+The full rules are in [`CLAUDE.md`](CLAUDE.md) (written for AI editors, but they bind everyone). The short version: A change that breaks them will be asked to change, however good the writing.
 
 1. **It is read aloud.** An audiobook is made from this text, so every sentence must sound natural spoken. No ellipses, no "see above", no lists that only work on a page.
 2. **Plain words, short sentences.** Second person, warm and confident. Write for a tired man at midnight, not for a reviewer.
 3. **It should still read well in a hundred years.** No phone numbers, website addresses, trendy slang or "these days". A dated fact carries its year.
-4. **No invented facts.** Effects on the body are stated as experience and testimony, not as medical findings. No made-up studies, statistics or quotes. A quotation must be short, verbatim and sourced. Put the source in an HTML comment at the end of the chapter: `<!-- SOURCES: "quote" — link -->`.
+4. **No invented facts.** Effects on the body are stated as experience and testimony, not as medical findings. No made-up studies, statistics or quotes. A quotation must be short, verbatim and sourced. Give the source (exact words and link) in the pull request; the editors file it in `research/`.
 5. **Name people only when it adds something:** a vivid line, needed authority or a real testimony. Forum users stay anonymous ("a man on a recovery forum").
 6. **The method's core lines stay.** Read to the end before stopping; no cutting down; no substitutes; no willpower campaign; "just once" does not exist. Edits that soften these will not be merged.
 7. **Faith is the foundation, not a gate.** Bible quotations use the World English Bible. The book must work for a reader who doesn't believe.

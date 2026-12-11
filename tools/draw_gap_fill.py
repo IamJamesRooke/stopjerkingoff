@@ -1,5 +1,4 @@
-# Drawings for the longest imageless stretches left in the book (James 12-06: "too much text = usually time to insert
-# another image -- images are cheap"). No words except the sleep z's.
+# Drawings for the longest imageless stretches left in the book (2026-12-06). No words except the sleep z's.
 # Usage: python3 tools/draw_gap_fill.py images/illustrations/ [names...]
 import sys, os, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

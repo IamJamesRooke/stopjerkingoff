@@ -1,4 +1,4 @@
-# Five drawings to break up the long stretches of the Introduction (James 12-09: "a lot of walls of text").
+# Five drawings to break up the long stretches of the Introduction (2026-12-09).
 # 1. intro-two-am-phone: the man in bed at two in the morning, phone glowing over his blank face.
 # 2. intro-fed-and-quiet: upstairs the pest snores beside an empty plate; downstairs the man sags in the silence.
 # 3. intro-sleep-then-and-now: a boy asleep with no help; the grown man awake while the pest bangs on the ceiling.

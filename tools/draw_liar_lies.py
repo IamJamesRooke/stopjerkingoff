@@ -1,5 +1,5 @@
-# The Liar saying each chapter's lie, for the back half of the book (James 12-06: "keep reminding the reader that the Liar
-# is always there, he is the one telling the lies"). He stays outside the house; the lie is in the reader's own words.
+# The Liar saying each chapter's lie, for the back half of the book (2026-12-06): the Liar is always
+# there, and he is the one telling the lies. He stays outside the house; the lie is in the reader's own words.
 # Usage: python3 tools/draw_liar_lies.py images/illustrations/ [names...]
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

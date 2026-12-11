@@ -18,7 +18,7 @@ The text is open. Suggestions, corrections and pull requests are welcome: see **
 | `site/`, `tools/reskin.py` | Website design and scripts (contents, reading settings, visitor count, feedback box). |
 | `preamble.tex`, `tools/dropcap.lua` | The print design of the PDF (5.5 × 8.5 in trade paperback). |
 | `epub.css`, `epub-metadata.xml`, `tools/epub.lua` | The EPUB design and metadata. |
-| `tools/seo.py` | Adds search and sharing metadata, the sitemap and `llms.txt` to the built website. |
+| `tools/` | Build steps run by `build.sh` (`seo.py`, `reader.py`, `redirects.py`, `webperf.py`, `cards.py`, `reskin.py`), the pandoc filters (`*.lua`), the checker (`check.py`), the narrator's script (`audio_script.py`), the book map (`book_map.py`) and the drawing scripts (`draw_*.py`). |
 | `images/` | Cover, logo, share image and the drawings (`images/illustrations/`). |
 | `editorial/` | The voice rules and the book map (every chapter, in order). |
 | `CLAUDE.md` | The rules for anyone, human or AI, who edits the book. |
@@ -40,7 +40,9 @@ Open `_book/index.html` in a browser to read the result.
 ## How it is published
 
 - Every push to `main` rebuilds the website and publishes it to GitHub Pages ([`build.yml`](.github/workflows/build.yml)).
-- The PDF and EPUB are rebuilt every night, or on demand, by [`formats.yml`](.github/workflows/formats.yml). It stores them on the `formats` release, and the website serves them from there.
+- The PDF and EPUB are rebuilt by [`formats.yml`](.github/workflows/formats.yml) whenever the book text changes, every night, and on demand. It stores them on the `formats` release, and the website serves them from there.
+
+Without R you can still check a change: `python3 tools/check.py` confirms every chapter is listed, every title line and image path is right, and flags style slips.
 
 ## License
 

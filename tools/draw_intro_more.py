@@ -1,4 +1,4 @@
-# Two more drawings for the long last stretch of the Introduction (James 12-06: "too much text = time to insert another image").
+# Two more drawings for the long last stretch of the Introduction (2026-12-06).
 # 1. intro-walk-past-the-dog-food: no sword needed; the man strolls past the pest's bowl, sword left against the wall.
 # 2. intro-up-the-stairs-eyes-open: he still carries the plate while he reads, but wide-eyed, and the slob at the window is caught talking.
 # Usage: python3 tools/draw_intro_more.py images/illustrations/

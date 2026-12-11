@@ -1,4 +1,4 @@
-# The last five long imageless stretches (450-490 words), James 12-06: "images are cheap".
+# The last five long imageless stretches (450-490 words), 2026-12-06.
 # Usage: python3 tools/draw_gap_fill_2.py images/illustrations/ [names...]
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

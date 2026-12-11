@@ -12,8 +12,6 @@ desktop theme (jQuery, nine scripts, icon toolbar). In its place:
 - the same URLs, titles, meta tags and structured data as before;
 - site/app.css and site/app.js (reading progress, saved place, share, settings),
   plus a web app manifest and a small offline cache (site/sw.js).
-
-To go back to gitbook, delete the reskin line in build.sh.
 """
 import html, re, shutil, sys, time
 from pathlib import Path
@@ -186,7 +184,5 @@ for f in sorted(book.glob("*.html")):
 left = [f.name for f in book.glob("*.html") if "libs/" in f.read_text(encoding="utf-8")]
 if not left:
     shutil.rmtree(book / "libs", ignore_errors=True)
-    for old in ("style.css", "share.js", "reader.js"):
-        (book / old).unlink(missing_ok=True)
 print(f"reskin: {done} pages, {sum(1 for i in items if i[0] == 'chapter')} chapters in the contents"
       + (f"; still using gitbook libs: {', '.join(left[:5])}" if left else "; gitbook removed"))

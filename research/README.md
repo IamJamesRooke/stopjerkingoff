@@ -1,27 +1,22 @@
-# Research log
+# Research
 
-One file per chapter (`ch01.md`, `ch02.md` …), each with:
+Sources, transcripts and quote checks behind the book. These are working notes from the drafting rounds (November 2026). They are evidence, not rules: the rules are in `CLAUDE.md` at the top of the repository, and where a note here disagrees with them, `CLAUDE.md` wins. Chapter names and numbers in these notes are out of date.
 
-- **Scripture**: references and WEB text used
-- **Quotes**: verbatim, with source link and date (anonymised as "a reader on r/…" in the book)
-- **Pastors / teachers**: quote, speaker, link
-- **Facts**: claim, source link, and how the book words it
-- **Ideas**: from forums, FitXFearless, semen retention and manosphere material, marked "reported" rather than "proven"
+## What is here
 
-Rules: never edit a quote's meaning, never invent a source, and keep long quotes out of the book unless the author has given permission.
+- `round2/` to `round8/`, `*-dossier-*.md`, `more-sources.md`, `nofap-movement.md`: findings by topic, each quote with its source link.
+- `transcripts/`: saved YouTube transcripts that quotes were checked against.
+- `quote-verification.md`: the 2026-11-14 check of every quote and verse in the draft.
+- `ch00-introduction.md`: sources for the Introduction.
 
-## Round 2 (2026-11-14)
+## Adding a source
 
-`round2/chapter-map.md` maps new testimonies, sermons and coaches to chapters and lists gaps in the draft; `round2/sources-log.md` holds every quote with its link. Sources: YouTube transcripts and comments (read in Chrome), Christian ministry sites. Reddit was unreachable this round.
+Chapter files hold book text only. When a chapter gains a quote, a fact or a figure, put its source here, in the topic file it fits or a new dated file, with the exact words, the link and the date checked. Say in the pull request which file holds it.
 
-## Round 3 (2026-11-14)
+## Checking a Bible verse
 
-Dr. K (HealthyGamerGG) and more Bismark (FitXFearless): 16 + 3 new transcripts in transcripts/, candidate quotes and the chapter-mapped findings in round3/findings.md. Every quote was checked against its saved transcript.
+The book quotes the World English Bible, Updated (WEBU), word for word. A full plain-text copy that cloud agents can reach is the BibleNLP eBible corpus on GitHub: `corpus/eng-engwebu.txt`, one verse per line, with the matching references in `metadata/vref.txt`. If a verse can't be checked, paraphrase it and say whose words they are.
 
-## Round 4 (2026-11-15)
+## Rules for quotes
 
-Two themes the author asked to emphasise: a man who masters lust cannot be manipulated (Bismark, Samson and Delilah, Jezebel, Proverbs, Joseph), and the devil only needs you distracted (the saying traced, Segal, Groeschel, David in 2 Samuel 11, Screwtape, Baudelaire for the atheist framing). All in round4/findings.md, verses checked against the WEB.
-
-## Round 5 (2026-11-15)
-
-Fit for service: loved but showing up drunk for duty. Uriah versus David (2 Samuel 11:11-13), Psalm 139, 2 Timothy 2, the sobriety-and-armor verses, Joshua 7, the Akron Manual (1940) source for "recovery first". All in round5/findings.md, verses checked against the WEB.
+Never change a quote's meaning, never invent a source, and keep long quotes out of the book. Forum posters stay anonymous ("a man on a recovery forum").
