@@ -73,6 +73,7 @@ A book that breaks the habit, gets read to the end, and ends with a man saying o
 - **The final No is narrow.** It covers lust in every form. The prayer also says "any bed outside marriage"; the plain version does not, and a man who holds that line adds it himself.
 - **The marriage line is the book's stand, argued, never ordered.** Sex belongs in marriage; the word is "wife". A reader may disagree and keep reading.
 - **How a man handles his wife is outside the book's scope.** Give the Bible's answer where there is one, or "this book's advice" with its reason. Never an order. Ending an affair is part of the No.
+- **What a man does with his own wife or girlfriend is not the book's to judge.** No chapter on the couple's bed, a photo she sends, or a cold marriage beyond a short answer to "she never wants me, so the screen is fair". The marriage line is still argued, once, in Where the Line Is.
 - **Paying for sex stops even where it is legal.** Legal is not the test.
 - **No translation** until the author says the English text is final.
 - **Privacy:** this repository is public and the book is anonymous. Never write the author's name, his reactions or his reports in chapter text, comments, commit messages or pull requests.
